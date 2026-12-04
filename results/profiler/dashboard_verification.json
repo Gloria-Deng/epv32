@@ -1,0 +1,34 @@
+{
+  "schema": "epv32-dashboard-verification-v1",
+  "method": "Playwright Chromium against live_bridge.py same-origin replay server",
+  "synthetic": true,
+  "hardware_live": false,
+  "source_sha256": "edcf921b1b4ff64baa35e920e5952bb4420d3d0174762f5c88f644d3e4b6259d",
+  "desktop": {
+    "accepted_frames": 12,
+    "comparison_rows": 3,
+    "canvases_with_pixels": ["roofline", "cycles", "lanes", "heatmap", "logits"],
+    "status": "REPLAY / HARDWARE-LIVE FALSE",
+    "console_errors_after_clean_reload": 0
+  },
+  "controls": {
+    "pause_resume": "pass",
+    "window_select": "pass",
+    "layer_select": "pass",
+    "missing_provenance_rejected_in_browser": true
+  },
+  "mobile_390px": {
+    "horizontal_overflow": false,
+    "all_canvases_have_pixels": true
+  },
+  "tamper_test": {
+    "action": "append one byte to synthetic.bin",
+    "api_status": 422,
+    "api_error": "provenance sha256 mismatch",
+    "dashboard_status": "UNVERIFIED",
+    "sequence_ticks": 0,
+    "comparison_rows": 0,
+    "all_canvas_alpha_pixels_after_clear": 0,
+    "restored_fixture_sha256_matches": true
+  }
+}

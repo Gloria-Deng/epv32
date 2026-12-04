@@ -1,0 +1,35 @@
+Startup finished in 40.964s (kernel) + 1min 32.998s (userspace) = 2min 13.962s 
+multi-user.target reached after 34.821s in userspace
+
+56.569s jupyter.service
+25.733s clear_pl_statefile.service
+15.042s networking.service
+ 6.533s dev-mmcblk0p2.device
+ 6.009s ifupdown-pre.service
+ 4.899s networkd-dispatcher.service
+ 3.545s nmbd.service
+ 3.374s systemd-resolved.service
+ 3.197s smbd.service
+ 2.963s systemd-logind.service
+ 2.839s e2scrub_reap.service
+ 2.762s loadcpufreq.service
+
+The time when unit became active or started is printed after the "@" character.
+The time the unit took to start is printed after the "+" character.
+
+ssh.service +2.165s
+└─network.target @27.680s
+  └─networking.service @12.597s +15.042s
+    └─ifupdown-pre.service @6.506s +6.009s
+      └─systemd-udev-trigger.service @5.356s +892ms
+        └─systemd-udevd-kernel.socket @4.536s
+          └─system.slice @854ms
+            └─-.slice @854ms
+
+Id=ssh.service
+ActiveState=active
+ActiveEnterTimestampMonotonic=71252220
+
+Id=networking.service
+ActiveState=active
+ActiveEnterTimestampMonotonic=68605117

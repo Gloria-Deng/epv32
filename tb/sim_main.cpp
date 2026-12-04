@@ -1,9 +1,15 @@
 // ============================================================================
-//  sim_main.cpp -- Verilator C++ 测试台主程序: 把 RV32IM(+EPV) 镜像后门装载进
-//  SoC 主存, 跑到 tohost / SYSC commit / 周期上限, 把退休轨迹、UART 字节流与
-//  统计结果落盘, 供 Python 侧与黄金 ISS 逐条比对。
+//  sim_main.cpp  --  Verilator C++ 测试台主程序
 //
-//  参数走环境变量而非 plusarg: plusarg 只识别 +verilator+ 前缀, 自己解析易静默失败。
+//  作用: 把编译好的 RV32IM(+EPV) 镜像后门装载进 SoC 主存, 复位释放后跑到
+//        tohost 非零 / SYSC commit / 周期上限为止, 并把
+//          * 逐条退休轨迹 (pc, rd, wdata) 与总线写轨迹
+//          * UART 发送字节流
+//          * 总周期数 / 退休指令数 / 最终通用寄存器组
+//        落到文件, 供 Python 侧与黄金 ISS 逐条比对。
+//
+//  参数走环境变量而不是 plusarg: Verilator 的 plusarg 只识别 +verilator+ 前缀,
+//  自己解析容易出静默的「参数没进去」。环境变量在本机最好验证。
 // ============================================================================
 #include <cstdio>
 #include <cstdlib>
@@ -13,7 +19,7 @@
 #include <vector>
 #include <map>
 #include <algorithm>
-#include "Vepv32_soc.h"
+#include "Vepv32_trace_top.h"
 #include "verilated.h"
 #include "verilated_vcd_c.h"
 
@@ -67,9 +73,9 @@ int main(int argc, char** argv) {
   const std::string result_out = envs("EPV_RESULT", "results/sim/last.json");
   const bool verbose           = envu("EPV_VERBOSE", 0) != 0;
 
-  Vepv32_soc* top = new Vepv32_soc;
+  Vepv32_trace_top* top = new Vepv32_trace_top;
 
-  // ---- 可选 VCD 波形: 调试卡住时直接看波形 ----
+  // ---- 可选 VCD: 分派为什么没起来, 读代码推不动时直接看波形 ----
   VerilatedVcdC* tfp = nullptr;
   if (envu("EPV_WAVE", 0)) {
     Verilated::traceEverOn(true);
@@ -114,6 +120,7 @@ int main(int argc, char** argv) {
   std::string uart;
   uint64_t cyc = 0, retired = 0, stalls = 0;
   uint32_t commit_val = 0; bool commit_seen = false;
+  uint32_t trap_cnt_d = 0;
   std::string stop = "MAXCYC";
 
   // 上一拍的总线写 (o_tr_* 与总线信号都是同拍输出, 记下来去重)
@@ -136,6 +143,37 @@ int main(int argc, char** argv) {
                        (unsigned)top->o_tr_mbe);
       }
     } else ++stalls;
+
+    // E <pc> <vwr> <vd> <v[127:96]> <v[95:64]> <v[63:32]> <v[31:0]> <vcfgwr> <vcfg>
+    // 与黄金 ISS 同形: 每条 EPV 指令在它的 EX 完成拍打一条 (EX 串行冻结,
+    // 完成拍顺序 == 退休顺序)。分三种: 向量写 (vwr=1, vd+128bit 值)、
+    // CFG (vcfgwr=1)、其余 (标量结果类, 全零填充) —— 与 ISS 侧
+    // sr.vregs_written/sr.vcfg_written 的投影逐字段对齐。
+    if (tr && top->o_epv_done) {
+      if (top->o_epv_vwr) {
+        // Verilator 把 >64bit 端口摊成 VlWide<4> (word[k] = bits[32k+31:32k])
+        const VlWide<4>& v = top->o_epv_vres;
+        std::fprintf(tr, "E %08x 1 %u %08x %08x %08x %08x 0 %08x\n",
+                     top->o_epv_pc, (unsigned)top->o_epv_vd,
+                     v[3], v[2], v[1], v[0],
+                     top->o_epv_vcfg);
+      }
+      else if (top->o_epv_vcfg_wr)
+        std::fprintf(tr, "E %08x 0 0 00000000 00000000 00000000 00000000 1 %08x\n",
+                     top->o_epv_pc, top->o_epv_vcfg);
+      else
+        std::fprintf(tr, "E %08x 0 0 00000000 00000000 00000000 00000000 0 %08x\n",
+                     top->o_epv_pc, top->o_epv_vcfg);
+    }
+    // B <addr> <data> <be>: SVB 的每个总线写拍 (4 拍, be 恒 0xF)
+    if (tr && top->o_epv_bwe)
+      std::fprintf(tr, "B %08x %08x %u\n", top->o_epv_baddr, top->o_epv_bwdata, 15u);
+    // T <pc> <mcause> <mtval> <target>: 精确陷入 (trap_fire 拍 o_dbg_* 同拍更新)
+    if (tr && top->o_dbg_trap_cnt != trap_cnt_d) {
+      std::fprintf(tr, "T %08x %08x %08x %08x\n", top->o_dbg_mepc,
+                   top->o_dbg_mcause, top->o_dbg_mtval, top->o_trap_target);
+      trap_cnt_d = top->o_dbg_trap_cnt;
+    }
 
     // UART 发送捕获: 写 0x90000000 即视为输出一个字节
     if (top->o_tr_valid && top->o_tr_memwr && top->o_tr_addr == 0x90000000u) {
@@ -194,8 +232,10 @@ int main(int argc, char** argv) {
     std::fprintf(stderr, "[tb] uart=%s\n", uart.c_str());
   }
 #if VM_COVERAGE
-  // 覆盖率计数只有在模型自己调用 write() 时才落盘: 带 --coverage 重编却不写这句,
-  // 会「构建成功、跑完但盘上一个 .dat 都没有」且退出码仍为 0。
+  // 覆盖率计数只有在模型自己调用 write() 时才会落盘 —— 带 --coverage 重编而
+  // 不写这一句, 结果是「构建成功、跑完了、盘上一个 .dat 都没有」, 而所有
+  // 退出码仍然是 0。只有 --coverage 那一臂会走到这里 (认证臂 VM_COVERAGE=0,
+  // 整块被预处理器摘掉, 所以认证二进制的内容不因本块而变)。
   {
     const std::string cov = envs("EPV_COV", "");
     if (!cov.empty()) {

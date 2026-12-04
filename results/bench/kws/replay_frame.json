@@ -1,0 +1,17 @@
+{
+  "created_utc": "2026-11-28T11:05:47+00:00",
+  "mode": "prerecorded-only",
+  "microphone": false,
+  "protocol": "KWS1|u16le length|u8 label|512 int8|CRC16-CCITT",
+  "target_class": "yes",
+  "led": "external DTR/RTS adapter only",
+  "samples": [
+    {
+      "wav": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\_worktrees\\kws\\results\\bench\\kws\\samples\\wavs\\down\\004ae714_nohash_0.wav",
+      "sha256": "ea1a414f185f6476b94797bdc682da7c964ba3b2ddfc8ebf80d76cbe18d936a4",
+      "frame_bytes": 521,
+      "label": 0,
+      "frame_sha256": "7feefac679f7e24ff596bf20f6831d6cc4c6ea2990b4e1e8945106ce60c909a0"
+    }
+  ]
+}

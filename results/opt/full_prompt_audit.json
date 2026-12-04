@@ -1,0 +1,383 @@
+{
+  "schema": "epv32.full_prompt_audit.v1",
+  "all_pass": false,
+  "failed": 23,
+  "manual": 4,
+  "checks": 42,
+  "rows": [
+    {
+      "wave": "Wave0",
+      "requirement": "baseline_v2 归档且源码哈希为当前代",
+      "status": "FAIL",
+      "evidence": "results/opt/baseline_v2.json",
+      "note": ""
+    },
+    {
+      "wave": "Wave0",
+      "requirement": "板级 Fmax 解析兼容冒号/等号且归档非 null",
+      "status": "PASS",
+      "evidence": [],
+      "note": ""
+    },
+    {
+      "wave": "Wave1-A",
+      "requirement": "EPV 指令级 ISS 差分 17/17",
+      "status": "PASS",
+      "evidence": "results/isco_probe/epv.json",
+      "note": ""
+    },
+    {
+      "wave": "Wave1-A",
+      "requirement": "随机差分至少 50 个程序/种子且 corner 完成",
+      "status": "FAIL",
+      "evidence": {
+        "programs": 13,
+        "archive": "results/rand_trace/summary.json",
+        "source_current": false
+      },
+      "note": ""
+    },
+    {
+      "wave": "Wave1-A",
+      "requirement": "EPV_ENABLE=0 软件 Trap 回退与硬件逐字节一致",
+      "status": "FAIL",
+      "evidence": "results/sim/epv_fallback.json",
+      "note": ""
+    },
+    {
+      "wave": "Wave1-A",
+      "requirement": "RVFI 包装与 17 指令形式检查模板存在",
+      "status": "FAIL",
+      "evidence": [
+        "rtl/formal/epv32_rvfi.v",
+        "rtl/formal/rvfi_epv_insn_check.sv"
+      ],
+      "note": ""
+    },
+    {
+      "wave": "Wave1-A",
+      "requirement": "关键 EPV 算术性质有真实形式证明归档",
+      "status": "PASS",
+      "evidence": "results/opt/verify/formal_summary.json",
+      "note": ""
+    },
+    {
+      "wave": "Wave1-B",
+      "requirement": "Kernel 至少 A/B/C/D 四臂消融与最佳模板",
+      "status": "FAIL",
+      "evidence": {
+        "summary": "results/opt/kernel/summary.json",
+        "ablation": "results/opt/kernel/ablation.json",
+        "all_arms_current": false
+      },
+      "note": ""
+    },
+    {
+      "wave": "Wave1-B",
+      "requirement": "TinyMaix TM_ARCH_EPV 后端与 PR 草案",
+      "status": "FAIL",
+      "evidence": [
+        "sw/tinymaix_epv/arch_epv.h",
+        "docs/refs/tinymaix_pr_draft.md"
+      ],
+      "note": ""
+    },
+    {
+      "wave": "Wave1-C",
+      "requirement": "DSP-neutral DSE 至少三臂真实 Pareto",
+      "status": "FAIL",
+      "evidence": {
+        "archive": "results/opt/dse/summary.json",
+        "arms": 0
+      },
+      "note": ""
+    },
+    {
+      "wave": "Wave1-C",
+      "requirement": "0-DSP 三值/低比特指令实现并过编码一致性",
+      "status": "PASS",
+      "evidence": [
+        "rtl/epv32_defs.vh",
+        "sw/inc/epv32_hw.h",
+        "tb/golden/epv_iss.py"
+      ],
+      "note": ""
+    },
+    {
+      "wave": "Wave1-C",
+      "requirement": "EPV Profile CSR 0x7C1..0x7C5 已实现",
+      "status": "PASS",
+      "evidence": "rtl/epv32_csr.v",
+      "note": ""
+    },
+    {
+      "wave": "Wave1-C",
+      "requirement": "i_gpr2 已用于架构可见步长/2D 访存",
+      "status": "FAIL",
+      "evidence": "rtl/epv32_epv.v",
+      "note": ""
+    },
+    {
+      "wave": "Wave1-C",
+      "requirement": "25 级关键路径优化有配对正确性与真实 P&R 墙钟对照",
+      "status": "FAIL",
+      "evidence": {
+        "archive": "results/opt/timing/summary.json",
+        "fmax_after_mhz": null,
+        "wallclock_after_us": null
+      },
+      "note": ""
+    },
+    {
+      "wave": "Wave1-D",
+      "requirement": "三模级 Demo 固件与仿真归档",
+      "status": "FAIL",
+      "evidence": [],
+      "note": ""
+    },
+    {
+      "wave": "Wave1-D",
+      "requirement": "功耗采集工具存在且未测数据保持 null/false",
+      "status": "FAIL",
+      "evidence": [
+        "tools/power_reading.py",
+        "results/bench/power/reading.json"
+      ],
+      "note": ""
+    },
+    {
+      "wave": "Wave1-D",
+      "requirement": "32x32 视觉分类有真实模型/合成标记与在环归档",
+      "status": "FAIL",
+      "evidence": [],
+      "note": ""
+    },
+    {
+      "wave": "Wave1-D",
+      "requirement": "NICE/CFU 跨核桥与仿真证据",
+      "status": "FAIL",
+      "evidence": [
+        "rtl/bridge/epv_nice_bridge.v",
+        "rtl/bridge/epv_cfu_bridge.v"
+      ],
+      "note": ""
+    },
+    {
+      "wave": "Wave2-A",
+      "requirement": "AutoTile CIFAR/KWS 逐位一致且门 PASS",
+      "status": "PASS",
+      "evidence": "results/opt/autotile/run.json",
+      "note": ""
+    },
+    {
+      "wave": "Wave2-A",
+      "requirement": "AutoTile 支持 Conv/Depthwise/Conv1D/FC/ReLU/Pool 与负向测试",
+      "status": "FAIL",
+      "evidence": [
+        "tools/autotile/__init__.py",
+        "tools/autotile/__main__.py",
+        "tools/autotile/bench.py",
+        "tools/autotile/cli.py",
+        "tools/autotile/codegen.py",
+        "tools/autotile/gate.py",
+        "tools/autotile/ir.py",
+        "tools/autotile/parser.py",
+        "tools/autotile/reference.py",
+        "tools/autotile/regalloc.py",
+        "tools/autotile/run.py",
+        "tools/autotile/runner.py",
+        "tools/autotile/search.py"
+      ],
+      "note": ""
+    },
+    {
+      "wave": "Wave2-A",
+      "requirement": "AutoTile 负向测试覆盖溢出/非法 shift/尾留白且 ONNX 缺依赖明确报错",
+      "status": "PASS",
+      "evidence": "tools/autotile/tests/test_autotile.py",
+      "note": ""
+    },
+    {
+      "wave": "Wave2-B",
+      "requirement": "LiteOS-M BSP 与 mstatus.XS 惰性切换实测",
+      "status": "FAIL",
+      "evidence": [
+        "sw/os/liteos_m_epv/",
+        "results/bench/liteosm.json"
+      ],
+      "note": ""
+    },
+    {
+      "wave": "Wave2-B",
+      "requirement": "离线 KWS 数据/量化/导出/回放闭环",
+      "status": "PASS",
+      "evidence": [
+        "results/bench/kws/benchmark.json",
+        "results/bench/kws/model_card.json"
+      ],
+      "note": ""
+    },
+    {
+      "wave": "Wave2-B",
+      "requirement": "KWS 全量训练/精度未做时明确保持 null",
+      "status": "PASS",
+      "evidence": {
+        "top1": null,
+        "training_status": null
+      },
+      "note": ""
+    },
+    {
+      "wave": "Wave2-C",
+      "requirement": "遥测协议、串口桥和单文件看板存在",
+      "status": "PASS",
+      "evidence": [
+        "sw/demo/telemetry_fmt.h",
+        "tools/profiler/live_bridge.py",
+        "tools/profiler/dashboard.html"
+      ],
+      "note": ""
+    },
+    {
+      "wave": "Wave2-C",
+      "requirement": "Profiler 校验/断点续传/零幻觉自测 PASS",
+      "status": "PASS",
+      "evidence": {
+        "selftest": "results/profiler/selftest.json",
+        "dashboard": "results/profiler/dashboard_verification.json",
+        "tests": 18,
+        "tamper_status": 422
+      },
+      "note": ""
+    },
+    {
+      "wave": "Wave3",
+      "requirement": "当前代认证矩阵全绿",
+      "status": "FAIL",
+      "evidence": {
+        "archive_head": "67b751f6dc2d9224",
+        "current_head": "",
+        "n_pass": 24
+      },
+      "note": ""
+    },
+    {
+      "wave": "Wave3",
+      "requirement": "跨口径在报告/台账中显式分表",
+      "status": "PASS",
+      "evidence": "docs/参赛项目设计报告.md",
+      "note": ""
+    },
+    {
+      "wave": "Wave3",
+      "requirement": "设计报告/README/Demo/PPT 数值溯源门通过",
+      "status": "FAIL",
+      "evidence": "results/opt/integration_audit.json",
+      "note": ""
+    },
+    {
+      "wave": "Wave3",
+      "requirement": "无未经证据支持的人工完成声明",
+      "status": "PASS",
+      "evidence": "results/opt/manual_claims_audit.json",
+      "note": ""
+    },
+    {
+      "wave": "Wave4",
+      "requirement": "五节字数与 Word 排版达标",
+      "status": "FAIL",
+      "evidence": [
+        "results/word_limits.json",
+        "results/word_style.json"
+      ],
+      "note": ""
+    },
+    {
+      "wave": "Wave4",
+      "requirement": "DOCX/PPTX 由真源重生成且不旧于真源",
+      "status": "FAIL",
+      "evidence": [
+        "docs/参赛项目设计报告.docx",
+        "docs/答辩PPT.pptx"
+      ],
+      "note": ""
+    },
+    {
+      "wave": "Wave4",
+      "requirement": "20 分钟总决赛 PPT 节奏有逐页计时且总长不超限",
+      "status": "FAIL",
+      "evidence": {
+        "archive": "results/ppt/timing.json",
+        "total_minutes": 19.667,
+        "source_current": false
+      },
+      "note": ""
+    },
+    {
+      "wave": "Wave4",
+      "requirement": "Demo 视频 <=10min/<=100MB 且与当前归档同代",
+      "status": "FAIL",
+      "evidence": {
+        "limits": "results/demo/video_limits.json",
+        "sidecar": "results/demo/demo_video.json",
+        "snapshot": "results/demo/09_matrix.txt",
+        "duration_s": 511.0,
+        "generation_head": "6192d45d963ea0f3",
+        "current_head": ""
+      },
+      "note": ""
+    },
+    {
+      "wave": "Wave4",
+      "requirement": "TinyMaix/riscv-formal/OpenHarmony PR 包与真实状态声明",
+      "status": "FAIL",
+      "evidence": [
+        "docs/refs/tinymaix_pr_draft.md",
+        "docs/refs/formal_pr_draft.md",
+        "docs/refs/liteos_m_pr_draft.md"
+      ],
+      "note": ""
+    },
+    {
+      "wave": "Wave4",
+      "requirement": "人工验收、功耗、PR、拍摄与HPC授权包存在且保留未测边界",
+      "status": "PASS",
+      "evidence": "demo/人工验收与拍摄清单.md",
+      "note": ""
+    },
+    {
+      "wave": "Wave4",
+      "requirement": "提交包 dry-run 与包卫生通过",
+      "status": "PASS",
+      "evidence": "results/opt/package_hygiene_audit.json",
+      "note": ""
+    },
+    {
+      "wave": "Manual",
+      "requirement": "真实 PR/MR URL（尚未提交，不得伪造）",
+      "status": "MANUAL",
+      "evidence": [],
+      "note": "需要用户本人账号提交；包内只允许 PR draft/patch"
+    },
+    {
+      "wave": "Manual",
+      "requirement": "物理烧写、LED/UART/按键与 USB 功耗计实测",
+      "status": "MANUAL",
+      "evidence": []
+    },
+    {
+      "wave": "Manual",
+      "requirement": "真人出镜、实物分析仪拍摄与现场答辩",
+      "status": "MANUAL",
+      "evidence": [],
+      "note": "需要本人录制和现场展示"
+    },
+    {
+      "wave": "Manual",
+      "requirement": "远程 HPC 全量 KWS/32x32 训练授权",
+      "status": "MANUAL",
+      "evidence": [],
+      "note": "本机不得启动重型训练"
+    }
+  ]
+}

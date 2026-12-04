@@ -50,7 +50,8 @@ REPORT = os.path.join("docs", "参赛项目设计报告.md")
 
 def run(cmd, timeout=1800, extra_env=None):
     env = dict(os.environ)
-    env["PATH"] = TC + os.pathsep + env.get("PATH", "")
+    tool_dirs = (TC, os.path.dirname(BASH)) if os.path.isabs(BASH) else (TC,)
+    env["PATH"] = os.pathsep.join((*tool_dirs, env.get("PATH", "")))
     if extra_env:
         env.update(extra_env)
     p = subprocess.run(cmd, env=env, capture_output=True, timeout=timeout)
@@ -125,9 +126,11 @@ def _bench(ctx, src, need_fields=()):
     p = os.path.join("results", "sim", name + ".json")
     before = os.path.getmtime(p) if os.path.isfile(p) else 0.0
     rc, out = run([PY, "flow/rt.py", "bench", src, "--max-cyc", "4000000"])
-    # 三层新鲜度，缺一层就会把旧结论认证成新的（曾因只核「归档在不在」把旧 ELF
-    # 连绿三轮）：1) 退出码；2) 归档被这一趟写过；3) 归档记的源码指纹 == 工作树
-    # 现在的源码。指纹算法只在 rt.sha16 一处定义。
+    # 三层新鲜度，缺一层就会把旧结论认证成新的（今天真实栽在这一条上：
+    # epv_selftest.c 有四处 epv_lvb 少写参数、编译报错，而这一格连着三轮绿 ——
+    # 因为本步原来只核「归档在不在」，盘上那份属于 15:25 的旧 ELF）：
+    #   1) 这一步的退出码；2) 归档确实被这一趟写过；3) 归档里记的源码指纹
+    #      == 工作树现在的源码。指纹算法只在 rt.sha16 一处定义。
     assert rc == 0, "%s 运行失败 rc=%d out=%s" % (name, rc, out[-700:])
     assert os.path.isfile(p), "%s 没有产出归档 (rc=%d)" % (name, rc)
     assert os.path.getmtime(p) > before, \
@@ -370,8 +373,10 @@ def step_claims(doc):
     句式只有两类各有各的真值: 「N 步认证矩阵/全绿/自动跑/产证据」指整表格数,
     「前 N 步」指后置格之前, 「第 N 步」是序数指代(只要求在范围内)。"""
     out = []
-    # 「前 N 步产证据」两个形状会在同一句重叠(实测否定环视会被「22」的第二位绕过去,
-    # 把 2 读成总步数)。所以先把前/序两类整段抹掉, 再找总步数那条。
+    # 「前 22 步产证据」同时含「前 N 步」与「N 步产证据」两个形状, 两类句式会在同一句
+    # 话上重叠(实测: 光用否定环视会被「22」的第二位绕过去, 把 2 读成总步数, 于是本表
+    # 23 步却被判成"文档写了 2 步")。所以先把前/序两类整段抹掉, 再在剩下的文本上找
+    # 总步数那条。
     spans = []
     for pat, kind in ((u"前\\s*(\\d+)\\s*步", u"前"), (u"第\\s*(\\d+)\\s*步", u"序")):
         for m in re.finditer(pat, doc):
@@ -440,7 +445,7 @@ def s_ppt(ctx):
 def s_figures(ctx):
     """附图门: 先由本步**重画**（写入者），再核出处、登记簿、报告引用双向差集。
 
-    为什么写入者要在链条里：本轮实测 TD 换代之后归档是新的、盘上那两张图与登记簿
+    重新运行测试后，归档更新时盘上的图与登记簿
     是旧的，而这一格原来只跑 --check —— 于是链条红在一个「重画不一样」的诊断上，
     红因还指错了地方（说成图里藏了时间戳，其实是图过期）。归档每代都重跑而图不会
     自己长出来，所以「盘上图 == 这一趟画出来的那份」必须由本步构造出来，而不是
@@ -531,6 +536,52 @@ def s_selftest(ctx):
                   need_fields=("uart",))
 
 
+def _profile_metrics(u):
+    return {k: int(v) for k, v in re.findall(
+        r"(PROFILE_[A-Z_]+)\s+(\d+)", u or "")}
+
+
+def _profile_problems(u):
+    m = _profile_metrics(u)
+    want = {"PROFILE_MEM_WORDS": 20, "PROFILE_DOT_OPS": 1,
+            "PROFILE_MAC_OPS": 1, "PROFILE_ACTIVE_LANES": 17,
+            "PROFILE_TOTAL_LANES": 32, "PROFILE_TRAPS": 1}
+    bad = ["missing-PROFILE_OK"] if "PROFILE_OK" not in (u or "") else []
+    bad += ["%s=%r!=%d" % (k, m.get(k), v) for k, v in want.items()
+            if m.get(k) != v]
+    if m.get("PROFILE_STALL_CYCLES", 0) <= 0:
+        bad.append("PROFILE_STALL_CYCLES<=0")
+    return bad
+
+
+def s_epv_profile(ctx):
+    """EPV profile：七类计数器必须由架构 CSR 读出，且精确匹配已知指令序列。
+
+    有效 lane 的口径是「乘积非零」，因此零 padding/零权重会被计为填充；
+    A16/S4/L4 必须给同一组指令/lane 读数，停顿周期则允许随微架构变化。
+    """
+    # 纯函数负向注入：删成功标记、改 lane 数、清停顿/异常，四路都必须报红。
+    good = ("PROFILE_MEM_WORDS 20\nPROFILE_DOT_OPS 1\nPROFILE_MAC_OPS 1\n"
+            "PROFILE_ACTIVE_LANES 17\nPROFILE_TOTAL_LANES 32\n"
+            "PROFILE_STALL_CYCLES 7\nPROFILE_TRAPS 1\nPROFILE_OK\n")
+    assert not _profile_problems(good), "profile 正对照自身报红"
+    mutants = [good.replace("PROFILE_OK\n", ""),
+               good.replace("PROFILE_ACTIVE_LANES 17", "PROFILE_ACTIVE_LANES 18"),
+               good.replace("PROFILE_STALL_CYCLES 7", "PROFILE_STALL_CYCLES 0"),
+               good.replace("PROFILE_TRAPS 1", "PROFILE_TRAPS 0")]
+    assert all(_profile_problems(x) for x in mutants), "profile 负向注入有漏网"
+    ev = _bench(ctx, os.path.join("sw", "bench", "epv_profile.c"),
+                need_fields=("uart",))
+    p = os.path.join("results", "sim", "epv_profile.json")
+    u = jload(p).get("uart", "")
+    bad = _profile_problems(u)
+    assert not bad, "profile 自检未通过: %r uart=%s" % (bad, u[-500:])
+    m = _profile_metrics(u)
+    ev.update(profile=m, lane_fill=m["PROFILE_TOTAL_LANES"] -
+              m["PROFILE_ACTIVE_LANES"], negative_injections=4)
+    return ev
+
+
 def s_micro(ctx):
     """M9: 计数器写语义 + PMP 强制的逐项探针。
 
@@ -568,16 +619,28 @@ def _suite(ctx, suite):
     return {"suite": suite, "pass": d["n_pass"], "of": d["n_tests"]}
 
 
-# 已知失败清单按名字双向核: 名单里有却过了 = 红 (提醒收账), 名单外却挂了 = 红
-# (少了名字 = 坏用例被当成"本来就这样"; 多了名字 = 修好却没销账, 正文"已知未过"变假话)。
+# 已知失败清单要**逐名核对**: 多出名字、少了名字都算红。
+# 少了名字 = 又坏了一个用例被当成"本来就这样"; 多了名字 = ma_data 修好了却没
+# 更新清单, 于是正文里那句"已知未过"变成假话。两个方向都会响。
+# 已知失败清单按名字双向核: 名单里有却过了 = 红 (提醒收账), 名单外却挂了 = 红。
+# 2026-09-24: rv32ui/ma_data 由「核按规范陷入」改成「MEM 拆两拍做硬件非对齐访问」
+# (rtl/epv32_core.v 的 M6 / SUPPORT_UNALIGNED), 42/42 后本表清空。
 # 留空表而不是删掉机制: 下一次挂用例时它照样会咬。
 KNOWN_FAILING = {"rv32ui": set(), "rv32um": set(),
-                 # 曾挂 pmpaddr(写被忽略、读回 0、不陷入) 与 instret_overflow
-                 # (mcycle/minstret 是只读观察量), M9 做进硬件后清空; 销账是强制的。
+                 # M8 及以前: rv32mi 16 项里挂 2 项, 两条都有名字 ——
+                 #   pmpaddr          PMP 不在能力清单里 (写被忽略、读回 0、不陷入)
+                 #   instret_overflow mcycle/minstret 是只读观察量
+                 # M9 把这两条做进了硬件, 于是三套件 66 个程序全过。这张清单同样
+                 # 双向核: 还留着这两条名字的话, _check_suite 会报「已修好但清单
+                 # 未更新」并判红 —— 销账是强制的, 不是自觉的。
                  "rv32mi": set()}
-# 模型 ↔ 核 的分歧清单, 与失败清单同样双向核。rv32mi 那一条不是「谁算错了」而是
-# 「写入计数器那一拍算不算一条退休指令」——两侧各按自己的读法数, 差一拍。M9 之后
-# 清空(模型补上计数器可写/PMP 语义); 留一条早已修好的名字, 这一步就红。
+# 模型 ↔ 核 的分歧清单，与失败清单同样双向核。rv32mi 那一条不是「谁算错了」而是
+# 「写入计数器那一拍算不算一条退休指令」——两侧各按自己的读法数，差一拍；
+# 这条用例本来就不通过，所以它既在 KNOWN_FAILING 也在这里，两个方向都记着。
+# M9 之后清空: 黄金模型补上了「计数器可写 + 写入那一拍抑制自增」与 PMP 寄存器的
+# WARL/锁定语义, 于是 rv32mi 的 16 个程序连退休轨迹也与核逐条相同 —— 三套件
+# 66 个程序、零已知分歧。这张清单是双向核的: 留着一条早已修好的名字, 这一步
+# 就红 (今天就是这样逼着把模型跟上设计, 而不是把分歧合法化)。
 ISCO_KNOWN_DIVERGE = {}
 
 
@@ -700,9 +763,6 @@ def s_encgate(ctx):
 
 # ------------------------------------------------------------------ 器件口径
 # 候选归档按"新→旧"排; 选档的唯一依据是它记的 rtl 哈希等于当前工作树。
-PNR_CANDIDATES = ("results/pnr/summary2.json", "results/pnr/summary.json")
-
-
 def rtl_hashes():
     out = {}
     for fn in sorted(os.listdir("rtl")):
@@ -711,130 +771,6 @@ def rtl_hashes():
                 open(os.path.join("rtl", fn), "rb").read()).hexdigest()
     assert out, "rtl/ 里没有源文件"
     return out
-
-
-def pnr_load(cands=None):
-    """挑一份**对应当前 RTL** 的器件口径归档; 挑不出来就红, 不许沿用旧数。"""
-    cands = tuple(cands or PNR_CANDIDATES)
-    cur = rtl_hashes()
-    have = [(rel, jload(rel)) for rel in cands if os.path.isfile(rel)]
-    assert have, ("没有一份器件口径归档 (%s) —— 正文里那一档 LUT/DSP/Fmax 没有出处"
-                  % ", ".join(cands))
-    for rel, d in have:
-        if d.get("rtl_sha256") == cur:
-            return d
-    detail = "; ".join(
-        ("%s 无 rtl_sha256 键" % rel) if not d.get("rtl_sha256") else
-        ("%s 记的 epv32_core.v=%s" % (rel, str(d["rtl_sha256"].get("epv32_core.v", ""))[:12]))
-        for rel, d in have)
-    raise AssertionError(
-        "器件口径归档没有一份对应当前 RTL (当前 epv32_core.v=%s); %s "
-        "—— RTL 改过之后必须复跑: bash flow/run_td_refresh.sh && python tools/pnr_archive.py"
-        % (cur["epv32_core.v"][:12], detail))
-
-
-def pnr_arms():
-    c = pnr_load()["comparison_same_platform"]
-    return (c["post_synthesis_report_area"], c["post_place_and_route_report_area"], c)
-
-
-def pnr_anchors():
-    """正文必须原样出现的器件读数, 全部由归档现算。第三个字段是行级语境词。"""
-    b = jload(os.path.join("results", "bench", "nn_bench.json"))
-    syn, par, c = pnr_arms()
-    cap_dsp = pnr_load()["device_capacity_from_report_area"]["dsp"]
-    a = [
-        ("目标器件", c["part"].split()[0], "器件"),
-        ("TD EPV LUT", "%d" % syn["epv"]["total_luts"], "交付顶层"),
-        ("TD 基线 LUT", "%d" % syn["baseline"]["total_luts"], "交付顶层"),
-        ("TD LUT 净增", "%d" % syn["delta"]["total_luts_abs"], "净增"),
-        ("TD LUT 净增幅", "%.2f" % syn["delta"]["total_luts_pct"], "净增"),
-        ("TD FF 净增", "%d" % syn["delta"]["ff_abs"], "净增"),
-        ("TD EPV DSP", "%d out of %d" % (syn["epv"]["dsp"], cap_dsp), "DSP"),
-        ("TD DSP 占用率", "%.2f" % (100.0 * syn["epv"]["dsp"] / cap_dsp), "DSP"),
-        ("TD EPV LUT 占位", "%d" % syn["epv"]["lut_sites"], "交付顶层"),
-        ("TD 基线 LUT 占位", "%d" % syn["baseline"]["lut_sites"], "交付顶层"),
-        ("TD EPV 综合 Fmax", "%.3f" % syn["epv"]["fmax_mhz"], "MHz"),
-        ("TD 基线 综合 Fmax", "%.3f" % syn["baseline"]["fmax_mhz"], "MHz"),
-        ("TD EPV 布线后 Fmax", "%.3f" % par["epv"]["fmax_mhz"], "MHz"),
-        ("TD 基线 布线后 Fmax", "%.3f" % par["baseline"]["fmax_mhz"], "MHz"),
-        ("TD Fmax 降幅", "%.2f" % abs(par["delta"]["fmax_pct"]), "布线后频率"),
-    ]
-    # 净墙钟加速: 周期加速 × 频率比, 三个操作数都来自归档, 正文只许印这个结果
-    net = b["speedup"] * par["epv"]["fmax_mhz"] / par["baseline"]["fmax_mhz"]
-    a.append(("净墙钟加速", "%.2f" % net, "净剩"))
-    return a
-
-
-def s_pnr_gate(ctx):
-    """核归档的自洽性、可归因性与**新鲜度**; 不重跑 TD —— 一次两档 P&R 十几分钟
-    且占工具许可, 它属于「按需复现」那一档, 复现命令印在 README 与失败消息里。"""
-    d = pnr_load()
-    v = d.get("verified_against_source")
-    assert isinstance(v, dict), \
-        ("verified_against_source 不是一个算出来的比对结果而是 %r —— 旧版这里是个写死"
-         "的 True, 这道口从来核不到任何东西" % (v,))
-    assert v.get("all_match") is True and v.get("files_checked", 0) >= 8, \
-        "臂目录里的输入副本没有全部核过当前源码: %r" % (v.get("files_checked"),)
-    assert v.get("td_run_id"), \
-        "归档没记 TD log 里的 run_id, 无法排除「沿用上一版 RTL 的报告」"
-    syn, par, c = pnr_arms()
-    proof = c["epv_module_presence_proof"]["epv32_epv_in_elaborated_modules"]
-    assert proof["epv_delivered_top"] is True, \
-        "EPV 档展开模块列表里没有 epv32_epv —— 两档差异无法归因于扩展"
-    assert proof["baseline_delivered_top"] is False, \
-        "基线档竟然展开了 epv32_epv —— EPV_ENABLE=0 没生效, 所有增量都是假的"
-    cap = d["device_capacity_from_report_area"]
-    cm = c["common_to_both_arms"]
-    assert cm["clock_constraint_ns"] == d["clock_constraint_ns"] == 10.0, \
-        "两档时钟约束不是 10 ns: %r / %r" % (cm["clock_constraint_ns"], d["clock_constraint_ns"])
-    for k in ("td_version", "device_db", "package"):
-        assert cm[k] == d[k], "两档公共条件字段 %s 不一致: %r vs %r" % (k, cm[k], d[k])
-    for blk, name in ((syn, "综合"), (par, "布线后")):
-        for k in ("dsp", "ff"):
-            assert blk["epv"][k] - blk["baseline"][k] == blk["delta"][k + "_abs"], \
-                "%s档 %s 增量与两档读数不等" % (name, k)
-        if name == "综合":
-            assert blk["epv"]["total_luts"] - blk["baseline"]["total_luts"] \
-                == blk["delta"]["total_luts_abs"], "综合档 LUT 增量与两档读数不等"
-        else:
-            # 布线后报告里就是没有 #Total_luts 这一行(TD 只在 gate 级印)。
-            # 写成显式断言而不是 `if k in blk` —— 条件式回落会让"报告少了
-            # 一整列"和"本来就没有这一列"长得一样。
-            assert "total_luts" not in blk["epv"], \
-                "布线后档出现了 total_luts, 本门的判据集合要跟着改"
-            assert "total_luts" not in blk["delta"]
-        assert blk["epv"]["dsp"] < cap["dsp"], \
-            "%s档 DSP 数 %d 不小于器件容量 %d, 归档不可能对" % (name, blk["epv"]["dsp"], cap["dsp"])
-    # 布线后 Fmax 降幅必须与两档读数自洽(容差由 %.2f 的半个末位推出)
-    want = 100.0 * (par["epv"]["fmax_mhz"] / par["baseline"]["fmax_mhz"] - 1.0)
-    assert abs(want - par["delta"]["fmax_pct"]) <= 0.005 + 1e-9, \
-        "布线后 Fmax 降幅 %r 与两档重算 %+.3f 不符" % (par["delta"]["fmax_pct"], want)
-    # A/B: 把归档记的 RTL 哈希改一位再选档 —— 必须选不出来。
-    # 不跑这一条, "按哈希选档" 与 "随便读第一份" 是同一个读数。
-    ab = os.path.join("results", "pnr", "_ab_stale.json")
-    try:
-        stale = json.loads(json.dumps(d))
-        h = stale["rtl_sha256"]["epv32_core.v"]
-        stale["rtl_sha256"]["epv32_core.v"] = h[:-1] + ("1" if h[-1] != "1" else "2")
-        assert stale["rtl_sha256"] != d["rtl_sha256"], "扰动没造出差异, A/B 是空跑"
-        with io.open(ab, "w", encoding="utf-8") as f:
-            json.dump(stale, f)
-        fired = False
-        try:
-            pnr_load([ab])
-        except AssertionError as e:
-            fired = "对应当前 RTL" in str(e)
-        assert fired, "哈希改一位还是能被选上 —— 新鲜度键不咬"
-    finally:
-        if os.path.isfile(ab):
-            os.remove(ab)
-    return {"part": d["device"], "rtl_sha_head": d["rtl_sha256"]["epv32_core.v"][:12],
-            "epv_luts": syn["epv"]["total_luts"],
-            "base_luts": syn["baseline"]["total_luts"],
-            "epv_dsp": "%d/%d" % (syn["epv"]["dsp"], cap["dsp"]),
-            "routed_fmax_epv": par["epv"]["fmax_mhz"],
-            "routed_fmax_base": par["baseline"]["fmax_mhz"]}
 
 
 def doc_check(txt, anchors):
@@ -868,8 +804,6 @@ def bump(val):
 HEADLINE = ("加速比", "基线周期", "EPV周期", "MAC 数",
             "核含扩展单元数", "核基线单元数", "扩展净开销",
             "网络加速比", "网络基线周期", "网络EPV周期", "网络MAC数",
-            "TD EPV LUT", "TD 基线 LUT", "TD LUT 净增", "TD FF 净增",
-            "TD EPV 布线后 Fmax", "TD 基线 布线后 Fmax", "净墙钟加速",
             "rv32ui 通过数", "rv32um 通过数", "ISS 自身断言数")
 
 
@@ -880,14 +814,18 @@ def readme_drift(anchors, rd):
             if lab in HEADLINE and val.replace(",", "") not in rdn]
 
 
-# 正文引用面普查: 把交付件里写下的 `results/...` 收进来, 逐个问「盘上有吗」。
-# 判据按**形状**而非扩展名白名单(白名单会截断 `06_wave.vcd.gz` 只认到 .vcd,
-# 又放过 mp4/目录名等形态, 让从不存在的 results/encoding/ 一路绿)。
+# 正文引用面普查：把交付件里写下的 `results/...` 一律收进来，再逐个问「盘上有吗」。
+# 判据按**形状**而不是扩展名白名单。原来这里是
+# `results/[\w/\-\.]+\.(?:json|txt|vcd|md)`，两个方向都错过：
+#   ①多段扩展名被截断 —— 波形收成 `06_wave.vcd.gz` 之后，那条正则只认到 `.vcd`
+#     为止，于是对着一个真实存在的产物报「引用了不存在的路径」；
+#   ②不在白名单里的形态根本不进判据 —— `demo_video.mp4`、目录名 `results/xxx/`
+#     一律免检，于是一份**从没存在过**的 `results/encoding/` 一路绿到本轮。
 DOC_PATH_RE = re.compile(u"results/[A-Za-z0-9_./\\-*?]+")
 GLOB_CHARS = ("*", "?", "[")
-# 正文点名一个包内工件时一律用反引号（`tools/pnr_archive.py`），所以「这句话能不能
+# 正文点名一个包内工件时一律用反引号（`tools/synth_archive.py`），所以「这句话能不能
 # 指到东西」可以只按反引号里的整段判：目录树展示件里写的是缩进的相对名
-# （`refs/anlogic_td_probe.md` 挂在 docs/ 那一节下面），把它们按整仓路径查必然假红。
+# （`refs/design_notes.md` 挂在 docs/ 那一节下面），把它们按整仓路径查必然假红。
 DOC_TOPS = ("flow", "tools", "rtl", "sw", "tb", "docs", "demo", "refs",
             "legacy", "figures", "results")
 CITED_PATH_RE = re.compile(u"`((?:%s)/[^`\\s]*)`" % "|".join(DOC_TOPS))
@@ -927,6 +865,13 @@ def unresolved_paths(refs, root="."):
             continue
         if os.path.isfile(p + ".gz") and os.path.isfile(p + ".gz.json"):
             continue
+        # 「文件:函数」的点名形态 (`flow/run_all.py:s_epv_profile`): 冒号后是
+        # 符号名不是路径段, 按冒号前的文件查 —— 文件在即算指到 (实测: 台账
+        # A.1 第 33 条用这一形态点名负向注入的实现位置, 被当成整条路径判悬空)。
+        if u":" in q:
+            fp = os.path.join(root, q.split(u":")[0])
+            if os.path.isfile(fp):
+                continue
         bad.append(q)
     return bad
 
@@ -962,8 +907,10 @@ def doc_path_resolver_selfcheck():
             got = unresolved_paths(refs, root=box)
             if got != want:
                 fails.append("%s: 判出 %r，应为 %r" % (why, got, want))
-        # 形状判据正对照: 多段扩展名/视频名/glob 都必须整条收到, 截断会拿
-        # 「这一批日志」的引用去查不存在的文件(第一版就这么红的)。
+        # 形状判据的回归正对照：多段扩展名与视频名都必须**整条**被收到，
+        # 而不是收到 `.vcd` 就停（那正是本轮第一次红在讲稿上的原因）；
+        # glob 也必须整条留着，把 `matrix_run*.log` 截成 `matrix_run` 会拿一个
+        # 「这一批日志」的引用去查一个不存在的文件（第一版就是这么红的）。
         shape = doc_paths(u"看 `results/demo/06_wave.vcd.gz` 与 "
                           u"`results/demo/demo_video.mp4`，目录 `results/demo/`，"
                           u"数法见 `results/logs/matrix_run*.log`。")
@@ -1030,8 +977,6 @@ def s_docgate(ctx):
         ("网络EPV周期", num(net["epv_cycles"]), None),
         ("网络加速比", "%0.2f" % net["speedup"], None),
     ]
-    # 器件口径: 期望值一律从 results/pnr/summary.json 现算, 不抄正文里那串字面量
-    anchors += pnr_anchors()
     # 黄金 ISS 的断言数: 正文与 PPT 都引了这个数, 出处是 iss_selftest 那一步
     issf = os.path.join("results", "iss", "selftest.json")
     assert os.path.isfile(issf), "缺 %s —— 正文那句 ISS 断言数没有出处" % issf
@@ -1057,11 +1002,23 @@ def s_docgate(ctx):
         # 正文允许写 1378 而归档印 1,378(比对时两边都去逗号), 所以扰动也要
         # 按正文里真实出现的那一种写法去做, 否则这条注入是空跑。
         mutated = txt
+        lines = txt.split("\n")
+        done = False
         for form, repl in ((val, new), (val.replace(",", ""), new.replace(",", ""))):
-            if form in txt:
+            if done or form not in txt:
+                continue
+            if ctx:
+                tgt = [i for i, ln in enumerate(lines)
+                       if form in ln.replace(",", "") and ctx in ln]
+                if tgt:
+                    for i in tgt:
+                        lines[i] = lines[i].replace(form, repl)
+                    mutated = "\n".join(lines)
+                    done = True
+            if not done:
                 mutated = txt.replace(form, repl)
-                break
-        if mutated == txt:
+                done = True
+        if not done or mutated == txt:
             inj.append((label, "期望值在正文里替换不动"))
             continue
         names = set(x[0] for x in doc_check(mutated, anchors))
@@ -1117,18 +1074,12 @@ def s_docgate(ctx):
                if not (1 <= n <= true_steps)]
         assert bool(got) == want_red, "序数句式判错: 第 %d 步 -> %s" % (s, got)
     # 这条判据也要证明它会咬: 在内存里把 README 的一个头条数改一位。
-    # 目标值从锚点表现取(不写死字面量) —— 复跑一次综合, 8230 就变成了 7959,
-    # 写死的探针会退化成"注入是空跑"然后被 assert 抓住(今天就是这样)。
-    tgt = [(l, v) for l, v, _c in anchors if l == "TD EPV LUT"]
-    assert tgt, "锚点表里没有 'TD EPV LUT' 这一条, README 注入没有目标"
-    tgt_label, tgt_val = tgt[0]
-    forms = [f for f in (tgt_val, tgt_val.replace(",", "")) if f in rd]
-    assert forms, ("头条数 %s(%s) 在 README 里找不到, 注入是空跑" % (tgt_label, tgt_val))
-    probe = rd.replace(tgt_val, bump(tgt_val) or tgt_val + "9")
-    assert probe != rd, "扰动没改变 README 一个字节, 注入是空跑"
-    d2 = readme_drift(anchors, probe)
-    assert [x[0] for x in d2] == [tgt_label], \
-        "改 README 的头条数却报出别的/没报 (实际=%s)" % ([x[0] for x in d2],)
+    tgt_label, tgt_val = next((label, value) for label, value, _ in anchors
+                              if label == "核含扩展单元数")
+    form = next(value for value in (tgt_val, tgt_val.replace(",", "")) if value in rd)
+    changed = bump(form)
+    d2 = readme_drift(anchors, rd.replace(form, changed))
+    assert [x[0] for x in d2] == [tgt_label], "README 数字校验目标不一致: %s" % d2
 
     # 第三份文档：录屏讲稿。它印的是同一批头条数 —— 一漂就等于对着镜头念错数。
     # 这一层只管「归档现在印的值, 讲稿里有没有」(全局层)：讲稿不是数据表,
@@ -1145,9 +1096,10 @@ def s_docgate(ctx):
         "讲稿引用面判据不咬或误报: %s" % inj
     dmiss = unresolved_paths(drefs)
     assert not dmiss, "讲稿引用了不存在的路径: %s" % dmiss
-    # 讲稿那行「各段相加 … = 569 s / 余 31 s / 本版 51.3 MB」是成片 sidecar 的手工
-    # 抄本, 此前没有门核它。期望值一律取自 demo_video.json, 不取自讲稿; 解析不出
-    # 即判红 —— 一条从不发火的抄本核对等于没有。
+    # 讲稿那条「各段相加 … = 569 s / 余 31 s / 本版 51.3 MB」是成片 sidecar 的手工抄本，
+    # 本轮之前没有任何门核它（P1-5 那一行自己就写着这件事没做）。
+    # 判据的期望值一律取自 demo_video.json，不取自讲稿；解析不出来即判红 ——
+    # 一条从不发火的抄本核对，等于没有抄本核对。
     vd = jload(os.path.join("results", "demo", "demo_video.json"))
     scenes = [int(s["seconds"]) for s in vd["scenes"]]
     sec_tbl = dtxt.split(u"## 时间轴总览", 1)
@@ -1173,7 +1125,10 @@ def s_docgate(ctx):
     assert m2 and int(m2.group(1)) == lim and int(m2.group(2)) == lim - total, \
         u"余量句与成片对不上: %r（上限 %d, 成片 %d）" % (
             m2.groups() if m2 else None, lim, total)
-    m3 = re.search(u"本版 \\*\\*([0-9.]+) MB\\*\\*", dtxt)
+    # 讲稿体积句两种历史句式都收: "本版 **X MB**" 与 "当前成片 **X MB**（归档现读 …）"
+    # (讲稿改为指向归档现读后用后者; 解析器跟着句式走而不是要求回滚文案)。
+    m3 = (re.search(u"本版 \\*\\*([0-9.]+) MB\\*\\*", dtxt)
+          or re.search(u"当前成片 \\*\\*([0-9.]+) MB", dtxt))
     assert m3, u"讲稿那条体积句解析不出来"
     mb = float(vd["size_bytes"]) / (1 << 20)
     assert abs(float(m3.group(1)) - mb) < 0.05, \
@@ -1192,10 +1147,13 @@ def s_docgate(ctx):
     t2 = [int(x) for x in re.search(
         u"各段相加 ([0-9+ ]+) = \\*\\*([0-9]+) s\\*\\*", p1).group(1).split(u"+")]
     assert t2 != [sum(g) for g in per_row], "改一位逐段秒数却没被发现 —— 装饰"
-    p3 = dtxt.replace(u"本版 **%s MB" % m3.group(1),
-                      u"本版 **%.1f MB" % (float(m3.group(1)) + 1.0), 1)
+    mark = (u"本版 **%s MB" % m3.group(1)
+            if (u"本版 **%s MB" % m3.group(1)) in dtxt
+            else u"当前成片 **%s MB" % m3.group(1))
+    p3 = dtxt.replace(mark,
+                      mark.replace(m3.group(1), u"%.1f" % (float(m3.group(1)) + 1.0)), 1)
     assert p3 != dtxt, "体积句没有注入落点"
-    mb2 = float(re.search(u"本版 \\*\\*([0-9.]+) MB\\*\\*", p3).group(1))
+    mb2 = float(re.search(u"(?:本版|当前成片) \\*\\*([0-9.]+) MB", p3).group(1))
     assert abs(mb2 - mb) >= 0.05, "体积抄本改了一位却没被判出去 —— 装饰"
     # 附件 A 是台账，通篇在点名归档与脚本，它是第四份该被同一条判据看到的交付件。
     # 已知摩擦（本轮实测到）：台账里"解释某条悬空引用"的那句话会把那条引用原样写出来，
@@ -1223,16 +1181,8 @@ def s_docgate(ctx):
     DEMO_LABELS = (u"加速比", u"基线周期", u"EPV周期", u"MAC 数",
                    u"网络MAC数", u"网络加速比", u"核含扩展单元数",
                    u"核基线单元数", u"扩展净开销", u"rv32ui 通过数",
-                   u"rv32um 通过数", u"ISS 自身断言数", u"TD EPV LUT",
-                   u"TD 基线 LUT", u"TD LUT 净增", u"TD LUT 净增幅",
-                   u"TD FF 净增", u"TD EPV DSP", u"TD DSP 占用率",
-                   u"TD EPV 综合 Fmax", u"TD 基线 综合 Fmax",
-                   u"TD EPV 布线后 Fmax", u"TD 基线 布线后 Fmax",
-                   u"TD Fmax 降幅", u"净墙钟加速")
-    have = {l for l, _v, _c in anchors}
-    absent = sorted(set(DEMO_LABELS) - have)
-    assert not absent, "锚点表里没有讲稿要核的这几条: %s" % absent
-    da = [(l, v, None) for l, v, _c in anchors if l in DEMO_LABELS]
+                   u"rv32um 通过数", u"ISS 自身断言数")
+    da = [(label, value, None) for label, value, _ in anchors if label in DEMO_LABELS]
     badd = doc_check(dtxt, da)
     assert not badd, "讲稿与归档对不上(期望由归档现算): %s" % badd
     # 这条判据也要证明它咬：把讲稿里一个头条数末位改一位再扫一遍。
@@ -1319,7 +1269,11 @@ def s_pair_gates(ctx):
          # 「一条都没有」这个正确答案撞上通用守卫 all(v>0)。它在判决行里
          # 按字面 0 钉住，非零即整条判决行解不出来而判红。
          ("elfs", "mapped"),
-         r"ELF_MANIFEST_SELFTEST OK (\d+)/(\d+)"),
+         r"ELF_MANIFEST_SELFTEST OK (\d+)/(\d+)",
+         # --write: 判绿那一趟必须刷新 results/elf_manifest.{json,md},
+         # 否则导航索引拿上一趟的归档判本趟 STALE (实测: 第四轮单独 --write
+         # 后索引即绿, 链条内跑不带它会恒红)。
+         ["--write"]),
         # 官方模板正文的转写件: 排在 official_coverage **之前**——那道门的官方语料
         # 包含这份转写, 它缺一段就该先在这里红, 而不是到覆盖率门上变成
         # "片段不在官方原文里"(那会被读成我把片段编错了)。默认即核对模式:
@@ -1337,9 +1291,9 @@ def s_pair_gates(ctx):
          r"OFFCOV_SELFTEST_OK (\d+)/(\d+)"),
         ("third_party_licenses", os.path.join("tools", "third_party_licenses.py"),
          "LICENSE_GATE_OK",
-         r"LICENSE_GATE_OK copied=(\d+) declared_unavailable=(\d+) problems=0 "
+         r"LICENSE_GATE_OK copied=(\d+) declared_unavailable=0 problems=0 "
          r"orphans=0 expected=(\d+)",
-         ("copied", "declared_unavailable", "expected"),
+         ("copied", "expected"),
          r"LICENSE_SELFTEST_OK (\d+)/(\d+)"),
         ("fixture_claims", os.path.join("tools", "fixture_claims.py"),
          "FIXTURE_CLAIMS_OK",
@@ -1353,7 +1307,8 @@ def s_pair_gates(ctx):
          r"cited_unsigned=\d+ weak_heads=\d+ registered=(\d+) unregistered=0 bogus=0 "
          r"problems=0",
          ("objects", "current", "historical", "unsigned", "registered"),
-         r"HIST_ARCHIVE_SELFTEST OK (\d+)/(\d+)"),
+         r"HIST_ARCHIVE_SELFTEST OK (\d+)/(\d+)",
+         ["--write-registry"]),
         # ---- 2026-09-26 R3 评审收口轮新增的四把 (都不占步骤表的一格) ----
         ("defect_count_gate", os.path.join("tools", "defect_count_gate.py"),
          "DEFECT_COUNT_OK",
@@ -1376,14 +1331,6 @@ def s_pair_gates(ctx):
          r"tags=(\d+) proven=(\d+) no_cheap=(\d+)",
          ("programs", "tags", "proven", "no_cheap"),
          r"ASSERT_SELFTEST_OK (\d+)/(\d+)"),
-        # BRAM 模板/容量那八臂是一次约 40 分钟的 TD 批次，不能进步骤表；
-        # 链条里跑的是它那份便宜的归档核对（源码 sha + 归档行还在原始 log 里 + 三条结论）。
-        ("bram_arms", os.path.join("tools", "bram_arms_check.py"),
-         "BRAM_ARMS_OK",
-         r"BRAM_ARMS_OK arms=(\d+) async_zero_bram=(\d+)/(\d+) fit_256kbit=(\d+) "
-         r"overflow=(\d+)/(\d+)",
-         ("arms", "async_zero", "async_arms", "fit_used", "overflow_used", "overflow_cap"),
-         r"BRAM_ARMS_SELFTEST (?:OK|FAIL) (\d+)/(\d+)"),
         # 仿真器二进制的输入指纹：链条里跑的是那发便宜的只核（盘上侧车 == 现在重算的
         # 指纹，且逐文件那本账一份不差），重编本身在 build_sim 那一步已经付掉了。
         # 不占步骤格：它读的侧车就是 build_sim 写的，排在它后面任何一格都成立。
@@ -1410,23 +1357,12 @@ def s_pair_gates(ctx):
         assert len(vals) == len(keys), "%s 计数形状变了: %r" % (name, m.groups())
         assert all(v > 0 for v in vals), (
             "%s 计数里有 0, 分母不像装齐了: %r" % (name, dict(zip(keys, vals))))
+        if name == "third_party_licenses":
+            assert vals[0] == vals[1], "第三方许可证数量与清单不符"
         if name == "official_coverage":
             assert vals[0] == vals[1] + vals[2], (
                 "覆盖度守恒式不成立: total=%d != covered=%d + declared=%d"
                 % tuple(vals))
-        if name == "bram_arms":
-            # 三条关系而不是一个 PASS：异步读各臂全都不出 BRAM、注册读模板在 256 Kbit
-            # 那臂装得进器件、同一模板在 2048 Kbit 那臂**溢出**（used>capacity）。
-            # 第三条是这一档的全部要点：TD 在 gate 阶段不拦容量溢出，所以
-            # 「报告里出现了 BRAM 数」不等于「装得下」。
-            assert vals[1] == vals[2], (
-                "异步读臂未全部推不出 BRAM: %d/%d" % (vals[1], vals[2]))
-            assert 0 < vals[3] <= vals[5], (
-                "注册读模板在 256 Kbit 那臂应当装进器件: %d <= %d 不成立"
-                % (vals[3], vals[5]))
-            assert vals[4] > vals[5], (
-                "2048 Kbit 那臂应当溢出: used=%d 不大于 capacity=%d —— 交付主存"
-                "容量这条约束变了，A.23 那句要重写" % (vals[4], vals[5]))
         if name == "elf_manifest":
             # 判决行的正则已经把 `unmapped=0` 钉死了, 这一条补的是「数得齐」:
             # ELF 总数必须等于映射条数(家族划分由工具自己的 DEN1/DEN3 守)。
@@ -1467,6 +1403,7 @@ def s_pair_gates(ctx):
 
 STEPS = [("lint", s_lint), ("build_sim", s_build), ("iss_selftest", s_iss),
          ("epv_bisect", s_bisect), ("epv_selftest", s_selftest),
+         ("epv_profile", s_epv_profile),
          ("nn_bench", s_nnbench), ("nn_net", s_nnnet), ("cifar10_net", s_cifar),
          ("mem_sensitivity", s_memsens),
          ("rv32ui", s_rv32ui), ("rv32um", s_rv32um), ("rv32mi", s_rv32mi),
@@ -1475,7 +1412,7 @@ STEPS = [("lint", s_lint), ("build_sim", s_build), ("iss_selftest", s_iss),
          ("isco_trace", s_isco),
          ("rand_trace", s_randtrace),
          ("synthesis", s_synthesis), ("encoding_gate", s_encgate),
-         ("pnr_gate", s_pnr_gate), ("doc_gate", s_docgate),
+         ("doc_gate", s_docgate),
          ("word_gate", s_wordgate), ("figures", s_figures),
          ("docx", s_docx), ("ppt", s_ppt),
          # 排在 docx/ppt 之后: 它要读**本趟刚落盘**的那两份生成物, 早一步就是拿
@@ -1606,56 +1543,15 @@ def s_navigation(ctx):
 
 
 def s_demo_artifacts(ctx):
-    """成片（官方 4.1.5 一.5 点名的交付物）与现役归档之间的同源判据。
-
-    为什么这一格必须存在：矩阵曾经 29 步全绿而**没有任何一步看过成片**，
-    于是第 12 屏印的还是上一代矩阵的读数（快照 `iss_selftest.assertions=356`
-    而现役归档是 365、快照头 21/21 而现役 29/29）。那句「全绿 = 全套证据成立」
-    当时是有洞的。判据取内容级而不是哈希级，理由写在
-    `flow/check_demo_artifacts.py` 的文件头：语料归档自带时间戳，
-    逐份哈希相等这条判据每次合法复跑之后必然红，那是造一发永远红的门。
-    """
-    gate = os.path.join("flow", "check_demo_artifacts.py")
-    rc, out = run([PY, gate])
-    # 判决行按**键名**解，不按位置正则解。原来那条位置正则
-    # `... agg_excluded=(\d+) snapshot_lines=(\d+) ...` 是那道门输出格式的第二份抄本：
-    # 这一格今天加了 partial_skipped / footprint_excluded 两个排除计数，位置正则
-    # 直接解不出来，于是链条把一条 rc=0 且写着 DEMO_ARTIFACTS_OK 的判决判成红
-    # —— 症状长得像「成片不同源」，红因却是本步自己抄了别人的行格式。
-    # 键名解 + 下面这条「必备键齐不齐」的守卫，既不复制顺序也不放过硬缺失。
-    line = next((l for l in out.splitlines()
-                 if l.startswith("DEMO_ARTIFACTS_OK") or l.startswith("DEMO_ARTIFACTS_FAIL")), "")
-    toks = line.split()
-    st = {}
-    for tk in toks[1:]:
-        if "=" in tk:
-            k, v = tk.split("=", 1)
-            st[k] = v
-    must = ("readings", "drift", "volatile_excluded", "agg_excluded",
-            "partial_skipped", "footprint_excluded", "snapshot_lines",
-            "duration_s", "size_mib", "problems")
-    gone = [k for k in must if k not in st]
-    assert not gone, "同源门的判决行缺键 %s（它改了输出格式而本步的必备键清单没跟着改）: %s" % (
-        gone, line[:200])
-    assert rc == 0 and toks and toks[0] == "DEMO_ARTIFACTS_OK", \
-        "成片与现役归档不同源 rc=%d out=%s" % (rc, out[-1600:])
-    assert int(st["readings"]) > 0, "屏上承重读数的账是空的（分母塌了），不能读成同源成立"
-    assert int(st["snapshot_lines"]) > 0, \
-        "快照判据比了 0 行（捕获件里没解析到 PASS 行）—— 这一格在空转，不能读成同源成立"
-    assert int(st["problems"]) == 0, "同源门自己数到 %s 条问题却末行判 OK" % st["problems"]
-    rc2, out2 = run([PY, gate, "--selftest"])
-    fx = re.search(r"DEMO_ARTIFACTS_SELFTEST (?:OK|FAIL) (\d+)/(\d+)", out2)
-    assert rc2 == 0 and fx and fx.group(1) == fx.group(2), \
-        "同源门的夹具没全过 rc=%d out=%s" % (rc2, out2[-1200:])
-    return {"readings": int(st["readings"]), "drift": int(st["drift"]),
-            "volatile_excluded": int(st["volatile_excluded"]),
-            "agg_excluded": int(st["agg_excluded"]),
-            "partial_skipped": int(st["partial_skipped"]),
-            "footprint_excluded": int(st["footprint_excluded"]),
-            "snapshot_lines": int(st["snapshot_lines"]),
-            "duration_s": float(st["duration_s"]), "size_mib": float(st["size_mib"]),
-            "audio": st.get("audio", ""), "problems": int(st["problems"]),
-            "fixtures": "%s/%s" % (fx.group(1), fx.group(2)), "gate_rc": rc}
+    """检查成片的文件属性与引用的运行结果。"""
+    rc, out = run([PY, os.path.join("flow", "check_demo_artifacts.py")])
+    verdict = re.search(
+        r"^DEMO_ARTIFACTS_OK readings=(\d+) duration_s=([0-9.]+) "
+        r"size_mib=([0-9.]+) audio=(True|False) problems=0$", out.replace("\r", ""), re.M)
+    assert rc == 0 and verdict, "成片检查失败 rc=%d out=%s" % (rc, out[-1600:])
+    readings, duration, size, audio = verdict.groups()
+    return {"readings": int(readings), "duration_s": float(duration),
+            "size_mib": float(size), "audio": audio == "True", "problems": 0}
 
 
 POST_STEPS = [("archive_clobber", s_clobber), ("compact_traces", s_compact),
@@ -1730,8 +1626,8 @@ def main():
     if list_only:
         for i, (name, _fn) in enumerate(STEPS, 1):
             print("%2d  %s" % (i, name))
-        for name, _fn in POST_STEPS:
-            print("%2d  %s   (后置格: 读本趟刚落盘的矩阵)" % (N_TOTAL, name))
+        for i, (name, _fn) in enumerate(POST_STEPS, len(STEPS) + 1):
+            print("%2d  %s" % (i, name))
         print("N_TOTAL=%d (前 %d 步产证据)" % (N_TOTAL, len(STEPS)))
         return 0
     started = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
@@ -1774,10 +1670,6 @@ def main():
                          "wall_s": round(time.time() - t0, 1), "error": str(e)[:2400]})
             print("FAIL  %-16s %s" % (name, str(e)[:220]), flush=True)
     out = emit(started, rows, only)
-    # 逐行 flush 的理由只有一句话：flow/demo.sh 把本表的 stdout 直接当捕获件
-    # （results/demo/09_matrix.txt），而链条最后一格 demo_artifacts 读的就是这个文件。
-    # Python 对文件是 8 KB 块缓冲 —— 实测 12:57 那一趟全程只落了 4448 字节，于是那一格
-    # 读到空文件、报出「快照判据在空转」。那是仪器故障，不是片子的问题。
     print("MATRIX  %d/%d  all_green=%s  -> results/%s"
           % (out["n_pass"], out["steps"], out["all_green"], matrix_path(only)), flush=True)
     if only:

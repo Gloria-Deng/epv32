@@ -35,6 +35,7 @@
 #define EPV_TIMER_CMPHI   ((volatile uint32_t *)0x9001000Cu)
 #define EPV_SYSC_COMMIT   ((volatile uint32_t *)0x90020000u)
 #define EPV_SYSC_SYSID    ((volatile uint32_t *)0x90020008u)
+#define EPV_SYSC_GPIO     ((volatile uint32_t *)0x9002000Cu)   /* 只读，PYNQ-Z2 提供样本编号，独立仿真读取 0 */
 
 #define EPV_STATUS_TX_IDLE  1u
 #define EPV_STATUS_RX_VALID 2u
@@ -54,6 +55,14 @@
 #define CSR_MINSTRET  0xB02
 #define CSR_MINSTRETH 0xB82
 #define CSR_VCFG      0x7C0
+#define CSR_EPV_PROFILE_MEM_WORDS   0x7C1
+#define CSR_EPV_PROFILE_DOT_OPS     0x7C2
+#define CSR_EPV_PROFILE_MAC_OPS     0x7C3
+#define CSR_EPV_PROFILE_ACTIVE_LANES 0x7C4
+#define CSR_EPV_PROFILE_TOTAL_LANES 0x7C5
+#define CSR_EPV_PROFILE_STALL_CYCLES 0x7C6
+#define CSR_EPV_PROFILE_TRAPS       0x7C7
+#define CSR_EPV_PROFILE_RESET       0x7C8
 
 #define MSTATUS_MIE   (1u << 3)
 #define MSTATUS_MPIE  (1u << 7)
@@ -78,6 +87,9 @@ static inline uint32_t epv_rd_csr(uint16_t a) {
 static inline void epv_wr_csr(uint16_t a, uint32_t v) {
   __asm__ volatile ("csrw %0, %1" :: "i"(a), "r"(v) : "memory");
 }
+static inline void epv_profile_reset(void) {
+  epv_wr_csr(CSR_EPV_PROFILE_RESET, 1u);
+}
 static inline uint64_t epv_rd_cycle(void) {
   uint32_t lo, hi, hi2;
   do { hi = epv_rd_csr(CSR_MCYCLEH); lo = epv_rd_csr(CSR_MCYCLE);
@@ -92,7 +104,7 @@ static inline uint64_t epv_rd_instret(void) {
 }
 
 /* ==========================================================================
- *  EPV 17 条自定义指令
+ *  EPV 18 条自定义指令
  *    CUSTOM0 = 0x0B (搬运/配置, funct3 选)
  *    CUSTOM1 = 0x2B (向量计算, funct7 选, funct3 恒 0)
  *  约定: 所有 v* 形参必须是字面量 0..7。传变量会在汇编期报「invalid register」,
@@ -114,11 +126,16 @@ static inline uint64_t epv_rd_instret(void) {
 #define epv_svb(vs3, off, rs1) \
   __asm__ volatile (".insn r 0x0B, 1, 0, x0, %0, x" #vs3 \
                     :: "r"((uint32_t)((uint32_t)(rs1) + (uint32_t)(off))) : "memory")
-/* ---- SVB 尾组留白: SVB 一次写满 16 字节, 尾组会越出逻辑长度最多 12 字节,
- * 曾越界踩坏紧随其后的 .bss 静态量。缓冲一律用 EPV_SVB_BUF 声明: 少了尾置就
- * 编译失败; 尺寸与从前手写的 "[N + 16]" 逐字节相同, .bss 布局与周期数不变。
- * 判据 sizeof(name) >= (n) + EPV_SVB_TAIL, 用 sizeof(无符号) 而非 size_t
- * (裸机侧只保证有 stdint.h)。两条宏都以分号结尾, 可一行连写两个声明。 */
+/* ---- SVB 尾组留白: 从「人工约定」变成「编译不过」--------------------------------
+ * SVB 一次写满 16 字节, 而按 4 个一组步进的写者最后一组会越出逻辑长度最多 12 字节
+ * —— 台账第 22 条就是栽在这上面(越界踩坏紧随其后的 .bss 静态量, 读出
+ * EPV_INST > 测试台自己数的退休总数这样一个物理上不可能的读数)。当时三个用例各自
+ * 手写 +16, 留白这件事没有编译器管, 下一个新用例照样会重犯。
+ * 现在缓冲一律用 EPV_SVB_BUF 声明: 少了尾置就编译失败。尺寸与从前手写的
+ * "[N + 16]" 逐字节相同, 所以 .bss 布局不变、周期数不变。
+ * 判据用 sizeof(name) >= (n) + EPV_SVB_TAIL —— sizeof 本身是无符号类型, 不
+ * 再引 stddef.h 拿 size_t(这个头在裸机侧只保证有 stdint.h)。两条宏都以分号
+ * 结尾, 所以可以一行里连着写两个声明。 */
 #define EPV_SVB_TAIL 16
 #define EPV_SVB_BUF(name, n) \
   int8_t name[(n) + EPV_SVB_TAIL]; \
@@ -163,6 +180,13 @@ static inline uint64_t epv_rd_instret(void) {
   __asm__ volatile (".insn r 0x2B, 0, 10, x" #vd ", x" #vs1 ", x" #vs2 ::: "memory")
 #define epv_vmin8(vd, vs1, vs2) \
   __asm__ volatile (".insn r 0x2B, 0, 11, x" #vd ", x" #vs1 ", x" #vs2 ::: "memory")
+/* EPV.VDOT2T vd, vs1, vs2: four dot16 ternary-MAC groups -> int32 accumulators.
+ * vs1 supplies 16 int8 activations, reused by all four groups.  Weight lane i
+ * of group k = bits [32*k+2*i +: 2]: 00=-1, 01=0, 10=+1, 11=0.
+ * vd.w[k] = (vd.w[k] + sum_i vs1.b[i]*weight[k][i]) modulo 2^32.
+ * vcfg (including SAT/RND/S/RB) is ignored. */
+#define epv_vdot2t(vd, vs1, vs2) \
+  __asm__ volatile (".insn r 0x2B, 0, 12, x" #vd ", x" #vs1 ", x" #vs2 ::: "memory")
 
 /* ------------------------------------------------------ 平台服务 */
 void epv_putc(char c);

@@ -1,0 +1,1 @@
+Official CIFAR-10 image 5327, uploaded from the rebuilt demo page, true label 0, prediction 0, 30756 cycles, scores [11, -36, -8, -6, 11, -12, -13, -10, -9, -37] match all ten measured scores

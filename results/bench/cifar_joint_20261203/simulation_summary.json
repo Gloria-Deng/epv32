@@ -1,0 +1,30 @@
+{
+  "environment": "rtl",
+  "clock_mhz": 30.30303,
+  "images": 10000,
+  "score_comparisons": 100000,
+  "original": {
+    "correct": 5354,
+    "accuracy_pct": 53.54,
+    "cycles": 44762,
+    "board_ms": 1.4771460147714601
+  },
+  "original_paired": {
+    "correct": 5354,
+    "accuracy_pct": 53.54,
+    "cycles": 30756,
+    "board_ms": 1.01494801014948
+  },
+  "joint": {
+    "correct": 5543,
+    "accuracy_pct": 55.43,
+    "cycles": 44762,
+    "board_ms": 1.4771460147714601
+  },
+  "improved": {
+    "correct": 5543,
+    "accuracy_pct": 55.43,
+    "cycles": 30756,
+    "board_ms": 1.01494801014948
+  }
+}

@@ -1,0 +1,239 @@
+{
+  "memory": {
+    "read": "synchronous",
+    "bytes": 262144
+  },
+  "configurations": {
+    "A16": {
+      "dot_lanes": 16,
+      "requantization_lanes": 4,
+      "multiplier": "dsp",
+      "benchmarks": {
+        "epv_selftest": {
+          "verdict": "PASS",
+          "cycles": 5489,
+          "retired": 3353,
+          "metrics": {}
+        },
+        "epv_profile": {
+          "verdict": "PASS",
+          "cycles": 3941,
+          "retired": 2294,
+          "metrics": {
+            "PROFILE_MEM_WORDS": 20,
+            "PROFILE_DOT_OPS": 1,
+            "PROFILE_MAC_OPS": 1,
+            "PROFILE_ACTIVE_LANES": 17,
+            "PROFILE_TOTAL_LANES": 32,
+            "PROFILE_STALL_CYCLES": 25,
+            "PROFILE_TRAPS": 1
+          }
+        },
+        "nn_bench": {
+          "verdict": "PASS",
+          "cycles": 1079763,
+          "retired": 698381,
+          "metrics": {
+            "MACS": 36864,
+            "REF_CYC": 437787,
+            "REF_INST": 284717,
+            "EPV_CYC": 30046,
+            "EPV_INST": 12568,
+            "SPEEDUP_X1000": 14570,
+            "CYC_PER_MAC_REF_X100": 1187,
+            "CYC_PER_MAC_EPV_X100": 81,
+            "MISMATCH": 0
+          }
+        },
+        "nn_cifar": {
+          "verdict": "PASS",
+          "cycles": 53897878,
+          "retired": 40645990,
+          "metrics": {
+            "NSAMP": 24,
+            "MACS_EXEC": 2879232,
+            "MACS_INFO": 1261824,
+            "REF_CYC": 50865012,
+            "EPV_CYC": 2581968,
+            "REF_INST": 38926383,
+            "EPV_INST": 1434528,
+            "SPEEDUP_X1000": 19700,
+            "CYC_PER_MAC_EXEC_REF_X100": 1766,
+            "CYC_PER_MAC_EXEC_EPV_X100": 89,
+            "TOP1_REF": 11,
+            "TOP1_EPV": 11,
+            "ARGMAX_REF_VS_PY": 24,
+            "ARGMAX_REF_VS_EPV": 24,
+            "LAYER_MISMATCH": 0,
+            "PY_LAYER_MISMATCH": 0,
+            "PY_LOGIT_MISMATCH": 0
+          }
+        }
+      }
+    },
+    "C16": {
+      "simulator": "A16",
+      "benchmarks": {
+        "nn_cifar_bcast16": {
+          "verdict": "PASS",
+          "cycles": 52685465,
+          "retired": 39982145,
+          "metrics": {
+            "NSAMP": 24,
+            "MACS_EXEC": 2879232,
+            "MACS_INFO": 1261824,
+            "REF_CYC": 50864443,
+            "EPV_CYC": 1278456,
+            "REF_INST": 38925958,
+            "EPV_INST": 682656,
+            "PACK_CYC": 6796,
+            "SPEEDUP_X1000": 39785,
+            "CYC_PER_MAC_EXEC_REF_X100": 1766,
+            "CYC_PER_MAC_EXEC_EPV_X100": 44,
+            "TOP1_REF": 11,
+            "TOP1_EPV": 11,
+            "ARGMAX_REF_VS_PY": 24,
+            "ARGMAX_REF_VS_EPV": 24,
+            "LAYER_MISMATCH": 0,
+            "PY_LAYER_MISMATCH": 0,
+            "PY_LOGIT_MISMATCH": 0
+          }
+        }
+      }
+    },
+    "S4": {
+      "dot_lanes": 4,
+      "requantization_lanes": 1,
+      "multiplier": "dsp",
+      "benchmarks": {
+        "epv_selftest": {
+          "verdict": "PASS",
+          "cycles": 5507,
+          "retired": 3353,
+          "metrics": {}
+        },
+        "epv_profile": {
+          "verdict": "PASS",
+          "cycles": 3947,
+          "retired": 2294,
+          "metrics": {
+            "PROFILE_MEM_WORDS": 20,
+            "PROFILE_DOT_OPS": 1,
+            "PROFILE_MAC_OPS": 1,
+            "PROFILE_ACTIVE_LANES": 17,
+            "PROFILE_TOTAL_LANES": 32,
+            "PROFILE_STALL_CYCLES": 31,
+            "PROFILE_TRAPS": 1
+          }
+        },
+        "nn_bench": {
+          "verdict": "PASS",
+          "cycles": 1094006,
+          "retired": 698404,
+          "metrics": {
+            "MACS": 36864,
+            "REF_CYC": 437787,
+            "REF_INST": 284717,
+            "EPV_CYC": 37150,
+            "EPV_INST": 12568,
+            "SPEEDUP_X1000": 11784,
+            "CYC_PER_MAC_REF_X100": 1187,
+            "CYC_PER_MAC_EPV_X100": 100,
+            "MISMATCH": 0
+          }
+        },
+        "nn_cifar": {
+          "verdict": "PASS",
+          "cycles": 54452961,
+          "retired": 40646013,
+          "metrics": {
+            "NSAMP": 24,
+            "MACS_EXEC": 2879232,
+            "MACS_INFO": 1261824,
+            "REF_CYC": 50865012,
+            "EPV_CYC": 3137016,
+            "REF_INST": 38926383,
+            "EPV_INST": 1434528,
+            "SPEEDUP_X1000": 16214,
+            "CYC_PER_MAC_EXEC_REF_X100": 1766,
+            "CYC_PER_MAC_EXEC_EPV_X100": 108,
+            "TOP1_REF": 11,
+            "TOP1_EPV": 11,
+            "ARGMAX_REF_VS_PY": 24,
+            "ARGMAX_REF_VS_EPV": 24,
+            "LAYER_MISMATCH": 0,
+            "PY_LAYER_MISMATCH": 0,
+            "PY_LOGIT_MISMATCH": 0
+          }
+        }
+      }
+    },
+    "L4": {
+      "dot_lanes": 4,
+      "requantization_lanes": 1,
+      "multiplier": "lut",
+      "benchmarks": {
+        "epv_selftest": {
+          "verdict": "PASS",
+          "cycles": 5507,
+          "retired": 3353,
+          "metrics": {}
+        },
+        "epv_profile": {
+          "verdict": "PASS",
+          "cycles": 3947,
+          "retired": 2294,
+          "metrics": {
+            "PROFILE_MEM_WORDS": 20,
+            "PROFILE_DOT_OPS": 1,
+            "PROFILE_MAC_OPS": 1,
+            "PROFILE_ACTIVE_LANES": 17,
+            "PROFILE_TOTAL_LANES": 32,
+            "PROFILE_STALL_CYCLES": 31,
+            "PROFILE_TRAPS": 1
+          }
+        },
+        "nn_bench": {
+          "verdict": "PASS",
+          "cycles": 1094006,
+          "retired": 698404,
+          "metrics": {
+            "MACS": 36864,
+            "REF_CYC": 437787,
+            "REF_INST": 284717,
+            "EPV_CYC": 37150,
+            "EPV_INST": 12568,
+            "SPEEDUP_X1000": 11784,
+            "CYC_PER_MAC_REF_X100": 1187,
+            "CYC_PER_MAC_EPV_X100": 100,
+            "MISMATCH": 0
+          }
+        },
+        "nn_cifar": {
+          "verdict": "PASS",
+          "cycles": 54452961,
+          "retired": 40646013,
+          "metrics": {
+            "NSAMP": 24,
+            "MACS_EXEC": 2879232,
+            "MACS_INFO": 1261824,
+            "REF_CYC": 50865012,
+            "EPV_CYC": 3137016,
+            "REF_INST": 38926383,
+            "EPV_INST": 1434528,
+            "SPEEDUP_X1000": 16214,
+            "CYC_PER_MAC_EXEC_REF_X100": 1766,
+            "CYC_PER_MAC_EXEC_EPV_X100": 108,
+            "TOP1_REF": 11,
+            "TOP1_EPV": 11,
+            "ARGMAX_REF_VS_PY": 24,
+            "ARGMAX_REF_VS_EPV": 24,
+            "LAYER_MISMATCH": 0,
+            "PY_LAYER_MISMATCH": 0,
+            "PY_LOGIT_MISMATCH": 0
+          }
+        }
+      }
+    }
+  }
+}

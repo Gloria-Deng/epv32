@@ -1,0 +1,71 @@
+// Parameter-forwarding simulation top for flow/rt.py and Verilator -G DSE arms.
+// The delivered architectural top remains epv32_soc; this wrapper only exposes
+// the same retirement/debug signals expected by tb/sim_main.cpp.
+`include "epv32_defs.vh"
+
+module epv32_trace_top #(
+  parameter EPV_ENABLE = 1,
+  parameter WORDS      = 65536,
+  parameter MEM_SYNC   = 0,
+  parameter DOT_LANES  = 16,
+  parameter REQ_LANES  = 4,
+  parameter MUL_IMPL   = "dsp"
+)(
+  input  wire        clk,
+  input  wire        rst_n,
+  output wire        o_uart_tx,
+  input  wire        i_uart_rx,
+  input  wire        bld_en,
+  input  wire [31:0] bld_addr,
+  input  wire [31:0] bld_wdata,
+  output wire        o_commit,
+  output wire [31:0] o_commit_val,
+  output wire        o_tr_valid,
+  output wire [31:0] o_tr_pc,
+  output wire [4:0]  o_tr_rd,
+  output wire [31:0] o_tr_wdata,
+  output wire        o_tr_regwr,
+  output wire        o_tr_memwr,
+  output wire [31:0] o_tr_addr,
+  output wire [31:0] o_tr_mdata,
+  output wire [3:0]  o_tr_mbe,
+  output wire [31:0] o_mcycle,
+  output wire [31:0] o_minstret,
+  output wire        o_mie,
+  output wire [31:0] o_dbg_mepc,
+  output wire [31:0] o_dbg_mtval,
+  output wire [31:0] o_dbg_mcause,
+  output wire [31:0] o_dbg_last_inst,
+  output wire [31:0] o_dbg_trap_cnt,
+  output wire [2:0]   o_epv_vd,
+  output wire [127:0] o_epv_vres,
+  output wire [31:0]  o_epv_vcfg,
+  output wire         o_epv_vcfg_wr,
+  output wire [31:0]  o_epv_baddr,
+  output wire [31:0]  o_epv_bwdata,
+  output wire         o_epv_bwe,
+  output wire         o_epv_vwr,
+  output wire         o_epv_done,
+  output wire [31:0]  o_epv_pc,
+  output wire [31:0]  o_trap_target
+);
+  epv32_soc #(.EPV_ENABLE(EPV_ENABLE), .WORDS(WORDS), .MEM_SYNC(MEM_SYNC),
+              .DOT_LANES(DOT_LANES), .REQ_LANES(REQ_LANES),
+              .MUL_IMPL(MUL_IMPL)) u_soc (
+    .clk(clk), .rst_n(rst_n), .o_uart_tx(o_uart_tx), .i_uart_rx(i_uart_rx),
+    .bld_en(bld_en), .bld_addr(bld_addr), .bld_wdata(bld_wdata),
+    .o_commit(o_commit), .o_commit_val(o_commit_val),
+    .o_tr_valid(o_tr_valid), .o_tr_pc(o_tr_pc), .o_tr_rd(o_tr_rd),
+    .o_tr_wdata(o_tr_wdata), .o_tr_regwr(o_tr_regwr), .o_tr_memwr(o_tr_memwr),
+    .o_tr_addr(o_tr_addr), .o_tr_mdata(o_tr_mdata), .o_tr_mbe(o_tr_mbe),
+    .o_mcycle(o_mcycle), .o_minstret(o_minstret), .o_mie(o_mie),
+    .o_dbg_mepc(o_dbg_mepc), .o_dbg_mtval(o_dbg_mtval),
+    .o_dbg_mcause(o_dbg_mcause), .o_dbg_last_inst(o_dbg_last_inst),
+    .o_dbg_trap_cnt(o_dbg_trap_cnt),
+    .o_epv_vd(o_epv_vd), .o_epv_vres(o_epv_vres),
+    .o_epv_vcfg(o_epv_vcfg), .o_epv_vcfg_wr(o_epv_vcfg_wr),
+    .o_epv_baddr(o_epv_baddr), .o_epv_bwdata(o_epv_bwdata),
+    .o_epv_bwe(o_epv_bwe), .o_epv_vwr(o_epv_vwr), .o_epv_done(o_epv_done),
+    .o_epv_pc(o_epv_pc),
+    .o_trap_target(o_trap_target));
+endmodule

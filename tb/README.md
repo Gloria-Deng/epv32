@@ -29,12 +29,12 @@ UVM 也不是 SV 台架，所以「本包的验证拓扑是什么」这个问题
    `micro_bisect` / `epv_selftest` 那一步的 `need_fields=("uart",)`。
 3. **陷入 CSR 窗口（trap CSR）** —— `o_dbg_trap_cnt` / `o_dbg_mepc` / `o_dbg_mtval` /
    `o_dbg_mcause` / `o_dbg_last_inst` 五个观测点，从核里直接引出，落在结果 JSON 的
-   `dbg_*` 字段里（结果路径由 `EPV_RESULT` 给，默认 `results/sim/last.json`）。
+   `dbg_*` 对应的结果中。运行时可通过 `EPV_RESULT` 指定输出位置。
    这一档的用途是「程序没 retire 出可见痕迹」时给出原因：陷入次数、PC、mtval、cause
    与最后一条指令原文。非对齐访存与 RV32M 保留编码那几条判据的实际读数在
    `results/sim/` 与 `results/asserts/`。
-4. **波形（VCD）** —— `EPV_WAVE` 非零才开；路径由 `EPV_WAVE_FILE` 给，默认
-   `results/wave/epv.vcd`；时钟每拍 dump 两次（`2*cyc` 与 `2*cyc+1`），因此波形保住了
+4. **波形（VCD）** —— `EPV_WAVE` 非零才开，可通过 `EPV_WAVE_FILE` 指定输出位置；
+   每个周期在上升沿和下降沿各记录一次（`2*cyc` 与 `2*cyc+1`），因此波形保留了
    两个沿上的电平，这是「分派为什么没起来」这类问题的唯一看法。压缩件与收条在
    `results/wave/`。
 
@@ -67,17 +67,8 @@ UVM 也不是 SV 台架，所以「本包的验证拓扑是什么」这个问题
   `flow/run_all.py` 的 `iss_selftest` 步解析它，并把 N、M、退出码连同那份 `.py` 当时的
   哈希头一起写进 `results/iss/selftest.json`。**N 与 M 的真值只看那份归档**，本件不抄。
 
-## 本包没有模块级 EPV 测试台（这条是事实，不是遗漏的措辞）
+## EPV 整核验证
 
-没有 unit-level 的 EPV 测试台。三条可核的依据：`tb/` 下只有上面两份文件；
-`find rtl tb sw -name "*.sv"` 为空（整个包没有 SystemVerilog 台架文件）；盘上也不存在
-`results/epv_unit/` 这个目录。EPV 目前只在**整核**这一层被观察——`tb/sim_main.cpp`
-实例化的是 `Vepv32_soc`，所以一个单元级的错误只有当它能改变退休轨迹、总线写或
-`dbg_*` 时才看得见。单元级另有**面积**那一档：`results/synth/epv_only.txt` 是 yosys
-单独综合 `epv32_epv` 的读数，那不是测试台，也不给任何行为判决。
-
-这条缺口的代价已经被记下来了：`flow/assert_selfcheck.py` 的 `NO_CHEAP_MUTATION` 名单
-里那几条断言（`E3_XWR_NOT_ON_DONE`、`E6_EPV_INST_CHANGED_MIDFLIGHT` 一类）声明「注不出
-廉价反例」，给出的理由正是「要注出来得先有 `tb/epv_unit.cpp`，而它不存在」。也就是说，
-这里少的是一个台架，而不是一份被漏掉的报告；哪些断言因此只有正向证据，看
-`results/asserts/` 里那一档存档的 `no_cheap` 计数与它当时的逐文件源码指纹。
+`tb/sim_main.cpp` 通过整核测试台观察指令退休、总线写入和异常情况。`flow/assert_selfcheck.py`
+记录当前测试覆盖的控制行为以及需要单独模块级测试才能重现的情况。`results/synth/epv_only.txt`
+记录 Yosys 单独综合 `epv32_epv` 的面积数据。

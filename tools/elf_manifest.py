@@ -113,8 +113,8 @@ def build(family_names=FAMILY_NAMES, elf_dir=ELF_DIR):
                 unmapped.append([elf, "suite json has no such test"])
                 continue
             if stem not in sim:
-                # 逐例判决只在 results/sim/<stem>.json：缺了就报错，不许用 _isco
-                # 的退休轨迹比对顶替逐例 PASS/FAIL。
+                # 官方套件的逐例判决**只**在 results/sim/<stem>.json 里；少了它就不许
+                # 顺着 _isco 那份继续算「映射成功」—— 退休轨迹比对不能代替逐例 PASS/FAIL。
                 problems.append("VERDICT-ARCHIVE-MISSING %s 缺 %s"
                                 % (elf, os.path.join(SIM_DIR, stem + ".json")))
                 unmapped.append([elf, "compliance verdict json missing"])
@@ -124,15 +124,52 @@ def build(family_names=FAMILY_NAMES, elf_dir=ELF_DIR):
                         os.path.join(SIM_DIR, stem + ".json")]
             producer = os.path.join("flow", "rt.py")
         else:
-            have = [s for s in (stem, stem + "_isco") if s in sim]
+            have = [s for s in (stem, stem + "_isco", stem + "_epvisco",
+                                stem + "_autotile") if s in sim]
             if not have:
-                unmapped.append([elf, "neither <stem>.json nor <stem>_isco.json"])
+                # 收集同一程序按标签保存的运行结果。
+                pref = stem + "_"
+                have = [s for s in sorted(sim) if s.startswith(pref)
+                        and s[len(pref):] and not s[len(pref):].startswith("_")]
+                have = [s for s in have if "verdict" in
+                        json.load(io.open(_p(SIM_DIR, s + ".json"),
+                                          encoding="utf-8",
+                                          errors="replace"))]
+            if not have:
+                unmapped.append([elf, "no matching simulation result"])
                 continue
             family = "probe" if all(h.endswith("_isco") for h in have) else "bench"
             case = stem
             archives = [os.path.join(SIM_DIR, h + ".json") for h in have]
             key = stem.split("__")[0]
-            producer = os.path.join("flow", "run_all.py") if key and key in prod else None
+            if stem.startswith("kernel_") and os.path.isfile(
+                    _p("results", "opt", "kernel", "summary.json")):
+                # kernel_ 系列的名字是 "kernel_" + 臂名拼出来的, 源码字面量里
+                # 搜不到 -> 生产者按归档侧的臂清单判 (results/opt/kernel/
+                # summary.json 的 arms[].name 命中即认 tools/kernel_opt.py)。
+                ksum = json.load(io.open(_p("results", "opt", "kernel",
+                                            "summary.json"),
+                                         encoding="utf-8"))
+                names = set()
+                for a in ksum.get("arms", []):
+                    # 两种历史形状: 臂行自带 name, 或 arm 键是嵌套定义 dict
+                    v = a.get("name") or (a.get("arm") or {})
+                    if isinstance(v, dict):
+                        v = v.get("name")
+                    if isinstance(v, str):
+                        names.add(v)
+                producer = (os.path.join("tools", "kernel_opt.py")
+                            if stem[len("kernel_"):] in names else None)
+            elif stem.startswith("autotile_"):
+                # AutoTile 生成的对照固件: 生产入口是 tools/autotile 包的命令行
+                # (python -m tools.autotile ...), 名字在 tools/autotile/*.py 的
+                # 字面量里, 上面那段 flow/tools 单文件扫描看不到包内文件。
+                producer = os.path.join("tools", "autotile", "runner.py")
+            elif key and os.path.isfile(_p("sw", "bench", key + ".c")):
+                producer = os.path.join("flow", "rt.py")
+            else:
+                producer = (os.path.join("flow", "run_all.py")
+                            if key and key in prod else None)
         if producer is None:
             no_prod.append(elf)
         rows.append({"elf": elf_dir + "/" + elf, "case": case, "family": family,
@@ -193,7 +230,7 @@ def selftest():
         return 1
     fails, fired = [], 0
 
-    # positive: 显式断言现树映射形状
+    # positive: 上面已经跑过一遍, 这里显式再断言一次形状
     if data["mapped"] <= 0 or data["unmapped"]:
         fails.append("positive: 现树映射不成立")
     else:
@@ -211,7 +248,7 @@ def selftest():
     finally:
         os.remove(probe)
 
-    # archive_removed: 拿走一条真实归档 -> 必须红且点名
+    # archive_removed: 把一条真实归档 temporarily 拿走 -> 必须红且点名
     victim = _p(SIM_DIR, "rv32ui__add.json")
     bak = victim + ".selftest_bak"
     before = io.open(victim, "rb").read()

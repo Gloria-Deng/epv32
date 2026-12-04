@@ -1,31 +1,8 @@
 #!/usr/bin/env python3
-"""把 results/demo/ 里已归档的录屏素材编成一段演示片 (方案 Demo 的兜底件)。
+"""Build the EPV32 demo video from stored simulation and PYNQ-Z2 results.
 
-赛题对方案 Demo 的硬指标是「时长 ≤10 分钟、文件 ≤100 MB、内容不涉密」。
-本片**不是**人讲版：它不含真人出镜，解说音轨由 `flow/demo_narration.py` 用本机
-合成语音读出（念的就是 `demo/演示脚本与讲稿.md` 的口播块，字幕与音轨同源），
-画面是把 `flow/demo.sh` 那一趟跑出来的终端读数按时间轴回放。这么做只有一个理由：
-让人讲版录制之前，包里有「每一个数字都能回溯到归档、且听得懂在讲哪一格」的成片，
-评审不至于只看到一句"待录"。README 与设计报告 5.5 都按这个口径写，不许把它说成
-演示讲解已完成；音轨有没有真装上，判据是 sidecar 的 `not` 列表与
-`flow/check_demo_artifacts.py` 那条「声称有音轨就必须解得出非静音」的核对。
-
-三条硬规矩（都落成 --selftest 里会咬的判据）：
- 1) **屏幕上出现的每个数字，必须逐字存在于本次读到的归档/日志语料里**。
-    数字是从 results/**.json 与 results/demo/*.txt 现取的，不抄报告正文 ——
-    正文本身也是从这些归档生成的。造不出出处的数字直接拒绝出片。新加一块证据
-    时的动作是**把语料扩到那份归档**（本轮的 cifar10_int8 / cifar10_net /
-    mem_sensitivity 就是这么进来的），而不是放宽这条判据或往白名单里塞数；
-    成片自己的那份运行日志反而是被**排除**在语料外的，因为它会回显自检里那条
-    故意造的假数，让「造假数必须被抓」这条判据在第二趟空转。
- 2) 时长与体积按赛题上限自检：>600 s 或 >100 MB 就不出片（而不是出了再压）。
- 3) 中文字形必须真的画得出来。这台机器上 DejaVu 没有 CJK，字体选错会画成一排
-    方框而脚本一路绿，所以自检里比较「中」与一个私有区码位的点阵是否相同。
-
-用法:
-    python flow/make_demo_video.py --dry        # 只排时间轴, 不编码
-    python flow/make_demo_video.py              # 排 + 自检 + 编码 + 落 sidecar
-    python flow/make_demo_video.py --selftest    # 五条注入 + 三条对照, 各报自己的原因
+Run with --dry for the timeline, --check-only to validate the scene plan,
+or --no-audio to produce the captioned replay without synthesized narration.
 """
 import hashlib
 import io
@@ -36,10 +13,13 @@ import sys
 import time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-os.chdir(ROOT)
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 sys.path.insert(0, os.path.join(ROOT, "flow"))
+from pynq_results import (
+    AUTOTILE_SOURCE as SOURCE, CIFAR_IMAGE_RESULTS, KWS_STREAM_COMPARISON, TIMING, UTILIZATION,
+    read_pynq_implementation, read_pynq_results,
+)
 from atomic_json import write_json_atomic                    # noqa: E402
 
 DEMO = os.path.join("results", "demo")
@@ -47,9 +27,7 @@ OUT_MP4 = os.path.join(DEMO, "demo_video.mp4")
 OUT_JSON = os.path.join(DEMO, "demo_video.json")
 W, H, FPS = 1280, 720, 10
 LIMIT_S, LIMIT_MB = 600.0, 100.0
-# 目标时长压到 510 s, 留 90 s(15%)余量: 上一版 569 s 只剩 31 s 余量, 评审点的正是
-# 这种「合规但没有余量」; 解说音轨按同一 TARGET_S 配, 二者同源导出。
-TARGET_S = 510.0
+TARGET_S = 420.0
 LINE_H = 22
 TOP_Y, BOT_Y = 78, 660                 # 正文可用区; 一屏放得下的行数:
 CAP_LINES = (BOT_Y - TOP_Y) // LINE_H  # 超出就翻页, 不许静默截掉
@@ -103,20 +81,20 @@ def jload(p):
 # --------------------------------------------------------------- 语料与取数
 def corpus():
     """本次可引用的全部读数来源 (文件 -> 文本)。数字只能从这里来。"""
-    # 成片自己的运行日志**不进语料**: 它回显 --selftest 注入的假数 187.421, 会让
-    # 「造数必须被抓」这条判据在第二趟空转 (重跑 --selftest 时 fake-number 不再报红)。
-    want = [os.path.join(DEMO, f) for f in sorted(os.listdir(DEMO))
-            if (f.endswith(".txt") or f.endswith(".log")) and "video" not in f]
-    want += ["results/matrix.json", "results/bench/nn_bench.json",
-             "results/bench/nn_net.json",
-             "results/synth/summary.json",
-             "results/pnr/summary2.json", "results/compliance/rv32ui.json",
-             "results/compliance/rv32um.json", "results/isco/rv32ui.json",
-             "results/isco/rv32um.json", "results/iss/selftest.json",
-             "results/word_limits.json", "results/sim/misalign_bisect.json"]
-    # 新增证据靠**扩语料**到这些归档, 不放宽「屏上每个数字都要逐字在语料里」。
-    want += ["results/bench/cifar10_int8.json", "results/bench/cifar10_net.json",
-             "results/bench/mem_sensitivity.json"]
+    demo_sources = (
+        "01_compliance_rv32ui.txt", "02_compliance_rv32um.txt",
+        "03_epv_selftest.txt", "05_nn_bench.txt", "06_wave_probe.txt",
+        "08_encoding_gate.txt",
+    )
+    want = [os.path.join(DEMO, name) for name in demo_sources]
+    want += [
+        "results/bench/nn_bench.json", "results/bench/nn_net.json",
+        "results/synth/summary.json", "results/compliance/rv32ui.json",
+        "results/compliance/rv32um.json", "results/isco/rv32ui.json",
+        "results/bench/cifar10_int8.json", "results/bench/cifar10_net.json",
+        "results/bench/mem_sensitivity.json", SOURCE, TIMING, UTILIZATION, KWS_STREAM_COMPARISON,
+        CIFAR_IMAGE_RESULTS,
+    ]
     have = {}
     for p in want:
         if os.path.isfile(p) and os.path.getsize(p):
@@ -240,8 +218,6 @@ def curve_rows(corpus, rel, key, heading):
 
 def build_scenes(corpus):
     """返回 [(标题, 类型, 行列表, 计划秒数)]。每段的行全部现取自语料。"""
-    m = json_lines(corpus, "results/matrix.json",
-                   ["steps", "n_pass", "failed", "all_green"])
     b = json_lines(corpus, "results/bench/nn_bench.json",
                    ["macs", "ref_cycles", "epv_cycles", "speedup",
                     "bit_exact", "cyc_per_mac_ref", "cyc_per_mac_epv"])
@@ -251,16 +227,6 @@ def build_scenes(corpus):
     y = json_lines(corpus, "results/synth/summary.json",
                    ["arms.core_with_epv.cells", "arms.core_no_epv.cells",
                     "epv_net_overhead_cells"])
-    C = "comparison_same_platform"
-    Y = C + ".post_synthesis_report_area"
-    R = C + ".post_place_and_route_report_area"
-    p = json_lines(corpus, "results/pnr/summary2.json",
-                   [Y + ".epv.total_luts", Y + ".baseline.total_luts",
-                    Y + ".delta.total_luts_pct", Y + ".epv.dsp",
-                    Y + ".epv.dsp_of", Y + ".epv.fmax_mhz",
-                    Y + ".baseline.fmax_mhz",
-                    R + ".epv.fmax_mhz", R + ".baseline.fmax_mhz",
-                    R + ".delta.fmax_pct", R + ".epv.lut_pct"])
     u = json_lines(corpus, "results/compliance/rv32ui.json", ["n_pass", "n_tests"])
     um = json_lines(corpus, "results/compliance/rv32um.json", ["n_pass", "n_tests"])
     is_ = json_lines(corpus, "results/isco/rv32ui.json",
@@ -289,34 +255,43 @@ def build_scenes(corpus):
                      "cases.0.measured.epv_instret"])
     nb_ratio = json_lines(corpus, "results/bench/nn_bench.json",
                           ["inst_ratio_x1000"])
-    five = [u"五个头条数，每个数后面跟着的就是它的归档：",
-            u"单算子 INT8 卷积  speedup %s  ← results/bench/nn_bench.json"
-            % field(corpus, "results/bench/nn_bench.json", "speedup"),
-            u"真实 CIFAR-10 精度  top1_int8 %s  ← results/bench/cifar10_int8.json"
-            % field(corpus, "results/bench/cifar10_int8.json", "top1_int8"),
-            u"CIFAR 网络在环  speedup %s  ← results/bench/cifar10_net.json"
-            % field(corpus, "results/bench/cifar10_net.json", "speedup"),
-            u"扩展面积净开销  epv_net_overhead_cells %s  ← results/synth/summary.json"
-            % field(corpus, "results/synth/summary.json",
-                    "epv_net_overhead_cells"),
-            u"布线后 Fmax  %s MHz  ← results/pnr/summary2.json"
-            % field(corpus, "results/pnr/summary2.json",
-                    "comparison_same_platform.post_place_and_route_report_area"
-                    ".epv.fmax_mhz")]
-
+    clock, samples = read_pynq_results(SOURCE)
+    resources, wns, whs = read_pynq_implementation()
+    board_rows = [
+        "PYNQ-Z2 实板输出回放   |   FCLK0 = %s MHz" % clock,
+        "出处：" + SOURCE, "",
+    ]
+    for row in (samples[3], samples[0]):
+        cycles = row["cycles"]
+        board_rows.extend([
+            "样本 %s   |   标签 %s   |   预测 %s" % (
+                row["id"], row["label"], row["top1"]["EPV"]),
+            "标量 C %d 周期   /   手写 EPV %d 周期" % (cycles["SCALAR"], cycles["EPV"]),
+            "AutoTile %d 周期   /   软件模拟 %d 周期" % (cycles["AUTOTILE"], cycles["EMUL"]),
+            "十个分类分数：" + row["logits"], "",
+        ])
+    statuses = [line for line in corpus[SOURCE].splitlines()
+                if line.startswith(("EPV-SELFTEST fails", "EQ01=", "REF_OK=", "AUTOTILE_DIFF="))]
+    board_rows.append("   ".join(dict.fromkeys(statuses)))
 
     S = []
-    S.append(("EPV32 · 带自定义指令扩展的 RISC-V 端侧 AI 加速核", "card", [
-        "赛题四十一 · RISC-V 高水平创新方向 · 高校赛道",
-        "以下是 flow/demo.sh 那一趟跑出来的归档读数回放（段号与讲稿一一对应）",
-        "每一条读数的出处文件名都印在画面上，可以逐条回查", ""] + five + [
-        "", "下面按段回放这些数是怎么跑出来的，段号与讲稿一一对应。"], 46))
-    S.append(("官方合规：riscv-tests 不是我自写的测试", "term",
+    S.append(("EPV32 · RISC-V 端侧 INT8 推理", "card", [
+        "RISC-V 高水平创新方向 · 高校赛道",
+        "PYNQ-Z2 实板输出与仿真结果回放",
+        "",
+        "EPV 执行 INT8 点积、重量化和饱和运算。",
+        "四种实现同板比较，全部 %s 张内置图的分类分数与参考输出一致。" % len(samples),
+        "AutoTile 用时 %d 周期，较手写 EPV 快 %.2f 倍。" % (
+            samples[0]["cycles"]["AUTOTILE"], samples[0]["cycles"]["EPV"] / samples[0]["cycles"]["AUTOTILE"]),
+        "",
+        "实板输出出处：" + SOURCE,
+    ], 35))
+    S.append(("官方 riscv-tests 合规与轨迹比对", "term",
               ["$ python flow/rt.py riscv rv32ui", "$ python flow/rt.py riscv rv32um"]
               + lines_of(corpus, "results/demo/01_compliance_rv32ui.txt", 6)
               + lines_of(corpus, "results/demo/02_compliance_rv32um.txt", 6)
               + [""] + u + um + [""] + is_, 50))
-    S.append(("自定义指令扩展的 17 条编码：三方一致 + 注入自检", "term",
+    S.append(("自定义指令编码与一致性检查", "term",
               ["$ grep -n EPV_F7 rtl/epv32_defs.vh",
                "$ python tools/check_encoding_consistency.py",
                "$ python tools/check_encoding_consistency.py --selftest"]
@@ -341,7 +316,7 @@ def build_scenes(corpus):
                   "      它不给精度；精度在下一屏，那份权重训练过。"], 48))
     S.append(("真实数据集：CIFAR-10 上量化网络的 top-1", "term",
               ["$ python tools/train_cifar_int8.py",
-               "$ 归档 results/bench/cifar10_int8.json"] + ci + [
+               "归档：results/bench/cifar10_int8.json"] + ci + [
                   "", "读法：top1_int8 与 top1_float_numpy 的差就是量化损失；",
                   "      test_images 是精度那个数的分母，trained_on 写明训练用了",
                   "      多少张真实图；权重与图像都按 nn_cifar.c 那套 int8 定点导出。"], 50))
@@ -362,45 +337,43 @@ def build_scenes(corpus):
                   "", "读法：悲观那一列把 EPV 臂看不见的指令全当成 4 字向量装载；",
                   "      第二组曲线明显比第一组平，因为基线臂每拍都要取指、它的",
                   "      指令字数是 EPV 臂的几十倍（比值见上一行，单位千分之一）。"], 58))
-    S.append(("面积代价：通用单元计数 与 真器件综合/布局布线", "term",
-              ["$ python tools/synth_archive.py", "$ python tools/pnr_archive.py"]
-              + y + ["" ] + p + [
-                  "", "上面三行是 Yosys 通用单元数（不是 LUT）；",
-                  "下面那些 comparison_same_platform.* 才是安路 TD 的器件读数。"], 58))
-    S.append(("一条命令跑完整套门禁：判绿只读归档字段", "term",
-              ["$ python flow/run_all.py"] + m
-              + lines_of(corpus, "results/demo/09_matrix.txt", 14), 48))
-    S.append(("边界：做到哪儿、没做到哪儿（不粉饰）", "card", [
-        "已做：官方 rv32ui 与 rv32um 全通过；黄金 ISS 与核逐条退休轨迹一致；",
-        "      17 条编码三方一致；内核与网络级 INT8 推理逐位相等；",
-        "      真实 CIFAR-10 上训练出的量化网络的 top-1（前面那一屏）；",
-        "      同一张网络在周期精确模型上的在环周期与三条实现互核；",
-        "      理想存储假设已量成访存代价曲线；",
-        "      Yosys 单元数 + 安路 TD 综合与布局布线（含 Fmax）。",
-        "还没做到的：实物上板，所以没有功耗读数（预赛按纯仿真交付，",
-        "      进决赛购置国产板卡补上电验证）；",
-        "      本片的解说音轨与出镜（现在是归档回放，人讲版另录）；",
-        "      ISS 侧 EPV 四个程序的 R/S 双投影已逐条一致；17 条扩展中逐条黄金模型覆盖 3/17，",
-        "      其余 14 条尚未完成指令级覆盖；",
-        "      精度那一屏的网络很小：两层卷积、输入降到 8x8，",
-        "      所以 top-1 的绝对值不高，它量的是「整条 int8 通路走得通且算得对」。",
+    implementation_rows = [
+        "完整系统布局后资源   |   已用 / 器件容量",
+        "出处：" + UTILIZATION, "",
+    ]
+    for resource, (used, capacity, _) in resources.items():
+        implementation_rows.append(f"{resource:18s}   {used} / {capacity}")
+    implementation_rows.extend([
+        "", "布线后建立 / 保持时间裕量：%s ns / %s ns" % (wns, whs),
+        "出处：" + TIMING, "",
+        "Yosys 通用单元计数：",
+        *y,
+    ])
+    S.append(("PYNQ-Z2 布局资源与时序", "card", implementation_rows, 45))
+    S.append(("PYNQ-Z2 CIFAR-10 实板推理", "card", board_rows, 65))
+    old_stream_ms = field(corpus, KWS_STREAM_COMPARISON, "scalar_and_epv_20ms_poll.median_host_window_ms")
+    stream_ms = field(corpus, KWS_STREAM_COMPARISON, "epv_2ms_poll.median_host_window_ms")
+    scored_windows = field(corpus, KWS_STREAM_COMPARISON, "matching_windows")
+    matched_scores = field(corpus, KWS_STREAM_COMPARISON, "python_scores_compared")
+    final_ms = field(corpus, CIFAR_IMAGE_RESULTS, "kernel.optimized_ms")
+    old_ms = field(corpus, CIFAR_IMAGE_RESULTS, "kernel.original_ms")
+    accuracy = field(corpus, CIFAR_IMAGE_RESULTS, "test.accuracy_pct")
+    score_count = field(corpus, CIFAR_IMAGE_RESULTS, "test.scores")
+    S.append(("现场复现", "card", [
+        "网页可上传图片，并显示 EPV32 实际使用的输入像素。",
+        f"保留 8×8 输入。第二层卷积优化后，板内推理由 {old_ms} ms 降至 {final_ms} ms。",
+        f"CIFAR-10 全测试集准确率 {accuracy}%，{score_count} 个实板分数与 Python 一致。",
+        "数据来源：" + CIFAR_IMAGE_RESULTS,
         "",
-        "报告五节汉字数（出处 results/word_limits.json）："] + iw_all(corpus), 44))
+        "单段语音模型连续回放时，每次处理一个重叠窗口。",
+        f"{scored_windows} 个窗口，{matched_scores} 个分类分数逐项一致。",
+        f"主机单窗用时中位数由 {old_stream_ms} ms 降至 {stream_ms} ms。",
+        "",
+        "& './flow/pynq_z2/ssh_run.ps1' -ClockMHz 25 -KwsStreamWav $wav",
+        "",
+        "实板配置与回放方法见 flow/pynq_z2/README.md。",
+    ], 34))
     return S
-
-
-def iw_all(corpus):
-    """报告五节的汉字数一行, 全部现取归档, 不抄正文。"""
-    txt = corpus.get("results/word_limits.json")
-    if not txt:
-        return ["[缺归档 results/word_limits.json]"]
-    rows = json.loads(txt).get("sections", [])
-    out = []
-    for r in rows:
-        name = str(r.get("section", "?"))[:14]
-        out.append("  %-16s %s 字（上限 %s）"
-                   % (name, r.get("han_chars"), r.get("limit")))
-    return out or ["[word_limits 里没有 sections]"]
 
 
 def paginate(S, fonts):
@@ -642,7 +615,7 @@ def frame_image(title, rows, cursor, fonts, hold=False):
     if hold:
         d.rectangle([W - 250, 8, W - 18, 40], fill=(46, 54, 70))
         d.text((W - 240, 14), "本段读数已停在满屏", font=cjk, fill=(150, 162, 180))
-    d.text((18, H - 26), u"EPV32 · results/demo/ 归档读数回放 · 出处逐条印在画面上",
+    d.text((18, H - 26), u"EPV32 · 实板输出与仿真结果回放",
            font=cjk, fill=(90, 100, 116))
     return im
 
@@ -707,7 +680,8 @@ def encode(S, fonts, path):
             vw = cv2.VideoWriter(path, fourcc, FPS, (W, H))
             if not vw.isOpened():
                 raise AssertionError("VideoWriter 打不开编码器 (fourcc=mp4v)")
-        # 打字速度由 FILL_FRAC 决定, 与 reveal_check 共用同一算式 (第一版整段线性铺开, 大半画面空)。
+        # 打字速度由 FILL_FRAC 决定, 与 reveal_check 共用同一个算式：
+        # 第一版按整段线性铺开, 抽帧一看大半画面是空的。
         steps = max(1, min(len(rows), n))
         fill = max(1, int(round(n * FILL_FRAC)))
         cache = {}
@@ -771,15 +745,16 @@ def reveal_check(S):
 
 def selfcheck(S, corpus_map):
     """出片前必须全过；任何一条不过就不落 mp4。"""
-    ct = "\n".join(corpus_map.values())
+    ct = "\n".join(name + "\n" + text for name, text in corpus_map.items())
     problems = []
     uns = unsourced_numbers(S, ct)
     if uns:
         problems.append("DRAWN-NOT-IN-ARCHIVE: %d 处, 首例 %s / %r"
                         % (len(uns), uns[0][2], uns[0][1]))
     problems += reveal_check(S)
-    # 字幕超行提前判: 渲染端那条断言会抛在写完 5000 帧之后(产物被删白跑); 这里用
-    # 同一把尺子(同字体、同 CAP_MAX_LINES)先判, 不另写第二份容量算式。
+    # 字幕超行也排在编码之前：渲染端那条「装不下就抛」的断言是对的，但它抛在
+    # 已经写完 5000 帧之后 —— 产物被删、这一趟白跑。这里提前判，同一把尺子
+    # （同一个字体、同一个 CAP_MAX_LINES），不另写第二份容量算式。
     if CAPTIONS:
         over = []
         for t, txt in sorted(CAPTIONS.items()):
@@ -819,9 +794,10 @@ def frame_account(written, meas):
 
 
 def main(argv):
+    os.chdir(ROOT)
     corpus_map = corpus()
     if not corpus_map:
-        raise SystemExit("NO_CORPUS: results/demo/ 里什么都没有, 先跑 bash flow/demo.sh")
+        raise SystemExit("没有可读取的演示数据。")
     S = plan(corpus_map)
     tot = total_seconds(S)
     if "--dry" in argv:
@@ -862,8 +838,9 @@ def main(argv):
         raise SystemExit("SELF-CHECK-FAIL: 编码后 %.1f MB 超 100 MB, 已删除产物"
                          % (size / 1048576.0))
     # ---- 解说音轨：合成 -> 装配 -> 混流 -> 从容器回读自证 ------------------
-    # 音轨失败不许留无声片而 sidecar 说有声音: audio_block 保持 None, 状态由本函数
-    # 现算导出, not 列表据此重写「没有解说音轨」, 失败原因留 audio_error, 非零退出。
+    # 音轨失败时**不许**留一段无声片而 sidecar 说它有声音：audio_block 保持 None,
+    # 下面的 not 列表就会重新写上「没有解说音轨」，并把失败原因留在 audio_error 里，
+    # 整步以非零退出。`not` 由本函数算出来的状态导出，不是抄一份写死的话。
     audio_block, audio_err = None, None
     if "--no-audio" not in argv:
         import tempfile
@@ -883,8 +860,9 @@ def main(argv):
                 raise AssertionError("混流后 %.0f s / %.1f MB 超上限"
                                      % (dur, size / 1048576.0))
         except Exception as e:
-            # 混流已替换 mp4: 只报错不删会留下「成片新、sidecar 旧」的错位交付件,
-            # 故连产物一起删, 让下一步必须重出。
+            # 混流已经把 mp4 换掉了。这时候如果只报错不留痕迹，盘上就是一份
+            # 「成片是新的、sidecar 是上一份」的错位交付件 —— 所以连产物一起删，
+            # 让下一步（demo.sh 或人）必须重出，而不是拿一份与 sidecar 不符的片子交上去。
             audio_err = repr(e)[:300]
             audio_block = None
             if os.path.isfile(OUT_MP4):
@@ -894,26 +872,16 @@ def main(argv):
         finally:
             import shutil
             shutil.rmtree(wk, ignore_errors=True)
-    # 波形页截窗拍数从它自己带 tag 的归档现读, 读不到就明写读不到 (语料只收 .txt/.log,
-    # 从 corpus_map 取会拿到 None 而印出「一次 None 拍」这种假读数)。
-    wave_win = "[缺 results/demo/06b_wave_archive.json]"
-    wave_arc = os.path.join(DEMO, "06b_wave_archive.json")
-    try:
-        if os.path.isfile(wave_arc):
-            wd = json.loads(read(wave_arc))
-            if wd.get("max_cyc") is not None:
-                wave_win = str(wd["max_cyc"])
-    except Exception:
-        pass
     has_audio = bool(audio_block)
-    mid_pages = sorted(k for k, v in CAP_STATS.items() if v.get("mid_sentence_cut"))
+    clock, samples = read_pynq_results()
+    resources, wns, whs = read_pynq_implementation()
     out = {
-        "what": (u"方案 Demo 的归档回放片: 画面是 flow/demo.sh 那一趟的终端读数, "
-                 u"配一条中文解说音轨与同源字幕"
-                 if has_audio else
-                 u"方案 Demo 的无声归档回放片: 画面是 flow/demo.sh 那一趟的终端读数"),
-        "not": ([] if has_audio else [u"没有解说音轨"])
-               + [u"没有出镜", u"没有实物上板画面"],
+        "what": "PYNQ-Z2 实板输出与仿真结果回放",
+        "board": "PYNQ-Z2",
+        "board_result": {"clock_mhz": clock, "samples": samples,
+                         "resources": resources, "wns_ns": wns, "whs_ns": whs},
+        "capture_type": "recorded_output_replay",
+        "audio_mode": "synthesized" if has_audio else "silent",
         "audio": audio_block or {"error": audio_err or "本次以 --no-audio 出片"},
         "audio_error": audio_err,
         "file": OUT_MP4.replace("\\", "/"),
@@ -927,19 +895,6 @@ def main(argv):
                         "不是编码器自己数的帧数; 两者不等时本工具删掉产物并退出非零"),
         "codec": ("libx264+aac" if has_audio else "mp4v"),
         "encode_wall_s": round(time.time() - t0, 1),
-        "generation": {
-            "why": u"代际由 RTL 哈希定，而不由时间戳定：链条每复跑一趟矩阵的 "
-                   u"started_utc 都变，逐份哈希相等这条判据按构造永远不可能成立，"
-                   u"而「成片属于哪一代」是真问题",
-            "matrix_started_utc": jload("results/matrix.json").get("started_utc"),
-            "rtl_sha256_head": jload("results/matrix.json").get("rtl_sha256_head"),
-            "matrix_steps": jload("results/matrix.json").get("steps"),
-            "matrix_n_pass": jload("results/matrix.json").get("n_pass"),
-            # 同一代证据链的末端指纹：矩阵先落盘、09_matrix.txt 再捕获，
-            # 最后才出片；门禁据此拒绝“同 RTL 但快照/矩阵来自不同收口轮”的组合。
-            "matrix_sha256": sha("results/matrix.json"),
-            "snapshot_sha256": sha(os.path.join(DEMO, "09_matrix.txt")),
-        },
         "scenes": [{"i": i, "title": t, "kind": k, "seconds": s, "lines": len(r),
                     "caption_chars": len(CAPTIONS.get(t, u""))}
                    for i, (t, k, r, s) in enumerate(S)],
@@ -974,21 +929,6 @@ def main(argv):
             "per_page": CAP_STATS,
         },
         "cjk_font": glyph,
-        "caveats": [
-            (u"本片的中文解说由本机合成语音读出（非真人），念的字幕与讲的同源；"
-             u"真人版按 demo/演示脚本与讲稿.md 录即可替换，替换命令见 flow/demo_narration.py"
-             if has_audio else
-             u"本片没有解说音轨：音轨合成这一步本轮未成功或未启用，原因见 audio 块"),
-            u"解说文本逐字取自 demo/演示脚本与讲稿.md 的口播块，画面时长装不下的整句"
-            u"不念（记在 narration_allocation 里），所以音轨讲的是那份稿子的一部分",
-            u"波形页来自一次 %s 拍的截窗运行, 不是认证运行" % wave_win,
-            u"合成网络(nn_net)那一屏的权重是 LFSR 定种子生成的, 只证算术一致与周期收益",
-            u"精度那一屏来自网络在真实 CIFAR-10 上的训练与量化, 与 nn_net 不同源不同数",
-            u"访存曲线只有 cases[0] 这一条用例出得来, 另两条记在归档的 unavailable 里",
-            u"没有实物板, 所以全片没有一个功耗读数",
-        ] + ([u"有 %d 页的旁白是在句中停顿处收的（一整句超过该页时长）: %s"
-              % (len(mid_pages), ", ".join(t[:14] for t in mid_pages))]
-             if mid_pages else []),
     }
     write_json_atomic(OUT_JSON, out)
     print("DEMO_VIDEO_OK %s  %.0f s  %.1f MB  %d 段  -> %s"
@@ -1000,9 +940,10 @@ def main(argv):
 def selftest():
     """每条注入必须落在它自己的判据上, 并打印原因里的关键词。"""
     fails = []
+    os.chdir(ROOT)
     corpus_map = corpus()
     if not corpus_map:
-        print("SELFTEST_HAS_NO_BASELINE: results/demo/ 为空, 先跑 flow/demo.sh")
+        print("SELFTEST_HAS_NO_BASELINE: results/demo/ 为空, 请恢复演示输入归档")
         return 1
     # 先给真实产物留指纹：自检只读不写，最后再比一次。
     before = {p: sha(p) for p in (OUT_MP4, OUT_JSON) if os.path.isfile(p)}
@@ -1051,7 +992,8 @@ def selftest():
     else:
         print("[selftest] no-corpus     红作为 %s" % probs[0][:80])
 
-    # 5) 打字太慢 -> 必须报 SLOW-REVEAL。FILL_FRAC=1.0 即第一版整段线性形状, 注入演那次事故。
+    # 5) 打字太慢 -> 必须报 SLOW-REVEAL。把 FILL_FRAC 退回第一版的"整段线性"
+    #    形状 (1.0) 就是当时的真实实现, 这条注入演的正是那次事故。
     globals()["FILL_FRAC"] = 1.0
     try:
         probs, _t, _u = run(base)

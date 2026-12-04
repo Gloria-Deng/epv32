@@ -55,8 +55,8 @@ def parse_rtl_table(path):
         if v in seen:
             die("rtl 表内部冲突: %s 与 %s 都是 %r" % (k, seen[v], v))
         seen[v] = k
-    if len(tab) < 17:
-        die("rtl 表只解析到 %d 条, 分母可疑 (至少应为 17)" % len(tab))
+    if len(tab) != 18:
+        die("rtl 表只解析到 %d 条 (应为 18)" % len(tab))
     return tab
 
 
@@ -111,8 +111,10 @@ def probe_c(tab):
             L.append("  epv_cfg(g);")
         elif name == "EPV_F3_CFGR":
             L.append("  epv_cfgr(r); g += r;")
-        elif name in ("EPV_F7_VDOT8",):
+        elif name == "EPV_F7_VDOT8":
             L.append("  epv_vdot8(r, %d, %d); g += r;" % (vs1, vs2))
+        elif name == "EPV_F7_VDOT2T":
+            L.append("  epv_vdot2t(%d, %d, %d);" % (vd, vs1, vs2))
         elif name in ("EPV_F7_VREQ4", "EPV_F7_VADD8", "EPV_F7_VSUB8",
                       "EPV_F7_VMAX8", "EPV_F7_VMIN8", "EPV_F7_VMAC4"):
             L.append("  epv_%s(%d, %d, %d);" % (name[7:].lower(), vd, vs1, vs2))
@@ -175,7 +177,8 @@ def main():
     iss = parse_iss_table(iss_p)
     words = assembled_words(write_probe(rtl))
 
-    # ---- 注入必须在所有比较之前 (放到 bad/missing 之后会让 --selftest 期望报红却没有)。
+    # ---- 注入必须发生在所有比较**之前**。原先这一段放在 bad/missing 算完之后,
+    # 于是 --selftest 永远「期望报红却没有」—— 它抓到的是本门自己的时序 bug。
     if mutate:
         victim = min(rtl, key=lambda k: (rtl[k][1] or 99, k))
         old = rtl[victim][1]

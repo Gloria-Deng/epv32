@@ -1,0 +1,259 @@
+{
+  "what": "覆盖率臂 (build/sim_cov) 对本批程序的 line/toggle 合并读数",
+  "how_to_read": "bucket = (文件, 类型, 行或点位); 覆盖 = 该 bucket 的 hit 计数 > 0; 百分比由本件现算, 不由任何文档拄",
+  "coverage_arm_binary_sha256_head": "036411a9ab984ca1",
+  "rtl_sha256": {
+    "epv32_alu.v": "a5ddcc35bbd676b0",
+    "epv32_assert_core.vh": "e79bca325a42cfc5",
+    "epv32_assert_epv.vh": "7a375a09b4c8cf0e",
+    "epv32_core.v": "90f32e2e57d3c608",
+    "epv32_csr.v": "0fb7f17946382d1c",
+    "epv32_defs.vh": "09a433f19e5a233a",
+    "epv32_epv.v": "f9b69235266d117b",
+    "epv32_muldiv.v": "85c414139faa7edf",
+    "epv32_ram.v": "9f200d0d3f01ae1a",
+    "epv32_rf.v": "ab5b9e94b0167f3a",
+    "epv32_soc.v": "5a8e8cc205434fa3",
+    "synth_wrappers.v": "b0c2929316b6523e"
+  },
+  "programs": [
+    "epv_bisect",
+    "epv_selftest",
+    "micro_bisect",
+    "misalign_bisect",
+    "nn_bench",
+    "nn_cifar",
+    "nn_net",
+    "rv32mi__breakpoint",
+    "rv32mi__csr",
+    "rv32mi__illegal",
+    "rv32mi__instret_overflow",
+    "rv32mi__lh-misaligned",
+    "rv32mi__lw-misaligned",
+    "rv32mi__ma_addr",
+    "rv32mi__ma_fetch",
+    "rv32mi__mcsr",
+    "rv32mi__pmpaddr",
+    "rv32mi__sbreak",
+    "rv32mi__scall",
+    "rv32mi__sh-misaligned",
+    "rv32mi__shamt",
+    "rv32mi__sw-misaligned",
+    "rv32mi__zicntr",
+    "rv32ui__add",
+    "rv32ui__addi",
+    "rv32ui__and",
+    "rv32ui__andi",
+    "rv32ui__auipc",
+    "rv32ui__beq",
+    "rv32ui__bge",
+    "rv32ui__bgeu",
+    "rv32ui__blt",
+    "rv32ui__bltu",
+    "rv32ui__bne",
+    "rv32ui__fence_i",
+    "rv32ui__jal",
+    "rv32ui__jalr",
+    "rv32ui__lb",
+    "rv32ui__lbu",
+    "rv32ui__ld_st",
+    "rv32ui__lh",
+    "rv32ui__lhu",
+    "rv32ui__lui",
+    "rv32ui__lw",
+    "rv32ui__ma_data",
+    "rv32ui__or",
+    "rv32ui__ori",
+    "rv32ui__sb",
+    "rv32ui__sh",
+    "rv32ui__simple",
+    "rv32ui__sll",
+    "rv32ui__slli",
+    "rv32ui__slt",
+    "rv32ui__slti",
+    "rv32ui__sltiu",
+    "rv32ui__sltu",
+    "rv32ui__sra",
+    "rv32ui__srai",
+    "rv32ui__srl",
+    "rv32ui__srli",
+    "rv32ui__st_ld",
+    "rv32ui__sub",
+    "rv32ui__sw",
+    "rv32ui__xor",
+    "rv32ui__xori",
+    "rv32um__div",
+    "rv32um__divu",
+    "rv32um__mul",
+    "rv32um__mulh",
+    "rv32um__mulhsu",
+    "rv32um__mulhu",
+    "rv32um__rem",
+    "rv32um__remu"
+  ],
+  "buckets_total": 40752,
+  "buckets_covered": 33245,
+  "by_type": {
+    "line": {
+      "total": 210,
+      "covered": 165,
+      "pct": 78.57
+    },
+    "branch": {
+      "total": 482,
+      "covered": 400,
+      "pct": 82.99
+    },
+    "toggle": {
+      "total": 40060,
+      "covered": 32680,
+      "pct": 81.58
+    },
+    "user": {
+      "total": 0,
+      "covered": 0,
+      "pct": null
+    }
+  },
+  "line": {
+    "total": 210,
+    "covered": 165,
+    "pct": 78.57
+  },
+  "toggle": {
+    "total": 40060,
+    "covered": 32680,
+    "pct": 81.58
+  },
+  "per_file": {
+    "epv32_alu.v/branch": {
+      "buckets": 22,
+      "covered": 21,
+      "pct": 95.45
+    },
+    "epv32_alu.v/toggle": {
+      "buckets": 598,
+      "covered": 596,
+      "pct": 99.67
+    },
+    "epv32_core.v/branch": {
+      "buckets": 160,
+      "covered": 140,
+      "pct": 87.5
+    },
+    "epv32_core.v/line": {
+      "buckets": 79,
+      "covered": 71,
+      "pct": 89.87
+    },
+    "epv32_core.v/toggle": {
+      "buckets": 8702,
+      "covered": 6649,
+      "pct": 76.41
+    },
+    "epv32_csr.v/branch": {
+      "buckets": 46,
+      "covered": 38,
+      "pct": 82.61
+    },
+    "epv32_csr.v/line": {
+      "buckets": 70,
+      "covered": 57,
+      "pct": 81.43
+    },
+    "epv32_csr.v/toggle": {
+      "buckets": 3178,
+      "covered": 1567,
+      "pct": 49.31
+    },
+    "epv32_epv.v/branch": {
+      "buckets": 128,
+      "covered": 98,
+      "pct": 76.56
+    },
+    "epv32_epv.v/line": {
+      "buckets": 25,
+      "covered": 20,
+      "pct": 80.0
+    },
+    "epv32_epv.v/toggle": {
+      "buckets": 20714,
+      "covered": 18651,
+      "pct": 90.04
+    },
+    "epv32_muldiv.v/branch": {
+      "buckets": 40,
+      "covered": 38,
+      "pct": 95.0
+    },
+    "epv32_muldiv.v/line": {
+      "buckets": 5,
+      "covered": 3,
+      "pct": 60.0
+    },
+    "epv32_muldiv.v/toggle": {
+      "buckets": 1472,
+      "covered": 1466,
+      "pct": 99.59
+    },
+    "epv32_ram.v/branch": {
+      "buckets": 12,
+      "covered": 11,
+      "pct": 91.67
+    },
+    "epv32_ram.v/line": {
+      "buckets": 3,
+      "covered": 3,
+      "pct": 100.0
+    },
+    "epv32_ram.v/toggle": {
+      "buckets": 816,
+      "covered": 600,
+      "pct": 73.53
+    },
+    "epv32_rf.v/branch": {
+      "buckets": 10,
+      "covered": 10,
+      "pct": 100.0
+    },
+    "epv32_rf.v/line": {
+      "buckets": 3,
+      "covered": 3,
+      "pct": 100.0
+    },
+    "epv32_rf.v/toggle": {
+      "buckets": 226,
+      "covered": 226,
+      "pct": 100.0
+    },
+    "epv32_soc.v/branch": {
+      "buckets": 64,
+      "covered": 44,
+      "pct": 68.75
+    },
+    "epv32_soc.v/line": {
+      "buckets": 25,
+      "covered": 8,
+      "pct": 32.0
+    },
+    "epv32_soc.v/toggle": {
+      "buckets": 2830,
+      "covered": 1902,
+      "pct": 67.21
+    },
+    "epv32_trace_top.v/toggle": {
+      "buckets": 1524,
+      "covered": 1023,
+      "pct": 67.13
+    }
+  },
+  "parser_unmatched_records": 0,
+  "single_program_best_covered": 30391,
+  "merge_gain": 2854,
+  "absent_modules": [],
+  "wall_s": 70.6,
+  "not": [
+    "不是认证臂的读数: 覆盖率臂另建一份二进制, 它的周期数与面积都不进交付结论",
+    "没有 functional coverage: 本包没有 covergroup, 这一格仍是空的"
+  ]
+}

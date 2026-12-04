@@ -4,7 +4,7 @@
 
 | 层 | 数量 | 是什么 | 要不要跑 |
 |---|---:|---|---|
-| `tools/` 根 | 44 个 `.py` | 现役工具（门禁、归档汇综、生成器） | 要，`flow/run_all.py` 会跑到其中的门禁 |
+| `tools/` 根 | 57 个 `.py` | 现役工具（门禁、归档汇综、生成器） | 要，`flow/run_all.py` 会跑到其中的门禁 |
 | 一次性改稿笔 | 0 个还留在包里 | 历史上一次性用过的搬表/改措辞/打补丁脚本 | **不要**，照着重跑会改坏现役交付件；本轮起这类脚本不随包 |
 
 两个数都由本块生成时现数目录得到。第二行是**政策回退计数器**：包内一次性改稿脚本的数量应当为 0，不为 0 就说明有历史脚本被放回了包里，而不是「目录内容变了」这么简单。
@@ -13,13 +13,17 @@
 
 | 代号 | 这一轮在做什么 | 名字出现在 |
 |---|---|---|
-| M6 | 硬件非对齐访存（跨字 load/store 的两相位状态机） | `tools/ab_m6_m7.py`、`results/pnr/run2s_*` 一类臂名 |
+| M6 | 硬件非对齐访存（跨字 load/store 的两相位状态机） | `sw/bench/misalign_bisect.c` |
 | M7 | 与 M6 的配对对照（改前/改后同一用例的逐位比对） | 同上 |
-| M8 | 可写计数器与 PMP 的 WARL 语义（`rv32mi` 那批用例） | `tools/m9_paired_control.py` 的注释与 `docs/附件A` |
-| M9 | 计数器写语义逐项探针与门禁收口轮 | `sw/bench/micro_bisect.c`、`docs/附件A` 的 M9 改动台账 |
+| M8 | 可写计数器与 PMP 的 WARL 语义（`rv32mi` 用例） | `tools/m9_paired_control.py` 和 [附件 A](../docs/附件A_缺陷与门禁台账.md) |
+| M9 | 计数器写入行为及回归比较 | `sw/bench/micro_bisect.c` 和 [附件 A](../docs/附件A_缺陷与门禁台账.md) |
 
 代号是本包内部按里程碑顺序起的名字，对包外读者不可解 —— 所以这里给出对照，而不是把文件名改成中文（文件名被归档与门禁按名字点名）。
 <!-- END make_navigation:TOOLS-LAYERING -->
+
+## 独立仿真配置比较
+
+运行 `python tools/run_dse.py` 比较 A16、S4 和 L4 三种 RTL 配置。C16 使用 A16 的仿真器，换用 CIFAR-10 广播卷积固件。每种 RTL 配置使用相同的 256 KiB 同步读内存，比较周期、退休指令数和测试输出。结果写入 `results/opt/dse/simulation.json`。
 
 ## 这个目录是怎么分的
 
@@ -34,13 +38,8 @@
 
 这条判据管的是**提及**而不是**依赖**：一支脚本被台账或某句复跑命令按名字提到，它就还有一份指向它的文字，搬走会让那句话指不到东西；但这不等于它每趟都会被跑到。哪一支真的在链条上被跑，看 `flow/README.md` 里那张由同一个生成器现数的步骤表，不看这一节。
 
-- `ab_m6_m7.py`
 - `ascii_probe_uart.py`
 - `bench_archive.py`
-- `bram_arms_build.py`
-- `bram_arms_check.py`
-- `bram_arms_make.py`
-- `bram_arms_read.py`
 - `check_archive_clobber.py`
 - `check_encoding_consistency.py`
 - `check_word_limits.py`
@@ -64,9 +63,7 @@
 - `official_coverage.py`
 - `organize_legacy.py`
 - `peek_trace.py`
-- `pnr_archive.py`
 - `record_epv_trace_attempt.py`
-- `record_soc_attempt.py`
 - `refresh_gz_receipts.py`
 - `shrink_trace.py`
 - `snapshot_pre.py`

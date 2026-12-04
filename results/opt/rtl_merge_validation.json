@@ -1,0 +1,23 @@
+{
+  "schema": "epv32.rtl_merge_validation.v1",
+  "generated_utc": "2026-11-28T13:23:10Z",
+  "verdict": "PASS",
+  "merged_features": ["DSE DOT_LANES/REQ_LANES/MUL_IMPL", "timing control and VREQ arithmetic changes", "VDOT2T TMAC", "mstatus.XS state"],
+  "encoding": {"rtl": 18, "iss": 18, "compiled_custom": 18, "verdict": "PASS"},
+  "simulation": {
+    "epv_selftest": {"archive": "results/sim/epv_selftest_mainmerge.json", "cycles": 4680, "fails": 0, "verdict": "PASS"},
+    "tmac_directed": {"archive": "results/sim/tmac_directed_mainmerge.json", "cycles": 433110, "verdict": "PASS"},
+    "nn_bench": {"archive": "results/sim/nn_bench_mainmerge.json", "speedup": 15.734, "mismatch": 0, "verdict": "PASS"}
+  },
+  "compliance": {
+    "rv32ui": {"archive": "results/compliance/rv32ui_mainmerge.json", "pass": 42, "of": 42},
+    "rv32um": {"archive": "results/compliance/rv32um_mainmerge.json", "pass": 8, "of": 8},
+    "rv32mi": {"archive": "results/compliance/rv32mi_mainmerge.json", "pass": 16, "of": 16}
+  },
+  "notes": [
+    "Default A16 configuration was built and tested.",
+    "The first untagged rv32ui run hit two archive rename access errors; isolated --tag mainmerge rerun passed 42/42.",
+    "RTL lint was not rerun after the user interrupted the earlier lint call.",
+    "Board P&R, physical burn, power and timing measurement remain separate gates."
+  ]
+}

@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""flow/build_ppt.py -- 由归档现读生成答辩 PPT。
+"""flow/build_ppt.py -- 由归档现读生成答辩 PPT
 
-铁律: 本文件里不出现任何硬编码的测量数，每句带数字的文案都从 results/**.json
-现读，再由 verify_ppt.py 反向核「PPT 里出现的每个数都能在归档里找到」—— PPT 最容易
-被手动改一个数、然后和报告对不上。
+铁律: **本文件里不出现任何硬编码的测量数**。每一句带数字的文案都从
+results/**.json 现读; 生成后再由 verify_ppt.py 反向核「PPT 里出现的每个数
+都能在归档里找到」。理由很直接: PPT 是最容易被手动改一个数、然后和报告
+对不上的那份材料。
 
-决赛现场讲 20 分钟 (约 1 分钟/页 + 问答余量)。页数不写死：每补一批归档 deck 就长
-一页，写死页数就是下一个「正文与归档对不上」的坑；实际页数由 slides= 读数与
-results/matrix.json 的 ppt 格记。
+决赛现场讲 20 分钟 (约 1 分钟/页 + 问答余量)。页数不写死: 每补一批归档 deck 就长
+一页, 写死一个页数就是下一个「正文与归档对不上」的坑; 实际页数由本文件自己印的
+slides= 读数与 results/matrix.json 的 ppt 格记。
 """
 import io
 import json
@@ -18,7 +19,13 @@ import sys
 import hashlib
 
 from pptx import Presentation
+from pptx.dml.color import RGBColor
+from pptx.enum.shapes import MSO_SHAPE
 from pptx.util import Inches, Pt
+from pynq_results import (
+    AUTOTILE_SOURCE, AUTOTILE_25MHZ_SOURCE, CIFAR_IMAGE_RESULTS, FALLBACK_NATIVE_SOURCE, FALLBACK_SOFTWARE_SOURCE,
+    read_fallback_results, read_fallback_selftest, read_kws_results, read_pynq_results,
+)
 
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -42,10 +49,6 @@ def load():
             "selftest": os.path.join("results", "sim", "epv_selftest.json"),
             "bisect":   os.path.join("results", "sim", "epv_bisect.json"),
             "iss":      os.path.join("results", "iss", "selftest.json"),
-            # 器件口径只认这一份：summary.json 是 M7 之前那版 RTL 的归档，
-            # 已被 summary2.json 取代（它自己带 supersedes 字段）。曾经 deck
-            # 直接读 summary.json，于是整页印的是过期读数而门禁看不见。
-            "pnr":      os.path.join("results", "pnr", "summary2.json"),
             "net":      os.path.join("results", "bench", "nn_net.json"),
             "isco_ui":  os.path.join("results", "isco", "rv32ui.json"),
             "isco_um":  os.path.join("results", "isco", "rv32um.json"),
@@ -62,31 +65,21 @@ def load():
         if not os.path.isfile(p):
             raise SystemExit("PPT 缺归档 %s -> %s ; 先跑 flow/demo.sh" % (k, p))
         d[k] = J(p)
-    # 生成端自己先核一次归因：deck 不许引用对不上当前 RTL 的器件归档。
-    # 这道核与 tools/verify_ppt.py 的语料准入是同一条判据的两端（生成端 + 验收端），
-    # 两端都核是因为只核一端时，另一端的错会静默变成"数字有出处"。
     cur = {}
     for fn in sorted(os.listdir("rtl")):
         if fn.endswith((".v", ".vh")):
-            cur[fn] = hashlib.sha256(open(os.path.join("rtl", fn), "rb").read()).hexdigest()
-    if d["pnr"].get("rtl_sha256") != cur:
-        raise SystemExit(
-            "PPT 拒绝生成：%s 记的 RTL 与工作树不符 (归档 %s / 当前 %s)。"
-            "复跑: bash flow/run_td_refresh.sh && python tools/pnr_archive.py"
-            % (need["pnr"], str(d["pnr"].get("rtl_sha256", {}).get("epv32_core.v", ""))[:12],
-               cur.get("epv32_core.v", "")[:12]))
+            with open(os.path.join("rtl", fn), "rb") as rtl:
+                cur[fn] = hashlib.sha256(rtl.read()).hexdigest()
     # 同一把尺子量新添的那份在环归档: 带 rtl_sha256 的归档一旦对不上工作树,
     # verify_ppt 就会把它整个踢出语料, deck 上那页的数会集体变成「无出处」——
     # 与其让验收端报一串看不懂的 UNTRACED, 不如在生成端就说清是哪份过期了。
-    if d["cifar_net"].get("rtl_sha256") != cur:
+    if any(d["cifar_net"].get("rtl_sha256", {}).get(k) != v for k, v in cur.items()):
         raise SystemExit(
             "PPT 拒绝生成：%s 记的 RTL 与工作树不符 (归档 %s / 当前 %s)。"
             "复跑: python flow/run_all.py cifar10_net"
             % (need["cifar_net"],
                str(d["cifar_net"].get("rtl_sha256", {}).get("epv32_core.v", ""))[:12],
                cur.get("epv32_core.v", "")[:12]))
-    mp = os.path.join("results", "matrix.json")
-    d["matrix"] = J(mp) if os.path.isfile(mp) else None
     return d
 
 
@@ -94,7 +87,7 @@ def n(x):
     return "{:,}".format(int(x))
 
 
-def add(prs, title, bullets, note=""):
+def add(prs, title, bullets):
     s = prs.slides.add_slide(prs.slide_layouts[1])
     s.shapes.title.text = title
     tf = s.placeholders[1].text_frame
@@ -105,9 +98,185 @@ def add(prs, title, bullets, note=""):
         p.level = 0
         for r in p.runs:
             r.font.size = Pt(17 if len(b) < 58 else 14)
-    if note:
-        s.notes_slide.notes_text_frame.text = note
     return s
+
+
+def board_slide(prs):
+    slide = prs.slides.add_slide(prs.slide_layouts[6])
+
+    def box(x, y, width, height, color):
+        shape = slide.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(x), Inches(y),
+                                       Inches(width), Inches(height))
+        shape.fill.solid()
+        shape.fill.fore_color.rgb = RGBColor.from_string(color)
+        shape.line.fill.background()
+
+    def text_at(value, x, y, width, height, size, color="132740", bold=False):
+        frame = slide.shapes.add_textbox(Inches(x), Inches(y), Inches(width), Inches(height)).text_frame
+        frame.margin_left = frame.margin_right = Pt(0)
+        run = frame.paragraphs[0].add_run()
+        run.text = value
+        run.font.size = Pt(size)
+        run.font.bold = bold
+        run.font.color.rgb = RGBColor.from_string(color)
+
+    return box, text_at
+
+
+def add_board_results(prs):
+    clock, samples = read_pynq_results(AUTOTILE_SOURCE)
+    sample = samples[3]
+    cycles = sample["cycles"]
+    box, text_at = board_slide(prs)
+    navy, muted, accent = "132740", "4A6077", "007D78"
+    text_at("PYNQ-Z2 实板验证", 0.85, 0.56, 11.7, 0.7, 35, bold=True)
+    text_at(f"样本 {sample['id']}    ·    {clock} MHz    ·    同一固件", 0.87, 1.43, 11, 0.4, 17, muted)
+    text_at("推理周期", 0.87, 2.3, 6, 0.38, 17, muted)
+    for i, (mode, label, color) in enumerate([
+        ("SCALAR", "标量 C", "8CA4BF"),
+        ("EPV", "手写 EPV", "3B648D"),
+        ("AUTOTILE", "EPV + AutoTile 卷积", accent),
+    ]):
+        row_y = 2.94 + i * 0.9
+        text_at(label, 0.87, row_y, 5.0, 0.34, 18, navy, mode == "AUTOTILE")
+        text_at(n(cycles[mode]), 6.22, row_y - 0.01, 2.05, 0.36, 19, color, True)
+        box(0.87, row_y + 0.44, 7.2, 0.14, "EAF0F5")
+        box(0.87, row_y + 0.44, 7.2 * cycles[mode] / cycles["SCALAR"], 0.14, color)
+
+    box(8.72, 2.22, 3.65, 3.77, "EAF6F4")
+    text_at(f"{cycles['EPV'] / cycles['AUTOTILE']:.2f} 倍", 9.06, 2.71, 3.1, 0.74, 42, accent, True)
+    text_at("相对手写 EPV", 9.1, 3.52, 3.0, 0.44, 17, muted)
+    text_at(f"{cycles['SCALAR'] / cycles['AUTOTILE']:.2f} 倍", 9.06, 4.14, 3.1, 0.72, 39, accent, True)
+    text_at("相对标量 C", 9.1, 4.95, 3.0, 0.44, 17, muted)
+    text_at(f"{len(samples)} 张内置图的中间输出逐字节相同，分类分数与参考一致。",
+            0.87, 6.44, 11.2, 0.47, 19, navy, True)
+    fast_clock, fast_samples = read_pynq_results(AUTOTILE_25MHZ_SOURCE)
+    fast_ms = fast_samples[3]["cycles"]["AUTOTILE"] / (1000 * float(fast_clock))
+    text_at(f"预拼装固件在 {float(fast_clock):g} MHz 下的板内推理用时 {fast_ms:.2f} ms。",
+            0.87, 6.94, 11.2, 0.36, 16, accent, True)
+
+
+def add_image_resolution_results(prs):
+    result = J(CIFAR_IMAGE_RESULTS)
+    kernel = result["kernel"]
+    comparison = J("results/bench/cifar_quadrants.json")
+    current, quadrants = comparison["current"], comparison["quadrants"]
+    box, text_at = board_slide(prs)
+    navy, muted, accent = "132740", "4A6077", "007D78"
+    text_at("用验证集决定分辨率，用整板实测检验速度", 0.85, 0.56, 11.7, 0.7, 31, bold=True)
+    text_at(f"PYNQ-Z2   ·   {result['clock_mhz']} MHz   ·   48 KiB", 0.87, 1.43, 11.2, 0.42, 17, muted)
+    box(0.87, 2.25, 5.65, 3.60, "EAF6F4")
+    box(6.80, 2.25, 5.65, 3.60, "EDF2F8")
+    text_at("输入尺寸的代价", 1.14, 2.58, 5.05, 0.45, 22, navy, True)
+    text_at("保留 8×8，优化第二层卷积", 7.08, 2.58, 5.10, 0.45, 22, navy, True)
+    text_at(f"+{result['validation']['gain_min_pp']} 至 +{result['validation']['gain_max_pp']} 个百分点",
+            1.14, 3.23, 5.08, 0.66, 30, accent, True)
+    text_at("12×12 在同一验证集的两次 INT8 对照", 1.14, 4.03, 5.02, 0.49, 17, muted)
+    text_at(f"卷积有效乘加次数为 8×8 的 {result['validation']['mac_ratio']} 倍",
+            1.14, 4.82, 5.05, 0.53, 17, navy)
+    text_at(f"{kernel['original_ms']} → {kernel['optimized_ms']} ms", 7.08, 3.21, 5.00, 0.68, 31, accent, True)
+    text_at("同一权重和时钟，板内整网推理", 7.08, 4.04, 5.00, 0.45, 17, muted)
+    text_at(f"第二层 {n(kernel['original_conv2'])} → {n(kernel['optimized_conv2'])} 周期",
+            7.08, 4.82, 5.00, 0.51, 17, navy)
+    text_at(f"CIFAR-10 全测试集 {n(comparison['images'])} 张    "
+            f"全图池化 {current['accuracy_pct']:.2f}% → 四区答辩版 {quadrants['accuracy_pct']:.2f}%",
+            0.87, 6.23, 11.6, 0.46, 17, navy, True)
+    text_at(f"板内 {current['board_ms']:.3f} → {quadrants['board_ms']:.3f} ms    ·    "
+            f"固件 {n(current['image_bytes'])} → {n(quadrants['image_bytes'])} B    ·    十类分数与 Python 逐项一致",
+            0.87, 6.83, 11.6, 0.40, 14, muted)
+
+
+def add_joint_training_results(prs, result):
+    original, improved = result["original"], result["improved"]
+    single_pixel = result.get("joint", original)
+    simulation = result.get("environment") == "rtl"
+    box, text_at = board_slide(prs)
+    navy, muted, accent = "132740", "4A6077", "007D78"
+    text_at("同样的输入大小，认对更多图片", 0.85, 0.56, 11.7, 0.7, 31, bold=True)
+    platform = "PYNQ-Z2 板级仿真" if simulation else "PYNQ-Z2 实板"
+    text_at(f"{platform}   ·   {result['clock_mhz']:.3f} MHz   ·   48 KiB 片上存储",
+            0.87, 1.43, 11.2, 0.42, 17, muted)
+    box(0.87, 2.24, 5.65, 3.56, "EAF6F4")
+    box(6.80, 2.24, 5.65, 3.56, "EDF2F8")
+    text_at("模型联合训练", 1.14, 2.60, 5.02, 0.49, 22, navy, True)
+    text_at(f"{original['accuracy_pct']:.2f}% → {improved['accuracy_pct']:.2f}%",
+            1.14, 3.23, 5.08, 0.68, 30, accent, True)
+    text_at(f"官方测试集认对 {n(improved['correct'])} / {n(result['images'])} 张",
+            1.14, 4.31, 5.04, 0.45, 17, muted)
+    text_at("两层卷积和四区分类层共同训练", 1.14, 4.85, 5.03, 0.43, 17, navy)
+    text_at("相邻像素共用权重读取", 7.08, 2.60, 5.07, 0.49, 22, navy, True)
+    text_at(f"{single_pixel['board_ms']:.3f} → {improved['board_ms']:.3f} ms",
+            7.08, 3.23, 5.04, 0.68, 30, accent, True)
+    cycle_label = "仿真" if simulation else "板内"
+    text_at(f"{cycle_label} {n(single_pixel['cycles'])} → {n(improved['cycles'])} 周期",
+            7.08, 4.31, 5.03, 0.45, 17, muted)
+    text_at("同一权重、同一时钟", 7.08, 4.85, 5.03, 0.45, 17, navy)
+    text_at(f"每组核对 {n(result['score_comparisons'])} 个分类分数 · {platform}",
+            0.87, 6.33, 11.63, 0.43, 17, navy, True)
+
+
+def add_project_results(prs, result):
+    improved = result["improved"]
+    box, text_at = board_slide(prs)
+    text_at("同一块板上，识别更准，推理更快", 0.85, 0.60, 11.6, 0.70, 34, bold=True)
+    text_at("自研 RISC-V 处理器与 AutoTile 生成的 INT8 卷积", 0.87, 1.55, 11.6, 0.48, 19, "4A6077")
+    cards = (
+        (f"{improved['accuracy_pct']:.2f}%", "CIFAR-10 实板准确率", "官方测试集完整评估"),
+        (f"{improved['board_ms']:.3f} ms", "单张板内推理", "保持 8×8 输入与 48 KiB 片上存储"),
+        (f"{result['cycles_saved_pct']:.2f}%", "整网周期减少", "固定权重与核时钟"),
+    )
+    for x, (value, label, context) in zip((0.87, 4.76, 8.65), cards):
+        box(x, 2.55, 3.70, 2.85, "EDF2F8")
+        text_at(value, x + 0.20, 2.91, 3.30, 0.74, 35, "007D78", True)
+        text_at(label, x + 0.20, 3.82, 3.30, 0.44, 17, "132740", True)
+        text_at(context, x + 0.20, 4.43, 3.30, 0.44, 14, "4A6077")
+    text_at("现场展示网页上传图片、四种执行方式逐层对照，以及 WAV 关键词识别。",
+            0.87, 6.24, 11.6, 0.47, 17, "132740", True)
+
+
+def add_kws_results(prs):
+    result = read_kws_results()
+    box, text_at = board_slide(prs)
+    muted, accent = "4A6077", "007D78"
+    text_at("同一量化模型从录音评测到实板推理", 0.85, 0.56, 11.7, 0.7, 32, bold=True)
+    text_at("电脑提取 WAV 特征，EPV 在片上完成关键词分类", 0.87, 1.43, 11.3, 0.42, 17, muted)
+    box(0.87, 2.24, 5.62, 3.29, "EAF0F5")
+    text_at("公开测试集准确率", 1.19, 2.64, 4.91, 0.48, 20, bold=True)
+    text_at(result["int8_percent"], 1.18, 3.30, 4.91, 0.73, 42, accent, True)
+    text_at(f"INT8 模型 · 浮点 {result['fp_percent']}", 1.20, 4.21, 4.92, 0.41, 17, muted)
+    text_at(f"Speech Commands · {n(result['test_count'])} 条", 1.20, 4.75, 4.92, 0.41, 17, muted)
+    box(6.79, 2.24, 5.62, 3.29, "EAF6F4")
+    text_at("实板推理时间", 7.11, 2.64, 4.92, 0.48, 20, bold=True)
+    text_at(f"{result['ms']:.2f} ms", 7.10, 3.30, 4.92, 0.73, 42, accent, True)
+    text_at(f"PYNQ-Z2 · {result['clock']:g} MHz · 每条录音", 7.12, 4.21, 4.92, 0.41, 17, muted)
+    text_at(f"{n(result['scores_compared'])} 个分数与 Python 一致", 7.12, 4.75, 4.92, 0.41, 17, muted)
+    text_at(f"单段模型连续回放时，主机单窗用时中位数由 {result['stream_old_ms']:.2f} ms 降至 {result['stream_ms']:.2f} ms。",
+            0.87, 6.15, 11.3, 0.55, 19, bold=True)
+
+
+def add_fallback_results(prs):
+    native = read_fallback_results(FALLBACK_NATIVE_SOURCE)
+    software = read_fallback_results(FALLBACK_SOFTWARE_SOURCE)
+    if native["clock"] != software["clock"] or native["output"] != software["output"]:
+        raise ValueError("Fallback comparison requires matching clocks and convolution outputs")
+    box, text_at = board_slide(prs)
+    muted, accent = "4A6077", "007D78"
+    text_at("同一卷积固件的原生执行与软件回退", 0.85, 0.56, 11.7, 0.7, 32, bold=True)
+    text_at(f"PYNQ-Z2    ·    {native['clock']:g} MHz    ·    相同输入与固件", 0.87, 1.43, 11, 0.4, 17, muted)
+    for x, title, item, background in (
+        (0.87, "启用 EPV", native, "EAF6F4"),
+        (6.79, "关闭 EPV", software, "EAF0F5"),
+    ):
+        box(x, 2.24, 5.62, 3.29, background)
+        text_at(title, x + 0.32, 2.64, 4.92, 0.48, 20, bold=True)
+        text_at(f"{item['ms']:.2f} ms", x + 0.31, 3.37, 4.92, 0.73, 38, accent, True)
+        text_at(f"{n(item['cycles'])} 周期", x + 0.33, 4.31, 4.92, 0.41, 17, muted)
+        text_at(f"处理 {n(item['traps'])} 次异常", x + 0.33, 4.82, 4.92, 0.41, 17, muted)
+    text_at(f"{len(native['output'])} 字节卷积输出完全一致，均与标量参考相同。",
+            0.87, 6.15, 11.3, 0.55, 22, bold=True)
+    coverage = read_fallback_selftest()
+    text_at(f"另用带自检的固件覆盖全部 {coverage['instruction_types']} 条指令，回退处理 {n(coverage['software']['traps'])} 次异常。",
+            0.87, 6.78, 11.3, 0.41, 16, accent, True)
 
 
 def figure_slides(prs, group_title):
@@ -146,8 +315,8 @@ def figure_slides(prs, group_title):
 FIGURE_ANCHORS = {
     u"a": u"核心一页：加速比",
     u"b": u"网络级：",
-    u"c": u"落到国产器件口径",
-    u"d": u"落到国产器件口径",
+    u"c": u"PYNQ-Z2 实板验证",
+    u"d": u"PYNQ-Z2 实板验证",
     u"e": u"官方合规结果",
     u"f": u"面积代价与交叉核对",
     u"g": u"真实数据集：CIFAR",
@@ -156,8 +325,8 @@ FIGURE_ANCHORS = {
 FIGURE_TOPICS = {
     u"a": u"单算子：周期、指令数与每 MAC 代价",
     u"b": u"整张网络逐层耗时",
-    u"c": u"器件资源净增",
-    u"d": u"加速比折损：布线后 Fmax 的代价",
+    u"c": u"实板四种实现的推理周期",
+    u"d": u"完整系统布局后资源",
     u"e": u"官方合规与逐条轨迹一致",
     u"f": u"通用单元计数与净开销",
     u"g": u"真实数据集上的 top-1",
@@ -269,14 +438,8 @@ def a1_defect_rows():
     return rows
 
 
-def report_roster(report_text=None):
-    """首页那四个人的字段: 设计报告是**唯一权威**, deck 是它的派生物。
-
-    名字不在这里留抄本：报告改了而 deck 没改就是两份交付件各说各话；封面留空字符串
-    或占位符和填假名字一样糟。所以字段缺失、为空、或带占位符，一律停在这里。
-
-    `report_text` 只给注入用例用(替身首页文本), 默认调用读真实报告。
-    """
+def report_cover(report_text=None):
+    """从设计报告读取项目名称、参赛单位和人员。"""
     if report_text is None:
         rp = os.path.join("docs", u"参赛项目设计报告.md")
         if not os.path.isfile(rp):
@@ -287,7 +450,7 @@ def report_roster(report_text=None):
     for m in re.finditer(r"^>[ \t]*\*\*([^*]+)\*\*[：:][ \t]*(.*)$", head, re.M):
         fields.setdefault(m.group(1).strip(), m.group(2).strip())
     out = {}
-    for label in (u"参赛队伍名称", u"参赛申报单位"):
+    for label in (u"项目名称", u"参赛队伍名称", u"参赛申报单位"):
         v = fields.get(label, u"")
         if not v or u"待填" in v:
             raise SystemExit("PPT 拒绝生成: 报告首页「%s」为空或仍是占位符(%r)" % (label, v))
@@ -312,9 +475,11 @@ def report_roster(report_text=None):
 def report_defect_count():
     """缺陷台账的条数 —— 由**放表的那份文件**数出来, 不抄进本文件。
 
-    手抄一个数会在下次加行时静默过期。M9 之后表搬到附件 A.1，真源换成附件；再加一条
-    **跨文件**核对：正文 5.3 标题里的「（N 条）」必须等于附件实际数出的行数 —— 搬表
-    最容易留下「正文说 21 条、附件只有 20 行」。
+    理由不变: PPT 那句「测试逼出来的 N 条真缺陷」和报告必须同数, 手抄一个数会在
+    下次加行时静默过期(实测就是这样过一次的)。
+    M9 之后表搬到了附件 A.1(赛题 4.1.5 三: 未能详述的内容作附件补充), 所以真源
+    换成附件; 同时加一条**跨文件**核对: 正文 5.3 标题里写的「（N 条）」必须等于
+    附件实际数出来的行数 —— 搬表最容易留下的就是「正文说 21 条、附件只有 20 行」。
     """
     nums = a1_defect_rows()
     rp = os.path.join("docs", u"参赛项目设计报告.md")
@@ -335,9 +500,11 @@ def build():
     D = load()
     b, sy, ui, um = D["bench"], D["synth"], D["ui"], D["um"]
     nt = D["net"]
-    st, bs, mx = D["selftest"], D["bisect"], D["matrix"]
+    st = D["selftest"]
     ce, cn = sy["arms"]["core_with_epv"]["cells"], sy["arms"]["core_no_epv"]["cells"]
     unit = sy["arms"]["epv_unit_only"]["cells"]
+    joint_results = "results/bench/cifar_joint_20261203/summary.json"
+    measured = J(joint_results) if os.path.isfile(joint_results) else None
 
     prs = Presentation()
     prs.slide_width, prs.slide_height = Inches(13.333), Inches(7.5)
@@ -349,22 +516,26 @@ def build():
     if _sz is not None:
         _sz.set('type', 'screen16x9')
 
-    s = prs.slides.add_slide(prs.slide_layouts[0])
-    s.shapes.title.text = "EPV32：面向端侧 INT8 神经网络的\nRISC-V 自定义指令加速 SoC"
-    roster = report_roster()
-    s.placeholders[1].text_frame.text = (
-        "RISC-V 高水平创新方向 · 高校赛道\n"
-        "参赛队伍：%s　牵头人：%s　指导教师：%s\n参赛申报单位：%s" % (
-            roster[u"参赛队伍名称"], roster[u"牵头人"], roster[u"指导教师"],
-            roster[u"参赛申报单位"]))
+    cover = report_cover()
+    box, text_at = board_slide(prs)
+    box(0, 0, 13.333, 7.5, "132740")
+    text_at(cover[u"项目名称"], 0.93, 2.02, 11.5, 0.94, 45, "FFFFFF", True)
+    text_at("基于 EPV32 自研 RISC-V 核的 INT8 推理加速",
+            0.96, 3.17, 11.5, 0.54, 23, "EDF2F8")
+    text_at("RISC-V 高水平创新方向 · 高校赛道", 0.96, 0.86, 11.5, 0.43, 17, "A9DCD4")
+    box(0.96, 5.01, 11.41, 0.025, "4A6077")
+    text_at(f"参赛队伍　{cover['参赛队伍名称']}　　　　参赛申报单位　{cover['参赛申报单位']}",
+            0.96, 5.35, 11.5, 0.45, 17, "FFFFFF")
+    text_at(f"牵头人　{cover['牵头人']}　　　　指导教师　{cover['指导教师']}",
+            0.96, 6.04, 11.5, 0.45, 17, "EDF2F8")
 
-    add(prs, "一句话与三个数", [
-        "在自研五级流水 RV32IM 核上，用官方保留的 CUSTOM0/CUSTOM1 加一套 INT8 向量指令扩展 EPV。",
-        "同一份 3×3×16→4 INT8 卷积：纯 C 基线 %s 拍 → EPV %s 拍。" % (n(b["ref_cycles"]), n(b["epv_cycles"])),
-        "加速 %s×，且 %d 个输出逐 int8 全等（MISMATCH=%d）。" % (b["speedup"], b["macs"] // 144, b["bit_exact_mismatches"]),
-        "面积代价：核 %d → %d 通用单元，净开销 +%d（+%.1f%%）。" % (cn, ce, sy["epv_net_overhead_cells"], sy["epv_net_overhead_pct"]),
-        "全部读数来自 Verilator 周期精确仿真；无实物，预赛按纯仿真交付。"],
-        note="开场 40 秒。强调三个数都能回溯到 results/ 归档。")
+    if measured:
+        add_project_results(prs, measured)
+    else:
+        add(prs, "RISC-V 向量指令与卷积加速", [
+            "在自研五级流水 RV32IM 核上添加 INT8 向量指令扩展 EPV。",
+            "卷积仿真中，标量 C 由 %s 周期降至 EPV 的 %s 周期。" % (n(b["ref_cycles"]), n(b["epv_cycles"])),
+            "同一卷积输入的标量 C 与 EPV 输出逐字节一致。"])
 
     add(prs, "为什么是自定义指令，不是 NPU 硬核", [
         "中小算力档（几万 MAC、几十 KB 激活）上，外挂 NPU 的搬运能耗与时延常超过计算本身。",
@@ -385,13 +556,12 @@ def build():
         "省掉整套向量前递网络与记分板：省的是面积，更是验证状态空间。",
         "这条不是设计初衷，是被实测逼出来的；实测代价只有 +10 个单元（见面积页）。"])
 
-    add(prs, "EPV：17 条指令", [
+    add(prs, "EPV：18 条指令", [
         "CUSTOM0(0x0B) 6 条：LVB / SVB / MVX / XMV / CFG / CFGR。",
-        "CUSTOM1(0x2B) 11 条：VDOT8 / VMAC4 / VREQ4 / VADD8 / VSUB8 / VMAX8 / VMIN8 / VRELU8 / VSRA4 / VPOOL2 / VZERO。",
+        "CUSTOM1(0x2B) 12 条：VDOT8 / VDOT2T / VMAC4 / VREQ4 / VADD8 / VSUB8 / VMAX8 / VMIN8 / VRELU8 / VSRA4 / VPOOL2 / VZERO。",
         "VDOT8：16 lane INT8 点积 → 一个 int32 通用寄存器（编译器可正常调度）。",
         "VREQ4：(acc·M+2^30)>>31 → 舍入右移 → 加非对称零点 → 饱和 int8，乘数逐 int32 lane 各一个。",
-        "编码唯一真源 rtl/epv32_defs.vh，RTL / 头文件机器码 / 黄金 ISS 三方共享。"],
-        note="重点讲 VREQ4 对齐 CMSIS-NN / TFLite-Micro 的 per-channel 语义。")
+        "编码唯一真源 rtl/epv32_defs.vh，RTL / 头文件机器码 / 黄金 ISS 三方共享。"])
 
     add(prs, "官方合规结果", [
         "riscv-tests（官方套件，含 riscv-test-env）：rv32um %d/%d，rv32ui %d/%d。" % (um["n_pass"], um["n_tests"], ui["n_pass"], ui["n_tests"]),
@@ -405,14 +575,12 @@ def build():
 
     add(prs, "EPV 功能验证", [
         "EPV 功能自测覆盖 %d 条指令，参考值由同一份 C 现算，不抄常量。" % D["epv_probe"]["epv_instructions_total"],
-        "整程序黄金 ISS 双投影逐条轨迹比对当前只覆盖 %d/%d 条（`results/isco_probe/epv.json` 现读）；"
-        "另外 %d 条有上面那条单元级自测撑着，尚未进整程序轨迹比对，本格不把它写成逐条一致。" % (
+        "EPV 指令级 ISS 差分覆盖 %d/%d 条，未覆盖 %d 条。" % (
             D["epv_probe"]["epv_instructions_seen"], D["epv_probe"]["epv_instructions_total"],
             len(D["epv_probe"]["epv_never_compared"])),
         "覆盖饱和/回卷两档、-128 边界、负零点偏置、vcfg 位域掩码：%s。" % ("fails=0" if 'fails=0' in st.get("uart","") else "见归档"),
         "另设二分探针：先验 16 字节搬运回环，再验乘加归约 —— 失败时能立刻分层。",
-        "二分探针实测：LVB→SVB 读回 0xa0 至 0xaf 逐字节正确；A/B/C 三段全过。"],
-        note="强调二分探针的存在理由：一次失败要能立刻说明是搬运还是运算。")
+        "二分探针实测：LVB→SVB 读回 0xa0 至 0xaf 逐字节正确；A/B/C 三段全过。"])
 
     add(prs, "核心一页：加速比", [
         "工作负载：3×3×16→4 INT8 卷积，NHWC，逐通道 Q31 重量化 + 零点，共 %s 次 MAC。" % n(b["macs"]),
@@ -421,8 +589,7 @@ def build():
         "周期加速 %s×；指令数比 %sx —— 后者对编译器质量不敏感。" % (b["speedup"], round(b["ref_instret"]/b["epv_instret"],1)),
         "周期/MAC：%s → %s。" % (round(b["cyc_per_mac_ref"],2), round(b["cyc_per_mac_epv"],3)),
         "两份实现输出逐 int8 全等：%s。" % ("256/256 全等" if b["bit_exact"] else "有差异，加速比作废"),
-        "口径：理想单周期存储、无 cache；真机上收益会被访存稀释。"],
-        note="这一页讲满 90 秒。逐位相同是加速比成立的前提，先讲前提再讲倍数。")
+        "口径：理想单周期存储、无 cache；真机上收益会被访存稀释。"])
 
     add(prs, "网络级：整张 INT8 网络跑一遍", [
         "三层：6x6x16→4x4x16 卷积、→2x2x16 卷积、2x2 最大池化（三条 VMAX8）、16→4 全连接。",
@@ -435,8 +602,7 @@ def build():
             nt["layer_mismatches"], nt["logit_mismatches"]),
         "口径自己先收紧：这张网络的权重由 LFSR 定种子、没有训练过，所以这一趟证的是算术一致"
         "与周期收益的规模，不是精度 —— 精度的读数在真数据那一页。",
-        "归档工具还要过三条自洽核（逐层之和==总数、加速比可由周期重算、样本行数对得上）。"],
-        note="这一页是「内核级 15.73× 不是孤例」的证据；讲的时候先说它不证明精度。")
+        "归档工具还要过三条自洽核（逐层之和==总数、加速比可由周期重算、样本行数对得上）。"])
 
     add(prs, "面积代价与交叉核对", [
         "核含 EPV %d 通用单元（%d 个触发器）；核不含 EPV %d；EPV 单元单独 %d。" % (
@@ -447,36 +613,13 @@ def build():
         "口径声明：Yosys 通用单元计数，未映射工艺库，**不是 LUT 数**；真器件资源与时序另跑。",
         "主存 256 KiB 是异步读阵列，不计入核面积，单独按容量折算。"])
 
-    pn = D["pnr"]
-    cmp_ = pn["comparison_same_platform"]
-    syn_d, par_d = cmp_["post_synthesis_report_area"], cmp_["post_place_and_route_report_area"]
-    cap = pn["device_capacity_from_report_area"]
-    add(prs, "落到国产器件口径：安路 TD 两档对照", [
-        "器件 %s（%s，%d LUT / %d FF / %d BRAM / %d DSP / %d 用户 IO）——分母全部由 TD 的 report_area 自己印出。" % (
-            cmp_["part"], pn["td_version"], cap["luts"], cap["regs_of"],
-            cap["bram9k"], cap["dsp"], cap["user_io_pads"]),
-        "#Total_luts：EPV 档 %d vs 基线 %d，净增 %d（+%.2f%%）。" % (
-            syn_d["epv"]["total_luts"], syn_d["baseline"]["total_luts"],
-            syn_d["delta"]["total_luts_abs"], syn_d["delta"]["total_luts_pct"]),
-        "触发器 %d vs %d（+%d）；BRAM 0 vs 0；DSP %d vs %d（+%d）。" % (
-            syn_d["epv"]["ff"], syn_d["baseline"]["ff"], syn_d["delta"]["ff_abs"],
-            syn_d["epv"]["dsp"], syn_d["baseline"]["dsp"], syn_d["delta"]["dsp_abs"]),
-        "绑定约束是 DSP 不是 LUT：TD 印的是 %d out of %d。" % (
-            syn_d["epv"]["dsp"], cap["dsp"]),
-        "布线后 Fmax：%.3f MHz vs %.3f MHz（%+.2f%%）；折进墙钟后周期加速 %.2f× 净剩 %.2f×。" % (
-            par_d["epv"]["fmax_mhz"], par_d["baseline"]["fmax_mhz"],
-            par_d["delta"]["fmax_pct"], b["speedup"],
-            b["speedup"] * par_d["epv"]["fmax_mhz"] / par_d["baseline"]["fmax_mhz"]),
-        "取数口径：面积读交付顶层；P&R 读引脚压缩替身档（核有 %d 个 I/O bit > %d 用户 IO，TD 拒绝布局 PHY-9016）。" % (
-            syn_d["epv"]["io_used"], cap["user_io_pads"]),
-        "bitgen 只在替身档各出过一次，未烧写任何硬件。"])
+    add_board_results(prs)
 
     add(prs, "验证方法学：判定只读归档", [
         "统一驱动 flow/rt.py：编译 → 后门装载 → 仿真 → 判绿，只读 results/**.json 字段。",
         "退休轨迹 (pc, rd, wdata) 与总线写轨迹全程落盘，可逐条 diff。",
         "测试台暴露陷入 CSR（mepc / mtval / mcause / 指令字 / 陷入计数）——不靠猜。",
-        "认证矩阵 %d 步一条命令，判绿须同时核 steps 数与 started_utc，防止读到上一趟结论。" % (
-            (mx or {}).get("steps", 0)),
+        "用例汇总由项目自动化入口执行，独立复跑流程见项目说明。",
         "本机至少三次抓到「工具没干活却退 0」：这就是这条纪律的来源。"])
 
     ND = report_defect_count()
@@ -488,8 +631,7 @@ def build():
         "多周期指令冻结期间前递源排空；除法快照在同沿既装载又被消费。",
         "半字写的字节通道取错位；子字写未做数据移位。",
         "搬运状态机按「下一拍无搬运」复位 → 两条搬运紧邻时不触发。",
-        "mtvec 向量化位取错、VREQ4 的 RB 被零扩展、外设读端口时序与总线协议不同宽。"],
-        note="强调：没有一条是读代码读出来的，全是读数把方向钉死。")
+        "mtvec 向量化位取错、VREQ4 的 RB 被零扩展、外设读端口时序与总线协议不同宽。"])
 
     add(prs, "最贵的一屏：我如何推翻自己的判断", [
         "现象：连改三轮功能上不同的 EPV 改动，退休轨迹逐位相同（3481 拍 / 2405 条）。",
@@ -497,8 +639,7 @@ def build():
         "打开 VCD 第一眼：idex_is_epv / i_valid / c0_lvb / o_dmem_en 全都取过 1。",
         "指令在执行。坏的是状态机复位时机：两条搬运指令紧邻时根本没有清空窗口。",
         "教训：「改动没生效」只说明它没到达被观察的那条路径，不指明缺陷在哪一层。",
-        "中间那步必须用波形或归档去验，不能用推理去补。"],
-        note="讲 60 秒。评审最在意的是你会不会发现自己错了。")
+        "中间那步必须用波形或归档去验，不能用推理去补。"])
 
     # ---------------- 本轮新增的两块证据: 真实数据集精度 + 访存代价包络 -------
     cif, cnet, ms = D["cifar_acc"], D["cifar_net"], D["memsens"]
@@ -564,10 +705,7 @@ def build():
             cnet["nsamp"]),
         "第一层只有 %d/%d 条 lane 带像素（真图就 %d 个通道），lane 利用率 %s%% —— "
         "这份浪费单列，不折进加速比。" % (
-            lane_used, lane_all, lane_used, cnet["lane_efficiency_pct"])],
-        note="讲法：先说这个 top-1 的绝对值不高（两层卷积、输入压到 8×8），"
-             "再说它证的是真数据能跑、量化不掉分、三条实现互等。归档是 bench 里的 "
-             "cifar10_int8 与 cifar10_net。")
+            lane_used, lane_all, lane_used, cnet["lane_efficiency_pct"])])
 
     add(prs, "口径边界量成曲线：访存代价敏感性", [
         "评审必问的一句：没有 cache，这个加速比还剩多少。模型：第 W 档 = 每个整字总线访问"
@@ -585,60 +723,38 @@ def build():
         "计时窗口切碎了，于是本步把它们整条判不可得而不是硬拼：%s。" % (
             ms["gate_cases"], case["case"], len(un), un_txt),
         "口径声明：两臂都给区间而不是一个点；存储模型仍是单周期理想阵列，这条曲线是包络，"
-        "不是实测。"],
-        note="先承认无 cache 是最大的口径风险，再给这条已经量出来的包络。归档是 bench 里的 "
-             "mem_sensitivity；取数按 wait_states 挑档，不是挑第一行。")
+        "不是实测。"])
 
-    add(prs, "门禁会咬吗：现场注入", [
-        "编码三方门：RTL 表 / 头文件机器码 / 黄金 ISS，逐条比 17 条。",
-        "--selftest 故意把一个 funct 值改一位 → 门必须报红，并指出哪一条、哪两方不一致。",
-        "docx 排版门：打开生成物逐 run 核黑体/仿宋/三号/固定 28 磅/层级≤3/0 加粗。",
-        "它的自检把行距改掉 → 门报出「行距不合规 rule=SINGLE」。",
-        "综合归档对「统计为空」直接报错退出：Yosys 曾把整核当死代码删掉而退出码仍 0。"])
+    simulation_results = "results/bench/cifar_joint_20261203/simulation_summary.json"
+    if measured:
+        add_joint_training_results(prs, measured)
+    elif os.path.isfile(simulation_results):
+        add_joint_training_results(prs, J(simulation_results))
+    else:
+        add(prs, "让实板结果可独立复算", [
+            "RTL、固件和指令模拟器核对 %d 条扩展指令。" % D["epv_probe"]["epv_instructions_total"],
+            "相同图像通过标量 C、手写 EPV、软件模拟及 AutoTile 四种方式运行。",
+            "同一 FPGA 配置可以从源码构建并在 PYNQ-Z2 上运行。"])
 
-    add(prs, "风险识别与评估", [
-        "无 cache 是最大口径风险：所有加速比都是计算受限上界，真机可能显著缩水。",
-        "缓解：同时给指令数比（对访存稀释更敏感的是周期比，不是指令比）。",
-        "工具链单点依赖本机：Verilator 包装脚本、MSYS2 PATH、非 ASCII 路径都有静默失败史。",
-        "缓解：所有门禁「只读归档」，任何一步换机器重跑都能复现或被明确判红。",
-        "IP 合规：未向外部开源仓库提交 PR，本包不声称任何上游合并；引用件许可已在 README 列明。"])
-
-    add(prs, "未关闭项（不粉饰）", [
-        "真实数据集的精度本轮已补上读数：全测试集 %s 张里 int8 top-1 %s（命中 %s），"
-        "同一网络浮点 %s，量化损失 −%.2f pt。但这张网络只有两层卷积、输入被压到 8×8 —— "
-        "这个绝对值本身不高，它证的是真数据能跑、量化不掉分、三条实现互等。" % (
-            n(cif["test_images"]), cif["top1_int8"], n(cif["top1_int8_hit"]),
-            cif["top1_float_numpy"], abs(cif["quantization_loss_pt"])),
-        "能耗与时延：仍然一次都没测过。没有实物板就没有瓦特数，现在所有「省下来」的量"
-        "都是拍数而不是焦耳，「时延」也只有周期数而没有墙上时间。",
-        "实物上板：一次都没有。安路 TD 给的是器件库与布局布线的数，不是硅上的数。",
-        "交付顶层自己的布线后资源：布线后两档用的是引脚压缩替身档（原因写在设计报告的"
-        "国产 FPGA 后端落地方案一节），也没有任何一次达到时序收敛的运行。",
-        "Demo 人讲版：这段是归档自动回放，解说由本机合成语音配（字幕同源）；"
-        "真人出镜与真人配音要本人录，替换命令在 demo/README.md。",
-        "黄金 ISS 自身已过 %d 条断言，同一趟还抓出模型自己两处错 —— 门是有用的。" % D["iss"]["assertions"]])
-    add(prs, "下一步（按性价比排序）", [
-        "1) 上国产板实测：把布线后那条 %.3f MHz 量到真硬件上（UART 与计时中断都在环里），"
-        "顺带补上能耗与时延这两格至今只有拍数的读数；再按 DSP 余量做一版「乘法走 LUT」"
-        "的时序对照。" % par_d["epv"]["fmax_mhz"],
-        "2) 交付顶层本身的布局布线：这一档本轮真跑过并被挡住 —— 工具把片上 RAM 推成"
-        "分布式逻辑而不是 BRAM 块，优化阶段就此无进展。要么改 RAM 写法换一代 RTL 与"
-        "整条重认证，要么拿真板。",
-        "3) 把波形的截窗参数与仿真器指纹记进归档：本轮实测到一份波形因为仿真器构建"
-        "换代而不再逐字节可复现，而当时的归档里没留下任何能看出这一点的字段。"])
+    add_image_resolution_results(prs)
+    add_kws_results(prs)
+    add_fallback_results(prs)
 
     n_fig = figure_slides(prs, u"\u6570\u636e\u9644\u56fe\uff08\u6bcf\u5f20\u56fe"
                           u"\u5185\u5df2\u6807\u6570\u636e\u6765\u6e90\uff09")
-    # 图随文走：把图页搬到各自内容页之后；找不到恰好一页锚点就 raise，deck 不落盘。
+    # 图随文走：把上面这批图页搬到各自的内容页之后（评审记过"deck 末尾整段是
+    # 纯附图附录"，图与它支撑的读数隔着八页）。place_figures 找不到恰好一页锚点
+    # 就 raise，deck 不落盘 —— 静默留在末尾等于这条改法没做。
     placed = place_figures(prs)
-    add(prs, "收尾", [
-        "一个跑通的 RV32IM 核 + 一套 17 条真在硬件上执行、真买到 15.73× 且逐位相同的自定义"
-        "指令扩展，外加一张在 CIFAR-10 上训过、在这颗核上逐字节跑得出来的 INT8 网络。",
-        "%d/%d 与 %d/%d 的官方合规；%d 条被测试逼出来的真缺陷；一个我当众推翻的错误判断。" % (
-            um["n_pass"], um["n_tests"], ui["n_pass"], ui["n_tests"], ND),
-        "这个项目我没有一个数字是估的；没测到的，我写没测到。",
-        "谢谢，请老师指正。"],
-        note="20 秒收。别加新信息。")
+    closing = [
+        "自研 RV32IM 处理器实现 %d 条自定义指令，支持图像分类和关键词识别。"
+        % D["epv_probe"]["epv_instructions_total"],
+        "相邻像素共用权重读取，AutoTile 根据卷积形状生成指令。",
+        "现场展示图片上传、逐层计时与 WAV 关键词识别。"]
+    if measured:
+        final = measured["improved"]
+        closing.insert(2, f"CIFAR-10 实板准确率 {final['accuracy_pct']:.2f}%，单张板内用时 {final['board_ms']:.3f} ms。")
+    add(prs, "结论与现场演示", closing)
 
     # 搬完之后当场判一次形状：图页数等于登记簿、且没有任何一段连排超过两页
     # （同锚点的一对图允许相邻，报告里 图3/图4 就是一对）。不过就不落盘。

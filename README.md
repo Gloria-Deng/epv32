@@ -1,6 +1,17 @@
 # EPV32 — RISC-V SoC for INT8 inference
 
-I built EPV32 to see what a small instruction extension could do for INT8 convolution. The core is a five-stage, in-order RV32IM + Zicsr design in SystemVerilog. Its EPV unit adds 17 instructions for loading tiles, broadcasting values, computing dot products, and accumulating results. They use the RISC-V custom opcode space, so the same SoC can also run the plain C implementation.
+I built EPV32 to see what a small instruction extension could do for INT8 convolution. The core is a five-stage, in-order RV32IM + Zicsr design in SystemVerilog. Its EPV unit adds 18 instructions for loading tiles, broadcasting values, computing dot products, and accumulating results. They use the RISC-V custom opcode space, so the same SoC can also run the plain C implementation.
+
+## PYNQ-Z2 deployment
+
+The December 4 build runs CIFAR-10 image classification and Speech Commands v0.02 keyword recognition on the PYNQ-Z2.
+
+| Workload | Correct predictions | Median FPGA inference time |
+| --- | ---: | ---: |
+| CIFAR-10 official test split | 5,699 / 10,000 (56.99%) | 0.935 ms/image |
+| Speech Commands v0.02 test split for the 12-class keyword task | 3,668 / 4,890 (75.01%) | 5.893 ms/clip |
+
+All 158,680 class scores matched the integer software reference. The image demo accepts successive uploads and displays the image number with each result. See the [board setup](flow/pynq_z2/README.md#首次连接), [Windows demo launcher](demo/pynq_z2/open_continuous_demo.cmd), and [measurements and build instructions](results/bench/engineering_final_20261204/README.md).
 
 ## What changed on the same core
 
@@ -9,7 +20,7 @@ I built EPV32 to see what a small instruction extension could do for INT8 convol
 | [INT8 convolution](results/bench/nn_bench.json) | 361,967 cycles | 23,005 cycles | 15.73× |
 | [Three-layer INT8 network](results/bench/nn_net.json) | 2,172,053 cycles | 109,569 cycles | 19.82× |
 
-The convolution and network runs matched the C reference bit for bit in Verilator. The network result covers three input samples. The added datapath raises the Yosys core cell count from 1,010 to 1,670. [Synthesis summary](results/synth/summary.json)
+The convolution and network runs matched the C reference bit for bit in Verilator. The network result covers three input samples. The added datapath raises the Yosys core cell count from 1,180 to 2,671. [Synthesis summary](results/synth/summary.json)
 
 I also wrote a Python instruction-set simulator and compared its retire trace against the RTL, one instruction at a time. The saved comparisons cover 42 RV32I, 8 RV32M, and 16 machine-mode tests, with zero divergences. [Comparison results](results/isco/)
 

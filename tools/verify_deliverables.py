@@ -1,4 +1,4 @@
-"""交付件级验收: 交付正文里真有图、器件数只有一份来源、废弃数字不复活。
+"""核对报告与答辩材料中的插图、PYNQ-Z2 资源和生成时间。
 
 为什么单独要这一支: 矩阵全绿说的是「归档自洽」, 而评委拿到的是 docx 与 pptx。
 评审记的第 1 号问题正是 docx 生成于 21:34 而 .md 改到 23:10 —— 那是一道
@@ -25,6 +25,7 @@ if hasattr(sys.stdout, "reconfigure"):        # 本文件一路印中文，GBK �
 sys.path.insert(0, "flow")
 sys.path.insert(0, "tools")
 import run_all as RA          # noqa: E402
+from pynq_results import AUTOTILE_TIMING, AUTOTILE_UTILIZATION, read_pynq_implementation
 
 SRC = "docs/" + chr(0x53c2) + chr(0x8d5b) + chr(0x9879) + chr(0x76ee) \
     + chr(0x8bbe) + chr(0x8ba1) + chr(0x62a5) + chr(0x544a) + ".md"
@@ -125,27 +126,20 @@ for f in (DOCS, DECK):
         chk(not miss, "%s 缺 %d/%d 张图的引用 %r" % (f, len(miss), nreg, miss))
         chk(not offdisk, "%s 点到的图有 %d 张不在盘上 %r" % (f, len(offdisk), offdisk))
 
-print("== 3) 器件数只有一个来源, 且交付件里出现的就是它 ==")
-syn, par, _c = RA.pnr_arms()
-key = {"epv_luts": str(syn["epv"]["total_luts"]),
-       "base_luts": str(syn["baseline"]["total_luts"]),
-       "net": str(syn["delta"]["total_luts_abs"]),
-       "routed_epv": "%.3f" % par["epv"]["fmax_mhz"],
-       "routed_base": "%.3f" % par["baseline"]["fmax_mhz"]}
+print("== 3) 比较固件的资源与时序 ==")
+resources, setup, hold = read_pynq_implementation(AUTOTILE_UTILIZATION, AUTOTILE_TIMING)
 kind_doc, obj_doc = carrier(DOCS)
-dt = plain_text(kind_doc, obj_doc)
-for k, v in key.items():
-    chk(v in dt.replace(",", ""), "%s 里有 %s=%s" % (obj_doc, k, v))
-# 反向: 评审列的废弃数字不许在 docx 里复活
-BANNED = ["8388", "3123", "5205", "29.284", "37.418", "12.31", "4951",
-          "18.78", "28.434", "34.080", "13.13", "5265", "168.59"]
-dtnc = dt.replace(",", "").replace(" ", "")
-bad = [b for b in BANNED if b in dtnc]
-chk(not bad, "%s 里已无废弃数字 (残留=%s)" % (obj_doc, bad))
+doc_text = re.sub(r"[,\s]", "", plain_text(kind_doc, obj_doc))
+for resource, (used, capacity, _) in resources.items():
+    ratio = f"{used}/{capacity}"
+    chk(ratio in doc_text, f"{obj_doc} 中的 {resource} 为 {ratio}")
+for name, value in (("建立裕量", setup), ("保持裕量", hold)):
+    chk(f"{value}ns" in doc_text, f"{obj_doc} 中的{name}为 {value} ns")
 
 print("== 4) 矩阵结论 ==")
-# 矩阵只在全链跑完后才落 matrix.json，链条内此刻读到的是上一趟的结果；
-# 所以链条内跳过本节，链条外独立复跑（不带 flag）才检查。
+# 在链条里跑时必须跳过这一节：矩阵只在整个跑完之后落 matrix.json，
+# 所以跑动中读到的那份是**上一趟**的 all_green —— 那正是"看着绿其实读旧账"的形状。
+# 链条外独立复跑（不带 flag）才检查这一节，README 里那条命令就是这么用的。
 if "--inside-matrix" in sys.argv:
     print("  SKIP matrix.json: 本步由认证矩阵调用，此刻盘上那份属于上一趟；"
           "链条外跑 `python tools/verify_deliverables.py` 才查这一节")
@@ -159,8 +153,11 @@ else:
         "矩阵记的 rtl 指纹 == 工作树")
 
 print("== 5) 人字段: 已填且不留占位 (报告首页是唯一权威) ==")
-# 旧判据要求盘上留有【待填】以防工具编名，但报告本须体现队员与指导教师信息，
-# 会把它判成"不许满足"——方向跟着现实翻。现在：占位符归零，字段值一律从报告现读（不抄第二份名字）。
+# 这一条原来是反的: 它要求盘上**还有** 3 处【待填】, 目的是防止工具替人编名字。
+# 参赛者已于 2026-09-25 给出真实字段后, 那条判据会把官方模板注意事项 (报告必须
+# 体现队员与指导教师信息) 直接判成"不许满足" —— 判据的方向要跟着现实翻, 而不是
+# 把它调松了事。现在两半都留: 占位符必须归零, 但字段值一律从报告现读, 本文件
+# 不抄第二份名字 (抄了就又会漂)。
 rt = io.open(SRC, encoding="utf-8").read()
 sys.path.insert(0, os.path.join(".", "flow"))
 import check_deliverable_consistency as CD   # noqa: E402

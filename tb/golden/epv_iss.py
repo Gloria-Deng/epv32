@@ -4,10 +4,17 @@
 #  epv_iss.py -- GOLDEN REFERENCE INSTRUCTION-SET SIMULATOR for the EPV32 core
 #
 #  WHAT THIS IS
-#    纯标准库 (Python 3.11) 的提交级指令模拟器, 覆盖 rtl/epv32_soc.v +
-#    rtl/epv32_core.v (RV32IM + Zicsr + machine mode) 与自定义 EPV 扩展
-#    (CUSTOM0/CUSTOM1)。它是核对 RTL 的黄金模型: 一次 step() == 一条退休指令,
-#    与 o_tr_* 退休轨迹 1:1 对齐; 流水线停顿、32 拍除法器、4 拍 LVB/SVB 都折进单次提交。
+#    A dependency-free (Python 3.11 stdlib only) commit-level instruction
+#    simulator for rtl/epv32_soc.v + rtl/epv32_core.v (RV32IM + Zicsr +
+#    machine mode) plus the custom EPV ("Embedded Packed-Vector") extension
+#    carried on the CUSTOM0 / CUSTOM1 opcodes.
+#
+#    IT IS THE GOLDEN MODEL used to cross-check the Verilog RTL.  The
+#    comparison harness builds a commit trace out of step() and expects it to
+#    line up 1:1 with the hardware retire trace (the o_tr_* ports of
+#    epv32_core.v).  Therefore ONE step() == ONE RETIRED INSTRUCTION: there are
+#    no internal micro-steps.  Pipeline stalls, the 32-beat divider and the
+#    4-beat EPV LVB/SVB sequencer all collapse into a single commit.
 #
 #  SOURCE OF TRUTH (read these before changing anything in here)
 #    rtl/epv32_defs.vh   opcodes / EPV encoding / memory map / exception codes
@@ -337,20 +344,20 @@ EPV_F3_LVB, EPV_F3_SVB, EPV_F3_MVX = 0, 1, 2
 EPV_F3_XMV, EPV_F3_CFG, EPV_F3_CFGR = 3, 4, 5
 EPV_F7_VDOT8, EPV_F7_VMAC4, EPV_F7_VADD8, EPV_F7_VREQ4 = 1, 2, 3, 4
 EPV_F7_VMAX8, EPV_F7_VRELU8, EPV_F7_VSRA4, EPV_F7_VZERO = 5, 6, 7, 8
-EPV_F7_VPOOL2, EPV_F7_VSUB8, EPV_F7_VMIN8 = 9, 10, 11
+EPV_F7_VPOOL2, EPV_F7_VSUB8, EPV_F7_VMIN8, EPV_F7_VDOT2T = 9, 10, 11, 12
 EPV_C0_F3_OK = frozenset(range(6))          # EPV_N_C0 = 6
-EPV_C1_F7_OK = frozenset(range(1, 12))      # EPV_N_C1 = 11
+EPV_C1_F7_OK = frozenset(range(1, 13))      # EPV_N_C1 = 12
 
 # ---- epv32_epv.v:96-98 的三条"这个字段是向量号"掩码，逐指令类不同 (quirk 10)
 #      不在掩码里的指令，那个字段就是真正的 GPR 编号 / 未被读的字段，允许 0..31。
 EPV_RD_VEC_C0 = frozenset((EPV_F3_MVX,))                       # 除 XMV/CFGR/CFG/LVB/SVB
 EPV_RS2_VEC_C0 = frozenset((EPV_F3_LVB, EPV_F3_SVB))           # MVX/XMV/CFG/CFGR 不查 rs2
-EPV_RD_VEC_C1 = frozenset((EPV_F7_VMAC4, EPV_F7_VADD8, EPV_F7_VSUB8, EPV_F7_VMAX8,
+EPV_RD_VEC_C1 = frozenset((EPV_F7_VDOT2T,)) | frozenset((EPV_F7_VMAC4, EPV_F7_VADD8, EPV_F7_VSUB8, EPV_F7_VMAX8,
                            EPV_F7_VMIN8, EPV_F7_VREQ4, EPV_F7_VRELU8, EPV_F7_VSRA4,
                            EPV_F7_VZERO, EPV_F7_VPOOL2))       # VDOT8 的 [11:7] 是 GPR
 EPV_RS2_VEC_C1 = frozenset((EPV_F7_VMAC4, EPV_F7_VADD8, EPV_F7_VSUB8, EPV_F7_VMAX8,
-                            EPV_F7_VMIN8, EPV_F7_VREQ4))       # 单源类不查 vs2
-EPV_RS1_VEC_C1 = frozenset((EPV_F7_VMAC4, EPV_F7_VADD8, EPV_F7_VSUB8, EPV_F7_VMAX8,
+                            EPV_F7_VMIN8, EPV_F7_VREQ4, EPV_F7_VDOT2T))       # 单源类不查 vs2
+EPV_RS1_VEC_C1 = frozenset((EPV_F7_VDOT2T,)) | frozenset((EPV_F7_VMAC4, EPV_F7_VADD8, EPV_F7_VSUB8, EPV_F7_VMAX8,
                             EPV_F7_VMIN8, EPV_F7_VREQ4, EPV_F7_VRELU8, EPV_F7_VSRA4,
                             EPV_F7_VPOOL2))                    # VDOT8/VZERO 不查 vs1
 
@@ -480,7 +487,7 @@ class StepResult(object):
     """
 
     __slots__ = ("pc", "instr", "rd", "wdata", "mem_addr", "mem_wdata",
-                 "mem_be", "stores", "loads", "trap", "next_pc", "retired",
+                 "mem_be", "stores", "bus_stores", "loads", "trap", "next_pc", "retired",
                  "vregs_written", "vcfg", "vcfg_written", "uart_bytes",
                  "halt", "kind", "csr_addr", "csr_old", "cycles", "epv")
 
@@ -493,6 +500,7 @@ class StepResult(object):
         self.mem_wdata = None
         self.mem_be = None
         self.stores = []
+        self.bus_stores = []
         self.loads = []
         self.trap = None
         self.next_pc = 0
@@ -517,6 +525,8 @@ class StepResult(object):
             out.append("x%d=0x%08x" % (self.rd, self.wdata))
         for a, d, b in self.stores:
             out.append("mem[0x%08x]=0x%08x/be=%x" % (a, d, b))
+        for a, d, b in self.bus_stores:
+            out.append("bus[0x%08x]=0x%08x/be=%x" % (a, d, b))
         for v in self.vregs_written:
             out.append("v%d=<128b>" % v)
         if self.vcfg_written:
@@ -576,9 +586,10 @@ class _Dec(object):
 class ISS(object):
     """Core + SoC machine model.  See the module header for the ground rules."""
 
-    def __init__(self, ram_words=65536, enable_epv=True):
+    def __init__(self, ram_words=65536, enable_epv=True, tmac_enable=True):
         self.ram_words = ram_words
         self.enable_epv = enable_epv
+        self.tmac_enable = tmac_enable
         self.regs = [0] * 32                  # x0..x31
         self.vregs = [0] * EPV_VRF_WORDS      # 8 x 128-bit, one int each
         self.vcfg = 0
@@ -884,6 +895,39 @@ class ISS(object):
                 or self._in(a, ADDR_UART_BASE, ADDR_UART_LAST)
                 or self._in(a, ADDR_TIMER_BASE, ADDR_TIMER_LAST)
                 or self._in(a, ADDR_SYSC_BASE, ADDR_SYSC_LAST))
+
+    def _pmp_match(self, k, a):
+        """Mirror epv32_csr.v pmp_match for the implemented G=0, 4 entries."""
+        cfg = self.pmpcfg[k]
+        mode = (cfg >> 4) & 3
+        a2 = (a & MASK32) >> 2
+        addr = self.pmpaddr[k] & PMPADDR_WARL
+        if mode == 0:
+            return False
+        if mode == 1:                       # TOR
+            lo = 0 if k == 0 else (self.pmpaddr[k-1] & PMPADDR_WARL)
+            return lo <= a2 < addr
+        if mode == 2:                       # NA4
+            return a2 == addr
+        mask = (addr ^ u32(addr + 1)) & PMPADDR_WARL
+        return ((a2 ^ addr) & ((~mask) & PMPADDR_WARL)) == 0
+
+    def _pmp_deny(self, a, want):
+        """M-mode implicit rules; want=1 read, want=2 write."""
+        found = False
+        any_lock = False
+        deny = False
+        for k in range(PMP_N):
+            cfg = self.pmpcfg[k]
+            if cfg & 1:
+                any_lock = True
+            if not found and self._pmp_match(k, a):
+                found = True
+                if cfg & 1:
+                    deny = not bool(cfg & (2 if want == 1 else 4))
+        if not found and any_lock:
+            deny = True
+        return deny
 
     def _ram_peek(self, a):
         """Raw RAM read; mirrors epv32_ram.v's masked index addr[AW+1:2]."""
@@ -1216,7 +1260,8 @@ class ISS(object):
             d.is_epv = d.b_imm = True
             d.imm = d.imm_i
             d.is_c0 = (op == OP_CUSTOM0)
-            d.epv_illegal = self._epv_illegal(d)
+            d.epv_illegal = (self._epv_illegal(d) or
+                            (f7 == EPV_F7_VDOT2T and not self.tmac_enable))
             if op == OP_CUSTOM1:
                 d.reg_write = (f7 == EPV_F7_VDOT8)
             else:
@@ -1327,7 +1372,9 @@ class ISS(object):
                 val = (g | (g << 32) | (g << 64) | (g << 96)) & MASK128
                 wv = True
             elif d.f3 == EPV_F3_XMV:
-                # quirk 11: 向量号在 rs2 字段 (epv32_hw.h 把 vs2 放 [24:20]、rs1 放 x0).
+                # quirk 11: the vector number is the rs2 field (epv32_hw.h
+                # epv_xmv puts vs2 in [24:20] and x0 in rs1); an earlier RTL
+                # line read s1 and this model used to mirror that.
                 xwr, xres = True, u32(s2)      # s2 = vrf[rs2f[2:0]]
             elif d.f3 == EPV_F3_CFGR:
                 xwr, xres = True, self.vcfg
@@ -1338,6 +1385,16 @@ class ISS(object):
             for i in range(16):
                 acc += v_lane_i8(s1, i) * v_lane_i8(s2, i)
             xwr, xres = True, u32(acc)
+        elif d.f7 == EPV_F7_VDOT2T:
+            val = sdst
+            for k in range(4):
+                dot = 0
+                for i in range(16):
+                    code = (s2 >> (32*k + 2*i)) & 3
+                    w = -1 if code == 0 else (1 if code == 2 else 0)
+                    dot += v_lane_i8(s1, i) * w
+                val = v_put_word(val, k, u32(v_lane_w(sdst, k) + dot))
+            wv = True
         elif d.f7 == EPV_F7_VMAC4:
             val = sdst
             for j in range(4):
@@ -1433,8 +1490,12 @@ class ISS(object):
                 vectored = (self.mtvec & 3) == 1
             target = u32(base + 4 * (cause & 0x1F)) if vectored else base
         else:
-            # quirk 4: 异常入口用 csr_mtvec_base, 低两位 MODE 被清零
-            # (trap_target = irq_now ? csr_irq_target : csr_mtvec_base).
+            # quirk 4 (updated): epv32_core.v takes csr_mtvec_base for every
+            # exception (`trap_target = irq_now ? csr_irq_target :
+            # csr_mtvec_base`), i.e. the RAW mtvec with its low two mode bits
+            # MASKED OFF.  An older core line selected o_mtvec verbatim and
+            # this model mirrored that; a vectored-mode mtvec | 1 would have
+            # sent exceptions to an instruction-misaligned address.
             target = u32(self.mtvec & 0xFFFF_FFFC)
         self.pc = target
         sr.trap = Trap(cause, is_irq, tval, sr.pc, target)
@@ -1531,6 +1592,16 @@ class ISS(object):
         x_hi_addr = ((mem_addr & ~3) + 4) & MASK32
         bus_err = (c_ld or c_st) and (not self.addr_ok(mem_addr)
                                       or (x_cross and not self.addr_ok(x_hi_addr)))
+        epv_mem = bool(d.is_epv and d.is_c0 and f3 in (EPV_F3_LVB, EPV_F3_SVB))
+        epv_is_load = epv_mem and f3 == EPV_F3_LVB
+        epv_base = self._epv_base(d) if epv_mem else 0
+        epv_bad = False
+        if epv_mem:
+            want = 1 if epv_is_load else 2
+            epv_bad = ((epv_base & 3) != 0 or
+                       any(not self.addr_ok(u32(epv_base + 4*k)) or
+                           self._pmp_deny(u32(epv_base + 4*k), want)
+                           for k in range(4)))
         fetch_err = not self.addr_ok(pc)
         ill_exc = d.illegal or (d.is_epv and d.epv_illegal)
         # M7: 与 epv32_core.v 的 br_err/jr_err 同式 —— 分支只有真的跳才判目标,
@@ -1557,8 +1628,9 @@ class ISS(object):
             exc = (EXC_ECM, 0)
         elif ma_trap:
             exc = (EXC_LAMF if c_ld else EXC_SAMF, mem_addr)
-        elif bus_err:
-            exc = (EXC_LAF if c_ld else EXC_SAF, mem_addr)
+        elif bus_err or epv_bad:
+            exc = (EXC_LAF if (c_ld or epv_is_load) else EXC_SAF,
+                   epv_base if epv_mem else mem_addr)
         if exc is not None:
             self._commit_req = None
             self._cur_redirect = True           # trap redirects like a branch
@@ -1632,6 +1704,7 @@ class ISS(object):
                         a = u32(base + self._epv_stride(k))
                         w = u32(src >> (32 * k))
                         self._write_word(a, w, 0xF)
+                        sr.bus_stores.append((a, w, 0xF))
                     # quirk 17, trace shape: the four bus beats are real and
                     # are applied above, but SVB retires with o_tr_memwr=0
                     # (idex_mem_write=0 for CUSTOM0), so the retirement trace
@@ -2990,6 +3063,7 @@ def selftest():
             (epv_c1(EPV_F7_VPOOL2, 3, 1, 0), "EPV.VPOOL2 legal", None),
             (epv_c1(EPV_F7_VSUB8, 3, 1, 2), "EPV.VSUB8 legal", None),
             (epv_c1(EPV_F7_VMIN8, 3, 1, 2), "EPV.VMIN8 legal", None),
+            (epv_c1(EPV_F7_VDOT2T, 3, 7, 6), "EPV.VDOT2T vector fields legal", None),
             # ---- quirk 10: 三条掩码逐指令类不同，两个方向都钉 ----
             (epv_c0(EPV_F3_LVB, 8, 15, 0), "LVB rd=8 legal (rd not a vec field)", None),
             (epv_c0(EPV_F3_SVB, 8, 15, 0), "SVB [11:7]=8 legal (vs3, unchecked)", None),
@@ -3009,7 +3083,11 @@ def selftest():
             (epv_c1(EPV_F7_VADD8, 8, 1, 1), "C1 vd=8 -> illegal", 2),
             (epv_c1(EPV_F7_VADD8, 1, 1, 1, f3=1), "C1 funct3!=0 -> illegal", 2),
             (epv_c1(0, 1, 1, 1), "C1 funct7=0 undefined -> illegal", 2),
-            (epv_c1(12, 1, 1, 1), "C1 funct7=12 undefined -> illegal", 2),
+            (epv_c1(13, 1, 1, 1), "C1 funct7=13 undefined -> illegal", 2),
+            (epv_c1(EPV_F7_VDOT2T, 8, 1, 1), "VDOT2T vd>=8 -> illegal", 2),
+            (epv_c1(EPV_F7_VDOT2T, 1, 8, 1), "VDOT2T vs1>=8 -> illegal", 2),
+            (epv_c1(EPV_F7_VDOT2T, 1, 1, 8), "VDOT2T vs2>=8 -> illegal", 2),
+            (epv_c1(EPV_F7_VDOT2T, 1, 1, 1, f3=1), "VDOT2T funct3!=0 -> illegal", 2),
             (epv_c0(6, 1, 1, 0), "C0 funct3=6 undefined -> illegal", 2),
             (epv_c0(7, 1, 1, 0), "C0 funct3=7 undefined -> illegal", 2)):
         i = new()
@@ -3023,6 +3101,55 @@ def selftest():
     i.enable_epv = False
     C.ck("EPV_ENABLE=0: CUSTOM1 becomes an illegal instruction",
          i.step().trap.cause, EXC_ILLEGAL)
+    i = new()
+    prog(i, [epv_c1(EPV_F7_VDOT2T, 9, 1, 2)])
+    i.tmac_enable = False
+    C.ck("EPV_TMAC_ENABLE=0: VDOT2T becomes an illegal instruction",
+         i.step().trap.cause, EXC_ILLEGAL)
+    # VDOT2T: group k uses activation bytes 0..15 and weight bits 32k+2i+:2.
+    i = new()
+    acts = bytes16(-128, 127, -1, 0, 1, -7, 9, 42, -42, 7, -9, 3, 2, -3, 11, -11)
+    tern = sum((0, 1, 2, 3)[i & 3] << (2 * i) for i in range(64))
+    i.vregs[1], i.vregs[2], i.vregs[3] = acts, tern, words4(100, 100, 100, 100)
+    prog(i, [epv_c1(EPV_F7_VDOT2T, 3, 1, 2)])
+    want = []
+    for k in range(4):
+        dot = sum(v_lane_i8(acts, i) * ((-1, 0, 1, 0)[(16*k+i) & 3])
+                  for i in range(16))
+        want.append(u32(100 + dot))
+    sr = i.step()
+    C.ck("VDOT2T decodes four ternary groups and accumulates int32 lanes",
+         (sr.rd, lanes_w(i.vregs[3])), (None, want))
+    i = new()
+    i.vregs[1] = words4(*([0x7f7f7f7f] * 4))
+    i.vregs[2] = sum(2 << (2*i) for i in range(64))  # all +1
+    prog(i, [epv_c1(EPV_F7_VDOT2T, 3, 1, 2)])
+    i.step()
+    C.ck("VDOT2T all +1 at INT8_MAX gives 4*2032 without saturation",
+         lanes_w(i.vregs[3]), [2032] * 4)
+    i = new()
+    i.vregs[1] = words4(*([0x7f7f7f7f] * 4))
+    i.vregs[2] = 0                                # all -1
+    prog(i, [epv_c1(EPV_F7_VDOT2T, 3, 1, 2)])
+    i.step()
+    C.ck("VDOT2T all -1 at INT8_MAX gives 4*-2032 without saturation",
+         lanes_w(i.vregs[3]), [u32(-2032)] * 4)
+    i = new()
+    i.vregs[2] = MASK128                          # reserved 11 -> zero
+    i.vregs[3] = words4(1, u32(-1), 0x7fffffff, 0x80000000)
+    prog(i, [epv_c1(EPV_F7_VDOT2T, 3, 1, 2)])
+    i.step()
+    C.ck("VDOT2T all-zero weights preserve accumulators exactly",
+         lanes_w(i.vregs[3]), [1, u32(-1), 0x7fffffff, 0x80000000])
+    i = new()
+    i.vregs[1] = words4(*([0x7f7f7f7f] * 4))
+    i.vregs[3] = words4(0x7ffffff0, 0x80000010, -1, 0)
+    i.vregs[2] = sum(2 << (2*i) for i in range(64))
+    prog(i, [epv_c1(EPV_F7_VDOT2T, 3, 1, 2)])
+    i.step()
+    C.ck("VDOT2T accumulation wraps modulo 2^32, never saturates",
+         lanes_w(i.vregs[3]), [u32(0x7ffffff0+2032), u32(0x80000010+2032),
+                               2031, 2032])
     i = new()
     prog(i, [epv_c1(EPV_F7_VADD8, 1, 1, 2)])
     i.regs[1] = 0x0BAD_F00D
@@ -3602,8 +3729,8 @@ def selftest():
          "and walks four consecutive words")
     # Legacy switch: reviving the imm keeps both extension readings reachable.
     EPV_MEM_IMM_UNUSED = False
-    for zext, want, nm in ((True, [0, 0, 0, 0], "zero-extended"),
-                           (False, [1, 2, 3, 4], "sign-extended")):
+    for zext, want_tval, nm in ((True, b + 0xFE1, "zero-extended"),
+                                (False, b - 31, "sign-extended")):
         EPV_IMM_ZERO_EXTENDS = zext
         i = new()
         poke(i, b - 32, 1)
@@ -3613,10 +3740,13 @@ def selftest():
         prog(i, [epv_c0(EPV_F3_LVB, 0, 9, 0xFE0, rs2=1)])       # imm = -32
         i.regs[9] = b
         srz = i.step()
-        C.ck("legacy imm mode, %s offset" % nm,
-             (srz.trap, lanes_w(i.vregs[1])), (None, want),
-             "base + 4064 reads unwritten RAM -> zeros; base - 32 reads the "
-             "fixture words 1,2,3,4")
+        C.ck("legacy imm mode, %s offset (unaligned => precise access fault)" % nm,
+             (srz.trap.cause if srz.trap else None,
+              srz.trap.tval if srz.trap else None, lanes_w(i.vregs[1])),
+             (EXC_LAF, u32(want_tval), [0, 0, 0, 0]),
+             "the legacy immediate still selects the address (mtval proves "
+             "zero vs sign extension), but the current 4B alignment contract "
+             "rejects it before any vector write")
     EPV_IMM_ZERO_EXTENDS = keep_i
     EPV_MEM_IMM_UNUSED = keep_u
     i = new()

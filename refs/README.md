@@ -8,7 +8,8 @@
 ## 本目录顶层
 
 - `README.md` — 文件数 1，体积 0.0 MiB
-- `THIRD_PARTY_LICENSES` — 文件数 12，体积 0.2 MiB
+- `THIRD_PARTY_LICENSES` — 文件数 20，体积 0.4 MiB
+- `license_sources` — 文件数 8，体积 0.2 MiB
 - `riscv-tests` — 文件数 1416，体积 3.1 MiB
 - `rt.tar.gz` — 文件数 1，体积 0.5 MiB
 
@@ -24,10 +25,11 @@ Windows 上会被折叠成 `refs` 目录本身，所以形状守卫先把它挡�
 
 - `refs/README.md` — 已核为盘上文件，← flow/check_package_hygiene.py, flow/make_submission_package.py
 - `refs/THIRD_PARTY_LICENSES` — 已核为盘上目录，← flow/make_review_bundle.py, tools/third_party_licenses.py
+- `refs/THIRD_PARTY_LICENSES/manifest.json` — 已核为盘上文件，← tools/verify_optimization_goal.py
 - `refs/riscv-tests` — 已核为盘上目录，← flow/check_package_hygiene.py, flow/make_review_bundle.py
 - `refs/rt.tar.gz` — 已核为盘上文件，← flow/check_package_hygiene.py, flow/make_review_bundle.py
 
-listed=4 resolved=4 unmatched=0 rejected=4 found=8
+listed=5 resolved=5 unmatched=0 rejected=5 found=10
 
 `unmatched` 是「印出来了但解析不到」的条数，它非零本件就非零退出；`rejected` 是
 语料里点到但盘上没有、因而**没有**被写进本节的片段数（散文里的举例、占位串、
@@ -36,5 +38,5 @@ listed=4 resolved=4 unmatched=0 rejected=4 found=8
 
 ## 第三方许可全文
 
-`refs/THIRD_PARTY_LICENSES/` 下 6 个子目录：binutils, gcc, mingw-crt, riscv-tests, verilator, yosys。
+`refs/THIRD_PARTY_LICENSES/` 下 8 个子目录：binutils, gcc, mingw-crt, newlib, riscv-tests, speech-commands, verilator, yosys。
 收编与「拿不到的必须显式声明」的判据在 `tools/third_party_licenses.py`（`LICENSE_GATE_OK`）。

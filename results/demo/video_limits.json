@@ -1,0 +1,17 @@
+{
+  "schema": "epv32.video_limits.v1",
+  "file": "results\\demo\\demo_video.mp4",
+  "verdict": "PASS",
+  "sha256": "b62c85b644ba7e10bc5b6ca451d6d06668b9b3ee7c4bec77955c5d498e974eac",
+  "size_bytes": 3809456,
+  "limit_size_bytes": 104857600,
+  "container": {
+    "fps": 10.0,
+    "frames": 4200,
+    "duration_s": 420.0
+  },
+  "duration_s": 420.0,
+  "limit_duration_s": 600.0,
+  "problems": [],
+  "official_rule": "Demo <=10 minutes and <=100 MB; content confidentiality still requires human review"
+}

@@ -1,0 +1,50 @@
+{
+  "scalar_and_epv_20ms_poll": {
+    "audio_seconds": 1225.0,
+    "negative_seconds": 1033.0,
+    "windows": 4897,
+    "target_clips": 64,
+    "target_hits": 33,
+    "negative_triggers": 4,
+    "negative_triggers_per_hour": 13.93998063891578,
+    "mixed_unmatched_triggers": 0,
+    "median_detection_from_clip_start_ms": 1000.0,
+    "median_epv_cycles": 228428.0,
+    "median_host_window_ms": 71.379,
+    "p95_host_window_ms": 72.6668
+  },
+  "epv_20ms_poll": {
+    "audio_seconds": 1225.0,
+    "negative_seconds": 1033.0,
+    "windows": 4897,
+    "hop_ms": 250,
+    "target_clips": 64,
+    "target_hits": 33,
+    "negative_triggers": 4,
+    "negative_triggers_per_hour": 13.93998063891578,
+    "mixed_unmatched_triggers": 0,
+    "median_detection_from_clip_start_ms": 1000.0,
+    "median_epv_cycles": 228358.0,
+    "median_host_window_ms": 28.399,
+    "p95_host_window_ms": 29.362199999999998
+  },
+  "epv_2ms_poll": {
+    "audio_seconds": 1225.0,
+    "negative_seconds": 1033.0,
+    "windows": 4897,
+    "hop_ms": 250,
+    "target_clips": 64,
+    "target_hits": 33,
+    "negative_triggers": 4,
+    "negative_triggers_per_hour": 13.93998063891578,
+    "mixed_unmatched_triggers": 0,
+    "median_detection_from_clip_start_ms": 1000.0,
+    "median_epv_cycles": 228358.0,
+    "median_host_window_ms": 18.921,
+    "p95_host_window_ms": 19.839
+  },
+  "clock_mhz": 25.0,
+  "matching_windows": 4897,
+  "python_scores_compared": 58764,
+  "compare_mode_clips": 28
+}

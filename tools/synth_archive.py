@@ -111,7 +111,7 @@ def main():
         },
         "scope_caveat": (
             "Yosys 通用单元计数, 未映射到任何器件工艺库: 这不是 LUT 数, 也不能"
-            "被引成 LUT 数。真器件资源与时序见 results/pnr/ (安路 TD)。"),
+            "被引成 LUT 数。PYNQ-Z2 的资源使用量与时序由 Vivado 实现报告给出。"),
         "not_included": (
             "主存 epv32_ram.v 是 65536 字异步读阵列, 任何 FPGA 都无法用 BRAM "
             "实现, 故不计入核面积; 256 KiB 按容量单独折算。"),

@@ -4,11 +4,9 @@
 从本机已安装的工件树里逐字节取回，落在 refs/THIRD_PARTY_LICENSES/ 下。
 
 为什么要有这个工具，而不是直接在包根 LICENSE 里"点名"：
-  评审 P2-18 的原话是"部分许可证（如 Verilator 的 LGPL/Artistic 双许可）要求随附许可证全文"。
-  点名不等于随附。而**凭记忆写一份许可证文本进包里就是伪造合规件** —— 所以本工具
-  唯一允许的文本来源是本机安装树里的那个文件本身，复制走二进制模式（文本模式复制
-  会把 LF 变成 CRLF，那样落下来的就不是同一份文件了），复制完立刻把两侧的 sha256
-  与字节数一起算出来并断言相等。
+  许可证要求随附全文时，点名不等于随附。文本只允许来自两类可核来源：本机安装树，
+  或随包保存并用上游 commit/URL 钉死的权威许可证快照。复制走二进制模式，完成后
+  立即比对两侧 sha256 与字节数；凭记忆写许可证文本一律视为伪造合规件。
 
 判据形状（默认调用即真判决，不是 --selftest 才判）：
   1. 每个组件的每个期望文件：源存在 → 逐字节复制 → 两侧 sha256 与 bytes 必须相等，
@@ -38,7 +36,6 @@ if hasattr(sys.stdout, "reconfigure"):
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT_DIR = os.path.join("refs", "THIRD_PARTY_LICENSES")
 MSYS = r"E:\msys64\ucrt64\share\licenses"
-TD_ROOT = r"E:\Anlogic\TD_6.2.1_Engineer_6.2.168.116"
 
 # 本包用到的第三方组件。files 是**必须随包**的许可证全文（一次分发时缺哪份就不合规）。
 COMPONENTS = [
@@ -64,26 +61,27 @@ COMPONENTS = [
     {"name": "riscv-tests", "role": "官方合规套件（ISA 三套件用例来源）",
      "spdx": "BSD-3-Clause（UC Berkeley Regents 文本，三条条件齐全）",
      "dir": os.path.join(ROOT, "refs", "riscv-tests"), "files": ["LICENSE"]},
-    {"name": "anlogic-td", "role": "国产 FPGA 全流程（综合/PnR/位流）",
-     "spdx": "Proprietary-EULA（厂商最终用户许可协议）",
-     # 本机安装树里 license/ 只有一个机器密钥文件 Anlogic.lic，**不是**协议全文；
-     # 全文在厂商站点/装机合同里，不在本机磁盘上 → 于是这条走 DECLARED_UNAVAILABLE。
-     "dir": os.path.join(TD_ROOT, "__no_eula_on_disk__"), "files": ["LICENSE"]},
     {"name": "newlib", "role": "裸机 libc（-nostdlib 下仍取它的头与启动件）",
-     "spdx": "BSD-4-clause-Style（含厂商特款条款）",
-     # 本机 MSYS2 的 licenses/ 下没有 newlib/libgloss 目录（交叉工具链是自建前缀），
-     # 所以这条同样只能显式记"没找到"，不许凭记忆补一份。
-     "dir": os.path.join(MSYS, "newlib"), "files": ["COPYING"]},
+     "spdx": "newlib/libgloss 多许可文本（BSD 风格、GPL/LGPL 与厂商特款，以随包全文为准）",
+     # 本机交叉工具链为 newlib 4.6.0，但前缀里没有随包 COPYING。这里使用
+     # cygwin/newlib 上游同一版本的权威快照，commit 固定，六个全文一起随包。
+     "dir": os.path.join(ROOT, "refs", "license_sources", "newlib-4.6.0"),
+     "files": ["COPYING", "COPYING.LIB", "COPYING.LIBGLOSS",
+               "COPYING.NEWLIB", "COPYING3", "COPYING3.LIB"],
+     "source_url": "https://github.com/cygwin/cygwin",
+     "source_commit": "ca212ac67a4fb08d168dd7c431ef16e1968e0903",
+     "source_version": "newlib 4.6.0"},
+    {"name": "speech-commands", "role": "KWS 的 Speech Commands v0.02 音频数据",
+     "spdx": "CC-BY-4.0",
+     "dir": os.path.join(ROOT, "refs", "license_sources", "speech-commands"),
+     "files": ["CC-BY-4.0.txt"],
+     "source_url": "https://creativecommons.org/licenses/by/4.0/legalcode.txt",
+     "source_version": "CC BY 4.0 International"},
 ]
 
 # 本机确实拿不到全文的组件：列名 + 理由，二者缺一即判红。
 # 理由必须是"为什么拿不到"，不是"我们不需要"。
-UNAVAILABLE_OK = {
-    "anlogic-td": "本机安装树 license/ 下只有机器密钥 Anlogic.lic，协议全文不在磁盘上；"
-                  "全文随厂商装机合同分发，包内只指向其安装位置而不复制",
-    "newlib": "本机交叉工具链是自建前缀，MSYS2 的 share/licenses/ 下没有 newlib 条目，"
-              "磁盘上没有可逐字节取回的全文副本",
-}
+UNAVAILABLE_OK = {}
 
 MANIFEST_NAME = "manifest.json"
 
@@ -115,6 +113,9 @@ def audit(root, write=True, expected_override=None):
             rel_src = src.replace("\\", "/")
             rec = {"component": comp["name"], "file": fn, "source": rel_src,
                    "delivered": os.path.join(OUT_DIR, comp["name"], fn).replace("\\", "/")}
+            for key in ("source_url", "source_commit", "source_version"):
+                if comp.get(key):
+                    rec[key] = comp[key]
             if not os.path.isfile(src):
                 reason = UNAVAILABLE_OK.get(comp["name"])
                 if reason and reason.strip():
@@ -182,7 +183,9 @@ def orphan_scan(root):
     """包内已存在但不在本次清单里的 .txt/许可证文件 —— 登记表与磁盘两份现实要一致。"""
     out_dir = os.path.join(root, OUT_DIR)
     listed = set()
-    # 两侧必须同一路径空间比（orphan 侧是相对包根的路径），否则合法交付件全被误判为孤儿。
+    # 两侧必须在同一个路径空间里比：orphan 那一侧是相对包根的路径，
+    # 这里如果用绝对路径拼，就永远匹配不上 —— 于是每一份合法交付件都被报成孤儿
+    # （首跑就是这样：10 份全文全被判 LIC-ORPHAN）。
     for comp in COMPONENTS:
         for fn in comp["files"]:
             listed.add(os.path.join(OUT_DIR, comp["name"], fn).replace("\\", "/"))
@@ -214,7 +217,7 @@ def write_outputs(root, recs):
     # README 由清单现算生成 —— 不手抄数字（评审 P2-7 点的那类"由长度决定的数"）
     L = [u"# 第三方组件许可证随包情况", "",
          u"本目录由 `python tools/third_party_licenses.py` 生成，登记表是 "
-         + "`%s`。这里的每一份文本都是**从本机安装树逐字节复制**的，" % MANIFEST_NAME,
+         + "`%s`。这里的每一份文本都从本机安装树或随包保存的上游固定快照逐字节复制，" % MANIFEST_NAME,
          u"复制后立刻比对两侧 sha256 与字节数；不一致即判 `CORRUPT`，",
          u"本机确实没有全文的组件走 `DECLARED_UNAVAILABLE` 并**必须带一句理由** —— "
          u"没有任何一份文本是凭记忆写的。", "",
@@ -239,7 +242,8 @@ def write_outputs(root, recs):
           u"```",
           u"python tools/third_party_licenses.py            # 收编并自证",
           u"python tools/third_party_licenses.py --check     # 只核, 不复写",
-          # 条数由 FIXTURE_NAMES 现算，不手抄；写死会与末行 N/N 漂移。
+          # 条数由夹具清单本身现算。以前这行写死「三条注入」, 而本工具末行印的是
+          # LICENSE_SELFTEST_OK 8/8 —— 生成的自述句成了第二份抄本, 抄本已经漂了。
           u"python tools/third_party_licenses.py --selftest  # 跑 %d 条夹具"
           u"（含双向注入）, 末行 LICENSE_SELFTEST_OK N/N" % len(FIXTURE_NAMES),
           u"```", ""]

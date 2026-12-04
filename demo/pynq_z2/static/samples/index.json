@@ -1,0 +1,136 @@
+{
+  "classes": [
+    "飞机",
+    "汽车",
+    "鸟",
+    "猫",
+    "鹿",
+    "狗",
+    "青蛙",
+    "马",
+    "船",
+    "卡车"
+  ],
+  "samples": [
+    {
+      "index": 0,
+      "label": 3,
+      "image": "/static/samples/00.png"
+    },
+    {
+      "index": 1,
+      "label": 8,
+      "image": "/static/samples/01.png"
+    },
+    {
+      "index": 2,
+      "label": 8,
+      "image": "/static/samples/02.png"
+    },
+    {
+      "index": 3,
+      "label": 0,
+      "image": "/static/samples/03.png"
+    },
+    {
+      "index": 4,
+      "label": 6,
+      "image": "/static/samples/04.png"
+    },
+    {
+      "index": 5,
+      "label": 6,
+      "image": "/static/samples/05.png"
+    },
+    {
+      "index": 6,
+      "label": 1,
+      "image": "/static/samples/06.png"
+    },
+    {
+      "index": 7,
+      "label": 6,
+      "image": "/static/samples/07.png"
+    },
+    {
+      "index": 8,
+      "label": 3,
+      "image": "/static/samples/08.png"
+    },
+    {
+      "index": 9,
+      "label": 1,
+      "image": "/static/samples/09.png"
+    },
+    {
+      "index": 10,
+      "label": 0,
+      "image": "/static/samples/10.png"
+    },
+    {
+      "index": 11,
+      "label": 9,
+      "image": "/static/samples/11.png"
+    },
+    {
+      "index": 12,
+      "label": 5,
+      "image": "/static/samples/12.png"
+    },
+    {
+      "index": 13,
+      "label": 7,
+      "image": "/static/samples/13.png"
+    },
+    {
+      "index": 14,
+      "label": 9,
+      "image": "/static/samples/14.png"
+    },
+    {
+      "index": 15,
+      "label": 8,
+      "image": "/static/samples/15.png"
+    },
+    {
+      "index": 16,
+      "label": 5,
+      "image": "/static/samples/16.png"
+    },
+    {
+      "index": 17,
+      "label": 7,
+      "image": "/static/samples/17.png"
+    },
+    {
+      "index": 18,
+      "label": 8,
+      "image": "/static/samples/18.png"
+    },
+    {
+      "index": 19,
+      "label": 6,
+      "image": "/static/samples/19.png"
+    },
+    {
+      "index": 20,
+      "label": 7,
+      "image": "/static/samples/20.png"
+    },
+    {
+      "index": 21,
+      "label": 0,
+      "image": "/static/samples/21.png"
+    },
+    {
+      "index": 22,
+      "label": 4,
+      "image": "/static/samples/22.png"
+    },
+    {
+      "index": 23,
+      "label": 9,
+      "image": "/static/samples/23.png"
+    }
+  ]
+}

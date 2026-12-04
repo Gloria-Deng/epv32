@@ -1,0 +1,54 @@
+{
+  "format": "epv-autotile-v1",
+  "graph": {
+    "name": "kws_smoke",
+    "input_name": "input",
+    "input_shape": [13, 3],
+    "metadata": {
+      "purpose": "callable Conv1D/FC interface smoke fixture; not a trained KWS accuracy model",
+      "layout": "[length,input_channels]"
+    },
+    "layers": [
+      {
+        "name": "conv1d_1", "kind": "conv1d", "input_name": "input", "output_name": "conv1d_1",
+        "input_shape": [13, 3], "output_shape": [13, 5], "kernel": [3], "stride": [1], "padding": "SAME",
+        "weights": [-5, 2, -2, 5, 1, -3, 4, 0, -4, 3, -1, -5, 2, -2, 5, 1, -3, 4, 0, -4, 3, -1, -5, 2, -2, 5, 1, -3, 4, 0, -4, 3, -1, -5, 2, -2, 5, 1, -3, 4, 0, -4, 3, -1, -5],
+        "bias": [1, -2, 3, -1, 2], "multiplier": [1073741824, -536870912, 268435456, 134217728, -671088640],
+        "shift": 4, "zero_point": -2
+      },
+      {
+        "name": "relu1", "kind": "relu", "input_name": "conv1d_1", "output_name": "relu1",
+        "input_shape": [13, 5], "output_shape": [13, 5]
+      },
+      {
+        "name": "pool1", "kind": "maxpool", "input_name": "relu1", "output_name": "pool1",
+        "input_shape": [13, 5], "output_shape": [6, 5], "kernel": [2], "stride": [2], "padding": "VALID",
+        "pad_value": -128
+      },
+      {
+        "name": "conv1d_2", "kind": "conv1d", "input_name": "pool1", "output_name": "conv1d_2",
+        "input_shape": [6, 5], "output_shape": [4, 5], "kernel": [3], "stride": [1], "padding": "VALID",
+        "weights": [-1, 4, 0, -4, 1, -3, 2, -2, 3, -1, 4, 0, -4, 1, -3, 2, -2, 3, -1, 4, 0, -4, 1, -3, 2, -2, 3, -1, 4, 0, -4, 1, -3, 2, -2, 3, -1, 4, 0, -4, 1, -3, 2, -2, 3, -1, 4, 0, -4, 1, -3, 2, -2, 3, -1, 4, 0, -4, 1, -3, 2, -2, 3, -1, 4, 0, -4, 1, -3, 2, -2, 3, -1, 4, 0],
+        "bias": [-1, 2, 1, -2, 0], "multiplier": [536870912, 268435456, -268435456, 134217728, 671088640],
+        "shift": 3, "zero_point": 1
+      },
+      {
+        "name": "relu2", "kind": "relu", "input_name": "conv1d_2", "output_name": "relu2",
+        "input_shape": [4, 5], "output_shape": [4, 5]
+      },
+      {
+        "name": "fc", "kind": "fc", "input_name": "relu2", "output_name": "logits",
+        "input_shape": [4, 5], "output_shape": [3],
+        "weights": [-2, 1, -3, 0, 3, -1, 2, -2, 1, -3, 0, 3, -1, 2, -2, 1, -3, 0, 3, -1, 2, -2, 1, -3, 0, 3, -1, 2, -2, 1, -3, 0, 3, -1, 2, -2, 1, -3, 0, 3, -1, 2, -2, 1, -3, 0, 3, -1, 2, -2, 1, -3, 0, 3, -1, 2, -2, 1, -3, 0],
+        "bias": [1, -1, 2], "multiplier": [536870912, -268435456, 1073741824],
+        "shift": 4, "zero_point": -1
+      }
+    ]
+  },
+  "test_inputs": [
+    [-15, -4, 7, -13, -2, 9, -11, 0, 11, -9, 2, 13, -7, 4, 15, -5, 6, -14, -3, 8, -12, -1, 10, -10, 1, 12, -8, 3, 14, -6, 5, -15, -4, 7, -13, -2, 9, -11, 0],
+    [2, 13, -7, 4, 15, -5, 6, -14, -3, 8, -12, -1, 10, -10, 1, 12, -8, 3, 14, -6, 5, -15, -4, 7, -13, -2, 9, -11, 0, 11, -9, 2, 13, -7, 4, 15, -5, 6, -14],
+    [-12, -1, 10, -10, 1, 12, -8, 3, 14, -6, 5, -15, -4, 7, -13, -2, 9, -11, 0, 11, -9, 2, 13, -7, 4, 15, -5, 6, -14, -3, 8, -12, -1, 10, -10, 1, 12, -8, 3]
+  ],
+  "labels": [0, 1, 2]
+}

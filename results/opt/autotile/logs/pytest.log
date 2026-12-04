@@ -1,0 +1,3 @@
+$ python -m pytest tools/autotile/tests -q
+.....................                                                    [100%]
+21 passed in 6.42s

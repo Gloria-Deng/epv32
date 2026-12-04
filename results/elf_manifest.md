@@ -5,31 +5,45 @@
 
 | ELF | 用例 | 家族 | 判决归档 | 复跑入口 |
 |---|---|---|---|---|
-| `build\elf/chainab__00.elf` | `chainab__00` | probe | `results\sim\chainab__00_isco.json` | `NO_ACTIVE_PRODUCER` |
-| `build\elf/epv_bisect.elf` | `epv_bisect` | bench | `results\sim\epv_bisect.json` | `flow\run_all.py` |
-| `build\elf/epv_selftest.elf` | `epv_selftest` | bench | `results\sim\epv_selftest.json` | `flow\run_all.py` |
-| `build\elf/micro_bisect.elf` | `micro_bisect` | bench | `results\sim\micro_bisect.json` | `flow\run_all.py` |
-| `build\elf/minimal__repro.elf` | `minimal__repro` | probe | `results\sim\minimal__repro_isco.json` | `flow\run_all.py` |
-| `build\elf/misalign_bisect.elf` | `misalign_bisect` | bench | `results\sim\misalign_bisect.json` | `flow\run_all.py` |
-| `build\elf/nn_bench.elf` | `nn_bench` | bench | `results\sim\nn_bench.json` | `flow\run_all.py` |
-| `build\elf/nn_cifar.elf` | `nn_cifar` | bench | `results\sim\nn_cifar.json` | `flow\run_all.py` |
-| `build\elf/nn_net.elf` | `nn_net` | bench | `results\sim\nn_net.json` | `flow\run_all.py` |
+| `build\elf/autotile_cifar_compare.elf` | `autotile_cifar_compare` | bench | `results\sim\autotile_cifar_compare_autotile.json` | `tools\autotile\runner.py` |
+| `build\elf/autotile_kws_bench.elf` | `autotile_kws_bench` | bench | `results\sim\autotile_kws_bench_autotile.json` | `tools\autotile\runner.py` |
+| `build\elf/epv_bisect.elf` | `epv_bisect` | bench | `results\sim\epv_bisect.json` 与 `results\sim\epv_bisect_epvisco.json` | `flow\rt.py` |
+| `build\elf/epv_directed.elf` | `epv_directed` | bench | `results\sim\epv_directed_epvisco.json` | `flow\rt.py` |
+| `build\elf/epv_fallback.elf` | `epv_fallback` | bench | `results\sim\epv_fallback_dbg.json` 与 `results\sim\epv_fallback_dbg2.json` 与 `results\sim\epv_fallback_dbg3.json` 与 `results\sim\epv_fallback_dbg4.json` 与 `results\sim\epv_fallback_dbg5.json` 与 `results\sim\epv_fallback_native.json` 与 `results\sim\epv_fallback_noepv.json` | `flow\rt.py` |
+| `build\elf/epv_mem_traps.elf` | `epv_mem_traps` | bench | `results\sim\epv_mem_traps_epvisco.json` | `flow\run_all.py` |
+| `build\elf/epv_profile.elf` | `epv_profile` | bench | `results\sim\epv_profile.json` | `flow\rt.py` |
+| `build\elf/epv_selftest.elf` | `epv_selftest` | bench | `results\sim\epv_selftest.json` 与 `results\sim\epv_selftest_epvisco.json` | `flow\rt.py` |
+| `build\elf/hi_test.elf` | `hi_test` | bench | `results\sim\hi_test.json` | `flow\rt.py` |
+| `build\elf/kernel_control16.elf` | `kernel_control16` | bench | `results\sim\kernel_control16.json` | `tools\kernel_opt.py` |
+| `build\elf/kernel_dot4_nhwc.elf` | `kernel_dot4_nhwc` | bench | `results\sim\kernel_dot4_nhwc.json` | `tools\kernel_opt.py` |
+| `build\elf/kernel_dot4_oc_major.elf` | `kernel_dot4_oc_major` | bench | `results\sim\kernel_dot4_oc_major.json` | `tools\kernel_opt.py` |
+| `build\elf/kernel_dot4_ws_x4.elf` | `kernel_dot4_ws_x4` | bench | `results\sim\kernel_dot4_ws_x4.json` | `tools\kernel_opt.py` |
+| `build\elf/kernel_dot8_nhwc.elf` | `kernel_dot8_nhwc` | bench | `results\sim\kernel_dot8_nhwc.json` | `tools\kernel_opt.py` |
+| `build\elf/kernel_vmac_bcast16.elf` | `kernel_vmac_bcast16` | bench | `results\sim\kernel_vmac_bcast16.json` | `tools\kernel_opt.py` |
+| `build\elf/kernel_vmac_bcast16_pad16.elf` | `kernel_vmac_bcast16_pad16` | bench | `results\sim\kernel_vmac_bcast16_pad16.json` | `tools\kernel_opt.py` |
+| `build\elf/kernel_vmac_bcast16_tail.elf` | `kernel_vmac_bcast16_tail` | bench | `results\sim\kernel_vmac_bcast16_tail.json` | `tools\kernel_opt.py` |
+| `build\elf/kernel_vmac_bcast4.elf` | `kernel_vmac_bcast4` | bench | `results\sim\kernel_vmac_bcast4.json` | `tools\kernel_opt.py` |
+| `build\elf/kernel_vmac_bcast8.elf` | `kernel_vmac_bcast8` | bench | `results\sim\kernel_vmac_bcast8.json` | `tools\kernel_opt.py` |
+| `build\elf/kernel_vmac_joint_space_channel.elf` | `kernel_vmac_joint_space_channel` | bench | `results\sim\kernel_vmac_joint_space_channel.json` | `tools\kernel_opt.py` |
+| `build\elf/micro_bisect.elf` | `micro_bisect` | bench | `results\sim\micro_bisect.json` | `flow\rt.py` |
+| `build\elf/misalign_bisect.elf` | `misalign_bisect` | bench | `results\sim\misalign_bisect.json` | `flow\rt.py` |
+| `build\elf/nn_bench.elf` | `nn_bench` | bench | `results\sim\nn_bench.json` 与 `results\sim\nn_bench_epvisco.json` | `flow\rt.py` |
+| `build\elf/nn_cifar.elf` | `nn_cifar` | bench | `results\sim\nn_cifar.json` | `flow\rt.py` |
+| `build\elf/nn_cifar_bcast16.elf` | `nn_cifar_bcast16` | bench | `results\sim\nn_cifar_bcast16.json` | `flow\rt.py` |
+| `build\elf/nn_net.elf` | `nn_net` | bench | `results\sim\nn_net.json` 与 `results\sim\nn_net_epvisco.json` | `flow\rt.py` |
+| `build\elf/rand__corner.elf` | `rand__corner` | probe | `results\sim\rand__corner_isco.json` | `flow\run_all.py` |
 | `build\elf/rand__p00.elf` | `rand__p00` | probe | `results\sim\rand__p00_isco.json` | `flow\run_all.py` |
 | `build\elf/rand__p01.elf` | `rand__p01` | probe | `results\sim\rand__p01_isco.json` | `flow\run_all.py` |
 | `build\elf/rand__p02.elf` | `rand__p02` | probe | `results\sim\rand__p02_isco.json` | `flow\run_all.py` |
-| `build\elf/rem2__c00.elf` | `rem2__c00` | bench | `results\sim\rem2__c00.json` | `NO_ACTIVE_PRODUCER` |
-| `build\elf/rem2__c01.elf` | `rem2__c01` | bench | `results\sim\rem2__c01.json` | `NO_ACTIVE_PRODUCER` |
-| `build\elf/rem2__c02.elf` | `rem2__c02` | bench | `results\sim\rem2__c02.json` | `NO_ACTIVE_PRODUCER` |
-| `build\elf/rem2__c03.elf` | `rem2__c03` | bench | `results\sim\rem2__c03.json` | `NO_ACTIVE_PRODUCER` |
-| `build\elf/rem2__c04.elf` | `rem2__c04` | bench | `results\sim\rem2__c04.json` | `NO_ACTIVE_PRODUCER` |
-| `build\elf/rem2__c05.elf` | `rem2__c05` | bench | `results\sim\rem2__c05.json` | `NO_ACTIVE_PRODUCER` |
-| `build\elf/rem2__c06.elf` | `rem2__c06` | bench | `results\sim\rem2__c06.json` | `NO_ACTIVE_PRODUCER` |
-| `build\elf/rem2__c07.elf` | `rem2__c07` | bench | `results\sim\rem2__c07.json` | `NO_ACTIVE_PRODUCER` |
-| `build\elf/rem2__c08.elf` | `rem2__c08` | bench | `results\sim\rem2__c08.json` | `NO_ACTIVE_PRODUCER` |
-| `build\elf/rem2__c09.elf` | `rem2__c09` | bench | `results\sim\rem2__c09.json` | `NO_ACTIVE_PRODUCER` |
-| `build\elf/rem2__c10.elf` | `rem2__c10` | bench | `results\sim\rem2__c10.json` | `NO_ACTIVE_PRODUCER` |
-| `build\elf/rem2__c11.elf` | `rem2__c11` | bench | `results\sim\rem2__c11.json` | `NO_ACTIVE_PRODUCER` |
-| `build\elf/rem2__c12.elf` | `rem2__c12` | bench | `results\sim\rem2__c12.json` | `NO_ACTIVE_PRODUCER` |
+| `build\elf/rand__p03.elf` | `rand__p03` | probe | `results\sim\rand__p03_isco.json` | `flow\run_all.py` |
+| `build\elf/rand__p04.elf` | `rand__p04` | probe | `results\sim\rand__p04_isco.json` | `flow\run_all.py` |
+| `build\elf/rand__p05.elf` | `rand__p05` | probe | `results\sim\rand__p05_isco.json` | `flow\run_all.py` |
+| `build\elf/rand__p06.elf` | `rand__p06` | probe | `results\sim\rand__p06_isco.json` | `flow\run_all.py` |
+| `build\elf/rand__p07.elf` | `rand__p07` | probe | `results\sim\rand__p07_isco.json` | `flow\run_all.py` |
+| `build\elf/rand__p08.elf` | `rand__p08` | probe | `results\sim\rand__p08_isco.json` | `flow\run_all.py` |
+| `build\elf/rand__p09.elf` | `rand__p09` | probe | `results\sim\rand__p09_isco.json` | `flow\run_all.py` |
+| `build\elf/rand__p10.elf` | `rand__p10` | probe | `results\sim\rand__p10_isco.json` | `flow\run_all.py` |
+| `build\elf/rand__p11.elf` | `rand__p11` | probe | `results\sim\rand__p11_isco.json` | `flow\run_all.py` |
 | `build\elf/rv32mi__breakpoint.elf` | `rv32mi / breakpoint` | compliance | `results\compliance\rv32mi.json` 与 `results\sim\rv32mi__breakpoint.json` | `flow\rt.py` |
 | `build\elf/rv32mi__csr.elf` | `rv32mi / csr` | compliance | `results\compliance\rv32mi.json` 与 `results\sim\rv32mi__csr.json` | `flow\rt.py` |
 | `build\elf/rv32mi__illegal.elf` | `rv32mi / illegal` | compliance | `results\compliance\rv32mi.json` 与 `results\sim\rv32mi__illegal.json` | `flow\rt.py` |
@@ -96,43 +110,6 @@
 | `build\elf/rv32um__mulhu.elf` | `rv32um / mulhu` | compliance | `results\compliance\rv32um.json` 与 `results\sim\rv32um__mulhu.json` | `flow\rt.py` |
 | `build\elf/rv32um__rem.elf` | `rv32um / rem` | compliance | `results\compliance\rv32um.json` 与 `results\sim\rv32um__rem.json` | `flow\rt.py` |
 | `build\elf/rv32um__remu.elf` | `rv32um / remu` | compliance | `results\compliance\rv32um.json` 与 `results\sim\rv32um__remu.json` | `flow\rt.py` |
-| `build\elf/shrink__0001.elf` | `shrink__0001` | probe | `results\sim\shrink__0001_isco.json` | `flow\run_all.py` |
-| `build\elf/shrink__0002.elf` | `shrink__0002` | probe | `results\sim\shrink__0002_isco.json` | `flow\run_all.py` |
-| `build\elf/shrink__0003.elf` | `shrink__0003` | probe | `results\sim\shrink__0003_isco.json` | `flow\run_all.py` |
-| `build\elf/shrink__0004.elf` | `shrink__0004` | probe | `results\sim\shrink__0004_isco.json` | `flow\run_all.py` |
-| `build\elf/shrink__0005.elf` | `shrink__0005` | probe | `results\sim\shrink__0005_isco.json` | `flow\run_all.py` |
-| `build\elf/shrink__0006.elf` | `shrink__0006` | probe | `results\sim\shrink__0006_isco.json` | `flow\run_all.py` |
-| `build\elf/shrink__0007.elf` | `shrink__0007` | probe | `results\sim\shrink__0007_isco.json` | `flow\run_all.py` |
-| `build\elf/shrink__0008.elf` | `shrink__0008` | probe | `results\sim\shrink__0008_isco.json` | `flow\run_all.py` |
-| `build\elf/shrink__0009.elf` | `shrink__0009` | probe | `results\sim\shrink__0009_isco.json` | `flow\run_all.py` |
-| `build\elf/shrink__0010.elf` | `shrink__0010` | probe | `results\sim\shrink__0010_isco.json` | `flow\run_all.py` |
-| `build\elf/shrink__0011.elf` | `shrink__0011` | probe | `results\sim\shrink__0011_isco.json` | `flow\run_all.py` |
-| `build\elf/shrink__0012.elf` | `shrink__0012` | probe | `results\sim\shrink__0012_isco.json` | `flow\run_all.py` |
-| `build\elf/shrink__0013.elf` | `shrink__0013` | probe | `results\sim\shrink__0013_isco.json` | `flow\run_all.py` |
-| `build\elf/shrink__0014.elf` | `shrink__0014` | probe | `results\sim\shrink__0014_isco.json` | `flow\run_all.py` |
-| `build\elf/shrink__0015.elf` | `shrink__0015` | probe | `results\sim\shrink__0015_isco.json` | `flow\run_all.py` |
-| `build\elf/shrink__0016.elf` | `shrink__0016` | probe | `results\sim\shrink__0016_isco.json` | `flow\run_all.py` |
-| `build\elf/shrink__0017.elf` | `shrink__0017` | probe | `results\sim\shrink__0017_isco.json` | `flow\run_all.py` |
-| `build\elf/shrink__0018.elf` | `shrink__0018` | probe | `results\sim\shrink__0018_isco.json` | `flow\run_all.py` |
-| `build\elf/shrink__0019.elf` | `shrink__0019` | probe | `results\sim\shrink__0019_isco.json` | `flow\run_all.py` |
-| `build\elf/shrink__0020.elf` | `shrink__0020` | probe | `results\sim\shrink__0020_isco.json` | `flow\run_all.py` |
-| `build\elf/shrink__0021.elf` | `shrink__0021` | probe | `results\sim\shrink__0021_isco.json` | `flow\run_all.py` |
-| `build\elf/shrink__0022.elf` | `shrink__0022` | probe | `results\sim\shrink__0022_isco.json` | `flow\run_all.py` |
-| `build\elf/shrink__0023.elf` | `shrink__0023` | probe | `results\sim\shrink__0023_isco.json` | `flow\run_all.py` |
-| `build\elf/shrink__0024.elf` | `shrink__0024` | probe | `results\sim\shrink__0024_isco.json` | `flow\run_all.py` |
-| `build\elf/shrink__0025.elf` | `shrink__0025` | probe | `results\sim\shrink__0025_isco.json` | `flow\run_all.py` |
-| `build\elf/shrink__0026.elf` | `shrink__0026` | probe | `results\sim\shrink__0026_isco.json` | `flow\run_all.py` |
-| `build\elf/shrink__0027.elf` | `shrink__0027` | probe | `results\sim\shrink__0027_isco.json` | `flow\run_all.py` |
-| `build\elf/shrink__0028.elf` | `shrink__0028` | probe | `results\sim\shrink__0028_isco.json` | `flow\run_all.py` |
-| `build\elf/shrink__0029.elf` | `shrink__0029` | probe | `results\sim\shrink__0029_isco.json` | `flow\run_all.py` |
-| `build\elf/shrink__0030.elf` | `shrink__0030` | probe | `results\sim\shrink__0030_isco.json` | `flow\run_all.py` |
-| `build\elf/signab__00.elf` | `signab__00` | probe | `results\sim\signab__00_isco.json` | `NO_ACTIVE_PRODUCER` |
-| `build\elf/signab__01.elf` | `signab__01` | probe | `results\sim\signab__01_isco.json` | `NO_ACTIVE_PRODUCER` |
-| `build\elf/signab__02.elf` | `signab__02` | probe | `results\sim\signab__02_isco.json` | `NO_ACTIVE_PRODUCER` |
-| `build\elf/signab__03.elf` | `signab__03` | probe | `results\sim\signab__03_isco.json` | `NO_ACTIVE_PRODUCER` |
-| `build\elf/signab__04.elf` | `signab__04` | probe | `results\sim\signab__04_isco.json` | `NO_ACTIVE_PRODUCER` |
-| `build\elf/signab__05.elf` | `signab__05` | probe | `results\sim\signab__05_isco.json` | `NO_ACTIVE_PRODUCER` |
-| `build\elf/signab__06.elf` | `signab__06` | probe | `results\sim\signab__06_isco.json` | `NO_ACTIVE_PRODUCER` |
-| `build\elf/signab__07.elf` | `signab__07` | probe | `results\sim\signab__07_isco.json` | `NO_ACTIVE_PRODUCER` |
+| `build\elf/tmac_directed.elf` | `tmac_directed` | bench | `results\sim\tmac_directed_epvisco.json` | `flow\rt.py` |
 
-合计：ELF `129`，映射 `129`，未映射 `0`，无现役生产者 `22`（逐条名单在 `results/elf_manifest.json` 的 `no_active_producer` 键里）。
+合计：ELF `106`，映射 `106`，未映射 `0`，无现役生产者 `0`（逐条名单在 `results/elf_manifest.json` 的 `no_active_producer` 键里）。

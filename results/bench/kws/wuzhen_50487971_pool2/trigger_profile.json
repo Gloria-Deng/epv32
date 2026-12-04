@@ -1,0 +1,1498 @@
+{
+  "hop_ms": 250,
+  "trigger": {
+    "weak_margin": null,
+    "strong_margin": 5,
+    "confirm_windows": 2,
+    "rearm_windows": 2
+  },
+  "validation_windows": 7177,
+  "validation_negative_seconds": 706.0,
+  "baseline": {
+    "hop_ms": 250,
+    "trigger": {
+      "weak_margin": null,
+      "strong_margin": null,
+      "confirm_windows": 2,
+      "rearm_windows": 2
+    },
+    "target_clips": 64,
+    "target_hits": 37,
+    "negative_triggers": 3,
+    "negative_triggers_per_hour": 15.297450424929178,
+    "mixed_unmatched_triggers": 0,
+    "median_detection_from_clip_start_ms": 1000.0
+  },
+  "selected": {
+    "hop_ms": 250,
+    "trigger": {
+      "weak_margin": null,
+      "strong_margin": 5,
+      "confirm_windows": 2,
+      "rearm_windows": 2
+    },
+    "target_clips": 64,
+    "target_hits": 40,
+    "negative_triggers": 3,
+    "negative_triggers_per_hour": 15.297450424929178,
+    "mixed_unmatched_triggers": 0,
+    "median_detection_from_clip_start_ms": 1000.0
+  },
+  "candidates": [
+    {
+      "hop_ms": 250,
+      "trigger": {
+        "weak_margin": null,
+        "strong_margin": null,
+        "confirm_windows": 2,
+        "rearm_windows": 2
+      },
+      "target_clips": 64,
+      "target_hits": 37,
+      "negative_triggers": 3,
+      "negative_triggers_per_hour": 15.297450424929178,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 250,
+      "trigger": {
+        "weak_margin": null,
+        "strong_margin": null,
+        "confirm_windows": 2,
+        "rearm_windows": 2
+      },
+      "target_clips": 64,
+      "target_hits": 37,
+      "negative_triggers": 3,
+      "negative_triggers_per_hour": 15.297450424929178,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 250,
+      "trigger": {
+        "weak_margin": null,
+        "strong_margin": 3,
+        "confirm_windows": 2,
+        "rearm_windows": 2
+      },
+      "target_clips": 64,
+      "target_hits": 41,
+      "negative_triggers": 10,
+      "negative_triggers_per_hour": 50.991501416430594,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 250,
+      "trigger": {
+        "weak_margin": null,
+        "strong_margin": 5,
+        "confirm_windows": 2,
+        "rearm_windows": 2
+      },
+      "target_clips": 64,
+      "target_hits": 40,
+      "negative_triggers": 3,
+      "negative_triggers_per_hour": 15.297450424929178,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 250,
+      "trigger": {
+        "weak_margin": null,
+        "strong_margin": 7,
+        "confirm_windows": 2,
+        "rearm_windows": 2
+      },
+      "target_clips": 64,
+      "target_hits": 37,
+      "negative_triggers": 3,
+      "negative_triggers_per_hour": 15.297450424929178,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 250,
+      "trigger": {
+        "weak_margin": null,
+        "strong_margin": 9,
+        "confirm_windows": 2,
+        "rearm_windows": 2
+      },
+      "target_clips": 64,
+      "target_hits": 37,
+      "negative_triggers": 3,
+      "negative_triggers_per_hour": 15.297450424929178,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 250,
+      "trigger": {
+        "weak_margin": null,
+        "strong_margin": 12,
+        "confirm_windows": 2,
+        "rearm_windows": 2
+      },
+      "target_clips": 64,
+      "target_hits": 37,
+      "negative_triggers": 3,
+      "negative_triggers_per_hour": 15.297450424929178,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 250,
+      "trigger": {
+        "weak_margin": -2,
+        "strong_margin": null,
+        "confirm_windows": 2,
+        "rearm_windows": 2
+      },
+      "target_clips": 64,
+      "target_hits": 49,
+      "negative_triggers": 18,
+      "negative_triggers_per_hour": 91.78470254957507,
+      "mixed_unmatched_triggers": 2,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 250,
+      "trigger": {
+        "weak_margin": -2,
+        "strong_margin": 3,
+        "confirm_windows": 2,
+        "rearm_windows": 2
+      },
+      "target_clips": 64,
+      "target_hits": 51,
+      "negative_triggers": 22,
+      "negative_triggers_per_hour": 112.1813031161473,
+      "mixed_unmatched_triggers": 2,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 250,
+      "trigger": {
+        "weak_margin": -2,
+        "strong_margin": 5,
+        "confirm_windows": 2,
+        "rearm_windows": 2
+      },
+      "target_clips": 64,
+      "target_hits": 50,
+      "negative_triggers": 18,
+      "negative_triggers_per_hour": 91.78470254957507,
+      "mixed_unmatched_triggers": 2,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 250,
+      "trigger": {
+        "weak_margin": -2,
+        "strong_margin": 7,
+        "confirm_windows": 2,
+        "rearm_windows": 2
+      },
+      "target_clips": 64,
+      "target_hits": 49,
+      "negative_triggers": 18,
+      "negative_triggers_per_hour": 91.78470254957507,
+      "mixed_unmatched_triggers": 2,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 250,
+      "trigger": {
+        "weak_margin": -2,
+        "strong_margin": 9,
+        "confirm_windows": 2,
+        "rearm_windows": 2
+      },
+      "target_clips": 64,
+      "target_hits": 49,
+      "negative_triggers": 18,
+      "negative_triggers_per_hour": 91.78470254957507,
+      "mixed_unmatched_triggers": 2,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 250,
+      "trigger": {
+        "weak_margin": -2,
+        "strong_margin": 12,
+        "confirm_windows": 2,
+        "rearm_windows": 2
+      },
+      "target_clips": 64,
+      "target_hits": 49,
+      "negative_triggers": 18,
+      "negative_triggers_per_hour": 91.78470254957507,
+      "mixed_unmatched_triggers": 2,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 250,
+      "trigger": {
+        "weak_margin": 0,
+        "strong_margin": null,
+        "confirm_windows": 2,
+        "rearm_windows": 2
+      },
+      "target_clips": 64,
+      "target_hits": 41,
+      "negative_triggers": 5,
+      "negative_triggers_per_hour": 25.495750708215297,
+      "mixed_unmatched_triggers": 1,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 250,
+      "trigger": {
+        "weak_margin": 0,
+        "strong_margin": 3,
+        "confirm_windows": 2,
+        "rearm_windows": 2
+      },
+      "target_clips": 64,
+      "target_hits": 44,
+      "negative_triggers": 11,
+      "negative_triggers_per_hour": 56.09065155807365,
+      "mixed_unmatched_triggers": 1,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 250,
+      "trigger": {
+        "weak_margin": 0,
+        "strong_margin": 5,
+        "confirm_windows": 2,
+        "rearm_windows": 2
+      },
+      "target_clips": 64,
+      "target_hits": 43,
+      "negative_triggers": 5,
+      "negative_triggers_per_hour": 25.495750708215297,
+      "mixed_unmatched_triggers": 1,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 250,
+      "trigger": {
+        "weak_margin": 0,
+        "strong_margin": 7,
+        "confirm_windows": 2,
+        "rearm_windows": 2
+      },
+      "target_clips": 64,
+      "target_hits": 41,
+      "negative_triggers": 5,
+      "negative_triggers_per_hour": 25.495750708215297,
+      "mixed_unmatched_triggers": 1,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 250,
+      "trigger": {
+        "weak_margin": 0,
+        "strong_margin": 9,
+        "confirm_windows": 2,
+        "rearm_windows": 2
+      },
+      "target_clips": 64,
+      "target_hits": 41,
+      "negative_triggers": 5,
+      "negative_triggers_per_hour": 25.495750708215297,
+      "mixed_unmatched_triggers": 1,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 250,
+      "trigger": {
+        "weak_margin": 0,
+        "strong_margin": 12,
+        "confirm_windows": 2,
+        "rearm_windows": 2
+      },
+      "target_clips": 64,
+      "target_hits": 41,
+      "negative_triggers": 5,
+      "negative_triggers_per_hour": 25.495750708215297,
+      "mixed_unmatched_triggers": 1,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 250,
+      "trigger": {
+        "weak_margin": 2,
+        "strong_margin": null,
+        "confirm_windows": 2,
+        "rearm_windows": 2
+      },
+      "target_clips": 64,
+      "target_hits": 30,
+      "negative_triggers": 0,
+      "negative_triggers_per_hour": 0.0,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1250.0
+    },
+    {
+      "hop_ms": 250,
+      "trigger": {
+        "weak_margin": 2,
+        "strong_margin": 3,
+        "confirm_windows": 2,
+        "rearm_windows": 2
+      },
+      "target_clips": 64,
+      "target_hits": 40,
+      "negative_triggers": 8,
+      "negative_triggers_per_hour": 40.79320113314448,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 250,
+      "trigger": {
+        "weak_margin": 2,
+        "strong_margin": 5,
+        "confirm_windows": 2,
+        "rearm_windows": 2
+      },
+      "target_clips": 64,
+      "target_hits": 34,
+      "negative_triggers": 0,
+      "negative_triggers_per_hour": 0.0,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 250,
+      "trigger": {
+        "weak_margin": 2,
+        "strong_margin": 7,
+        "confirm_windows": 2,
+        "rearm_windows": 2
+      },
+      "target_clips": 64,
+      "target_hits": 30,
+      "negative_triggers": 0,
+      "negative_triggers_per_hour": 0.0,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 250,
+      "trigger": {
+        "weak_margin": 2,
+        "strong_margin": 9,
+        "confirm_windows": 2,
+        "rearm_windows": 2
+      },
+      "target_clips": 64,
+      "target_hits": 30,
+      "negative_triggers": 0,
+      "negative_triggers_per_hour": 0.0,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1125.0
+    },
+    {
+      "hop_ms": 250,
+      "trigger": {
+        "weak_margin": 2,
+        "strong_margin": 12,
+        "confirm_windows": 2,
+        "rearm_windows": 2
+      },
+      "target_clips": 64,
+      "target_hits": 30,
+      "negative_triggers": 0,
+      "negative_triggers_per_hour": 0.0,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1250.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": null,
+        "strong_margin": null,
+        "confirm_windows": 2,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 43,
+      "negative_triggers": 14,
+      "negative_triggers_per_hour": 71.38810198300283,
+      "mixed_unmatched_triggers": 1,
+      "median_detection_from_clip_start_ms": 875.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": null,
+        "strong_margin": 3,
+        "confirm_windows": 2,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 47,
+      "negative_triggers": 19,
+      "negative_triggers_per_hour": 96.88385269121812,
+      "mixed_unmatched_triggers": 1,
+      "median_detection_from_clip_start_ms": 875.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": null,
+        "strong_margin": 5,
+        "confirm_windows": 2,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 44,
+      "negative_triggers": 14,
+      "negative_triggers_per_hour": 71.38810198300283,
+      "mixed_unmatched_triggers": 1,
+      "median_detection_from_clip_start_ms": 875.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": null,
+        "strong_margin": 7,
+        "confirm_windows": 2,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 43,
+      "negative_triggers": 14,
+      "negative_triggers_per_hour": 71.38810198300283,
+      "mixed_unmatched_triggers": 1,
+      "median_detection_from_clip_start_ms": 875.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": null,
+        "strong_margin": 9,
+        "confirm_windows": 2,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 43,
+      "negative_triggers": 14,
+      "negative_triggers_per_hour": 71.38810198300283,
+      "mixed_unmatched_triggers": 1,
+      "median_detection_from_clip_start_ms": 875.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": null,
+        "strong_margin": 12,
+        "confirm_windows": 2,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 43,
+      "negative_triggers": 14,
+      "negative_triggers_per_hour": 71.38810198300283,
+      "mixed_unmatched_triggers": 1,
+      "median_detection_from_clip_start_ms": 875.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": -2,
+        "strong_margin": null,
+        "confirm_windows": 2,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 58,
+      "negative_triggers": 44,
+      "negative_triggers_per_hour": 224.3626062322946,
+      "mixed_unmatched_triggers": 5,
+      "median_detection_from_clip_start_ms": 875.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": -2,
+        "strong_margin": 3,
+        "confirm_windows": 2,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 59,
+      "negative_triggers": 45,
+      "negative_triggers_per_hour": 229.46175637393767,
+      "mixed_unmatched_triggers": 5,
+      "median_detection_from_clip_start_ms": 875.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": -2,
+        "strong_margin": 5,
+        "confirm_windows": 2,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 58,
+      "negative_triggers": 44,
+      "negative_triggers_per_hour": 224.3626062322946,
+      "mixed_unmatched_triggers": 5,
+      "median_detection_from_clip_start_ms": 875.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": -2,
+        "strong_margin": 7,
+        "confirm_windows": 2,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 58,
+      "negative_triggers": 44,
+      "negative_triggers_per_hour": 224.3626062322946,
+      "mixed_unmatched_triggers": 5,
+      "median_detection_from_clip_start_ms": 875.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": -2,
+        "strong_margin": 9,
+        "confirm_windows": 2,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 58,
+      "negative_triggers": 44,
+      "negative_triggers_per_hour": 224.3626062322946,
+      "mixed_unmatched_triggers": 5,
+      "median_detection_from_clip_start_ms": 875.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": -2,
+        "strong_margin": 12,
+        "confirm_windows": 2,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 58,
+      "negative_triggers": 44,
+      "negative_triggers_per_hour": 224.3626062322946,
+      "mixed_unmatched_triggers": 5,
+      "median_detection_from_clip_start_ms": 875.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": 0,
+        "strong_margin": null,
+        "confirm_windows": 2,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 47,
+      "negative_triggers": 19,
+      "negative_triggers_per_hour": 96.88385269121812,
+      "mixed_unmatched_triggers": 2,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": 0,
+        "strong_margin": 3,
+        "confirm_windows": 2,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 50,
+      "negative_triggers": 23,
+      "negative_triggers_per_hour": 117.28045325779037,
+      "mixed_unmatched_triggers": 2,
+      "median_detection_from_clip_start_ms": 875.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": 0,
+        "strong_margin": 5,
+        "confirm_windows": 2,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 47,
+      "negative_triggers": 19,
+      "negative_triggers_per_hour": 96.88385269121812,
+      "mixed_unmatched_triggers": 2,
+      "median_detection_from_clip_start_ms": 875.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": 0,
+        "strong_margin": 7,
+        "confirm_windows": 2,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 47,
+      "negative_triggers": 19,
+      "negative_triggers_per_hour": 96.88385269121812,
+      "mixed_unmatched_triggers": 2,
+      "median_detection_from_clip_start_ms": 875.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": 0,
+        "strong_margin": 9,
+        "confirm_windows": 2,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 47,
+      "negative_triggers": 19,
+      "negative_triggers_per_hour": 96.88385269121812,
+      "mixed_unmatched_triggers": 2,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": 0,
+        "strong_margin": 12,
+        "confirm_windows": 2,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 47,
+      "negative_triggers": 19,
+      "negative_triggers_per_hour": 96.88385269121812,
+      "mixed_unmatched_triggers": 2,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": 2,
+        "strong_margin": null,
+        "confirm_windows": 2,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 40,
+      "negative_triggers": 6,
+      "negative_triggers_per_hour": 30.594900849858355,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": 2,
+        "strong_margin": 3,
+        "confirm_windows": 2,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 45,
+      "negative_triggers": 16,
+      "negative_triggers_per_hour": 81.58640226628896,
+      "mixed_unmatched_triggers": 1,
+      "median_detection_from_clip_start_ms": 875.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": 2,
+        "strong_margin": 5,
+        "confirm_windows": 2,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 42,
+      "negative_triggers": 6,
+      "negative_triggers_per_hour": 30.594900849858355,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": 2,
+        "strong_margin": 7,
+        "confirm_windows": 2,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 40,
+      "negative_triggers": 6,
+      "negative_triggers_per_hour": 30.594900849858355,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": 2,
+        "strong_margin": 9,
+        "confirm_windows": 2,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 40,
+      "negative_triggers": 6,
+      "negative_triggers_per_hour": 30.594900849858355,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": 2,
+        "strong_margin": 12,
+        "confirm_windows": 2,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 40,
+      "negative_triggers": 6,
+      "negative_triggers_per_hour": 30.594900849858355,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": null,
+        "strong_margin": null,
+        "confirm_windows": 3,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 37,
+      "negative_triggers": 4,
+      "negative_triggers_per_hour": 20.39660056657224,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": null,
+        "strong_margin": 3,
+        "confirm_windows": 3,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 44,
+      "negative_triggers": 15,
+      "negative_triggers_per_hour": 76.48725212464589,
+      "mixed_unmatched_triggers": 1,
+      "median_detection_from_clip_start_ms": 875.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": null,
+        "strong_margin": 5,
+        "confirm_windows": 3,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 40,
+      "negative_triggers": 4,
+      "negative_triggers_per_hour": 20.39660056657224,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": null,
+        "strong_margin": 7,
+        "confirm_windows": 3,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 37,
+      "negative_triggers": 4,
+      "negative_triggers_per_hour": 20.39660056657224,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": null,
+        "strong_margin": 9,
+        "confirm_windows": 3,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 37,
+      "negative_triggers": 4,
+      "negative_triggers_per_hour": 20.39660056657224,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": null,
+        "strong_margin": 12,
+        "confirm_windows": 3,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 37,
+      "negative_triggers": 4,
+      "negative_triggers_per_hour": 20.39660056657224,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": -2,
+        "strong_margin": null,
+        "confirm_windows": 3,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 53,
+      "negative_triggers": 24,
+      "negative_triggers_per_hour": 122.37960339943342,
+      "mixed_unmatched_triggers": 2,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": -2,
+        "strong_margin": 3,
+        "confirm_windows": 3,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 54,
+      "negative_triggers": 27,
+      "negative_triggers_per_hour": 137.67705382436262,
+      "mixed_unmatched_triggers": 3,
+      "median_detection_from_clip_start_ms": 875.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": -2,
+        "strong_margin": 5,
+        "confirm_windows": 3,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 53,
+      "negative_triggers": 24,
+      "negative_triggers_per_hour": 122.37960339943342,
+      "mixed_unmatched_triggers": 2,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": -2,
+        "strong_margin": 7,
+        "confirm_windows": 3,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 53,
+      "negative_triggers": 24,
+      "negative_triggers_per_hour": 122.37960339943342,
+      "mixed_unmatched_triggers": 2,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": -2,
+        "strong_margin": 9,
+        "confirm_windows": 3,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 53,
+      "negative_triggers": 24,
+      "negative_triggers_per_hour": 122.37960339943342,
+      "mixed_unmatched_triggers": 2,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": -2,
+        "strong_margin": 12,
+        "confirm_windows": 3,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 53,
+      "negative_triggers": 24,
+      "negative_triggers_per_hour": 122.37960339943342,
+      "mixed_unmatched_triggers": 2,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": 0,
+        "strong_margin": null,
+        "confirm_windows": 3,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 42,
+      "negative_triggers": 7,
+      "negative_triggers_per_hour": 35.69405099150141,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": 0,
+        "strong_margin": 3,
+        "confirm_windows": 3,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 46,
+      "negative_triggers": 16,
+      "negative_triggers_per_hour": 81.58640226628896,
+      "mixed_unmatched_triggers": 1,
+      "median_detection_from_clip_start_ms": 875.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": 0,
+        "strong_margin": 5,
+        "confirm_windows": 3,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 43,
+      "negative_triggers": 7,
+      "negative_triggers_per_hour": 35.69405099150141,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": 0,
+        "strong_margin": 7,
+        "confirm_windows": 3,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 42,
+      "negative_triggers": 7,
+      "negative_triggers_per_hour": 35.69405099150141,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": 0,
+        "strong_margin": 9,
+        "confirm_windows": 3,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 42,
+      "negative_triggers": 7,
+      "negative_triggers_per_hour": 35.69405099150141,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": 0,
+        "strong_margin": 12,
+        "confirm_windows": 3,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 42,
+      "negative_triggers": 7,
+      "negative_triggers_per_hour": 35.69405099150141,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": 2,
+        "strong_margin": null,
+        "confirm_windows": 3,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 32,
+      "negative_triggers": 2,
+      "negative_triggers_per_hour": 10.19830028328612,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1125.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": 2,
+        "strong_margin": 3,
+        "confirm_windows": 3,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 44,
+      "negative_triggers": 15,
+      "negative_triggers_per_hour": 76.48725212464589,
+      "mixed_unmatched_triggers": 1,
+      "median_detection_from_clip_start_ms": 875.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": 2,
+        "strong_margin": 5,
+        "confirm_windows": 3,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 37,
+      "negative_triggers": 2,
+      "negative_triggers_per_hour": 10.19830028328612,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": 2,
+        "strong_margin": 7,
+        "confirm_windows": 3,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 33,
+      "negative_triggers": 2,
+      "negative_triggers_per_hour": 10.19830028328612,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": 2,
+        "strong_margin": 9,
+        "confirm_windows": 3,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 32,
+      "negative_triggers": 2,
+      "negative_triggers_per_hour": 10.19830028328612,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1062.5
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": 2,
+        "strong_margin": 12,
+        "confirm_windows": 3,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 32,
+      "negative_triggers": 2,
+      "negative_triggers_per_hour": 10.19830028328612,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1125.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": null,
+        "strong_margin": null,
+        "confirm_windows": 4,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 30,
+      "negative_triggers": 2,
+      "negative_triggers_per_hour": 10.19830028328612,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1125.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": null,
+        "strong_margin": 3,
+        "confirm_windows": 4,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 44,
+      "negative_triggers": 15,
+      "negative_triggers_per_hour": 76.48725212464589,
+      "mixed_unmatched_triggers": 1,
+      "median_detection_from_clip_start_ms": 875.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": null,
+        "strong_margin": 5,
+        "confirm_windows": 4,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 37,
+      "negative_triggers": 2,
+      "negative_triggers_per_hour": 10.19830028328612,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": null,
+        "strong_margin": 7,
+        "confirm_windows": 4,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 30,
+      "negative_triggers": 2,
+      "negative_triggers_per_hour": 10.19830028328612,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": null,
+        "strong_margin": 9,
+        "confirm_windows": 4,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 30,
+      "negative_triggers": 2,
+      "negative_triggers_per_hour": 10.19830028328612,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1125.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": null,
+        "strong_margin": 12,
+        "confirm_windows": 4,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 30,
+      "negative_triggers": 2,
+      "negative_triggers_per_hour": 10.19830028328612,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1125.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": -2,
+        "strong_margin": null,
+        "confirm_windows": 4,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 44,
+      "negative_triggers": 9,
+      "negative_triggers_per_hour": 45.892351274787536,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1125.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": -2,
+        "strong_margin": 3,
+        "confirm_windows": 4,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 49,
+      "negative_triggers": 18,
+      "negative_triggers_per_hour": 91.78470254957507,
+      "mixed_unmatched_triggers": 1,
+      "median_detection_from_clip_start_ms": 875.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": -2,
+        "strong_margin": 5,
+        "confirm_windows": 4,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 46,
+      "negative_triggers": 9,
+      "negative_triggers_per_hour": 45.892351274787536,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": -2,
+        "strong_margin": 7,
+        "confirm_windows": 4,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 44,
+      "negative_triggers": 9,
+      "negative_triggers_per_hour": 45.892351274787536,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1125.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": -2,
+        "strong_margin": 9,
+        "confirm_windows": 4,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 44,
+      "negative_triggers": 9,
+      "negative_triggers_per_hour": 45.892351274787536,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1125.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": -2,
+        "strong_margin": 12,
+        "confirm_windows": 4,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 44,
+      "negative_triggers": 9,
+      "negative_triggers_per_hour": 45.892351274787536,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1125.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": 0,
+        "strong_margin": null,
+        "confirm_windows": 4,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 35,
+      "negative_triggers": 3,
+      "negative_triggers_per_hour": 15.297450424929178,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1125.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": 0,
+        "strong_margin": 3,
+        "confirm_windows": 4,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 45,
+      "negative_triggers": 15,
+      "negative_triggers_per_hour": 76.48725212464589,
+      "mixed_unmatched_triggers": 1,
+      "median_detection_from_clip_start_ms": 875.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": 0,
+        "strong_margin": 5,
+        "confirm_windows": 4,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 39,
+      "negative_triggers": 3,
+      "negative_triggers_per_hour": 15.297450424929178,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": 0,
+        "strong_margin": 7,
+        "confirm_windows": 4,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 35,
+      "negative_triggers": 3,
+      "negative_triggers_per_hour": 15.297450424929178,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1125.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": 0,
+        "strong_margin": 9,
+        "confirm_windows": 4,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 35,
+      "negative_triggers": 3,
+      "negative_triggers_per_hour": 15.297450424929178,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1125.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": 0,
+        "strong_margin": 12,
+        "confirm_windows": 4,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 35,
+      "negative_triggers": 3,
+      "negative_triggers_per_hour": 15.297450424929178,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1125.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": 2,
+        "strong_margin": null,
+        "confirm_windows": 4,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 25,
+      "negative_triggers": 0,
+      "negative_triggers_per_hour": 0.0,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1250.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": 2,
+        "strong_margin": 3,
+        "confirm_windows": 4,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 44,
+      "negative_triggers": 15,
+      "negative_triggers_per_hour": 76.48725212464589,
+      "mixed_unmatched_triggers": 1,
+      "median_detection_from_clip_start_ms": 875.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": 2,
+        "strong_margin": 5,
+        "confirm_windows": 4,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 35,
+      "negative_triggers": 1,
+      "negative_triggers_per_hour": 5.09915014164306,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": 2,
+        "strong_margin": 7,
+        "confirm_windows": 4,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 27,
+      "negative_triggers": 0,
+      "negative_triggers_per_hour": 0.0,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1000.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": 2,
+        "strong_margin": 9,
+        "confirm_windows": 4,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 25,
+      "negative_triggers": 0,
+      "negative_triggers_per_hour": 0.0,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1125.0
+    },
+    {
+      "hop_ms": 125,
+      "trigger": {
+        "weak_margin": 2,
+        "strong_margin": 12,
+        "confirm_windows": 4,
+        "rearm_windows": 4
+      },
+      "target_clips": 64,
+      "target_hits": 25,
+      "negative_triggers": 0,
+      "negative_triggers_per_hour": 0.0,
+      "mixed_unmatched_triggers": 0,
+      "median_detection_from_clip_start_ms": 1250.0
+    }
+  ]
+}

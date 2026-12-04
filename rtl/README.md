@@ -21,6 +21,8 @@
 
 读 `epv32_epv.v` 时会看到端口 `i_gpr2`：它在核侧由前递结果 `fwd2` 驱动，但单元内部不消费它，只被 `wire _unused_ok = &{1'b0, i_gpr2, 1'b0};` 吃掉以免 lint 报未使用信号。文件里那段注释把它定性为「已证明惰性的预留接口」并写明了保留理由，这是刻意的形状，不是漏连的 bug——别顺手去「修」它，删它要动核侧连线而没有任何收益。
 
+PYNQ-Z2 使用 `rtl/board/epv32_pynq_top.v`，构建入口见 [PYNQ-Z2](../flow/pynq_z2/README.md)。
+
 ## 读这个目录的正确顺序
 
 1. `epv32_defs.vh` —— 先拿到编码表与地址图，后面每一份文件都在引用它。
@@ -35,8 +37,7 @@
 
 ## 不在这个目录里／容易误以为在这里
 
-- **同名副本不是源码。** `results/pnr/*/rtl/` 下面确实有 `epv32_core.v` 这些名字，那是那一臂综合时逐字节拷进去的输入快照，用来证明「这一趟吃进去的是什么」。改这里不会改到行为，反过来也一样。
-- **生成物在别处。** `build/sim/`、`build/sim_assert/`、`build/sim_cov/` 里的 C++ 与可执行文件由 `flow/build_sim.sh` 生成；`results/synth/`、`results/pnr/` 里的统计表由 `tools/synth_archive.py`、`tools/pnr_archive.py` 汇综。本目录不含任何脚本或产物。
+- **生成物在别处。** `build/sim/`、`build/sim_assert/`、`build/sim_cov/` 里的 C++ 与可执行文件由 `flow/build_sim.sh` 生成；`results/synth/` 由 `tools/synth_archive.py` 汇总。本目录不含任何脚本或产物。
 - **模型与台架不在这里。** Verilator 测试台是 `tb/sim_main.cpp`，黄金指令集模型是 `tb/golden/epv_iss.py`，软件侧的编码镜像是 `sw/inc/epv32_hw.h`。它们与 `epv32_defs.vh` 的一致性是一条门禁（`tools/check_encoding_consistency.py`），不是人工约定。
-- **没有 SystemVerilog / UVM，也没有额外的功能顶层。** 源码只有 `.v` 与 `.vh` 两种后缀（这份说明不是源码）；`epv32_soc` 是交付的仿真顶层，`synth_wrappers.v` 里的顶层只是面积档封装。
+- **顶层。** 源码只有 `.v` 与 `.vh` 两种后缀（这份说明不是源码）；`epv32_soc` 是交付的仿真顶层，`synth_wrappers.v` 里的顶层只是面积档封装。
 - **`synth_wrappers.v` 不在仿真新鲜度的账上。** `flow/run_all.py` 构建仿真器那一步把它排除在源文件集合之外（它只被综合脚本读），所以改它不会让仿真归档判过期；反过来说，「这份文件动了」也不构成一次微架构改动。

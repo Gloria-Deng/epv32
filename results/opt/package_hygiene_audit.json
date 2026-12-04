@@ -1,0 +1,329 @@
+{
+  "generated_utc": "2026-11-28T10:36:16.980388+00:00",
+  "after_gitignore": {
+    "files": 190,
+    "bytes": 5411398
+  },
+  "ignored": {
+    "files": 3687,
+    "bytes": 6752036903,
+    "largest": [
+      {
+        "path": "results/wave/nncifar_sync_wave.vcd",
+        "bytes": 3521442936
+      },
+      {
+        "path": "results/trace/nn_cifar_traceref.txt",
+        "bytes": 846786031
+      },
+      {
+        "path": "results/wave/epv_dbg.vcd",
+        "bytes": 159940692
+      },
+      {
+        "path": "results/wave/epv_sync_dbg.vcd",
+        "bytes": 159916169
+      },
+      {
+        "path": "submission/results/trace/nn_cifar.txt.gz",
+        "bytes": 50624457
+      },
+      {
+        "path": "results/wave/board_dbg2.vcd",
+        "bytes": 18081153
+      },
+      {
+        "path": "submission/results/trace/nn_net_epvisco.txt.gz",
+        "bytes": 7552239
+      },
+      {
+        "path": "submission/results/trace/nn_net.txt.gz",
+        "bytes": 7552231
+      },
+      {
+        "path": "results/wave/board_dbg3.vcd",
+        "bytes": 6827653
+      },
+      {
+        "path": "results/wave/board_dbg4.vcd",
+        "bytes": 5472106
+      }
+    ]
+  },
+  "remaining_by_topdir": {
+    "<root>": {
+      "files": 1,
+      "bytes": 205232
+    },
+    "flow": {
+      "files": 2,
+      "bytes": 17304
+    },
+    "results": {
+      "files": 181,
+      "bytes": 5161989
+    },
+    "rtl": {
+      "files": 2,
+      "bytes": 14504
+    },
+    "sw": {
+      "files": 3,
+      "bytes": 4895
+    },
+    "tb": {
+      "files": 1,
+      "bytes": 7474
+    }
+  },
+  "remaining_files": [
+    {
+      "path": "results/trace/epv_selftest_asyncbd.txt",
+      "bytes": 692399
+    },
+    {
+      "path": "contact.png",
+      "bytes": 205232
+    },
+    {
+      "path": "results/trace/epv_selftest_memsync0.txt",
+      "bytes": 57645
+    },
+    {
+      "path": "results/trace/rv32ui__sw_memsync0.txt",
+      "bytes": 9734
+    },
+    {
+      "path": "results/trace/rv32ui__and_memsync0.txt",
+      "bytes": 9095
+    },
+    {
+      "path": "results/opt/requirements_checklist.md",
+      "bytes": 8712
+    },
+    {
+      "path": "results/trace/rv32ui__add_memsync0.txt",
+      "bytes": 8440
+    },
+    {
+      "path": "results/trace/rv32ui__sb_memsync0.txt",
+      "bytes": 8371
+    },
+    {
+      "path": "tb/sim_board.cpp",
+      "bytes": 7474
+    },
+    {
+      "path": "results/sim/build_board.log",
+      "bytes": 5843
+    },
+    {
+      "path": "results/trace/rv32ui__lb_memsync0.txt",
+      "bytes": 4992
+    },
+    {
+      "path": "results/opt/baseline.json",
+      "bytes": 4593
+    },
+    {
+      "path": "results/trace/rv32ui__beq_memsync0.txt",
+      "bytes": 4588
+    },
+    {
+      "path": "results/sim/nn_cifar_traceref.json",
+      "bytes": 2610
+    },
+    {
+      "path": "results/sim/nn_cifar_asyncref.json",
+      "bytes": 2547
+    },
+    {
+      "path": "results/sim/epv_selftest_asyncbd.json",
+      "bytes": 2260
+    },
+    {
+      "path": "results/sim/epv_selftest_memsync0.json",
+      "bytes": 2246
+    },
+    {
+      "path": "results/sim/epv_selftest_dbg4.json",
+      "bytes": 2164
+    },
+    {
+      "path": "results/sim/rv32ui__add_memsync0.json",
+      "bytes": 2154
+    },
+    {
+      "path": "results/sim/rv32ui__and_memsync0.json",
+      "bytes": 2154
+    },
+    {
+      "path": "results/sim/rv32ui__beq_memsync0.json",
+      "bytes": 2154
+    },
+    {
+      "path": "results/sim/rv32ui__jal_memsync0.json",
+      "bytes": 2152
+    },
+    {
+      "path": "results/sim/rv32ui__lb_memsync0.json",
+      "bytes": 2150
+    },
+    {
+      "path": "results/sim/rv32ui__sb_memsync0.json",
+      "bytes": 2150
+    },
+    {
+      "path": "results/sim/rv32ui__sw_memsync0.json",
+      "bytes": 2150
+    },
+    {
+      "path": "results/sim/epv_selftest_dbg5.json",
+      "bytes": 2127
+    },
+    {
+      "path": "results/sim/rv32ui__ld_st_dbg3.json",
+      "bytes": 2047
+    },
+    {
+      "path": "results/sim/rv32ui__ld_st_dbg4.json",
+      "bytes": 2047
+    },
+    {
+      "path": "results/sim/rv32ui__beq_dbg4.json",
+      "bytes": 2035
+    },
+    {
+      "path": "results/sim/rv32ui__jal_dbg4.json",
+      "bytes": 2034
+    },
+    {
+      "path": "results/sim/rv32ui__lw_dbg4.json",
+      "bytes": 2031
+    },
+    {
+      "path": "results/sim/rv32ui__sb_dbg2.json",
+      "bytes": 2031
+    },
+    {
+      "path": "results/sim/rv32ui__sb_dbg3.json",
+      "bytes": 2031
+    },
+    {
+      "path": "results/sim/rv32ui__sb_dbg4.json",
+      "bytes": 2031
+    },
+    {
+      "path": "results/sim/rv32ui__sh_dbg3.json",
+      "bytes": 2031
+    },
+    {
+      "path": "results/sim/rv32ui__sh_dbg4.json",
+      "bytes": 2031
+    },
+    {
+      "path": "results/sim/rv32ui__sw_dbg3.json",
+      "bytes": 2031
+    },
+    {
+      "path": "results/sim/rv32ui__sw_dbg4.json",
+      "bytes": 2031
+    },
+    {
+      "path": "flow/build_sim_board.sh",
+      "bytes": 1802
+    },
+    {
+      "path": "results/opt/baseline_audit.md",
+      "bytes": 1656
+    },
+    {
+      "path": "results/trace/rv32ui__jal_memsync0.txt",
+      "bytes": 1596
+    },
+    {
+      "path": "results/compliance/rv32ui_dbg4.json",
+      "bytes": 1383
+    },
+    {
+      "path": "results/compliance/rv32ui_memsync0.json",
+      "bytes": 1042
+    },
+    {
+      "path": "results/sim/sync_nn_run.log",
+      "bytes": 925
+    },
+    {
+      "path": "results/compliance/rv32ui_dbg3.json",
+      "bytes": 856
+    },
+    {
+      "path": "results/sim/sync_nncifar_run.log",
+      "bytes": 337
+    },
+    {
+      "path": "results/compliance/rv32ui_dbg2.json",
+      "bytes": 329
+    },
+    {
+      "path": "results/sim/async_pair2.log",
+      "bytes": 241
+    },
+    {
+      "path": "results/sim/dbg.json",
+      "bytes": 222
+    },
+    {
+      "path": "results/sim/async_pair_run.log",
+      "bytes": 158
+    },
+    {
+      "path": "results/sim/sync_rv32ui_run.log",
+      "bytes": 89
+    },
+    {
+      "path": "results/async_pair_run.log",
+      "bytes": 88
+    }
+  ],
+  "policy": "不删除盘上证据；.gitignore 只阻止临时波形、崩溃转储和排版工作区进入提交面。剩余新源码/比特流/JSON 由总控逐项验收后显式纳入。",
+  "all_untracked_including_ignored": {
+    "files": 3877,
+    "bytes": 6757448301
+  },
+  "baseline_visible_before_new_rules": {
+    "files": 326,
+    "bytes": 6587285577,
+    "source": "2026-11-28 优化前审计"
+  },
+  "ignored_by_new_rules_estimate": {
+    "files": 136,
+    "bytes": 6581874179
+  },
+  "submission_dry_run": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 python flow/make_submission_package.py",
+    "files": 3434,
+    "mib": 202.3,
+    "dropped": 3865,
+    "dropped_mib": 6749.7,
+    "cited_paths": 332,
+    "preexisting_dangling": 6,
+    "problems": 0,
+    "note": "打包器显式排除与 .gitignore 相同的大体积调试件；dry-run 未写 submission/。"
+  },
+  "submission_selftest": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 python flow/make_submission_package.py --selftest",
+    "passed": 7,
+    "total": 7,
+    "verdict": "OK",
+    "covers": [
+      "family-denominator",
+      "dangling-citation",
+      "no-verdict",
+      "byte-drift",
+      "mtime-lost",
+      "rule-inert",
+      "debug-artifact-exclusion"
+    ]
+  }
+}

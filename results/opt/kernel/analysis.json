@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "n_arms": 11,
+  "n_pass": 11,
+  "control_cycles": 2271576,
+  "best_arm": "vmac_bcast16",
+  "best_cycles": 888168,
+  "speedup_vs_control": 2.557597,
+  "ranking": [
+    {
+      "arm": "vmac_bcast16_tail",
+      "cycles": 888072,
+      "speedup_vs_control": 2.557874,
+      "cpi": 1.723073
+    },
+    {
+      "arm": "vmac_bcast16",
+      "cycles": 888168,
+      "speedup_vs_control": 2.557597,
+      "cpi": 1.722939
+    },
+    {
+      "arm": "vmac_bcast8",
+      "cycles": 1188168,
+      "speedup_vs_control": 1.911831,
+      "cpi": 1.587832
+    },
+    {
+      "arm": "vmac_bcast16_pad16",
+      "cycles": 1636968,
+      "speedup_vs_control": 1.387673,
+      "cpi": 1.789881
+    },
+    {
+      "arm": "vmac_bcast4",
+      "cycles": 1743552,
+      "speedup_vs_control": 1.302844,
+      "cpi": 1.481886
+    },
+    {
+      "arm": "dot8_nhwc",
+      "cycles": 1984776,
+      "speedup_vs_control": 1.1445,
+      "cpi": 1.614048
+    },
+    {
+      "arm": "control16",
+      "cycles": 2271576,
+      "speedup_vs_control": 1.0,
+      "cpi": 1.583501
+    },
+    {
+      "arm": "dot4_ws_x4",
+      "cycles": 2322216,
+      "speedup_vs_control": 0.978193,
+      "cpi": 1.392396
+    },
+    {
+      "arm": "dot4_nhwc",
+      "cycles": 2335704,
+      "speedup_vs_control": 0.972544,
+      "cpi": 1.553532
+    },
+    {
+      "arm": "dot4_oc_major",
+      "cycles": 2451864,
+      "speedup_vs_control": 0.926469,
+      "cpi": 1.547214
+    },
+    {
+      "arm": "vmac_joint_space_channel",
+      "cycles": 10626024,
+      "speedup_vs_control": 0.213775,
+      "cpi": 1.194097
+    }
+  ],
+  "negative_results": [
+    {
+      "arm": "vmac_bcast16_pad16",
+      "epv_cycles": 1636968,
+      "speedup_vs_control": 1.387673,
+      "reason": "把第一层 3 个真实通道强制补到 16，平白执行三组全零权重/VMAC。"
+    },
+    {
+      "arm": "dot4_ws_x4",
+      "epv_cycles": 2322216,
+      "speedup_vs_control": 0.978193,
+      "reason": "权重复用降低 LVB，但 4 像素 x 4 OC 的 16 个标量累加器仍落栈，尾组还增加分支。"
+    },
+    {
+      "arm": "dot4_nhwc",
+      "epv_cycles": 2335704,
+      "speedup_vs_control": 0.972544,
+      "reason": "四个标量累加器消除了大部分 spill，但每个 4-OC 组重复加载同一 activation patch。"
+    },
+    {
+      "arm": "dot4_oc_major",
+      "epv_cycles": 2451864,
+      "speedup_vs_control": 0.926469,
+      "reason": "只改循环顺序，未减少每条 DOT 的标量 lw/add/sw，输入重用也未变成权重重用。"
+    },
+    {
+      "arm": "vmac_joint_space_channel",
+      "epv_cycles": 10626024,
+      "speedup_vs_control": 0.213775,
+      "reason": "激活打包计入计时，且 9 个 kernel tap 补成 12 个，LVB/VMAC 与标量 glue 同时增加。"
+    }
+  ],
+  "recommended_template": "sw/bench/epv_conv_kernel.h: epv_conv_pack16 + epv_pack_conv_weights",
+  "autotile_rules": [
+    "CIN_REAL<=4 且输入按 16B padding 时取 nq=1，用 LW+MVX 广播首个 4B chunk；不要执行补零 channel。",
+    "CIN_REAL>4 时取 nq=ceil(CIN_REAL/4)，每个 4B chunk 一次 MVX；权重一次性打包为 [OC/4][K][nq][OC%4][4]。",
+    "COUT>=16 优先 16-OC template（v4..v7 四个累加器）；资源不足时枚举 8/4 tile，不保留 16 个标量累加器。",
+    "bias/mult 是 int32：第 g 组字节偏移为 16*g、32*g、48*g，不能写 4/8/12。",
+    "NHWC 输出必须按像素完成该像素所有 tile 后再走下一点；SVB 写满 16B，组间顺序错误会踩下一点。",
+    "COUT 尾组调用 epv_conv_pack4_tail，biased/mult padded 到 4 lane，目的缓冲保留 EPV_SVB_TAIL=16B。",
+    "AutoTile 目标函数最小化真实 cycles；LVB/SVB/DOT/VMAC/scalar glue 与 CPI 只作解释，不替代实测。"
+  ],
+  "report": "results/opt/kernel_report.md"
+}

@@ -2,17 +2,29 @@
 # -*- coding: utf-8 -*-
 """flow/rand_trace.py -- 约束随机 RV32IM 指令流, 与黄金 ISS 逐条退休轨迹比对。
 
-补的能力缺口: 此前没有任何一档激励是「约束随机指令流 + 独立黄金模型逐条差分」,
-官方 riscv-tests 与 isco 零分歧比对用的都是同一批定向程序, 零分歧只对这 66 个
-程序成立, 没有统计意义。
+本件补的是一个能力缺口: 链条里此前没有任何一档激励是「约束随机的指令流 + 那条独立
+黄金模型的逐条差分」。官方 riscv-tests 是定向用例, 已有的 isco 零分歧比对用的
+也是同一批程序 —— 两边覆盖的是同一组场景, 所以「零已知分歧」目前只对这 66 个程序
+成立, 没有统计意义。
 
-只复用一个比对器: 逐条 (pc, rd, wdata) 判定口径由 flow/iss_compare.compare_one 定死,
-本件只生成 .S 并调它, 不写第二份比较逻辑 (两份各自实现会同时看漏同一分歧 = 双重假绿)。
+只复用一个比对器
+----------------
+逐条 (pc, rd, wdata) 的判定与投影口径已经由 `flow/iss_compare.compare_one` 定死,
+而那条口径本身就是承重的: 「两边都是 rd!=0 且真的写回」这一条投影, 不各按各的算。
+本件**不写第二份比较逻辑** —— 只生成 .S 并调它。两份各自实现的比对器同时看漏同一个
+分歧, 就是这个包记过三次的双重假绿。
 
-程序刻意「合法且无陷入」: 踩到陷入就得连 mtvec/mepc/tval 这些有历史分歧的通路一起对,
-会变成「陷入语义差分」(已由 rv32mi 管)。所以只用 x15..x24、移位量 mask 到 0..31、
-分支只向前跳本程序标签、访存只落在按字对齐的 scratch 区、除零/溢出保留 (RV32 不陷入,
-正是要随机砸的部分)。非法编码与陷入路径的随机化不在这一格。
+生成的程序刻意保持「合法且无陷入」
+----------------------------------
+随机指令流一旦踩到陷入, 两边要一致就得连 `mtvec` 向量化、mepc 奇偶、tval 这些
+本包已知有历史分歧的通路一起对 —— 那会把这一格从「ISA 语义的随机差分」变成
+「陷入语义的随机差分」, 后者已经有 rv32mi 在管。所以这里:
+  * 只用 x15..x24 (t0-t9): 环境宏与 PASS 路径不碰这几支;
+  * 移位量 mask 到 0..31, 不造 shamt[5]=1 的非法编码;
+  * 分支只向前跳到本程序自己生成的标签, 不造依赖 IALIGN 的计算目标;
+  * 访存只落在自己 `.data` 里一块按字对齐的scratch 区;
+  * 除零/溢出**保留** (RV32 定义为不陷入), 那正是要随机砸的部分。
+非法编码与陷入路径的随机化不在这一格, 别拿本件的零分歧去说「陷入语义也随机验过了」。
 
 判决 (末行 ASCII, 四条各配夹具)
 --------------------------------
@@ -131,6 +143,8 @@ def _wrap(seed, nops, body, tail):
         "  li x19, 0\n  li x20, 0x12345\n  li x21, -0x54321\n  li x22, 32\n"
         "  li x23, 0xffffffff\n  li x24, 0xdeadbeef\n\n"
         "%s\n\n"
+        "%s\n\n"
+        "  li gp, 1                 /* TEST_PASSFAIL: nonzero TESTNUM selects pass */\n"
         "  TEST_PASSFAIL\n\n"
         "RVTEST_CODE_END\n\n"
         "  .data\n"
@@ -139,8 +153,7 @@ def _wrap(seed, nops, body, tail):
         "scratch:\n"
         "  .space 1024\n"
         "TEST_DATA\n"
-        "RVTEST_DATA_END\n"
-        "%s\n" % (seed, nops, body, tail))
+        "RVTEST_DATA_END\n" % (seed, nops, body, tail))
 
 
 def mnemonic_audit(text):
@@ -166,13 +179,54 @@ def mnemonic_audit(text):
     return bad
 
 
+def random_seeds(programs, seed0):
+    """The corner is seedless; only random programs consume seeds."""
+    return [seed0 + i for i in range(programs - 1)]
+
+
+def rtl_verdict_from_archive(name, sim):
+    """rand 程序的成败与 riscv-tests 同一协议, 但判定路径不同:
+
+    仿真台在写 tohost 那一拍就停, 归档里的 commit_val 抓到的是**上一拍**的值
+    (恒 0) —— 直接拿 rt.verdict() 判永远 FAIL。rv32ui 那条路 (rt.run_compliance)
+    遇到同一问题时的解法是回读轨迹里最后一次落到 tohost 地址的 store 值,
+    这里必须用同一把尺子, 否则「随机差分 13/13 全 FAIL」是一句仪器说谎,
+    不是核说谎 (实测: 轨迹回读 tohost=1, 而 commit_val=0, 退休逐条一致)。
+    """
+    if sim.get("stop_reason") != "TOHOST":
+        return "TIMEOUT"
+    tohost = int(str(sim.get("tohost_addr") or "0"), 0)
+    if not tohost:
+        return "TIMEOUT"
+    last = None
+    tp = os.path.join(ROOT, "results", "trace", name + "_isco.txt")
+    if os.path.isfile(tp):
+        with io.open(tp, encoding="utf-8", errors="replace") as f:
+            for ln in f:
+                m = re.match(r"S ([0-9a-f]+) ([0-9a-f]+) ", ln)
+                if m and int(m.group(1), 16) == (tohost & ~3):
+                    last = int(m.group(2), 16)
+    return ("PASS" if last == 1 else "FAIL"), last
+
+
+def termination_ok(r):
+    """A common truncated prefix is not a completed differential run."""
+    return (r.get("rtl_verdict") == "PASS" and r.get("rtl_stop") == "TOHOST"
+            and r.get("iss_stop") in ("tohost", "halt:0")
+            and int(r.get("rtl_commits") or 0) > 0
+            and r.get("rtl_commits") == r.get("iss_commits"))
+
+
 def run(programs, nops, seed0):
     import iss_compare
+    import rt
     os.makedirs(SRC_DIR, exist_ok=True)
     os.makedirs(OUT_DIR, exist_ok=True)
     rows, t0 = [], time.time()
-    # 第 0 则永远是那条定向角例 (除零 / INT_MIN 除 -1 / 三个 mul 高位), 不吃种子,
-    # 随机 programs 排其后 (角例由来见 gen_corner_program)。
+    # 第 0 则永远是那一条**定向**角例（除零 / INT_MIN 除 -1 / 三个 mul 高位），它不吃
+    # 种子；随机那 programs 则排在它后面。本轮抓到 rem 除零那个缺陷的是种子 20260926
+    # 的第 94 拍，但**回归不许靠运气**：生成器的 op 表一改，那一拍就可能不在，
+    # 所以把这十种形状钉成一则固定程序，让它每次都在分母里。
     jobs = [("rand__corner", gen_corner_program(), -1)] + [
         ("rand__p%02d" % i, gen_program(seed0 + i, nops), seed0 + i)
         for i in range(programs)]
@@ -187,8 +241,16 @@ def run(programs, nops, seed0):
             print("%s GENERATOR-VIOLATION %s" % (name, sorted(set(bad))[:6]))
             continue
         r = iss_compare.compare_one(src, name)
+        simp = os.path.join(ROOT, "results", "sim", name + "_isco.json")
+        sim = json.load(io.open(simp, encoding="utf-8")) if os.path.isfile(simp) else {}
+        r["rtl_verdict"] = rtl_verdict_from_archive(name, sim)[0] if sim.get("stop_reason") else None
+        r["rtl_stop"] = sim.get("stop_reason")
+        r["rtl_retired"] = sim.get("retired", 0)
         r["seed"] = seed
         r["kind"] = "corner" if name == "rand__corner" else "random"
+        r["trace_complete"] = termination_ok(r)
+        r["compared_agree"] = r.get("agree", False)
+        r["agree"] = bool(r.get("agree") and r["trace_complete"])
         rows.append(r)
         print("%s rtl=%-6d iss=%-6d %s" % (
             name, r["rtl_commits"], r["iss_commits"],
@@ -210,9 +272,11 @@ def run(programs, nops, seed0):
         "programs": programs, "corner_programs": 1,
         "random_programs": programs - 1,
         "nops_per_program": nops, "seed_base": seed0,
-        "seeds": [seed0 + i for i in range(programs)],
+        "seeds": random_seeds(programs, seed0),
+        "seed_count": programs - 1,
         "n_agree": agree, "n_diverging": programs - agree,
         "retired_total": retired,
+        "rtl_retired_total": sum(int(r.get("rtl_retired") or 0) for r in rows),
         "all_agree": agree == programs and programs > 0,
         "wall_s": round(time.time() - t0, 1),
         "rows": rows,
@@ -234,6 +298,12 @@ def run(programs, nops, seed0):
         probs.append("DENOM 退休指令总数为 0")
     if programs - agree:
         probs.append("DIVERGING %d 则不一致" % (programs - agree))
+    truncated = [r.get("test") for r in rows if not termination_ok(r)]
+    if truncated:
+        probs.append("TRUNCATED-OR-NOT-PASS %s" % ",".join(truncated))
+    if len(out["seeds"]) != programs - 1:
+        probs.append("SEED-DENOM mismatch seeds=%d random=%d" %
+                     (len(out["seeds"]), programs - 1))
     print("RAND_TRACE_%s programs=%d agree=%d diverging=%d retired=%d problems=%d" % (
         "OK" if not probs else "FAIL", programs, agree, programs - agree, retired,
         len(probs)))
@@ -244,14 +314,17 @@ def run(programs, nops, seed0):
 
 FIXTURE_NAMES = ("seed_deterministic", "seed_changes_bytes", "env_skeleton_present",
                  "generated_passes_audit_p7", "generated_passes_audit_p8",
-                 "audit_fires_on_illegal")
+                 "audit_fires_on_illegal", "pass_flag_present", "forward_labels_in_text",
+                 "truncated_prefix_rejected", "complete_run_accepted",
+                 "seed_denominator_exact")
 
 
 def selftest():
     """夹具按名单逐条跑, 末行分母由 len(FIXTURE_NAMES) 现算。
 
-    写死分母容易骗人: 第一版写 n=6 实际只有五个槽, 漏跑一条也报 6/6
-    (tools/fixture_claims.py 的 NO-LIST 专抓这种自述句没人管的形状)。
+    写死分母在这一格里特别容易骗人: 第一版我写 `n = 6` 而实际只有五个错误槽,
+    于是有一条夹具没跑也会报 6/6 —— tools/fixture_claims.py 的 NO-LIST 就是把
+    这种「自述句没人管」的形状抓出来的。
     """
     a = gen_program(7, 120)
     b = gen_program(7, 120)
@@ -265,6 +338,16 @@ def selftest():
         ("generated_passes_audit_p8", not mnemonic_audit(c)),
         # 反例臂: 造一条明显非法的输出, 审计必须抓到 (否则审计是空转的)
         ("audit_fires_on_illegal", bool(mnemonic_audit(c + "\n  slli x15, x16, 44\n  wfi\n"))),
+        ("pass_flag_present", "li gp, 1" in a and "TEST_PASSFAIL" in a),
+        ("forward_labels_in_text", a.index("rl_1: nop") < a.index("TEST_PASSFAIL")
+         and a.index("rl_1: nop") < a.index("RVTEST_CODE_END")),
+        ("truncated_prefix_rejected", not termination_ok({
+            "rtl_verdict": "TIMEOUT", "rtl_stop": "MAXCYC",
+            "iss_stop": "max_steps", "rtl_commits": 81, "iss_commits": 81})),
+        ("complete_run_accepted", termination_ok({
+            "rtl_verdict": "PASS", "rtl_stop": "TOHOST",
+            "iss_stop": "tohost", "rtl_commits": 100, "iss_commits": 100})),
+        ("seed_denominator_exact", random_seeds(13, 7) == list(range(7, 19))),
     ]
     assert [n for n, _ok in checks] == list(FIXTURE_NAMES), \
         "夹具名单与实际跑的条目不一致: %s vs %s" % (

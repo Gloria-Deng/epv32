@@ -13,7 +13,7 @@
     {
       "case": "nn_bench",
       "archive": "results\\bench\\nn_bench.json",
-      "archive_sha256": "391402c0aa5f3e3c",
+      "archive_sha256": "29352dba1b65bb38",
       "image_sha256": "1dcc9416e36bbb51",
       "measured": {
         "ref_cycles": 361967,

@@ -19,6 +19,10 @@
 
 判据 marker 的出处是可以自己复核的：`flow/demo.sh` 里那段 `MARKS` 逐行列了「哪份产物必须印出哪一句」，其余几句由印它们的工具自己印（`flow/rt.py` 印 `VERDICT=PASS`，`tools/bench_archive.py` 印 `bit_exact=True`，`tools/net_archive.py` 印 `NET_ARCHIVE_OK`，`tools/cifar_archive.py` 印 `CIFAR_ARCHIVE_OK`）。判定一律读归档字段而不是命令退出码，理由写在 `flow/rt.py` 头部。
 
+使用 `python flow/rt.py bench sw/bench/nn_cifar_bcast16.c --max-cyc 80000000` 可在独立仿真中验证 CIFAR-10 第一层的 pack16 广播卷积。
+
+PYNQ-Z2 固件使用 `sw/bench/board_demo.c` 与 `sw/mem/epv32_board.ld`，通过 `python flow/pynq_z2/build.py` 构建。
+
 ## 读这个目录的正确顺序
 
 1. `inc/epv32_hw.h` —— 先看一条 intrinsic 为什么写成 `.insn`，以及 `EPV_SVB_HAS_TAIL` 在钉什么；这两处决定了后面所有用例的写法。

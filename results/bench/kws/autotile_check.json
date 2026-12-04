@@ -1,0 +1,12 @@
+{
+  "schema": "epv32.kws.autotile_check.v1",
+  "gate": "PASS",
+  "problems": [],
+  "layers": 7,
+  "weights_bytes": 1568,
+  "samples_bytes": 8192,
+  "autotile_sha256": "1503d4b060d77419eb259b1ea6f05630267c45ce8585c7ddd95cf1b7fdbc43a5",
+  "quant_sha256": "46fc16e607745035fcbee2119159786bb70ab1b8ce2e3e05bcc368e07d61769b",
+  "header_sha256": "1aa5ec7ab5a9782004ce01939c58d5171ca07c3242cb4e93cd2bccd38e72ed84",
+  "runtime_sha256": "b156b60ab623360491dce54bafaa614642eea5c5b2b89ffaba9c03ac11ad2e25"
+}

@@ -34,6 +34,11 @@ from pptx import Presentation
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "flow"))
+from pynq_results import (
+    ALL_SAMPLES_SOURCE, AUTOTILE_SOURCE, AUTOTILE_25MHZ_SOURCE,
+    FALLBACK_NATIVE_SOURCE, FALLBACK_SOFTWARE_SOURCE, SOURCE, TIMING, UTILIZATION,
+    read_fallback_results, read_fallback_selftest, read_kws_results, read_pynq_results,
+)
 from atomic_json import write_json_atomic      # 归档落盘的唯一实现
 DECK = os.path.join("docs", u"答辩PPT.pptx")
 REPORT = os.path.join("docs", u"参赛项目设计报告.md")
@@ -46,17 +51,6 @@ def _bench():
                              encoding="utf-8"))
 
 
-def _pnr():
-    """器件口径归档：走 run_all.pnr_load 的同一把尺子（只认对应当前 RTL 的那份）。
-
-    这里曾经直接写死 summary.json —— 于是门禁的三条派生值（净墙钟加速、指令数比、
-    Fmax 降幅）是拿**过期归档**算出来的，deck 里的 11.36 / 27.78 被"验算通过"，
-    而它们对应的 8230 / 28.445 早已被 M7 之后的复跑取代。验收端与生成端读同一份
-    过期数据时，两边一起错是查不出来的。
-    """
-    return RUN.pnr_load()
-
-
 def isco_total_programs():
     """两套件用例总数：deck 上那句「这 50 个程序」的分母。"""
     return "%d" % (_compliance("rv32ui")["n_tests"] + _compliance("rv32um")["n_tests"])
@@ -67,23 +61,10 @@ def _compliance(suite):
                                           suite + ".json"), encoding="utf-8"))
 
 
-def net_wallclock_x():
-    """PPT/报告里的「净墙钟加速」= 周期加速 x 布线后频率比。"""
-    b, p = _bench(), _pnr()
-    par = p["comparison_same_platform"]["post_place_and_route_report_area"]
-    return "%.2f" % (b["speedup"] * par["epv"]["fmax_mhz"] / par["baseline"]["fmax_mhz"])
-
-
 def inst_ratio_x():
     """指令数比: 归档存的是 x1000 的整数, PPT 印成一位小数。"""
     b = _bench()
     return "%.1f" % (b["inst_ratio_x1000"] / 1000.0)
-
-
-def fmax_drop_pct():
-    p = _pnr()
-    par = p["comparison_same_platform"]["post_place_and_route_report_area"]
-    return "%.2f" % abs(par["delta"]["fmax_pct"])
 
 
 def epv_trace_seen():
@@ -106,14 +87,32 @@ def epv_trace_missing():
     return str(len(d["epv_never_compared"]))
 
 
+def fast_board_latency_ms():
+    clock, samples = read_pynq_results(AUTOTILE_25MHZ_SOURCE)
+    cycles = samples[3]["cycles"]["AUTOTILE"]
+    return f"{cycles / (1000 * float(clock)):.2f}"
+
+
 DERIVED = [
     (u"EPV 整程序轨迹已比对条数", epv_trace_seen),
     (u"EPV 未进整程序轨迹条数", epv_trace_missing),
-    (u"净墙钟加速", net_wallclock_x),
     (u"指令数比", inst_ratio_x),
-    (u"布线后 Fmax 降幅", fmax_drop_pct),
     (u"两套件用例总数", isco_total_programs),
+    ("25 MHz 预拼装图像推理毫秒", fast_board_latency_ms),
+    ("原生卷积毫秒", lambda: f"{read_fallback_results(FALLBACK_NATIVE_SOURCE)['ms']:.2f}"),
+    ("软件回退卷积毫秒", lambda: f"{read_fallback_results(FALLBACK_SOFTWARE_SOURCE)['ms']:.2f}"),
+    ("原生卷积输出字节数", lambda: str(len(read_fallback_results(FALLBACK_NATIVE_SOURCE)["output"]))),
+    ("实板回退覆盖指令数", lambda: str(read_fallback_selftest()["instruction_types"])),
+    ("带自检固件实板回退异常数", lambda: str(read_fallback_selftest()["software"]["traps"])),
+    ("语音公开测试录音数", lambda: str(read_kws_results()["test_count"])),
+    ("语音浮点准确率", lambda: read_kws_results()["fp_percent"].rstrip("%")),
+    ("语音 INT8 准确率", lambda: read_kws_results()["int8_percent"].rstrip("%")),
+    ("语音实板推理毫秒", lambda: f"{read_kws_results()['ms']:.2f}"),
+    ("语音实板比较分数数", lambda: str(read_kws_results()["scores_compared"])),
+    ("连续回放原主机单窗毫秒", lambda: f"{read_kws_results()['stream_old_ms']:.2f}"),
+    ("优化后连续回放主机单窗毫秒", lambda: f"{read_kws_results()['stream_ms']:.2f}"),
 ]
+DERIVED_KEEP = list(DERIVED)
 
 # D 档: 结构量 / 赛题规定 / 讲稿计时 —— 每条必须有理由, 空理由不算理由。
 STRUCTURAL = {
@@ -130,7 +129,7 @@ STRUCTURAL = {
     "32": "rv32 / int32 lane 位宽", "40": "讲稿计时: 开场 40 秒",
     "64": "int64 中间量 / 器件 BRAM 计数", "90": "评分项 90 分制残段",
     "128": "128bit 向量寄存器", "256": "主存 256 KiB",
-    "42": "rv32ui 用例总数分母(与归档一致)",
+    "42": "rv32ui 用例总数分母(与归档一致)", "60": "讲稿计时 60 秒",
 }
 
 # C 档: 修复前调试时的历史读数 —— 原始归档已被修复后的复跑覆盖, 无法再生成。
@@ -149,7 +148,9 @@ HISTORICAL = {
 # —— 把它们的数收进"允许值集合", 就等于让 PPT 里一个从未测过的数也能蒙绿
 # (循环允许集)。排除必须是显式的, 并且下面用一条断言证明排除真的在排除。
 UNIVERSE_DIRS = ("results/bench", "results/synth", "results/compliance",
-                 "results/iss", "results/pnr", "results/sim")
+                 "results/iss", "results/sim")
+JOINT_RESULT_SOURCES = ("results/bench/cifar_joint_20261203/summary.json",
+                        "results/bench/cifar_joint_20261203/simulation_summary.json")
 UNIVERSE_SKIP = ("results/sim/epv_bisect_wave.json",)   # 截断运行, 不是认证读数
 # 逐测试的运行归档（rv32ui__bltu.json 与它们的 _isco 兄弟）也不算可引用语料：
 # 它们有 100+ 份，每份里都躺着一些偶然的小整数。实测：某次复跑之后
@@ -158,13 +159,7 @@ UNIVERSE_SKIP = ("results/sim/epv_bisect_wave.json",)   # 截断运行, 不是�
 # 允许值集合按目录 glob，就等于让任何一个从未测过的数都有机会撞进语料。
 PER_TEST_RUN = re.compile(r"^results/sim/rv32(ui|um)__[a-z0-9_]+(_isco)?\.json$")
 # 这两类归档必须归因到一版 RTL；缺 rtl_sha256 = 无法归因 = 不进语料。
-UNATTRIBUTABLE_DIRS = ("results/pnr/", "results/sim/")
-
-# 语料准入的第三条规则：**带 rtl_sha256 的归档必须与当前 RTL 同源**。
-# 起因是实测到的东西：deck 里印着 8230 / 28.445 / 1237 / 39.387 —— 全是 M7 之前
-# 那一版 RTL 的器件读数，出处是 results/pnr/summary.json（已被 summary2.json 取代）。
-# 门禁当时全绿，因为它的语料是按目录 glob 的：过期归档自己带着那些数，等于
-# 「过期数字由过期归档作证」。现在过期归档不进语料，引它的数就判无出处。
+UNATTRIBUTABLE_DIRS = ("results/sim/",)
 import run_all as RUN          # rtl_hashes() 是 RTL 指纹的唯一实现（不另写一份）
 
 
@@ -176,12 +171,7 @@ def clean_tokens(xs):
 
 
 def stale_by_rtl(rel):
-    """归档带 rtl_sha256 且不等于当前工作树 -> True（不许当出处）。
-
-    器件口径与运行归档这两类**必须**能归因到一版 RTL：没有 rtl_sha256 就等于
-    无法归因，同样不许进语料。实测：results/pnr/summary.json（M7 之前那版）
-    根本没有这个键，第一版规则因此放过了它，deck 里的 8230/28.445 照样"有档可归"。
-    """
+    """Check whether a simulation archive matches the current RTL files."""
     p = os.path.join(ROOT, *rel.split("/"))
     try:
         d = json.loads(io.open(p, encoding="utf-8").read())
@@ -190,13 +180,13 @@ def stale_by_rtl(rel):
     got = d.get("rtl_sha256")
     if not isinstance(got, dict) or not got:
         return rel.startswith(UNATTRIBUTABLE_DIRS)
-    return got != RUN.rtl_hashes()
+    cur = RUN.rtl_hashes()
+    return any(got.get(k) != v for k, v in cur.items())
 
 
 def excluded_stale():
-    return [rel for rel in per_test_paths() + [
-            ("results/pnr/" + f) for f in sorted(os.listdir(os.path.join(ROOT, "results", "pnr")))
-            if f.endswith(".json")] if stale_by_rtl(rel)]
+    return [rel for rel in ("results/sim/misalign_bisect_pre_m7.json",)
+            if os.path.isfile(os.path.join(ROOT, rel)) and stale_by_rtl(rel)]
 
 
 def per_test_paths():
@@ -207,7 +197,7 @@ def per_test_paths():
 
 
 def universe_paths():
-    out = []
+    out = [path for path in JOINT_RESULT_SOURCES if os.path.isfile(os.path.join(ROOT, path))]
     for d in UNIVERSE_DIRS:
         full = os.path.join(ROOT, *d.split("/"))
         if not os.path.isdir(full):
@@ -279,6 +269,10 @@ def arch_tokens():
         except Exception:
             continue
         walk(data, rel)
+    for rel in (SOURCE, ALL_SAMPLES_SOURCE, AUTOTILE_SOURCE, AUTOTILE_25MHZ_SOURCE,
+                FALLBACK_NATIVE_SOURCE, FALLBACK_SOFTWARE_SOURCE, TIMING, UTILIZATION):
+        with io.open(os.path.join(ROOT, rel), encoding="utf-8") as archive:
+            walk(archive.read(), rel)
     return uni
 
 
@@ -530,17 +524,17 @@ def selftest():
         else:
             print("[selftest] allowlist-redundant D 档当前不单独支撑任何 token "
                   "(%d 条理由全部另有 A/B/C 出处) —— 冗余但不是白放" % len(keep))
-        # 4) 派生量: 破坏归档之外的路 —— 把 DERIVED 的一个函数结果改掉, 门必须
-        #    不再放过那个 token(证明 B 档是真的在重算而不是白名单)
+        # Replace the instruction-count ratio to confirm the verifier recalculates it.
         keep_d = list(DERIVED)
-        DERIVED[:] = [(u"净墙钟加速", lambda: "0.00"),
-                      (u"指令数比", inst_ratio_x), (u"布线后 Fmax 降幅", fmax_drop_pct)]
+        probe_lab, probe_fn = "指令数比", inst_ratio_x
+        DERIVED[:] = [(l, (lambda: "0.00") if l == probe_lab else f)
+                      for l, f in DERIVED_KEEP]
         _, b = check()
-        if not any(x[1] == net_wallclock_x() for x in b):
+        if not any(x[1] == probe_fn() for x in b):
             fails.append("derived-stale: 派生函数给出别的值时门没红 —— B 档其实是白名单")
         else:
             print("[selftest] derived-stale       红 -> %s 现算对不上即判无出处"
-                  % net_wallclock_x())
+                  % probe_fn())
         DERIVED[:] = keep_d
 
         # 5) 把报告里那条历史读数删掉 -> deck 里对应的 C 档 token 必须变红
@@ -627,12 +621,8 @@ def selftest():
                     print("[selftest] %-20s %d 份逐测试归档被排除, 其中的 %s 判无出处"
                           % ("per-test-real", len(pt), s2))
 
-        # 3d) 过期归档（rtl_sha256 不等于当前工作树）不许当出处。
-        #     本轮真实事故：deck 印着上一版 RTL 的 8230/28.445，而门禁因为
-        #     按目录 glob 收着那份过期归档，于是"过期数字有过期归档作证"全绿。
-        st = [rel for rel in ("results/pnr/summary.json",
-                              "results/sim/misalign_bisect_pre_m7.json")
-              if os.path.isfile(os.path.join(ROOT, *rel.split("/"))) and stale_by_rtl(rel)]
+        # A superseded simulation archive should not supply slide values.
+        st = excluded_stale()
         if not st:
             fails.append("stale-rule-dead: 没有任何一份归档被判过期 —— RTL 哈希比对"
                          "没在起作用, 或者过期归档被删了(那这条判据就没人喂过)")

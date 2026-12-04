@@ -1,0 +1,8 @@
+项目摘要             han=190    word=248    band=160..260 in
+设计背景             han=930    word=997    band=None..1000 in
+设计方案             han=3299   word=3983   band=None..4000 in
+技术创新点            han=709    word=794    band=None..800 in
+方案测试及总结          han=1552   word=1949   band=None..2000 in
+WORDSTYLE_MARGIN tightest=设计背景 units=3 basis=word_style
+WORDSTYLE_CENSUS sections=5 over_word_limit=0 report_sha256=580ecf8ec723b6a1
+WROTE results/word_style.json

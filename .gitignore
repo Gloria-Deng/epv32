@@ -1,29 +1,38 @@
-# Python
+# Python 字节码：任何 .py 一进语料都会被自家卫生门与引用普查抓到，
+# 所以它必须留在版本控制之外（也留在盘上干净）。
 __pycache__/
 *.pyc
 
-# Build / generated artifacts (regenerable via flow/)
-build/
-results/trace/
-results/traces/
-results/pnr/
-results/wave/
-results/demo/
-results/backup/
-results/logs/
-results/rand_trace/
-results/cov/
-
-# Large binary artifacts
-*.mp4
-*.db
-*.gz
-*.vcd.gz
-*.vcd
-*.log
-
-# Scratch probes and lock dirs
+# 本轮诊断用的一次性探针（scratch_ 前缀是本包既有的中间物约定）。
+# 它们不是交付件，也不参与任何结论；跑完即删，不进历史。
 scratch_*.py
 scratch_*.txt
+
+# 链条跑动期间的锁目录（flow/run_all.py 用 mkdir 原子目录当单实例闸）。
 *.lock/
 .lock/
+
+# 以下四类按 MANIFEST_提交包.md「没随包的东西与理由」的同一口径留在版本控制之外：
+#   build/     可再生的构建目录（bash flow/build_sim.sh 可再生，矩阵 build_sim 格每趟重建）；
+#   三方评审/  内部评审件不对外；盘上保留它是因为 flow/check_table_shape.py 的语料住在这里，
+#              在交付根跑整表才不缺对象——只是不进提交面，清单已逐条点名这一代价；
+#   submission/ 是打包器 flow/make_submission_package.py 自己的输出目录，不是交付根；
+#   .mimosa/   本机安全扫描工具的状态，与交付无关。
+build/
+三方评审/
+submission/
+.mimosa/
+
+# 根目录图片拼版是工作区预览，不是交付件；正式图在 docs/附图/。
+contact.png
+
+# 优化轮临时工作区：只服务本机排版/调试，不是交付件。
+_doc_work/
+_expand_work/
+_rewrite/
+
+# 大体积调试波形与失败尝试轨迹：结论已落 JSON，原始 VCD/逐拍文本不进提交面。
+results/wave/*.vcd
+results/trace/*_traceref.txt
+results/trace/*_dbg*.txt
+

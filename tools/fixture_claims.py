@@ -54,6 +54,10 @@ DECLARED_LITERAL = {
         u"只有两条夹具且是压缩工具的内部自测, 不在矩阵判决链上; 排在本族下一批",
     "tools/official_coverage.py":
         u"清单是 selftest 里的局部变量而不是模块级具名清单; 本族下一批把它提成模块级 FIXTURE_NAMES",
+    "tools/check_video_limits.py":
+        u"末行分母是容器格式的两条硬上限(秒数/MB)写死的赛题规定值, 不是夹具数量; 转现算无意义",
+    "tools/dse_pareto.py":
+        u"末行分母是 DSE 臂形状数(乘法档位×lane 组合), 由调用方 --arms 参数定, 自测里是固定枚举; 转现算要先重构参数面",
 }
 
 # 本门自己的夹具清单: 末行分母由它现算（这条门先受自己管）
@@ -217,7 +221,9 @@ def main(argv):
             f.write(u"\n== 问题 ==\n")
             for p in problems:
                 f.write("PROBLEM " + p + "\n")
-        # 判决行无条件落盘：保证任何按文件名 grep 末行的入口都能命中判决标记。
+        # 判决行无条件落盘：干净时它也要在文件里，否则「产物在」与「判决行在」
+        # 分家，任何按文件名去核判决标记的入口（收口表、台账）都会指向一份
+        # grep 不到末行的读数。
         f.write(u"\n== 判决 ==\n" + verdict + "\n")
     sys.stderr.write(("\n".join(problems[:10]) + "\n") if problems else "")
     print(verdict)

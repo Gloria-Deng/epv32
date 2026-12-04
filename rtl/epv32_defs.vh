@@ -66,7 +66,7 @@
 //  I-type: [31:20]=imm12  [19:15]=rs1   [14:12]=funct3  [11:7]=vd/rd  [6:0]=op
 //  R-type: [31:25]=funct7 [24:20]=rs2/vs [19:15]=rs1   [14:12]=funct3 [11:7]=vd/rd
 `define EPV_F3_LVB   3'd0   // EPV.LVB   vd, imm(rs1)   16B 内存 -> vd   (4 次总线读)
-`define EPV_F3_SVB   3'd1   // EPV.SVB   vs3, imm(rs1)  vs3 -> 16B 内存 (4 次总线写); vs3 在 [11:7] 字段 (I 型)
+`define EPV_F3_SVB   3'd1   // EPV.SVB   vs3, imm(rs1)  vs3 -> 16B 内存 (4 次总线写); vs3 在 [11:7] 字段 (I 型, 见下方说明)
 `define EPV_F3_MVX   3'd2   // EPV.MVX   vd, rs1        GPR 广播到 4 x int32 lane
 `define EPV_F3_XMV   3'd3   // EPV.XMV   rd, vs2        vs2 lane0 (int32) -> GPR
 `define EPV_F3_CFG   3'd4   // EPV.CFG   rs1            GPR -> vcfg
@@ -85,8 +85,9 @@
 `define EPV_F7_VPOOL2 7'd9  // EPV.VPOOL2 vd, vs1        相邻 int8 两两取大 -> 低 8 lane
 `define EPV_F7_VSUB8  7'd10 // EPV.VSUB8  vd, vs1, vs2   16 lane int8 减
 `define EPV_F7_VMIN8  7'd11 // EPV.VMIN8  vd, vs1, vs2   16 lane int8 逐元素取小
-`define EPV_N_C1      11    // CUSTOM1 已定义 funct7 条数
-`define EPV_N_INSTR   17    // 参与编码一致性核对的 EPV 指令总条数 = 6 + 11
+`define EPV_F7_VDOT2T 7'd12 // EPV.VDOT2T vd, vs1, vs2   4 x dot16(ternary weights), accumulate int32
+`define EPV_N_C1      12    // CUSTOM1 已定义 funct7 条数
+`define EPV_N_INSTR   18    // 参与编码一致性核对的 EPV 指令总条数 = 6 + 12
 `define EPV_VRF_WORDS 8     // 向量寄存器个数 (v0..v7, 128bit each)
 `define CSR_VCFG      12'h7C0   // 只读镜像: 通过 CSRR 读回 vcfg (便于与 CSR 链混用)
 
@@ -115,16 +116,17 @@
 `define SYSC_OF_COMMIT  6'h0   // 写任意值 = 提交/结束仿真 (tb 捕获)
 `define SYSC_OF_SYSID   6'h8   // 只读, 平台签名
 `define SYSC_OF_CTRL    6'h4   // bit0 = 允许 commit 结束仿真
+`define SYSC_OF_GPIO    6'hC   // 只读，PYNQ-Z2 提供样本编号，独立仿真读取 0
 
 // ---------------------------------------------------------------- 异常因果
-`define EXC_IAF      5'd1    // 取指访问错误
+`define EXC_IAF      5'd1    // instruction access fault
 `define EXC_ILLEGAL  5'd2
 `define EXC_IBREAK   5'd3
-`define EXC_LAMF     5'd4    // 加载地址未对齐
-`define EXC_LAF      5'd5    // 加载访问错误
+`define EXC_LAMF     5'd4    // load address misaligned
+`define EXC_LAF      5'd5    // load access fault
 `define EXC_SAMF     5'd6
 `define EXC_SAF      5'd7
-`define EXC_ECM      5'd11   // 机器模式 ecall
+`define EXC_ECM      5'd11   // ecall from machine mode
 
 // ---------------------------------------------------------------- mcause 高位的中断编码
 `define IRQ_M_BIT    31      // mcause[31] = 1 表示中断

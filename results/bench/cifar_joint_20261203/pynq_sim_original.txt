@@ -1,0 +1,11 @@
+1000 images: 0 differing scores
+2000 images: 0 differing scores
+3000 images: 0 differing scores
+4000 images: 0 differing scores
+5000 images: 0 differing scores
+6000 images: 0 differing scores
+7000 images: 0 differing scores
+8000 images: 0 differing scores
+9000 images: 0 differing scores
+10000 images: 0 differing scores
+10000 images, 0/100000 differing scores, 44762-44762 cycles

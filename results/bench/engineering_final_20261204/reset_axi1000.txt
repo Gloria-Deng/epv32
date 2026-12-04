@@ -1,0 +1,6 @@
+256 images, 135 correct, 0 differing scores
+512 images, 270 correct, 0 differing scores
+768 images, 421 correct, 0 differing scores
+1000 images, 559 correct, 0 differing scores
+30.30303 MHz, 559/1000 correct (55.90%), 0/10000 differing scores, median 26233 cycles, 0.866 ms on board, host request median 3.764 ms, p95 5.294 ms
+Batch elapsed 4.371 s (228.77 images/s, including preparation and integer comparison)

@@ -221,7 +221,11 @@ endmodule
 // ------------------------------------------------------------------ SoC
 module epv32_soc #(
   parameter EPV_ENABLE = 1,
-  parameter WORDS      = 65536
+  parameter WORDS      = 65536,
+  parameter MEM_SYNC   = 0,
+  parameter DOT_LANES  = 16,
+  parameter REQ_LANES  = 4,
+  parameter MUL_IMPL   = "dsp"
 )(
   input  wire        clk,
   input  wire        rst_n,
@@ -250,7 +254,19 @@ module epv32_soc #(
   output wire [31:0] o_dbg_mtval,
   output wire [31:0] o_dbg_mcause,
   output wire [31:0] o_dbg_last_inst,
-  output wire [31:0] o_dbg_trap_cnt
+  output wire [31:0] o_dbg_trap_cnt,
+  // EPV 轨迹投影 (仿真台 E/B 行; 交付顶层不接也等价)
+  output wire [2:0]   o_epv_vd,
+  output wire [127:0] o_epv_vres,
+  output wire [31:0]  o_epv_vcfg,
+  output wire         o_epv_vcfg_wr,
+  output wire [31:0]  o_epv_baddr,
+  output wire [31:0]  o_epv_bwdata,
+  output wire         o_epv_bwe,
+  output wire         o_epv_vwr,
+  output wire         o_epv_done,
+  output wire [31:0]  o_epv_pc,
+  output wire [31:0]  o_trap_target
 );
   wire [31:0] icore_addr, dcore_addr, dcore_wdata, d_rdata;
   wire [3:0]  d_be;
@@ -260,7 +276,9 @@ module epv32_soc #(
   wire dec_ram, dec_uart, dec_timer, dec_sysc;
   wire [5:0] dec_off;
 
-  epv32_core #(.EPV_ENABLE(EPV_ENABLE)) u_core (
+  epv32_core #(.EPV_ENABLE(EPV_ENABLE), .MEM_SYNC(MEM_SYNC),
+               .DOT_LANES(DOT_LANES),
+               .REQ_LANES(REQ_LANES), .MUL_IMPL(MUL_IMPL)) u_core (
     .clk(clk), .rst_n(rst_n),
     .o_imem_addr(icore_addr), .i_imem_rdata(i_rdata),
     .o_dmem_addr(dcore_addr), .o_dmem_wdata(dcore_wdata), .o_dmem_be(d_be),
@@ -272,12 +290,18 @@ module epv32_soc #(
     .o_mcycle(o_mcycle), .o_minstret(o_minstret), .o_mie(o_mie),
     .o_dbg_mepc(o_dbg_mepc), .o_dbg_mtval(o_dbg_mtval),
     .o_dbg_mcause(o_dbg_mcause), .o_dbg_last_inst(o_dbg_last_inst),
-    .o_dbg_trap_cnt(o_dbg_trap_cnt));
+    .o_dbg_trap_cnt(o_dbg_trap_cnt),
+    .o_epv_vd(o_epv_vd), .o_epv_vres(o_epv_vres),
+    .o_epv_vcfg(o_epv_vcfg), .o_epv_vcfg_wr(o_epv_vcfg_wr),
+    .o_epv_baddr(o_epv_baddr), .o_epv_bwdata(o_epv_bwdata),
+    .o_epv_bwe(o_epv_bwe), .o_epv_vwr(o_epv_vwr), .o_epv_done(o_epv_done),
+    .o_epv_pc(o_epv_pc),
+    .o_trap_target(o_trap_target));
 
   epv32_dec u_dec (.addr(dcore_addr), .ram(dec_ram), .uart(dec_uart),
                    .timer(dec_timer), .sysc(dec_sysc), .off(dec_off));
 
-  epv32_ram #(.WORDS(WORDS)) u_ram (
+  epv32_ram #(.WORDS(WORDS), .MEM_SYNC(MEM_SYNC)) u_ram (
     .clk(clk),
     .d_en(d_en && dec_ram), .d_we(d_we), .d_be(d_be),
     .d_addr(dcore_addr), .d_wdata(dcore_wdata), .d_rdata(ram_rdata),
@@ -288,9 +312,10 @@ module epv32_soc #(
   wire [31:0] uart_rdata, timer_rdata, sysc_rdata;
   wire        irq_timer;
 
-  // o_tx_busy 有意不引出: 交付顶层没有消费者 (裸机用例靠轮询 UART 数据寄存器),
-  // 且会给已经 537 I/O > 188 用户 IO 的顶层再加一根针。故显式留空并就地关掉
-  // 这条 lint 判据。
+  // o_tx_busy 有意不引出: 交付顶层的 UART 忙状态在本设计里没有消费者
+  // (SoC 只在裸机用例里靠轮询 UART 数据寄存器工作), 而把它做成顶层端口会给
+  // 一个已经 537 I/O > 188 用户 IO 的顶层再加一根针。因此这里显式留空并就地
+  // 关掉这一条 lint 判据 —— 而不是让 README 那句"lint 通过"含糊带过。
   /* verilator lint_off PINCONNECTEMPTY */
   epv32_uart u_uart (.clk(clk), .rst_n(rst_n),
     .en(d_en && dec_uart), .we(d_we), .off(dec_off),

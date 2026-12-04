@@ -1,0 +1,138 @@
+{
+  "selected": {
+    "conv1": {
+      "ic_tile_blocks": 1,
+      "oc_tile": 16,
+      "spatial_tile": 1,
+      "packing": "pixel_major",
+      "loop_order": "k_ic_oc",
+      "weight_reuse": false,
+      "lane_pack": "vmac16",
+      "input_tail": "gather",
+      "output_tail": "vector"
+    },
+    "relu1": {
+      "ic_tile_blocks": 1,
+      "oc_tile": 4,
+      "spatial_tile": 1,
+      "packing": "pixel_major",
+      "loop_order": "k_ic_oc",
+      "weight_reuse": false,
+      "lane_pack": "nhwc16",
+      "input_tail": "gather",
+      "output_tail": "vector"
+    },
+    "conv2": {
+      "ic_tile_blocks": 1,
+      "oc_tile": 16,
+      "spatial_tile": 1,
+      "packing": "pixel_major",
+      "loop_order": "k_ic_oc",
+      "weight_reuse": false,
+      "lane_pack": "vmac16",
+      "input_tail": "gather",
+      "output_tail": "vector"
+    },
+    "relu2": {
+      "ic_tile_blocks": 1,
+      "oc_tile": 4,
+      "spatial_tile": 1,
+      "packing": "pixel_major",
+      "loop_order": "k_ic_oc",
+      "weight_reuse": false,
+      "lane_pack": "nhwc16",
+      "input_tail": "gather",
+      "output_tail": "vector"
+    },
+    "pool": {
+      "ic_tile_blocks": 1,
+      "oc_tile": 4,
+      "spatial_tile": 1,
+      "packing": "pixel_major",
+      "loop_order": "k_ic_oc",
+      "weight_reuse": false,
+      "lane_pack": "nhwc16",
+      "input_tail": "gather",
+      "output_tail": "vector"
+    },
+    "fc": {
+      "ic_tile_blocks": 1,
+      "oc_tile": 8,
+      "spatial_tile": 1,
+      "packing": "pixel_major",
+      "loop_order": "k_ic_oc",
+      "weight_reuse": false,
+      "lane_pack": "nhwc16",
+      "input_tail": "gather",
+      "output_tail": "vector"
+    },
+    "kws:conv1d_1": {
+      "ic_tile_blocks": 1,
+      "oc_tile": 8,
+      "spatial_tile": 8,
+      "packing": "pixel_major",
+      "loop_order": "k_ic_oc",
+      "weight_reuse": true,
+      "lane_pack": "nhwc16",
+      "input_tail": "gather",
+      "output_tail": "vector"
+    },
+    "kws:relu1": {
+      "ic_tile_blocks": 1,
+      "oc_tile": 4,
+      "spatial_tile": 1,
+      "packing": "pixel_major",
+      "loop_order": "k_ic_oc",
+      "weight_reuse": false,
+      "lane_pack": "nhwc16",
+      "input_tail": "gather",
+      "output_tail": "vector"
+    },
+    "kws:pool1": {
+      "ic_tile_blocks": 1,
+      "oc_tile": 4,
+      "spatial_tile": 1,
+      "packing": "pixel_major",
+      "loop_order": "k_ic_oc",
+      "weight_reuse": false,
+      "lane_pack": "nhwc16",
+      "input_tail": "gather",
+      "output_tail": "vector"
+    },
+    "kws:conv1d_2": {
+      "ic_tile_blocks": 1,
+      "oc_tile": 8,
+      "spatial_tile": 4,
+      "packing": "pixel_major",
+      "loop_order": "k_ic_oc",
+      "weight_reuse": true,
+      "lane_pack": "nhwc16",
+      "input_tail": "gather",
+      "output_tail": "vector"
+    },
+    "kws:relu2": {
+      "ic_tile_blocks": 1,
+      "oc_tile": 4,
+      "spatial_tile": 1,
+      "packing": "pixel_major",
+      "loop_order": "k_ic_oc",
+      "weight_reuse": false,
+      "lane_pack": "nhwc16",
+      "input_tail": "gather",
+      "output_tail": "vector"
+    },
+    "kws:fc": {
+      "ic_tile_blocks": 1,
+      "oc_tile": 4,
+      "spatial_tile": 1,
+      "packing": "pixel_major",
+      "loop_order": "k_ic_oc",
+      "weight_reuse": false,
+      "lane_pack": "nhwc16",
+      "input_tail": "gather",
+      "output_tail": "vector"
+    }
+  },
+  "measured": false,
+  "selection_basis": "static traffic/operation units; NOT measured cycles"
+}

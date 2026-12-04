@@ -1,86 +1,215 @@
 {
- "elfs": 129,
+ "elfs": 106,
  "families": {
-  "bench": 24,
+  "bench": 31,
   "compliance": 62,
-  "probe": 43
+  "probe": 13
  },
- "mapped": 129,
- "no_active_producer": [
-  "chainab__00.elf",
-  "rem2__c00.elf",
-  "rem2__c01.elf",
-  "rem2__c02.elf",
-  "rem2__c03.elf",
-  "rem2__c04.elf",
-  "rem2__c05.elf",
-  "rem2__c06.elf",
-  "rem2__c07.elf",
-  "rem2__c08.elf",
-  "rem2__c09.elf",
-  "rem2__c10.elf",
-  "rem2__c11.elf",
-  "rem2__c12.elf",
-  "signab__00.elf",
-  "signab__01.elf",
-  "signab__02.elf",
-  "signab__03.elf",
-  "signab__04.elf",
-  "signab__05.elf",
-  "signab__06.elf",
-  "signab__07.elf"
- ],
+ "mapped": 106,
+ "no_active_producer": [],
  "rows": [
   {
-   "case": "chainab__00",
-   "elf": "build\\elf/chainab__00.elf",
-   "family": "probe",
-   "producer": "NO_ACTIVE_PRODUCER",
+   "case": "autotile_cifar_compare",
+   "elf": "build\\elf/autotile_cifar_compare.elf",
+   "family": "bench",
+   "producer": "tools\\autotile\\runner.py",
    "verdict_archives": [
-    "results\\sim\\chainab__00_isco.json"
+    "results\\sim\\autotile_cifar_compare_autotile.json"
+   ]
+  },
+  {
+   "case": "autotile_kws_bench",
+   "elf": "build\\elf/autotile_kws_bench.elf",
+   "family": "bench",
+   "producer": "tools\\autotile\\runner.py",
+   "verdict_archives": [
+    "results\\sim\\autotile_kws_bench_autotile.json"
    ]
   },
   {
    "case": "epv_bisect",
    "elf": "build\\elf/epv_bisect.elf",
    "family": "bench",
+   "producer": "flow\\rt.py",
+   "verdict_archives": [
+    "results\\sim\\epv_bisect.json",
+    "results\\sim\\epv_bisect_epvisco.json"
+   ]
+  },
+  {
+   "case": "epv_directed",
+   "elf": "build\\elf/epv_directed.elf",
+   "family": "bench",
+   "producer": "flow\\rt.py",
+   "verdict_archives": [
+    "results\\sim\\epv_directed_epvisco.json"
+   ]
+  },
+  {
+   "case": "epv_fallback",
+   "elf": "build\\elf/epv_fallback.elf",
+   "family": "bench",
+   "producer": "flow\\rt.py",
+   "verdict_archives": [
+    "results\\sim\\epv_fallback_dbg.json",
+    "results\\sim\\epv_fallback_dbg2.json",
+    "results\\sim\\epv_fallback_dbg3.json",
+    "results\\sim\\epv_fallback_dbg4.json",
+    "results\\sim\\epv_fallback_dbg5.json",
+    "results\\sim\\epv_fallback_native.json",
+    "results\\sim\\epv_fallback_noepv.json"
+   ]
+  },
+  {
+   "case": "epv_mem_traps",
+   "elf": "build\\elf/epv_mem_traps.elf",
+   "family": "bench",
    "producer": "flow\\run_all.py",
    "verdict_archives": [
-    "results\\sim\\epv_bisect.json"
+    "results\\sim\\epv_mem_traps_epvisco.json"
+   ]
+  },
+  {
+   "case": "epv_profile",
+   "elf": "build\\elf/epv_profile.elf",
+   "family": "bench",
+   "producer": "flow\\rt.py",
+   "verdict_archives": [
+    "results\\sim\\epv_profile.json"
    ]
   },
   {
    "case": "epv_selftest",
    "elf": "build\\elf/epv_selftest.elf",
    "family": "bench",
-   "producer": "flow\\run_all.py",
+   "producer": "flow\\rt.py",
    "verdict_archives": [
-    "results\\sim\\epv_selftest.json"
+    "results\\sim\\epv_selftest.json",
+    "results\\sim\\epv_selftest_epvisco.json"
+   ]
+  },
+  {
+   "case": "hi_test",
+   "elf": "build\\elf/hi_test.elf",
+   "family": "bench",
+   "producer": "flow\\rt.py",
+   "verdict_archives": [
+    "results\\sim\\hi_test.json"
+   ]
+  },
+  {
+   "case": "kernel_control16",
+   "elf": "build\\elf/kernel_control16.elf",
+   "family": "bench",
+   "producer": "tools\\kernel_opt.py",
+   "verdict_archives": [
+    "results\\sim\\kernel_control16.json"
+   ]
+  },
+  {
+   "case": "kernel_dot4_nhwc",
+   "elf": "build\\elf/kernel_dot4_nhwc.elf",
+   "family": "bench",
+   "producer": "tools\\kernel_opt.py",
+   "verdict_archives": [
+    "results\\sim\\kernel_dot4_nhwc.json"
+   ]
+  },
+  {
+   "case": "kernel_dot4_oc_major",
+   "elf": "build\\elf/kernel_dot4_oc_major.elf",
+   "family": "bench",
+   "producer": "tools\\kernel_opt.py",
+   "verdict_archives": [
+    "results\\sim\\kernel_dot4_oc_major.json"
+   ]
+  },
+  {
+   "case": "kernel_dot4_ws_x4",
+   "elf": "build\\elf/kernel_dot4_ws_x4.elf",
+   "family": "bench",
+   "producer": "tools\\kernel_opt.py",
+   "verdict_archives": [
+    "results\\sim\\kernel_dot4_ws_x4.json"
+   ]
+  },
+  {
+   "case": "kernel_dot8_nhwc",
+   "elf": "build\\elf/kernel_dot8_nhwc.elf",
+   "family": "bench",
+   "producer": "tools\\kernel_opt.py",
+   "verdict_archives": [
+    "results\\sim\\kernel_dot8_nhwc.json"
+   ]
+  },
+  {
+   "case": "kernel_vmac_bcast16",
+   "elf": "build\\elf/kernel_vmac_bcast16.elf",
+   "family": "bench",
+   "producer": "tools\\kernel_opt.py",
+   "verdict_archives": [
+    "results\\sim\\kernel_vmac_bcast16.json"
+   ]
+  },
+  {
+   "case": "kernel_vmac_bcast16_pad16",
+   "elf": "build\\elf/kernel_vmac_bcast16_pad16.elf",
+   "family": "bench",
+   "producer": "tools\\kernel_opt.py",
+   "verdict_archives": [
+    "results\\sim\\kernel_vmac_bcast16_pad16.json"
+   ]
+  },
+  {
+   "case": "kernel_vmac_bcast16_tail",
+   "elf": "build\\elf/kernel_vmac_bcast16_tail.elf",
+   "family": "bench",
+   "producer": "tools\\kernel_opt.py",
+   "verdict_archives": [
+    "results\\sim\\kernel_vmac_bcast16_tail.json"
+   ]
+  },
+  {
+   "case": "kernel_vmac_bcast4",
+   "elf": "build\\elf/kernel_vmac_bcast4.elf",
+   "family": "bench",
+   "producer": "tools\\kernel_opt.py",
+   "verdict_archives": [
+    "results\\sim\\kernel_vmac_bcast4.json"
+   ]
+  },
+  {
+   "case": "kernel_vmac_bcast8",
+   "elf": "build\\elf/kernel_vmac_bcast8.elf",
+   "family": "bench",
+   "producer": "tools\\kernel_opt.py",
+   "verdict_archives": [
+    "results\\sim\\kernel_vmac_bcast8.json"
+   ]
+  },
+  {
+   "case": "kernel_vmac_joint_space_channel",
+   "elf": "build\\elf/kernel_vmac_joint_space_channel.elf",
+   "family": "bench",
+   "producer": "tools\\kernel_opt.py",
+   "verdict_archives": [
+    "results\\sim\\kernel_vmac_joint_space_channel.json"
    ]
   },
   {
    "case": "micro_bisect",
    "elf": "build\\elf/micro_bisect.elf",
    "family": "bench",
-   "producer": "flow\\run_all.py",
+   "producer": "flow\\rt.py",
    "verdict_archives": [
     "results\\sim\\micro_bisect.json"
-   ]
-  },
-  {
-   "case": "minimal__repro",
-   "elf": "build\\elf/minimal__repro.elf",
-   "family": "probe",
-   "producer": "flow\\run_all.py",
-   "verdict_archives": [
-    "results\\sim\\minimal__repro_isco.json"
    ]
   },
   {
    "case": "misalign_bisect",
    "elf": "build\\elf/misalign_bisect.elf",
    "family": "bench",
-   "producer": "flow\\run_all.py",
+   "producer": "flow\\rt.py",
    "verdict_archives": [
     "results\\sim\\misalign_bisect.json"
    ]
@@ -89,27 +218,47 @@
    "case": "nn_bench",
    "elf": "build\\elf/nn_bench.elf",
    "family": "bench",
-   "producer": "flow\\run_all.py",
+   "producer": "flow\\rt.py",
    "verdict_archives": [
-    "results\\sim\\nn_bench.json"
+    "results\\sim\\nn_bench.json",
+    "results\\sim\\nn_bench_epvisco.json"
    ]
   },
   {
    "case": "nn_cifar",
    "elf": "build\\elf/nn_cifar.elf",
    "family": "bench",
-   "producer": "flow\\run_all.py",
+   "producer": "flow\\rt.py",
    "verdict_archives": [
     "results\\sim\\nn_cifar.json"
+   ]
+  },
+  {
+   "case": "nn_cifar_bcast16",
+   "elf": "build\\elf/nn_cifar_bcast16.elf",
+   "family": "bench",
+   "producer": "flow\\rt.py",
+   "verdict_archives": [
+    "results\\sim\\nn_cifar_bcast16.json"
    ]
   },
   {
    "case": "nn_net",
    "elf": "build\\elf/nn_net.elf",
    "family": "bench",
+   "producer": "flow\\rt.py",
+   "verdict_archives": [
+    "results\\sim\\nn_net.json",
+    "results\\sim\\nn_net_epvisco.json"
+   ]
+  },
+  {
+   "case": "rand__corner",
+   "elf": "build\\elf/rand__corner.elf",
+   "family": "probe",
    "producer": "flow\\run_all.py",
    "verdict_archives": [
-    "results\\sim\\nn_net.json"
+    "results\\sim\\rand__corner_isco.json"
    ]
   },
   {
@@ -140,120 +289,84 @@
    ]
   },
   {
-   "case": "rem2__c00",
-   "elf": "build\\elf/rem2__c00.elf",
-   "family": "bench",
-   "producer": "NO_ACTIVE_PRODUCER",
+   "case": "rand__p03",
+   "elf": "build\\elf/rand__p03.elf",
+   "family": "probe",
+   "producer": "flow\\run_all.py",
    "verdict_archives": [
-    "results\\sim\\rem2__c00.json"
+    "results\\sim\\rand__p03_isco.json"
    ]
   },
   {
-   "case": "rem2__c01",
-   "elf": "build\\elf/rem2__c01.elf",
-   "family": "bench",
-   "producer": "NO_ACTIVE_PRODUCER",
+   "case": "rand__p04",
+   "elf": "build\\elf/rand__p04.elf",
+   "family": "probe",
+   "producer": "flow\\run_all.py",
    "verdict_archives": [
-    "results\\sim\\rem2__c01.json"
+    "results\\sim\\rand__p04_isco.json"
    ]
   },
   {
-   "case": "rem2__c02",
-   "elf": "build\\elf/rem2__c02.elf",
-   "family": "bench",
-   "producer": "NO_ACTIVE_PRODUCER",
+   "case": "rand__p05",
+   "elf": "build\\elf/rand__p05.elf",
+   "family": "probe",
+   "producer": "flow\\run_all.py",
    "verdict_archives": [
-    "results\\sim\\rem2__c02.json"
+    "results\\sim\\rand__p05_isco.json"
    ]
   },
   {
-   "case": "rem2__c03",
-   "elf": "build\\elf/rem2__c03.elf",
-   "family": "bench",
-   "producer": "NO_ACTIVE_PRODUCER",
+   "case": "rand__p06",
+   "elf": "build\\elf/rand__p06.elf",
+   "family": "probe",
+   "producer": "flow\\run_all.py",
    "verdict_archives": [
-    "results\\sim\\rem2__c03.json"
+    "results\\sim\\rand__p06_isco.json"
    ]
   },
   {
-   "case": "rem2__c04",
-   "elf": "build\\elf/rem2__c04.elf",
-   "family": "bench",
-   "producer": "NO_ACTIVE_PRODUCER",
+   "case": "rand__p07",
+   "elf": "build\\elf/rand__p07.elf",
+   "family": "probe",
+   "producer": "flow\\run_all.py",
    "verdict_archives": [
-    "results\\sim\\rem2__c04.json"
+    "results\\sim\\rand__p07_isco.json"
    ]
   },
   {
-   "case": "rem2__c05",
-   "elf": "build\\elf/rem2__c05.elf",
-   "family": "bench",
-   "producer": "NO_ACTIVE_PRODUCER",
+   "case": "rand__p08",
+   "elf": "build\\elf/rand__p08.elf",
+   "family": "probe",
+   "producer": "flow\\run_all.py",
    "verdict_archives": [
-    "results\\sim\\rem2__c05.json"
+    "results\\sim\\rand__p08_isco.json"
    ]
   },
   {
-   "case": "rem2__c06",
-   "elf": "build\\elf/rem2__c06.elf",
-   "family": "bench",
-   "producer": "NO_ACTIVE_PRODUCER",
+   "case": "rand__p09",
+   "elf": "build\\elf/rand__p09.elf",
+   "family": "probe",
+   "producer": "flow\\run_all.py",
    "verdict_archives": [
-    "results\\sim\\rem2__c06.json"
+    "results\\sim\\rand__p09_isco.json"
    ]
   },
   {
-   "case": "rem2__c07",
-   "elf": "build\\elf/rem2__c07.elf",
-   "family": "bench",
-   "producer": "NO_ACTIVE_PRODUCER",
+   "case": "rand__p10",
+   "elf": "build\\elf/rand__p10.elf",
+   "family": "probe",
+   "producer": "flow\\run_all.py",
    "verdict_archives": [
-    "results\\sim\\rem2__c07.json"
+    "results\\sim\\rand__p10_isco.json"
    ]
   },
   {
-   "case": "rem2__c08",
-   "elf": "build\\elf/rem2__c08.elf",
-   "family": "bench",
-   "producer": "NO_ACTIVE_PRODUCER",
+   "case": "rand__p11",
+   "elf": "build\\elf/rand__p11.elf",
+   "family": "probe",
+   "producer": "flow\\run_all.py",
    "verdict_archives": [
-    "results\\sim\\rem2__c08.json"
-   ]
-  },
-  {
-   "case": "rem2__c09",
-   "elf": "build\\elf/rem2__c09.elf",
-   "family": "bench",
-   "producer": "NO_ACTIVE_PRODUCER",
-   "verdict_archives": [
-    "results\\sim\\rem2__c09.json"
-   ]
-  },
-  {
-   "case": "rem2__c10",
-   "elf": "build\\elf/rem2__c10.elf",
-   "family": "bench",
-   "producer": "NO_ACTIVE_PRODUCER",
-   "verdict_archives": [
-    "results\\sim\\rem2__c10.json"
-   ]
-  },
-  {
-   "case": "rem2__c11",
-   "elf": "build\\elf/rem2__c11.elf",
-   "family": "bench",
-   "producer": "NO_ACTIVE_PRODUCER",
-   "verdict_archives": [
-    "results\\sim\\rem2__c11.json"
-   ]
-  },
-  {
-   "case": "rem2__c12",
-   "elf": "build\\elf/rem2__c12.elf",
-   "family": "bench",
-   "producer": "NO_ACTIVE_PRODUCER",
-   "verdict_archives": [
-    "results\\sim\\rem2__c12.json"
+    "results\\sim\\rand__p11_isco.json"
    ]
   },
   {
@@ -917,345 +1030,12 @@
    ]
   },
   {
-   "case": "shrink__0001",
-   "elf": "build\\elf/shrink__0001.elf",
-   "family": "probe",
-   "producer": "flow\\run_all.py",
+   "case": "tmac_directed",
+   "elf": "build\\elf/tmac_directed.elf",
+   "family": "bench",
+   "producer": "flow\\rt.py",
    "verdict_archives": [
-    "results\\sim\\shrink__0001_isco.json"
-   ]
-  },
-  {
-   "case": "shrink__0002",
-   "elf": "build\\elf/shrink__0002.elf",
-   "family": "probe",
-   "producer": "flow\\run_all.py",
-   "verdict_archives": [
-    "results\\sim\\shrink__0002_isco.json"
-   ]
-  },
-  {
-   "case": "shrink__0003",
-   "elf": "build\\elf/shrink__0003.elf",
-   "family": "probe",
-   "producer": "flow\\run_all.py",
-   "verdict_archives": [
-    "results\\sim\\shrink__0003_isco.json"
-   ]
-  },
-  {
-   "case": "shrink__0004",
-   "elf": "build\\elf/shrink__0004.elf",
-   "family": "probe",
-   "producer": "flow\\run_all.py",
-   "verdict_archives": [
-    "results\\sim\\shrink__0004_isco.json"
-   ]
-  },
-  {
-   "case": "shrink__0005",
-   "elf": "build\\elf/shrink__0005.elf",
-   "family": "probe",
-   "producer": "flow\\run_all.py",
-   "verdict_archives": [
-    "results\\sim\\shrink__0005_isco.json"
-   ]
-  },
-  {
-   "case": "shrink__0006",
-   "elf": "build\\elf/shrink__0006.elf",
-   "family": "probe",
-   "producer": "flow\\run_all.py",
-   "verdict_archives": [
-    "results\\sim\\shrink__0006_isco.json"
-   ]
-  },
-  {
-   "case": "shrink__0007",
-   "elf": "build\\elf/shrink__0007.elf",
-   "family": "probe",
-   "producer": "flow\\run_all.py",
-   "verdict_archives": [
-    "results\\sim\\shrink__0007_isco.json"
-   ]
-  },
-  {
-   "case": "shrink__0008",
-   "elf": "build\\elf/shrink__0008.elf",
-   "family": "probe",
-   "producer": "flow\\run_all.py",
-   "verdict_archives": [
-    "results\\sim\\shrink__0008_isco.json"
-   ]
-  },
-  {
-   "case": "shrink__0009",
-   "elf": "build\\elf/shrink__0009.elf",
-   "family": "probe",
-   "producer": "flow\\run_all.py",
-   "verdict_archives": [
-    "results\\sim\\shrink__0009_isco.json"
-   ]
-  },
-  {
-   "case": "shrink__0010",
-   "elf": "build\\elf/shrink__0010.elf",
-   "family": "probe",
-   "producer": "flow\\run_all.py",
-   "verdict_archives": [
-    "results\\sim\\shrink__0010_isco.json"
-   ]
-  },
-  {
-   "case": "shrink__0011",
-   "elf": "build\\elf/shrink__0011.elf",
-   "family": "probe",
-   "producer": "flow\\run_all.py",
-   "verdict_archives": [
-    "results\\sim\\shrink__0011_isco.json"
-   ]
-  },
-  {
-   "case": "shrink__0012",
-   "elf": "build\\elf/shrink__0012.elf",
-   "family": "probe",
-   "producer": "flow\\run_all.py",
-   "verdict_archives": [
-    "results\\sim\\shrink__0012_isco.json"
-   ]
-  },
-  {
-   "case": "shrink__0013",
-   "elf": "build\\elf/shrink__0013.elf",
-   "family": "probe",
-   "producer": "flow\\run_all.py",
-   "verdict_archives": [
-    "results\\sim\\shrink__0013_isco.json"
-   ]
-  },
-  {
-   "case": "shrink__0014",
-   "elf": "build\\elf/shrink__0014.elf",
-   "family": "probe",
-   "producer": "flow\\run_all.py",
-   "verdict_archives": [
-    "results\\sim\\shrink__0014_isco.json"
-   ]
-  },
-  {
-   "case": "shrink__0015",
-   "elf": "build\\elf/shrink__0015.elf",
-   "family": "probe",
-   "producer": "flow\\run_all.py",
-   "verdict_archives": [
-    "results\\sim\\shrink__0015_isco.json"
-   ]
-  },
-  {
-   "case": "shrink__0016",
-   "elf": "build\\elf/shrink__0016.elf",
-   "family": "probe",
-   "producer": "flow\\run_all.py",
-   "verdict_archives": [
-    "results\\sim\\shrink__0016_isco.json"
-   ]
-  },
-  {
-   "case": "shrink__0017",
-   "elf": "build\\elf/shrink__0017.elf",
-   "family": "probe",
-   "producer": "flow\\run_all.py",
-   "verdict_archives": [
-    "results\\sim\\shrink__0017_isco.json"
-   ]
-  },
-  {
-   "case": "shrink__0018",
-   "elf": "build\\elf/shrink__0018.elf",
-   "family": "probe",
-   "producer": "flow\\run_all.py",
-   "verdict_archives": [
-    "results\\sim\\shrink__0018_isco.json"
-   ]
-  },
-  {
-   "case": "shrink__0019",
-   "elf": "build\\elf/shrink__0019.elf",
-   "family": "probe",
-   "producer": "flow\\run_all.py",
-   "verdict_archives": [
-    "results\\sim\\shrink__0019_isco.json"
-   ]
-  },
-  {
-   "case": "shrink__0020",
-   "elf": "build\\elf/shrink__0020.elf",
-   "family": "probe",
-   "producer": "flow\\run_all.py",
-   "verdict_archives": [
-    "results\\sim\\shrink__0020_isco.json"
-   ]
-  },
-  {
-   "case": "shrink__0021",
-   "elf": "build\\elf/shrink__0021.elf",
-   "family": "probe",
-   "producer": "flow\\run_all.py",
-   "verdict_archives": [
-    "results\\sim\\shrink__0021_isco.json"
-   ]
-  },
-  {
-   "case": "shrink__0022",
-   "elf": "build\\elf/shrink__0022.elf",
-   "family": "probe",
-   "producer": "flow\\run_all.py",
-   "verdict_archives": [
-    "results\\sim\\shrink__0022_isco.json"
-   ]
-  },
-  {
-   "case": "shrink__0023",
-   "elf": "build\\elf/shrink__0023.elf",
-   "family": "probe",
-   "producer": "flow\\run_all.py",
-   "verdict_archives": [
-    "results\\sim\\shrink__0023_isco.json"
-   ]
-  },
-  {
-   "case": "shrink__0024",
-   "elf": "build\\elf/shrink__0024.elf",
-   "family": "probe",
-   "producer": "flow\\run_all.py",
-   "verdict_archives": [
-    "results\\sim\\shrink__0024_isco.json"
-   ]
-  },
-  {
-   "case": "shrink__0025",
-   "elf": "build\\elf/shrink__0025.elf",
-   "family": "probe",
-   "producer": "flow\\run_all.py",
-   "verdict_archives": [
-    "results\\sim\\shrink__0025_isco.json"
-   ]
-  },
-  {
-   "case": "shrink__0026",
-   "elf": "build\\elf/shrink__0026.elf",
-   "family": "probe",
-   "producer": "flow\\run_all.py",
-   "verdict_archives": [
-    "results\\sim\\shrink__0026_isco.json"
-   ]
-  },
-  {
-   "case": "shrink__0027",
-   "elf": "build\\elf/shrink__0027.elf",
-   "family": "probe",
-   "producer": "flow\\run_all.py",
-   "verdict_archives": [
-    "results\\sim\\shrink__0027_isco.json"
-   ]
-  },
-  {
-   "case": "shrink__0028",
-   "elf": "build\\elf/shrink__0028.elf",
-   "family": "probe",
-   "producer": "flow\\run_all.py",
-   "verdict_archives": [
-    "results\\sim\\shrink__0028_isco.json"
-   ]
-  },
-  {
-   "case": "shrink__0029",
-   "elf": "build\\elf/shrink__0029.elf",
-   "family": "probe",
-   "producer": "flow\\run_all.py",
-   "verdict_archives": [
-    "results\\sim\\shrink__0029_isco.json"
-   ]
-  },
-  {
-   "case": "shrink__0030",
-   "elf": "build\\elf/shrink__0030.elf",
-   "family": "probe",
-   "producer": "flow\\run_all.py",
-   "verdict_archives": [
-    "results\\sim\\shrink__0030_isco.json"
-   ]
-  },
-  {
-   "case": "signab__00",
-   "elf": "build\\elf/signab__00.elf",
-   "family": "probe",
-   "producer": "NO_ACTIVE_PRODUCER",
-   "verdict_archives": [
-    "results\\sim\\signab__00_isco.json"
-   ]
-  },
-  {
-   "case": "signab__01",
-   "elf": "build\\elf/signab__01.elf",
-   "family": "probe",
-   "producer": "NO_ACTIVE_PRODUCER",
-   "verdict_archives": [
-    "results\\sim\\signab__01_isco.json"
-   ]
-  },
-  {
-   "case": "signab__02",
-   "elf": "build\\elf/signab__02.elf",
-   "family": "probe",
-   "producer": "NO_ACTIVE_PRODUCER",
-   "verdict_archives": [
-    "results\\sim\\signab__02_isco.json"
-   ]
-  },
-  {
-   "case": "signab__03",
-   "elf": "build\\elf/signab__03.elf",
-   "family": "probe",
-   "producer": "NO_ACTIVE_PRODUCER",
-   "verdict_archives": [
-    "results\\sim\\signab__03_isco.json"
-   ]
-  },
-  {
-   "case": "signab__04",
-   "elf": "build\\elf/signab__04.elf",
-   "family": "probe",
-   "producer": "NO_ACTIVE_PRODUCER",
-   "verdict_archives": [
-    "results\\sim\\signab__04_isco.json"
-   ]
-  },
-  {
-   "case": "signab__05",
-   "elf": "build\\elf/signab__05.elf",
-   "family": "probe",
-   "producer": "NO_ACTIVE_PRODUCER",
-   "verdict_archives": [
-    "results\\sim\\signab__05_isco.json"
-   ]
-  },
-  {
-   "case": "signab__06",
-   "elf": "build\\elf/signab__06.elf",
-   "family": "probe",
-   "producer": "NO_ACTIVE_PRODUCER",
-   "verdict_archives": [
-    "results\\sim\\signab__06_isco.json"
-   ]
-  },
-  {
-   "case": "signab__07",
-   "elf": "build\\elf/signab__07.elf",
-   "family": "probe",
-   "producer": "NO_ACTIVE_PRODUCER",
-   "verdict_archives": [
-    "results\\sim\\signab__07_isco.json"
+    "results\\sim\\tmac_directed_epvisco.json"
    ]
   }
  ],

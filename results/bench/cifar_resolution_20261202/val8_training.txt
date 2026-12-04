@@ -1,0 +1,3 @@
+BN_FOLD_MAX_ABS_DEV 3.411e-06
+validation float 0.529250, validation INT8 0.527000
+WROTE cifar_retrained_int8.h 107576 bytes

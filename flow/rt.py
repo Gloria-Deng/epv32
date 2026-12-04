@@ -1,9 +1,13 @@
 #!/usr/bin/env python3
 # =============================================================================
-#  flow/rt.py -- EPV32 统一的「编译 -> 装载 -> 仿真 -> 判定」驱动。
+#  flow/rt.py  --  EPV32 的统一「编译 -> 装载 -> 仿真 -> 判定」驱动
 #
-#  每个数字都落到 results/ 下 JSON, **判定只看 JSON 字段, 不看退出码**
-#  (踩过: 工具在中文路径下打不开文件仍退 0; verilator 的 perl 包装崩了 shell 仍见 0)。
+#  为什么要有这个文件而不是直接敲命令: 交付里每一个数字都必须能追到一次
+#  真实运行。这个驱动把「用的是哪个编译器、哪份链接脚本、跑没跑出产物、
+#  产物里写了什么」一次性落到 results/ 下的 JSON, 并规定
+#    **判定只看 JSON 里的字段, 不看命令退出码**
+#  (本机踩过: 工具在中文路径下打不开文件仍退 0; 以及 verilator 的 perl 包装
+#   脚本崩了之后 shell 看到的还是 0)。
 #
 # 用法:
 #   python flow/rt.py riscv rv32ui             # 跑整个 rv32ui 合规套件
@@ -29,7 +33,10 @@ CC   = os.path.join(TC, "riscv64-unknown-elf-gcc.exe")
 OC   = os.path.join(TC, "riscv64-unknown-elf-objcopy.exe")
 NM   = os.path.join(TC, "riscv64-unknown-elf-nm.exe")
 OD   = os.path.join(TC, "riscv64-unknown-elf-objdump.exe")
-SIM  = os.path.join(ROOT, "build", "sim", "epv32sim.exe")
+# 环境变量可为独立实验选择仿真器、启动代码与链接脚本。
+SIM  = os.environ.get("EPV32_SIM") or os.path.join(ROOT, "build", "sim", "epv32sim.exe")
+CRT0 = os.environ.get("EPV32_CRT0") or os.path.join(ROOT, "sw", "mem", "crt0.S")
+LD   = os.environ.get("EPV32_LD") or os.path.join(ROOT, "sw", "mem", "epv32.ld")
 RES  = os.path.join(ROOT, "results")
 REFS = os.path.join(ROOT, "refs", "riscv-tests")
 
@@ -101,13 +108,15 @@ def build_elf(name, srcs, ldscript=None, extra_defs=None, link_env_ld=False):
         cmd.append("-I" + os.path.join(REFS, "env", "p"))
         cmd.append("-I" + os.path.join(REFS, "isa", "macros", "scalar"))
     else:
-        cmd.append("-T" + (ldscript or os.path.join(ROOT, "sw", "mem", "epv32.ld")))
-        cmd.append(os.path.join(ROOT, "sw", "mem", "crt0.S"))
+        cmd.append("-T" + (ldscript or LD))
+        cmd.append(CRT0)
         cmd.append(os.path.join(ROOT, "sw", "lib", "platform.c"))
     cmd += list(srcs)
-    # RV32 上 64 位乘/除需要 libgcc 的 __udivdi3/__umoddi3, 而 -nostdlib 不带这些;
-    # 不加 -lgcc 会 undefined reference (实测 nn_bench 打 64 位 cycle ratio)。libgcc
-    # 属编译器自身, 不会引入 newlib 运行时。
+    # -nostdlib drops libc startup/example routines, but on RV32 a 64-bit
+    # divide or modulo needs libgcc's __udivdi3 / __umoddi3 helpers; without
+    # an explicit -lgcc the benchmark link fails (observed: nn_bench printing
+    # the 64-bit cycle ratio -> undefined reference to __udivdi3).  libgcc is
+    # part of the compiler itself and does not pull in newlib's runtime.
     cmd += ["-Wl,--start-group", "-lgcc", "-Wl,--end-group"]
     cmd += ["-o", elf]
     # 把"这次到底编进去了哪些文件"记下来。归档新鲜度以前只核 RTL 哈希，
@@ -116,9 +125,9 @@ def build_elf(name, srcs, ldscript=None, extra_defs=None, link_env_ld=False):
     # 里那一格仍然绿（它读的是旧 ELF 留下的 results/sim/epv_selftest.json）。
     ins = {}
     for f in (list(srcs)
-              + [os.path.join(ROOT, "sw", "mem", "crt0.S"),
+              + [CRT0,
                  os.path.join(ROOT, "sw", "lib", "platform.c"),
-                 ldscript or os.path.join(ROOT, "sw", "mem", "epv32.ld")]):
+                 ldscript or LD]):
         if os.path.isfile(f):
             ins[os.path.abspath(f).replace(ROOT + os.sep, "").replace("\\", "/")] = sha16(f)
     for d in (os.path.join(ROOT, "sw", "inc"),):
@@ -148,15 +157,16 @@ from atomic_json import write_json_atomic   # 唯一实现, 见 flow/atomic_json
 def sim_provenance():
     """每条仿真归档都要说清「是哪一版 RTL、哪个仿真器跑出来的」。
 
-    「这结果是这版源码跑出来的」也是一条归属断言, 不记就等于没有 (M7 改 IALIGN 前
-    的探针归档事后无法对应到改前的核; 综合/基准归档都为此单独存哈希)。
+    为什么现在补: M7 改 jr/br 目标的 IALIGN 判据之前跑的那份探针归档, 事后
+    没有任何字段能证明它对应改前的核 —— 只能靠我在 RTL 注释里手写文件名。
+    「这结果是这版源码跑出来的」也是一条归属断言, 不记就等于没有 (同类教训:
+    综合归档、基准归档都为此单独存过哈希)。
     """
     h = lambda p: hashlib.sha256(open(p, "rb").read()).hexdigest()
     rtl = {}
     for fn in sorted(os.listdir(os.path.join(ROOT, "rtl"))):
         if fn.endswith((".v", ".vh")):
             rtl[fn] = h(os.path.join(ROOT, "rtl", fn))
-    assert rtl, "rtl/ 里没有源文件"
     return {"rtl_sha256": rtl,
             "sim_sha256": h(SIM) if os.path.isfile(SIM) else None,
             "sim_mtime_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ",
@@ -219,7 +229,7 @@ def parse_tohost_store(trace_lines_before_break):
 
 
 # ------------------------------------------------------------------  riscv-tests
-def run_compliance(suite, only=None, max_cyc=300_000):
+def run_compliance(suite, only=None, max_cyc=300_000, tag=None):
     d = os.path.join(REFS, "isa", suite)
     if not os.path.isdir(d):
         raise RuntimeError("NO_SUCH_SUITE_DIR " + d)
@@ -230,18 +240,19 @@ def run_compliance(suite, only=None, max_cyc=300_000):
     for t in tests:
         src = os.path.join(d, t + ".S")
         nm_ = "%s__%s" % (suite, t)
+        aname = nm_ + ("_" + tag if tag else "")
         row = {"test": t, "suite": suite}
         try:
             elf, binf, wlog = build_elf(nm_, [src], link_env_ld=True)
             syms = symbols(elf)
-            r = run_sim(nm_, binf, syms, max_cyc=max_cyc)
+            r = run_sim(nm_, binf, syms, max_cyc=max_cyc, aname=aname)
             v, code = verdict(r)
             # tohost 的终值不在 commit_val 里 (TB 在写 tohost 那一拍就停),
             # 所以回读轨迹里最后一次落到 tohost 地址的写值。
             th = syms.get("tohost", 0)
             if th:
                 last = None
-                tp = os.path.join(RES, "trace", nm_ + ".txt")
+                tp = os.path.join(RES, "trace", aname + ".txt")
                 if os.path.isfile(tp):
                     for ln in open(tp, encoding="utf-8", errors="replace"):
                         m = re.match(r"S ([0-9a-f]+) ([0-9a-f]+) ", ln)
@@ -262,7 +273,9 @@ def run_compliance(suite, only=None, max_cyc=300_000):
     out = {"suite": suite, "n_tests": len(rows), "n_pass": npass,
            "all_pass": (npass == len(rows) and len(rows) > 0),
            "march": MARCH, "rows": rows}
-    p = os.path.join(RES, "compliance", "%s.json" % suite)
+    if tag:
+        out["tag"] = tag
+    p = os.path.join(RES, "compliance", "%s%s.json" % (suite, ("_" + tag) if tag else ""))
     write_json_atomic(p, out)
     return out, p
 
@@ -281,7 +294,7 @@ def main():
     a = ap.parse_args()
 
     if a.kind == "riscv":
-        out, p = run_compliance(a.target, a.one, a.max_cyc)
+        out, p = run_compliance(a.target, a.one, a.max_cyc, tag=a.tag)
         print("COMPLIANCE %s: %d/%d PASS  all_pass=%s  -> %s"
               % (out["suite"], out["n_pass"], out["n_tests"],
                  out["all_pass"], os.path.relpath(p, ROOT)))

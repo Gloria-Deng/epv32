@@ -1,0 +1,344 @@
+{
+  "schema": "epv32.autotile.kws.v1",
+  "model": "deterministic/trained 1D DS-CNN",
+  "layout": "time-major [T,C], C=16 signed int8 lanes",
+  "classes": [
+    "down",
+    "go",
+    "left",
+    "no",
+    "off",
+    "on",
+    "right",
+    "stop",
+    "up",
+    "yes",
+    "silence",
+    "unknown"
+  ],
+  "target_class": 9,
+  "input_shape": [
+    32,
+    16
+  ],
+  "output_shape": [
+    12
+  ],
+  "quantization": {
+    "activation": "per-tensor symmetric int8",
+    "weight": "per-output-channel symmetric int8",
+    "zero_point": 0,
+    "requant": "(acc*multiplier+2^30)>>>31; add 1<<(shift-1); arithmetic >>>shift; sat8; ReLU except FC"
+  },
+  "layers": [
+    {
+      "name": "conv1",
+      "op": "conv1d",
+      "kind": "standard",
+      "input_shape": [
+        32,
+        16
+      ],
+      "output_shape": [
+        32,
+        16
+      ],
+      "kernel": 3,
+      "stride": 1,
+      "padding": 1,
+      "input_channels": 16,
+      "output_channels": 16,
+      "tile": {
+        "time": 1,
+        "channel": 16,
+        "kernel": 3
+      },
+      "weights": "conv1_w",
+      "bias": "conv1_b",
+      "scale": "conv1_scale",
+      "weight_scale": "conv1_weight_scale",
+      "shift": "conv1_shift",
+      "multiplier": "conv1_multiplier",
+      "activation": "relu",
+      "epv": [
+        "LVB",
+        "VDOT8",
+        "VREQ4",
+        "VRELU8",
+        "SVB"
+      ]
+    },
+    {
+      "name": "dw1",
+      "op": "conv1d",
+      "kind": "depthwise",
+      "input_shape": [
+        32,
+        16
+      ],
+      "output_shape": [
+        32,
+        16
+      ],
+      "kernel": 3,
+      "stride": 1,
+      "padding": 1,
+      "groups": 16,
+      "tile": {
+        "time": 1,
+        "channel": 16,
+        "kernel": 3
+      },
+      "weights": "dw1_w",
+      "bias": "dw1_b",
+      "scale": "dw1_scale",
+      "weight_scale": "dw1_weight_scale",
+      "shift": "dw1_shift",
+      "multiplier": "dw1_multiplier",
+      "activation": "relu",
+      "packing": "stride-4 bytes; 4 independent channels per VMAC4; one-shot partial + scalar int32 add",
+      "epv": [
+        "LVB",
+        "VMAC4",
+        "VREQ4",
+        "VRELU8",
+        "SVB"
+      ]
+    },
+    {
+      "name": "pw1",
+      "op": "conv1d",
+      "kind": "pointwise",
+      "input_shape": [
+        32,
+        16
+      ],
+      "output_shape": [
+        32,
+        16
+      ],
+      "kernel": 1,
+      "stride": 1,
+      "padding": 0,
+      "tile": {
+        "time": 1,
+        "channel": 16,
+        "kernel": 1
+      },
+      "weights": "pw1_w",
+      "bias": "pw1_b",
+      "scale": "pw1_scale",
+      "weight_scale": "pw1_weight_scale",
+      "shift": "pw1_shift",
+      "multiplier": "pw1_multiplier",
+      "activation": "relu",
+      "epv": [
+        "LVB",
+        "VDOT8",
+        "VREQ4",
+        "VRELU8",
+        "SVB"
+      ]
+    },
+    {
+      "name": "dw2",
+      "op": "conv1d",
+      "kind": "depthwise",
+      "input_shape": [
+        32,
+        16
+      ],
+      "output_shape": [
+        32,
+        16
+      ],
+      "kernel": 3,
+      "stride": 1,
+      "padding": 1,
+      "groups": 16,
+      "tile": {
+        "time": 1,
+        "channel": 16,
+        "kernel": 3
+      },
+      "weights": "dw2_w",
+      "bias": "dw2_b",
+      "scale": "dw2_scale",
+      "weight_scale": "dw2_weight_scale",
+      "shift": "dw2_shift",
+      "multiplier": "dw2_multiplier",
+      "activation": "relu",
+      "packing": "stride-4 bytes; 4 independent channels per VMAC4; one-shot partial + scalar int32 add",
+      "epv": [
+        "LVB",
+        "VMAC4",
+        "VREQ4",
+        "VRELU8",
+        "SVB"
+      ]
+    },
+    {
+      "name": "pw2",
+      "op": "conv1d",
+      "kind": "pointwise",
+      "input_shape": [
+        32,
+        16
+      ],
+      "output_shape": [
+        32,
+        16
+      ],
+      "kernel": 1,
+      "stride": 1,
+      "padding": 0,
+      "tile": {
+        "time": 1,
+        "channel": 16,
+        "kernel": 1
+      },
+      "weights": "pw2_w",
+      "bias": "pw2_b",
+      "scale": "pw2_scale",
+      "weight_scale": "pw2_weight_scale",
+      "shift": "pw2_shift",
+      "multiplier": "pw2_multiplier",
+      "activation": "relu",
+      "epv": [
+        "LVB",
+        "VDOT8",
+        "VREQ4",
+        "VRELU8",
+        "SVB"
+      ]
+    },
+    {
+      "name": "pool",
+      "op": "global_avg_pool1d",
+      "input_shape": [
+        32,
+        16
+      ],
+      "output_shape": [
+        16
+      ],
+      "rounding": "(sum+16)>>>5",
+      "tile": {
+        "time": 32,
+        "channel": 16
+      },
+      "packing": "stride-4 bytes; 4 independent channel sums per VMAC4",
+      "epv": [
+        "LVB",
+        "VMAC4",
+        "SVB"
+      ]
+    },
+    {
+      "name": "logits",
+      "op": "fc",
+      "input_shape": [
+        16
+      ],
+      "output_shape": [
+        12
+      ],
+      "tile": {
+        "output_channel": 4,
+        "input_channel": 16
+      },
+      "weights": "fc_w",
+      "bias": "fc_b",
+      "scale": "fc_scale",
+      "weight_scale": "fc_weight_scale",
+      "shift": "fc_shift",
+      "multiplier": "fc_multiplier",
+      "activation": "none",
+      "epv": [
+        "LVB",
+        "VDOT8",
+        "VREQ4",
+        "SVB"
+      ]
+    }
+  ],
+  "abi": {
+    "header": "sw/kws/kws_autotile.h",
+    "source": "sw/kws/kws_runtime.c",
+    "alignment_bytes": 4,
+    "svb_tail_bytes": 16,
+    "functions": [
+      "kws_conv1d_ref",
+      "kws_conv1d_epv",
+      "kws_depthwise_ref",
+      "kws_depthwise_epv",
+      "kws_avgpool_ref",
+      "kws_avgpool_epv",
+      "kws_fc_ref",
+      "kws_fc_epv"
+    ],
+    "note": "Firmware consumes the generated static plan; external AutoTile validates this JSON and uses the same tile/ABI contract."
+  },
+  "artifacts": {
+    "weights_bin": "results/bench/kws/weights.bin",
+    "weights_offsets": {
+      "conv1_w": {
+        "offset": 0,
+        "nbytes": 768,
+        "shape": [
+          16,
+          3,
+          16
+        ],
+        "dtype": "int8"
+      },
+      "dw1_w": {
+        "offset": 768,
+        "nbytes": 48,
+        "shape": [
+          3,
+          16
+        ],
+        "dtype": "int8"
+      },
+      "pw1_w": {
+        "offset": 816,
+        "nbytes": 256,
+        "shape": [
+          16,
+          16
+        ],
+        "dtype": "int8"
+      },
+      "dw2_w": {
+        "offset": 1072,
+        "nbytes": 48,
+        "shape": [
+          3,
+          16
+        ],
+        "dtype": "int8"
+      },
+      "pw2_w": {
+        "offset": 1120,
+        "nbytes": 256,
+        "shape": [
+          16,
+          16
+        ],
+        "dtype": "int8"
+      },
+      "fc_w": {
+        "offset": 1376,
+        "nbytes": 192,
+        "shape": [
+          12,
+          16
+        ],
+        "dtype": "int8"
+      }
+    },
+    "quant_json": "results/bench/kws/quant.json",
+    "samples_bin": "results/bench/kws/samples.bin"
+  }
+}

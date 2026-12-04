@@ -1,9 +1,17 @@
-//  epv32_ram.v — 主存行为模型（哈佛双口：取指口 + 数据口）。
-//  异步读无法映射到 BRAM，故不计入核的综合预算，仅用于仿真与 SoC 级流程；
-//  面积口径分两处给：核/扩展/外设单独综合，主存按容量单独折算。
+// ============================================================================
+//  epv32_ram.v  --  主存行为模型 (哈佛双口: 取指口 + 数据口)
+//
+//  默认为异步 (组合) 读、写为同步 + 4 个字节使能。MEM_SYNC=1 时读也打一拍，
+//  供 DSE 用 48 KiB 同步存储假设跑出可与板级 Fmax 配对的周期数。
+//
+//  刻意不进核的综合预算: 异步读的大容量阵列在任何 FPGA 上都无法用 BRAM
+//  实现, 所以面积口径分两处给 -- 核/扩展/外设单独综合, 主存按容量单独折算。
+//  本文件只被仿真与 SoC 级流程使用。
+// ============================================================================
 
 module epv32_ram #(
-  parameter WORDS = 65536                    // 256 KiB, 与地址图一致
+  parameter WORDS = 65536,                   // 256 KiB, 与地址图一致
+  parameter MEM_SYNC = 0                     // 1: 同步读, 用于板级同存储假设 DSE
 )(
   input  wire         clk,
   // 数据口
@@ -29,8 +37,23 @@ module epv32_ram #(
   wire [AW-1:0] iidx = i_addr[AW+1:2];
   wire [AW-1:0] bidx = bld_addr[AW+1:2];
 
-  assign d_rdata = mem[didx];
-  assign i_rdata = mem[iidx];
+  wire [31:0] d_rdata_async = mem[didx];
+  wire [31:0] i_rdata_async = mem[iidx];
+  reg  [31:0] d_rdata_sync, i_rdata_sync;
+  generate if (MEM_SYNC != 0) begin : G_SYNC_READ
+    assign d_rdata = d_rdata_sync;
+    assign i_rdata = i_rdata_sync;
+  end else begin : G_ASYNC_READ
+    assign d_rdata = d_rdata_async;
+    assign i_rdata = i_rdata_async;
+  end endgenerate
+
+  always @(posedge clk) begin
+    if (MEM_SYNC != 0) begin
+      d_rdata_sync <= mem[didx];
+      i_rdata_sync <= mem[iidx];
+    end
+  end
 
   always @(posedge clk) begin
     if (bld_en) begin

@@ -1,0 +1,37 @@
+{
+  "suite": "rv32ui",
+  "n_tests": 3,
+  "n_pass": 3,
+  "all_pass": true,
+  "march": "rv32im_zicsr_zifencei",
+  "rows": [
+    {
+      "test": "add",
+      "suite": "rv32ui",
+      "verdict": "PASS",
+      "tohost": 1,
+      "cycles": 556,
+      "retired": 507,
+      "stop": "TOHOST"
+    },
+    {
+      "test": "jal",
+      "suite": "rv32ui",
+      "verdict": "PASS",
+      "tohost": 1,
+      "cycles": 120,
+      "retired": 97,
+      "stop": "TOHOST"
+    },
+    {
+      "test": "sb",
+      "suite": "rv32ui",
+      "verdict": "PASS",
+      "tohost": 1,
+      "cycles": 555,
+      "retired": 496,
+      "stop": "TOHOST"
+    }
+  ],
+  "tag": "postgen"
+}

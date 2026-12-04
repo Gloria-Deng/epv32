@@ -1,0 +1,31 @@
+{
+  "schema": "epv32-profiler-selftest-v1",
+  "ok": true,
+  "tests": 18,
+  "failures": [],
+  "c_parity": {
+    "status": "not_run",
+    "reason": "no host C compiler installed"
+  },
+  "skipped": [],
+  "hardware_live": false,
+  "fpga_burned": false,
+  "covers": [
+    "CRC",
+    "all byte splits",
+    "truncation",
+    "duplicate sequence",
+    "out-of-order sequence",
+    "gaps",
+    "resume",
+    "sequence wrap",
+    "zero-metric omission",
+    "path+sha256 provenance",
+    "stale source",
+    "missing provenance",
+    "NaN/extra metrics",
+    "replay HTTP gate",
+    "single-file dashboard JS syntax",
+    "AutoTile static IR import"
+  ]
+}

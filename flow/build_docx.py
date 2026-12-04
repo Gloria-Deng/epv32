@@ -17,7 +17,7 @@ import sys
 from docx import Document
 from docx.enum.text import WD_LINE_SPACING
 from docx.oxml.ns import qn
-from docx.shared import Pt, Inches
+from docx.shared import Pt, Inches, RGBColor
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if hasattr(sys.stdout, "reconfigure"):
@@ -25,8 +25,9 @@ if hasattr(sys.stdout, "reconfigure"):
 
 os.chdir(ROOT)
 
-# 环境变量 DOCX_SRC/DOCX_DST 把同一套排版通道开放给别的 markdown（本轮: 附件 A）。
-# 不另写第二份生成器: 两份各自演进迟早排版不一致（一个模块一处真源）。
+# 默认仍是设计报告那一对; 环境变量 DOCX_SRC/DOCX_DST 只是把同一套排版通道开放给
+# 别的 markdown 交付件用 (本轮: 附件 A 也要一份 docx)。不另写第二份 docx 生成器
+# —— 两份各自演进迟早会给出不一致的排版, 而那正是这包用「一个模块一处真源」挡掉的形状。
 SRC = os.environ.get("DOCX_SRC") or os.path.join("docs", "参赛项目设计报告.md")
 DST = os.environ.get("DOCX_DST") or os.path.join("docs", "参赛项目设计报告.docx")
 
@@ -37,9 +38,11 @@ FONT_BODY = "仿宋"          # FangSong
 LINE_PT = 28                # 固定值 28 磅
 NOBRK = " "             # 代码块里保住缩进: 普通空格会被折行吃掉
 IMG_RE = re.compile(r"^!\[[^\]]*\]\(([^)]+)\)$")
-# 官方只给两档字体（标题黑体/内容仿宋）。曾给代码块开 Consolas+10.5pt 例外,
-# 拆包数到 230 个这样的 run, 评审可判「内容字体不符」。例外已取消: 等宽只留
-# 缩进用不可断空格(NOBRK), 字体字号随正文; verify_docx 反向断言全文只有一个字体族。
+# 官方 4.1.5 二只给两档字体（标题黑体 / 内容仿宋体三号）。上一版给代码块开了
+# 「Consolas + 10.5pt(五号)」这个例外，独立拆包回读数到 230 个这样的 run ——
+# 严格审查员可以据此判「内容字体不符」。例外已取消：等宽只保留缩进用的
+# 不可断空格(NOBRK)，字体与字号一律随正文。verify_docx 现在会反过来
+# 断言「全文不许出现第二个字体族」，所以这个例外不会偷偷长回来。
 CODE_PT = Pt(10.5)          # 仅供 verify_docx 反向断言「已经没有这个档」
 
 
@@ -48,6 +51,7 @@ def set_font(run, name, size=SIZE_SANHAO, bold=False, mono=False):
     f.name = name          # mono 只影响缩进用的空格, 不再换字体族
     f.size = size
     f.bold = bold
+    f.color.rgb = RGBColor(0, 0, 0)
     rpr = run._element.get_or_add_rPr()
     rf = rpr.find(qn("w:rFonts"))
     if rf is None:
@@ -103,15 +107,16 @@ OFFICIAL_TEMPLATE = os.path.join("赛题", "附件", "【参赛项目设计报�
 def official_cover(title, path=OFFICIAL_TEMPLATE):
     """官方模板封面顶部那几行（标题之前的非空段），从**原件**里读，不抄字面量。
 
-    为什么不抄字面量：评审 P2-10/P2-18 的「封面缺方向标识」是一句可机器核的主张，
-    把官方原话当常量打进来等于让门禁拿自己的转述当真值——模板改一个字就照旧绿。
-    现在 build 与 verify 两侧各自读同一份原件。
+    为什么不让这里出现那两句中文：评审 P2-10/P2-18 要求的「封面缺方向标识」是一句
+    可机器核的主张，而把官方原话打进来当常量，等于让门禁拿自己的转述当真值——
+    模板改一个字我们就照旧绿。现在 build 与 verify 两侧各自去读同一份原件。
 
-    两处官方口径互相矛盾，本函数只管文本，样式在调用侧：
-      * 赛题原文 4.1.5 二没给封面开例外（标题黑体/内容仿宋、不加粗、28 磅）；
+    两处官方口径**互相矛盾**，本函数只管文本，样式在调用侧：
+      * 赛题原文 4.1.5 二：「材料标题字体使用黑体三号，内容字体使用仿宋体三号，
+        不加粗；行距：固定值28磅」——没有给封面开例外；
       * 模板封面那三行的实际字号是 sz=48（24pt）。
-    本包按**写出来的规则**收（黑体三号、不加粗、28 磅），只沿用原件的逐字文本
-    与居中；取舍记在收口表 P2-18 行。
+    本包按**写出来的那条规则**收（黑体三号、不加粗、28 磅），只沿用原件的
+    **逐字文本**与**居中**；这一格取舍记在收口表 P2-18 行。
 
     返回 None = 原件读不到（调用侧必须失败，不许静默少两行）；
     返回 []  = 这份 markdown 不是官方报告那种封面（例如附件 A 的 H1 不在模板前几段里）。
@@ -158,9 +163,7 @@ def build():
         ln = lines[i]
         s = ln.strip()
 
-        # ---- 图片: ![说明](相对 docs/ 的路径)
-        #      图内已自带 "Source: results/..." 那一行, 所以这里**不再加图注段落**:
-        #      图注会用非三号字, 撞 verify_docx 的「正文全仿宋三号」回读判据。
+        # 图片所在段落按图高排版，并和下一段图注放在同一页。
         m = IMG_RE.match(s)
         if m:
             rel = m.group(1).strip()
@@ -169,7 +172,9 @@ def build():
                 print("DOCX_MISSING_IMAGE: 报告引了不存在的图 %s" % ip)
                 return 1
             pic = fmt_para(doc.add_paragraph())
-            pic.alignment = 1                      # 居中
+            pic.alignment = 1
+            pic.paragraph_format.line_spacing_rule = WD_LINE_SPACING.SINGLE
+            pic.paragraph_format.keep_with_next = True
             pic.add_run().add_picture(ip, width=Inches(6.1))
             n_pic += 1
             i += 1

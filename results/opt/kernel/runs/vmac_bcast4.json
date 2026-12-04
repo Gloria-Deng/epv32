@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "arm": {
+    "id": 5,
+    "name": "vmac_bcast4",
+    "source": "sw/bench/nn_cifar_opt.c",
+    "defs": {
+      "KERNEL_ARM": "5"
+    },
+    "symbol": "conv_selected",
+    "changed": "scalar DOT accumulators->MVX+VMAC4, COUT tile 4",
+    "role": "packed"
+  },
+  "samples": 24,
+  "gate": "PASS",
+  "gate_problems": [],
+  "verdict": "PASS",
+  "commit_val": 0,
+  "metrics": {
+    "ref_cycles": 44936924,
+    "epv_cycles": 1743552,
+    "ref_instret": 38925958,
+    "epv_instret": 1176576,
+    "ref_cpi": 1.154421,
+    "epv_cpi": 1.481886,
+    "speedup": 25.773,
+    "cyc_per_mac_exec": 0.6,
+    "lane_efficiency_pct": 43.82502,
+    "macs_exec": 2879232,
+    "macs_info": 1261824,
+    "top1_ref": 11,
+    "top1_epv": 11,
+    "bit_exact": true,
+    "per_layer_cycles": {
+      "cyc_l1": 797448,
+      "cyc_l2": 936624,
+      "cyc_tail": 9480
+    },
+    "weight_pack_cycles": 38856,
+    "weight_pack_instret": 30068
+  },
+  "instruction_census": {
+    "window_lo": "0x80001134",
+    "window_hi": "0x8000138c",
+    "instructions": 1169496,
+    "lvb": 96384,
+    "svb": 4992,
+    "mvx": 86400,
+    "dot8": 0,
+    "vmac4": 86400,
+    "vreq4": 4992,
+    "vrelu8": 4992,
+    "other_epv": 48,
+    "scalar_loads": 88200,
+    "scalar_stores": 504,
+    "scalar_alu": 689592,
+    "scalar_branch_jump": 106824,
+    "scalar_csr": 0,
+    "scalar_other": 168,
+    "epv_total": 284208,
+    "scalar_total": 885288
+  },
+  "scalar_glue": 885288,
+  "scalar_memory": 88704,
+  "uart": "KERNEL_OPT begin\r\nARM_ID 5\r\nARM_NAME vmac_bcast4\r\nNSAMP 24\r\nMACS_EXEC 2879232\r\nMACS_INFO 1261824\r\nREF_CYC 44936924\r\nEPV_CYC 1743552\r\nREF_INST 38925958\r\nEPV_INST 1176576\r\nEPV_CYC_L1 797448\r\nEPV_CYC_L2 936624\r\nEPV_CYC_TAIL 9480\r\nPACK_CYC 38856\r\nPACK_INST 30068\r\nSPEEDUP_X1000 25773\r\nCYC_PER_MAC_EXEC_EPV_X100 60\r\nTOP1_REF 11\r\nTOP1_EPV 11\r\nARGMAX_REF_VS_PY 24\r\nARGMAX_REF_VS_EPV 24\r\nL1_MISMATCH 0\r\nL2_MISMATCH 0\r\nPOOL_MISMATCH 0\r\nLOGIT_MISMATCH 0\r\nPY_L1_BYTE_MISMATCH 0\r\nPY_L2_BYTE_MISMATCH 0\r\nPY_POOL_BYTE_MISMATCH 0\r\nPY_LOGIT_BYTE_MISMATCH 0\r\nPY_OPT_L1_BYTE_MISMATCH 0\r\nPY_OPT_L2_BYTE_MISMATCH 0\r\nPY_OPT_POOL_BYTE_MISMATCH 0\r\nPY_OPT_LOGIT_BYTE_MISMATCH 0\r\nLAYER_MISMATCH 0\r\nPY_LAYER_MISMATCH 0\r\nPY_LOGIT_MISMATCH 0\r\nTAIL_PROBE_MISMATCH 0\r\nKERNEL_OPT_DONE\r\n",
+  "run_archive": "results/sim/kernel_vmac_bcast4.json",
+  "source_sha256": "298f7283c36d6ed2f9bd9f2f29da2a05af2fbc90653de318d7ec2e3057dc828e",
+  "template_sha256": "3a76c6fb58894c0610c4712e3c79aeb8dcd0835f40dcf50482bbcb217b691aa2",
+  "control_source_sha256": "4d622a2c5d054803e37b5716eeaec65bf785177a78a0851124de90eb3104a2e2",
+  "python_ref_header_sha256": "ce87a9a0bf727161d853ef6865b5e58eb59cd92e8bfe43a7d6718f12ee89861d",
+  "weights_header_sha256": "99a3e881af988b52a308ae9cfb8e8907c360aebcccbbca523eadee433ca998a3",
+  "rtl_sha256": {
+    "epv32_alu.v": "a5ddcc35bbd676b02fd1cb0efbc0afcd2513fbcdee5d3517cdaa8636d96a89ae",
+    "epv32_assert_core.vh": "e79bca325a42cfc5c5e57887f879cf84c92040a7cb100a2d0ae4a24a05056dd2",
+    "epv32_assert_epv.vh": "7a375a09b4c8cf0e058237aeae33d3d966d1c3b3a3f21fc3d7be277fd123541e",
+    "epv32_core.v": "35d69448e77517bf4b036247646e3c06cb4580c0855feeef8dc76007edce330b",
+    "epv32_csr.v": "7fcdc093d3a8f4377cfdb01f1433ff86c4ecf98af9867fd3900c22aa1f5ba6e0",
+    "epv32_defs.vh": "73bed1522b0620bc30ccde168917cad0c9e4b6bcad41b6ec628dbcf25ec2073d",
+    "epv32_epv.v": "7db86b3b26e4cc35c8e898c895a5e645d188312c76ab536ccdca13b662b30664",
+    "epv32_muldiv.v": "56462174dfde2e522230349415abc842f4114e3c2af24d3c3d686f76b46b8341",
+    "epv32_ram.v": "287f3f7b51cc264170bdb291a752734838e81eb8347c1a6372681f6a8e47c23d",
+    "epv32_rf.v": "ab5b9e94b0167f3a6ec5f56733e0dfb9c73cde16007d11409a29c8d5e46fe989",
+    "epv32_soc.v": "37e05c85c94cd5ca6f57ab4949d5d0d0c2606f727370ca021b32976dd81342b4",
+    "synth_wrappers.v": "c794869bf524788e5216c40017e3a7f59c7006a1f9aae1f08a156bd20619f5cd"
+  },
+  "sim_sha256": "ba97db5873c08466178f304aef071cff898c53155338f87ae0bf010d82ec2149",
+  "build_inputs": {
+    "sw/bench/nn_cifar_opt.c": "298f7283c36d6ed2",
+    "sw/mem/crt0.S": "d0e1f10b63d255b8",
+    "sw/lib/platform.c": "b7b8893c71ca98cf",
+    "sw/mem/epv32.ld": "e18a4ee8bf9cc086",
+    "sw/inc/epv32_hw.h": "f251498369441dcb"
+  },
+  "total_cycles": 47438742,
+  "total_retired": 40709253,
+  "wall_s": 21.923,
+  "count_window": {
+    "lo": "0x80001134",
+    "hi": "0x8000138c",
+    "symbol": "conv_selected"
+  },
+  "created_utc": "2026-11-28T11:20:50Z"
+}

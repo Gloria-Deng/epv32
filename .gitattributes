@@ -1,0 +1,12 @@
+# 唯一一条规则：任何文件都不做行尾转换。
+#
+# 为什么：本包的证据链是按**文件字节**算哈希的（results/HISTORICAL_ARCHIVES.json
+# 里 157 份归档各带 rtl_sha256 / build_inputs.<file>，docs/附图/registry.json 按图名字
+# 记 sha256）。Git 默认或 `text eol=lf` 都会把 CRLF 归一成 LF，于是
+# "checkout 回来的文件" 与 "归档里记的那一份" 字节不等 —— 换行符就能让整条
+# 配对对照与新鲜度门禁失去比较对象。实测过同类坑：文本模式复制源码副本，
+# 只差 CRLF，源码指纹就永远核不上。
+#
+# 后果（明知且接受）：*.md 的 diff 会带 ^M 噪声；换来的是
+# `git checkout -- <file>` 是**逐字节**还原，而不是"看起来一样"。
+* -text

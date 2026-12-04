@@ -1,19 +1,20 @@
 # ============================================================================
 #  tools/train_cifar_int8.py
 #
-#  Trains a small CNN on real CIFAR-10 pixels, quantizes it into exactly the
-#  int8 fixed point sw/bench/nn_cifar.c runs on the RTL, measures top-1 of that
-#  integer network on the whole 10000-image test set, and exports the weights
-#  plus the quantized images the simulator arm will run.
+#  Closes the "no real dataset / no accuracy" gap.  Trains a small CNN on the
+#  real CIFAR-10 pixels, quantizes it into exactly the int8 fixed point that
+#  sw/bench/nn_cifar.c runs on the RTL, measures top-1 of *that integer*
+#  network on the whole 10000-image test set, and exports the weights plus the
+#  quantized images the simulator arm will run.
 #
-#  The layer sequence is the one nn_cifar.c implements, so the accuracy and
-#  cycle numbers describe the same network:
+#  The layer sequence is the one nn_cifar.c implements, so the accuracy number
+#  and the cycle number describe the same network rather than two look-alikes:
 #     conv valid 3x3  8x8 x16 -> 6x6 x16   requant + relu
 #     conv valid 3x3  6x6 x16 -> 4x4 x16   requant + relu
 #     global max pool 4x4 -> 1x1           (max over int8: no rescale)
 #     FC 16 -> 10                    requant, no relu
 #  CIFAR's 3 channels are zero-padded to the 16-lane vector width; the padding
-#  lanes are reported as measured MAC-efficiency cost.
+#  lanes are reported as a measured MAC-efficiency cost, not hidden.
 #
 #  Calibration is done entirely in the int8 domain (max over the int8
 #  accumulator x the exact per-channel product scale), because the requantized
@@ -101,16 +102,15 @@ def load_cifar():
     return xtr, ytr, xte, yte
 
 
-def downsample(x):
-    """[N,3,32,32] uint8 -> float64 [N,3,8,8] in [-1,1] (4x4 area average)."""
-    a = x.astype(np.float64)
-    a = a.reshape(a.shape[0], 3, 8, 4, 8, 4).mean(axis = (3, 5))
-    return a / 127.5 - 1.0
+def downsample(x, size=8):
+    """[N,3,32,32] uint8 -> float64 [N,3,size,size] in [-1,1]."""
+    from cifar_pixels import area_pixels
+    return area_pixels(x, size) / 127.5 - 1.0
 
 
 def to_nhwc_padded(x):
-    n = x.shape[0]
-    out = np.zeros((n, H0, W0, CIN), dtype = np.float64)
+    n, _, height, width = x.shape
+    out = np.zeros((n, height, width, CIN), dtype = np.float64)
     out[:, :, :, :NCH_IN] = np.transpose(x, (0, 2, 3, 1))
     return out
 
@@ -122,9 +122,11 @@ def requant_int8(acc, m, s, rb):
     t = (acc*M + 2^30) >> 31;  if s>0: t += 1<<(s-1);  then shift by s;  sat8(t+RB)
 
     The shift is ASYMMETRIC in the C reference (nn_net.c: `else if (t >= 0)
-    sh = t >> s;` but for t<0 it shifts the magnitude and adds 1 when a
-    remainder is left), and this function must stay asymmetric the same way; a
-    symmetric "round half away from zero" is wrong and --selftest catches it.
+    sh = t >> s;` but for t<0 it shifts the magnitude and adds 1 whenever a
+    remainder is left), and this function has to stay asymmetric the same way.
+    A symmetric "round half away from zero" reads more principled and is wrong:
+    --selftest caught exactly that and disagreed with the scalar port on every
+    positive operand that still had a remainder.
     """
     acc = np.asarray(acc, dtype = np.int64)
     m = np.asarray(m, dtype = np.int64)
@@ -290,7 +292,7 @@ def stage_train(epochs = EPOCHS):
 
 
 # ------------------------------------------------- quantize + evaluate
-def make_int8_model(model, Xcal):
+def make_int8_model(model, Xcal, input_scale=None):
     """Fold BN, calibrate in the int8 domain, return the packed layer dict."""
     import torch
     with torch.no_grad():
@@ -310,7 +312,7 @@ def make_int8_model(model, Xcal):
 
     # self-check (a): BN-folded numpy float conv must reproduce the torch model
     with torch.no_grad():
-        ref = model(torch.from_numpy(Xcal[:64].astype(np.float32))).numpy()
+        ref = model(torch.from_numpy(Xcal[:64]).to(dtype=model.c1.weight.dtype)).numpy()
     chk = dict(W1 = Wc1, b1 = bc1, W2 = Wc2, b2 = bc2, Wf = Wf, bf = bf)
     got = forward_float(Xcal[:64], chk)
     fold_dev = float(np.abs(ref.astype(np.float64) - got).max())
@@ -320,7 +322,7 @@ def make_int8_model(model, Xcal):
                          "(max abs dev %.3e)" % fold_dev)
 
     xp = to_nhwc_padded(Xcal)
-    S_in = float(np.abs(xp).max()) / AB
+    S_in = float(np.abs(xp).max()) / AB if input_scale is None else input_scale
     a0 = np.clip(np.round(xp / S_in), -127, 127).astype(np.int8)
     if np.abs(xp / S_in).max() > 127.5:
         raise SystemExit("SETUP-FAIL: input quantization saturates")
@@ -335,7 +337,8 @@ def make_int8_model(model, Xcal):
     Swf = rngf / AB
 
     # ---- L1: calibrate the output scale from the int8 accumulator itself
-    acc1, amax1 = conv_int8_acc(a0, W1q, H1, W1)
+    height, width = Xcal.shape[-2:]
+    acc1, amax1 = conv_int8_acc(a0, W1q, height - 2, width - 2)
     real1 = (acc1.astype(np.float64) * S_in) * Sw1[None, None, None, :]
     S_l1 = float(real1.max()) / AB
     r1 = (S_in * Sw1) / S_l1
@@ -344,7 +347,7 @@ def make_int8_model(model, Xcal):
     l1 = np.maximum(requant_int8(acc1 + B1, M1, s1, 0), 0).astype(np.int8)
 
     # ---- L2 (input scale is S_l1: the int8 activations of L1)
-    acc2, amax2 = conv_int8_acc(l1, W2q, H2, W2)
+    acc2, amax2 = conv_int8_acc(l1, W2q, height - 4, width - 4)
     real2 = (acc2.astype(np.float64) * S_l1) * Sw2[None, None, None, :]
     S_l2 = float(real2.max()) / AB
     r2 = (S_l1 * Sw2) / S_l2
@@ -378,12 +381,13 @@ def make_int8_model(model, Xcal):
 
 
 def forward_int8(x, P, want_layers = False):
-    """The nn_cifar.c arithmetic, on [N,3,8,8] float pixels -> int8 logits."""
+    """The nn_cifar.c arithmetic, on NCHW float pixels -> int8 logits."""
     xp = to_nhwc_padded(x)
     a0 = np.clip(np.round(xp / P["a0_scale"]), -127, 127).astype(np.int8)
-    acc1, _ = conv_int8_acc(a0, P["W1q"], H1, W1)
+    height, width = x.shape[-2:]
+    acc1, _ = conv_int8_acc(a0, P["W1q"], height - 2, width - 2)
     l1 = np.maximum(requant_int8(acc1 + P["B1"], P["M1"], P["shifts"][0], 0), 0)
-    acc2, _ = conv_int8_acc(l1.astype(np.int8), P["W2q"], H2, W2)
+    acc2, _ = conv_int8_acc(l1.astype(np.int8), P["W2q"], height - 4, width - 4)
     l2 = np.maximum(requant_int8(acc2 + P["B2"], P["M2"], P["shifts"][1], 0), 0)
     p = l2.max(axis = (1, 2)).astype(np.int8)
     accf = (p.astype(np.float64) @ P["Wfq"].astype(np.float64).T).astype(np.int64)
@@ -396,8 +400,9 @@ def forward_int8(x, P, want_layers = False):
 def forward_float(x, P):
     f = P.get("float", P)
     xp = to_nhwc_padded(x)
-    z1 = np.maximum(conv_float(xp, f["W1"], f["b1"], H1, W1), 0.0)
-    z2 = np.maximum(conv_float(z1, f["W2"], f["b2"], H2, W2), 0.0)
+    height, width = x.shape[-2:]
+    z1 = np.maximum(conv_float(xp, f["W1"], f["b1"], height - 2, width - 2), 0.0)
+    z2 = np.maximum(conv_float(z1, f["W2"], f["b2"], height - 4, width - 4), 0.0)
     return z2.max(axis = (1, 2)) @ f["Wf"].T + f["bf"]
 
 
@@ -427,9 +432,10 @@ def stage_quant_eval(export = True, full_eval = True):
     log("SAT_COUNTS_200IMG", sat)
 
     # ---- accuracy over the real test set
-    # int8 logits lie in [-128,127], so ties are possible; argmax takes the
-    # lowest class index, which can cost accuracy. Tied-image count is logged
-    # next to accuracy to size that effect.
+    # int8 logits are 10 values in [-128,127], so ties are possible; argmax
+    # takes the lowest class index, and that can cost accuracy on its own.
+    # The number of tied images is reported next to the accuracy so the
+    # reader can see the size of that effect instead of guessing.
     Xte = downsample(xte)
     n = Xte.shape[0]
     good_i = good_f = 0
@@ -527,10 +533,11 @@ def _sums(lay, n):
             for k, v in lay.items()}
 
 
-def export_header(P, Xs, labels, lg_s, lay):
+def export_header(P, Xs, labels, lg_s, lay, output=None):
+    count, _, height, width = Xs.shape
     xp = to_nhwc_padded(Xs)
     a0 = np.clip(np.round(xp / P["a0_scale"]), -127, 127).astype(np.int8)
-    ns = _sums({k: lay[k] for k in ("l1", "l2", "pool", "logits")}, NSIM)
+    ns = _sums({k: lay[k] for k in ("l1", "l2", "pool", "logits")}, count)
     amax = lg_s.astype(np.int64).argmax(axis = 1)
     out = ["/* GENERATED by tools/train_cifar_int8.py -- do not edit by hand.",
            " * Real CIFAR-10 weights + the quantized images the RTL arm runs.",
@@ -540,11 +547,11 @@ def export_header(P, Xs, labels, lg_s, lay):
            "#ifndef CIFAR_INT8_H",
            "#define CIFAR_INT8_H",
            "#include <stdint.h>",
-           "#define CIF_H0 %d" % H0, "#define CIF_W0 %d" % W0,
-           "#define CIF_H1 %d" % H1, "#define CIF_W1 %d" % W1,
-           "#define CIF_H2 %d" % H2, "#define CIF_W2 %d" % W2,
+           "#define CIF_H0 %d" % height, "#define CIF_W0 %d" % width,
+           "#define CIF_H1 %d" % (height - 2), "#define CIF_W1 %d" % (width - 2),
+           "#define CIF_H2 %d" % (height - 4), "#define CIF_W2 %d" % (width - 4),
            "#define CIF_CIN %d" % CIN, "#define CIF_COUT %d" % COUT,
-           "#define CIF_NCLS %d" % NCLS, "#define CIF_NSIM %d" % NSIM,
+           "#define CIF_NCLS %d" % NCLS, "#define CIF_NSIM %d" % count,
            "#define CIF_NPAD %d" % NCH_IN,
            "#define CIF_S1 %d" % P["shifts"][0],
            "#define CIF_S2 %d" % P["shifts"][1],
@@ -559,9 +566,9 @@ def export_header(P, Xs, labels, lg_s, lay):
            _arr("cif_m1", "int32_t", P["M1"]),
            _arr("cif_m2", "int32_t", P["M2"]),
            _arr("cif_mf", "int32_t", P["Mf"]),
-           _arr("cif_img", "int8_t", a0.reshape(NSIM, H0 * W0 * CIN)),
+           _arr("cif_img", "int8_t", a0.reshape(count, height * width * CIN)),
            _arr("cif_lbl", "int8_t", labels),
-           _arr("cif_expect_logits", "int8_t", lg_s.reshape(NSIM, NCLS)),
+           _arr("cif_expect_logits", "int8_t", lg_s.reshape(count, NCLS)),
            _arr("cif_exp_l1", "int32_t", ns["l1"]),
            _arr("cif_exp_l2", "int32_t", ns["l2"]),
            _arr("cif_exp_pool", "int32_t", ns["pool"]),
@@ -569,11 +576,12 @@ def export_header(P, Xs, labels, lg_s, lay):
            _arr("cif_exp_argmax", "int8_t", amax),
            "#endif", ""]
     txt = "\n".join(out)
-    tmp = HEADER + ".part"
+    output = str(output or HEADER)
+    tmp = output + ".part"
     with open(tmp, "w", encoding = "utf-8", newline = "\n") as f:
         f.write(txt)
-    os.replace(tmp, HEADER)
-    log("WROTE", os.path.basename(HEADER), len(txt), "bytes")
+    os.replace(tmp, output)
+    log("WROTE", os.path.basename(output), len(txt), "bytes")
 
 
 # --------------------------------------------------------------- selftest

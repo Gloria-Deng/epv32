@@ -1,0 +1,12 @@
+{
+  "schema": "epv32.autotile.cifar.v1",
+  "gate": "PASS",
+  "verdict": "PASS",
+  "bit_exact": true,
+  "auto_cycles": 4853712,
+  "handwritten_epv_cycles": 2270664,
+  "tradeoff": "AutoTile v0 正确但慢于手写；搜索为静态成本模型，未做候选实测闭环",
+  "kws_autotile_status": "OPEN: compact 5-channel tail still mismatches",
+  "run": "tools/autotile/run.py --input results/bench/cifar10_int8.json --out results/opt/autotile --sim",
+  "sim_archive": "results/opt/autotile/cifar_sim.json"
+}

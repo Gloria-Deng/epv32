@@ -2,10 +2,47 @@
 # -*- coding: utf-8 -*-
 """make_navigation.py -- 把「按目录找东西」需要的索引做成**生成件**, 并自带 --check。
 
-手写清单会随目录涨、归档换代而静默过期, 且无门可拦。本件把体积/文件数/时刻/角色全部现算
-(角色理由人工写、条数由脚本填), `--check` 逐字节比对「盘上那份」与「现在重生成的那份」,
-不等即判红并接入 pair_gates。三条自证由 --selftest 的具名夹具钉住: D1 列出的路径必须解析
-得到才落纸; D2 每个数由落盘那一刻走树算出、写完再核; D3 flow/ 说明件由 import 真模块现生成。
+为什么是生成件而不是手写一份 INDEX
+-----------------------------------
+第三方评审 R3 的 P2-6 / P2-7 / P2-16 要的是「190 MB / 1382 个文件要有一份阅读顺序」。
+手写清单在这类包里有一种很具体的失效形状: 目录涨了、归档换代了、日志多了一批,
+而清单还停在那一天 —— 而且没有任何门会发现, 因为「清单里写了」与「盘上有」是两个
+互相独立的事实。所以本件:
+
+  体积、文件数、时刻、"哪一份日志对应 matrix.json 那一趟" —— 全部现算;
+  角色一句话 (现行结论 / 证据 / 历史对照 / 可再生中间件) —— 由下面那张表**人工**
+  写理由, 但类别数与条数由脚本填 (与本包 `historical_archives.py` 同一分工);
+  `--check` 把「盘上那份」与「现在重生成的那份」逐字节比对, 不等即判红 ——
+  这一条把它接进 pair_gates 的 spec 清单, 于是「索引过期」会变成链条上的一红。
+
+R4 收口轮修掉的三条 (每一条都由 --selftest 里一条具名夹具钉住, 见 FIXTURE_NAMES)
+-------------------------------------------------------------------------------
+  D1「列出的路径必须盘上存在」: 以前把语料里搜到的路径片段**硬拼**在 `refs/` 后面
+     就写进索引, 于是一份 `refs/nested_design_notes.md` (真实文件在 `docs/refs/`) 与一
+     条纯垃圾片段 `refs/xx.md` 都在绿色判决里活着。现在片段一律先按包内路径解析,
+     文件要 `os.path.isfile`、目录要 `os.path.isdir`, 解不出的**不落纸**, 并且本节
+     自报 `listed/resolved/unmatched/rejected` 四个数 —— unmatched 只要 >0 就整体
+     非零退出。Windows 还会把 `refs/...` 折成 `refs` 目录本身 (尾点被剥), 所以解析
+     器另有一条形状守卫: 逐段校验段名, 并要求解析结果的 basename 与片段末段相等。
+  D2「每个数都由落盘这一刻走树算出, 并且写完再核一遍」: 以前 `本目录共 1529 个
+     文件 / 1085.0 MiB` 这类数是**上一趟**的现实 (实测今日盘上 1526 / 187.1 MiB),
+     因为它挂在链条中段。现在: 所有数出自同一次 `walk_stats`; 写完立刻把文件读回
+     来, 按行锚点把印出去的位数抠出来与**再一次现走树**对账, 不等即点名 `FIGURE-*`
+     判红; 算不出的数不许写。`started_utc` 现读 matrix.json 并与它自己的 mtime 并列
+     印出; 盘上出现比 matrix.json 更晚的证据 ⇒ 印 `STALE-VERDICT-CACHE` 并非零退出
+     (这条取代了字面上的「started_utc 比最新归档还旧」—— 后者结构上必然成立, 因为
+     一趟运行里的归档本来就都在 started_utc 之后落盘, 拿它当判据等于造一发永远红的
+     门; 真正分辨「矩阵还没落盘」的是**有没有证据晚于 matrix.json 自己的落盘时刻**)。
+     同样为了不做一发永远红的门, 这里再分一档: 链条在跑后置格**之前**先 emit 一次中间
+     表 (`steps != n_total_in_table`), 那时后置归档比矩阵新是正常形状 —— 这一档只印
+     `MATRIX-PARTIAL ...` 的响而不判死 (夹具 fixture_stale_verdict_detected 的臂 B 钉住
+     它, 臂 A/C/D 分别钉住「终表且归档更早 ⇒ 不报」「终表而归档更新 ⇒ 必报且点名」
+     「矩阵不在 ⇒ fail-closed」)。
+  D3「flow/ 的说明件是生成件」: 30 步左右的认证表只要手抄一份, 加一步就过期。现在
+     `flow/README.md` 的步骤表由 import 真模块 `flow/run_all.py` 读 `STEPS` /
+     `POST_STEPS` / `N_TOTAL` 现生成, 步名一个都不抄; 「写不写归档」这一格由该模块
+     自己的源码 + `results/HISTORICAL_ARCHIVES.json` 的 `produced_by` 记账推出来,
+     推不出的印 `UNKNOWN`。块首有 provenance 行 (哪个模块、几步、那支模块当时的哈希)。
 
 用法
 ----
@@ -112,10 +149,9 @@ RESULT_ROLES = [
     ("sim/", "现行证据", "逐用例判决归档（随机流那一档的读数在 `rand_trace/`，EPV 单元级台架没有）"),
     ("isco/", "现行证据", "黄金 ISS 与核的逐条退休轨迹比对, 连两侧源码哈希一起记"),
     ("compliance/", "现行证据", "官方 riscv-tests 三套件逐用例结果"),
-    ("bench/", "现行证据", "周期数与加速比归档"),
+    ("bench/", "测试结果", "仿真周期、加速比与 PYNQ-Z2 实板控制台输出"),
     ("synth/", "现行证据", "Yosys 面积口径归档"),
-    ("pnr/", "现行证据 + 历史臂", "安路 TD 两档综合与布线读数; 其中的 rtl/ 是综合器"
-     "实际吃进去的快照, 不许「顺手同步」成现役树"),
+    ("pynq_z2/", "实现报告", "PYNQ-Z2 的 Vivado 资源用量和布线后时序"),
     ("lint/", "现行证据", "Verilator 两档 (EPV_ENABLE 开/关) 0 error 0 warning"),
     ("logs/", "过程日志", "矩阵与探针的原始 stdout; 未认证的运行也留, 按 UTC 命名"),
     ("trace/", "可再生中间件", "全量逐周期退休轨迹 (.txt.gz); 证据的压缩形态, "
@@ -131,6 +167,9 @@ RESULT_ROLES = [
     ("demo/", "现行证据", "成片与逐段产物"),
     ("wave/", "现行证据", "VCD 与压缩件 + 收条"),
     ("backup/", "历史对照", "各轮换代前的整份镜像; 配对对照的旧侧数据源, 不是垃圾"),
+    # ---- 下面这些是 R4 轮由「自动发现」那一节真数出来、再逐条回源码认领的条目。
+    # ---- 认领依据是 flow/ 与 tools/ 里点名写它的生产者; 生产者写不出来的那一条
+    # ---- 明写「未认领」, 不猜角色。
     ("iss/", "现行证据", "黄金 ISS 自测的聚合判决 (assertions/failed/rc + 那份 .py 的"
      "哈希头), 由 `flow/run_all.py` 的 iss_selftest 步现写"),
     ("isco_probe/", "现行证据", "EPV 指令级的协同仿真探针产物, 由 "
@@ -143,9 +182,9 @@ RESULT_ROLES = [
     ("elf_manifest.md", "现行登记", "上一那条 json 的人读视图, 同一个生产者"),
     ("word_limits.json", "现行证据", "交付正文逐节字数读数, 由 `tools/check_word_limits.py` 写"),
     ("word_style.json", "现行证据", "字数与文体的第二口径读数, 由 `tools/word_style_count.py` 写"),
-    ("soc_td_run.log", "未认领", "**盘上有、但本包没有任何生产者点名写过它** —— 一条"
-     "手工/一次性运行留下的 stdout, 既不在链条步骤表里也没有 writer; 本轮只登记这个"
-     "事实, 不替它编角色"),
+    ("opt/", "现行证据", "优化轮基线、Kernel、AutoTile、KWS、SoC、形式证明与完成度审计归档"),
+    ("profiler/", "现行证据", "串口遥测桥与看板的验证件 (selftest/dashboard_verification/"
+     "activity 等), 由 `tools/profiler/selftest.py` 与 `live_bridge.py` 写"),
 ]
 # 上面这些「认领」条目的依据是 flow/ 与 tools/ 里点名写它的生产者; 生产者写不出来的
 # 那一条明写「未认领」, 不猜角色。
@@ -171,12 +210,7 @@ VERDICT_FILES = ("matrix.json", "_probe_subset_NOT_A_VERDICT.json", "matrix_subs
 # 判过期 (实测: 一份 results/README.md 的手工编辑让判据点名了一个根本不是证据的对象)。
 DOC_BASENAMES = ("README.md",)
 
-# Demo 驱动自己的尾部产物：`bash flow/demo.sh` 在第 9 步整表跑链条并把末行判决重定向进
-# `results/demo/09_matrix.txt`，之后再重出成片；而「按最终矩阵重出一遍成片」正是让 sidecar
-# 的矩阵时刻指向现役矩阵的唯一次序。这三份不是「晚于判决的新证据」，是同一次出件的尾部：
-# 它们与现役归档是否同源由 flow/check_demo_artifacts.py 按**内容**判（J3 逐键读数、
-# J4 rtl 头、J5 逐格判决），不靠这里的 mtime 启发式。剔掉时把条数印进 VERDICT_CACHE，
-# 让「剔了谁」可见；被剔名单只许这三个具名相对路径。
+# 成片文件由独立的演示检查读取。比较测试结果的更新时间时跳过成片。
 DEMO_TAIL_REL = ("results/demo/run.log",
                  "results/demo/demo_video.mp4",
                  "results/demo/demo_video.json")
@@ -321,7 +355,7 @@ def gen_results_index(root=ROOT, figs=None):
               u"- 这条判据另有具名一档：Demo 驱动的尾部产物 %d 份（`results/demo/run.log`、"
               u"`results/demo/demo_video.mp4`、`results/demo/demo_video.json`）不算「晚于判决的新证据」——"
               u"按最终矩阵重出成片是 sidecar 指向现役矩阵的唯一次序，而这三份与现役归档是否同源由 "
-              u"`flow/check_demo_artifacts.py` 按内容判（J3 逐键读数 / J4 rtl 头 / J5 逐格判决），不靠 mtime。"
+              u"`flow/check_demo_artifacts.py` 读取成片引用的运行结果。"
               % st.get("tail_excluded", 0),
               u"- 本目录树里最新的证据（剔掉本工具的索引、人写的 README.md 与判决 json）："
               u"`%s` @ `%s`。" % (st["newest_path"] or u"（无）",
@@ -912,12 +946,12 @@ def gen_tools_readme_head():
               u"| 代号 | 这一轮在做什么 | 名字出现在 |",
               u"|---|---|---|"]
     block += [u"| M6 | 硬件非对齐访存（跨字 load/store 的两相位状态机） | "
-              u"`tools/ab_m6_m7.py`、`results/pnr/run2s_*` 一类臂名 |",
+              u"`sw/bench/misalign_bisect.c` |",
               u"| M7 | 与 M6 的配对对照（改前/改后同一用例的逐位比对） | 同上 |",
-              u"| M8 | 可写计数器与 PMP 的 WARL 语义（`rv32mi` 那批用例） | "
-              u"`tools/m9_paired_control.py` 的注释与 `docs/附件A` |",
-              u"| M9 | 计数器写语义逐项探针与门禁收口轮 | "
-              u"`sw/bench/micro_bisect.c`、`docs/附件A` 的 M9 改动台账 |",
+              u"| M8 | 可写计数器与 PMP 的 WARL 语义（`rv32mi` 用例） | "
+              u"`tools/m9_paired_control.py` 和 [附件 A](../docs/附件A_缺陷与门禁台账.md) |",
+              u"| M9 | 计数器写入行为及回归比较 | "
+              u"`sw/bench/micro_bisect.c` 和 [附件 A](../docs/附件A_缺陷与门禁台账.md) |",
               u"",
               u"代号是本包内部按里程碑顺序起的名字，对包外读者不可解 —— 所以这里给出"
               u"对照，而不是把文件名改成中文（文件名被归档与门禁按名字点名）。",
@@ -979,13 +1013,13 @@ def _fixture_refs_tree(tmp):
         os.makedirs(os.path.join(tmp, d))
     io.open(os.path.join(tmp, "refs", "real_file.md"), "w",
             encoding="utf-8", newline="\n").write(u"x\n")
-    io.open(os.path.join(tmp, "docs", "refs", "anlogic_td_probe.md"), "w",
+    io.open(os.path.join(tmp, "docs", "refs", "nested_design_notes.md"), "w",
             encoding="utf-8", newline="\n").write(u"x\n")
     io.open(os.path.join(tmp, "flow", "x.py"), "w",
             encoding="utf-8", newline="\n").write(
         u"# refs/real_file.md  refs/real_dir  refs/does_not_exist_zz.md\n"
         u"# 缩进树里的 refs/xx.md 不算; 占位 refs/... 也不许落纸\n"
-        u"# 挂在 docs/ 那一节下面: refs/anlogic_td_probe.md\n"
+        u"# 挂在 docs/ 那一节下面: refs/nested_design_notes.md\n"
         u"P = \"refs/../outside.md\"\n")
     io.open(os.path.join(tmp, "outside.md"), "w", encoding="utf-8", newline="\n").write(u"x\n")
     return [(u"flow/x.py", rd(os.path.join(tmp, "flow", "x.py")))]
@@ -1001,7 +1035,7 @@ def fixture_refs_paths_resolve():
         printed = "\n".join(lines)
         if "refs/does_not_exist_zz.md" in printed or "xx.md" in printed:
             errs.append("nonexistent fragment got emitted")
-        if "refs/..." in printed or "refs/anlogic_td_probe.md`" in printed:
+        if "refs/..." in printed or "refs/nested_design_notes.md`" in printed:
             errs.append("placeholder or mis-rooted fragment got emitted")
         if "refs/../outside.md" in printed:
             errs.append("path escape got emitted")

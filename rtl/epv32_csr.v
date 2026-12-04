@@ -6,6 +6,10 @@
 //        mhartid  mcycle/mcycleh  minstret/minstreth  以及 U 型别名
 //        cycle/cycleh/instret/instreth  和自定义 vcfg 只读镜像 0x7C0
 //
+//  XS[15:13] 跟踪当前硬件向量状态。VRF/vcfg 完成写入的同一拍强制 Dirty，
+//  软件只有在保存/清零向量状态后才可写 Off/Initial/Clean；所有 2-bit 编码
+//  均合法，因此 mstatus.XS 的 CSR 读改写是精确 WARL（无静默取整）。
+//
 //  两条刻意的设计决定 (写进 docs/01_设计规格.md 的「已知边界」一节):
 //    1) 未定义的 CSR 地址: 读回 0、写忽略、不触发非法指令异常。
 //       这样做的代价是 rv32mi/csr 里「访问保留地址应当陷入」的那一段期望
@@ -66,6 +70,16 @@ module epv32_csr #(
   input  wire        i_inst_retired,
   input  wire        i_clk_tick,
   input  wire [31:0] i_vcfg,
+  // Architectural EPV write pulses: XS is Dirty on the completion edge itself.
+  input  wire        i_vrf_wr,
+  input  wire        i_vcfg_wr,
+  input  wire [31:0] i_epv_prof_mem_words,
+  input  wire [31:0] i_epv_prof_dot_ops,
+  input  wire [31:0] i_epv_prof_mac_ops,
+  input  wire [31:0] i_epv_prof_active_lanes,
+  input  wire [31:0] i_epv_prof_total_lanes,
+  input  wire [31:0] i_epv_prof_stall_cycles,
+  input  wire [31:0] i_epv_prof_traps,
   output wire [31:0] o_mcycle,
   output wire [31:0] o_minstret,
   output wire [31:0] o_dbg_mtval,
@@ -74,7 +88,11 @@ module epv32_csr #(
   //      a1 只在一次访问跨两个字时存在 (核的 M6 拆两拍路径)。
   input  wire [31:0] i_pmp_a0,
   input  wire [31:0] i_pmp_a1,
+  input  wire [31:0] i_pmp_a2,
+  input  wire [31:0] i_pmp_a3,
   input  wire        i_pmp_a1_en,
+  input  wire        i_pmp_a2_en,
+  input  wire        i_pmp_a3_en,
   input  wire        i_pmp_rd_en,       // 本拍 EX 里有一条 load 需要判
   input  wire        i_pmp_wr_en,       // 本拍 EX 里有一条 store 需要判
   output wire        o_pmp_rd_deny,
@@ -152,10 +170,18 @@ module epv32_csr #(
   // (「两半任一不行就整条按访问错误陷入」, 不是做到一半)。
   assign o_pmp_rd_deny = i_pmp_rd_en &
                          (pmp_deny(i_pmp_a0, 1) |
-                          (i_pmp_a1_en & pmp_deny(i_pmp_a1, 1)));
+                          (i_pmp_a1_en & pmp_deny(i_pmp_a1, 1)) |
+                          (i_pmp_a2_en & pmp_deny(i_pmp_a2, 1)) |
+                          (i_pmp_a3_en & pmp_deny(i_pmp_a3, 1)));
   assign o_pmp_wr_deny = i_pmp_wr_en &
                          (pmp_deny(i_pmp_a0, 2) |
-                          (i_pmp_a1_en & pmp_deny(i_pmp_a1, 2)));
+                          (i_pmp_a1_en & pmp_deny(i_pmp_a1, 2)) |
+                          (i_pmp_a2_en & pmp_deny(i_pmp_a2, 2)) |
+                          (i_pmp_a3_en & pmp_deny(i_pmp_a3, 2)));
+
+  localparam [1:0] XS_OFF = 2'b00, XS_INITIAL = 2'b01,
+                   XS_CLEAN = 2'b10, XS_DIRTY = 2'b11;
+  localparam [31:0] MSTATUS_WARL = 32'h0000_F888;
 
   wire MIE_BIT  = mstatus[3];
   wire MPIE_BIT = mstatus[7];
@@ -199,7 +225,7 @@ module epv32_csr #(
   reg [31:0] cur;
   always @* begin
     case (i_addr)
-      12'h300: cur = mstatus & 32'h0000_1888;   // MPP/MPIE/MIE
+      12'h300: cur = mstatus & MSTATUS_WARL;        // MPP/MPIE/MIE/XS
       12'h301: cur = 32'h4000_1200;             // misa: MXL=1, I+M+X
       12'h304: cur = mie;
       12'h305: cur = mtvec;
@@ -216,6 +242,14 @@ module epv32_csr #(
       12'h3B2: cur = pmpaddr[2];
       12'h3B3: cur = pmpaddr[3];
       12'h7C0: cur = i_vcfg;
+      // EPV profile 只读计数；0x7C8 写 1 清零由 core 转成 i_prof_reset。
+      12'h7C1: cur = i_epv_prof_mem_words;
+      12'h7C2: cur = i_epv_prof_dot_ops;
+      12'h7C3: cur = i_epv_prof_mac_ops;
+      12'h7C4: cur = i_epv_prof_active_lanes;
+      12'h7C5: cur = i_epv_prof_total_lanes;
+      12'h7C6: cur = i_epv_prof_stall_cycles;
+      12'h7C7: cur = i_epv_prof_traps;
       12'hB00: cur = mcycle[31:0];
       12'hB80: cur = mcycle[63:32];
       12'hB02: cur = minstret[31:0];
@@ -276,9 +310,11 @@ module epv32_csr #(
       end else if (o_wr) begin
         case (i_addr)
           12'h300: begin
-            mstatus[3]     <= nxt[3];
-            mstatus[7]     <= nxt[7];
-            mstatus[12:11] <= 2'b11;            // 只有 M 模式, MPP 写被丢弃
+            // One whole-register WARL update avoids tool-specific partial-select
+            // NBA quirks; MPP is fixed to M and all four XS codes are legal.
+            mstatus <= ((mstatus & ~MSTATUS_WARL) |
+                        (nxt & MSTATUS_WARL) | 32'h0000_1800) |
+                       ((i_vrf_wr || i_vcfg_wr) ? 32'h0000_2000 : 32'h0);
           end
           12'h304: mie      <= nxt;
           12'h305: mtvec    <= {nxt[31:2], nxt[1:0]};
@@ -308,6 +344,9 @@ module epv32_csr #(
           default: ;                            // 只读或未定义: 忽略
         endcase
       end
+      // Put this after the CSR/trap/mret arms: any completed vector write wins
+      // over a same-edge mstatus.XS write. No vector read can clear Dirty.
+      if (i_vrf_wr || i_vcfg_wr) mstatus[15:13] <= XS_DIRTY;
     end
   end
 

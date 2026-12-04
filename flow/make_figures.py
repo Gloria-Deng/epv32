@@ -7,9 +7,7 @@
 PPT 0 张图片, 20 页纯文字」。补图不能靠手画: 手画的图上的数会和归档漂。
 
 三条承重设计:
-  1. **不复制取数**。器件口径直接 import flow/run_all.py 的 pnr_anchors() ——
-     那是文档门自己用的那张「标签 → 由归档现算的读数」表。图与门因此同源,
-     归档一变, 图和正文一起变, 不会各漂一半。
+  1. PYNQ-Z2 附图使用已归档的实板输出和 Vivado 报告。
   2. **每个画到图面上的数字都要有出处**, 由 --check 现算: 要么逐字出现在它
      声称的那份归档 JSON 里, 要么等于门禁锚点表现算出来的某条读数。四舍五入
      出来的值不算 (0.62405056 印成 0.624051 而归档里没有 ⇒ 判红)。
@@ -21,7 +19,7 @@ PPT 0 张图片, 20 页纯文字」。补图不能靠手画: 手画的图上的�
      一路绿; 所以 ASCII 是一条会咬的判据, 数据来源用归档路径标 (ASCII)。
      (g)/(h) 的中文解释一律写在登记簿/正文那侧, 不写在图面上。
 
-图面八张: (a) 单算子 (b) 逐层 (c) 器件资源 (d) 加速比折损 (e) 合规
+图面八张: (a) 单算子 (b) 逐层 (c) 实板推理周期 (d) 器件资源 (e) 合规
      (f) Yosys 单元 (g) CIFAR-10 精度与在环加速 (h) 访存代价折损曲线
 
 用法:
@@ -52,6 +50,7 @@ from matplotlib.transforms import Bbox                 # noqa: E402
 
 
 import run_all as RA                                   # noqa: E402
+from pynq_results import AUTOTILE_SOURCE, UTILIZATION, read_pynq_results, read_pynq_implementation
 
 FIG_DIR = os.path.join("docs", u"附图")
 REGISTRY = os.path.join(FIG_DIR, "registry.json")   # 登记簿钉在交付位置, 不跟 _OUT 走
@@ -71,7 +70,7 @@ CIF = RA.jload(os.path.join("results", "bench", "cifar10_int8.json"))
 CIFNET = RA.jload(os.path.join("results", "bench", "cifar10_net.json"))
 MEMS = RA.jload(os.path.join("results", "bench", "mem_sensitivity.json"))
 
-_ANCH = list(RA.pnr_anchors())
+_ANCH = []
 for ui in ("rv32ui", "rv32um", "rv32mi"):
     d = RA.jload(os.path.join("results", "compliance", ui + ".json"))
     _ANCH.append((ui + " 通过数", "%d / %d" % (d["n_pass"], d["n_tests"]), None))
@@ -304,8 +303,10 @@ def _finish(fig, path, title, strict=False):
                              "(%.1f..%.1f, %.1f..%.1f) —— 标题或图注会被裁掉"
                              % (path, tb.x0, tb.x1, tb.y0, tb.y1,
                                 bb.x0, bb.x1, bb.y0, bb.y1))
-    # 上面的像素判据结构性失明 (见 _inside_inches): 只挡得住 ~1 英寸以上的 gross
-    # 裁剪, 故严格量须无条件接到全部八张 (fig_f 一开就报出左右各 0.22/0.87 英寸)。
+    # 那条像素比英寸的判据是**结构性失明**的 (见 _inside_inches 的说明): 它只挡得住
+    # 越出 ~1 英寸以上的 gross 裁剪, 所以旧的六张图从来没有被真正量过。这里把严格量
+    # 无条件接上 —— 「只给新增的两张开」等于把六张已交付的图继续留在无人测量状态,
+    # 而 fig_f 一开就报出左右各 0.22/0.87 英寸的真实裁剪。
     _inside_inches(tb, fig, path)
     fig.savefig(path, dpi=150, metadata=PNG_META)
     plt.close(fig)
@@ -337,7 +338,8 @@ def fig_ops():
     axes[0].set_xticklabels(names)
     axes[0].set_title("3x3x16->4 INT8 conv, %s MACs" %
                       num(b["macs"], "results/bench/nn_bench.json"), pad=8)
-    # 图例放轴上方独立带: 放图内会盖住高的基线柱及其读数标签。
+    # Keep the legend in a dedicated band above the axes; placing it inside
+    # the plot covered the tall baseline bars and their value labels.
     axes[0].legend(fontsize=8, loc="lower right", bbox_to_anchor=(1.0, 1.12),
                    borderaxespad=0.0, framealpha=0.92)
     names2 = ["cycles / MAC", "CPI"]
@@ -390,76 +392,57 @@ def fig_layers():
     return _finish(fig, os.path.join(_OUT, "fig_b_layer_stack.png"), "b")
 
 
-def fig_device():
-    """(c) 国产器件两档资源: LUT / FF / DSP。"""
-    global PNR
-    PNR = RA.pnr_load()
-    syn, par, c = RA.pnr_arms()
-    a = dict((lab, val) for lab, val, _ctx in RA.pnr_anchors())
-    fig, axes = plt.subplots(1, 3, figsize=(9.6, 3.4))
-    for ax, key, ttl in ((axes[0], "total_luts", "#Total_luts (synthesis)"),
-                         (axes[1], "ff", "FF"),
-                         (axes[2], "dsp", "DSP")):
-        e, b = syn["epv"][key], syn["baseline"][key]
-        ax.bar([0, 1], [b, e], 0.5)
-        ax.set_xticks([0, 1])
-        ax.set_xticklabels(["no EPV", "EPV"])
-        ax.set_title(ttl, fontsize=9)
-        ax.text(0, b * 1.02, num(b, "results/pnr/summary2.json"), ha="center", fontsize=8)
-        ax.text(1, e * 1.02, num(e, "results/pnr/summary2.json"), ha="center", fontsize=8)
-    axes[2].set_ylim(0, PNR["device_capacity_from_report_area"]["dsp"] * 1.3)
-    axes[2].axhline(PNR["device_capacity_from_report_area"]["dsp"], ls="--", lw=1)
-    # 注释放线上方偏左: 放右端会与 EPV 柱读数重叠, 而 savefig 一路绿。
-    axes[2].text(0.0, PNR["device_capacity_from_report_area"]["dsp"] * 1.04,
-                 "die limit", fontsize=7, ha="left")
-    fig.suptitle("(c) Anlogic EG4S20 resources: net increase %s LUT / %s FF / "
-                 "%s DSP; binding constraint is DSP" %
-                 (a["TD LUT 净增"], a["TD FF 净增"],
-                  "%d" % syn["delta"]["dsp_abs"]))
-    for lab in ("TD LUT 净增", "TD FF 净增"):
-        PROV.append((a[lab], "results/pnr/summary2.json"))
-    fig.text(0.5, 0.005, src_note("results/pnr/summary2.json"),
-             ha="center", fontsize=7)
-    return _finish(fig, os.path.join(_OUT, "fig_c_device_resources.png"), "c")
+
+def fig_pynq_cycles():
+    clock, rows = read_pynq_results(AUTOTILE_SOURCE)
+    samples = [rows[sample] for sample in (3, 0)]
+    fig, axes = plt.subplots(1, len(samples), figsize=(10, 4.3), sharex=True)
+    colors = ["#087E8B", "#537AB6", "#758BAB", "#9CABC3"]
+    expect = []
+    for ax, sample in zip(axes, samples):
+        modes = ["AutoTile EPV", "Handwritten EPV", "Scalar C", "Software emulation"]
+        cycles = [sample["cycles"][key] for key in ("AUTOTILE", "EPV", "SCALAR", "EMUL")]
+        bars = ax.barh(modes, cycles, color=colors)
+        ax.invert_yaxis()
+        labels = [num(value, AUTOTILE_SOURCE) for value in cycles]
+        ax.bar_label(bars, labels=labels, padding=3, fontsize=9)
+        sample_id = num(sample["id"], AUTOTILE_SOURCE)
+        speedup = num(f"{sample['cycles']['EPV'] / sample['cycles']['AUTOTILE']:.2f}x", AUTOTILE_SOURCE)
+        ax.set_title(f"Sample {sample_id}  |  {speedup} vs handwritten EPV")
+        ax.set_xlim(0, max(cycles) * 1.30)
+        ax.set_xlabel("Core cycles")
+        ax.spines[["top", "right"]].set_visible(False)
+        expect.extend(labels + [sample_id, speedup])
+    clock_label = num(clock, AUTOTILE_SOURCE)
+    fig.suptitle(f"(c) PYNQ-Z2 CIFAR-10 on-board inference at {clock_label} MHz")
+    fig.text(0.5, 0.012, src_note(AUTOTILE_SOURCE), ha="center", fontsize=8)
+    path = os.path.join(_OUT, "fig_c_pynq_cycles.png")
+    _assert_drawn(fig, expect + [clock_label], path)
+    return _finish(fig, path, "c")
 
 
-def fig_waterfall():
-    """(d) 加速比折损瀑布: 周期加速 -> 布线后频率折损 -> 净墙钟。"""
-    syn, par, c = RA.pnr_arms()
-    a = dict((lab, val) for lab, val, _ctx in RA.pnr_anchors())
-    cyc = float(BENCH["speedup"])
-    fr = float(par["epv"]["fmax_mhz"]) / float(par["baseline"]["fmax_mhz"])
-    net = cyc * fr
-    if abs(net - float(a["净墙钟加速"])) > 5e-3:
-        raise AssertionError("瀑布图的净加速 %.4f 与门禁锚点 %s 不符" % (net, a["净墙钟加速"]))
-    fig, ax = plt.subplots(figsize=(9.2, 3.8))
-    ax.bar([0, 2], [cyc, net], 0.5)
-    ax.plot([0.25, 1.75], [cyc, cyc], ls=":", lw=1)
-    ax.annotate("Fmax cost %s%% after P&R"
-                % num("%.2f" % abs(par["delta"]["fmax_pct"]),
-                      "results/pnr/summary2.json"),
-                xy=(1.0, (cyc + net) / 2.0), ha="center", fontsize=9)
-    ax.text(0, cyc * 1.02, num("%.2f" % cyc, "results/bench/nn_bench.json"),
-            ha="center", fontsize=9)
-    ax.text(2, net * 1.02, num(a["净墙钟加速"], "results/pnr/summary2.json"),
-            ha="center", fontsize=9)
-    for v in (par["epv"]["fmax_mhz"], par["baseline"]["fmax_mhz"]):
-        num("%.3f" % v, "results/pnr/summary2.json")
-    ax.set_xticks([0, 2])
-    ax.set_xticklabels(["%.2fx cycle speedup\n(ideal 1-cycle memory)" % cyc,
-                        "%.2fx net wall-clock\n(at routed Fmax)" % net], fontsize=8)
-    ax.set_ylabel("speedup (x)")
-    # 标题里的数**不许手写**: 手抄会跟归档漂 (评审给 ④ 档记的第二号问题)。
-    ax.set_title("(d) where the %sx cycle gain goes: routed-Fmax cost, "
-                 "leaving %sx net wall clock" %
-                 (num("%.2f" % cyc, "results/bench/nn_bench.json"),
-                  num(a["净墙钟加速"], "results/pnr/summary2.json")))
-    ax.set_ylim(0, cyc * 1.2)
-    ax.set_xlim(-0.6, 2.6)
-    fig.text(0.5, 0.005, src_note("results/bench/nn_bench.json",
-                                  "results/pnr/summary2.json"),
-             ha="center", fontsize=7)
-    return _finish(fig, os.path.join(_OUT, "fig_d_speedup_waterfall.png"), "d")
+def fig_pynq_resources():
+    rows, _, _ = read_pynq_implementation()
+    fig, ax = plt.subplots(figsize=(10, 4.3))
+    names = list(rows)
+    percents = [float(rows[name][2]) for name in names]
+    bars = ax.barh(names, percents, color=["#087E8B", "#537AB6", "#537AB6", "#537AB6"])
+    labels = []
+    expect = []
+    for used, capacity, percent in rows.values():
+        tokens = [num(value, UTILIZATION) for value in (used, capacity, percent)]
+        labels.append(f"{tokens[0]} / {tokens[1]} ({tokens[2]}%)")
+        expect.extend(tokens)
+    ax.bar_label(bars, labels=labels, padding=4, fontsize=9)
+    ax.invert_yaxis()
+    ax.set_xlim(0, 42)
+    ax.set_xlabel("Share of device capacity (%)")
+    ax.spines[["top", "right"]].set_visible(False)
+    fig.suptitle("(d) PYNQ-Z2 complete system resource utilization after placement")
+    fig.text(0.5, 0.012, src_note(UTILIZATION), ha="center", fontsize=8)
+    path = os.path.join(_OUT, "fig_d_pynq_resources.png")
+    _assert_drawn(fig, expect, path)
+    return _finish(fig, path, "d")
 
 
 def fig_compliance():
@@ -481,17 +464,21 @@ def fig_compliance():
         ax.text(p + 0.4, i + 0.18, num("%d / %d" % (p, n),
                     "results/compliance/%s.json" % ui), va="center", fontsize=8)
         if ui in isco:
-            # 轨迹一致那句放柱外: 原先居中会压过色柱, 数字看不清。
+            # Keep the long trace-agreement sentence outside the bars.  The
+            # former centered placement ran through the colored bars and
+            # made the numbers unreadable.
             ax.text(n + 0.8, i, "golden-ISS trace identical: %s of %s" %
                     (num(isco[ui], "results/isco/%s.json" % ui),
                      num(n, "results/isco/%s.json" % ui)),
                     fontsize=7, color="0.35", va="center", ha="left")
     ax.set_yticks(list(y))
     ax.set_yticklabels([r[0] for r in rows])
-    # 右侧留一列给轨迹一致的注记。
+    # Reserve a right-hand text column for the trace-agreement annotations.
     ax.set_xlim(0, max(r[2] for r in rows) + 24)
     ax.set_xlabel("official riscv-tests cases")
-    # 图例放轴上方独立带: 轨迹一致标签占在柱体上, 轴内任一角落都会压到数据。
+    # Put the key in a dedicated band above the axes.  The trace-agreement
+    # labels occupy the bars themselves, so every in-axes corner can overlap
+    # data on one of the three rows.
     ax.set_title("(e) compliance and golden-ISS trace agreement", pad=28)
     ax.legend(fontsize=8, loc="lower right", bbox_to_anchor=(1.0, 1.02),
               borderaxespad=0.0, framealpha=0.92, ncol=2)
@@ -686,7 +673,9 @@ def fig_memcurve():
     ax.annotate("both arms at W=%s: %sx" % (put(ws_d[0], ARC_MEM),
                 put(pes_d[0], ARC_MEM)), xy=(wp[0], y_d[0]),
                 textcoords="offset points", xytext=(12, 4), ha="left", fontsize=7.5)
-    # 曲线与点标签已铺满绘图区, 图例放轴上方而非压数据; 标题加 padding 给它留带。
+    # The curves and their point labels fill the plotting area, so keep the
+    # legend above the axes instead of over the data.  Extra title padding
+    # leaves a separate band for the legend after tight_layout().
     ax.legend(fontsize=7.5, loc="lower center", bbox_to_anchor=(0.5, 1.03),
               ncol=2, borderaxespad=0.0, framealpha=0.92)
     ax.set_title("(h) memory penalty: %sx at W=%s drops to %sx at W=%s on data-only "
@@ -706,8 +695,8 @@ def fig_memcurve():
 
 FIGS = [("fig_a_operator_bars.png", fig_ops),
         ("fig_b_layer_stack.png", fig_layers),
-        ("fig_c_device_resources.png", fig_device),
-        ("fig_d_speedup_waterfall.png", fig_waterfall),
+        ("fig_c_pynq_cycles.png", fig_pynq_cycles),
+        ("fig_d_pynq_resources.png", fig_pynq_resources),
         ("fig_e_compliance.png", fig_compliance),
         ("fig_f_yosys_area.png", fig_area),
         ("fig_g_cifar10_accuracy.png", fig_cifar),
@@ -728,10 +717,10 @@ FIG_LEGENDS = {
                                u"退休指令数、每 MAC 周期与 CPI。出处 results/bench/nn_bench.json。",
     "fig_b_layer_stack.png": u"端到端网络逐层周期数 (未训练权重, 逐层 int8 输出逐字节相同)。"
                              u"出处 results/bench/nn_net.json。",
-    "fig_c_device_resources.png": u"国产器件 (安逻辑 EG4S20) 综合与布线后资源两档对比, "
-                                  u"绑定约束是 DSP。出处 results/pnr/summary2.json。",
-    "fig_d_speedup_waterfall.png": u"周期加速比如何被布线后 Fmax 折损成净墙钟加速。"
-                                   u"出处 results/bench/nn_bench.json 与 results/pnr/summary2.json。",
+    "fig_c_pynq_cycles.png": "PYNQ-Z2 上 CIFAR-10 两张样本的四种实现周期。"
+                             "出处 results/bench/board/pynq_z2_20261202_autotile.txt。",
+    "fig_d_pynq_resources.png": "PYNQ-Z2 完整系统布局后资源用量与器件容量。"
+                                 "出处 results/pynq_z2/utilization_placed.rpt。",
     "fig_e_compliance.png": u"官方 riscv-tests 三套件通过数与黄金 ISS 轨迹逐条一致数。"
                             u"出处 results/compliance/*.json 与 results/isco/*.json。",
     "fig_f_yosys_area.png": u"Yosys 通用单元口径的核面积: 开扩展/关扩展/扩展单元单独, "
@@ -815,7 +804,10 @@ def check():
     tmp2 = tempfile.mkdtemp(prefix="figchk2_")
     try:
         build(out_dir=tmp, write_registry=False, quiet=True)
-        # 重画两次用来区分「图过期了」与「生成器不确定」两种成因, 免得红因指错方向。
+        # 第二发不是多余的：「盘上图 != 重画的那份」有两种成因，红因指错地方会让人
+        # 去改生成器（其实图过期了）或者去重画图（其实生成器不确定）。本轮实测就是
+        # 前者 —— 更换来源后 fig_c/fig_d 仍来自旧归档，而旧文案把这一格一律报成
+        # 「图里藏了时间戳」。所以先把「重画两次是否逐字节相同」量出来再判。
         build(out_dir=tmp2, write_registry=False, quiet=True)
         for row in reg["figures"]:
             a = os.path.join(FIG_DIR, row["file"])
@@ -1022,8 +1014,9 @@ def selftest():
                    with_note(lambda *p: u"数据来源 " + u" + ".join(p)))
         must_raise("label_clipped_off_canvas", "fig_h_mem_penalty_curve.png",
                    with_note(lambda *p: "Source: " + "x" * 400))
-        # 松判据按像素比英寸 (920 vs 9.2) 看不见 <1 英寸的越界; 用合成包围盒做 A/B,
-        # 不用真实标注 (其宽度依赖字形, 当阈值夹具会悄悄不越界)。
+        # 越界不到 1 英寸的那一档: 旧的松判据按像素比英寸 (920 vs 9.2), 看不见;
+        # 严格判据必须看见。这里用合成包围盒做 A/B —— 真实标注的宽度依赖字形,
+        # 拿它当阈值夹具会有一天悄悄不越界。
         def strict_case(x0, y0, x1, y1):
             f, _a = plt.subplots(figsize=(9.2, 3.9))
             try:

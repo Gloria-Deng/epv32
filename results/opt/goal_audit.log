@@ -1,0 +1,207 @@
+{
+  "schema": "epv32.optimization.goal_audit.v1",
+  "all_pass": false,
+  "failed": 2,
+  "manual": 0,
+  "checks": 19,
+  "source_sha256": {
+    "rtl/epv32_core.v": "67b751f6dc2d92247ed140ca07f640fde529291fbf6cd7c0c79eaf9219d2fd9e",
+    "rtl/epv32_epv.v": "aa083b9af28b2479f2d12bdf71e7161b3324f034fdf41d412717aa2f569eb01d",
+    "rtl/epv32_defs.vh": "73bed1522b0620bc30ccde168917cad0c9e4b6bcad41b6ec628dbcf25ec2073d",
+    "sw/bench/nn_cifar.c": "4d622a2c5d054803e37b5716eeaec65bf785177a78a0851124de90eb3104a2e2",
+    "sw/bench/nn_bench.c": "a7f78417b9e850fd3e923dfef329d339de0a1f2774336b674b5e3bf8628525d4",
+    "sw/bench/nn_net.c": "4ad080b3701080861209a31346992cb0a61c1d6c1f8da69e8227347070e22f64"
+  },
+  "results": [
+    {
+      "requirement": "官方赛题真源存在",
+      "status": "PASS",
+      "evidence": "赛题/赛题全文.md"
+    },
+    {
+      "requirement": "官方规则已在提交前复核并保存实时载荷",
+      "status": "PASS",
+      "evidence": [
+        "赛题/原始数据/live_20261128_race_detail_id5.json",
+        "赛题/原始数据/live_20261128_subjects_race5.json",
+        "赛题/原始数据/live_20261128_home_index.json",
+        "赛题/新鲜度核验_20261128.md"
+      ]
+    },
+    {
+      "requirement": "优化前基线已归档",
+      "status": "PASS",
+      "evidence": "results\\opt\\baseline.json"
+    },
+    {
+      "requirement": "逐项要求清单已建立",
+      "status": "PASS",
+      "evidence": "results/opt/requirements_checklist.md"
+    },
+    {
+      "requirement": "当前代矩阵 all_green 且哈希匹配",
+      "status": "FAIL",
+      "evidence": {
+        "started_utc": "2026-11-28T12:36:13Z",
+        "steps": 32,
+        "n_pass": 24,
+        "archive_head": "67b751f6dc2d9224",
+        "current_head": "67b751f6dc2d9224"
+      }
+    },
+    {
+      "requirement": "EPV 指令级 ISS 差分 17/17",
+      "status": "PASS",
+      "evidence": {
+        "seen": 17,
+        "never": [],
+        "archive_core": "67b751f6dc2d92247ed140ca07f640fde529291fbf6cd7c0c79eaf9219d2fd9e",
+        "current_core": "67b751f6dc2d92247ed140ca07f640fde529291fbf6cd7c0c79eaf9219d2fd9e"
+      }
+    },
+    {
+      "requirement": "随机差分关闭且 corner 未被截断",
+      "status": "PASS",
+      "evidence": {
+        "programs": 13,
+        "agree": 13,
+        "corner_stop": [
+          "tohost"
+        ],
+        "archive_core": "67b751f6dc2d92247ed140ca07f640fde529291fbf6cd7c0c79eaf9219d2fd9e",
+        "current_core": "67b751f6dc2d92247ed140ca07f640fde529291fbf6cd7c0c79eaf9219d2fd9e"
+      }
+    },
+    {
+      "requirement": "关键 EPV 算术性质有形式证明归档",
+      "status": "PASS",
+      "evidence": "results/opt/verify/formal_summary.json"
+    },
+    {
+      "requirement": "Kernel 实验与最佳模板归档",
+      "status": "PASS",
+      "evidence": {
+        "report": true,
+        "archive": "results/opt/kernel/runs/control16.json",
+        "arms_pass": 11,
+        "best": "vmac_bcast16",
+        "best_cycles": 888168
+      }
+    },
+    {
+      "requirement": "AutoTile 源码、报告与 CIFAR/KWS 逐位归档",
+      "status": "PASS",
+      "evidence": {
+        "python_files": 13,
+        "report": true,
+        "archive": "results/opt/autotile/run.json",
+        "cifar_mismatches": 0,
+        "kws_mismatches": 0
+      }
+    },
+    {
+      "requirement": "AutoTile 提供 KWS 1D 接口",
+      "status": "PASS",
+      "evidence": "results/opt/autotile_report.md 或 1D 模块"
+    },
+    {
+      "requirement": "DSP-neutral DSE Pareto 与同工具链配对",
+      "status": "FAIL",
+      "evidence": {
+        "archive": null,
+        "arms": 0
+      }
+    },
+    {
+      "requirement": "离线 KWS 源码/导出/基准闭环",
+      "status": "PASS",
+      "evidence": {
+        "report": true,
+        "archive": "results/bench/kws/benchmark.json",
+        "top1": null,
+        "export": true
+      }
+    },
+    {
+      "requirement": "官方五节字数全部合规",
+      "status": "PASS",
+      "evidence": {
+        "violations": [],
+        "sections": 5
+      }
+    },
+    {
+      "requirement": "Demo 不超过 10 分钟/100 MB",
+      "status": "PASS",
+      "evidence": {
+        "duration_s": 511.0,
+        "size_bytes": 55901386
+      }
+    },
+    {
+      "requirement": "DOCX/PPTX 当前代渲染件存在且不旧于真源",
+      "status": "PASS",
+      "evidence": {
+        "docx": "docs\\参赛项目设计报告.docx",
+        "pptx": "docs\\答辩PPT.pptx",
+        "docx_mtime": 1795869556.2421508,
+        "pptx_mtime": 1795869563.758065,
+        "report_src_mtime": 1795869079.1356888,
+        "ppt_src_mtime": 1795869262.159197
+      }
+    },
+    {
+      "requirement": "第三方许可证无 MISSING/CORRUPT",
+      "status": "PASS",
+      "evidence": {
+        "COPIED": 16,
+        "DECLARED_UNAVAILABLE": 1
+      }
+    },
+    {
+      "requirement": "提交包 dry-run 与排除门通过",
+      "status": "PASS",
+      "evidence": {
+        "dry_run": {
+          "command": "PYTHONDONTWRITEBYTECODE=1 python flow/make_submission_package.py",
+          "files": 3434,
+          "mib": 202.3,
+          "dropped": 3865,
+          "dropped_mib": 6749.7,
+          "cited_paths": 332,
+          "preexisting_dangling": 6,
+          "problems": 0,
+          "note": "打包器显式排除与 .gitignore 相同的大体积调试件；dry-run 未写 submission/。"
+        },
+        "selftest": {
+          "command": "PYTHONDONTWRITEBYTECODE=1 python flow/make_submission_package.py --selftest",
+          "passed": 7,
+          "total": 7,
+          "verdict": "OK",
+          "covers": [
+            "family-denominator",
+            "dangling-citation",
+            "no-verdict",
+            "byte-drift",
+            "mtime-lost",
+            "rule-inert",
+            "debug-artifact-exclusion"
+          ]
+        }
+      }
+    },
+    {
+      "requirement": "物理上板、能耗、真人录音未授权项已声明",
+      "status": "PASS",
+      "evidence": {
+        "not": [
+          "没有解说音轨",
+          "没有出镜",
+          "没有实物上板画面"
+        ],
+        "energy": "未测必须保持 null"
+      }
+    }
+  ],
+  "historical_scope": "早期目标核对结果，保留当时与独立流程相关的项目。"
+}
