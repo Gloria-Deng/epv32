@@ -1,3 +1,9 @@
+<p align="right">
+  <a href="README_zh.md">
+    <img src="https://img.shields.io/badge/Language-%E4%B8%AD%E6%96%87-blue?style=for-the-badge" alt="Switch to Chinese">
+  </a>
+</p>
+
 # EPV32 — RISC-V SoC for INT8 inference
 
 I built EPV32 to see what a small instruction extension could do for INT8 convolution. The core is a five-stage, in-order RV32IM + Zicsr design in SystemVerilog. Its EPV unit adds 18 instructions for loading tiles, broadcasting values, computing dot products, and accumulating results. They use the RISC-V custom opcode space, so the same SoC can also run the plain C implementation.
