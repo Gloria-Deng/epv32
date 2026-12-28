@@ -1,3 +1,0 @@
-$ python flow/rt.py bench results/opt/autotile/generated/autotile_cifar_compare.c --max-cyc 90000000 --no-trace --tag autotile
-VERDICT=PASS code=0 cycles=51012020 retired=42870958 uart='AUTOTILE_CIFAR_BEGIN\r\nNSAMP 24\r\nREF_CYC 44936900\r\nEPV_CYC 2270592\r\nAUTO_CYC 1966728\r\nREF_INST 38925934\r\nEPV_INST 1433544\r\nAUTO_INST 1231224\r\nMISMATCH_SCALAR_EPV 0\r\nMISMATCH_AUTO_SCALAR 0\r\nMISMATCH_AUT'
-RESULT=results\sim\autotile_cifar_compare_autotile.json

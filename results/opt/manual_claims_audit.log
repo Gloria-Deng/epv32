@@ -1,7 +1,0 @@
-{
-  "schema": "epv32.manual_claims_audit.v1",
-  "verdict": "PASS",
-  "claims_checked": 5,
-  "problems": [],
-  "rule": "negated or pending claims are allowed; positive completion claims require real evidence"
-}

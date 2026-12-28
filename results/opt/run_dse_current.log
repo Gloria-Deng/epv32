@@ -1,8 +1,0 @@
-DSE_ARM_START A16
-DSE_ARM_END A16 PASS
-DSE_ARM_START S4
-DSE_ARM_END S4 PASS
-DSE_ARM_START L4
-DSE_ARM_FAIL L4 board L4 seed=1 rc=1 problems=['TD 退出码非 0: 3221225477', '无非空比特流', '缺完成标记', '流程步骤失败']
-DSE_ARM_END L4 FAIL
-DSE_SUMMARY_CHECK_FAIL {"same_toolchain": true, "arms_total": true, "pareto_at_least_3": false, "seed_labels_consistent": true, "recommended_present": true}

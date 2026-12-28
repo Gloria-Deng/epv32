@@ -1,3 +1,0 @@
-model,epoch,float_correct,int8_correct
-init1_distilled,28,2310,2321
-init2_distilled,32,2283,2262

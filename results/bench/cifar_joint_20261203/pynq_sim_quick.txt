@@ -1,2 +1,0 @@
-Fast image on board RTL: frame length 26 bytes, conv1=13752, conv2=16192, pool_fc=812; total=30756 cycles
-Scores: [-10, -9, -16, 13, 10, -11, 13, 10, -20, -32]

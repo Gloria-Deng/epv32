@@ -1,3 +1,0 @@
-$ python flow/rt.py bench results/opt/autotile/generated/autotile_kws_bench.c --max-cyc 2000000 --no-trace --tag autotile
-VERDICT=PASS code=0 cycles=122034 retired=92578 uart='AUTOTILE_KWS_BEGIN\r\nNSAMP 3\r\nAUTO_CYC 37722\r\nAUTO_INST 29850\r\nMISMATCH_SCALAR_AUTO 0\r\nMISMATCH_PY_SCALAR 0\r\nMISMATCH_PY_AUTO 0\r\nMISMATCH 0\r\nAUTOTILE_KWS_DONE\r\n'
-RESULT=results\sim\autotile_kws_bench_autotile.json

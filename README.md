@@ -1,72 +1,127 @@
-<p align="right">
-  <a href="README_zh.md">
-    <img src="https://img.shields.io/badge/Language-%E4%B8%AD%E6%96%87-blue?style=for-the-badge" alt="Switch to Chinese">
-  </a>
-</p>
+[English](README.md) · [简体中文](README_zh.md)
 
-# EPV32 — RISC-V SoC for INT8 inference
+# EPV32 · A RISC-V processor for edge inference
 
-## University competition finals
+Wuhan University · University track finals, National RISC-V Innovation and Application Competition
 
-The Wuhan University team ran image classification and keyword recognition on a PYNQ-Z2. The finals design uses [20 EPV instructions](相关证明材料/01_设计源码/处理器RTL/epv32_defs.vh) and the [AutoTile compiler](相关证明材料/02_验证与工具/编译器AutoTile). The original project remains in the top-level `rtl/`, `sw/`, and related directories.
+EPV32 runs image classification and keyword recognition on a five-stage RV32IM + Zicsr core on the PYNQ-Z2. Both tasks share 48 KiB of on-chip memory and switch without reloading firmware. The design asks **how many output positions can use each weight load?** On the same hardware with the same weights, rescheduling convolution reduced mean cycles per image from 33,496.92 to 13,332.60 in 8×8 quick mode. All ten integer scores remained identical.
 
-[Design report (PDF)](技术文档/参赛项目设计报告.pdf) · [Word source](技术文档/参赛项目设计报告.docx) · [Demo video](演示视频/端侧神经网络加速芯片_演示视频.mp4) · [Slides](答辩材料/答辩PPT.pptx) · [Talk script](答辩材料/讲稿.md) · [Supporting files](相关证明材料/README.md)
+[Design report](技术文档/参赛项目设计报告.pdf) · [Word source](技术文档/参赛项目设计报告.docx) · [Demo video](演示视频/端侧神经网络加速芯片_演示视频.mp4) · [Slides](答辩材料/答辩PPT.pptx) · [Talk script](答辩材料/讲稿.md) · [Engineering files](相关证明材料/README.md)
 
-The team changed the tiling of both convolution layers and the memory layout of mirrored images. Each mode ran on the same 10,000 CIFAR-10 images with the hardware held constant. The number of correct predictions stayed the same within each mode.
+## 1　System architecture and task switching
 
-| Mode and board results | Original mean cycles/image | Optimized mean cycles/image | Reduction | Correct predictions |
+```mermaid
+flowchart TB
+  A["Host · crop and resize images / extract audio features"] --> B["PYNQ-Z2 · ARM processor"]
+  B -->|"AXI · input and task ID"| C["Host interface and control registers"]
+  subgraph PL["FPGA · EPV32 SoC"]
+    C --> D["Resident firmware · select model"]
+    D --> E["RV32IM + Zicsr · scalar pipeline"]
+    E --> F["EPV · INT8 vector unit"]
+    E <--> G["48 KiB · code, weights and workspace"]
+    G --> H["36 × 16 B · weight buffer"] --> F
+    F --> I["Class scores and cycles"]
+  end
+  I -->|"Completion ID"| B
+  B --> J["Host displays result"]
+```
+
+The host prepares inputs. The ARM writes the input and updates the request ID. Firmware detects a new ID, dispatches the selected image or speech model and copies the request ID to the completion register. The ARM polls that register before reading results. In the road demo, the host locates vehicles and the FPGA classifies the crops.
+
+[Board top](相关证明材料/01_设计源码/板级设计/epv32_pynq_top.v) · [Task dispatch](相关证明材料/01_设计源码/基准程序/resident_inference.c) · [Memory layout](相关证明材料/01_设计源码/固件运行库/epv32_resident.ld)
+
+## 2　Pipeline and fixed-point arithmetic
+
+```mermaid
+flowchart TB
+  A["IF · fetch"] --> B["ID · decode"] --> C["EX · execute"] --> D["MEM · memory"] --> E["WB · writeback"]
+  C --> S["Integer ALU, branches, multiply/divide"]
+  C --> V["EPV · 20 custom instructions"]
+  V <--> R["20 × 128 bit · vector registers"]
+  V --> M["VMAC4S · 4 INT32 accumulators"]
+  M --> Q["VREQ4.RELU · scale, round, activate"]
+  Q --> O["4 × INT8"] --> R
+```
+
+The scalar pipeline handles addressing, loops and branches. Multi-cycle multiply/divide and EPV operations share the execute-stage stall control. Six transfer and configuration instructions and fourteen compute instructions use the same vector register file.
+
+1. **Accumulate.** `VMAC4S` uses four signed INT8 inputs and sixteen weights to form four dot products. Each output channel computes `acc[c] += Σ x[k] × w[c,k]` for `k = 0…3`.
+2. **Requantize.** `VREQ4.RELU` applies a per-channel fixed-point multiplier, rounded shifts and ReLU, then packs four bytes. In one recorded writeback, channel 2 went from 4,995 to 2,880 and then to 45. ReLU clamped channel 0 to zero.
+
+[Pipeline](相关证明材料/01_设计源码/处理器RTL/epv32_core.v) · [Encodings](相关证明材料/01_设计源码/处理器RTL/epv32_defs.vh) · [Vector unit](相关证明材料/01_设计源码/处理器RTL/epv32_epv.v) · [Writeback records](相关证明材料/03_实验与结果/图表与数据表格/finals__hardware__encoding_vreq4_relu_records.csv)
+
+## 3　How AutoTile reduces weight traffic
+
+```mermaid
+flowchart TB
+  A["INT8 model and quantization parameters"] --> B["Parse shapes, kernels and strides"]
+  B --> C["Enumerate tiles, loop orders and layouts"]
+  C --> D{"Register allocation feasible?"}
+  D -->|"No · try another tile"| C
+  D -->|"Yes"| E["Estimate traffic and operation counts"]
+  E --> F["Generate bare-metal C with EPV calls"]
+  F --> G["Check integer results, then compare board cycles and code size"]
+```
+
+**Layer 1 splits a 6×6 output into two 6×3 strips.** Zero padding packs each RGB pixel into four bytes. For four output channels at a time, v0–v17 hold 18 spatial accumulators, v18 holds weights and v19 holds scales. Each strip needs nine loads per output group. Weight loads fall from `18 × 4 × 9 = 648` to `2 × 4 × 9 = 72`.
+
+**Layer 2 finishes one weight group before switching.** The 36-entry buffer holds one group. A 4×4 tile uses each weight across all 16 positions before moving on. The table shows one pass on ship image 01 before layer 1 was optimized.
+
+| Layer 2 schedule | Loads | Hits | Layer 2 cycles | Image cycles |
 | --- | ---: | ---: | ---: | ---: |
-| [Quick](相关证明材料/03_实验与结果/图表与数据表格/finals__conv1__comparison.csv) | 33,496.92 | 13,332.60 | 60.20% | 5,848 / 10,000 |
-| [Balanced](相关证明材料/03_实验与结果/图表与数据表格/finals__conv1__comparison_balanced.csv) | 43,085.00 | 17,151.80 | 60.19% | 5,908 / 10,000 |
+| Alternating groups | 1,152 | 0 | 14,062 | 27,838 |
+| 4×2 | 288 | 144 | 5,804 | 19,595 |
+| 4×4 | 144 | 0 | 4,925 | 18,720 |
 
-See the [experiment notes](相关证明材料/03_实验与结果/说明与报告/finals__conv1__README.md) for the weight reuse analysis and the [path map](相关证明材料/目录映射.tsv) for renamed files. The full datasets and prepared input archives are distributed separately. See the [data notes](相关证明材料/04_数据与参考/数据说明) and [recovery tools](相关证明材料/04_数据与参考/数据恢复工具).
+The 4×4 tile has zero hits but issues 144 fewer requests than 4×2. Optimizing layer 1 brings the same image to **11,081 cycles**. Unrolling 16 times instead of four saved just 10 cycles at a cost of 888 extra bytes, so the firmware keeps four-way unrolling.
 
-## Original project · December 4 build
+[Search](相关证明材料/02_验证与工具/编译器AutoTile/search.py) · [Register allocation](相关证明材料/02_验证与工具/编译器AutoTile/regalloc.py) · [Code generation](相关证明材料/02_验证与工具/编译器AutoTile/codegen.py) · [Layer experiments](相关证明材料/03_实验与结果/说明与报告/finals__conv1__README.md)
 
-I built EPV32 to see what a small instruction extension could do for INT8 convolution. The core is a five-stage, in-order RV32IM + Zicsr design in SystemVerilog. Its EPV unit adds 18 instructions for loading tiles, broadcasting values, computing dot products, and accumulating results. They use the RISC-V custom opcode space, so the same SoC can also run the plain C implementation.
+## 4　Image classification and keyword recognition
 
-## PYNQ-Z2 deployment
-
-The December 4 build runs CIFAR-10 image classification and Speech Commands v0.02 keyword recognition on the PYNQ-Z2.
-
-| Workload | Correct predictions | Median FPGA inference time |
-| --- | ---: | ---: |
-| CIFAR-10 official test split | 5,699 / 10,000 (56.99%) | 0.935 ms/image |
-| Speech Commands v0.02 test split for the 12-class keyword task | 3,668 / 4,890 (75.01%) | 5.893 ms/clip |
-
-All 158,680 class scores matched the integer software reference. The image demo accepts successive uploads and displays the image number with each result. See the [board setup](flow/pynq_z2/README.md#首次连接), [Windows demo launcher](demo/pynq_z2/open_continuous_demo.cmd), and [measurements and build instructions](results/bench/engineering_final_20261204/README.md).
-
-## What changed on the same core
-
-| Workload | C implementation | EPV implementation | Speedup by cycle count |
-| --- | ---: | ---: | ---: |
-| [INT8 convolution](results/bench/nn_bench.json) | 361,967 cycles | 23,005 cycles | 15.73× |
-| [Three-layer INT8 network](results/bench/nn_net.json) | 2,172,053 cycles | 109,569 cycles | 19.82× |
-
-The convolution and network runs matched the C reference bit for bit in Verilator. The network result covers three input samples. The added datapath raises the Yosys core cell count from 1,180 to 2,671. [Synthesis summary](results/synth/summary.json)
-
-I also wrote a Python instruction-set simulator and compared its retire trace against the RTL, one instruction at a time. The saved comparisons cover 42 RV32I, 8 RV32M, and 16 machine-mode tests, with zero divergences. [Comparison results](results/isco/)
-
-## Try it
-
-The instruction-set simulator runs with Python 3 and its standard library:
-
-```sh
-python tb/golden/epv_iss.py
+```mermaid
+flowchart TB
+  A["8×8 RGB"] --> B["Two convolutions → pooling → ten scores"]
+  B --> C{"Top-two margin ≤ threshold?"}
+  C -->|"Yes"| D["Run a mirrored image and add scores by class"] --> E["Select highest score"]
+  C -->|"No"| E
+  F["32×16 audio features"] --> G["1D convolution"] --> H["Depthwise + pointwise convolution, twice"]
+  H --> I["Temporal average pooling → fully connected layer"] --> J["12 scores"]
 ```
 
-To run the convolution on the RTL, use Windows with an MSYS2 shell, Verilator 5, and the bare-metal `riscv64-unknown-elf` GNU toolchain. If MSYS2 is installed somewhere other than `E:/msys64`, update the paths in [`flow/build_sim.sh`](flow/build_sim.sh) and [`flow/rt.py`](flow/rt.py) first.
+**Images.** Quick mode uses a threshold of 2 and balanced mode uses 8. Only low-margin inputs get a second pass. Balanced mode ran 3,354 more mirrored passes and classified 60 more images correctly. The standard upload demo uses a single 12×12 pass. The tiling comparison below uses 8×8 inputs.
 
-```sh
-bash flow/build_sim.sh
-python flow/rt.py bench sw/bench/nn_bench.c --tag example --no-trace
+**Speech.** The host produces 32 frames with 16 features each. Depthwise convolutions model changes over time within each channel. Pointwise convolutions mix channels. Outputs cover ten keywords, silence and unknown speech. Continuous audio also needs a trigger to decide when to report a keyword.
+
+[Speech inference](相关证明材料/01_设计源码/语音程序/kws_runtime.c) · [Stream trigger](相关证明材料/01_设计源码/语音程序/kws_trigger.c) · [Clip results](相关证明材料/03_实验与结果/图表与数据表格/finals__experience__speech__test-4890-board.csv)
+
+## 5　Board measurements and scope
+
+PYNQ-Z2 at 30.303 MHz, official CIFAR-10 test split. Each mode covers 10,000 images. Mean cycles include the margin check and any mirrored passes. All three programs use identical hardware and weights.
+
+| Mode | Original | Layer 2 only | Both layers | Reduction | Mirrors | Accuracy |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| [Quick](相关证明材料/03_实验与结果/图表与数据表格/finals__conv1__comparison.csv) | 33,496.92 | 22,572.65 | 13,332.60 | 60.20% | 1,981 | 58.48% |
+| [Balanced](相关证明材料/03_实验与结果/图表与数据表格/finals__conv1__comparison_balanced.csv) | 43,085.00 | 29,102.55 | 17,151.80 | 60.19% | 5,335 | 59.08% |
+
+- **Numerical agreement.** Comparing first-pass and final scores gives `2 × 10,000 × 2 × 10 = 400,000` integers. Every score matched across the original and optimized programs.
+- **Speech.** The model classified 3,668 of 4,890 isolated Speech Commands v0.02 clips correctly (75.01%). It detected 68 of 192 target words in continuous speech. The two tests use different inputs and scoring rules.
+- **User latency.** Across [96 paired trials](相关证明材料/03_实验与结果/说明与报告/finals__experience__README.md), median click-to-first-repaint time fell from 26.9 to 25.6 ms. In 34 pairs it increased. Decoding, transfer and display also contribute to latency.
+- **FPGA implementation.** The [12×12 resident build](相关证明材料/03_实验与结果/图表与数据表格/finals__hardware__resource_timing.csv) uses 14,787 LUTs, 5,702 FFs, 13 BRAMs and 20 DSPs. Setup and hold slack are 1.366 ns and 0.027 ns under a 33 ns constraint.
+
+## 6　Source files and reproduction
+
+[Design sources](相关证明材料/01_设计源码) · [Verification and tools](相关证明材料/02_验证与工具) · [Experiments](相关证明材料/03_实验与结果) · [Data and references](相关证明材料/04_数据与参考) · [Licenses and sources](相关证明材料/04_数据与参考/许可证与来源)
+
+The per-image files contain multiple datasets. For the table above, use the first 10,000 data rows in each file. Join on `index` and compare `cycles`, `passes`, `s0…s9` and `f0…f9`.
+
+- [Quick original](相关证明材料/03_实验与结果/图表与数据表格/finals__board8_row.csv) → [Quick optimized](相关证明材料/03_实验与结果/图表与数据表格/finals__conv1__board8_final.csv)
+- [Balanced original](相关证明材料/03_实验与结果/图表与数据表格/finals__board8_row_balanced.csv) → [Balanced optimized](相关证明材料/03_实验与结果/图表与数据表格/finals__conv1__board8_final_balanced.csv)
+
+Use the [path map](相关证明材料/目录映射.tsv) to locate files referenced by earlier experiments. Full datasets and prepared input archives must be supplied separately. Run this Python 3 command from the repository root to list experiment groups. See the [data notes](相关证明材料/04_数据与参考/数据说明) for required inputs.
+
+```powershell
+cd 相关证明材料
+python -X utf8 04_数据与参考/数据恢复工具/恢复复现数据.py --list
 ```
 
-## Where to look
-
-- [`rtl/`](rtl/) contains the core, EPV datapath, and SoC top.
-- [`sw/`](sw/) contains the bare-metal runtime and C benchmarks.
-- [`tb/`](tb/) contains the Verilator harness and Python instruction-set simulator.
-- [`flow/`](flow/) contains the build and simulation scripts. [`results/`](results/) holds the saved measurements.
-
-Project code is [MIT licensed](LICENSE). [Third-party licenses](refs/THIRD_PARTY_LICENSES/)

@@ -1,3 +1,0 @@
-VERDICT=PASS code=0 cycles=4680 retired=3355 uart='EPV-SELFTEST begin\r\nEPV-SELFTEST fails=0\r\n'
-RESULT=results\sim\epv_selftest_memsync0.json
-ASYNC_DONE
