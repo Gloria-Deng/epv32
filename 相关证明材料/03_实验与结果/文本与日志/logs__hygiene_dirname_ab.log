@@ -1,0 +1,4 @@
+A/B on census(): directory-name criterion load-bearing
+WITH_FIX    hits=['build/y.o', 'flow/__pycache__/', 'results/tmp_wl.json'] scanned=3
+WITHOUT_FIX hits=['build/y.o', 'flow/__pycache__/x.pyc', 'results/tmp_wl.json'] scanned=4
+delta: hits differs=True scanned differs=1

@@ -1,0 +1,21 @@
+$ python -B results/bench/conv1_12_vrf20_next/day4_check_conv1_12.py --candidate-src E:/codexproject/epv32_20vrf_next10/day4_5x2/image10/src --formal-src E:/codexproject/epv32_20vrf_next10/original12/image10/src --out results/bench/conv1_12_vrf20_next/day4_byte_check
+NATIVE_AB samples=45 conv1_bytes=72000 conv2_bytes=46080 mismatches=0
+{
+  "samples": 45,
+  "conv1_bytes": 72000,
+  "final_scores": 450,
+  "mismatch_groups": 0,
+  "first_differences": {
+    "candidate_conv1_vs_naive": null,
+    "formal_conv1_vs_naive": null,
+    "candidate_conv1_vs_formal": null,
+    "candidate_conv2_vs_naive": null,
+    "formal_conv2_vs_naive": null,
+    "candidate_conv2_vs_formal": null
+  },
+  "first_score_differences": {
+    "candidate_scores_vs_naive": null,
+    "formal_scores_vs_naive": null,
+    "candidate_scores_vs_formal": null
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "12x12_four_rows_default": {
+    "sha256": "73bdab59f7dc49ca6b95a143fe8f1b7b6db634ca745d0eebd050be1a837abf0e",
+    "expected_sha256": "73bdab59f7dc49ca6b95a143fe8f1b7b6db634ca745d0eebd050be1a837abf0e",
+    "archived_path": "E:\\codexproject\\epv32_conv1_adopted_build12_v2_20261206\\image10\\src\\autotile_cifar10_int8.c",
+    "archived_raw_sha256": "3f763ee918effb8b9aa1a56cdc1b245e5de2bd010cf7cbd400180d8bc528bfc8",
+    "archived_normalized_sha256": "73bdab59f7dc49ca6b95a143fe8f1b7b6db634ca745d0eebd050be1a837abf0e",
+    "byte_equal_to_archived_normalized": true,
+    "newline_normalized_equal": true
+  },
+  "12x12_four_cols_3x4": {
+    "sha256": "87beca44f0f4d2be1121965cc4d674c28f96a3562e2ffc927f56170e17150563",
+    "expected_sha256": "87beca44f0f4d2be1121965cc4d674c28f96a3562e2ffc927f56170e17150563",
+    "archived_path": "E:\\codexproject\\epv32_vrf20_work\\results\\bench\\image_conv2_6x2_20261206\\candidate_four_cols\\autotile_cifar10_int8.c",
+    "archived_raw_sha256": "87beca44f0f4d2be1121965cc4d674c28f96a3562e2ffc927f56170e17150563",
+    "archived_normalized_sha256": "87beca44f0f4d2be1121965cc4d674c28f96a3562e2ffc927f56170e17150563",
+    "byte_equal_to_archived_normalized": true,
+    "newline_normalized_equal": true
+  },
+  "12x12_four_by_four_opt_in": {
+    "sha256": "916fcd33a555b9b7cffbb3a475aab7f2d74da6f059db864487b7195040ca4fc0",
+    "expected_sha256": "916fcd33a555b9b7cffbb3a475aab7f2d74da6f059db864487b7195040ca4fc0",
+    "archived_path": "E:\\codexproject\\epv32_vrf20_work\\results\\bench\\image_conv2_vrf18_20261206\\candidate\\autotile_cifar10_int8.c",
+    "archived_raw_sha256": "916fcd33a555b9b7cffbb3a475aab7f2d74da6f059db864487b7195040ca4fc0",
+    "archived_normalized_sha256": "916fcd33a555b9b7cffbb3a475aab7f2d74da6f059db864487b7195040ca4fc0",
+    "byte_equal_to_archived_normalized": true,
+    "newline_normalized_equal": true
+  },
+  "10x10_conv1_4x3_opt_in": {
+    "sha256": "95e48f4778fc6003f52ec00da420ee3cf7561fd9bb72d43d2d38a0689c28e28b",
+    "expected_sha256": "95e48f4778fc6003f52ec00da420ee3cf7561fd9bb72d43d2d38a0689c28e28b",
+    "archived_path": "E:\\codexproject\\epv32_conv1_adopted_build10_v2_20261206\\image10\\src\\autotile_cifar10_int8.c",
+    "archived_raw_sha256": "aab6ea5be4a6101d0b90764b77a8581d2fcdb46b98b491696a28a3d0ff8af6ca",
+    "archived_normalized_sha256": "95e48f4778fc6003f52ec00da420ee3cf7561fd9bb72d43d2d38a0689c28e28b",
+    "byte_equal_to_archived_normalized": true,
+    "newline_normalized_equal": true
+  }
+}

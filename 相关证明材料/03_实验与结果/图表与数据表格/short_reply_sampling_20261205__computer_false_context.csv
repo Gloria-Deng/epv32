@@ -1,0 +1,76 @@
+model,meeting,event_ms,score,nearest_word,words_near_event
+official,IB4001,656500,77,yeah,too yeah so
+official,EN2005a,684250,102,type,type yeah yeah in
+official,EN2005a,686250,75,yeah,than yeah s yeah
+official,EN2005a,2370500,72,yeah,yeah yeah so
+official,EN2005a,2956500,73,yeah,so yeah uh
+official,EN2005a,3772500,91,yesterday,um yesterday well
+official,EN2005a,4188750,93,chunked,chunked yeah yeah right
+official,EN2005a,4518250,74,you,here you know
+official,EN2005a,4562500,88,d_f_k_i_,ask d_f_k_i_
+official,EN2005a,4778500,72,here's,you know here's a
+official,EN2005a,4869000,83,chat,chat
+official,EN2005a,5170000,75,they,yeah they they've
+official,EN2005a,5316750,73,,
+official,EN2005a,5343750,65,,
+official,TS3009d,57000,66,your,your bit
+official,TS3009d,264500,113,there,there yeah
+official,TS3009d,844500,80,two,should i yeah think two
+official,TS3009d,855500,125,yeah,yeah but
+official,TS3009d,940750,70,well,well yeah
+official,TS3005c,1154500,68,that's,yeah but that's also
+official,TS3005c,1321250,99,,
+uniform,IB4001,656750,70,maybe,too yeah so maybe so it's
+uniform,IB4001,1344000,73,yeah,yeah
+uniform,EN2005a,463250,57,yeah,yeah like monologue yeah so what
+uniform,EN2005a,684250,96,type,type yeah yeah in
+uniform,EN2005a,686250,86,yeah,than yeah s yeah
+uniform,EN2005a,2370750,60,so,yeah yeah so uh
+uniform,EN2005a,2667750,70,yeah,yeah i know yeah no yeah
+uniform,EN2005a,3772500,81,yesterday,um yesterday well
+uniform,EN2005a,4188750,93,chunked,chunked yeah yeah right
+uniform,EN2005a,4518250,57,you,here you know
+uniform,EN2005a,4562500,83,d_f_k_i_,ask d_f_k_i_
+uniform,EN2005a,4869000,73,chat,chat
+uniform,EN2005a,5170000,87,they,yeah they they've
+uniform,EN2005a,5316750,76,,
+uniform,TS3009d,57250,66,yeah,your bit yeah
+uniform,TS3009d,76750,59,redesigned,we have redesigned
+uniform,TS3009d,200250,57,and,and yeah later
+uniform,TS3009d,264500,110,there,there yeah
+uniform,TS3009d,855500,119,yeah,yeah but
+uniform,TS3009d,940500,82,well,well
+uniform,TS3005c,1154500,66,that's,yeah but that's also
+uniform,TS3005c,1321250,124,,
+uniform,TS3005c,2172000,81,it,yeah so i think if you've it got a is settings
+dense,IB4001,656500,75,yeah,too yeah so
+dense,IN1002,771250,86,c_t_s_,the yeah c_t_s_ features
+dense,IN1002,791250,56,tar,organise create tar files
+dense,IN1002,909500,83,p_l_p_s,so p_l_p_s
+dense,IN1002,1871750,79,but,okay even uh even but those
+dense,IN1002,2106750,77,the,much no it's the university
+dense,IN1002,2135250,74,c_d_s,home no c_d_s are
+dense,EN2005a,463000,77,monologue,yeah bit like monologue yeah so
+dense,EN2005a,684250,84,type,type yeah yeah in
+dense,EN2005a,686500,101,yeah,yeah s yeah yeah actually
+dense,EN2005a,1685750,60,here,uh here information
+dense,EN2005a,2087500,76,yeah,yeah mm yeah so
+dense,EN2005a,2928750,72,have,kind idiap have traditionally
+dense,EN2005a,2954500,71,okay,scheme mm yeah different okay yeah scheme
+dense,EN2005a,4188750,87,chunked,chunked yeah yeah right
+dense,EN2005a,4518500,63,the,here you know the parsed
+dense,EN2005a,4774500,65,synthesis,you know a synthesis
+dense,EN2005a,4780250,74,here's,of you know here's the
+dense,EN2005a,5288250,78,yep,off yep well okay
+dense,EN2005a,5293000,82,have,afraid have to
+dense,ES2014b,751750,85,yet,haven't bit as yet
+dense,TS3009d,70500,73,mm,this mm uh
+dense,TS3009d,264500,96,there,there yeah
+dense,TS3009d,844500,72,two,should i yeah think two
+dense,TS3009d,851750,90,yeah,yeah yeah
+dense,TS3009d,855250,75,yeah,yeah
+dense,TS3009d,940500,72,well,well
+dense,TS3009d,1000750,85,zero,so zero
+dense,TS3009d,1105000,72,chip,hmm the advanced chip no in
+dense,TS3005c,1321250,167,,
+dense,TS3005c,2172000,66,it,yeah so i think if you've it got a is settings

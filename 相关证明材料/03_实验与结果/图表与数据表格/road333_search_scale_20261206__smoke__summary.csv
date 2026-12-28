@@ -1,0 +1,6 @@
+stage,variant,targets,frames,selected_targets,new_localizations_vs_baseline,lost_localizations_vs_baseline,selected_and_correct,new_final_correct_vs_baseline,lost_final_correct_vs_baseline,classification_correct_without_selection,candidates,candidates_ge_020,candidate_count_median,candidate_count_p95,frames_with_candidates,frames_formal_crop,yolox_forward_calls,classifier_forward_calls,locate_ms_median,locate_ms_p95,locate_and_classify_ms_median,locate_and_classify_ms_p95,classifier_and_crop_ms_median
+stage1_whole182,baseline_076,2,2,0,0,0,0,0,0,0,13,6,6.5,12.35,1,1,2,2,54.16285007959232,89.84150507603772,63.515150046441704,106.2349550134968,9.352299966849387
+stage1_whole182,local_zoom1p5,2,2,0,0,0,0,0,0,0,5,0,2.5,4.75,1,0,2,2,16.34425000520423,16.654704959364608,18.541749974247068,19.22678495175205,2.1974999690428376
+stage2_partial_outside111,baseline_076,2,2,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,2,2,16.853150038514286,18.1387550837826,20.180599996820092,21.82382004102692,3.327449958305806
+stage2_partial_outside111,central_square_100,2,2,0,0,0,0,0,0,1,21,12,10.5,19.95,1,1,2,2,16.654949984513223,17.443214962258935,19.5957999676466,20.334789936896414,2.9408499831333756
+stage2_partial_outside111,full_frame_3tiles,2,2,0,0,0,0,0,0,1,67,34,33.5,63.65,1,1,6,2,48.140349972527474,50.04641492269002,51.247800001874566,53.47133995965123,3.107450029347092

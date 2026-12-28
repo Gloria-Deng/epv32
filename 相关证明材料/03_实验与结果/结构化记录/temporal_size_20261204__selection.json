@@ -1,0 +1,62 @@
+{
+  "caps": {
+    "Mix-Headset": 23,
+    "Array1-01": 25
+  },
+  "current": {
+    "Mix-Headset": {
+      "targets": 65,
+      "hits": 4,
+      "false_triggers": 23,
+      "negative_seconds": 5866.901,
+      "false_per_hour": 14.113072642609787,
+      "p95_delay_ms": 512.5
+    },
+    "Array1-01": {
+      "targets": 65,
+      "hits": 1,
+      "false_triggers": 25,
+      "negative_seconds": 5867.151,
+      "false_per_hour": 15.339642698815831,
+      "p95_delay_ms": 210.0
+    }
+  },
+  "candidates": {
+    "20261221": {
+      "Mix-Headset": {
+        "targets": 65,
+        "hits": 2,
+        "false_triggers": 18,
+        "negative_seconds": 5866.901,
+        "false_per_hour": 11.045013372477225,
+        "p95_delay_ms": 516.0
+      },
+      "Array1-01": {
+        "targets": 65,
+        "hits": 2,
+        "false_triggers": 2,
+        "negative_seconds": 5867.151,
+        "false_per_hour": 1.2271714159052665,
+        "p95_delay_ms": 461.0
+      }
+    },
+    "20261222": {
+      "Mix-Headset": {
+        "targets": 65,
+        "hits": 2,
+        "false_triggers": 8,
+        "negative_seconds": 5866.901,
+        "false_per_hour": 4.9088948322121,
+        "p95_delay_ms": 461.0
+      },
+      "Array1-01": {
+        "targets": 65,
+        "hits": 0,
+        "false_triggers": 2,
+        "negative_seconds": 5867.151,
+        "false_per_hour": 1.2271714159052665,
+        "p95_delay_ms": null
+      }
+    }
+  }
+}

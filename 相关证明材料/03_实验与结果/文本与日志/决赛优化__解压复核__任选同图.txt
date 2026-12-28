@@ -1,0 +1,4 @@
+row 24 30.30303 23980
+fixed 24 30.30303 27140
+final 24 30.30303 28480
+same embedded images, original scores, final scores, passes, classes and cycles 72

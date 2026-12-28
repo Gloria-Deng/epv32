@@ -1,0 +1,24 @@
+{
+  "status": "pass",
+  "tolerance": 0.001,
+  "onnx_sha256": "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d",
+  "conv_count": 113,
+  "checks": [
+    {
+      "input": "zeros",
+      "max_abs_difference": 0.00064849853515625,
+      "exact": false
+    },
+    {
+      "input": "random",
+      "max_abs_difference": 2.187490463256836e-05,
+      "exact": false
+    },
+    {
+      "input": "ramp",
+      "max_abs_difference": 0.00023978948593139648,
+      "exact": false
+    }
+  ],
+  "output": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day4_yolox_finetune\\base_fused.pt"
+}

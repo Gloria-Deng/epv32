@@ -1,0 +1,32 @@
+row  10000 label,flip,first,final differences 0 0 0 0
+row _balanced 10000 label,flip,first,final differences 0 0 0 0
+fixed  10000 label,flip,first,final differences 0 0 0 0
+fixed _balanced 10000 label,flip,first,final differences 0 0 0 0
+switch 24 0 [1.] [5.545999999999999, 8.2473]
+switch_fixed 24 0 [1.] [8.978000000000002, 10.1619]
+                 fps    first       p50       p95    wait
+mode                                                     
+pipelined  47.696390  25.2324  24.60400  26.19656  0.0956
+serial     39.748999  25.3587  25.03505  26.72548  0.0000
+            size  count
+background             
+clean         96     40
+mixed         96     28
+0.50    393.0
+0.95    879.3
+dtype: float64
+l1_qualified_proposal     3
+l2_single_box_selected    1
+l3_car_or_truck           0
+l4_exact_truck            0
+dtype: int64
+replay_pred
+cat           8
+automobile    7
+deer          4
+ship          2
+Name: count, dtype: int64
+状态    car  not_located  vehicle_unconfirmed
+标注                                         
+有车      5            7                    9
+确认无车    0           11                    1

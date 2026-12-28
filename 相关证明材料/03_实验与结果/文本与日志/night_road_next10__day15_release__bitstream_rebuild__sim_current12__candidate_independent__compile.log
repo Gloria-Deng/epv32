@@ -1,0 +1,487 @@
+$ E:\msys64\ucrt64\bin\verilator_bin.exe --cc --exe --build -j 4 -Wno-fatal --top-module epv32_pynq_top --x-assign 0 --x-initial 0 --public-flat-rw -ID:\Desktop\全国RISC-V高水平创新及应用大赛-高校赛道\01_项目源库_整合版\rtl -DEPV_WBUF36_ENABLE -DEPV_ENABLE_VREQ4_RELU -GHOST_FEATURES=5 -GHOST_ADDR_WIDTH=16 -CFLAGS -std=c++17 -CFLAGS -DEPV_WBUF36_ENABLE --Mdir I:\sim_current12\candidate_independent\obj D:\Desktop\全国RISC-V高水平创新及应用大赛-高校赛道\01_项目源库_整合版\rtl\epv32_core.v D:\Desktop\全国RISC-V高水平创新及应用大赛-高校赛道\01_项目源库_整合版\rtl\epv32_alu.v D:\Desktop\全国RISC-V高水平创新及应用大赛-高校赛道\01_项目源库_整合版\rtl\epv32_rf.v D:\Desktop\全国RISC-V高水平创新及应用大赛-高校赛道\01_项目源库_整合版\rtl\epv32_csr.v D:\Desktop\全国RISC-V高水平创新及应用大赛-高校赛道\01_项目源库_整合版\rtl\epv32_muldiv.v D:\Desktop\全国RISC-V高水平创新及应用大赛-高校赛道\01_项目源库_整合版\rtl\epv32_epv.v D:\Desktop\全国RISC-V高水平创新及应用大赛-高校赛道\01_项目源库_整合版\rtl\epv32_soc.v I:\sim_current12\candidate_independent\epv32_pynq_top_sim.v D:\Desktop\全国RISC-V高水平创新及应用大赛-高校赛道\01_项目源库_整合版\rtl\epv32_wbuf36.v I:\sim_current12\candidate_independent\simulate_resident.cpp
+make: Entering directory '/i/sim_current12/candidate_independent/obj'
+g++  -I.  -MMD -IE:\\msys64\\ucrt64\\share\\verilator/include -IE:\\msys64\\ucrt64\\share\\verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-int-in-bool-context -Wno-shadow -Wno-sign-compare -Wno-subobject-linkage -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -std=c++17 -DEPV_WBUF36_ENABLE   -Os  -c -o simulate_resident.o I:\sim_current12\candidate_independent\simulate_resident.cpp
+g++ -Os  -I.  -MMD -IE:\\msys64\\ucrt64\\share\\verilator/include -IE:\\msys64\\ucrt64\\share\\verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-int-in-bool-context -Wno-shadow -Wno-sign-compare -Wno-subobject-linkage -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -std=c++17 -DEPV_WBUF36_ENABLE   -c -o verilated.o E:\\msys64\\ucrt64\\share\\verilator/include/verilated.cpp
+g++ -Os  -I.  -MMD -IE:\\msys64\\ucrt64\\share\\verilator/include -IE:\\msys64\\ucrt64\\share\\verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-int-in-bool-context -Wno-shadow -Wno-sign-compare -Wno-subobject-linkage -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -std=c++17 -DEPV_WBUF36_ENABLE   -c -o verilated_dpi.o E:\\msys64\\ucrt64\\share\\verilator/include/verilated_dpi.cpp
+g++ -Os  -I.  -MMD -IE:\\msys64\\ucrt64\\share\\verilator/include -IE:\\msys64\\ucrt64\\share\\verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-int-in-bool-context -Wno-shadow -Wno-sign-compare -Wno-subobject-linkage -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -std=c++17 -DEPV_WBUF36_ENABLE   -c -o verilated_threads.o E:\\msys64\\ucrt64\\share\\verilator/include/verilated_threads.cpp
+g++ -Os  -I.  -MMD -IE:\\msys64\\ucrt64\\share\\verilator/include -IE:\\msys64\\ucrt64\\share\\verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-int-in-bool-context -Wno-shadow -Wno-sign-compare -Wno-subobject-linkage -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -std=c++17 -DEPV_WBUF36_ENABLE   -x c++-header Vepv32_pynq_top__pch.h -o Vepv32_pynq_top__pch.h.fast.gch
+g++   -I.  -MMD -IE:\\msys64\\ucrt64\\share\\verilator/include -IE:\\msys64\\ucrt64\\share\\verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-int-in-bool-context -Wno-shadow -Wno-sign-compare -Wno-subobject-linkage -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -std=c++17 -DEPV_WBUF36_ENABLE   -x c++-header Vepv32_pynq_top__pch.h -o Vepv32_pynq_top__pch.h.slow.gch
+g++ -Os  -I.  -MMD -IE:\\msys64\\ucrt64\\share\\verilator/include -IE:\\msys64\\ucrt64\\share\\verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-int-in-bool-context -Wno-shadow -Wno-sign-compare -Wno-subobject-linkage -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -std=c++17 -DEPV_WBUF36_ENABLE   -include Vepv32_pynq_top__pch.h.fast -c Vepv32_pynq_top.cpp
+g++ -Os  -I.  -MMD -IE:\\msys64\\ucrt64\\share\\verilator/include -IE:\\msys64\\ucrt64\\share\\verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-int-in-bool-context -Wno-shadow -Wno-sign-compare -Wno-subobject-linkage -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -std=c++17 -DEPV_WBUF36_ENABLE   -include Vepv32_pynq_top__pch.h.fast -c Vepv32_pynq_top___024root__0.cpp
+g++ -Os  -I.  -MMD -IE:\\msys64\\ucrt64\\share\\verilator/include -IE:\\msys64\\ucrt64\\share\\verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-int-in-bool-context -Wno-shadow -Wno-sign-compare -Wno-subobject-linkage -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -std=c++17 -DEPV_WBUF36_ENABLE   -include Vepv32_pynq_top__pch.h.fast -c Vepv32_pynq_top___024root__1.cpp
+g++ -Os  -I.  -MMD -IE:\\msys64\\ucrt64\\share\\verilator/include -IE:\\msys64\\ucrt64\\share\\verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-int-in-bool-context -Wno-shadow -Wno-sign-compare -Wno-subobject-linkage -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -std=c++17 -DEPV_WBUF36_ENABLE   -include Vepv32_pynq_top__pch.h.fast -c Vepv32_pynq_top___024root__2.cpp
+g++ -Os  -I.  -MMD -IE:\\msys64\\ucrt64\\share\\verilator/include -IE:\\msys64\\ucrt64\\share\\verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-int-in-bool-context -Wno-shadow -Wno-sign-compare -Wno-subobject-linkage -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -std=c++17 -DEPV_WBUF36_ENABLE   -include Vepv32_pynq_top__pch.h.fast -c Vepv32_pynq_top__Dpi.cpp
+g++   -I.  -MMD -IE:\\msys64\\ucrt64\\share\\verilator/include -IE:\\msys64\\ucrt64\\share\\verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-int-in-bool-context -Wno-shadow -Wno-sign-compare -Wno-subobject-linkage -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -std=c++17 -DEPV_WBUF36_ENABLE   -include Vepv32_pynq_top__pch.h.slow -c Vepv32_pynq_top__ConstPool__0__Slow.cpp
+g++   -I.  -MMD -IE:\\msys64\\ucrt64\\share\\verilator/include -IE:\\msys64\\ucrt64\\share\\verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-int-in-bool-context -Wno-shadow -Wno-sign-compare -Wno-subobject-linkage -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -std=c++17 -DEPV_WBUF36_ENABLE   -include Vepv32_pynq_top__pch.h.slow -c Vepv32_pynq_top___024root__Slow.cpp
+g++   -I.  -MMD -IE:\\msys64\\ucrt64\\share\\verilator/include -IE:\\msys64\\ucrt64\\share\\verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-int-in-bool-context -Wno-shadow -Wno-sign-compare -Wno-subobject-linkage -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -std=c++17 -DEPV_WBUF36_ENABLE   -include Vepv32_pynq_top__pch.h.slow -c Vepv32_pynq_top___024root__0__Slow.cpp
+g++   -I.  -MMD -IE:\\msys64\\ucrt64\\share\\verilator/include -IE:\\msys64\\ucrt64\\share\\verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-int-in-bool-context -Wno-shadow -Wno-sign-compare -Wno-subobject-linkage -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -std=c++17 -DEPV_WBUF36_ENABLE   -include Vepv32_pynq_top__pch.h.slow -c Vepv32_pynq_top___024root__1__Slow.cpp
+g++   -I.  -MMD -IE:\\msys64\\ucrt64\\share\\verilator/include -IE:\\msys64\\ucrt64\\share\\verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-int-in-bool-context -Wno-shadow -Wno-sign-compare -Wno-subobject-linkage -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -std=c++17 -DEPV_WBUF36_ENABLE   -include Vepv32_pynq_top__pch.h.slow -c Vepv32_pynq_top__Syms__Slow.cpp
+g++    simulate_resident.o verilated.o verilated_dpi.o verilated_threads.o Vepv32_pynq_top__ALL.a    -pthread -lpthread -latomic   -o Vepv32_pynq_top
+rm Vepv32_pynq_top__ALL.verilator_deplist.tmp
+make: Leaving directory '/i/sim_current12/candidate_independent/obj'
+- V e r i l a t i o n   R e p o r t: Verilator 5.050 2026-07-01 rev vUNKNOWN-built20260702
+- Verilator: Built from 1.288 MB sources in 17 modules, into 3.066 MB in 10 C++ files needing 0.003 MB
+- Verilator: Walltime 14.894 s (elab=0.053, cvt=0.423, bld=14.311); cpu 0.000 s on 4 threads; allocated 42.027 MB
+%Warning-PINMISSING: I:\sim_current12\candidate_independent\epv32_pynq_top_sim.v:40:64: Instance has missing pin: 'o_tr_valid'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:71:22: ... Location of port declaration
+   71 |   output wire        o_tr_valid,
+      |                      ^~~~~~~~~~
+                     ... For warning description see https://verilator.org/warn/PINMISSING?v=5.050
+                     ... Use "/* verilator lint_off PINMISSING */" and lint_on around source to disable this message.
+%Warning-PINMISSING: I:\sim_current12\candidate_independent\epv32_pynq_top_sim.v:40:64: Instance has missing pin: 'o_tr_pc'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:72:22: ... Location of port declaration
+   72 |   output wire [31:0] o_tr_pc,
+      |                      ^~~~~~~
+%Warning-PINMISSING: I:\sim_current12\candidate_independent\epv32_pynq_top_sim.v:40:64: Instance has missing pin: 'o_tr_rd'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:73:22: ... Location of port declaration
+   73 |   output wire [4:0]  o_tr_rd,
+      |                      ^~~~~~~
+%Warning-PINMISSING: I:\sim_current12\candidate_independent\epv32_pynq_top_sim.v:40:64: Instance has missing pin: 'o_tr_wdata'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:74:22: ... Location of port declaration
+   74 |   output wire [31:0] o_tr_wdata,
+      |                      ^~~~~~~~~~
+%Warning-PINMISSING: I:\sim_current12\candidate_independent\epv32_pynq_top_sim.v:40:64: Instance has missing pin: 'o_tr_regwr'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:75:22: ... Location of port declaration
+   75 |   output wire        o_tr_regwr,
+      |                      ^~~~~~~~~~
+%Warning-PINMISSING: I:\sim_current12\candidate_independent\epv32_pynq_top_sim.v:40:64: Instance has missing pin: 'o_tr_memwr'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:76:22: ... Location of port declaration
+   76 |   output wire        o_tr_memwr,
+      |                      ^~~~~~~~~~
+%Warning-PINMISSING: I:\sim_current12\candidate_independent\epv32_pynq_top_sim.v:40:64: Instance has missing pin: 'o_tr_addr'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:77:22: ... Location of port declaration
+   77 |   output wire [31:0] o_tr_addr,
+      |                      ^~~~~~~~~
+%Warning-PINMISSING: I:\sim_current12\candidate_independent\epv32_pynq_top_sim.v:40:64: Instance has missing pin: 'o_tr_mdata'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:78:22: ... Location of port declaration
+   78 |   output wire [31:0] o_tr_mdata,
+      |                      ^~~~~~~~~~
+%Warning-PINMISSING: I:\sim_current12\candidate_independent\epv32_pynq_top_sim.v:40:64: Instance has missing pin: 'o_tr_mbe'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:79:22: ... Location of port declaration
+   79 |   output wire [3:0]  o_tr_mbe,
+      |                      ^~~~~~~~
+%Warning-PINMISSING: I:\sim_current12\candidate_independent\epv32_pynq_top_sim.v:40:64: Instance has missing pin: 'o_mcycle'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:80:22: ... Location of port declaration
+   80 |   output wire [31:0] o_mcycle,
+      |                      ^~~~~~~~
+%Warning-PINMISSING: I:\sim_current12\candidate_independent\epv32_pynq_top_sim.v:40:64: Instance has missing pin: 'o_minstret'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:81:22: ... Location of port declaration
+   81 |   output wire [31:0] o_minstret,
+      |                      ^~~~~~~~~~
+%Warning-PINMISSING: I:\sim_current12\candidate_independent\epv32_pynq_top_sim.v:40:64: Instance has missing pin: 'o_mie'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:82:22: ... Location of port declaration
+   82 |   output wire        o_mie,
+      |                      ^~~~~
+%Warning-PINMISSING: I:\sim_current12\candidate_independent\epv32_pynq_top_sim.v:40:64: Instance has missing pin: 'o_dbg_mepc'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:84:22: ... Location of port declaration
+   84 |   output reg  [31:0] o_dbg_mepc,
+      |                      ^~~~~~~~~~
+%Warning-PINMISSING: I:\sim_current12\candidate_independent\epv32_pynq_top_sim.v:40:64: Instance has missing pin: 'o_dbg_mtval'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:85:22: ... Location of port declaration
+   85 |   output reg  [31:0] o_dbg_mtval,
+      |                      ^~~~~~~~~~~
+%Warning-PINMISSING: I:\sim_current12\candidate_independent\epv32_pynq_top_sim.v:40:64: Instance has missing pin: 'o_dbg_mcause'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:86:22: ... Location of port declaration
+   86 |   output reg  [31:0] o_dbg_mcause,
+      |                      ^~~~~~~~~~~~
+%Warning-PINMISSING: I:\sim_current12\candidate_independent\epv32_pynq_top_sim.v:40:64: Instance has missing pin: 'o_dbg_last_inst'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:87:22: ... Location of port declaration
+   87 |   output reg  [31:0] o_dbg_last_inst,
+      |                      ^~~~~~~~~~~~~~~
+%Warning-PINMISSING: I:\sim_current12\candidate_independent\epv32_pynq_top_sim.v:40:64: Instance has missing pin: 'o_dbg_trap_cnt'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:88:22: ... Location of port declaration
+   88 |   output reg  [31:0] o_dbg_trap_cnt,
+      |                      ^~~~~~~~~~~~~~
+%Warning-PINMISSING: I:\sim_current12\candidate_independent\epv32_pynq_top_sim.v:40:64: Instance has missing pin: 'o_epv_vd'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:97:23: ... Location of port declaration
+   97 |   output wire [4:0]   o_epv_vd,
+      |                       ^~~~~~~~
+%Warning-PINMISSING: I:\sim_current12\candidate_independent\epv32_pynq_top_sim.v:40:64: Instance has missing pin: 'o_epv_vres'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:98:23: ... Location of port declaration
+   98 |   output wire [127:0] o_epv_vres,
+      |                       ^~~~~~~~~~
+%Warning-PINMISSING: I:\sim_current12\candidate_independent\epv32_pynq_top_sim.v:40:64: Instance has missing pin: 'o_epv_vcfg'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:99:23: ... Location of port declaration
+   99 |   output wire [31:0]  o_epv_vcfg,
+      |                       ^~~~~~~~~~
+%Warning-PINMISSING: I:\sim_current12\candidate_independent\epv32_pynq_top_sim.v:40:64: Instance has missing pin: 'o_epv_vcfg_wr'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:100:23: ... Location of port declaration
+  100 |   output wire         o_epv_vcfg_wr,
+      |                       ^~~~~~~~~~~~~
+%Warning-PINMISSING: I:\sim_current12\candidate_independent\epv32_pynq_top_sim.v:40:64: Instance has missing pin: 'o_epv_baddr'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:101:23: ... Location of port declaration
+  101 |   output wire [31:0]  o_epv_baddr,
+      |                       ^~~~~~~~~~~
+%Warning-PINMISSING: I:\sim_current12\candidate_independent\epv32_pynq_top_sim.v:40:64: Instance has missing pin: 'o_epv_bwdata'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:102:23: ... Location of port declaration
+  102 |   output wire [31:0]  o_epv_bwdata,
+      |                       ^~~~~~~~~~~~
+%Warning-PINMISSING: I:\sim_current12\candidate_independent\epv32_pynq_top_sim.v:40:64: Instance has missing pin: 'o_epv_bwe'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:103:23: ... Location of port declaration
+  103 |   output wire         o_epv_bwe,
+      |                       ^~~~~~~~~
+%Warning-PINMISSING: I:\sim_current12\candidate_independent\epv32_pynq_top_sim.v:40:64: Instance has missing pin: 'o_epv_vwr'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:104:23: ... Location of port declaration
+  104 |   output wire         o_epv_vwr,
+      |                       ^~~~~~~~~
+%Warning-PINMISSING: I:\sim_current12\candidate_independent\epv32_pynq_top_sim.v:40:64: Instance has missing pin: 'o_epv_done'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:105:23: ... Location of port declaration
+  105 |   output wire         o_epv_done,
+      |                       ^~~~~~~~~~
+%Warning-PINMISSING: I:\sim_current12\candidate_independent\epv32_pynq_top_sim.v:40:64: Instance has missing pin: 'o_epv_pc'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:106:23: ... Location of port declaration
+  106 |   output wire [31:0]  o_epv_pc,
+      |                       ^~~~~~~~
+%Warning-PINMISSING: I:\sim_current12\candidate_independent\epv32_pynq_top_sim.v:40:64: Instance has missing pin: 'o_trap_target'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:107:23: ... Location of port declaration
+  107 |   output wire [31:0]  o_trap_target
+      |                       ^~~~~~~~~~~~~
+%Warning-WIDTHEXPAND: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_epv.v:404:36: Operator SUB expects 32 bits on the RHS, but RHS's VARREF 'dot_base' generates 5 bits.
+                                                                                                                  : ... note: In instance 'epv32_pynq_top.u_core.G_EPV.u_epv'
+  404 |             $signed({{14{prod18[(li-dot_base)*18 + 17]}},
+      |                                    ^
+                      ... For warning description see https://verilator.org/warn/WIDTHEXPAND?v=5.050
+                      ... Use "/* verilator lint_off WIDTHEXPAND */" and lint_on around source to disable this message.
+%Warning-WIDTHEXPAND: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_epv.v:405:32: Operator SUB expects 32 bits on the RHS, but RHS's VARREF 'dot_base' generates 5 bits.
+                                                                                                                  : ... note: In instance 'epv32_pynq_top.u_core.G_EPV.u_epv'
+  405 |                      prod18[(li-dot_base)*18 +: 18]});
+      |                                ^
+%Warning-WIDTHEXPAND: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_epv.v:401:48: Operator ADD expects 32 bits on the LHS, but LHS's VARREF 'dot_base' generates 5 bits.
+                                                                                                                  : ... note: In instance 'epv32_pynq_top.u_core.G_EPV.u_epv'
+  401 |         if ((li >= dot_base) && (li < dot_base + DOT_LANES) &&
+      |                                                ^
+%Warning-WIDTHEXPAND: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_csr.v:349:49: Operator ASSIGNDLY expects 3 bits on the Assign RHS, but Assign RHS's VARREF 'XS_DIRTY' generates 2 bits.
+                                                                                                                  : ... note: In instance 'epv32_pynq_top.u_core.u_csr'
+  349 |       if (i_vrf_wr || i_vcfg_wr) mstatus[15:13] <= XS_DIRTY;
+      |                                                 ^~
+%Warning-UNSIGNED: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_epv.v:521:39: Comparison is constant due to unsigned arithmetic
+                                                                                                               : ... note: In instance 'epv32_pynq_top.u_core.G_EPV.u_epv'
+  521 |                                ((base >= WBUF1_BASE) && (base < WBUF1_END)) ||
+      |                                       ^~
+                   ... For warning description see https://verilator.org/warn/UNSIGNED?v=5.050
+                   ... Use "/* verilator lint_off UNSIGNED */" and lint_on around source to disable this message.
+%Warning-UNSIGNED: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_epv.v:521:63: Comparison is constant due to unsigned arithmetic
+                                                                                                               : ... note: In instance 'epv32_pynq_top.u_core.G_EPV.u_epv'
+  521 |                                ((base >= WBUF1_BASE) && (base < WBUF1_END)) ||
+      |                                                               ^
+%Warning-UNSIGNED: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_epv.v:522:39: Comparison is constant due to unsigned arithmetic
+                                                                                                               : ... note: In instance 'epv32_pynq_top.u_core.G_EPV.u_epv'
+  522 |                                ((base >= WBUF2_BASE) && (base < WBUF2_END)) ||
+      |                                       ^~
+%Warning-UNSIGNED: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_epv.v:522:63: Comparison is constant due to unsigned arithmetic
+                                                                                                               : ... note: In instance 'epv32_pynq_top.u_core.G_EPV.u_epv'
+  522 |                                ((base >= WBUF2_BASE) && (base < WBUF2_END)) ||
+      |                                                               ^
+%Warning-UNSIGNED: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_epv.v:523:39: Comparison is constant due to unsigned arithmetic
+                                                                                                               : ... note: In instance 'epv32_pynq_top.u_core.G_EPV.u_epv'
+  523 |                                ((base >= WBUF3_BASE) && (base < WBUF3_END));
+      |                                       ^~
+%Warning-UNSIGNED: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_epv.v:523:63: Comparison is constant due to unsigned arithmetic
+                                                                                                               : ... note: In instance 'epv32_pynq_top.u_core.G_EPV.u_epv'
+  523 |                                ((base >= WBUF3_BASE) && (base < WBUF3_END));
+      |                                                               ^
+E:\msys64\ucrt64\share\verilator/include/verilated.cpp:78:10: warning: 'STDOUT_FILENO' redefined
+   78 | # define STDOUT_FILENO _fileno(stdout)
+      |          ^~~~~~~~~~~~~
+In file included from E:/msys64/ucrt64/include/locale.h:12,
+                 from E:/msys64/ucrt64/include/c++/16.2.0/clocale:47,
+                 from E:/msys64/ucrt64/include/c++/16.2.0/x86_64-w64-mingw32/bits/c++locale.h:41,
+                 from E:/msys64/ucrt64/include/c++/16.2.0/bits/localefwd.h:42,
+                 from E:/msys64/ucrt64/include/c++/16.2.0/string:48,
+                 from E:\msys64\ucrt64\share\verilator/include/verilatedos.h:653,
+                 from E:\msys64\ucrt64\share\verilator/include/verilated.cpp:51:
+E:/msys64/ucrt64/include/stdio.h:56:9: note: this is the location of the previous definition
+   56 | #define STDOUT_FILENO   1
+      |         ^~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated.cpp:79:10: warning: 'STDERR_FILENO' redefined
+   79 | # define STDERR_FILENO _fileno(stderr)
+      |          ^~~~~~~~~~~~~
+E:/msys64/ucrt64/include/stdio.h:57:9: note: this is the location of the previous definition
+   57 | #define STDERR_FILENO   2
+      |         ^~~~~~~~~~~~~
+In file included from E:\msys64\ucrt64\share\verilator/include/verilated_dpi.h:34,
+                 from E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:32:
+E:\msys64\ucrt64\share\verilator/include/vltstd/svdpi.h:147:22: warning: 'dllimport' attribute ignored [-Wattributes]
+  147 | XXTERN typedef void* svScope;
+      |                      ^~~~~~~
+E:\msys64\ucrt64\share\verilator/include/vltstd/svdpi.h:150:22: warning: 'dllimport' attribute ignored [-Wattributes]
+  150 | XXTERN typedef void* svOpenArrayHandle;
+      |                      ^~~~~~~~~~~~~~~~~
+In file included from ./Vepv32_pynq_top.h:12,
+                 from I:\sim_current12\candidate_independent\simulate_resident.cpp:6:
+E:\msys64\ucrt64\share\verilator/include/vltstd/svdpi.h:147:22: warning: 'dllimport' attribute ignored [-Wattributes]
+  147 | XXTERN typedef void* svScope;
+      |                      ^~~~~~~
+E:\msys64\ucrt64\share\verilator/include/vltstd/svdpi.h:150:22: warning: 'dllimport' attribute ignored [-Wattributes]
+  150 | XXTERN typedef void* svOpenArrayHandle;
+      |                      ^~~~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:60:13: warning: 'const char* svDpiVersion()' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+   60 | const char* svDpiVersion() { return "1800-2005"; }
+      |             ^~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:65:7: warning: 'svBit svGetBitselBit(const svBitVecVal*, int)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+   65 | svBit svGetBitselBit(const svBitVecVal* sp, int bit) { return VL_BITRSHIFT_W(sp, bit) & 1; }
+      |       ^~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:66:9: warning: 'svLogic svGetBitselLogic(const svLogicVecVal*, int)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+   66 | svLogic svGetBitselLogic(const svLogicVecVal* sp, int bit) {
+      |         ^~~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:73:6: warning: 'void svPutBitselBit(svBitVecVal*, int, svBit)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+   73 | void svPutBitselBit(svBitVecVal* dp, int bit, svBit s) {
+      |      ^~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:76:6: warning: 'void svPutBitselLogic(svLogicVecVal*, int, svLogic)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+   76 | void svPutBitselLogic(svLogicVecVal* dp, int bit, svLogic s) {
+      |      ^~~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:84:6: warning: 'void svGetPartselBit(svBitVecVal*, const svBitVecVal*, int, int)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+   84 | void svGetPartselBit(svBitVecVal* dp, const svBitVecVal* sp, int lsb, int width) {
+      |      ^~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:108:6: warning: 'void svGetPartselLogic(svLogicVecVal*, const svLogicVecVal*, int, int)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  108 | void svGetPartselLogic(svLogicVecVal* dp, const svLogicVecVal* sp, int lsb, int width) {
+      |      ^~~~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:134:6: warning: 'void svPutPartselBit(svBitVecVal*, svBitVecVal, int, int)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  134 | void svPutPartselBit(svBitVecVal* dp, const svBitVecVal s, int lbit, int width) {
+      |      ^~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:158:6: warning: 'void svPutPartselLogic(svLogicVecVal*, svLogicVecVal, int, int)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  158 | void svPutPartselLogic(svLogicVecVal* dp, const svLogicVecVal s, int lbit, int width) {
+      |      ^~~~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:204:5: warning: 'int svLeft(svOpenArrayHandle, int)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  204 | int svLeft(const svOpenArrayHandle h, int d) { return _vl_openhandle_varp(h)->left(d); }
+      |     ^~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:205:5: warning: 'int svRight(svOpenArrayHandle, int)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  205 | int svRight(const svOpenArrayHandle h, int d) { return _vl_openhandle_varp(h)->right(d); }
+      |     ^~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:206:5: warning: 'int svLow(svOpenArrayHandle, int)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  206 | int svLow(const svOpenArrayHandle h, int d) { return _vl_openhandle_varp(h)->low(d); }
+      |     ^~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:207:5: warning: 'int svHigh(svOpenArrayHandle, int)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  207 | int svHigh(const svOpenArrayHandle h, int d) { return _vl_openhandle_varp(h)->high(d); }
+      |     ^~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:208:5: warning: 'int svIncrement(svOpenArrayHandle, int)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  208 | int svIncrement(const svOpenArrayHandle h, int d) { return _vl_openhandle_varp(h)->increment(d); }
+      |     ^~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:209:5: warning: 'int svSize(svOpenArrayHandle, int)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  209 | int svSize(const svOpenArrayHandle h, int d) { return _vl_openhandle_varp(h)->elements(d); }
+      |     ^~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:210:5: warning: 'int svDimensions(svOpenArrayHandle)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  210 | int svDimensions(const svOpenArrayHandle h) { return _vl_openhandle_varp(h)->udims(); }
+      |     ^~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:213:7: warning: 'void* svGetArrayPtr(svOpenArrayHandle)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  213 | void* svGetArrayPtr(const svOpenArrayHandle h) {
+      |       ^~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:219:5: warning: 'int svSizeOfArray(svOpenArrayHandle)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  219 | int svSizeOfArray(const svOpenArrayHandle h) {
+      |     ^~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:428:7: warning: 'void* svGetArrElemPtr(svOpenArrayHandle, int, ...)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  428 | void* svGetArrElemPtr(const svOpenArrayHandle h, int indx1, ...) {
+      |       ^~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:452:7: warning: 'void* svGetArrElemPtr1(svOpenArrayHandle, int)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  452 | void* svGetArrElemPtr1(const svOpenArrayHandle h, int indx1) {
+      |       ^~~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:455:7: warning: 'void* svGetArrElemPtr2(svOpenArrayHandle, int, int)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  455 | void* svGetArrElemPtr2(const svOpenArrayHandle h, int indx1, int indx2) {
+      |       ^~~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:458:7: warning: 'void* svGetArrElemPtr3(svOpenArrayHandle, int, int, int)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  458 | void* svGetArrElemPtr3(const svOpenArrayHandle h, int indx1, int indx2, int indx3) {
+      |       ^~~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:462:6: warning: 'void svPutBitArrElemVecVal(svOpenArrayHandle, const svBitVecVal*, int, ...)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  462 | void svPutBitArrElemVecVal(const svOpenArrayHandle d, const svBitVecVal* s, int indx1, ...) {
+      |      ^~~~~~~~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:483:6: warning: 'void svPutBitArrElem1VecVal(svOpenArrayHandle, const svBitVecVal*, int)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  483 | void svPutBitArrElem1VecVal(const svOpenArrayHandle d, const svBitVecVal* s, int indx1) {
+      |      ^~~~~~~~~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:486:6: warning: 'void svPutBitArrElem2VecVal(svOpenArrayHandle, const svBitVecVal*, int, int)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  486 | void svPutBitArrElem2VecVal(const svOpenArrayHandle d, const svBitVecVal* s, int indx1,
+      |      ^~~~~~~~~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:490:6: warning: 'void svPutBitArrElem3VecVal(svOpenArrayHandle, const svBitVecVal*, int, int, int)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  490 | void svPutBitArrElem3VecVal(const svOpenArrayHandle d, const svBitVecVal* s, int indx1, int indx2,
+      |      ^~~~~~~~~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:494:6: warning: 'void svPutLogicArrElemVecVal(svOpenArrayHandle, const svLogicVecVal*, int, ...)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  494 | void svPutLogicArrElemVecVal(const svOpenArrayHandle d, const svLogicVecVal* s, int indx1, ...) {
+      |      ^~~~~~~~~~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:515:6: warning: 'void svPutLogicArrElem1VecVal(svOpenArrayHandle, const svLogicVecVal*, int)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  515 | void svPutLogicArrElem1VecVal(const svOpenArrayHandle d, const svLogicVecVal* s, int indx1) {
+      |      ^~~~~~~~~~~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:518:6: warning: 'void svPutLogicArrElem2VecVal(svOpenArrayHandle, const svLogicVecVal*, int, int)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  518 | void svPutLogicArrElem2VecVal(const svOpenArrayHandle d, const svLogicVecVal* s, int indx1,
+      |      ^~~~~~~~~~~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:522:6: warning: 'void svPutLogicArrElem3VecVal(svOpenArrayHandle, const svLogicVecVal*, int, int, int)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  522 | void svPutLogicArrElem3VecVal(const svOpenArrayHandle d, const svLogicVecVal* s, int indx1,
+      |      ^~~~~~~~~~~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:530:6: warning: 'void svGetBitArrElemVecVal(svBitVecVal*, svOpenArrayHandle, int, ...)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  530 | void svGetBitArrElemVecVal(svBitVecVal* d, const svOpenArrayHandle s, int indx1, ...) {
+      |      ^~~~~~~~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:551:6: warning: 'void svGetBitArrElem1VecVal(svBitVecVal*, svOpenArrayHandle, int)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  551 | void svGetBitArrElem1VecVal(svBitVecVal* d, const svOpenArrayHandle s, int indx1) {
+      |      ^~~~~~~~~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:554:6: warning: 'void svGetBitArrElem2VecVal(svBitVecVal*, svOpenArrayHandle, int, int)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  554 | void svGetBitArrElem2VecVal(svBitVecVal* d, const svOpenArrayHandle s, int indx1, int indx2) {
+      |      ^~~~~~~~~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:557:6: warning: 'void svGetBitArrElem3VecVal(svBitVecVal*, svOpenArrayHandle, int, int, int)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  557 | void svGetBitArrElem3VecVal(svBitVecVal* d, const svOpenArrayHandle s, int indx1, int indx2,
+      |      ^~~~~~~~~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:561:6: warning: 'void svGetLogicArrElemVecVal(svLogicVecVal*, svOpenArrayHandle, int, ...)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  561 | void svGetLogicArrElemVecVal(svLogicVecVal* d, const svOpenArrayHandle s, int indx1, ...) {
+      |      ^~~~~~~~~~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:582:6: warning: 'void svGetLogicArrElem1VecVal(svLogicVecVal*, svOpenArrayHandle, int)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  582 | void svGetLogicArrElem1VecVal(svLogicVecVal* d, const svOpenArrayHandle s, int indx1) {
+      |      ^~~~~~~~~~~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:585:6: warning: 'void svGetLogicArrElem2VecVal(svLogicVecVal*, svOpenArrayHandle, int, int)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  585 | void svGetLogicArrElem2VecVal(svLogicVecVal* d, const svOpenArrayHandle s, int indx1, int indx2) {
+      |      ^~~~~~~~~~~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:588:6: warning: 'void svGetLogicArrElem3VecVal(svLogicVecVal*, svOpenArrayHandle, int, int, int)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  588 | void svGetLogicArrElem3VecVal(svLogicVecVal* d, const svOpenArrayHandle s, int indx1, int indx2,
+      |      ^~~~~~~~~~~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:593:7: warning: 'svBit svGetBitArrElem(svOpenArrayHandle, int, ...)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  593 | svBit svGetBitArrElem(const svOpenArrayHandle s, int indx1, ...) {
+      |       ^~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:616:7: warning: 'svBit svGetBitArrElem1(svOpenArrayHandle, int)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  616 | svBit svGetBitArrElem1(const svOpenArrayHandle s, int indx1) {
+      |       ^~~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:619:7: warning: 'svBit svGetBitArrElem2(svOpenArrayHandle, int, int)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  619 | svBit svGetBitArrElem2(const svOpenArrayHandle s, int indx1, int indx2) {
+      |       ^~~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:622:7: warning: 'svBit svGetBitArrElem3(svOpenArrayHandle, int, int, int)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  622 | svBit svGetBitArrElem3(const svOpenArrayHandle s, int indx1, int indx2, int indx3) {
+      |       ^~~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:625:9: warning: 'svLogic svGetLogicArrElem(svOpenArrayHandle, int, ...)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  625 | svLogic svGetLogicArrElem(const svOpenArrayHandle s, int indx1, ...) {
+      |         ^~~~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:649:9: warning: 'svLogic svGetLogicArrElem1(svOpenArrayHandle, int)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  649 | svLogic svGetLogicArrElem1(const svOpenArrayHandle s, int indx1) {
+      |         ^~~~~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:653:9: warning: 'svLogic svGetLogicArrElem2(svOpenArrayHandle, int, int)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  653 | svLogic svGetLogicArrElem2(const svOpenArrayHandle s, int indx1, int indx2) {
+      |         ^~~~~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:657:9: warning: 'svLogic svGetLogicArrElem3(svOpenArrayHandle, int, int, int)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  657 | svLogic svGetLogicArrElem3(const svOpenArrayHandle s, int indx1, int indx2, int indx3) {
+      |         ^~~~~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:662:6: warning: 'void svPutBitArrElem(svOpenArrayHandle, svBit, int, ...)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  662 | void svPutBitArrElem(const svOpenArrayHandle d, svBit value, int indx1, ...) {
+      |      ^~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:683:6: warning: 'void svPutBitArrElem1(svOpenArrayHandle, svBit, int)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  683 | void svPutBitArrElem1(const svOpenArrayHandle d, svBit value, int indx1) {
+      |      ^~~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:686:6: warning: 'void svPutBitArrElem2(svOpenArrayHandle, svBit, int, int)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  686 | void svPutBitArrElem2(const svOpenArrayHandle d, svBit value, int indx1, int indx2) {
+      |      ^~~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:689:6: warning: 'void svPutBitArrElem3(svOpenArrayHandle, svBit, int, int, int)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  689 | void svPutBitArrElem3(const svOpenArrayHandle d, svBit value, int indx1, int indx2, int indx3) {
+      |      ^~~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:692:6: warning: 'void svPutLogicArrElem(svOpenArrayHandle, svLogic, int, ...)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  692 | void svPutLogicArrElem(const svOpenArrayHandle d, svLogic value, int indx1, ...) {
+      |      ^~~~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:714:6: warning: 'void svPutLogicArrElem1(svOpenArrayHandle, svLogic, int)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  714 | void svPutLogicArrElem1(const svOpenArrayHandle d, svLogic value, int indx1) {
+      |      ^~~~~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:718:6: warning: 'void svPutLogicArrElem2(svOpenArrayHandle, svLogic, int, int)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  718 | void svPutLogicArrElem2(const svOpenArrayHandle d, svLogic value, int indx1, int indx2) {
+      |      ^~~~~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:722:6: warning: 'void svPutLogicArrElem3(svOpenArrayHandle, svLogic, int, int, int)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  722 | void svPutLogicArrElem3(const svOpenArrayHandle d, svLogic value, int indx1, int indx2,
+      |      ^~~~~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:731:9: warning: 'void* svGetScope()' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  731 | svScope svGetScope() {
+      |         ^~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:740:9: warning: 'void* svSetScope(svScope)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  740 | svScope svSetScope(const svScope scope) {
+      |         ^~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:748:13: warning: 'const char* svGetNameFromScope(svScope)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  748 | const char* svGetNameFromScope(const svScope scope) {
+      |             ^~~~~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:753:9: warning: 'void* svGetScopeFromName(const char*)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  753 | svScope svGetScopeFromName(const char* scopeName) {
+      |         ^~~~~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:758:5: warning: 'int svPutUserData(svScope, void*, void*)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  758 | int svPutUserData(const svScope scope, void* userKey, void* userData) {
+      |     ^~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:763:7: warning: 'void* svGetUserData(svScope, void*)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  763 | void* svGetUserData(const svScope scope, void* userKey) {
+      |       ^~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:767:5: warning: 'int svGetCallerInfo(const char**, int*)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  767 | int svGetCallerInfo(const char** fileNamepp, int* lineNumberp) {
+      |     ^~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:780:5: warning: 'int svGetTime(svScope, svTimeVal*)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  780 | int svGetTime(const svScope /*scope*/, svTimeVal* time) {
+      |     ^~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:790:5: warning: 'int svGetTimeUnit(svScope, int32_t*)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  790 | int svGetTimeUnit(const svScope scope, int32_t* time_unit) {
+      |     ^~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:801:5: warning: 'int svGetTimePrecision(svScope, int32_t*)' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  801 | int svGetTimePrecision(const svScope /*scope*/, int32_t* time_precision) {
+      |     ^~~~~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:810:5: warning: 'int svIsDisabledState()' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  810 | int svIsDisabledState() {
+      |     ^~~~~~~~~~~~~~~~~
+E:\msys64\ucrt64\share\verilator/include/verilated_dpi.cpp:814:6: warning: 'void svAckDisabledState()' redeclared without dllimport attribute: previous dllimport ignored [-Wattributes]
+  814 | void svAckDisabledState() {
+      |      ^~~~~~~~~~~~~~~~~~
+In file included from E:\msys64\ucrt64\share\verilator/include/verilated_dpi.h:34,
+                 from Vepv32_pynq_top__pch.h:21:
+E:\msys64\ucrt64\share\verilator/include/vltstd/svdpi.h:147:22: warning: 'dllimport' attribute ignored [-Wattributes]
+  147 | XXTERN typedef void* svScope;
+      |                      ^~~~~~~
+E:\msys64\ucrt64\share\verilator/include/vltstd/svdpi.h:150:22: warning: 'dllimport' attribute ignored [-Wattributes]
+  150 | XXTERN typedef void* svOpenArrayHandle;
+      |                      ^~~~~~~~~~~~~~~~~
+In file included from E:\msys64\ucrt64\share\verilator/include/verilated_dpi.h:34,
+                 from Vepv32_pynq_top__pch.h:21:
+E:\msys64\ucrt64\share\verilator/include/vltstd/svdpi.h:147:22: warning: 'dllimport' attribute ignored [-Wattributes]
+  147 | XXTERN typedef void* svScope;
+      |                      ^~~~~~~
+E:\msys64\ucrt64\share\verilator/include/vltstd/svdpi.h:150:22: warning: 'dllimport' attribute ignored [-Wattributes]
+  150 | XXTERN typedef void* svOpenArrayHandle;
+      |                      ^~~~~~~~~~~~~~~~~

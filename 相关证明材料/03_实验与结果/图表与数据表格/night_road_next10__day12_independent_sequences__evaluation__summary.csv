@@ -1,0 +1,7 @@
+﻿candidate_kind,scene,images,locator_found,legacy_reported_vehicle,reported_vehicle,road_not_located,road_vehicle_unconfirmed,selected_and_correct,car_images,truck_images
+no_vehicle_candidate,city street,8,2,0,0,6,2,0,0,0
+no_vehicle_candidate,highway,7,1,1,0,6,1,0,0,0
+no_vehicle_candidate,residential,8,1,1,0,7,1,0,0,0
+vehicle_positive,city street,4,4,4,4,0,0,0,1,4
+vehicle_positive,highway,4,3,0,0,1,3,0,4,4
+vehicle_positive,residential,4,4,0,0,0,4,0,4,4

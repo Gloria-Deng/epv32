@@ -1,0 +1,2 @@
+RESULTS 16304 21723 3847 3420861719 3367549388 9505 4097 0 42285 3473431 4291559398 4290379724 4291362744 2424865 weight_words=3456 weight_events=864 weight_lvb_issues=864 bias_lvb_issues=24 multiplier_lvb_issues=4 scalar_reads=2768 word_reads=2768
+RESULTS 16304 19231 3847 3420861719 3367549388 9505 4097 0 39793 3473431 4291559398 4290379724 4291362744 2424865 weight_words=2304 weight_events=576 weight_lvb_issues=576 bias_lvb_issues=16 multiplier_lvb_issues=4 scalar_reads=2464 word_reads=2464

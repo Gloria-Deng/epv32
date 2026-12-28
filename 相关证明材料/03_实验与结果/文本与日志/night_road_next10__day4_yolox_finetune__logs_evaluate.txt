@@ -1,0 +1,456 @@
+frame 1/152 VM001 candidates=5
+frame 2/152 VM002 candidates=19
+frame 3/152 VM003 candidates=0
+frame 4/152 VM004 candidates=5
+frame 5/152 VM005 candidates=4
+frame 6/152 VM006 candidates=2
+frame 7/152 VM007 candidates=0
+frame 8/152 VM008 candidates=0
+frame 9/152 VM009 candidates=4
+frame 10/152 VM010 candidates=1
+frame 11/152 VM011 candidates=13
+frame 12/152 VM012 candidates=13
+frame 13/152 VM013 candidates=0
+frame 14/152 VM014 candidates=4
+frame 15/152 VM015 candidates=3
+frame 16/152 VM016 candidates=1
+frame 17/152 VM017 candidates=5
+frame 18/152 VM018 candidates=3
+frame 19/152 VM019 candidates=0
+frame 20/152 VM020 candidates=5
+frame 21/152 VM021 candidates=14
+frame 22/152 VM022 candidates=5
+frame 23/152 VM023 candidates=21
+frame 24/152 VM024 candidates=2
+frame 25/152 VM025 candidates=0
+frame 26/152 VM026 candidates=5
+frame 27/152 VM027 candidates=30
+frame 28/152 VM028 candidates=20
+frame 29/152 VM029 candidates=1
+frame 30/152 VM030 candidates=9
+frame 31/152 VM031 candidates=24
+frame 32/152 VM032 candidates=6
+frame 33/152 VM033 candidates=6
+frame 34/152 VM034 candidates=0
+frame 35/152 VM035 candidates=7
+frame 36/152 VM036 candidates=0
+frame 37/152 VM037 candidates=4
+frame 38/152 VM038 candidates=0
+frame 39/152 VM039 candidates=7
+frame 40/152 VM040 candidates=16
+frame 41/152 VM041 candidates=22
+frame 42/152 VM042 candidates=20
+frame 43/152 VM043 candidates=2
+frame 44/152 VM044 candidates=4
+frame 45/152 VM045 candidates=29
+frame 46/152 VM046 candidates=20
+frame 47/152 VM047 candidates=1
+frame 48/152 VM048 candidates=0
+frame 49/152 VM049 candidates=0
+frame 50/152 VM050 candidates=21
+frame 51/152 VM051 candidates=2
+frame 52/152 VM052 candidates=4
+frame 53/152 VM053 candidates=13
+frame 54/152 VM054 candidates=0
+frame 55/152 VM055 candidates=5
+frame 56/152 VM056 candidates=27
+frame 57/152 VM057 candidates=1
+frame 58/152 VM058 candidates=7
+frame 59/152 VM059 candidates=12
+frame 60/152 VM060 candidates=14
+frame 61/152 VM061 candidates=3
+frame 62/152 VM062 candidates=0
+frame 63/152 VM063 candidates=15
+frame 64/152 VM064 candidates=0
+frame 65/152 VM065 candidates=10
+frame 66/152 VM066 candidates=11
+frame 67/152 VM067 candidates=14
+frame 68/152 VM068 candidates=7
+frame 69/152 VM069 candidates=0
+frame 70/152 VM070 candidates=0
+frame 71/152 VM071 candidates=0
+frame 72/152 VM072 candidates=0
+frame 73/152 VM073 candidates=0
+frame 74/152 VM074 candidates=1
+frame 75/152 VM075 candidates=1
+frame 76/152 VM076 candidates=0
+frame 77/152 VM077 candidates=11
+frame 78/152 VM078 candidates=0
+frame 79/152 VM079 candidates=0
+frame 80/152 VM080 candidates=4
+frame 81/152 VM081 candidates=0
+frame 82/152 VM082 candidates=9
+frame 83/152 VM083 candidates=3
+frame 84/152 VM084 candidates=18
+frame 85/152 VM085 candidates=0
+frame 86/152 VM086 candidates=14
+frame 87/152 VM087 candidates=2
+frame 88/152 VM088 candidates=3
+frame 89/152 VM089 candidates=10
+frame 90/152 VM090 candidates=3
+frame 91/152 VM091 candidates=7
+frame 92/152 VM092 candidates=5
+frame 93/152 VM093 candidates=1
+frame 94/152 VM094 candidates=15
+frame 95/152 VM095 candidates=9
+frame 96/152 VM096 candidates=3
+frame 97/152 VM097 candidates=12
+frame 98/152 VM098 candidates=5
+frame 99/152 VM099 candidates=0
+frame 100/152 VM100 candidates=2
+frame 101/152 VM101 candidates=0
+frame 102/152 VM102 candidates=0
+frame 103/152 VM103 candidates=1
+frame 104/152 VM104 candidates=0
+frame 105/152 VM105 candidates=4
+frame 106/152 VM106 candidates=1
+frame 107/152 VM107 candidates=22
+frame 108/152 VM108 candidates=5
+frame 109/152 VT001 candidates=12
+frame 110/152 VT002 candidates=11
+frame 111/152 VT003 candidates=15
+frame 112/152 VT004 candidates=15
+frame 113/152 VT005 candidates=18
+frame 114/152 VT006 candidates=20
+frame 115/152 VT007 candidates=9
+frame 116/152 VT008 candidates=28
+frame 117/152 VT009 candidates=9
+frame 118/152 VT010 candidates=22
+frame 119/152 VT011 candidates=22
+frame 120/152 VT012 candidates=34
+frame 121/152 VT013 candidates=28
+frame 122/152 VT014 candidates=21
+frame 123/152 VT015 candidates=11
+frame 124/152 VT016 candidates=64
+frame 125/152 VT017 candidates=69
+frame 126/152 VT018 candidates=41
+frame 127/152 VT019 candidates=50
+frame 128/152 VT020 candidates=64
+frame 129/152 VT021 candidates=71
+frame 130/152 VT022 candidates=81
+frame 131/152 VT023 candidates=56
+frame 132/152 VT024 candidates=59
+frame 133/152 VT025 candidates=43
+frame 134/152 VT026 candidates=52
+frame 135/152 VT027 candidates=57
+frame 136/152 VT028 candidates=96
+frame 137/152 VT029 candidates=104
+frame 138/152 VT030 candidates=68
+frame 139/152 VT031 candidates=54
+frame 140/152 VT032 candidates=63
+frame 141/152 VT033 candidates=63
+frame 142/152 VT034 candidates=53
+frame 143/152 VT035 candidates=60
+frame 144/152 VT036 candidates=60
+frame 145/152 VT037 candidates=46
+frame 146/152 VT038 candidates=38
+frame 147/152 VT039 candidates=39
+frame 148/152 VT040 candidates=32
+frame 149/152 VT041 candidates=20
+frame 150/152 VT042 candidates=37
+frame 151/152 VT043 candidates=45
+frame 152/152 VT044 candidates=49
+{
+  "frames": 152,
+  "targets": 182,
+  "model": "D:\\Desktop\\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\\01_��ĿԴ��_���ϰ�\\results\\bench\\night_road_next10\\day4_yolox_finetune\\yolox_nano_night_finetune.onnx",
+  "model_sha256": "72f72db2b781bd0d1484205a4b64089a0ea2e701c895541e556175bae0582818",
+  "overall": {
+    "targets": 182,
+    "with_suitable_candidate": 97,
+    "selected": 40,
+    "selected_and_correct": 5
+  },
+  "by_source": {
+    "mio": {
+      "targets": 108,
+      "with_suitable_candidate": 53,
+      "selected": 33,
+      "selected_and_correct": 5
+    },
+    "traffic": {
+      "targets": 74,
+      "with_suitable_candidate": 44,
+      "selected": 7,
+      "selected_and_correct": 0
+    }
+  },
+  "by_date": {
+    "unknown": {
+      "targets": 108,
+      "with_suitable_candidate": 53,
+      "selected": 33,
+      "selected_and_correct": 5
+    },
+    "2023-10-27": {
+      "targets": 15,
+      "with_suitable_candidate": 5,
+      "selected": 0,
+      "selected_and_correct": 0
+    },
+    "2023-11-01": {
+      "targets": 59,
+      "with_suitable_candidate": 39,
+      "selected": 7,
+      "selected_and_correct": 0
+    }
+  },
+  "by_class": {
+    "car": {
+      "targets": 98,
+      "with_suitable_candidate": 53,
+      "selected": 17,
+      "selected_and_correct": 4
+    },
+    "truck": {
+      "targets": 84,
+      "with_suitable_candidate": 44,
+      "selected": 23,
+      "selected_and_correct": 1
+    }
+  },
+  "by_first_loss": {
+    "candidate_below_crop_threshold": {
+      "targets": 40,
+      "with_suitable_candidate": 40,
+      "selected": 0,
+      "selected_and_correct": 0
+    },
+    "outside_search_area": {
+      "targets": 6,
+      "with_suitable_candidate": 0,
+      "selected": 0,
+      "selected_and_correct": 0
+    },
+    "selected_classification_wrong": {
+      "targets": 35,
+      "with_suitable_candidate": 35,
+      "selected": 35,
+      "selected_and_correct": 0
+    },
+    "selected_correct": {
+      "targets": 5,
+      "with_suitable_candidate": 5,
+      "selected": 5,
+      "selected_and_correct": 5
+    },
+    "vehicle_score_below_0.10": {
+      "targets": 51,
+      "with_suitable_candidate": 0,
+      "selected": 0,
+      "selected_and_correct": 0
+    },
+    "no_anchor_iou_050": {
+      "targets": 22,
+      "with_suitable_candidate": 0,
+      "selected": 0,
+      "selected_and_correct": 0
+    },
+    "formal_priority_selected_other": {
+      "targets": 17,
+      "with_suitable_candidate": 17,
+      "selected": 0,
+      "selected_and_correct": 0
+    },
+    "vehicle_class_filtered_by_other_class": {
+      "targets": 6,
+      "with_suitable_candidate": 0,
+      "selected": 0,
+      "selected_and_correct": 0
+    }
+  },
+  "paired": {
+    "mio": {
+      "newly_suitable": 22,
+      "lost_suitable": 16,
+      "newly_selected": 19,
+      "lost_selected": 18,
+      "newly_correct": 4,
+      "lost_correct": 9,
+      "newly_suitable_ids": [
+        "VM001_T01",
+        "VM002_T01",
+        "VM012_T01",
+        "VM015_T01",
+        "VM018_T01",
+        "VM026_T01",
+        "VM027_T01",
+        "VM031_T01",
+        "VM035_T01",
+        "VM037_T01",
+        "VM041_T01",
+        "VM042_T01",
+        "VM046_T01",
+        "VM051_T01",
+        "VM056_T01",
+        "VM058_T01",
+        "VM060_T01",
+        "VM066_T01",
+        "VM077_T01",
+        "VM089_T01",
+        "VM094_T01",
+        "VM097_T01"
+      ],
+      "lost_suitable_ids": [
+        "VM008_T01",
+        "VM014_T01",
+        "VM034_T01",
+        "VM055_T01",
+        "VM071_T01",
+        "VM072_T01",
+        "VM081_T01",
+        "VM085_T01",
+        "VM088_T01",
+        "VM090_T01",
+        "VM091_T01",
+        "VM093_T01",
+        "VM098_T01",
+        "VM099_T01",
+        "VM101_T01",
+        "VM106_T01"
+      ],
+      "newly_selected_ids": [
+        "VM005_T01",
+        "VM009_T01",
+        "VM012_T01",
+        "VM015_T01",
+        "VM026_T01",
+        "VM027_T01",
+        "VM031_T01",
+        "VM035_T01",
+        "VM041_T01",
+        "VM042_T01",
+        "VM058_T01",
+        "VM059_T01",
+        "VM060_T01",
+        "VM066_T01",
+        "VM067_T01",
+        "VM077_T01",
+        "VM089_T01",
+        "VM094_T01",
+        "VM097_T01"
+      ],
+      "lost_selected_ids": [
+        "VM008_T01",
+        "VM010_T01",
+        "VM014_T01",
+        "VM043_T01",
+        "VM052_T01",
+        "VM053_T01",
+        "VM071_T01",
+        "VM072_T01",
+        "VM074_T01",
+        "VM075_T01",
+        "VM085_T01",
+        "VM088_T01",
+        "VM090_T01",
+        "VM091_T01",
+        "VM093_T01",
+        "VM099_T01",
+        "VM103_T01",
+        "VM106_T01"
+      ],
+      "newly_correct_ids": [
+        "VM005_T01",
+        "VM059_T01",
+        "VM067_T01",
+        "VM105_T01"
+      ],
+      "lost_correct_ids": [
+        "VM004_T01",
+        "VM008_T01",
+        "VM043_T01",
+        "VM053_T01",
+        "VM085_T01",
+        "VM093_T01",
+        "VM099_T01",
+        "VM106_T01",
+        "VM107_T01"
+      ]
+    },
+    "traffic": {
+      "newly_suitable": 36,
+      "lost_suitable": 1,
+      "newly_selected": 5,
+      "lost_selected": 3,
+      "newly_correct": 0,
+      "lost_correct": 0,
+      "newly_suitable_ids": [
+        "VT004_T01",
+        "VT005_T02",
+        "VT006_T01",
+        "VT008_T02",
+        "VT010_T01",
+        "VT011_T01",
+        "VT013_T02",
+        "VT014_T02",
+        "VT016_T01",
+        "VT017_T01",
+        "VT017_T02",
+        "VT019_T01",
+        "VT019_T02",
+        "VT021_T02",
+        "VT022_T01",
+        "VT022_T02",
+        "VT024_T01",
+        "VT025_T02",
+        "VT026_T01",
+        "VT028_T01",
+        "VT028_T02",
+        "VT029_T01",
+        "VT029_T02",
+        "VT031_T01",
+        "VT032_T01",
+        "VT033_T01",
+        "VT033_T02",
+        "VT034_T01",
+        "VT036_T01",
+        "VT037_T01",
+        "VT037_T02",
+        "VT039_T01",
+        "VT040_T01",
+        "VT043_T01",
+        "VT044_T01",
+        "VT044_T02"
+      ],
+      "lost_suitable_ids": [
+        "VT036_T02"
+      ],
+      "newly_selected_ids": [
+        "VT022_T02",
+        "VT026_T01",
+        "VT034_T01",
+        "VT036_T01",
+        "VT044_T01"
+      ],
+      "lost_selected_ids": [
+        "VT012_T01",
+        "VT018_T01",
+        "VT038_T01"
+      ],
+      "newly_correct_ids": [],
+      "lost_correct_ids": []
+    }
+  },
+  "frame_errors": {
+    "candidates": 2608,
+    "unmatched_candidates": 1468,
+    "frames_with_unmatched_candidates": 88,
+    "locator_found_frames": 80,
+    "returned_full_image_frames": 72,
+    "no_vehicle_frames": 0,
+    "false_trigger_rate": null
+  },
+  "timing_ms": {
+    "yolox_median": 14.174850017298013,
+    "yolox_p95": 25.576984940562397
+  },
+  "run": {
+    "completed_unix_time": 1796618668.686037,
+    "elapsed_seconds": 58.17685899999924,
+    "actual_yolox_forward_calls": 152,
+    "classifier_sha256": "442c23ab4becdb48a8fe67fa1dd6f38236621e5b6a9566e91544c2428916ef7c",
+    "head_sha256": "34a1d15126f28038933597bda0d6f56a2700427c6bb1f87e8270552f34d1c38a",
+    "script_sha256": "282911ff632c2fa90b41f64cdef7c8226ee801b3f8b731a7468c1ddbef9d3032"
+  }
+}

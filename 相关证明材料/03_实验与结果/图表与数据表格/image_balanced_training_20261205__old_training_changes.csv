@@ -1,0 +1,18 @@
+source,images,gained,lost,median_old_top_gap
+CIFAR-10,10000,527,730,4.0
+CIFAR-10.1,2000,118,172,4.0
+CIFAR-10.2,2000,118,167,4
+STL-10,7200,369,619,4
+COCO,269,28,24,3.5
+Open Images test,512,56,36,4.0
+Open Images validation,384,32,36,3.0
+CINIC-10 ImageNet,1280,65,92,3.5
+NICO++ outdoor,1268,108,30,3.5
+COCO full scenes,194,24,8,3.5
+Open Images full scenes,470,55,28,3.0
+KITTI road,210,72,1,1
+FishEye8K,105,35,0,
+VisDrone,111,7,0,
+VisDrone validation,184,26,1,4
+BDD100K previously tested,233,89,8,6.0
+BDD100K new,292,102,2,5.5

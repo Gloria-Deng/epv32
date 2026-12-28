@@ -1,0 +1,1588 @@
+{
+  "status": "prepared",
+  "base": {
+    "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\source_base",
+    "directory": true,
+    "files": [
+      {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\source_base\\build_overlay.tcl",
+        "bytes": 5371,
+        "sha256": "972768d25b536e7db8ecdebd16864933974c75f40a31467c61c1ffba4f0470c7"
+      },
+      {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\source_base\\epv32_pynq.xdc",
+        "bytes": 74,
+        "sha256": "744c32b2299ad2d8b4267d3d8a3697deaacc64c99c0d86bc865ab003a9995d07"
+      },
+      {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\source_base\\run_epv32.py",
+        "bytes": 13161,
+        "sha256": "e9aee8b4b93e60e4e04c41041f453e42d18519a9e610f5d9087b07b76c9b9359"
+      }
+    ]
+  },
+  "base_effective": {
+    "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\source_base",
+    "build_command_passes_base": true,
+    "copied_files": [
+      {
+        "name": "build_overlay.tcl",
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\source_base\\build_overlay.tcl",
+        "bytes": 5371,
+        "sha256": "972768d25b536e7db8ecdebd16864933974c75f40a31467c61c1ffba4f0470c7",
+        "prepared": {
+          "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\source_base\\build_overlay.tcl",
+          "bytes": 5371,
+          "sha256": "972768d25b536e7db8ecdebd16864933974c75f40a31467c61c1ffba4f0470c7"
+        }
+      },
+      {
+        "name": "epv32_pynq.xdc",
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\source_base\\epv32_pynq.xdc",
+        "bytes": 74,
+        "sha256": "744c32b2299ad2d8b4267d3d8a3697deaacc64c99c0d86bc865ab003a9995d07",
+        "prepared": {
+          "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\source_base\\epv32_pynq.xdc",
+          "bytes": 74,
+          "sha256": "744c32b2299ad2d8b4267d3d8a3697deaacc64c99c0d86bc865ab003a9995d07"
+        }
+      },
+      {
+        "name": "run_epv32.py",
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\source_base\\run_epv32.py",
+        "bytes": 13161,
+        "sha256": "e9aee8b4b93e60e4e04c41041f453e42d18519a9e610f5d9087b07b76c9b9359",
+        "prepared": {
+          "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\source_base\\run_epv32.py",
+          "bytes": 13161,
+          "sha256": "e9aee8b4b93e60e4e04c41041f453e42d18519a9e610f5d9087b07b76c9b9359"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "role": "base",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\source_base\\build_overlay.tcl",
+      "bytes": 5371,
+      "sha256": "972768d25b536e7db8ecdebd16864933974c75f40a31467c61c1ffba4f0470c7"
+    },
+    {
+      "role": "base",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\source_base\\epv32_pynq.xdc",
+      "bytes": 74,
+      "sha256": "744c32b2299ad2d8b4267d3d8a3697deaacc64c99c0d86bc865ab003a9995d07"
+    },
+    {
+      "role": "base",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\source_base\\run_epv32.py",
+      "bytes": 13161,
+      "sha256": "e9aee8b4b93e60e4e04c41041f453e42d18519a9e610f5d9087b07b76c9b9359"
+    },
+    {
+      "role": "production_rtl",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\rtl\\epv32_core.v",
+      "bytes": 56718,
+      "sha256": "d5002e0acede14d309a84723247445108162ab6fbd4dfe3889e45d029bc620ff"
+    },
+    {
+      "role": "production_rtl",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\rtl\\epv32_alu.v",
+      "bytes": 1179,
+      "sha256": "a5ddcc35bbd676b02fd1cb0efbc0afcd2513fbcdee5d3517cdaa8636d96a89ae"
+    },
+    {
+      "role": "production_rtl",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\rtl\\epv32_rf.v",
+      "bytes": 1275,
+      "sha256": "ab5b9e94b0167f3a6ec5f56733e0dfb9c73cde16007d11409a29c8d5e46fe989"
+    },
+    {
+      "role": "production_rtl",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\rtl\\epv32_csr.v",
+      "bytes": 16469,
+      "sha256": "0fb7f17946382d1ce239dae49ab2e4679335c541b14c3df9bb6709463fe250be"
+    },
+    {
+      "role": "production_rtl",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\rtl\\epv32_muldiv.v",
+      "bytes": 7969,
+      "sha256": "85c414139faa7edf6984314210e5c0987079d87b9733837e01882486aad6d44a"
+    },
+    {
+      "role": "production_rtl",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\rtl\\epv32_epv.v",
+      "bytes": 31360,
+      "sha256": "005dcd43cc5adf748414e04bbf0e031cc924390e0dc11547a137091f70fde76e"
+    },
+    {
+      "role": "production_rtl",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\rtl\\epv32_soc.v",
+      "bytes": 12471,
+      "sha256": "d4ce1adccac641bbf7c3200fa64dc6898498ef34ed34a4dc749b925cffbdcf3e"
+    },
+    {
+      "role": "production_rtl",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\rtl\\epv32_defs.vh",
+      "bytes": 7490,
+      "sha256": "c9f35d358d50a4d1eeb1a8b7421afc210e414d33d373a903402cdbd15662868d"
+    },
+    {
+      "role": "production_rtl",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\rtl\\epv32_wbuf36.v",
+      "bytes": 2664,
+      "sha256": "b191357f8085ff89dd1d45e7e8c124c6f7681aacb6aaa62da1109bf429e4a39e"
+    },
+    {
+      "role": "production_rtl",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\rtl\\board\\epv32_pynq_top.v",
+      "bytes": 10962,
+      "sha256": "1abeeb97cebc48421f8ccc9f40618167485c5290ac4fa6a2be569693d1804701"
+    },
+    {
+      "role": "board_files",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\flow\\pynq_z2\\board_files\\LICENSE-2.0.txt",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "role": "board_files",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\flow\\pynq_z2\\board_files\\LICENSE.md",
+      "bytes": 719,
+      "sha256": "97c4412f28d79e45efb3899bdf46aba77e02c1eba793af974ff5cd78b9c944ec"
+    },
+    {
+      "role": "board_files",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\flow\\pynq_z2\\board_files\\pynq-z2\\A.0\\board.xml",
+      "bytes": 54479,
+      "sha256": "a565dcb39737d551cbbbb73c0053b973c40bb3dce2274943370d3032c0fea9ae"
+    },
+    {
+      "role": "board_files",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\flow\\pynq_z2\\board_files\\pynq-z2\\A.0\\part0_pins.xml",
+      "bytes": 9007,
+      "sha256": "bf7618420270cdd8b3f9fe109b197a346e4d8ecb2785e7c5b3b75700eaaef448"
+    },
+    {
+      "role": "board_files",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\flow\\pynq_z2\\board_files\\pynq-z2\\A.0\\preset.xml",
+      "bytes": 74492,
+      "sha256": "18528f84aea4da503cdb3104f7706fabfb3b6ad09b78b25199cc316afa4c8cfe"
+    },
+    {
+      "role": "board_files",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\flow\\pynq_z2\\board_files\\pynq-z2\\A.0\\pynq_z2.jpg",
+      "bytes": 1235727,
+      "sha256": "8d1d94615b69fa944541df962637cdc603fd099125803dba0dd1a504bb6afd15"
+    },
+    {
+      "role": "board_files",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\flow\\pynq_z2\\board_files\\README.md",
+      "bytes": 394,
+      "sha256": "3a2c42569acd4315b44e1c9e0d0c6b9f29be15f25c611c89e40431af550ab0ec"
+    },
+    {
+      "role": "firmware",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_resident_30mhz\\cifar_input.txt",
+      "bytes": 6,
+      "sha256": "0f9d9a000b04147b2d6e31c2e6cb4a0d3d0ceaf6a9fd0e3d0e348d3b4f6476c2"
+    },
+    {
+      "role": "firmware",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_resident_30mhz\\cifar_input10.txt",
+      "bytes": 7,
+      "sha256": "e8bba2e425fe01a94e157840eeaa67bbe79a0795532ed05275c0a1f3acf26aaa"
+    },
+    {
+      "role": "firmware",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_resident_30mhz\\epv32_pynq.bit",
+      "bytes": 4045773,
+      "sha256": "dc018c22fc70651717891f252b38668ca230218ef7d2063ec2255dff9505236f"
+    },
+    {
+      "role": "firmware",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_resident_30mhz\\epv32_pynq.hwh",
+      "bytes": 195284,
+      "sha256": "27274ec7156391a82829bf3eaaefdc7d97257c6ddf97dd2d4023504517bdf3bd"
+    },
+    {
+      "role": "firmware",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_resident_30mhz\\image.bin",
+      "bytes": 28496,
+      "sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42"
+    },
+    {
+      "role": "firmware",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_resident_30mhz\\image10.bin",
+      "bytes": 37100,
+      "sha256": "153bf12aaab6a1409dc1f6ca0de80019ff5e49153257e0b70de5681998344a8b"
+    },
+    {
+      "role": "firmware",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_resident_30mhz\\kws.bin",
+      "bytes": 21644,
+      "sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a"
+    },
+    {
+      "role": "firmware",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_resident_30mhz\\kws_events.bin",
+      "bytes": 25789,
+      "sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf"
+    },
+    {
+      "role": "firmware",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_resident_30mhz\\resident.bin",
+      "bytes": 23980,
+      "sha256": "45484de946d7dd446bd3f30f1aac90055c8a1f969883f586cd9a13aed5831c18"
+    },
+    {
+      "role": "firmware",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_resident_30mhz\\resident_memory.txt",
+      "bytes": 326,
+      "sha256": "99d49a37d5c5b137edb9edb9f01be63ec6813773a43bbbcc5eebf7bd88f94c4e"
+    },
+    {
+      "role": "firmware",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_resident_30mhz\\resident_weight_layout.json",
+      "bytes": 542,
+      "sha256": "a043081bfbfdc67869c31b38871e6b5bcae44bcf12c25a695e4a568a70061104"
+    },
+    {
+      "role": "firmware",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_resident_30mhz\\timing_summary_routed.rpt",
+      "bytes": 368883,
+      "sha256": "cc5f9758be0d0d6d35e00f4c183b4e46405f09b3e5c974e7d9f5988ed9d66143"
+    },
+    {
+      "role": "firmware",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_resident_30mhz\\utilization_placed.rpt",
+      "bytes": 12605,
+      "sha256": "8833dedafe4671bbde3595a0b37e51fae3a0663d0f7e74b18a23ba5c173d6b5a"
+    },
+    {
+      "role": "firmware",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_resident_30mhz\\weight_buffer.json",
+      "bytes": 764,
+      "sha256": "cb0cd63f64d8c628141aba21f9e6e573cbbb6bb8ae66f26509bf6d2e24834ee3"
+    },
+    {
+      "role": "firmware",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image10_wbuf36_resident_30mhz\\cifar_input.txt",
+      "bytes": 6,
+      "sha256": "0f9d9a000b04147b2d6e31c2e6cb4a0d3d0ceaf6a9fd0e3d0e348d3b4f6476c2"
+    },
+    {
+      "role": "firmware",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image10_wbuf36_resident_30mhz\\cifar_input10.txt",
+      "bytes": 7,
+      "sha256": "e08e8f9eecc57824afd572df05951cd9f234cef0e8ad37bac9911d0e2bdd3657"
+    },
+    {
+      "role": "firmware",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image10_wbuf36_resident_30mhz\\epv32_pynq.bit",
+      "bytes": 4045773,
+      "sha256": "e33cc68e5a1f1025610161c8e2695903e020c1530aec77bdfb24095914fc6d1c"
+    },
+    {
+      "role": "firmware",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image10_wbuf36_resident_30mhz\\epv32_pynq.hwh",
+      "bytes": 195304,
+      "sha256": "5ca781d14aecdf35c6982080f533aa5ee0a1a68d9daed031e3b593caa15e56bd"
+    },
+    {
+      "role": "firmware",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image10_wbuf36_resident_30mhz\\image.bin",
+      "bytes": 28496,
+      "sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42"
+    },
+    {
+      "role": "firmware",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image10_wbuf36_resident_30mhz\\image10.bin",
+      "bytes": 33152,
+      "sha256": "ee686aed385a7df6024efa4b3c34a0d069601b6fc16d3f38196471b386591ba5"
+    },
+    {
+      "role": "firmware",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image10_wbuf36_resident_30mhz\\kws.bin",
+      "bytes": 21644,
+      "sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a"
+    },
+    {
+      "role": "firmware",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image10_wbuf36_resident_30mhz\\kws_events.bin",
+      "bytes": 25789,
+      "sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf"
+    },
+    {
+      "role": "firmware",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image10_wbuf36_resident_30mhz\\resident.bin",
+      "bytes": 23068,
+      "sha256": "cc7913dca2ae60bda36c66dcf8a054e4ff1cb59c5d2ce743dbc4d558bbb02e14"
+    },
+    {
+      "role": "firmware",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image10_wbuf36_resident_30mhz\\resident_memory.txt",
+      "bytes": 326,
+      "sha256": "ae472f7f4d585561e3495fca1be1e845d45d5578fd867bc666b4cb8adba83255"
+    },
+    {
+      "role": "firmware",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image10_wbuf36_resident_30mhz\\resident_weight_layout.json",
+      "bytes": 542,
+      "sha256": "e1c436666669c069c33759dd1ce29821c16f3c17a382e27d008b2f0be3f1c8fc"
+    },
+    {
+      "role": "firmware",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image10_wbuf36_resident_30mhz\\timing_summary_routed.rpt",
+      "bytes": 392755,
+      "sha256": "7d73166acf5c753308aa2d97c393d14a8de40460bc52455da42693d1db441220"
+    },
+    {
+      "role": "firmware",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image10_wbuf36_resident_30mhz\\utilization_placed.rpt",
+      "bytes": 12605,
+      "sha256": "815fdd7dff06dcb76617b13840ff190b55efb6d190af0031d1019a263abaa73a"
+    },
+    {
+      "role": "firmware",
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image10_wbuf36_resident_30mhz\\weight_buffer.json",
+      "bytes": 736,
+      "sha256": "ad5aff6e943a235d155bef01f2f1cfa28f8826405c910c96fcca63ff33d5ea49"
+    }
+  ],
+  "copies": [
+    {
+      "role": "base",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\source_base\\build_overlay.tcl",
+        "bytes": 5371,
+        "sha256": "972768d25b536e7db8ecdebd16864933974c75f40a31467c61c1ffba4f0470c7"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\source_base\\build_overlay.tcl",
+        "bytes": 5371,
+        "sha256": "972768d25b536e7db8ecdebd16864933974c75f40a31467c61c1ffba4f0470c7"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "base",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\source_base\\epv32_pynq.xdc",
+        "bytes": 74,
+        "sha256": "744c32b2299ad2d8b4267d3d8a3697deaacc64c99c0d86bc865ab003a9995d07"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\source_base\\epv32_pynq.xdc",
+        "bytes": 74,
+        "sha256": "744c32b2299ad2d8b4267d3d8a3697deaacc64c99c0d86bc865ab003a9995d07"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "base",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\source_base\\run_epv32.py",
+        "bytes": 13161,
+        "sha256": "e9aee8b4b93e60e4e04c41041f453e42d18519a9e610f5d9087b07b76c9b9359"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\source_base\\run_epv32.py",
+        "bytes": 13161,
+        "sha256": "e9aee8b4b93e60e4e04c41041f453e42d18519a9e610f5d9087b07b76c9b9359"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "base",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\source_base\\source_base.json",
+        "bytes": 998,
+        "sha256": "8860029b75e9fba59c06920241a43fb1fb6ec991a9ae6e447057c9f92286d846"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\source_base\\source_base.json",
+        "bytes": 998,
+        "sha256": "8860029b75e9fba59c06920241a43fb1fb6ec991a9ae6e447057c9f92286d846"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "production_rtl",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\rtl\\epv32_core.v",
+        "bytes": 56718,
+        "sha256": "d5002e0acede14d309a84723247445108162ab6fbd4dfe3889e45d029bc620ff"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\rtl\\epv32_core.v",
+        "bytes": 56718,
+        "sha256": "d5002e0acede14d309a84723247445108162ab6fbd4dfe3889e45d029bc620ff"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "production_rtl",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\rtl\\epv32_alu.v",
+        "bytes": 1179,
+        "sha256": "a5ddcc35bbd676b02fd1cb0efbc0afcd2513fbcdee5d3517cdaa8636d96a89ae"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\rtl\\epv32_alu.v",
+        "bytes": 1179,
+        "sha256": "a5ddcc35bbd676b02fd1cb0efbc0afcd2513fbcdee5d3517cdaa8636d96a89ae"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "production_rtl",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\rtl\\epv32_rf.v",
+        "bytes": 1275,
+        "sha256": "ab5b9e94b0167f3a6ec5f56733e0dfb9c73cde16007d11409a29c8d5e46fe989"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\rtl\\epv32_rf.v",
+        "bytes": 1275,
+        "sha256": "ab5b9e94b0167f3a6ec5f56733e0dfb9c73cde16007d11409a29c8d5e46fe989"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "production_rtl",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\rtl\\epv32_csr.v",
+        "bytes": 16469,
+        "sha256": "0fb7f17946382d1ce239dae49ab2e4679335c541b14c3df9bb6709463fe250be"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\rtl\\epv32_csr.v",
+        "bytes": 16469,
+        "sha256": "0fb7f17946382d1ce239dae49ab2e4679335c541b14c3df9bb6709463fe250be"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "production_rtl",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\rtl\\epv32_muldiv.v",
+        "bytes": 7969,
+        "sha256": "85c414139faa7edf6984314210e5c0987079d87b9733837e01882486aad6d44a"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\rtl\\epv32_muldiv.v",
+        "bytes": 7969,
+        "sha256": "85c414139faa7edf6984314210e5c0987079d87b9733837e01882486aad6d44a"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "production_rtl",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\rtl\\epv32_epv.v",
+        "bytes": 31360,
+        "sha256": "005dcd43cc5adf748414e04bbf0e031cc924390e0dc11547a137091f70fde76e"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\rtl\\epv32_epv.v",
+        "bytes": 31360,
+        "sha256": "005dcd43cc5adf748414e04bbf0e031cc924390e0dc11547a137091f70fde76e"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "production_rtl",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\rtl\\epv32_soc.v",
+        "bytes": 12471,
+        "sha256": "d4ce1adccac641bbf7c3200fa64dc6898498ef34ed34a4dc749b925cffbdcf3e"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\rtl\\epv32_soc.v",
+        "bytes": 12471,
+        "sha256": "d4ce1adccac641bbf7c3200fa64dc6898498ef34ed34a4dc749b925cffbdcf3e"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "production_rtl",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\rtl\\epv32_defs.vh",
+        "bytes": 7490,
+        "sha256": "c9f35d358d50a4d1eeb1a8b7421afc210e414d33d373a903402cdbd15662868d"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\rtl\\epv32_defs.vh",
+        "bytes": 7490,
+        "sha256": "c9f35d358d50a4d1eeb1a8b7421afc210e414d33d373a903402cdbd15662868d"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "production_rtl",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\rtl\\epv32_wbuf36.v",
+        "bytes": 2664,
+        "sha256": "b191357f8085ff89dd1d45e7e8c124c6f7681aacb6aaa62da1109bf429e4a39e"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\rtl\\epv32_wbuf36.v",
+        "bytes": 2664,
+        "sha256": "b191357f8085ff89dd1d45e7e8c124c6f7681aacb6aaa62da1109bf429e4a39e"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "production_rtl",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\rtl\\board\\epv32_pynq_top.v",
+        "bytes": 10962,
+        "sha256": "1abeeb97cebc48421f8ccc9f40618167485c5290ac4fa6a2be569693d1804701"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\rtl\\board\\epv32_pynq_top.v",
+        "bytes": 10962,
+        "sha256": "1abeeb97cebc48421f8ccc9f40618167485c5290ac4fa6a2be569693d1804701"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "board_files",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\flow\\pynq_z2\\board_files\\LICENSE-2.0.txt",
+        "bytes": 11358,
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\board_files\\LICENSE-2.0.txt",
+        "bytes": 11358,
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "board_files",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\flow\\pynq_z2\\board_files\\LICENSE.md",
+        "bytes": 719,
+        "sha256": "97c4412f28d79e45efb3899bdf46aba77e02c1eba793af974ff5cd78b9c944ec"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\board_files\\LICENSE.md",
+        "bytes": 719,
+        "sha256": "97c4412f28d79e45efb3899bdf46aba77e02c1eba793af974ff5cd78b9c944ec"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "board_files",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\flow\\pynq_z2\\board_files\\pynq-z2\\A.0\\board.xml",
+        "bytes": 54479,
+        "sha256": "a565dcb39737d551cbbbb73c0053b973c40bb3dce2274943370d3032c0fea9ae"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\board_files\\pynq-z2\\A.0\\board.xml",
+        "bytes": 54479,
+        "sha256": "a565dcb39737d551cbbbb73c0053b973c40bb3dce2274943370d3032c0fea9ae"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "board_files",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\flow\\pynq_z2\\board_files\\pynq-z2\\A.0\\part0_pins.xml",
+        "bytes": 9007,
+        "sha256": "bf7618420270cdd8b3f9fe109b197a346e4d8ecb2785e7c5b3b75700eaaef448"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\board_files\\pynq-z2\\A.0\\part0_pins.xml",
+        "bytes": 9007,
+        "sha256": "bf7618420270cdd8b3f9fe109b197a346e4d8ecb2785e7c5b3b75700eaaef448"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "board_files",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\flow\\pynq_z2\\board_files\\pynq-z2\\A.0\\preset.xml",
+        "bytes": 74492,
+        "sha256": "18528f84aea4da503cdb3104f7706fabfb3b6ad09b78b25199cc316afa4c8cfe"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\board_files\\pynq-z2\\A.0\\preset.xml",
+        "bytes": 74492,
+        "sha256": "18528f84aea4da503cdb3104f7706fabfb3b6ad09b78b25199cc316afa4c8cfe"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "board_files",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\flow\\pynq_z2\\board_files\\pynq-z2\\A.0\\pynq_z2.jpg",
+        "bytes": 1235727,
+        "sha256": "8d1d94615b69fa944541df962637cdc603fd099125803dba0dd1a504bb6afd15"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\board_files\\pynq-z2\\A.0\\pynq_z2.jpg",
+        "bytes": 1235727,
+        "sha256": "8d1d94615b69fa944541df962637cdc603fd099125803dba0dd1a504bb6afd15"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "board_files",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\flow\\pynq_z2\\board_files\\README.md",
+        "bytes": 394,
+        "sha256": "3a2c42569acd4315b44e1c9e0d0c6b9f29be15f25c611c89e40431af550ab0ec"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\board_files\\README.md",
+        "bytes": 394,
+        "sha256": "3a2c42569acd4315b44e1c9e0d0c6b9f29be15f25c611c89e40431af550ab0ec"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "firmware",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_resident_30mhz\\cifar_input.txt",
+        "bytes": 6,
+        "sha256": "0f9d9a000b04147b2d6e31c2e6cb4a0d3d0ceaf6a9fd0e3d0e348d3b4f6476c2"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\firmware\\current12\\shared\\cifar_input.txt",
+        "bytes": 6,
+        "sha256": "0f9d9a000b04147b2d6e31c2e6cb4a0d3d0ceaf6a9fd0e3d0e348d3b4f6476c2"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "firmware",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_resident_30mhz\\cifar_input10.txt",
+        "bytes": 7,
+        "sha256": "e8bba2e425fe01a94e157840eeaa67bbe79a0795532ed05275c0a1f3acf26aaa"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\firmware\\current12\\shared\\cifar_input10.txt",
+        "bytes": 7,
+        "sha256": "e8bba2e425fe01a94e157840eeaa67bbe79a0795532ed05275c0a1f3acf26aaa"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "firmware",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_resident_30mhz\\epv32_pynq.bit",
+        "bytes": 4045773,
+        "sha256": "dc018c22fc70651717891f252b38668ca230218ef7d2063ec2255dff9505236f"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\firmware\\current12\\shared\\epv32_pynq.bit",
+        "bytes": 4045773,
+        "sha256": "dc018c22fc70651717891f252b38668ca230218ef7d2063ec2255dff9505236f"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "firmware",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_resident_30mhz\\epv32_pynq.hwh",
+        "bytes": 195284,
+        "sha256": "27274ec7156391a82829bf3eaaefdc7d97257c6ddf97dd2d4023504517bdf3bd"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\firmware\\current12\\shared\\epv32_pynq.hwh",
+        "bytes": 195284,
+        "sha256": "27274ec7156391a82829bf3eaaefdc7d97257c6ddf97dd2d4023504517bdf3bd"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "firmware",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_resident_30mhz\\image.bin",
+        "bytes": 28496,
+        "sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\firmware\\current12\\shared\\image.bin",
+        "bytes": 28496,
+        "sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "firmware",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_resident_30mhz\\image10.bin",
+        "bytes": 37100,
+        "sha256": "153bf12aaab6a1409dc1f6ca0de80019ff5e49153257e0b70de5681998344a8b"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\firmware\\current12\\shared\\image10.bin",
+        "bytes": 37100,
+        "sha256": "153bf12aaab6a1409dc1f6ca0de80019ff5e49153257e0b70de5681998344a8b"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "firmware",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_resident_30mhz\\kws.bin",
+        "bytes": 21644,
+        "sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\firmware\\current12\\shared\\kws.bin",
+        "bytes": 21644,
+        "sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "firmware",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_resident_30mhz\\kws_events.bin",
+        "bytes": 25789,
+        "sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\firmware\\current12\\shared\\kws_events.bin",
+        "bytes": 25789,
+        "sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "firmware",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_resident_30mhz\\resident.bin",
+        "bytes": 23980,
+        "sha256": "45484de946d7dd446bd3f30f1aac90055c8a1f969883f586cd9a13aed5831c18"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\firmware\\current12\\shared\\resident.bin",
+        "bytes": 23980,
+        "sha256": "45484de946d7dd446bd3f30f1aac90055c8a1f969883f586cd9a13aed5831c18"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "firmware",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_resident_30mhz\\resident_memory.txt",
+        "bytes": 326,
+        "sha256": "99d49a37d5c5b137edb9edb9f01be63ec6813773a43bbbcc5eebf7bd88f94c4e"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\firmware\\current12\\shared\\resident_memory.txt",
+        "bytes": 326,
+        "sha256": "99d49a37d5c5b137edb9edb9f01be63ec6813773a43bbbcc5eebf7bd88f94c4e"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "firmware",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_resident_30mhz\\resident_weight_layout.json",
+        "bytes": 542,
+        "sha256": "a043081bfbfdc67869c31b38871e6b5bcae44bcf12c25a695e4a568a70061104"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\firmware\\current12\\shared\\resident_weight_layout.json",
+        "bytes": 542,
+        "sha256": "a043081bfbfdc67869c31b38871e6b5bcae44bcf12c25a695e4a568a70061104"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "firmware",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_resident_30mhz\\timing_summary_routed.rpt",
+        "bytes": 368883,
+        "sha256": "cc5f9758be0d0d6d35e00f4c183b4e46405f09b3e5c974e7d9f5988ed9d66143"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\firmware\\current12\\shared\\timing_summary_routed.rpt",
+        "bytes": 368883,
+        "sha256": "cc5f9758be0d0d6d35e00f4c183b4e46405f09b3e5c974e7d9f5988ed9d66143"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "firmware",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_resident_30mhz\\utilization_placed.rpt",
+        "bytes": 12605,
+        "sha256": "8833dedafe4671bbde3595a0b37e51fae3a0663d0f7e74b18a23ba5c173d6b5a"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\firmware\\current12\\shared\\utilization_placed.rpt",
+        "bytes": 12605,
+        "sha256": "8833dedafe4671bbde3595a0b37e51fae3a0663d0f7e74b18a23ba5c173d6b5a"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "firmware",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_resident_30mhz\\weight_buffer.json",
+        "bytes": 764,
+        "sha256": "cb0cd63f64d8c628141aba21f9e6e573cbbb6bb8ae66f26509bf6d2e24834ee3"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\firmware\\current12\\shared\\weight_buffer.json",
+        "bytes": 764,
+        "sha256": "cb0cd63f64d8c628141aba21f9e6e573cbbb6bb8ae66f26509bf6d2e24834ee3"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "firmware",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image10_wbuf36_resident_30mhz\\cifar_input.txt",
+        "bytes": 6,
+        "sha256": "0f9d9a000b04147b2d6e31c2e6cb4a0d3d0ceaf6a9fd0e3d0e348d3b4f6476c2"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\firmware\\current10\\shared\\cifar_input.txt",
+        "bytes": 6,
+        "sha256": "0f9d9a000b04147b2d6e31c2e6cb4a0d3d0ceaf6a9fd0e3d0e348d3b4f6476c2"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "firmware",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image10_wbuf36_resident_30mhz\\cifar_input10.txt",
+        "bytes": 7,
+        "sha256": "e08e8f9eecc57824afd572df05951cd9f234cef0e8ad37bac9911d0e2bdd3657"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\firmware\\current10\\shared\\cifar_input10.txt",
+        "bytes": 7,
+        "sha256": "e08e8f9eecc57824afd572df05951cd9f234cef0e8ad37bac9911d0e2bdd3657"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "firmware",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image10_wbuf36_resident_30mhz\\epv32_pynq.bit",
+        "bytes": 4045773,
+        "sha256": "e33cc68e5a1f1025610161c8e2695903e020c1530aec77bdfb24095914fc6d1c"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\firmware\\current10\\shared\\epv32_pynq.bit",
+        "bytes": 4045773,
+        "sha256": "e33cc68e5a1f1025610161c8e2695903e020c1530aec77bdfb24095914fc6d1c"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "firmware",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image10_wbuf36_resident_30mhz\\epv32_pynq.hwh",
+        "bytes": 195304,
+        "sha256": "5ca781d14aecdf35c6982080f533aa5ee0a1a68d9daed031e3b593caa15e56bd"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\firmware\\current10\\shared\\epv32_pynq.hwh",
+        "bytes": 195304,
+        "sha256": "5ca781d14aecdf35c6982080f533aa5ee0a1a68d9daed031e3b593caa15e56bd"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "firmware",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image10_wbuf36_resident_30mhz\\image.bin",
+        "bytes": 28496,
+        "sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\firmware\\current10\\shared\\image.bin",
+        "bytes": 28496,
+        "sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "firmware",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image10_wbuf36_resident_30mhz\\image10.bin",
+        "bytes": 33152,
+        "sha256": "ee686aed385a7df6024efa4b3c34a0d069601b6fc16d3f38196471b386591ba5"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\firmware\\current10\\shared\\image10.bin",
+        "bytes": 33152,
+        "sha256": "ee686aed385a7df6024efa4b3c34a0d069601b6fc16d3f38196471b386591ba5"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "firmware",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image10_wbuf36_resident_30mhz\\kws.bin",
+        "bytes": 21644,
+        "sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\firmware\\current10\\shared\\kws.bin",
+        "bytes": 21644,
+        "sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "firmware",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image10_wbuf36_resident_30mhz\\kws_events.bin",
+        "bytes": 25789,
+        "sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\firmware\\current10\\shared\\kws_events.bin",
+        "bytes": 25789,
+        "sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "firmware",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image10_wbuf36_resident_30mhz\\resident.bin",
+        "bytes": 23068,
+        "sha256": "cc7913dca2ae60bda36c66dcf8a054e4ff1cb59c5d2ce743dbc4d558bbb02e14"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\firmware\\current10\\shared\\resident.bin",
+        "bytes": 23068,
+        "sha256": "cc7913dca2ae60bda36c66dcf8a054e4ff1cb59c5d2ce743dbc4d558bbb02e14"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "firmware",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image10_wbuf36_resident_30mhz\\resident_memory.txt",
+        "bytes": 326,
+        "sha256": "ae472f7f4d585561e3495fca1be1e845d45d5578fd867bc666b4cb8adba83255"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\firmware\\current10\\shared\\resident_memory.txt",
+        "bytes": 326,
+        "sha256": "ae472f7f4d585561e3495fca1be1e845d45d5578fd867bc666b4cb8adba83255"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "firmware",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image10_wbuf36_resident_30mhz\\resident_weight_layout.json",
+        "bytes": 542,
+        "sha256": "e1c436666669c069c33759dd1ce29821c16f3c17a382e27d008b2f0be3f1c8fc"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\firmware\\current10\\shared\\resident_weight_layout.json",
+        "bytes": 542,
+        "sha256": "e1c436666669c069c33759dd1ce29821c16f3c17a382e27d008b2f0be3f1c8fc"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "firmware",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image10_wbuf36_resident_30mhz\\timing_summary_routed.rpt",
+        "bytes": 392755,
+        "sha256": "7d73166acf5c753308aa2d97c393d14a8de40460bc52455da42693d1db441220"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\firmware\\current10\\shared\\timing_summary_routed.rpt",
+        "bytes": 392755,
+        "sha256": "7d73166acf5c753308aa2d97c393d14a8de40460bc52455da42693d1db441220"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "firmware",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image10_wbuf36_resident_30mhz\\utilization_placed.rpt",
+        "bytes": 12605,
+        "sha256": "815fdd7dff06dcb76617b13840ff190b55efb6d190af0031d1019a263abaa73a"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\firmware\\current10\\shared\\utilization_placed.rpt",
+        "bytes": 12605,
+        "sha256": "815fdd7dff06dcb76617b13840ff190b55efb6d190af0031d1019a263abaa73a"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "firmware",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image10_wbuf36_resident_30mhz\\weight_buffer.json",
+        "bytes": 736,
+        "sha256": "ad5aff6e943a235d155bef01f2f1cfa28f8826405c910c96fcca63ff33d5ea49"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\firmware\\current10\\shared\\weight_buffer.json",
+        "bytes": 736,
+        "sha256": "ad5aff6e943a235d155bef01f2f1cfa28f8826405c910c96fcca63ff33d5ea49"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "package:resident",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_resident_30mhz\\epv32_pynq.bit",
+        "bytes": 4045773,
+        "sha256": "dc018c22fc70651717891f252b38668ca230218ef7d2063ec2255dff9505236f"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\packages\\resident\\epv32_pynq.bit",
+        "bytes": 4045773,
+        "sha256": "dc018c22fc70651717891f252b38668ca230218ef7d2063ec2255dff9505236f"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "package:resident",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_resident_30mhz\\epv32_pynq.hwh",
+        "bytes": 195284,
+        "sha256": "27274ec7156391a82829bf3eaaefdc7d97257c6ddf97dd2d4023504517bdf3bd"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\packages\\resident\\epv32_pynq.hwh",
+        "bytes": 195284,
+        "sha256": "27274ec7156391a82829bf3eaaefdc7d97257c6ddf97dd2d4023504517bdf3bd"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "package:resident",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_resident_30mhz\\resident.bin",
+        "bytes": 23980,
+        "sha256": "45484de946d7dd446bd3f30f1aac90055c8a1f969883f586cd9a13aed5831c18"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\packages\\resident\\resident.bin",
+        "bytes": 23980,
+        "sha256": "45484de946d7dd446bd3f30f1aac90055c8a1f969883f586cd9a13aed5831c18"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "package:resident",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_resident_30mhz\\resident_weight_layout.json",
+        "bytes": 542,
+        "sha256": "a043081bfbfdc67869c31b38871e6b5bcae44bcf12c25a695e4a568a70061104"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\packages\\resident\\resident_weight_layout.json",
+        "bytes": 542,
+        "sha256": "a043081bfbfdc67869c31b38871e6b5bcae44bcf12c25a695e4a568a70061104"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "package:resident",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_resident_30mhz\\weight_buffer.json",
+        "bytes": 764,
+        "sha256": "cb0cd63f64d8c628141aba21f9e6e573cbbb6bb8ae66f26509bf6d2e24834ee3"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\packages\\resident\\weight_buffer.json",
+        "bytes": 764,
+        "sha256": "cb0cd63f64d8c628141aba21f9e6e573cbbb6bb8ae66f26509bf6d2e24834ee3"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "package:resident",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_resident_30mhz\\utilization_placed.rpt",
+        "bytes": 12605,
+        "sha256": "8833dedafe4671bbde3595a0b37e51fae3a0663d0f7e74b18a23ba5c173d6b5a"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\packages\\resident\\utilization_placed.rpt",
+        "bytes": 12605,
+        "sha256": "8833dedafe4671bbde3595a0b37e51fae3a0663d0f7e74b18a23ba5c173d6b5a"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "package:resident",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_resident_30mhz\\timing_summary_routed.rpt",
+        "bytes": 368883,
+        "sha256": "cc5f9758be0d0d6d35e00f4c183b4e46405f09b3e5c974e7d9f5988ed9d66143"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\packages\\resident\\timing_summary_routed.rpt",
+        "bytes": 368883,
+        "sha256": "cc5f9758be0d0d6d35e00f4c183b4e46405f09b3e5c974e7d9f5988ed9d66143"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "package:resident",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_resident_30mhz\\image.bin",
+        "bytes": 28496,
+        "sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\packages\\resident\\image.bin",
+        "bytes": 28496,
+        "sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "package:resident",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_resident_30mhz\\image10.bin",
+        "bytes": 37100,
+        "sha256": "153bf12aaab6a1409dc1f6ca0de80019ff5e49153257e0b70de5681998344a8b"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\packages\\resident\\image10.bin",
+        "bytes": 37100,
+        "sha256": "153bf12aaab6a1409dc1f6ca0de80019ff5e49153257e0b70de5681998344a8b"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "package:resident",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_resident_30mhz\\kws.bin",
+        "bytes": 21644,
+        "sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\packages\\resident\\kws.bin",
+        "bytes": 21644,
+        "sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "package:resident",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_resident_30mhz\\kws_events.bin",
+        "bytes": 25789,
+        "sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\packages\\resident\\kws_events.bin",
+        "bytes": 25789,
+        "sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "package:resident",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_resident_30mhz\\cifar_input.txt",
+        "bytes": 6,
+        "sha256": "0f9d9a000b04147b2d6e31c2e6cb4a0d3d0ceaf6a9fd0e3d0e348d3b4f6476c2"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\packages\\resident\\cifar_input.txt",
+        "bytes": 6,
+        "sha256": "0f9d9a000b04147b2d6e31c2e6cb4a0d3d0ceaf6a9fd0e3d0e348d3b4f6476c2"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "package:resident",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_resident_30mhz\\cifar_input10.txt",
+        "bytes": 7,
+        "sha256": "e8bba2e425fe01a94e157840eeaa67bbe79a0795532ed05275c0a1f3acf26aaa"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\packages\\resident\\cifar_input10.txt",
+        "bytes": 7,
+        "sha256": "e8bba2e425fe01a94e157840eeaa67bbe79a0795532ed05275c0a1f3acf26aaa"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "package:independent",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_independent_30mhz\\epv32_pynq.bit",
+        "bytes": 4045773,
+        "sha256": "33d843c18bd1123c9e46159df6122f71002f27bf907c88610a8484356c6d0f07"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\packages\\independent\\epv32_pynq.bit",
+        "bytes": 4045773,
+        "sha256": "33d843c18bd1123c9e46159df6122f71002f27bf907c88610a8484356c6d0f07"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "package:independent",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_independent_30mhz\\epv32_pynq.hwh",
+        "bytes": 195290,
+        "sha256": "d1a4793dde94be0201160df530f0dfa2bd0542b3f98231921b3389690e710fb0"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\packages\\independent\\epv32_pynq.hwh",
+        "bytes": 195290,
+        "sha256": "d1a4793dde94be0201160df530f0dfa2bd0542b3f98231921b3389690e710fb0"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "package:independent",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_independent_30mhz\\resident.bin",
+        "bytes": 23980,
+        "sha256": "45484de946d7dd446bd3f30f1aac90055c8a1f969883f586cd9a13aed5831c18"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\packages\\independent\\resident.bin",
+        "bytes": 23980,
+        "sha256": "45484de946d7dd446bd3f30f1aac90055c8a1f969883f586cd9a13aed5831c18"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "package:independent",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_independent_30mhz\\resident_weight_layout.json",
+        "bytes": 542,
+        "sha256": "a043081bfbfdc67869c31b38871e6b5bcae44bcf12c25a695e4a568a70061104"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\packages\\independent\\resident_weight_layout.json",
+        "bytes": 542,
+        "sha256": "a043081bfbfdc67869c31b38871e6b5bcae44bcf12c25a695e4a568a70061104"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "package:independent",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_independent_30mhz\\weight_buffer.json",
+        "bytes": 668,
+        "sha256": "236b254efb632088cfc643111a533846ff9d85d6aad79d67d737a6111b2e01d7"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\packages\\independent\\weight_buffer.json",
+        "bytes": 668,
+        "sha256": "236b254efb632088cfc643111a533846ff9d85d6aad79d67d737a6111b2e01d7"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "package:independent",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_independent_30mhz\\utilization_placed.rpt",
+        "bytes": 12605,
+        "sha256": "3bcc89167fccf2f0f228fa5852c708d30f08eb87d20a87bf04899682b7583038"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\packages\\independent\\utilization_placed.rpt",
+        "bytes": 12605,
+        "sha256": "3bcc89167fccf2f0f228fa5852c708d30f08eb87d20a87bf04899682b7583038"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "package:independent",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_independent_30mhz\\timing_summary_routed.rpt",
+        "bytes": 406340,
+        "sha256": "5806a52fd530c624c4928dfc4f56aacff7fa95b981571749a077fbfbdd92ad2e"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\packages\\independent\\timing_summary_routed.rpt",
+        "bytes": 406340,
+        "sha256": "5806a52fd530c624c4928dfc4f56aacff7fa95b981571749a077fbfbdd92ad2e"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "package:independent",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_independent_30mhz\\image.bin",
+        "bytes": 28496,
+        "sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\packages\\independent\\image.bin",
+        "bytes": 28496,
+        "sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "package:independent",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_independent_30mhz\\image10.bin",
+        "bytes": 37100,
+        "sha256": "153bf12aaab6a1409dc1f6ca0de80019ff5e49153257e0b70de5681998344a8b"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\packages\\independent\\image10.bin",
+        "bytes": 37100,
+        "sha256": "153bf12aaab6a1409dc1f6ca0de80019ff5e49153257e0b70de5681998344a8b"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "package:independent",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_independent_30mhz\\kws.bin",
+        "bytes": 21644,
+        "sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\packages\\independent\\kws.bin",
+        "bytes": 21644,
+        "sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "package:independent",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_independent_30mhz\\kws_events.bin",
+        "bytes": 25789,
+        "sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\packages\\independent\\kws_events.bin",
+        "bytes": 25789,
+        "sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "package:independent",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_independent_30mhz\\cifar_input.txt",
+        "bytes": 6,
+        "sha256": "0f9d9a000b04147b2d6e31c2e6cb4a0d3d0ceaf6a9fd0e3d0e348d3b4f6476c2"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\packages\\independent\\cifar_input.txt",
+        "bytes": 6,
+        "sha256": "0f9d9a000b04147b2d6e31c2e6cb4a0d3d0ceaf6a9fd0e3d0e348d3b4f6476c2"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "package:independent",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_independent_30mhz\\cifar_input10.txt",
+        "bytes": 7,
+        "sha256": "e8bba2e425fe01a94e157840eeaa67bbe79a0795532ed05275c0a1f3acf26aaa"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\packages\\independent\\cifar_input10.txt",
+        "bytes": 7,
+        "sha256": "e8bba2e425fe01a94e157840eeaa67bbe79a0795532ed05275c0a1f3acf26aaa"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "package:current10_resident",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image10_wbuf36_resident_30mhz\\epv32_pynq.bit",
+        "bytes": 4045773,
+        "sha256": "e33cc68e5a1f1025610161c8e2695903e020c1530aec77bdfb24095914fc6d1c"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\packages\\current10_resident\\epv32_pynq.bit",
+        "bytes": 4045773,
+        "sha256": "e33cc68e5a1f1025610161c8e2695903e020c1530aec77bdfb24095914fc6d1c"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "package:current10_resident",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image10_wbuf36_resident_30mhz\\epv32_pynq.hwh",
+        "bytes": 195304,
+        "sha256": "5ca781d14aecdf35c6982080f533aa5ee0a1a68d9daed031e3b593caa15e56bd"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\packages\\current10_resident\\epv32_pynq.hwh",
+        "bytes": 195304,
+        "sha256": "5ca781d14aecdf35c6982080f533aa5ee0a1a68d9daed031e3b593caa15e56bd"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "package:current10_resident",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image10_wbuf36_resident_30mhz\\resident.bin",
+        "bytes": 23068,
+        "sha256": "cc7913dca2ae60bda36c66dcf8a054e4ff1cb59c5d2ce743dbc4d558bbb02e14"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\packages\\current10_resident\\resident.bin",
+        "bytes": 23068,
+        "sha256": "cc7913dca2ae60bda36c66dcf8a054e4ff1cb59c5d2ce743dbc4d558bbb02e14"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "package:current10_resident",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image10_wbuf36_resident_30mhz\\resident_weight_layout.json",
+        "bytes": 542,
+        "sha256": "e1c436666669c069c33759dd1ce29821c16f3c17a382e27d008b2f0be3f1c8fc"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\packages\\current10_resident\\resident_weight_layout.json",
+        "bytes": 542,
+        "sha256": "e1c436666669c069c33759dd1ce29821c16f3c17a382e27d008b2f0be3f1c8fc"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "package:current10_resident",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image10_wbuf36_resident_30mhz\\weight_buffer.json",
+        "bytes": 736,
+        "sha256": "ad5aff6e943a235d155bef01f2f1cfa28f8826405c910c96fcca63ff33d5ea49"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\packages\\current10_resident\\weight_buffer.json",
+        "bytes": 736,
+        "sha256": "ad5aff6e943a235d155bef01f2f1cfa28f8826405c910c96fcca63ff33d5ea49"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "package:current10_resident",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image10_wbuf36_resident_30mhz\\utilization_placed.rpt",
+        "bytes": 12605,
+        "sha256": "815fdd7dff06dcb76617b13840ff190b55efb6d190af0031d1019a263abaa73a"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\packages\\current10_resident\\utilization_placed.rpt",
+        "bytes": 12605,
+        "sha256": "815fdd7dff06dcb76617b13840ff190b55efb6d190af0031d1019a263abaa73a"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "package:current10_resident",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image10_wbuf36_resident_30mhz\\timing_summary_routed.rpt",
+        "bytes": 392755,
+        "sha256": "7d73166acf5c753308aa2d97c393d14a8de40460bc52455da42693d1db441220"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\packages\\current10_resident\\timing_summary_routed.rpt",
+        "bytes": 392755,
+        "sha256": "7d73166acf5c753308aa2d97c393d14a8de40460bc52455da42693d1db441220"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "package:current10_resident",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image10_wbuf36_resident_30mhz\\image.bin",
+        "bytes": 28496,
+        "sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\packages\\current10_resident\\image.bin",
+        "bytes": 28496,
+        "sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "package:current10_resident",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image10_wbuf36_resident_30mhz\\image10.bin",
+        "bytes": 33152,
+        "sha256": "ee686aed385a7df6024efa4b3c34a0d069601b6fc16d3f38196471b386591ba5"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\packages\\current10_resident\\image10.bin",
+        "bytes": 33152,
+        "sha256": "ee686aed385a7df6024efa4b3c34a0d069601b6fc16d3f38196471b386591ba5"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "package:current10_resident",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image10_wbuf36_resident_30mhz\\kws.bin",
+        "bytes": 21644,
+        "sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\packages\\current10_resident\\kws.bin",
+        "bytes": 21644,
+        "sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "package:current10_resident",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image10_wbuf36_resident_30mhz\\kws_events.bin",
+        "bytes": 25789,
+        "sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\packages\\current10_resident\\kws_events.bin",
+        "bytes": 25789,
+        "sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "package:current10_resident",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image10_wbuf36_resident_30mhz\\cifar_input.txt",
+        "bytes": 6,
+        "sha256": "0f9d9a000b04147b2d6e31c2e6cb4a0d3d0ceaf6a9fd0e3d0e348d3b4f6476c2"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\packages\\current10_resident\\cifar_input.txt",
+        "bytes": 6,
+        "sha256": "0f9d9a000b04147b2d6e31c2e6cb4a0d3d0ceaf6a9fd0e3d0e348d3b4f6476c2"
+      },
+      "hash_matches": true
+    },
+    {
+      "role": "package:current10_resident",
+      "original": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image10_wbuf36_resident_30mhz\\cifar_input10.txt",
+        "bytes": 7,
+        "sha256": "e08e8f9eecc57824afd572df05951cd9f234cef0e8ad37bac9911d0e2bdd3657"
+      },
+      "prepared": {
+        "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\prepared\\packages\\current10_resident\\cifar_input10.txt",
+        "bytes": 7,
+        "sha256": "e08e8f9eecc57824afd572df05951cd9f234cef0e8ad37bac9911d0e2bdd3657"
+      },
+      "hash_matches": true
+    }
+  ],
+  "created_utc": "2026-12-08T07:31:54.659369+00:00"
+}

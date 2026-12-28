@@ -1,0 +1,21 @@
+{
+  "eight_source_recomputed_scores_match_day6": true,
+  "road_holdout_scores_match_archive": true,
+  "explicit_mio_dev_scores_match_task1": true,
+  "explicit_traffic_dev_scores_match_task1": true,
+  "road_dev_scores_match_task1": true,
+  "c_python_road_predictions_equal": true,
+  "c_python_rows": 49255,
+  "cifar10_generic_prediction_unchanged": true,
+  "cifar101_generic_prediction_unchanged": true,
+  "cifar102_generic_prediction_unchanged": true,
+  "stl10_generic_prediction_unchanged": true,
+  "coco_generic_prediction_unchanged": true,
+  "open_images_test_generic_prediction_unchanged": true,
+  "open_images_validation_generic_prediction_unchanged": true,
+  "cinic10_imagenet_generic_prediction_unchanged": true,
+  "road_firmware_larger_than_generic": true,
+  "road_stack_positive": true,
+  "no_vehicle_group_available": false,
+  "all_passed": true
+}

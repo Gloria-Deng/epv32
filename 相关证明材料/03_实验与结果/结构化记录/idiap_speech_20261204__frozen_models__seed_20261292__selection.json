@@ -1,0 +1,45 @@
+{
+  "rooms": {
+    "Edinburgh": 1,
+    "Idiap": 0,
+    "TNO": 0
+  },
+  "command": [
+    [
+      1,
+      2,
+      2,
+      0
+    ],
+    [
+      -6,
+      -2,
+      0,
+      0
+    ],
+    [
+      -5,
+      -1,
+      -2,
+      0
+    ]
+  ],
+  "room_false_delta": {
+    "Edinburgh": -3,
+    "Idiap": 3,
+    "TNO": -3
+  },
+  "idiap_far_delta": 0,
+  "idiap_short_delta": 0,
+  "epoch": 2,
+  "mix": 0.125,
+  "rank": [
+    -21,
+    -3,
+    0,
+    0,
+    1,
+    1,
+    3
+  ]
+}

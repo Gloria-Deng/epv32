@@ -1,0 +1,4 @@
+source,date,frames,candidates,unmatched_candidates_legacy,unmatched_candidates_full,frames_with_overlapping_candidates
+mio,unknown,108,2605,1566,1566,90
+traffic,2023-10-27,10,0,0,0,0
+traffic,2023-11-01,34,380,380,140,25

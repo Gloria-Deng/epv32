@@ -1,0 +1,8 @@
+input,kind,label,target,target_confirmed,cycles,scores
+uav0000278_00001_v_0000699.jpg,image10,truck,truck,True,48937,-13 25 -34 -28 -36 -33 -41 -28 -15 28
+004ae714_nohash_0.wav,kws,yes,,,39196,-9 -8 0 -4 -14 -17 -5 -8 -9 2 -19 -3
+frame_000021_jpg.rf.1b0269bf7d685a74fedfb28fe8b2961c.jpg,image10,truck,truck,True,48937,-7 8 -37 -41 -22 -42 -56 -11 -19 11
+M0203_000335.jpg,image10,truck,truck,True,48935,-28 10 -6 -21 -38 -25 -23 -38 -27 20
+uav0000268_05773_v_0000049.jpg,image10,truck,truck,False,48937,3 17 -27 -32 -31 -37 -32 -26 0 24
+uav0000278_00001_v_0000699.jpg,image10,truck,truck,True,48937,-13 25 -34 -28 -36 -33 -41 -28 -15 28
+uav0000138_00000_v_0000001.jpg,image10,automobile,car,True,48943,0 25 -28 -40 -37 -56 -41 -44 -8 24

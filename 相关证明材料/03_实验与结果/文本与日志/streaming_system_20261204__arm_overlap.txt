@@ -1,0 +1,8 @@
+standard_mel=0 noise_reduction=0 reuse=0 windows=192 compared_values=98304 fft_frames=6144 mean_ms=8.1023 median_ms=7.8510 p95_ms=8.8738
+standard_mel=0 noise_reduction=0 reuse=1 windows=192 compared_values=98304 fft_frames=4821 mean_ms=5.4703 median_ms=5.3802 p95_ms=5.9652
+standard_mel=0 noise_reduction=1 reuse=0 windows=192 compared_values=98304 fft_frames=6144 mean_ms=10.6233 median_ms=10.3583 p95_ms=11.7811
+standard_mel=0 noise_reduction=1 reuse=1 windows=192 compared_values=98304 fft_frames=4821 mean_ms=7.8307 median_ms=7.6366 p95_ms=8.4266
+standard_mel=1 noise_reduction=0 reuse=0 windows=192 compared_values=98304 fft_frames=6144 mean_ms=8.5066 median_ms=8.1727 p95_ms=9.3316
+standard_mel=1 noise_reduction=0 reuse=1 windows=192 compared_values=98304 fft_frames=4821 mean_ms=6.3827 median_ms=6.2845 p95_ms=6.8256
+standard_mel=1 noise_reduction=1 reuse=0 windows=192 compared_values=98304 fft_frames=6144 mean_ms=10.7334 median_ms=10.7087 p95_ms=11.5070
+standard_mel=1 noise_reduction=1 reuse=1 windows=192 compared_values=98304 fft_frames=4821 mean_ms=8.5027 median_ms=8.4310 p95_ms=8.7728

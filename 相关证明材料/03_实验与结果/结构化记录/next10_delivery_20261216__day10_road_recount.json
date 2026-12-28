@@ -1,0 +1,33 @@
+{
+  "rows": 333,
+  "frames": 241,
+  "table1": {
+    "not_selected": 311,
+    "selected_auto_wrong": 13,
+    "selected_auto_correct": 9
+  },
+  "table2": {
+    "not_selected_manual_wrong": 287,
+    "not_selected_manual_correct": 24,
+    "selected_manual_wrong": 18,
+    "selected_manual_correct": 4
+  },
+  "table3": {
+    "both_wrong": 298,
+    "manual_only": 20,
+    "both_correct": 8,
+    "auto_only": 7
+  },
+  "attribution": {
+    "no_suitable_candidate": 293,
+    "candidate_exists_but_other_box_selected": 6,
+    "candidate_exists_but_full_image": 12,
+    "selected": 22
+  },
+  "reorder_targets": 3,
+  "reorder_frames": 3,
+  "archived_correct": 13,
+  "manual_correct": 28,
+  "auto_correct_by_class_name": 15,
+  "auto_correct_not_selected": 6
+}

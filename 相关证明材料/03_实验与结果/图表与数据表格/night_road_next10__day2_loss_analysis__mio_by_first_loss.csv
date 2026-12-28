@@ -1,0 +1,9 @@
+legacy_first_loss_stage,targets,with_suitable_candidate,selected,selected_and_correct,raw_vehicle_score_median,scaled_short_side_median,first_loss
+candidate_below_crop_threshold,8,8,0,0,0.1363355168060858,105.57248384118192,"{""candidate_below_crop_threshold"": 8}"
+formal_priority_selected_other,6,6,0,0,0.2956401462718823,98.07017543859651,"{""formal_priority_selected_other"": 6}"
+no_anchor_iou_050,20,0,0,0,0.0,123.7280701754386,"{""no_anchor_iou_050"": 20}"
+outside_search_area,6,0,0,0,0.0,32.5,"{""outside_search_area"": 6}"
+selected_classification_wrong,22,22,22,0,0.4325230249872174,119.73684210526318,"{""selected_classification_wrong"": 22}"
+selected_correct,10,10,10,10,0.5466813733435245,87.80701754385966,"{""selected_correct"": 10}"
+selection_owner_mismatch,1,1,0,0,0.2174071412451255,67.28070175438597,"{""selection_owner_mismatch"": 1}"
+vehicle_score_below_0.10,35,0,0,0,0.018040681650680845,157.3684210526316,"{""vehicle_score_below_0.10"": 35}"

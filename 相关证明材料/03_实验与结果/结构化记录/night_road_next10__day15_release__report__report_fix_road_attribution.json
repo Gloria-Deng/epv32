@@ -1,0 +1,24 @@
+{
+  "formal": {
+    "combo": "oldloc_oldcls",
+    "bdd_vehicle_frames": 16,
+    "reported_vehicle_frames": 7,
+    "vehicle_targets": 105,
+    "selected_and_correct_targets": 2,
+    "truck_tracks": 22,
+    "correct_truck_tracks": 0,
+    "per_image_source": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day14_road_scoring\\per_image_unique.csv",
+    "per_target_source": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day14_road_scoring\\per_target_unique.csv"
+  },
+  "integer_candidate": {
+    "combo": "oldloc_integer",
+    "bdd_vehicle_frames": 16,
+    "reported_vehicle_frames": 5,
+    "vehicle_targets": 105,
+    "selected_and_correct_targets": 3,
+    "truck_tracks": 22,
+    "correct_truck_tracks": 0,
+    "per_image_source": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day14_road_scoring\\integer_rule_per_image.csv",
+    "per_target_source": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day14_road_scoring\\integer_rule_per_target.csv"
+  }
+}

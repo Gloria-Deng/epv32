@@ -1,0 +1,2 @@
+car_weight_equal True
+car_bias_equal True

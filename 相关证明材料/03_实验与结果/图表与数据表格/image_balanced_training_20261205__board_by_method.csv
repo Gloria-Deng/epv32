@@ -1,0 +1,322 @@
+source,label,images,from_model,to_model,before_correct,after_correct,gained,lost
+CIFAR-10,all,10000,small_ordinary,small_projected,5910,5882,217,245
+CIFAR-10,all,10000,road_ordinary,road_projected,5874,5817,254,311
+CIFAR-10,all,10000,road_ordinary,calibrated,5874,5855,239,258
+CIFAR-10,airplane,1000,small_ordinary,small_projected,627,604,8,31
+CIFAR-10,airplane,1000,road_ordinary,road_projected,610,612,18,16
+CIFAR-10,airplane,1000,road_ordinary,calibrated,610,656,46,0
+CIFAR-10,automobile,1000,small_ordinary,small_projected,699,707,27,19
+CIFAR-10,automobile,1000,road_ordinary,road_projected,666,703,45,8
+CIFAR-10,automobile,1000,road_ordinary,calibrated,666,643,0,23
+CIFAR-10,bird,1000,small_ordinary,small_projected,456,453,25,28
+CIFAR-10,bird,1000,road_ordinary,road_projected,450,431,24,43
+CIFAR-10,bird,1000,road_ordinary,calibrated,450,376,2,76
+CIFAR-10,cat,1000,small_ordinary,small_projected,407,396,24,35
+CIFAR-10,cat,1000,road_ordinary,road_projected,430,445,44,29
+CIFAR-10,cat,1000,road_ordinary,calibrated,430,356,0,74
+CIFAR-10,deer,1000,small_ordinary,small_projected,531,525,24,30
+CIFAR-10,deer,1000,road_ordinary,road_projected,511,508,33,36
+CIFAR-10,deer,1000,road_ordinary,calibrated,511,590,81,2
+CIFAR-10,dog,1000,small_ordinary,small_projected,516,501,24,39
+CIFAR-10,dog,1000,road_ordinary,road_projected,463,418,11,56
+CIFAR-10,dog,1000,road_ordinary,calibrated,463,458,31,36
+CIFAR-10,frog,1000,small_ordinary,small_projected,676,682,18,12
+CIFAR-10,frog,1000,road_ordinary,road_projected,671,695,37,13
+CIFAR-10,frog,1000,road_ordinary,calibrated,671,686,26,11
+CIFAR-10,horse,1000,small_ordinary,small_projected,627,644,27,10
+CIFAR-10,horse,1000,road_ordinary,road_projected,670,637,9,42
+CIFAR-10,horse,1000,road_ordinary,calibrated,670,664,12,18
+CIFAR-10,ship,1000,small_ordinary,small_projected,692,699,20,13
+CIFAR-10,ship,1000,road_ordinary,road_projected,688,676,18,30
+CIFAR-10,ship,1000,road_ordinary,calibrated,688,676,6,18
+CIFAR-10,truck,1000,small_ordinary,small_projected,679,671,20,28
+CIFAR-10,truck,1000,road_ordinary,road_projected,715,692,15,38
+CIFAR-10,truck,1000,road_ordinary,calibrated,715,750,35,0
+CIFAR-10.1,all,2000,small_ordinary,small_projected,936,937,46,45
+CIFAR-10.1,all,2000,road_ordinary,road_projected,938,932,53,59
+CIFAR-10.1,all,2000,road_ordinary,calibrated,938,935,58,61
+CIFAR-10.1,airplane,200,small_ordinary,small_projected,88,81,1,8
+CIFAR-10.1,airplane,200,road_ordinary,road_projected,80,83,7,4
+CIFAR-10.1,airplane,200,road_ordinary,calibrated,80,91,11,0
+CIFAR-10.1,automobile,200,small_ordinary,small_projected,89,92,7,4
+CIFAR-10.1,automobile,200,road_ordinary,road_projected,84,94,12,2
+CIFAR-10.1,automobile,200,road_ordinary,calibrated,84,79,2,7
+CIFAR-10.1,bird,200,small_ordinary,small_projected,75,71,3,7
+CIFAR-10.1,bird,200,road_ordinary,road_projected,70,67,2,5
+CIFAR-10.1,bird,200,road_ordinary,calibrated,70,62,1,9
+CIFAR-10.1,cat,200,small_ordinary,small_projected,73,75,7,5
+CIFAR-10.1,cat,200,road_ordinary,road_projected,78,82,9,5
+CIFAR-10.1,cat,200,road_ordinary,calibrated,78,64,0,14
+CIFAR-10.1,deer,200,small_ordinary,small_projected,88,84,3,7
+CIFAR-10.1,deer,200,road_ordinary,road_projected,82,77,4,9
+CIFAR-10.1,deer,200,road_ordinary,calibrated,82,97,16,1
+CIFAR-10.1,dog,200,small_ordinary,small_projected,95,96,6,5
+CIFAR-10.1,dog,200,road_ordinary,road_projected,92,86,5,11
+CIFAR-10.1,dog,200,road_ordinary,calibrated,92,82,2,12
+CIFAR-10.1,frog,200,small_ordinary,small_projected,106,110,6,2
+CIFAR-10.1,frog,200,road_ordinary,road_projected,109,114,9,4
+CIFAR-10.1,frog,200,road_ordinary,calibrated,109,112,8,5
+CIFAR-10.1,horse,200,small_ordinary,small_projected,95,100,6,1
+CIFAR-10.1,horse,200,road_ordinary,road_projected,107,99,0,8
+CIFAR-10.1,horse,200,road_ordinary,calibrated,107,106,5,6
+CIFAR-10.1,ship,200,small_ordinary,small_projected,119,120,3,2
+CIFAR-10.1,ship,200,road_ordinary,road_projected,123,118,0,5
+CIFAR-10.1,ship,200,road_ordinary,calibrated,123,117,1,7
+CIFAR-10.1,truck,200,small_ordinary,small_projected,108,108,4,4
+CIFAR-10.1,truck,200,road_ordinary,road_projected,113,112,5,6
+CIFAR-10.1,truck,200,road_ordinary,calibrated,113,125,12,0
+CIFAR-10.2,all,2000,small_ordinary,small_projected,972,977,53,48
+CIFAR-10.2,all,2000,road_ordinary,road_projected,967,971,68,64
+CIFAR-10.2,all,2000,road_ordinary,calibrated,967,945,38,60
+CIFAR-10.2,airplane,200,small_ordinary,small_projected,77,71,3,9
+CIFAR-10.2,airplane,200,road_ordinary,road_projected,69,76,11,4
+CIFAR-10.2,airplane,200,road_ordinary,calibrated,69,79,10,0
+CIFAR-10.2,automobile,200,small_ordinary,small_projected,117,116,3,4
+CIFAR-10.2,automobile,200,road_ordinary,road_projected,111,117,9,3
+CIFAR-10.2,automobile,200,road_ordinary,calibrated,111,105,1,7
+CIFAR-10.2,bird,200,small_ordinary,small_projected,71,71,6,6
+CIFAR-10.2,bird,200,road_ordinary,road_projected,65,68,8,5
+CIFAR-10.2,bird,200,road_ordinary,calibrated,65,51,2,16
+CIFAR-10.2,cat,200,small_ordinary,small_projected,72,61,3,14
+CIFAR-10.2,cat,200,road_ordinary,road_projected,68,80,17,5
+CIFAR-10.2,cat,200,road_ordinary,calibrated,68,56,0,12
+CIFAR-10.2,deer,200,small_ordinary,small_projected,88,88,3,3
+CIFAR-10.2,deer,200,road_ordinary,road_projected,87,83,3,7
+CIFAR-10.2,deer,200,road_ordinary,calibrated,87,97,10,0
+CIFAR-10.2,dog,200,small_ordinary,small_projected,120,128,9,1
+CIFAR-10.2,dog,200,road_ordinary,road_projected,109,108,9,10
+CIFAR-10.2,dog,200,road_ordinary,calibrated,109,102,2,9
+CIFAR-10.2,frog,200,small_ordinary,small_projected,94,97,5,2
+CIFAR-10.2,frog,200,road_ordinary,road_projected,95,99,6,2
+CIFAR-10.2,frog,200,road_ordinary,calibrated,95,101,8,2
+CIFAR-10.2,horse,200,small_ordinary,small_projected,108,118,12,2
+CIFAR-10.2,horse,200,road_ordinary,road_projected,125,111,0,14
+CIFAR-10.2,horse,200,road_ordinary,calibrated,125,117,1,9
+CIFAR-10.2,ship,200,small_ordinary,small_projected,115,117,4,2
+CIFAR-10.2,ship,200,road_ordinary,road_projected,117,114,2,5
+CIFAR-10.2,ship,200,road_ordinary,calibrated,117,115,2,4
+CIFAR-10.2,truck,200,small_ordinary,small_projected,110,110,5,5
+CIFAR-10.2,truck,200,road_ordinary,road_projected,121,115,3,9
+CIFAR-10.2,truck,200,road_ordinary,calibrated,121,122,2,1
+STL-10,all,7200,small_ordinary,small_projected,3748,3715,143,176
+STL-10,all,7200,road_ordinary,road_projected,3730,3624,161,267
+STL-10,all,7200,road_ordinary,calibrated,3730,3710,141,161
+STL-10,airplane,800,small_ordinary,small_projected,512,496,10,26
+STL-10,airplane,800,road_ordinary,road_projected,489,492,17,14
+STL-10,airplane,800,road_ordinary,calibrated,489,518,29,0
+STL-10,automobile,800,small_ordinary,small_projected,643,643,12,12
+STL-10,automobile,800,road_ordinary,road_projected,632,654,27,5
+STL-10,automobile,800,road_ordinary,calibrated,632,622,4,14
+STL-10,bird,800,small_ordinary,small_projected,292,293,21,20
+STL-10,bird,800,road_ordinary,road_projected,285,282,16,19
+STL-10,bird,800,road_ordinary,calibrated,285,247,1,39
+STL-10,cat,800,small_ordinary,small_projected,219,210,20,29
+STL-10,cat,800,road_ordinary,road_projected,228,239,39,28
+STL-10,cat,800,road_ordinary,calibrated,228,167,0,61
+STL-10,deer,800,small_ordinary,small_projected,409,393,12,28
+STL-10,deer,800,road_ordinary,road_projected,382,383,22,21
+STL-10,deer,800,road_ordinary,calibrated,382,429,47,0
+STL-10,dog,800,small_ordinary,small_projected,261,260,21,22
+STL-10,dog,800,road_ordinary,road_projected,222,192,23,53
+STL-10,dog,800,road_ordinary,calibrated,222,216,16,22
+STL-10,horse,800,small_ordinary,small_projected,431,445,25,11
+STL-10,horse,800,road_ordinary,road_projected,462,423,5,44
+STL-10,horse,800,road_ordinary,calibrated,462,462,13,13
+STL-10,ship,800,small_ordinary,small_projected,576,577,9,8
+STL-10,ship,800,road_ordinary,road_projected,580,553,4,31
+STL-10,ship,800,road_ordinary,calibrated,580,571,2,11
+STL-10,truck,800,small_ordinary,small_projected,405,398,13,20
+STL-10,truck,800,road_ordinary,road_projected,450,406,8,52
+STL-10,truck,800,road_ordinary,calibrated,450,478,29,1
+COCO,all,269,small_ordinary,small_projected,108,114,10,4
+COCO,all,269,road_ordinary,road_projected,113,108,3,8
+COCO,all,269,road_ordinary,calibrated,113,100,3,16
+COCO,airplane,29,small_ordinary,small_projected,23,24,2,1
+COCO,airplane,29,road_ordinary,road_projected,23,24,1,0
+COCO,airplane,29,road_ordinary,calibrated,23,23,0,0
+COCO,automobile,48,small_ordinary,small_projected,26,29,3,0
+COCO,automobile,48,road_ordinary,road_projected,29,29,1,1
+COCO,automobile,48,road_ordinary,calibrated,29,22,0,7
+COCO,bird,48,small_ordinary,small_projected,17,18,2,1
+COCO,bird,48,road_ordinary,road_projected,16,15,0,1
+COCO,bird,48,road_ordinary,calibrated,16,13,1,4
+COCO,cat,48,small_ordinary,small_projected,13,14,1,0
+COCO,cat,48,road_ordinary,road_projected,13,13,1,1
+COCO,cat,48,road_ordinary,calibrated,13,10,0,3
+COCO,dog,48,small_ordinary,small_projected,15,15,1,1
+COCO,dog,48,road_ordinary,road_projected,13,11,0,2
+COCO,dog,48,road_ordinary,calibrated,13,13,2,2
+COCO,truck,48,small_ordinary,small_projected,14,14,1,1
+COCO,truck,48,road_ordinary,road_projected,19,16,0,3
+COCO,truck,48,road_ordinary,calibrated,19,19,0,0
+Open Images test,all,512,small_ordinary,small_projected,226,225,12,13
+Open Images test,all,512,road_ordinary,road_projected,228,233,18,13
+Open Images test,all,512,road_ordinary,calibrated,228,210,6,24
+Open Images test,automobile,128,small_ordinary,small_projected,96,97,4,3
+Open Images test,automobile,128,road_ordinary,road_projected,90,101,11,0
+Open Images test,automobile,128,road_ordinary,calibrated,90,81,0,9
+Open Images test,cat,128,small_ordinary,small_projected,45,45,3,3
+Open Images test,cat,128,road_ordinary,road_projected,49,54,6,1
+Open Images test,cat,128,road_ordinary,calibrated,49,39,0,10
+Open Images test,dog,128,small_ordinary,small_projected,43,42,1,2
+Open Images test,dog,128,road_ordinary,road_projected,41,35,0,6
+Open Images test,dog,128,road_ordinary,calibrated,41,37,1,5
+Open Images test,truck,128,small_ordinary,small_projected,42,41,4,5
+Open Images test,truck,128,road_ordinary,road_projected,48,43,1,6
+Open Images test,truck,128,road_ordinary,calibrated,48,53,5,0
+Open Images validation,all,384,small_ordinary,small_projected,192,190,6,8
+Open Images validation,all,384,road_ordinary,road_projected,194,195,19,18
+Open Images validation,all,384,road_ordinary,calibrated,194,186,7,15
+Open Images validation,automobile,96,small_ordinary,small_projected,70,71,2,1
+Open Images validation,automobile,96,road_ordinary,road_projected,67,70,6,3
+Open Images validation,automobile,96,road_ordinary,calibrated,67,64,1,4
+Open Images validation,cat,96,small_ordinary,small_projected,38,37,3,4
+Open Images validation,cat,96,road_ordinary,road_projected,41,42,4,3
+Open Images validation,cat,96,road_ordinary,calibrated,41,31,0,10
+Open Images validation,dog,96,small_ordinary,small_projected,37,37,1,1
+Open Images validation,dog,96,road_ordinary,road_projected,31,32,6,5
+Open Images validation,dog,96,road_ordinary,calibrated,31,32,2,1
+Open Images validation,truck,96,small_ordinary,small_projected,47,45,0,2
+Open Images validation,truck,96,road_ordinary,road_projected,55,51,3,7
+Open Images validation,truck,96,road_ordinary,calibrated,55,59,4,0
+CINIC-10 ImageNet,all,1280,small_ordinary,small_projected,582,570,21,33
+CINIC-10 ImageNet,all,1280,road_ordinary,road_projected,578,575,31,34
+CINIC-10 ImageNet,all,1280,road_ordinary,calibrated,578,554,18,42
+CINIC-10 ImageNet,airplane,128,small_ordinary,small_projected,85,84,1,2
+CINIC-10 ImageNet,airplane,128,road_ordinary,road_projected,82,81,1,2
+CINIC-10 ImageNet,airplane,128,road_ordinary,calibrated,82,87,5,0
+CINIC-10 ImageNet,automobile,128,small_ordinary,small_projected,72,71,2,3
+CINIC-10 ImageNet,automobile,128,road_ordinary,road_projected,70,72,5,3
+CINIC-10 ImageNet,automobile,128,road_ordinary,calibrated,70,64,0,6
+CINIC-10 ImageNet,bird,128,small_ordinary,small_projected,41,38,1,4
+CINIC-10 ImageNet,bird,128,road_ordinary,road_projected,40,42,3,1
+CINIC-10 ImageNet,bird,128,road_ordinary,calibrated,40,31,0,9
+CINIC-10 ImageNet,cat,128,small_ordinary,small_projected,38,35,2,5
+CINIC-10 ImageNet,cat,128,road_ordinary,road_projected,39,45,8,2
+CINIC-10 ImageNet,cat,128,road_ordinary,calibrated,39,27,0,12
+CINIC-10 ImageNet,deer,128,small_ordinary,small_projected,43,44,3,2
+CINIC-10 ImageNet,deer,128,road_ordinary,road_projected,44,46,4,2
+CINIC-10 ImageNet,deer,128,road_ordinary,calibrated,44,49,5,0
+CINIC-10 ImageNet,dog,128,small_ordinary,small_projected,47,47,4,4
+CINIC-10 ImageNet,dog,128,road_ordinary,road_projected,42,37,4,9
+CINIC-10 ImageNet,dog,128,road_ordinary,calibrated,42,39,3,6
+CINIC-10 ImageNet,frog,128,small_ordinary,small_projected,84,83,2,3
+CINIC-10 ImageNet,frog,128,road_ordinary,road_projected,82,84,3,1
+CINIC-10 ImageNet,frog,128,road_ordinary,calibrated,82,82,3,3
+CINIC-10 ImageNet,horse,128,small_ordinary,small_projected,61,62,2,1
+CINIC-10 ImageNet,horse,128,road_ordinary,road_projected,62,59,0,3
+CINIC-10 ImageNet,horse,128,road_ordinary,calibrated,62,59,0,3
+CINIC-10 ImageNet,ship,128,small_ordinary,small_projected,44,45,3,2
+CINIC-10 ImageNet,ship,128,road_ordinary,road_projected,46,43,1,4
+CINIC-10 ImageNet,ship,128,road_ordinary,calibrated,46,44,1,3
+CINIC-10 ImageNet,truck,128,small_ordinary,small_projected,67,61,1,7
+CINIC-10 ImageNet,truck,128,road_ordinary,road_projected,71,66,2,7
+CINIC-10 ImageNet,truck,128,road_ordinary,calibrated,71,72,1,0
+NICO++ outdoor,all,1268,small_ordinary,small_projected,212,216,20,16
+NICO++ outdoor,all,1268,road_ordinary,road_projected,220,215,18,23
+NICO++ outdoor,all,1268,road_ordinary,calibrated,220,198,5,27
+NICO++ outdoor,automobile,400,small_ordinary,small_projected,48,52,8,4
+NICO++ outdoor,automobile,400,road_ordinary,road_projected,49,57,12,4
+NICO++ outdoor,automobile,400,road_ordinary,calibrated,49,45,1,5
+NICO++ outdoor,cat,197,small_ordinary,small_projected,49,47,2,4
+NICO++ outdoor,cat,197,road_ordinary,road_projected,50,49,4,5
+NICO++ outdoor,cat,197,road_ordinary,calibrated,50,37,0,13
+NICO++ outdoor,dog,447,small_ordinary,small_projected,25,24,3,4
+NICO++ outdoor,dog,447,road_ordinary,road_projected,20,15,1,6
+NICO++ outdoor,dog,447,road_ordinary,calibrated,20,12,0,8
+NICO++ outdoor,truck,224,small_ordinary,small_projected,90,93,7,4
+NICO++ outdoor,truck,224,road_ordinary,road_projected,101,94,1,8
+NICO++ outdoor,truck,224,road_ordinary,calibrated,101,104,4,1
+COCO full scenes,all,194,small_ordinary,small_projected,37,37,5,5
+COCO full scenes,all,194,road_ordinary,road_projected,40,39,5,6
+COCO full scenes,all,194,road_ordinary,calibrated,40,34,2,8
+COCO full scenes,automobile,74,small_ordinary,small_projected,12,11,3,4
+COCO full scenes,automobile,74,road_ordinary,road_projected,10,11,2,1
+COCO full scenes,automobile,74,road_ordinary,calibrated,10,10,1,1
+COCO full scenes,cat,48,small_ordinary,small_projected,10,10,0,0
+COCO full scenes,cat,48,road_ordinary,road_projected,13,12,2,3
+COCO full scenes,cat,48,road_ordinary,calibrated,13,7,0,6
+COCO full scenes,dog,44,small_ordinary,small_projected,4,4,0,0
+COCO full scenes,dog,44,road_ordinary,road_projected,5,5,1,1
+COCO full scenes,dog,44,road_ordinary,calibrated,5,4,0,1
+COCO full scenes,truck,28,small_ordinary,small_projected,11,12,2,1
+COCO full scenes,truck,28,road_ordinary,road_projected,12,11,0,1
+COCO full scenes,truck,28,road_ordinary,calibrated,12,13,1,0
+Open Images full scenes,all,470,small_ordinary,small_projected,167,166,11,12
+Open Images full scenes,all,470,road_ordinary,road_projected,167,160,13,20
+Open Images full scenes,all,470,road_ordinary,calibrated,167,148,3,22
+Open Images full scenes,automobile,144,small_ordinary,small_projected,72,71,2,3
+Open Images full scenes,automobile,144,road_ordinary,road_projected,69,72,6,3
+Open Images full scenes,automobile,144,road_ordinary,calibrated,69,66,1,4
+Open Images full scenes,cat,93,small_ordinary,small_projected,40,39,3,4
+Open Images full scenes,cat,93,road_ordinary,road_projected,43,44,5,4
+Open Images full scenes,cat,93,road_ordinary,calibrated,43,34,0,9
+Open Images full scenes,dog,144,small_ordinary,small_projected,24,25,4,3
+Open Images full scenes,dog,144,road_ordinary,road_projected,22,16,2,8
+Open Images full scenes,dog,144,road_ordinary,calibrated,22,13,0,9
+Open Images full scenes,truck,89,small_ordinary,small_projected,31,31,2,2
+Open Images full scenes,truck,89,road_ordinary,road_projected,33,28,0,5
+Open Images full scenes,truck,89,road_ordinary,calibrated,33,35,2,0
+KITTI road,all,210,small_ordinary,small_projected,66,69,10,7
+KITTI road,all,210,road_ordinary,road_projected,72,75,10,7
+KITTI road,all,210,road_ordinary,calibrated,72,73,3,2
+KITTI road,automobile,128,small_ordinary,small_projected,43,43,4,4
+KITTI road,automobile,128,road_ordinary,road_projected,36,43,8,1
+KITTI road,automobile,128,road_ordinary,calibrated,36,35,1,2
+KITTI road,truck,82,small_ordinary,small_projected,23,26,6,3
+KITTI road,truck,82,road_ordinary,road_projected,36,32,2,6
+KITTI road,truck,82,road_ordinary,calibrated,36,38,2,0
+FishEye8K,all,105,small_ordinary,small_projected,33,38,5,0
+FishEye8K,all,105,road_ordinary,road_projected,31,38,8,1
+FishEye8K,all,105,road_ordinary,calibrated,31,33,3,1
+FishEye8K,automobile,80,small_ordinary,small_projected,27,29,2,0
+FishEye8K,automobile,80,road_ordinary,road_projected,27,29,3,1
+FishEye8K,automobile,80,road_ordinary,calibrated,27,26,0,1
+FishEye8K,truck,25,small_ordinary,small_projected,6,9,3,0
+FishEye8K,truck,25,road_ordinary,road_projected,4,9,5,0
+FishEye8K,truck,25,road_ordinary,calibrated,4,7,3,0
+VisDrone,all,111,small_ordinary,small_projected,5,6,1,0
+VisDrone,all,111,road_ordinary,road_projected,7,5,0,2
+VisDrone,all,111,road_ordinary,calibrated,7,7,0,0
+VisDrone,automobile,80,small_ordinary,small_projected,5,6,1,0
+VisDrone,automobile,80,road_ordinary,road_projected,7,5,0,2
+VisDrone,automobile,80,road_ordinary,calibrated,7,7,0,0
+VisDrone,truck,31,small_ordinary,small_projected,0,0,0,0
+VisDrone,truck,31,road_ordinary,road_projected,0,0,0,0
+VisDrone,truck,31,road_ordinary,calibrated,0,0,0,0
+VisDrone validation,all,184,small_ordinary,small_projected,13,16,3,0
+VisDrone validation,all,184,road_ordinary,road_projected,15,15,2,2
+VisDrone validation,all,184,road_ordinary,calibrated,15,16,2,1
+VisDrone validation,automobile,164,small_ordinary,small_projected,8,11,3,0
+VisDrone validation,automobile,164,road_ordinary,road_projected,10,10,2,2
+VisDrone validation,automobile,164,road_ordinary,calibrated,10,10,1,1
+VisDrone validation,truck,20,small_ordinary,small_projected,5,5,0,0
+VisDrone validation,truck,20,road_ordinary,road_projected,5,5,0,0
+VisDrone validation,truck,20,road_ordinary,calibrated,5,6,1,0
+BDD100K previously tested,all,233,small_ordinary,small_projected,95,101,9,3
+BDD100K previously tested,all,233,road_ordinary,road_projected,95,104,16,7
+BDD100K previously tested,all,233,road_ordinary,calibrated,95,93,4,6
+BDD100K previously tested,automobile,137,small_ordinary,small_projected,62,66,6,2
+BDD100K previously tested,automobile,137,road_ordinary,road_projected,53,67,14,0
+BDD100K previously tested,automobile,137,road_ordinary,calibrated,53,48,0,5
+BDD100K previously tested,truck,96,small_ordinary,small_projected,33,35,3,1
+BDD100K previously tested,truck,96,road_ordinary,road_projected,42,37,2,7
+BDD100K previously tested,truck,96,road_ordinary,calibrated,42,45,4,1
+BDD100K new,all,292,small_ordinary,small_projected,132,132,8,8
+BDD100K new,all,292,road_ordinary,road_projected,124,146,30,8
+BDD100K new,all,292,road_ordinary,calibrated,124,128,10,6
+BDD100K new,automobile,180,small_ordinary,small_projected,74,78,7,3
+BDD100K new,automobile,180,road_ordinary,road_projected,62,87,26,1
+BDD100K new,automobile,180,road_ordinary,calibrated,62,57,1,6
+BDD100K new,truck,112,small_ordinary,small_projected,58,54,1,5
+BDD100K new,truck,112,road_ordinary,road_projected,62,59,4,7
+BDD100K new,truck,112,road_ordinary,calibrated,62,71,9,0
+A2D2,all,329,small_ordinary,small_projected,29,31,6,4
+A2D2,all,329,road_ordinary,road_projected,31,35,6,2
+A2D2,all,329,road_ordinary,calibrated,31,31,1,1
+A2D2,automobile,193,small_ordinary,small_projected,5,5,2,2
+A2D2,automobile,193,road_ordinary,road_projected,3,4,1,0
+A2D2,automobile,193,road_ordinary,calibrated,3,4,1,0
+A2D2,truck,136,small_ordinary,small_projected,24,26,4,2
+A2D2,truck,136,road_ordinary,road_projected,28,31,5,2
+A2D2,truck,136,road_ordinary,calibrated,28,27,0,1

@@ -1,0 +1,429 @@
+{
+  "assertions": [
+    {
+      "evidence": {
+        "dev__holdout": 0,
+        "train__dev": 0,
+        "train__holdout": 0
+      },
+      "name": "mio_split_ids_pairwise_disjoint",
+      "passed": true
+    },
+    {
+      "evidence": {
+        "source_rows": 1080,
+        "split_total": 1080
+      },
+      "name": "mio_photos_partitioned_exactly_once",
+      "passed": true
+    },
+    {
+      "evidence": {
+        "dev": {
+          "class_counts": {
+            "1": 54,
+            "9": 54
+          },
+          "total": 108
+        },
+        "holdout": {
+          "class_counts": {
+            "1": 54,
+            "9": 54
+          },
+          "total": 108
+        },
+        "train": {
+          "class_counts": {
+            "1": 432,
+            "9": 432
+          },
+          "total": 864
+        }
+      },
+      "name": "mio_all_splits_class_balanced",
+      "passed": true
+    },
+    {
+      "evidence": {
+        "dev__holdout": 0,
+        "train__dev": 0,
+        "train__holdout": 0
+      },
+      "name": "traffic_split_ids_pairwise_disjoint",
+      "passed": true
+    },
+    {
+      "evidence": {
+        "development": {
+          "excluded_rows": 444,
+          "input_rows": 518,
+          "marked_class_counts": {
+            "1": 44,
+            "9": 30
+          },
+          "marked_date_counts": {
+            "2023-10-27": 15,
+            "2023-11-01": 59
+          },
+          "marked_group_counts": {
+            "20231027": 15,
+            "20231101": 59
+          },
+          "marked_rows": 74,
+          "marked_source_counts": {
+            "TrafficNight": 74
+          },
+          "mode_counts": {
+            "automatic": 74,
+            "automatic_local": 74,
+            "automatic_tone": 74,
+            "locator_gamma": 74,
+            "marked": 74,
+            "marked_local": 74,
+            "marked_tone": 74
+          }
+        },
+        "held": {
+          "excluded_rows": 2904,
+          "input_rows": 3129,
+          "marked_class_counts": {
+            "1": 133,
+            "9": 92
+          },
+          "marked_date_counts": {
+            "2023-10-28": 80,
+            "2023-10-31": 70,
+            "2023-11-02": 75
+          },
+          "marked_group_counts": {
+            "20231028": 80,
+            "20231031": 70,
+            "20231102": 75
+          },
+          "marked_rows": 225,
+          "marked_source_counts": {
+            "TrafficNight": 225
+          },
+          "mode_counts": {
+            "automatic": 408,
+            "automatic_local": 408,
+            "automatic_tone": 408,
+            "dim_automatic": 39,
+            "dim_automatic_local": 39,
+            "dim_automatic_tone": 39,
+            "dim_locator_gamma": 39,
+            "dim_marked": 39,
+            "dim_marked_local": 39,
+            "dim_marked_tone": 39,
+            "locator_gamma": 408,
+            "marked": 408,
+            "marked_local": 408,
+            "marked_tone": 408
+          }
+        },
+        "training": {
+          "excluded_rows": 0,
+          "input_rows": 138,
+          "marked_class_counts": {
+            "1": 95,
+            "9": 43
+          },
+          "marked_date_counts": {
+            "2023-10-26": 41,
+            "2023-10-29": 97
+          },
+          "marked_group_counts": {
+            "20231026": 41,
+            "20231029": 97
+          },
+          "marked_rows": 138,
+          "marked_source_counts": {
+            "TrafficNight": 138
+          },
+          "mode_counts": {
+            "marked": 138
+          }
+        }
+      },
+      "name": "traffic_only_marked_views_retained",
+      "passed": true
+    },
+    {
+      "evidence": {
+        "known_date_sets": {
+          "dev": [
+            "2023-10-27",
+            "2023-11-01"
+          ],
+          "holdout": [
+            "2023-10-28",
+            "2023-10-31",
+            "2023-11-02"
+          ],
+          "train": [
+            "2023-10-26",
+            "2023-10-29"
+          ]
+        },
+        "pairwise_known_date_intersections": {
+          "dev__holdout": 0,
+          "train__dev": 0,
+          "train__holdout": 0
+        }
+      },
+      "name": "traffic_original_date_isolation_preserved",
+      "passed": true
+    }
+  ],
+  "mio": {
+    "all_splits_class_balanced": true,
+    "array_keys": {
+      "dev": [
+        "closeups",
+        "ids",
+        "images",
+        "labels"
+      ],
+      "holdout": [
+        "closeups",
+        "ids",
+        "images",
+        "labels"
+      ],
+      "train": [
+        "closeups",
+        "ids",
+        "images",
+        "labels"
+      ]
+    },
+    "pairwise_photo_id_intersections": {
+      "dev__holdout": 0,
+      "train__dev": 0,
+      "train__holdout": 0
+    },
+    "photo_partition_complete": true,
+    "source_class_counts": {
+      "1": 540,
+      "9": 540
+    },
+    "source_rows": 1080,
+    "split_counts": {
+      "dev": {
+        "class_counts": {
+          "1": 54,
+          "9": 54
+        },
+        "total": 108
+      },
+      "holdout": {
+        "class_counts": {
+          "1": 54,
+          "9": 54
+        },
+        "total": 108
+      },
+      "train": {
+        "class_counts": {
+          "1": 432,
+          "9": 432
+        },
+        "total": 864
+      }
+    }
+  },
+  "schema_version": 1,
+  "status": "passed",
+  "traffic": {
+    "array_keys": {
+      "dev": [
+        "dates",
+        "groups",
+        "ids",
+        "images",
+        "labels"
+      ],
+      "holdout": [
+        "dates",
+        "groups",
+        "ids",
+        "images",
+        "labels"
+      ],
+      "train": [
+        "dates",
+        "groups",
+        "ids",
+        "images",
+        "labels"
+      ]
+    },
+    "date_isolation_preserved": true,
+    "known_date_sets": {
+      "dev": [
+        "2023-10-27",
+        "2023-11-01"
+      ],
+      "holdout": [
+        "2023-10-28",
+        "2023-10-31",
+        "2023-11-02"
+      ],
+      "train": [
+        "2023-10-26",
+        "2023-10-29"
+      ]
+    },
+    "only_marked_views_retained": true,
+    "pairwise_id_intersections": {
+      "dev__holdout": 0,
+      "train__dev": 0,
+      "train__holdout": 0
+    },
+    "pairwise_known_date_intersections": {
+      "dev__holdout": 0,
+      "train__dev": 0,
+      "train__holdout": 0
+    },
+    "source_partitions": {
+      "development": {
+        "excluded_rows": 444,
+        "input_rows": 518,
+        "marked_class_counts": {
+          "1": 44,
+          "9": 30
+        },
+        "marked_date_counts": {
+          "2023-10-27": 15,
+          "2023-11-01": 59
+        },
+        "marked_group_counts": {
+          "20231027": 15,
+          "20231101": 59
+        },
+        "marked_rows": 74,
+        "marked_source_counts": {
+          "TrafficNight": 74
+        },
+        "mode_counts": {
+          "automatic": 74,
+          "automatic_local": 74,
+          "automatic_tone": 74,
+          "locator_gamma": 74,
+          "marked": 74,
+          "marked_local": 74,
+          "marked_tone": 74
+        }
+      },
+      "held": {
+        "excluded_rows": 2904,
+        "input_rows": 3129,
+        "marked_class_counts": {
+          "1": 133,
+          "9": 92
+        },
+        "marked_date_counts": {
+          "2023-10-28": 80,
+          "2023-10-31": 70,
+          "2023-11-02": 75
+        },
+        "marked_group_counts": {
+          "20231028": 80,
+          "20231031": 70,
+          "20231102": 75
+        },
+        "marked_rows": 225,
+        "marked_source_counts": {
+          "TrafficNight": 225
+        },
+        "mode_counts": {
+          "automatic": 408,
+          "automatic_local": 408,
+          "automatic_tone": 408,
+          "dim_automatic": 39,
+          "dim_automatic_local": 39,
+          "dim_automatic_tone": 39,
+          "dim_locator_gamma": 39,
+          "dim_marked": 39,
+          "dim_marked_local": 39,
+          "dim_marked_tone": 39,
+          "locator_gamma": 408,
+          "marked": 408,
+          "marked_local": 408,
+          "marked_tone": 408
+        }
+      },
+      "training": {
+        "excluded_rows": 0,
+        "input_rows": 138,
+        "marked_class_counts": {
+          "1": 95,
+          "9": 43
+        },
+        "marked_date_counts": {
+          "2023-10-26": 41,
+          "2023-10-29": 97
+        },
+        "marked_group_counts": {
+          "20231026": 41,
+          "20231029": 97
+        },
+        "marked_rows": 138,
+        "marked_source_counts": {
+          "TrafficNight": 138
+        },
+        "mode_counts": {
+          "marked": 138
+        }
+      }
+    },
+    "split_counts": {
+      "dev": {
+        "class_counts": {
+          "1": 44,
+          "9": 30
+        },
+        "date_counts": {
+          "2023-10-27": 15,
+          "2023-11-01": 59
+        },
+        "source_counts": {
+          "TrafficNight": 74
+        },
+        "total": 74
+      },
+      "holdout": {
+        "class_counts": {
+          "1": 133,
+          "9": 92
+        },
+        "date_counts": {
+          "2023-10-28": 80,
+          "2023-10-31": 70,
+          "2023-11-02": 75
+        },
+        "source_counts": {
+          "TrafficNight": 225
+        },
+        "total": 225
+      },
+      "train": {
+        "class_counts": {
+          "1": 95,
+          "9": 43
+        },
+        "date_counts": {
+          "2023-10-26": 41,
+          "2023-10-29": 97
+        },
+        "source_counts": {
+          "TrafficNight": 138
+        },
+        "total": 138
+      }
+    },
+    "total_excluded_rows": 3348,
+    "total_marked_rows": 437
+  }
+}

@@ -1,0 +1,4 @@
+model,recording,verified_windows,expected_windows,verified_scores,verified_events,complete
+official,IB4001.Array1-01,7120,7120,85440,1,1
+official,IN1002.Array1-01,9887,9887,118644,0,1
+official,EN2005a.Array1-01,14976,21657,179712,4,0

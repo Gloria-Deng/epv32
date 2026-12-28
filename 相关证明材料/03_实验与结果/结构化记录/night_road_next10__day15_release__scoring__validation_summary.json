@@ -1,0 +1,81 @@
+{
+  "all_passed": true,
+  "checks": {
+    "road_152_per_image_exact": true,
+    "road_624_per_target_exact": true,
+    "road_recomputed_152_exact": true,
+    "road_recomputed_624_exact": true,
+    "road_recomputed_all_passed": true,
+    "road_four_combo_values": true,
+    "road_order_invariance": {
+      "orders": [
+        "original",
+        "reversed",
+        "annotation_id_sorted"
+      ],
+      "per_image_rows": 152,
+      "per_target_rows": 624,
+      "per_image_differences": {
+        "reversed": 0,
+        "annotation_id_sorted": 0
+      },
+      "per_target_differences": {
+        "reversed": 0,
+        "annotation_id_sorted": 0
+      },
+      "correct_track_sets_equal": true,
+      "all_passed": true,
+      "correct_track_set_size": 15
+    },
+    "nat_host_24_per_image_exact": true,
+    "nat_host_48_per_target_exact": true,
+    "nat_board_48_rescored_exact": true,
+    "nat_both_configs_4_of_24": true,
+    "nat_order_invariance": {
+      "orders": [
+        "original",
+        "reversed",
+        "annotation_id_sorted"
+      ],
+      "per_image_rows": 24,
+      "per_target_rows": 48,
+      "per_image_differences": {
+        "reversed": 0,
+        "annotation_id_sorted": 0
+      },
+      "per_target_differences": {
+        "reversed": 0,
+        "annotation_id_sorted": 0
+      },
+      "correct_track_sets_equal": true,
+      "all_passed": true,
+      "correct_track_set_size": 8
+    },
+    "nat_real_candidates": {
+      "source": "actual frozen NAT2021 JPG files and the existing YOLOX locator",
+      "valid_candidate_rule": "confidence >= 0.20 and positive width/height, matching RoadPreparation",
+      "box_format": "xywh",
+      "frames": 12,
+      "candidate_rows": 180,
+      "all_one_to_one": true,
+      "multi_candidate_frames": 5,
+      "multi_candidate_image_ids": [
+        "nat2021_N01001_0000",
+        "nat2021_N01001_0002",
+        "nat2021_N01008_0000",
+        "nat2021_N01008_0002",
+        "nat2021_N05005_0000"
+      ],
+      "competing_truth_frames": 4,
+      "competing_truth_image_ids": [
+        "nat2021_N01001_0000",
+        "nat2021_N01001_0002",
+        "nat2021_N01008_0000",
+        "nat2021_N01008_0002"
+      ],
+      "overlapping_multi_truth_frames": 0,
+      "overlapping_multi_truth_image_ids": [],
+      "all_passed": true
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "all_passed": true,
+  "checks": {
+    "frozen_images_38": true,
+    "unique_images": true,
+    "official_sequences_12": true,
+    "bdd_sequences_8": true,
+    "visdrone_sequences_4": true,
+    "annotations_156": true,
+    "all_frozen": true,
+    "fitting_disabled": true,
+    "history_intersection_zero": true,
+    "local_images_and_hashes_match": true,
+    "per_image_152": true,
+    "per_target_624": true,
+    "board_checks_all_pass": true,
+    "board_no_errors": true,
+    "board_27_runs": true,
+    "candidate_bitstream_hash": true
+  },
+  "images": 38,
+  "sequences": 12,
+  "annotations": 156,
+  "board_runs": 27
+}

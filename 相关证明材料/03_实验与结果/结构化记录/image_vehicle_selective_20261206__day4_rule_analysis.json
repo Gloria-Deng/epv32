@@ -1,0 +1,622 @@
+{
+ "rule": "Use the vehicle head on an accepted crop with vehicle margin >= T, otherwise return the ordinary 10x10 balanced prediction on the photo.",
+ "threshold_selected_on": "development frames using the automatic aerial crop",
+ "chosen_T": 0,
+ "dev_sweep_annotated": [
+  {
+   "T": 0,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 10,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 20,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 30,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 40,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 50,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 60,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 70,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 80,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 90,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 100,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 110,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 120,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 130,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 140,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 150,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 160,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 170,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 180,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 190,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 200,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 210,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 220,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 230,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 240,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 250,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 260,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 270,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 280,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 290,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 300,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  }
+ ],
+ "dev_sweep_locator": [
+  {
+   "T": 0,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 10,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 20,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 30,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 40,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 50,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 60,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 70,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 80,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 90,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 100,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 110,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 120,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 130,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 140,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 150,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 160,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 170,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 180,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 190,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 200,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 210,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 220,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 230,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 240,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 250,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 260,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 270,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 280,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 290,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  },
+  {
+   "T": 300,
+   "coverage": 0.0,
+   "covered_correct": 0,
+   "auto_accuracy_pct": null,
+   "total_correct": 0,
+   "empty_misreported": 0,
+   "trucks_returned": 2
+  }
+ ],
+ "dev_at_T_annotated": {
+  "handed_back": 44,
+  "generic_correct": 0,
+  "empty_frames_returned": 16,
+  "trucks_returned": 2,
+  "frames": 44
+ },
+ "held_at_T_annotated": {
+  "auto_handled": 45,
+  "auto_correct": 26,
+  "handed_back": 196,
+  "generic_correct": 2,
+  "trucks_returned": 37,
+  "empty_frames_returned": 105,
+  "empty_frames_misreported": 14,
+  "empty_frames_auto": 14,
+  "frames": 241
+ },
+ "dev_at_T_locator": {
+  "handed_back": 44,
+  "generic_correct": 0,
+  "empty_frames_returned": 16,
+  "trucks_returned": 2,
+  "frames": 44
+ },
+ "held_at_T_locator": {
+  "auto_handled": 26,
+  "auto_correct": 11,
+  "handed_back": 215,
+  "generic_correct": 3,
+  "trucks_returned": 48,
+  "empty_frames_returned": 119,
+  "frames": 241
+ },
+ "held_by_source": {
+  "mio": {
+   "auto_handled": 24,
+   "auto_correct": 10,
+   "handed_back": 84,
+   "generic_correct": 3,
+   "trucks_returned": 42,
+   "empty_frames_returned": 37,
+   "frames": 108
+  },
+  "traffic": {
+   "handed_back": 131,
+   "generic_correct": 0,
+   "empty_frames_returned": 82,
+   "trucks_returned": 6,
+   "auto_handled": 2,
+   "auto_correct": 1,
+   "frames": 133
+  }
+ },
+ "note": "One primary target per frame. Generic scores use the actual 10x10 image entry, quadrant head and mirror at margin <= 10."
+}

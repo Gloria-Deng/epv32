@@ -1,0 +1,34 @@
+diff --git a/rtl/board/epv32_pynq_top.v b/results/bench/night_road_next10/day14_resident_weight_buffer/rtl/board/epv32_pynq_top.v
+index ec8f10f..95208d7 100644
+--- a/rtl/board/epv32_pynq_top.v
++++ b/results/bench/night_road_next10/day14_resident_weight_buffer/rtl/board/epv32_pynq_top.v
+@@ -5,7 +5,15 @@ module epv32_pynq_top #(
+   parameter FIRMWARE_HI = "firmware_hi.mem",
+   parameter HOST_FEATURES = 0,
+   parameter HOST_ADDR_WIDTH = 12,
+-  parameter EPV_ENABLE = 1
++  parameter EPV_ENABLE = 1,
++  parameter [31:0] WBUF0_BASE = 32'd0,
++  parameter [31:0] WBUF0_END = 32'd0,
++  parameter [31:0] WBUF1_BASE = 32'd0,
++  parameter [31:0] WBUF1_END = 32'd0,
++  parameter [31:0] WBUF2_BASE = 32'd0,
++  parameter [31:0] WBUF2_END = 32'd0,
++  parameter [31:0] WBUF3_BASE = 32'd0,
++  parameter [31:0] WBUF3_END = 32'd0
+ )(
+   input  wire        clk,
+   input  wire        axi_reset_n,
+@@ -25,7 +33,11 @@ module epv32_pynq_top #(
+   wire d_en, d_we, dec_ram, dec_uart, dec_timer, dec_sysc, irq_timer;
+   wire [5:0] dec_off;
+ 
+-  epv32_core #(.EPV_ENABLE(EPV_ENABLE), .MEM_SYNC(1), .RAM_WORDS(12288)) u_core (
++  epv32_core #(.EPV_ENABLE(EPV_ENABLE), .MEM_SYNC(1), .RAM_WORDS(12288),
++               .WBUF0_BASE(WBUF0_BASE), .WBUF0_END(WBUF0_END),
++               .WBUF1_BASE(WBUF1_BASE), .WBUF1_END(WBUF1_END),
++               .WBUF2_BASE(WBUF2_BASE), .WBUF2_END(WBUF2_END),
++               .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+     .clk(clk), .rst_n(rst_n),
+     .o_imem_addr(i_addr), .i_imem_rdata(i_rdata),
+     .o_dmem_addr(d_addr), .o_dmem_wdata(d_wdata), .o_dmem_be(d_be),

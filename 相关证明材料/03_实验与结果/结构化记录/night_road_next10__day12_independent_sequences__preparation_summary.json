@@ -1,0 +1,16 @@
+{
+  "bdd_label_archive": "E:\\codexproject\\night_independent_20261207\\bdd100k_labels.zip",
+  "bdd_image_archive_url": "http://128.32.162.150/bdd100k/bdd100k_images_100k.zip",
+  "bdd_image_archive_bytes": 5669071832,
+  "historical_bdd_sequences_scanned": 7220,
+  "historical_uavdt_groups_scanned": 38,
+  "night_road_catalog_rows": 39437,
+  "night_road_empty_vehicle_annotation_candidates": 477,
+  "unreferenced_train_empty_vehicle_annotation_candidates": 304,
+  "selected_no_vehicle_for_visual_review": 24,
+  "selected_vehicle_positive": 12,
+  "selected_positive_trucks": 87,
+  "confirmed_new_capture_sequences": 0,
+  "sequence_independence": "unverified; BDD UUID prefix is not an official video/drive identifier",
+  "fitting_allowed": 0
+}

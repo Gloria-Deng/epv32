@@ -1,0 +1,49 @@
+--- day11/epv32_wbuf36.v
++++ day12/epv32_wbuf36.v
+@@ -1,7 +1,6 @@
+ // Research-only 36-entry, group-local weight buffer.
+-// One entry is one 16-byte LVB result.  The first weight address in each
+-// output-channel group has low nibble 4'hc; all 36 vectors are contiguous
+-// at 16-byte strides.  A direct index replaces 36 parallel tag comparisons.
++// Vivado distributed-RAM coding: one synchronous write, one asynchronous read,
++// and a separate control process for the asynchronous reset and valid bits.
+ module epv32_wbuf36 (
+   input  wire        clk,
+   input  wire        rst_n,
+@@ -31,18 +30,24 @@
+   wire [5:0]  index = delta[9:4];
+   wire [5:0]  fill_index = fill_delta[9:4];
+   wire        offset_ok = (address[3:0] == 4'hc) &&
+-                          (address[3:0] == group_base[3:0]);
++                           (address[3:0] == group_base[3:0]);
+   wire        in_group = group_valid && offset_ok && (delta < 36*16);
+   wire        selected_hit = enable && request && in_group && valid[index];
+   wire        selected_group_change = enable && request &&
+-                          (address[3:0] == 4'hc) && !in_group;
++                           (address[3:0] == 4'hc) && !in_group;
+ 
+   assign hit = selected_hit;
+   assign data = entries[index];
+   assign group_change = selected_group_change;
+ 
+-  // Entry arrays intentionally have no reset.  valid=0 makes their unknown
+-  // power-up contents unobservable and allows distributed-RAM inference.
++  // Data RAM has no reset and one write port.  Do not put this process under
++  // rst_n: asynchronous reset prevents distributed-RAM inference.
++  always @(posedge clk) begin
++    if (enable && fill)
++      entries[fill_index] <= fill_data;
++  end
++
++  // Reset/control state is separate from the data array.
+   always @(posedge clk or negedge rst_n) begin
+     if (!rst_n) begin
+       valid <= 36'b0;
+@@ -70,7 +75,6 @@
+         else misses <= misses + 1;
+       end
+       if (enable && fill) begin
+-        entries[fill_index] <= fill_data;
+         valid[fill_index] <= 1'b1;
+         fills <= fills + 1;
+       end

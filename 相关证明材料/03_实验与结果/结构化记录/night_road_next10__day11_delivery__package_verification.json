@@ -1,0 +1,190 @@
+{
+  "status": "PASS",
+  "archive": "..\\02_正式提交\\端侧神经网络加速芯片_高校赛道_第11天研发复核版_20261207.zip",
+  "archive_bytes": 355181718,
+  "archive_sha256": "20ca4a433d1462ef5419ede27256fdf190900cb1d3fd1db6652aa441732265d7",
+  "members": 5649,
+  "zip_crc_test": "PASS",
+  "forbidden_members": [],
+  "source_files_compared": 5647,
+  "source_differences": [],
+  "required_missing": [],
+  "firmware_rebuilds": {
+    "current12": [
+      {
+        "program": "image.bin",
+        "member": "03_实验与结果/results/pynq_z2/image_night12_conv2_bias_reuse_30mhz/image.bin",
+        "bytes": 28496,
+        "rebuilt_sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42",
+        "package_sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42",
+        "identical": true
+      },
+      {
+        "program": "image10.bin",
+        "member": "03_实验与结果/results/pynq_z2/image_night12_conv2_bias_reuse_30mhz/image10.bin",
+        "bytes": 37100,
+        "rebuilt_sha256": "153bf12aaab6a1409dc1f6ca0de80019ff5e49153257e0b70de5681998344a8b",
+        "package_sha256": "153bf12aaab6a1409dc1f6ca0de80019ff5e49153257e0b70de5681998344a8b",
+        "identical": true
+      },
+      {
+        "program": "resident.bin",
+        "member": "03_实验与结果/results/pynq_z2/image_night12_conv2_bias_reuse_30mhz/resident.bin",
+        "bytes": 23940,
+        "rebuilt_sha256": "59bdc5463267546f8aaacebcc7003153d0d993f921f1568a856ef25cfa808ba0",
+        "package_sha256": "59bdc5463267546f8aaacebcc7003153d0d993f921f1568a856ef25cfa808ba0",
+        "identical": true
+      },
+      {
+        "program": "kws.bin",
+        "member": "03_实验与结果/results/pynq_z2/image_night12_conv2_bias_reuse_30mhz/kws.bin",
+        "bytes": 21644,
+        "rebuilt_sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a",
+        "package_sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a",
+        "identical": true
+      },
+      {
+        "program": "kws_events.bin",
+        "member": "03_实验与结果/results/pynq_z2/image_night12_conv2_bias_reuse_30mhz/kws_events.bin",
+        "bytes": 25789,
+        "rebuilt_sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf",
+        "package_sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf",
+        "identical": true
+      }
+    ],
+    "legacy12": [
+      {
+        "program": "image.bin",
+        "member": "03_实验与结果/results/pynq_z2/image_night12_vrf20_compat_30mhz/image.bin",
+        "bytes": 28496,
+        "rebuilt_sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42",
+        "package_sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42",
+        "identical": true
+      },
+      {
+        "program": "image10.bin",
+        "member": "03_实验与结果/results/pynq_z2/image_night12_vrf20_compat_30mhz/image10.bin",
+        "bytes": 36216,
+        "rebuilt_sha256": "b877f7f67428fbaa126c26894f890eee8070d43882b63fbd8012c2bde4f3caa1",
+        "package_sha256": "b877f7f67428fbaa126c26894f890eee8070d43882b63fbd8012c2bde4f3caa1",
+        "identical": true
+      },
+      {
+        "program": "resident.bin",
+        "member": "03_实验与结果/results/pynq_z2/image_night12_vrf20_compat_30mhz/resident.bin",
+        "bytes": 23056,
+        "rebuilt_sha256": "7013fe1deeb13118ea168be29ee5a005023194de6ec00ffb034e84fcb01792ca",
+        "package_sha256": "7013fe1deeb13118ea168be29ee5a005023194de6ec00ffb034e84fcb01792ca",
+        "identical": true
+      },
+      {
+        "program": "kws.bin",
+        "member": "03_实验与结果/results/pynq_z2/image_night12_vrf20_compat_30mhz/kws.bin",
+        "bytes": 21644,
+        "rebuilt_sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a",
+        "package_sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a",
+        "identical": true
+      },
+      {
+        "program": "kws_events.bin",
+        "member": "03_实验与结果/results/pynq_z2/image_night12_vrf20_compat_30mhz/kws_events.bin",
+        "bytes": 25789,
+        "rebuilt_sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf",
+        "package_sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf",
+        "identical": true
+      }
+    ],
+    "current10": [
+      {
+        "program": "image.bin",
+        "member": "03_实验与结果/results/pynq_z2/image10_conv1_4x4_30mhz/image.bin",
+        "bytes": 28496,
+        "rebuilt_sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42",
+        "package_sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42",
+        "identical": true
+      },
+      {
+        "program": "image10.bin",
+        "member": "03_实验与结果/results/pynq_z2/image10_conv1_4x4_30mhz/image10.bin",
+        "bytes": 33152,
+        "rebuilt_sha256": "ee686aed385a7df6024efa4b3c34a0d069601b6fc16d3f38196471b386591ba5",
+        "package_sha256": "ee686aed385a7df6024efa4b3c34a0d069601b6fc16d3f38196471b386591ba5",
+        "identical": true
+      },
+      {
+        "program": "resident.bin",
+        "member": "03_实验与结果/results/pynq_z2/image10_conv1_4x4_30mhz/resident.bin",
+        "bytes": 23036,
+        "rebuilt_sha256": "2431fa6fdd8ce4581ce081df8c3268b1b434ece54d5a4c96d2433b3be0bc4427",
+        "package_sha256": "2431fa6fdd8ce4581ce081df8c3268b1b434ece54d5a4c96d2433b3be0bc4427",
+        "identical": true
+      },
+      {
+        "program": "kws.bin",
+        "member": "03_实验与结果/results/pynq_z2/image10_conv1_4x4_30mhz/kws.bin",
+        "bytes": 21644,
+        "rebuilt_sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a",
+        "package_sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a",
+        "identical": true
+      },
+      {
+        "program": "kws_events.bin",
+        "member": "03_实验与结果/results/pynq_z2/image10_conv1_4x4_30mhz/kws_events.bin",
+        "bytes": 25789,
+        "rebuilt_sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf",
+        "package_sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf",
+        "identical": true
+      }
+    ],
+    "preceding5x3": [
+      {
+        "program": "image.bin",
+        "member": "03_实验与结果/results/pynq_z2/image_night12_conv1_5x3_30mhz/image.bin",
+        "bytes": 28496,
+        "rebuilt_sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42",
+        "package_sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42",
+        "identical": true
+      },
+      {
+        "program": "image10.bin",
+        "member": "03_实验与结果/results/pynq_z2/image_night12_conv1_5x3_30mhz/image10.bin",
+        "bytes": 37096,
+        "rebuilt_sha256": "039b88bf0fa1ffd3e97e1c929685100d4d7c9b6552ab592a44adefb5fb658616",
+        "package_sha256": "039b88bf0fa1ffd3e97e1c929685100d4d7c9b6552ab592a44adefb5fb658616",
+        "identical": true
+      },
+      {
+        "program": "resident.bin",
+        "member": "03_实验与结果/results/pynq_z2/image_night12_conv1_5x3_30mhz/resident.bin",
+        "bytes": 23936,
+        "rebuilt_sha256": "f4e22f67f65b52eb54d55a7856325d43e39d75b6291e35d0a604c1b0612693b9",
+        "package_sha256": "f4e22f67f65b52eb54d55a7856325d43e39d75b6291e35d0a604c1b0612693b9",
+        "identical": true
+      },
+      {
+        "program": "kws.bin",
+        "member": "03_实验与结果/results/pynq_z2/image_night12_conv1_5x3_30mhz/kws.bin",
+        "bytes": 21644,
+        "rebuilt_sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a",
+        "package_sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a",
+        "identical": true
+      },
+      {
+        "program": "kws_events.bin",
+        "member": "03_实验与结果/results/pynq_z2/image_night12_conv1_5x3_30mhz/kws_events.bin",
+        "bytes": 25789,
+        "rebuilt_sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf",
+        "package_sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf",
+        "identical": true
+      }
+    ]
+  },
+  "firmware_programs_checked": 20,
+  "firmware_all_identical": true,
+  "autotile_40_passed": true,
+  "failures": [],
+  "notes": [
+    "README.md and 研发计划.md are generated by the packaging script and excluded from source identity comparison.",
+    "No public RTL, AutoTile, resident program or firmware changed; board image/keyword/speech/switch regression is not rerun."
+  ]
+}

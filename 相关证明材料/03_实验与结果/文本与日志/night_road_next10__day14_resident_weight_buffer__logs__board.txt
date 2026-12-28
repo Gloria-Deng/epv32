@@ -1,0 +1,65 @@
+old old {'ready': True, 'clock_mhz': 30.30303, 'image_size': 8, 'continuous_image': True, 'adaptive_image': True, 'shared_firmware': True, 'continuous_keyword': False, 'balanced_image': False, 'native_word_writer': True, 'model': None, 'program': None, 'model_sequence': 0, 'balanced_margin': 8, 'secondary_scale_q16': 0, 'resident_firmware': True, 'event_profile': None, 'image_sizes': {'image': 8, 'image10': 12}, 'live_images': True}
+old old_resident image10_original [13124, 19135, 3820] 36514 0 [23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+formal fixed {'ready': True, 'clock_mhz': 30.30303, 'image_size': 8, 'continuous_image': True, 'adaptive_image': True, 'shared_firmware': True, 'continuous_keyword': False, 'balanced_image': False, 'native_word_writer': True, 'model': None, 'program': None, 'model_sequence': 0, 'balanced_margin': 8, 'secondary_scale_q16': 0, 'resident_firmware': True, 'event_profile': None, 'image_sizes': {'image': 8, 'image10': 12}, 'live_images': True}
+formal initial image10_original_0 [13124, 19135, 3820] 36514 0 [23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+formal initial image10_original_1 [13124, 19135, 3820] 36514 0 [23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+formal initial image10_original_2 [13124, 19135, 3820] 36514 0 [23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+formal normal_entry image8_single [11357, 14062, 1998] 27838 0 [39, 32, -38, -30, -33, -64, -64, -51, 70, 11]
+resident fixed {'ready': True, 'clock_mhz': 30.30303, 'image_size': 8, 'continuous_image': True, 'adaptive_image': True, 'shared_firmware': True, 'continuous_keyword': False, 'balanced_image': False, 'native_word_writer': True, 'model': None, 'program': None, 'model_sequence': 0, 'balanced_margin': 8, 'secondary_scale_q16': 0, 'resident_firmware': True, 'event_profile': None, 'image_sizes': {'image': 8, 'image10': 12}, 'live_images': True}
+resident initial image10_original_0 [13124, 17407, 3820] 34786 0 [23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+resident initial image10_original_1 [13124, 17407, 3820] 34786 0 [23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+resident initial image10_original_2 [13124, 17407, 3820] 34786 0 [23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+resident initial image10_original_3 [13124, 17407, 3820] 34786 0 [23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+resident initial image10_original_4 [13124, 17407, 3820] 34786 0 [23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+resident initial image10_original_5 [13124, 17407, 3820] 34786 0 [23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+resident initial image10_original_6 [13124, 17407, 3820] 34786 0 [23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+resident initial image10_original_7 [13124, 17407, 3820] 34786 0 [23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+resident initial image10_original_8 [13124, 17407, 3820] 34786 0 [23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+resident initial image10_original_9 [13124, 17407, 3820] 34786 0 [23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+resident writable image10_zero [13124, 17407, 3820] 71543 34351 [3, -74, 6, -8, 8, -25, -8, -47, -3, -69]
+resident four_modes image8_fast [11357, 14062, 1998] 27838 0 [39, 32, -38, -30, -33, -64, -64, -51, 70, 11]
+resident four_modes image8_balanced [11357, 14062, 1998] 27838 0 [39, 32, -38, -30, -33, -64, -64, -51, 70, 11]
+resident four_modes image10_accurate [13124, 17407, 3820] 34786 0 [23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+resident four_modes image10_accurate_balanced [13124, 17407, 3820] 34786 0 [23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+resident mirror mirror_trigger [13124, 17407, 3820] 71543 34351 [3, -74, 6, -8, 8, -25, -8, -47, -3, -69]
+resident mirror mirror_disabled [13124, 17407, 3820] 34786 0 [23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+resident keywords keyword_zero None None None [-1, -9, -5, -6, -4, -2, -1, -7, -7, -3, 13, -6]
+resident keywords keyword_changed None None None [-7, -15, -2, -14, 7, -14, -12, -10, -11, 5, 16, -9]
+resident keywords keyword_zero_again None None None [-1, -9, -5, -6, -4, -2, -1, -7, -7, -3, 13, -6]
+resident switch image10_after_switch [13124, 17407, 3820] 34786 0 [23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+resident switch image_after_switch [11357, 14062, 1998] 27838 0 [39, 32, -38, -30, -33, -64, -64, -51, 70, 11]
+resident switch keyword_after_image None None None [-1, -9, -5, -6, -4, -2, -1, -7, -7, -3, 13, -6]
+resident switch image_after_keyword [13124, 17407, 3820] 34786 0 [23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+resident fixed {'ready': True, 'clock_mhz': 30.30303, 'image_size': 8, 'continuous_image': True, 'adaptive_image': True, 'shared_firmware': True, 'continuous_keyword': False, 'balanced_image': False, 'native_word_writer': True, 'model': None, 'program': None, 'model_sequence': 0, 'balanced_margin': 8, 'secondary_scale_q16': 0, 'resident_firmware': True, 'event_profile': None, 'image_sizes': {'image': 8, 'image10': 12}, 'live_images': True}
+resident bit_reload image10_reload_0 [13124, 17407, 3820] 34786 0 [23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+resident bit_reload image10_reload_1 [13124, 17407, 3820] 34786 0 [23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+resident bit_reload image10_reload_2 [13124, 17407, 3820] 34786 0 [23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+resident bit_reload keyword_after_reload None None None [-1, -9, -5, -6, -4, -2, -1, -7, -7, -3, 13, -6]
+current12_independent_formal fixed {'ready': True, 'clock_mhz': 30.30303, 'image_size': 8, 'continuous_image': True, 'adaptive_image': True, 'shared_firmware': True, 'continuous_keyword': False, 'balanced_image': False, 'native_word_writer': True, 'model': None, 'program': None, 'model_sequence': 0, 'balanced_margin': 8, 'secondary_scale_q16': 0, 'resident_firmware': False, 'event_profile': None, 'image_sizes': {'image': 8, 'image10': 12}, 'live_images': True}
+current12_independent_formal independent_formal independent_formal_image10_0 [13123, 19123, 3847] 36504 0 [23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+current12_independent_formal independent_formal independent_formal_image10_1 [13123, 19123, 3847] 36504 0 [23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+current12_independent_formal independent_formal independent_formal_image10_2 [13123, 19123, 3847] 36504 0 [23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+independent fixed {'ready': True, 'clock_mhz': 30.30303, 'image_size': 8, 'continuous_image': True, 'adaptive_image': True, 'shared_firmware': True, 'continuous_keyword': False, 'balanced_image': False, 'native_word_writer': True, 'model': None, 'program': None, 'model_sequence': 0, 'balanced_margin': 8, 'secondary_scale_q16': 0, 'resident_firmware': False, 'event_profile': None, 'image_sizes': {'image': 8, 'image10': 12}, 'live_images': True}
+independent independent independent_image10_0 [13123, 17395, 3847] 34776 0 [23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+independent independent independent_image10_1 [13123, 17395, 3847] 34776 0 [23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+independent independent independent_image10_2 [13123, 17395, 3847] 34776 0 [23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+current10_independent_formal fixed {'ready': True, 'clock_mhz': 30.30303, 'image_size': 8, 'continuous_image': True, 'adaptive_image': True, 'shared_firmware': True, 'continuous_keyword': False, 'balanced_image': False, 'native_word_writer': True, 'model': None, 'program': None, 'model_sequence': 0, 'balanced_margin': 8, 'secondary_scale_q16': 0, 'resident_firmware': False, 'event_profile': None, 'image_sizes': {'image': 8, 'image10': 10}, 'live_images': True}
+current10_independent_formal current10_independent current10_independent_image10 [8252, 10594, 2600] 21865 0 [54, 48, -33, -38, -46, -57, -63, -54, 38, 5]
+current10_resident_formal fixed {'ready': True, 'clock_mhz': 30.30303, 'image_size': 8, 'continuous_image': True, 'adaptive_image': True, 'shared_firmware': True, 'continuous_keyword': False, 'balanced_image': False, 'native_word_writer': True, 'model': None, 'program': None, 'model_sequence': 0, 'balanced_margin': 8, 'secondary_scale_q16': 0, 'resident_firmware': True, 'event_profile': None, 'image_sizes': {'image': 8, 'image10': 10}, 'live_images': True}
+current10_resident_formal current10_resident_formal current10_resident_formal_image10_0 [8253, 10577, 2609] 21879 0 [54, 48, -33, -38, -46, -57, -63, -54, 38, 5]
+current10_resident_formal current10_resident_formal current10_resident_formal_image10_1 [8253, 10577, 2609] 21879 0 [54, 48, -33, -38, -46, -57, -63, -54, 38, 5]
+current10_resident_formal current10_resident_formal current10_resident_formal_image10_2 [8253, 10577, 2609] 21879 0 [54, 48, -33, -38, -46, -57, -63, -54, 38, 5]
+current10_resident fixed {'ready': True, 'clock_mhz': 30.30303, 'image_size': 8, 'continuous_image': True, 'adaptive_image': True, 'shared_firmware': True, 'continuous_keyword': False, 'balanced_image': False, 'native_word_writer': True, 'model': None, 'program': None, 'model_sequence': 0, 'balanced_margin': 8, 'secondary_scale_q16': 0, 'resident_firmware': True, 'event_profile': None, 'image_sizes': {'image': 8, 'image10': 10}, 'live_images': True}
+current10_resident current10_resident current10_resident_image10_0 [8253, 10001, 2609] 21303 0 [54, 48, -33, -38, -46, -57, -63, -54, 38, 5]
+current10_resident current10_resident current10_resident_image10_1 [8253, 10001, 2609] 21303 0 [54, 48, -33, -38, -46, -57, -63, -54, 38, 5]
+current10_resident current10_resident current10_resident_image10_2 [8253, 10001, 2609] 21303 0 [54, 48, -33, -38, -46, -57, -63, -54, 38, 5]
+current10_resident current10_resident current10_resident_keyword None None None [-1, -9, -5, -6, -4, -2, -1, -7, -7, -3, 13, -6]
+formal fixed {'ready': True, 'clock_mhz': 30.30303, 'image_size': 8, 'continuous_image': True, 'adaptive_image': True, 'shared_firmware': True, 'continuous_keyword': False, 'balanced_image': False, 'native_word_writer': True, 'model': None, 'program': None, 'model_sequence': 0, 'balanced_margin': 8, 'secondary_scale_q16': 0, 'resident_firmware': True, 'event_profile': None, 'image_sizes': {'image': 8, 'image10': 12}, 'live_images': True}
+formal return image10_return [13124, 19135, 3820] 36514 0 [23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+{
+  "runs": 48,
+  "errors": [],
+  "mirror_case": "image10_zero",
+  "old_resident_sha256": "59bdc5463267546f8aaacebcc7003153d0d993f921f1568a856ef25cfa808ba0",
+  "fixed_resident_sha256": "45484de946d7dd446bd3f30f1aac90055c8a1f969883f586cd9a13aed5831c18"
+}

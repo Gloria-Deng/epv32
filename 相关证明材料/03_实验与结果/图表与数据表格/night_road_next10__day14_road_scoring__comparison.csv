@@ -1,0 +1,13 @@
+combo,method,source,empty_images,empty_reports,positive_images,positive_reports,correct_boxes,targets,correct_tracks,tracks,car_correct_tracks,car_tracks,truck_correct_tracks,truck_tracks
+oldloc_oldcls,正式定位＋正式分类,BDD100K MOT 2020,14,0,16,7,2,105,2,92,2,67,0,22
+newloc_oldcls,修正定位＋正式分类,BDD100K MOT 2020,14,0,16,4,3,105,2,92,2,67,0,22
+oldloc_newcls,正式定位＋道路分类,BDD100K MOT 2020,14,3,16,7,3,105,2,92,2,67,0,22
+newloc_newcls,修正定位＋道路分类,BDD100K MOT 2020,14,3,16,7,5,105,4,92,2,67,2,22
+oldloc_integer,正式定位＋整数规则,BDD100K MOT 2020,14,0,16,5,3,105,3,92,3,67,0,22
+newloc_integer,修正定位＋整数规则,BDD100K MOT 2020,14,0,16,4,3,105,2,92,2,67,0,22
+oldloc_oldcls,正式定位＋正式分类,VisDrone2019 MOT,0,0,8,4,1,51,1,26,1,19,0,1
+newloc_oldcls,修正定位＋正式分类,VisDrone2019 MOT,0,0,8,4,2,51,1,26,1,19,0,1
+oldloc_newcls,正式定位＋道路分类,VisDrone2019 MOT,0,0,8,6,2,51,2,26,2,19,0,1
+newloc_newcls,修正定位＋道路分类,VisDrone2019 MOT,0,0,8,6,2,51,1,26,1,19,0,1
+oldloc_integer,正式定位＋整数规则,VisDrone2019 MOT,0,0,8,4,2,51,1,26,1,19,0,1
+newloc_integer,修正定位＋整数规则,VisDrone2019 MOT,0,0,8,6,4,51,2,26,2,19,0,1

@@ -1,0 +1,8 @@
+KWS_HOP_MS=250
+KWS_INPUT_MS=1000
+KWS_PROGRAM=kws_events
+KWS_NOISE_REDUCTION=1
+KWS_TIMING_SOURCE=pynq_arm
+KWS_TRIGGER_DEVICE=epv32
+KWS_WINDOW step=0 end_ms=1000 cycles=39014 host_ms=22.516 predicted=yes trigger=1 scores=-9 -5 1 -4 -18 -17 -3 -10 -13 27 -39 2 keyword_id=15 core_request_id=15
+EPV32_PYNQ_OK

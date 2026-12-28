@@ -1,0 +1,7 @@
+configuration,input,model,label,passes,cycles,scores,elapsed_ms
+pet,pet_original.jpg,image10,cat,1,49077,-58 -80 -6 24 5 17 7 -29 -50 -66,48.042
+pet,004ae714_nohash_0.wav,kws,yes,1,39196,-9 -8 0 -4 -14 -17 -5 -8 -9 2 -19 -3,19.493
+pet,pet_original.jpg,image10,cat,1,49077,-58 -80 -6 24 5 17 7 -29 -50 -66,10.776
+aerial,05326.jpg,image10,truck,1,49075,-28 16 -23 -29 -49 -32 -56 -34 -62 22,153.201
+aerial,004ae714_nohash_0.wav,kws,yes,1,39196,-9 -8 0 -4 -14 -17 -5 -8 -9 2 -19 -3,11.447
+aerial,05326.jpg,image10,truck,1,49075,-28 16 -23 -29 -49 -32 -56 -34 -62 22,108.614

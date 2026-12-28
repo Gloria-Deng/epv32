@@ -1,0 +1,14 @@
+{
+  "label_zip_bytes": 119630855,
+  "label_zip_md5": "6be40e0ca56a83ddeba2ed6bff50f9e6",
+  "official_md5_match": true,
+  "mot_sequences": 1600,
+  "train_sequences": 1400,
+  "val_sequences": 200,
+  "night_sequences": 635,
+  "night_unused_sequences": 617,
+  "night_unused_with_truck": 354,
+  "night_unused_with_truck_and_no_vehicle_frame": 64,
+  "night_unused_with_truck_and_completely_empty_frame": 59,
+  "night_unused_with_car_and_no_vehicle_frame": 121
+}

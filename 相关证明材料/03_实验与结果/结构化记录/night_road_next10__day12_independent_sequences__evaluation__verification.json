@@ -1,0 +1,21 @@
+{
+  "checks": {
+    "manifest_not_empty": true,
+    "unique_photos": true,
+    "only_confirmed_visual_or_official_labels": true,
+    "no_pending_rows": true,
+    "no_vehicle_rows_have_zero_boxes": true,
+    "positive_rows_have_boxes": true,
+    "fitting_disabled": true,
+    "sequence_independence_not_overclaimed": true,
+    "remote_source_complete": true
+  },
+  "passed": true,
+  "images": 35,
+  "annotations": 147,
+  "status_counts": {
+    "confirmed_no_vehicle": 23,
+    "official_annotations": 12
+  },
+  "zip_metadata_complete": true
+}

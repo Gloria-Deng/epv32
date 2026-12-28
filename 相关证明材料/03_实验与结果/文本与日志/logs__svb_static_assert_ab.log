@@ -1,0 +1,16 @@
+compiler=riscv64-unknown-elf-gcc.exe flags=-march=rv32im_zicsr_zifencei -mabi=ilp32 -nostdlib -nostartfiles -static -g -O2 -fno-lto -Wall -I D:\Desktop\RSIC-V高校\sw\inc selfproof_rc=0 selfproof_obj=True
+A sw/bench/nn_bench.c rc=0 bytes=0 obj_exists=True
+F sw/bench/nn_bench.c warn_lines=0
+A sw/bench/nn_net.c rc=0 bytes=0 obj_exists=True
+F sw/bench/nn_net.c warn_lines=0
+A sw/bench/nn_cifar.c rc=0 bytes=0 obj_exists=True
+F sw/bench/nn_cifar.c warn_lines=0
+A sw/bench/epv_selftest.c rc=0 bytes=0 obj_exists=True
+F sw/bench/epv_selftest.c warn_lines=0
+A sw/bench/epv_bisect.c rc=0 bytes=0 obj_exists=True
+F sw/bench/epv_bisect.c warn_lines=0
+pos_sizeof expect_ok=True rc=0 bytes=0 names_assert=False
+neg_int8 expect_ok=False rc=1 bytes=484 names_assert=True
+neg_int32 expect_ok=False rc=1 bytes=485 names_assert=True
+pos_int32 expect_ok=True rc=0 bytes=0 names_assert=False
+ALL_ARMS_OK

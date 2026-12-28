@@ -1,0 +1,1 @@
+Research copy of the formal RTL. epv32_epv.v moves the mrun declaration for Icarus 13 and adds the compile-time EPV_WBUF36_ENABLE buffer. epv32_core.v and codegen.py are byte-identical to the formal sources.

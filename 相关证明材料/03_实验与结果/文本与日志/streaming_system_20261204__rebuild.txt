@@ -1,0 +1,13 @@
+Independent Vivado build from an extracted project, xc7z020clg400-1, RISC-V clock 30.30303 MHz.
+image.bin 28496 bytes matched the issued program byte for byte
+image10.bin 31052 bytes matched the issued program byte for byte
+kws.bin 21644 bytes matched the issued program byte for byte
+kws_events.bin 25789 bytes matched the issued program byte for byte
+resident.bin 21000 bytes matched the issued program byte for byte
+FPGA configuration from the sync word: all 4045516 bytes matched
+Hardware description matched after ignoring generation time and the two source build paths.
+Setup 1.961 ns, hold 0.046 ns, failing endpoints 0, 0
+Slice LUTs 12859
+Slice Registers 4079
+Block RAM Tile 13
+DSPs 20

@@ -1,0 +1,45 @@
+night_all {'base': 10, 'ordinary': 73, 'teacher': 20}
+mio_holdout {'base': 24, 'ordinary': 58, 'teacher': 47}
+road333_all {'base': 34, 'ordinary': 131, 'teacher': 67}
+mio_dev {'base': 103, 'ordinary': 217, 'teacher': 175}
+traffic_dev {'base': 27, 'ordinary': 339, 'teacher': 98}
+cifar10 {'base': 5975, 'ordinary': 4639, 'teacher': 5623}
+cifar101 {'base': 948, 'ordinary': 683, 'teacher': 884}
+cifar102 {'base': 985, 'ordinary': 730, 'teacher': 913}
+stl10 {'base': 3846, 'ordinary': 2819, 'teacher': 3616}
+coco {'base': 104, 'ordinary': 96, 'teacher': 104}
+open_images_test {'base': 218, 'ordinary': 202, 'teacher': 220}
+open_images_validation {'base': 197, 'ordinary': 183, 'teacher': 199}
+cinic10_imagenet {'base': 590, 'ordinary': 463, 'teacher': 553}
+{
+  "ordinary": {
+    "night_all": 73,
+    "mio_holdout": 58,
+    "road333_all": 131,
+    "mio_dev": 217,
+    "traffic_dev": 339,
+    "cifar10": 4639,
+    "cifar101": 683,
+    "cifar102": 730,
+    "stl10": 2819,
+    "coco": 96,
+    "open_images_test": 202,
+    "open_images_validation": 183,
+    "cinic10_imagenet": 463
+  },
+  "teacher": {
+    "night_all": 20,
+    "mio_holdout": 47,
+    "road333_all": 67,
+    "mio_dev": 175,
+    "traffic_dev": 98,
+    "cifar10": 5623,
+    "cifar101": 884,
+    "cifar102": 913,
+    "stl10": 3616,
+    "coco": 104,
+    "open_images_test": 220,
+    "open_images_validation": 199,
+    "cinic10_imagenet": 553
+  }
+}

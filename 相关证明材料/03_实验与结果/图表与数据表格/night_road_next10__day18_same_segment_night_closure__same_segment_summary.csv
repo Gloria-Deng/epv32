@@ -1,0 +1,9 @@
+﻿sequence,frames_total,positive_truck_frames,negative_novehicle_frames,negative_located,negative_false_positives,positive_located,positive_report_car_or_truck,positive_report_truck,truck_tracks,l1_qualified_frames,l2_selected_frames,l3_car_or_truck_frames,l4_exact_truck_frames,l4_tracks_official,gt_replay_exact_truck_frames,gt_replay_tracks
+002b562f-e0ac84fe,4,2,2,0,0,1,0,0,1,0,0,0,0,0,0,0
+00313a01-b53a2998,4,2,2,0,0,2,0,0,1,0,0,0,0,0,0,0
+015b88d3-48cc2dc4,6,5,1,0,0,4,3,0,2,1,1,0,0,0,0,0
+0195c13b-01c07d6a,4,2,2,0,0,2,2,0,1,0,0,0,0,0,0,0
+02fd08c1-f0e81827,4,3,1,0,0,3,0,0,1,1,0,0,0,0,0,0
+026ebbcd-610bf3b0,4,3,1,0,0,1,0,0,1,0,0,0,0,0,0,0
+cb25d8ec-e52ef234,7,4,3,1,0,1,0,0,2,1,0,0,0,0,0,0
+TOTAL,33,21,12,1,0,14,5,0,9,3,1,0,0,0,0,0

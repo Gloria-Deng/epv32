@@ -1,0 +1,179 @@
+{
+  "photo": "E:\\codexproject\\epv32_night_vehicle_20261205\\traffic\\photos\\DJI_20231031220350_0017_V.JPG",
+  "photo_bytes": 608470,
+  "implementation": "current",
+  "iterations": 31,
+  "warmup": 3,
+  "int8_shape": [
+    12,
+    12,
+    3
+  ],
+  "int8_sha256": "658eefc392c56d31678f405620ae192693ade0043158cab7d1888a4a3bc232a3",
+  "baseline_equal": true,
+  "timing": {
+    "n": 31,
+    "median_ms": 0.6287000142037868,
+    "p95_ms": 0.8919499814510345,
+    "min_ms": 0.5940999835729599,
+    "max_ms": 1.30390003323555,
+    "samples_ms": [
+      0.6446000188589096,
+      0.6352999480441213,
+      0.6142000202089548,
+      0.7325999904423952,
+      0.6278998916968703,
+      0.6273000035434961,
+      0.6043000612407923,
+      0.7130999583750963,
+      0.8162000449374318,
+      0.6302000256255269,
+      0.599699909798801,
+      0.7450999692082405,
+      0.6807000609114766,
+      0.7175999926403165,
+      0.6171000422909856,
+      0.6006000330671668,
+      0.6027000490576029,
+      0.6822999566793442,
+      0.6203000666573644,
+      0.6387999746948481,
+      0.5940999835729599,
+      0.6012999219819903,
+      0.7660000119358301,
+      0.6287000142037868,
+      0.7134000770747662,
+      0.6011000368744135,
+      0.6095999851822853,
+      1.30390003323555,
+      0.9676999179646373,
+      0.6139000179246068,
+      0.5954999942332506
+    ]
+  },
+  "detail_stage_median_ms": {
+    "open_file_ms": 0.3336999798193574,
+    "image_open_ms": 0.18259999342262745,
+    "jpeg_decode_ms": 35.426100017502904,
+    "aerial_region_total_ms": 28.29160005785525,
+    "transpose_view_ms": 0.003700028173625469,
+    "area_pixels_ms": 0.06180000491440296,
+    "quantize_and_hwc_ms": 0.016400008462369442,
+    "total_ms": 64.19109995476902
+  },
+  "resize_stage_median_ms": {
+    "ordinary_lanczos_32_ms": 27.995600015856326,
+    "detail_lanczos_patch_ms": 0.21760002709925175,
+    "blend_context_ms": 0.10820000898092985
+  },
+  "detail_stage_samples": [
+    {
+      "open_file_ms": 0.21710002329200506,
+      "image_open_ms": 0.20350003615021706,
+      "jpeg_decode_ms": 35.637699998915195,
+      "aerial_region_total_ms": 28.29160005785525,
+      "transpose_view_ms": 0.004499917849898338,
+      "area_pixels_ms": 0.06180000491440296,
+      "quantize_and_hwc_ms": 0.016400008462369442,
+      "total_ms": 64.46829997003078
+    },
+    {
+      "open_file_ms": 0.44249999336898327,
+      "image_open_ms": 0.15129998791962862,
+      "jpeg_decode_ms": 35.64050002023578,
+      "aerial_region_total_ms": 28.152900049462914,
+      "transpose_view_ms": 0.003700028173625469,
+      "area_pixels_ms": 0.09670003782957792,
+      "quantize_and_hwc_ms": 0.02659996971487999,
+      "total_ms": 64.59600001107901
+    },
+    {
+      "open_file_ms": 0.3837000112980604,
+      "image_open_ms": 0.2487000310793519,
+      "jpeg_decode_ms": 35.0107999984175,
+      "aerial_region_total_ms": 28.42740004416555,
+      "transpose_view_ms": 0.002100015990436077,
+      "area_pixels_ms": 0.05089992191642523,
+      "quantize_and_hwc_ms": 0.016300007700920105,
+      "total_ms": 64.19109995476902
+    },
+    {
+      "open_file_ms": 0.3336999798193574,
+      "image_open_ms": 0.13990001752972603,
+      "jpeg_decode_ms": 35.426100017502904,
+      "aerial_region_total_ms": 27.849899954162538,
+      "transpose_view_ms": 0.004399917088449001,
+      "area_pixels_ms": 0.08430005982518196,
+      "quantize_and_hwc_ms": 0.02189993392676115,
+      "total_ms": 63.91129991970956
+    },
+    {
+      "open_file_ms": 0.2212999388575554,
+      "image_open_ms": 0.21490000654011965,
+      "jpeg_decode_ms": 35.51349998451769,
+      "aerial_region_total_ms": 30.259600025601685,
+      "transpose_view_ms": 0.001999898813664913,
+      "area_pixels_ms": 0.047600013203918934,
+      "quantize_and_hwc_ms": 0.015700003132224083,
+      "total_ms": 66.31319993175566
+    },
+    {
+      "open_file_ms": 0.3386999014765024,
+      "image_open_ms": 0.18259999342262745,
+      "jpeg_decode_ms": 35.052600083872676,
+      "aerial_region_total_ms": 27.738100034184754,
+      "transpose_view_ms": 0.002300017513334751,
+      "area_pixels_ms": 0.04950002767145634,
+      "quantize_and_hwc_ms": 0.016200006939470768,
+      "total_ms": 63.44719999469817
+    },
+    {
+      "open_file_ms": 0.21219998598098755,
+      "image_open_ms": 0.11170003563165665,
+      "jpeg_decode_ms": 30.90029989834875,
+      "aerial_region_total_ms": 28.46619999036193,
+      "transpose_view_ms": 0.004800036549568176,
+      "area_pixels_ms": 0.11399993672966957,
+      "quantize_and_hwc_ms": 0.031100003980100155,
+      "total_ms": 59.87939995247871
+    }
+  ],
+  "resize_stage_samples": [
+    {
+      "ordinary_lanczos_32_ms": 27.995600015856326,
+      "detail_lanczos_patch_ms": 0.18609990365803242,
+      "blend_context_ms": 0.08150003850460052
+    },
+    {
+      "ordinary_lanczos_32_ms": 27.778899995610118,
+      "detail_lanczos_patch_ms": 0.23210002109408379,
+      "blend_context_ms": 0.10659999679774046
+    },
+    {
+      "ordinary_lanczos_32_ms": 27.506600017659366,
+      "detail_lanczos_patch_ms": 0.21760002709925175,
+      "blend_context_ms": 0.10820000898092985
+    },
+    {
+      "ordinary_lanczos_32_ms": 28.920099954120815,
+      "detail_lanczos_patch_ms": 0.29090000316500664,
+      "blend_context_ms": 0.1362999901175499
+    },
+    {
+      "ordinary_lanczos_32_ms": 29.096300015226007,
+      "detail_lanczos_patch_ms": 0.20539993420243263,
+      "blend_context_ms": 0.17680006567388773
+    },
+    {
+      "ordinary_lanczos_32_ms": 28.07220001704991,
+      "detail_lanczos_patch_ms": 0.2264999784529209,
+      "blend_context_ms": 0.11529994662851095
+    },
+    {
+      "ordinary_lanczos_32_ms": 27.48080005403608,
+      "detail_lanczos_patch_ms": 0.19799999427050352,
+      "blend_context_ms": 0.08260004688054323
+    }
+  ],
+  "cprofile": "         150 function calls in 0.003 seconds\n\n   Ordered by: cumulative time\n   List reduced from 80 to 35 due to restriction <35>\n\n   ncalls  tottime  percall  cumtime  percall filename:lineno(function)\n        1    0.000    0.000    0.003    0.003 profile_host_prep.py:46(prepare)\n        1    0.000    0.000    0.002    0.002 contextlib.py:132(__enter__)\n        2    0.000    0.000    0.001    0.001 {built-in method builtins.next}\n        2    0.001    0.000    0.001    0.001 run_shared_inference.py:154(open)\n        1    0.000    0.000    0.001    0.001 aerial_crop.py:36(aerial_region)\n        1    0.000    0.000    0.001    0.001 aerial_crop.py:28(aerial_detail)\n        1    0.000    0.000    0.001    0.001 subject_detail.py:31(detail)\n        1    0.000    0.000    0.000    0.000 vehicle_locator.py:67(frame)\n        1    0.000    0.000    0.000    0.000 {method 'read' of '_io.BufferedReader' objects}\n        1    0.000    0.000    0.000    0.000 Image.py:2328(resize)\n        1    0.000    0.000    0.000    0.000 {built-in method _hashlib.openssl_sha256}\n        1    0.000    0.000    0.000    0.000 {method 'resize' of 'ImagingCore' objects}\n        1    0.000    0.000    0.000    0.000 subject_detail.py:8(crop_extent)\n        1    0.000    0.000    0.000    0.000 vehicle_locator.py:89(blend_context)\n        3    0.000    0.000    0.000    0.000 fromnumeric.py:2207(clip)\n        1    0.000    0.000    0.000    0.000 {built-in method numpy.asarray}\n        3    0.000    0.000    0.000    0.000 fromnumeric.py:48(_wrapfunc)\n        3    0.000    0.000    0.000    0.000 fromnumeric.py:38(_wrapit)\n        1    0.000    0.000    0.000    0.000 Image.py:811(__array_interface__)\n        1    0.000    0.000    0.000    0.000 cifar_pixels.py:16(area_pixels)\n        1    0.000    0.000    0.000    0.000 Image.py:849(tobytes)\n        3    0.000    0.000    0.000    0.000 {method 'clip' of 'numpy.ndarray' objects}\n        3    0.000    0.000    0.000    0.000 _methods.py:96(_clip)\n        1    0.000    0.000    0.000    0.000 contextlib.py:299(helper)\n        1    0.000    0.000    0.000    0.000 vehicle_locator.py:18(decoded_rgb)\n        1    0.000    0.000    0.000    0.000 contextlib.py:104(__init__)\n        1    0.000    0.000    0.000    0.000 cifar_pixels.py:26(quantized_pixels)\n        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:1207(_handle_fromlist)\n        3    0.000    0.000    0.000    0.000 {method 'astype' of 'numpy.ndarray' objects}\n        1    0.000    0.000    0.000    0.000 Image.py:678(_new)\n        1    0.000    0.000    0.000    0.000 ImageFile.py:291(load)\n        2    0.000    0.000    0.000    0.000 getlimits.py:412(__init__)\n        2    0.000    0.000    0.000    0.000 Image.py:969(load)\n        1    0.000    0.000    0.000    0.000 Image.py:529(_getencoder)\n        1    0.000    0.000    0.000    0.000 Image.py:233(_conv_type_shape)\n\n\n"
+}

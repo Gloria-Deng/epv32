@@ -1,0 +1,13 @@
+﻿source,view,official_sequence_id,official_split,capture_date,camera,scene,total_official_frames,frozen_images,frozen_no_vehicle_images,frozen_vehicle_images,frozen_car_boxes,frozen_truck_boxes,frozen_other_vehicle_boxes,official_sequence_no_vehicle_frames,official_sequence_truck_boxes,history_sequence_intersection,independence_status,negative_gap
+BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,train,unknown,unknown,city street,201,3,1,2,11,5,0,1,393,0,confirmed_unused_official_sequence,none
+BDD100K MOT 2020,dashcam,0096bcca-369281bd,train,unknown,unknown,highway,202,4,2,2,22,2,0,49,62,0,confirmed_unused_official_sequence,none
+BDD100K MOT 2020,dashcam,0135988f-9fcccf88,train,unknown,unknown,highway,203,4,2,2,1,3,1,42,83,0,confirmed_unused_official_sequence,none
+BDD100K MOT 2020,dashcam,015f23ad-5049df48,train,unknown,unknown,highway,202,4,2,2,2,4,0,23,258,0,confirmed_unused_official_sequence,none
+BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,train,unknown,unknown,city street,204,4,2,2,17,4,0,14,137,0,confirmed_unused_official_sequence,none
+BDD100K MOT 2020,dashcam,02da8a10-630b1157,train,unknown,unknown,highway,203,3,1,2,9,4,0,62,160,0,confirmed_unused_official_sequence,none
+BDD100K MOT 2020,dashcam,b1c81faa-3df17267,val,unknown,unknown,highway,202,4,2,2,5,2,2,21,102,0,confirmed_unused_official_sequence,none
+BDD100K MOT 2020,dashcam,b255cd6c-0bdf0ac7,val,unknown,unknown,highway,202,4,2,2,9,2,0,15,78,0,confirmed_unused_official_sequence,none
+VisDrone2019 MOT,aerial,uav0000071_03240_v,uav0000071,unknown,unknown,urban road,181,2,0,2,14,0,0,0,0,0,confirmed_unused_official_sequence,no confirmed night no-vehicle frame in this aerial source
+VisDrone2019 MOT,aerial,uav0000072_04488_v,uav0000072,unknown,unknown,urban road,85,2,0,2,10,2,2,0,102,0,confirmed_unused_official_sequence,no confirmed night no-vehicle frame in this aerial source
+VisDrone2019 MOT,aerial,uav0000072_05448_v,uav0000072,unknown,unknown,urban road,217,2,0,2,4,0,5,0,185,0,confirmed_unused_official_sequence,no confirmed night no-vehicle frame in this aerial source
+VisDrone2019 MOT,aerial,uav0000072_06432_v,uav0000072,unknown,unknown,urban road,97,2,0,2,10,0,4,0,39,0,confirmed_unused_official_sequence,no confirmed night no-vehicle frame in this aerial source

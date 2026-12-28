@@ -1,0 +1,1 @@
+$ E:\msys64\ucrt64\bin\gcc.exe -std=gnu11 -O0 -no-pie -Wl,--image-base=0x400000 -I . check.c -o check.exe

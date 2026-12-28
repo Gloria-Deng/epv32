@@ -1,0 +1,8 @@
+dev_frames.csv 420 420 0
+dev_summary.csv 5 5 0
+dev_targets.csv 220 220 0
+other_frames.csv 72 72 0
+other_summary.csv 2 2 0
+other_targets.csv 60 60 0
+selection 1.36
+

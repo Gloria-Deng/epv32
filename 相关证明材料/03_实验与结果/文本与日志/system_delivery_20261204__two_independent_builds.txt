@@ -1,0 +1,35 @@
+Program                 bytes     direct comparison
+image.bin                 28496    True
+image10.bin               31396    True
+kws.bin                   21644    True
+kws_events.bin            25789    True
+resident.bin              21316    True
+cifar_input.txt               6    True
+cifar_input10.txt             7    True
+resident_memory.txt         183    True
+FPGA configuration words: 1011391, differing 0
+HWH differences:
+--- 
+
++++ 
+
+@@ -2 +2 @@
+
+-<EDKSYSTEM EDWVERSION="1.2" TIMESTAMP="Fri Dec  4 23:52:13 2026" VIVADOVERSION="2026.1">
++<EDKSYSTEM EDWVERSION="1.2" TIMESTAMP="Sat Dec  5 00:08:46 2026" VIVADOVERSION="2026.1">
+@@ -996,2 +996,2 @@
+
+-        <PARAMETER NAME="FIRMWARE_HI" VALUE="E:/codexproject/epv32_system_delivery_20261204/rebuilt/shared/src/firmware_hi.mem"/>
+-        <PARAMETER NAME="FIRMWARE_LO" VALUE="E:/codexproject/epv32_system_delivery_20261204/rebuilt/shared/src/firmware_lo.mem"/>
++        <PARAMETER NAME="FIRMWARE_HI" VALUE="E:/codexproject/epv32_system_delivery_20261204/standalone/shared/src/firmware_hi.mem"/>
++        <PARAMETER NAME="FIRMWARE_LO" VALUE="E:/codexproject/epv32_system_delivery_20261204/standalone/shared/src/firmware_lo.mem"/>
+released WNS 0.522 WHS 0.018
+Slice LUTs 12867
+Slice Registers 4079
+Block RAM Tile 13
+DSPs 20
+rebuilt WNS 0.522 WHS 0.018
+Slice LUTs 12867
+Slice Registers 4079
+Block RAM Tile 13
+DSPs 20

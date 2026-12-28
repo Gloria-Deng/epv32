@@ -1,0 +1,13 @@
+﻿model,room,targets,hits,short_targets,short_hits,false_triggers,false_per_hour,windows
+reference,Idiap,46,0,7,0,10,4.753,30455
+reference,Edinburgh,9,0,2,0,5,4.689,15384
+reference,TNO,50,1,11,0,4,3.177,18303
+reference,all,105,1,20,0,19,4.29,64142
+frication_fast,Idiap,46,0,7,0,10,4.753,30455
+frication_fast,Edinburgh,9,0,2,0,2,1.876,15384
+frication_fast,TNO,50,1,11,0,2,1.589,18303
+frication_fast,all,105,1,20,0,14,3.161,64142
+frication_pair,Idiap,46,0,7,0,10,4.753,30455
+frication_pair,Edinburgh,9,0,2,0,5,4.689,15384
+frication_pair,TNO,50,1,11,0,4,3.177,18303
+frication_pair,all,105,1,20,0,19,4.29,64142

@@ -1,0 +1,2 @@
+EPV32 FCLK0=30.303 MHz
+Speech replay: 9313 windows, 83 triggers, 111756 scores verified, keyword IDs 1 to 9313, core request IDs 1 to 9313

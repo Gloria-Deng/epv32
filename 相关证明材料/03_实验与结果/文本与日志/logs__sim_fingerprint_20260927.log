@@ -1,0 +1,35 @@
+== build_sim 全量重编可复现性实测 (2026-09-27) ==
+BEFORE_SHA=5854885c2aab10af
+BEFORE_MTIME=12:15:14
+BUILD_RC=0 WALL_S=9
+AFTER_SHA=3ba2296a52693bc3
+AFTER_BYTES=631030
+- Verilator: Built from 0.500 MB sources in 13 modules, into 1.271 MB in 9 C++ files needing 0.001 MB
+- Verilator: Walltime 8.046 s (elab=0.009, cvt=0.086, bld=7.912); cpu 0.000 s on 4 threads; allocated 31.312 MB
+BUILD_SIM_OK ASSERT=0 MDIR=build/sim BIN=build/sim/epv32sim
+REBUILD_DONE rc=0
+
+== sim_fingerprint 夹具与只核 ==
+ok   identical-rewrite-stays-fresh
+ok   one-byte-change-forces-rebuild
+ok   missing-sidecar-forces-rebuild
+ok   swapped-exe-forces-rebuild
+ok   recipe-file-change-forces-rebuild
+ok   empty-source-set-raises
+ok   real-arm-plan-is-shaped
+SIM_FINGERPRINT_SELFTEST OK 7/7
+ok   identical-rewrite-stays-fresh
+ok   one-byte-change-forces-rebuild
+ok   missing-sidecar-forces-rebuild
+ok   swapped-exe-forces-rebuild
+ok   recipe-file-change-forces-rebuild
+ok   cross-check-zero-when-fresh
+ok   cross-check-names-the-file
+ok   empty-source-set-raises
+ok   real-arm-plan-is-shaped
+SIM_FINGERPRINT_SELFTEST OK 9/9
+SIM_FINGERPRINT arm=cert stale=False reasons=- fp=87f9cbe50d14 recorded=87f9cbe50d14 exe=epv32sim.exe exe_sha=3ba2296a5269 recorded_exe_sha=3ba2296a5269 n_sources=13
+SIM_FINGERPRINT_VERIFY OK arm=cert n_sources=13 mismatched_files=0
+
+== 输入指纹 plan ==
+SIM_FINGERPRINT arm=cert stale=True reasons=no-sidecar fp=87f9cbe50d14 recorded=None exe=epv32sim.exe exe_sha=5854885c2aab recorded_exe_sha=None n_sources=13

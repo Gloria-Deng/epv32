@@ -1,0 +1,45 @@
+{
+  "photo": "E:\\codexproject\\epv32_night_vehicle_20261205\\traffic\\photos\\DJI_20231031220350_0017_V.JPG",
+  "samples_per_implementation": 61,
+  "warmup_pairs": 5,
+  "cold_cache_per_sample": true,
+  "operations": {
+    "decoded_only": {
+      "hits": 0,
+      "misses": 66,
+      "ordinary_hits": 0,
+      "ordinary_misses": 0
+    },
+    "full": {
+      "hits": 0,
+      "misses": 66,
+      "ordinary_hits": 0,
+      "ordinary_misses": 66
+    }
+  },
+  "int8_sha256": "658eefc392c56d31678f405620ae192693ade0043158cab7d1888a4a3bc232a3",
+  "all_samples_byte_equal_to_original": true,
+  "implementations": {
+    "decoded_only": {
+      "n": 61,
+      "median_ms": 63.689099973998964,
+      "p95_ms": 69.52739995904267,
+      "min_ms": 40.40480009280145,
+      "max_ms": 72.73010001517832
+    },
+    "full": {
+      "n": 61,
+      "median_ms": 63.12059995252639,
+      "p95_ms": 74.26370005123317,
+      "min_ms": 52.1067000227049,
+      "max_ms": 78.57869996223599
+    }
+  },
+  "median_saved_ms": 0.5685000214725733,
+  "median_saved_percent": 0.8926174521302124,
+  "paired_full_minus_decoded_only_ms": {
+    "n": 61,
+    "median": 0.520200002938509,
+    "p95": 14.451199909672141
+  }
+}

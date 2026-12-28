@@ -1,0 +1,16 @@
+[
+  {
+    "microphone": "Mix-Headset",
+    "missed_after_top1": 26,
+    "short": 0,
+    "joined": 24,
+    "overlaps": 11
+  },
+  {
+    "microphone": "Array1-01",
+    "missed_after_top1": 26,
+    "short": 1,
+    "joined": 23,
+    "overlaps": 12
+  }
+]

@@ -1,0 +1,65 @@
+{
+  "rows": [
+    {
+      "overlay": "image10_vrf18_30mhz",
+      "file": "image10.bin",
+      "equal": true,
+      "sha256": "1fdc5d1106381c1be6b711ecee0a5dd13dc41109d2fc9379adfc8d9bcf68ca2a"
+    },
+    {
+      "overlay": "image10_vrf18_30mhz",
+      "file": "image.bin",
+      "equal": true,
+      "sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42"
+    },
+    {
+      "overlay": "image10_vrf18_30mhz",
+      "file": "kws.bin",
+      "equal": true,
+      "sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a"
+    },
+    {
+      "overlay": "image10_vrf18_30mhz",
+      "file": "kws_events.bin",
+      "equal": true,
+      "sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf"
+    },
+    {
+      "overlay": "image10_vrf18_30mhz",
+      "file": "resident.bin",
+      "equal": true,
+      "sha256": "36dc980034636b291e36ac8db4d1622636ef9574c909191793dffb3125e7933f"
+    },
+    {
+      "overlay": "image_night12_vrf18_4x4_30mhz",
+      "file": "image10.bin",
+      "equal": true,
+      "sha256": "b877f7f67428fbaa126c26894f890eee8070d43882b63fbd8012c2bde4f3caa1"
+    },
+    {
+      "overlay": "image_night12_vrf18_4x4_30mhz",
+      "file": "image.bin",
+      "equal": true,
+      "sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42"
+    },
+    {
+      "overlay": "image_night12_vrf18_4x4_30mhz",
+      "file": "kws.bin",
+      "equal": true,
+      "sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a"
+    },
+    {
+      "overlay": "image_night12_vrf18_4x4_30mhz",
+      "file": "kws_events.bin",
+      "equal": true,
+      "sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf"
+    },
+    {
+      "overlay": "image_night12_vrf18_4x4_30mhz",
+      "file": "resident.bin",
+      "equal": true,
+      "sha256": "7013fe1deeb13118ea168be29ee5a005023194de6ec00ffb034e84fcb01792ca"
+    }
+  ],
+  "all_equal": true
+}

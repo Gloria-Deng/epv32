@@ -1,0 +1,18 @@
+{
+  "ordinary": {
+    "mode": "ordinary",
+    "epochs": 3,
+    "steps_per_epoch": 40,
+    "trainable_parameters": 3642,
+    "final_loss": 14.452148580551148,
+    "final_kd_loss": 0.0
+  },
+  "teacher": {
+    "mode": "teacher",
+    "epochs": 3,
+    "steps_per_epoch": 40,
+    "trainable_parameters": 3642,
+    "final_loss": 62.84186525344849,
+    "final_kd_loss": 3.4447680950164794
+  }
+}

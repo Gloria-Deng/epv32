@@ -1,0 +1,1 @@
+coco_train_holdout_round2 {'candidate': 299, 'vehicle_selected': 299}

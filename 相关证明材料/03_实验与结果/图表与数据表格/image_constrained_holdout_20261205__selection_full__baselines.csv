@@ -1,0 +1,4 @@
+start,alpha,candidate,size,cifar,cifar_1,cifar_3,cifar_5,cifar_9,stl,stl_1,stl_3,stl_5,stl_9,coco,coco_1,coco_3,coco_5,coco_9,cifar102,cifar102_1,cifar102_3,cifar102_5,cifar102_9
+formal12,0.0,original,12,2471,282,166,211,290,450,76,24,27,47,173,22,29,19,32,955,103,73,101,106
+mixed12,0.0,original,12,2459,294,172,185,288,504,80,27,32,57,169,20,33,11,25,920,95,71,93,105
+vehicle_selected,0.0,original,12,2442,264,153,213,304,470,73,23,26,50,171,23,29,13,36,976,101,69,105,123

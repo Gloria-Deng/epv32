@@ -1,0 +1,7 @@
+method,candidate,passes,truck_gain,cifar,cifar102,stl,coco,cifar102_truck,car_ok,history_pass,min_history_delta
+fit_base,original,False,0,2442,976,470,171,123,True,,
+fit_cat_start,original,False,0,2442,976,470,171,123,True,,
+bias_cat,best_bias_search,False,0,2430,980,474,173,123,True,,
+fit_truck_only,e1_r0.5_l0.025_p0_f0_t0_a0.75,True,1,2442,977,472,171,124,True,,
+refine_truck,0.0,False,0,2442,976,470,171,123,,True,0
+refine_truck_r1,0.0,False,0,2442,976,470,171,123,,True,0

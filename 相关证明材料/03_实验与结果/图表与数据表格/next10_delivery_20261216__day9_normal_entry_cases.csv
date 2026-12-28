@@ -1,0 +1,8 @@
+road_target_id,mode,photo,left,top,width,height
+R237,manual,E:\codexproject\epv32_night_vehicle_20261205\traffic\photos\DJI_20231031222339_0249_V.JPG,1585.3876811594203,976.0,152.1268115942029,53.0
+R115,manual,E:\codexproject\epv32_night_vehicle_20261205\traffic\photos\DJI_20231028204833_0040_V.JPG,1966.3333333333335,294.0,350.7717391304348,100.0
+R122,manual,E:\codexproject\epv32_night_vehicle_20261205\traffic\photos\DJI_20231028205057_0112_V.JPG,1377.9420289855072,1082.0,167.21376811594203,68.0
+R114,manual,E:\codexproject\epv32_night_vehicle_20261205\traffic\photos\DJI_20231028204833_0040_V.JPG,940.4202898550725,871.0,150.8695652173913,50.0
+R235,manual,E:\codexproject\epv32_night_vehicle_20261205\traffic\photos\DJI_20231031222315_0237_V.JPG,1590.4166666666665,983.0,159.67028985507247,51.0
+R109,manual,E:\codexproject\epv32_night_vehicle_20261205\traffic\photos\DJI_20231028204721_0004_V.JPG,457.6376811594203,1017.0,157.15579710144928,53.0
+R237,auto,E:\codexproject\epv32_night_vehicle_20261205\traffic\photos\DJI_20231031222339_0249_V.JPG,,,,

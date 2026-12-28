@@ -1,0 +1,84 @@
+{
+  "schema": "epv32.tflm_compat.v1",
+  "source_header": "03_实验与结果/results/bench/image_cifar102_adaptation_20261205/vehicle_selected/cifar_int8.h",
+  "source_header_sha256": "442c23ab4becdb48a8fe67fa1dd6f38236621e5b6a9566e91544c2428916ef7c",
+  "total_layers_verified": 6,
+  "total_vectors_executed_on_iss": 489,
+  "iss_mismatch_count": 0,
+  "rounding_contract_note": "EPV32 VREQ4/VREQ4.RELU matches TFLite-Micro `MultiplyByQuantizedMultiplier` exactly across positive accumulators and ReLU>0 outputs, using arithmetic floor rounding `(hi + 2^(S-1)) >>> S` (RTL round-half-up) vs gemmlowp symmetric negative midpoint tie-breaking (`<= 1 LSB` only on exact negative odd-half ties).",
+  "all_passed": true,
+  "layers": [
+    {
+      "layer": "vehicle_selected.conv1",
+      "suite": "production_header",
+      "epv_insn": "EPV.VREQ4.RELU",
+      "vcfg_hex": "0x00030008",
+      "channels": 16,
+      "vectors_tested": 128,
+      "iss_vs_epv_formula_mismatches": 0,
+      "iss_vs_tflm_sym_exact_diffs_1lsb_neg_ties": 0,
+      "max_abs_diff_vs_tflm": 0,
+      "passed": true
+    },
+    {
+      "layer": "vehicle_selected.conv2",
+      "suite": "production_header",
+      "epv_insn": "EPV.VREQ4.RELU",
+      "vcfg_hex": "0x00030006",
+      "channels": 16,
+      "vectors_tested": 128,
+      "iss_vs_epv_formula_mismatches": 0,
+      "iss_vs_tflm_sym_exact_diffs_1lsb_neg_ties": 0,
+      "max_abs_diff_vs_tflm": 0,
+      "passed": true
+    },
+    {
+      "layer": "vehicle_selected.fc",
+      "suite": "production_header",
+      "epv_insn": "EPV.VREQ4",
+      "vcfg_hex": "0x00030007",
+      "channels": 10,
+      "vectors_tested": 80,
+      "iss_vs_epv_formula_mismatches": 0,
+      "iss_vs_tflm_sym_exact_diffs_1lsb_neg_ties": 0,
+      "max_abs_diff_vs_tflm": 0,
+      "passed": true
+    },
+    {
+      "layer": "synthetic.signed_zp_neg37_relu",
+      "suite": "synthetic_tflm_corners",
+      "epv_insn": "EPV.VREQ4.RELU",
+      "vcfg_hex": "0x0003db04",
+      "channels": 4,
+      "vectors_tested": 51,
+      "iss_vs_epv_formula_mismatches": 0,
+      "iss_vs_tflm_sym_exact_diffs_1lsb_neg_ties": 0,
+      "max_abs_diff_vs_tflm": 0,
+      "passed": true
+    },
+    {
+      "layer": "synthetic.signed_zp_pos42_linear",
+      "suite": "synthetic_tflm_corners",
+      "epv_insn": "EPV.VREQ4",
+      "vcfg_hex": "0x00032a08",
+      "channels": 4,
+      "vectors_tested": 51,
+      "iss_vs_epv_formula_mismatches": 0,
+      "iss_vs_tflm_sym_exact_diffs_1lsb_neg_ties": 0,
+      "max_abs_diff_vs_tflm": 0,
+      "passed": true
+    },
+    {
+      "layer": "synthetic.shift0_sat_corner",
+      "suite": "synthetic_tflm_corners",
+      "epv_insn": "EPV.VREQ4",
+      "vcfg_hex": "0x0003ff00",
+      "channels": 4,
+      "vectors_tested": 51,
+      "iss_vs_epv_formula_mismatches": 0,
+      "iss_vs_tflm_sym_exact_diffs_1lsb_neg_ties": 0,
+      "max_abs_diff_vs_tflm": 0,
+      "passed": true
+    }
+  ]
+}

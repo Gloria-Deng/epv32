@@ -1,0 +1,7 @@
+RAM: 49,152 bytes
+Firmware image: 23,980 bytes
+Static memory including zero-initialized data and alignment: 31,100 bytes
+Host input area: 512 bytes
+Available stack: 17,540 bytes
+epv32_image8_cifar10_int8_w_conv2: 0x8000384C, 576/576 reads end in C
+epv32_image10_cifar10_int8_w_conv2: 0x80002F3C, 576/576 reads end in C

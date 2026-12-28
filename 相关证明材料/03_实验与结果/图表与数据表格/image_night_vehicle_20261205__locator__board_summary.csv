@@ -1,0 +1,165 @@
+model,source,group,target,mode,label,samples,correct,centers,located_and_correct,most_common_error,error_count,mean_cycles,median_host_ms,median_luma,median_box_area
+night_truck_real,Iraq UAV,DJI_0006,all,automatic,1,5,2,2,0,9,2,48934.6,35.937,33.0,0.005337
+night_truck_real,Iraq UAV,DJI_0006,all,night_locator_640,1,5,2,5,2,5,2,48938.2,84.023,52.19,0.005337
+night_truck_real,Iraq UAV,DJI_0006,primary,automatic,1,5,2,2,0,9,2,48934.6,35.937,33.0,0.005337
+night_truck_real,Iraq UAV,DJI_0006,primary,night_locator_640,1,5,2,5,2,5,2,48938.2,84.023,52.19,0.005337
+night_truck_real,Iraq UAV,DJI_0007,all,automatic,1,3,0,0,0,9,3,48929.667,34.555,16.16,0.015278
+night_truck_real,Iraq UAV,DJI_0007,all,automatic,9,2,2,0,0,,0,48932,35.561,16.0,0.023786
+night_truck_real,Iraq UAV,DJI_0007,all,night_locator_640,1,3,0,3,0,9,3,48931,87.73,26.82,0.015278
+night_truck_real,Iraq UAV,DJI_0007,all,night_locator_640,9,2,2,1,1,,0,48932,90.381,24.25,0.023786
+night_truck_real,Iraq UAV,DJI_0007,designated,automatic,9,1,1,0,0,,0,48933,32.874,17.19,0.028849
+night_truck_real,Iraq UAV,DJI_0007,designated,night_locator_640,9,1,1,0,0,,0,48933,96.328,23.68,0.028849
+night_truck_real,Iraq UAV,DJI_0007,primary,automatic,1,3,0,0,0,9,3,48929.667,34.555,16.16,0.015278
+night_truck_real,Iraq UAV,DJI_0007,primary,automatic,9,1,1,0,0,,0,48931,38.248,14.81,0.018724
+night_truck_real,Iraq UAV,DJI_0007,primary,night_locator_640,1,3,0,3,0,9,3,48931,87.73,26.82,0.015278
+night_truck_real,Iraq UAV,DJI_0007,primary,night_locator_640,9,1,1,1,1,,0,48931,84.433,24.83,0.018724
+night_truck_real,Iraq UAV,DJI_0008,all,automatic,1,2,0,0,0,9,2,48930,34.971,17.72,0.022566
+night_truck_real,Iraq UAV,DJI_0008,all,automatic,9,2,2,0,0,,0,48929,37.691,17.65,0.02117
+night_truck_real,Iraq UAV,DJI_0008,all,night_locator_640,1,2,0,2,0,9,2,48930,86.814,22.63,0.022566
+night_truck_real,Iraq UAV,DJI_0008,all,night_locator_640,9,2,2,2,2,,0,48931,90.437,24.8,0.02117
+night_truck_real,Iraq UAV,DJI_0008,designated,automatic,9,2,2,0,0,,0,48929,37.691,17.65,0.02117
+night_truck_real,Iraq UAV,DJI_0008,designated,night_locator_640,9,2,2,2,2,,0,48931,90.437,24.8,0.02117
+night_truck_real,Iraq UAV,DJI_0008,primary,automatic,1,2,0,0,0,9,2,48930,34.971,17.72,0.022566
+night_truck_real,Iraq UAV,DJI_0008,primary,night_locator_640,1,2,0,2,0,9,2,48930,86.814,22.63,0.022566
+night_truck_real,Iraq UAV,DJI_0013,all,automatic,1,2,0,0,0,9,2,48931,33.527,6.14,0.022164
+night_truck_real,Iraq UAV,DJI_0013,all,automatic,9,1,1,0,0,,0,48931,35.498,6.26,0.029305
+night_truck_real,Iraq UAV,DJI_0013,all,night_locator_640,1,2,0,0,0,9,2,48931,82.284,8.43,0.022164
+night_truck_real,Iraq UAV,DJI_0013,all,night_locator_640,9,1,1,0,0,,0,48931,89.276,6.18,0.029305
+night_truck_real,Iraq UAV,DJI_0013,designated,automatic,9,1,1,0,0,,0,48931,35.498,6.26,0.029305
+night_truck_real,Iraq UAV,DJI_0013,designated,night_locator_640,9,1,1,0,0,,0,48931,89.276,6.18,0.029305
+night_truck_real,Iraq UAV,DJI_0013,primary,automatic,1,2,0,0,0,9,2,48931,33.527,6.14,0.022164
+night_truck_real,Iraq UAV,DJI_0013,primary,night_locator_640,1,2,0,0,0,9,2,48931,82.284,8.43,0.022164
+night_truck_real,Iraq UAV,DJI_0014,all,automatic,1,7,6,1,0,5,1,48939.286,35.388,35.87,0.005413
+night_truck_real,Iraq UAV,DJI_0014,all,night_locator_640,1,7,3,4,1,3,2,48939,83.883,52.14,0.005413
+night_truck_real,Iraq UAV,DJI_0014,primary,automatic,1,7,6,1,0,5,1,48939.286,35.388,35.87,0.005413
+night_truck_real,Iraq UAV,DJI_0014,primary,night_locator_640,1,7,3,4,1,3,2,48939,83.883,52.14,0.005413
+night_truck_real,Iraq UAV,DJI_0015,all,automatic,1,3,0,0,0,9,3,48932.333,30.722,18.51,0.023765
+night_truck_real,Iraq UAV,DJI_0015,all,automatic,9,1,1,0,0,,0,48933,27.599,17.69,0.029424
+night_truck_real,Iraq UAV,DJI_0015,all,night_locator_640,1,3,0,3,0,9,3,48931.667,73.911,25.19,0.023765
+night_truck_real,Iraq UAV,DJI_0015,all,night_locator_640,9,1,1,1,1,,0,48931,74.036,21.33,0.029424
+night_truck_real,Iraq UAV,DJI_0015,primary,automatic,1,3,0,0,0,9,3,48932.333,30.722,18.51,0.023765
+night_truck_real,Iraq UAV,DJI_0015,primary,automatic,9,1,1,0,0,,0,48933,27.599,17.69,0.029424
+night_truck_real,Iraq UAV,DJI_0015,primary,night_locator_640,1,3,0,3,0,9,3,48931.667,73.911,25.19,0.023765
+night_truck_real,Iraq UAV,DJI_0015,primary,night_locator_640,9,1,1,1,1,,0,48931,74.036,21.33,0.029424
+night_truck_real,Iraq UAV,DJI_0016,all,automatic,1,4,4,1,1,,0,48939,31.279,49.13,0.007116
+night_truck_real,Iraq UAV,DJI_0016,all,night_locator_640,1,4,3,3,2,5,1,48939.5,78.213,57.36,0.007116
+night_truck_real,Iraq UAV,DJI_0016,primary,automatic,1,4,4,1,1,,0,48939,31.279,49.13,0.007116
+night_truck_real,Iraq UAV,DJI_0016,primary,night_locator_640,1,4,3,3,2,5,1,48939.5,78.213,57.36,0.007116
+night_truck_real,Iraq UAV,DJI_0017,all,automatic,1,4,4,1,1,,0,48939.5,33.697,51.1,0.011483
+night_truck_real,Iraq UAV,DJI_0017,all,automatic,9,1,0,0,0,1,1,48939,35.44,51.09,0.01286
+night_truck_real,Iraq UAV,DJI_0017,all,night_locator_640,1,4,4,4,4,,0,48939.5,84.187,48.77,0.011483
+night_truck_real,Iraq UAV,DJI_0017,all,night_locator_640,9,1,0,1,0,1,1,48939,93.406,37.02,0.01286
+night_truck_real,Iraq UAV,DJI_0017,designated,automatic,9,1,0,0,0,1,1,48939,35.44,51.09,0.01286
+night_truck_real,Iraq UAV,DJI_0017,designated,night_locator_640,9,1,0,1,0,1,1,48939,93.406,37.02,0.01286
+night_truck_real,Iraq UAV,DJI_0017,primary,automatic,1,4,4,1,1,,0,48939.5,33.697,51.1,0.011483
+night_truck_real,Iraq UAV,DJI_0017,primary,night_locator_640,1,4,4,4,4,,0,48939.5,84.187,48.77,0.011483
+night_truck_real,Iraq UAV,all,all,automatic,1,42,18,5,2,9,20,48935.333,32.252,37.77,0.009099
+night_truck_real,Iraq UAV,all,all,automatic,9,9,7,0,0,6,1,48933,34.219,17.69,0.02125
+night_truck_real,Iraq UAV,all,all,night_locator_640,1,42,18,35,15,9,11,48936.857,83.543,45.7,0.009099
+night_truck_real,Iraq UAV,all,all,night_locator_640,9,9,7,7,5,4,1,48932.778,89.276,24.83,0.02125
+night_truck_real,Iraq UAV,all,designated,automatic,9,6,5,0,0,1,1,48932.333,34.829,17.65,0.025049
+night_truck_real,Iraq UAV,all,designated,night_locator_640,9,6,5,4,3,1,1,48932.667,90.971,26.06,0.025049
+night_truck_real,Iraq UAV,all,primary,automatic,1,42,18,5,2,9,20,48935.333,32.252,37.77,0.009099
+night_truck_real,Iraq UAV,all,primary,automatic,9,3,2,0,0,6,1,48934.333,33.379,17.69,0.018724
+night_truck_real,Iraq UAV,all,primary,night_locator_640,1,42,18,35,15,9,11,48936.857,83.543,45.7,0.009099
+night_truck_real,Iraq UAV,all,primary,night_locator_640,9,3,2,3,2,4,1,48933,84.433,24.83,0.018724
+night_truck_real,Iraq UAV,video_2022-10-07_11-44-22,all,automatic,1,7,1,0,0,9,6,48933.286,29.423,91.48,0.006566
+night_truck_real,Iraq UAV,video_2022-10-07_11-44-22,all,automatic,9,1,0,0,0,6,1,48939,33.379,91.99,0.005787
+night_truck_real,Iraq UAV,video_2022-10-07_11-44-22,all,night_locator_640,1,7,3,6,3,7,3,48939,80.26,97.92,0.006566
+night_truck_real,Iraq UAV,video_2022-10-07_11-44-22,all,night_locator_640,9,1,0,1,0,4,1,48937,92.754,94.73,0.005787
+night_truck_real,Iraq UAV,video_2022-10-07_11-44-22,primary,automatic,1,7,1,0,0,9,6,48933.286,29.423,91.48,0.006566
+night_truck_real,Iraq UAV,video_2022-10-07_11-44-22,primary,automatic,9,1,0,0,0,6,1,48939,33.379,91.99,0.005787
+night_truck_real,Iraq UAV,video_2022-10-07_11-44-22,primary,night_locator_640,1,7,3,6,3,7,3,48939,80.26,97.92,0.006566
+night_truck_real,Iraq UAV,video_2022-10-07_11-44-22,primary,night_locator_640,9,1,0,1,0,4,1,48937,92.754,94.73,0.005787
+night_truck_real,Iraq UAV,video_2022-10-07_11-44-33,all,automatic,1,5,1,0,0,5,2,48936.2,27.864,42.57,0.020332
+night_truck_real,Iraq UAV,video_2022-10-07_11-44-33,all,automatic,9,1,1,0,0,,0,48933,25.466,47.16,0.038711
+night_truck_real,Iraq UAV,video_2022-10-07_11-44-33,all,night_locator_640,1,5,3,5,3,5,1,48937,86.718,39.15,0.020332
+night_truck_real,Iraq UAV,video_2022-10-07_11-44-33,all,night_locator_640,9,1,1,1,1,,0,48931,88.885,53.03,0.038711
+night_truck_real,Iraq UAV,video_2022-10-07_11-44-33,designated,automatic,9,1,1,0,0,,0,48933,25.466,47.16,0.038711
+night_truck_real,Iraq UAV,video_2022-10-07_11-44-33,designated,night_locator_640,9,1,1,1,1,,0,48931,88.885,53.03,0.038711
+night_truck_real,Iraq UAV,video_2022-10-07_11-44-33,primary,automatic,1,5,1,0,0,5,2,48936.2,27.864,42.57,0.020332
+night_truck_real,Iraq UAV,video_2022-10-07_11-44-33,primary,night_locator_640,1,5,3,5,3,5,1,48937,86.718,39.15,0.020332
+night_truck_real,TrafficNight,20231028,all,automatic,1,50,1,1,1,9,49,48932.92,66.749,69.15,0.001813
+night_truck_real,TrafficNight,20231028,all,automatic,9,30,29,0,0,1,1,48932.733,66.964,68.57,0.004565
+night_truck_real,TrafficNight,20231028,all,night_locator_640,1,50,29,37,25,9,19,48935.96,126.135,72.17,0.001813
+night_truck_real,TrafficNight,20231028,all,night_locator_640,9,30,12,3,3,1,17,48935.867,127.058,70.97,0.004565
+night_truck_real,TrafficNight,20231028,designated,automatic,1,39,0,0,0,9,39,48932.846,66.764,68.93,0.001608
+night_truck_real,TrafficNight,20231028,designated,automatic,9,28,27,0,0,1,1,48932.857,66.531,68.57,0.004636
+night_truck_real,TrafficNight,20231028,designated,night_locator_640,1,39,23,26,19,9,14,48936.436,126.129,72.02,0.001608
+night_truck_real,TrafficNight,20231028,designated,night_locator_640,9,28,10,1,1,1,17,48936.143,126.945,70.97,0.004636
+night_truck_real,TrafficNight,20231028,primary,automatic,1,11,1,1,1,9,10,48933.182,65.575,70.11,0.002258
+night_truck_real,TrafficNight,20231028,primary,automatic,9,2,2,0,0,,0,48931,68.722,69.24,0.00377
+night_truck_real,TrafficNight,20231028,primary,night_locator_640,1,11,6,11,6,9,5,48934.273,126.882,72.32,0.002258
+night_truck_real,TrafficNight,20231028,primary,night_locator_640,9,2,2,2,2,,0,48932,140.873,67.3,0.00377
+night_truck_real,TrafficNight,20231031,all,automatic,1,45,18,4,3,9,27,48935.044,64.782,51.61,0.001689
+night_truck_real,TrafficNight,20231031,all,automatic,9,25,14,0,0,1,11,48935.24,66.626,51.75,0.002738
+night_truck_real,TrafficNight,20231031,all,night_locator_640,1,45,15,15,8,9,23,48935.533,129.093,63.64,0.001689
+night_truck_real,TrafficNight,20231031,all,night_locator_640,9,25,15,7,4,1,7,48935.08,129.644,62.33,0.002738
+night_truck_real,TrafficNight,20231031,designated,automatic,1,36,16,3,2,9,20,48935.222,64.266,51.57,0.001782
+night_truck_real,TrafficNight,20231031,designated,automatic,9,21,14,0,0,1,7,48934.524,67.063,51.53,0.002738
+night_truck_real,TrafficNight,20231031,designated,night_locator_640,1,36,11,9,4,9,20,48935.222,128.053,62.98,0.001782
+night_truck_real,TrafficNight,20231031,designated,night_locator_640,9,21,13,4,3,1,5,48934.905,128.542,62.29,0.002738
+night_truck_real,TrafficNight,20231031,primary,automatic,1,9,2,1,1,9,7,48934.333,64.792,51.62,0.001499
+night_truck_real,TrafficNight,20231031,primary,automatic,9,4,0,0,0,1,4,48939,61.905,51.81,0.002726
+night_truck_real,TrafficNight,20231031,primary,night_locator_640,1,9,4,6,4,9,3,48936.778,135.388,65.61,0.001499
+night_truck_real,TrafficNight,20231031,primary,night_locator_640,9,4,2,3,1,1,2,48936,132.228,65.63,0.002726
+night_truck_real,TrafficNight,20231102,all,automatic,1,38,12,0,0,9,25,48934.263,66.957,56.93,0.002827
+night_truck_real,TrafficNight,20231102,all,automatic,9,37,24,0,0,1,12,48934.297,67.439,56.92,0.001679
+night_truck_real,TrafficNight,20231102,all,night_locator_640,1,38,19,13,3,9,19,48934,128.525,56.44,0.002827
+night_truck_real,TrafficNight,20231102,all,night_locator_640,9,37,19,9,1,1,18,48933.973,128.607,56.32,0.001679
+night_truck_real,TrafficNight,20231102,designated,automatic,1,38,12,0,0,9,25,48934.263,66.957,56.93,0.002827
+night_truck_real,TrafficNight,20231102,designated,automatic,9,37,24,0,0,1,12,48934.297,67.439,56.92,0.001679
+night_truck_real,TrafficNight,20231102,designated,night_locator_640,1,38,19,13,3,9,19,48934,128.525,56.44,0.002827
+night_truck_real,TrafficNight,20231102,designated,night_locator_640,9,37,19,9,1,1,18,48933.973,128.607,56.32,0.001679
+night_truck_real,TrafficNight,all,all,automatic,1,133,31,5,4,9,101,48934.023,66.347,57.36,0.001835
+night_truck_real,TrafficNight,all,all,automatic,9,92,67,0,0,1,24,48934.043,66.964,57.02,0.002884
+night_truck_real,TrafficNight,all,all,night_locator_640,1,133,63,65,36,9,61,48935.256,127.152,64.73,0.001835
+night_truck_real,TrafficNight,all,all,night_locator_640,9,92,46,19,8,1,42,48934.891,128.493,63.22,0.002884
+night_truck_real,TrafficNight,all,designated,automatic,1,113,28,3,2,9,84,48934.08,66.442,57.02,0.001809
+night_truck_real,TrafficNight,all,designated,automatic,9,86,65,0,0,1,20,48933.884,66.964,57.02,0.002866
+night_truck_real,TrafficNight,all,designated,night_locator_640,1,113,53,48,26,9,53,48935.23,127.098,63.85,0.001809
+night_truck_real,TrafficNight,all,designated,night_locator_640,9,86,42,14,5,1,40,48934.907,127.517,63.2,0.002866
+night_truck_real,TrafficNight,all,primary,automatic,1,20,3,2,2,9,17,48933.7,65.184,68.22,0.001954
+night_truck_real,TrafficNight,all,primary,automatic,9,6,2,0,0,1,4,48936.333,66.118,56.21,0.003278
+night_truck_real,TrafficNight,all,primary,night_locator_640,1,20,10,17,10,9,8,48935.4,127.891,68.2,0.001954
+night_truck_real,TrafficNight,all,primary,night_locator_640,9,6,4,5,3,1,2,48934.667,132.228,65.63,0.003278
+night_truck_real,UAVDT,M0203,all,automatic,1,18,9,1,1,9,8,48936.444,21.151,55.31,0.02858
+night_truck_real,UAVDT,M0203,all,automatic,9,1,1,0,0,,0,48935,22.908,75.91,0.02941
+night_truck_real,UAVDT,M0203,all,night_locator_640,1,18,10,15,8,9,8,48936.222,70.662,60.28,0.02858
+night_truck_real,UAVDT,M0203,all,night_locator_640,9,1,0,0,0,1,1,48943,86.041,62.44,0.02941
+night_truck_real,UAVDT,M0203,designated,automatic,1,18,9,1,1,9,8,48936.444,21.151,55.31,0.02858
+night_truck_real,UAVDT,M0203,designated,automatic,9,1,1,0,0,,0,48935,22.908,75.91,0.02941
+night_truck_real,UAVDT,M0203,designated,night_locator_640,1,18,10,15,8,9,8,48936.222,70.662,60.28,0.02858
+night_truck_real,UAVDT,M0203,designated,night_locator_640,9,1,0,0,0,1,1,48943,86.041,62.44,0.02941
+night_truck_real,UAVDT,M0205,all,automatic,1,18,17,8,8,9,1,48941.556,27.825,96.25,0.031674
+night_truck_real,UAVDT,M0205,all,automatic,9,1,1,0,0,,0,48935,24.76,141.73,0.010178
+night_truck_real,UAVDT,M0205,all,night_locator_640,1,18,15,12,11,9,2,48941.111,82.73,95.54,0.031674
+night_truck_real,UAVDT,M0205,all,night_locator_640,9,1,0,0,0,1,1,48943,79.693,138.2,0.010178
+night_truck_real,UAVDT,M0205,designated,automatic,1,18,17,8,8,9,1,48941.556,27.825,96.25,0.031674
+night_truck_real,UAVDT,M0205,designated,automatic,9,1,1,0,0,,0,48935,24.76,141.73,0.010178
+night_truck_real,UAVDT,M0205,designated,night_locator_640,1,18,15,12,11,9,2,48941.111,82.73,95.54,0.031674
+night_truck_real,UAVDT,M0205,designated,night_locator_640,9,1,0,0,0,1,1,48943,79.693,138.2,0.010178
+night_truck_real,UAVDT,M1001,all,automatic,1,18,6,4,3,9,12,48936.556,22.279,81.09,0.00168
+night_truck_real,UAVDT,M1001,all,automatic,9,1,0,0,0,1,1,48943,25.685,85.33,0.002761
+night_truck_real,UAVDT,M1001,all,night_locator_640,1,18,12,14,10,9,4,48938.556,73.131,91.91,0.00168
+night_truck_real,UAVDT,M1001,all,night_locator_640,9,1,0,0,0,1,1,48943,81.986,87.59,0.002761
+night_truck_real,UAVDT,M1001,designated,automatic,1,18,6,4,3,9,12,48936.556,22.279,81.09,0.00168
+night_truck_real,UAVDT,M1001,designated,automatic,9,1,0,0,0,1,1,48943,25.685,85.33,0.002761
+night_truck_real,UAVDT,M1001,designated,night_locator_640,1,18,12,14,10,9,4,48938.556,73.131,91.91,0.00168
+night_truck_real,UAVDT,M1001,designated,night_locator_640,9,1,0,0,0,1,1,48943,81.986,87.59,0.002761
+night_truck_real,UAVDT,M1007,all,automatic,1,18,2,2,0,5,9,48936.444,26.101,71.86,0.002956
+night_truck_real,UAVDT,M1007,all,night_locator_640,1,18,4,9,2,3,5,48938.111,76.654,71.47,0.002956
+night_truck_real,UAVDT,M1007,designated,automatic,1,18,2,2,0,5,9,48936.444,26.101,71.86,0.002956
+night_truck_real,UAVDT,M1007,designated,night_locator_640,1,18,4,9,2,3,5,48938.111,76.654,71.47,0.002956
+night_truck_real,UAVDT,M1101,all,automatic,1,18,16,7,6,9,2,48940.222,24.566,79.2,0.004393
+night_truck_real,UAVDT,M1101,all,night_locator_640,1,18,13,10,7,9,4,48939.556,76.26,82.06,0.004393
+night_truck_real,UAVDT,M1101,designated,automatic,1,18,16,7,6,9,2,48940.222,24.566,79.2,0.004393
+night_truck_real,UAVDT,M1101,designated,night_locator_640,1,18,13,10,7,9,4,48939.556,76.26,82.06,0.004393
+night_truck_real,UAVDT,all,all,automatic,1,90,50,22,18,9,25,48938.244,25.081,77.6,0.004506
+night_truck_real,UAVDT,all,all,automatic,9,3,2,0,0,1,1,48937.667,24.76,85.33,0.010178
+night_truck_real,UAVDT,all,all,night_locator_640,1,90,54,60,38,9,21,48938.711,76.869,82.07,0.004506
+night_truck_real,UAVDT,all,all,night_locator_640,9,3,0,0,0,1,3,48943,81.986,87.59,0.010178
+night_truck_real,UAVDT,all,designated,automatic,1,90,50,22,18,9,25,48938.244,25.081,77.6,0.004506
+night_truck_real,UAVDT,all,designated,automatic,9,3,2,0,0,1,1,48937.667,24.76,85.33,0.010178
+night_truck_real,UAVDT,all,designated,night_locator_640,1,90,54,60,38,9,21,48938.711,76.869,82.07,0.004506
+night_truck_real,UAVDT,all,designated,night_locator_640,9,3,0,0,0,1,3,48943,81.986,87.59,0.010178

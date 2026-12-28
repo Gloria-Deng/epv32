@@ -1,0 +1,182 @@
+{
+  "hop_ms": 250,
+  "input_ms": 1000,
+  "trigger": {
+    "weak_margin": 2,
+    "strong_margin": 5,
+    "confirm_windows": 2,
+    "rearm_windows": 2
+  },
+  "validation_windows": 11576,
+  "audio_seconds": 1447.911,
+  "background": [
+    "running_tap.wav"
+  ],
+  "profiles_evaluated": 2161,
+  "published": {
+    "hop_ms": 250,
+    "input_ms": 1000,
+    "trigger": {
+      "weak_margin": 2,
+      "strong_margin": 5,
+      "confirm_windows": 2,
+      "rearm_windows": 2
+    },
+    "target_clips": 192,
+    "target_hits": 58,
+    "negative_seconds": 1088.558,
+    "negative_triggers": 11,
+    "negative_triggers_per_hour": 36.37840151833894,
+    "mixed_unmatched_triggers": 2,
+    "median_detection_from_clip_start_ms": 501.0,
+    "p95_detection_from_clip_start_ms": 941.5,
+    "median_detection_from_clip_end_ms": 23.0,
+    "target_groups": {
+      "clean/single": {
+        "hits": 11,
+        "targets": 32
+      },
+      "clean/pair_first": {
+        "hits": 2,
+        "targets": 32
+      },
+      "clean/pair_second": {
+        "hits": 11,
+        "targets": 32
+      },
+      "mixed/single": {
+        "hits": 10,
+        "targets": 32
+      },
+      "mixed/pair_first": {
+        "hits": 14,
+        "targets": 32
+      },
+      "mixed/pair_second": {
+        "hits": 10,
+        "targets": 32
+      }
+    },
+    "negative_groups": {
+      "clean": {
+        "seconds": 542.645,
+        "triggers": 10
+      },
+      "mixed": {
+        "seconds": 545.913,
+        "triggers": 1
+      }
+    }
+  },
+  "selected": {
+    "hop_ms": 250,
+    "input_ms": 1000,
+    "trigger": {
+      "weak_margin": 2,
+      "strong_margin": 5,
+      "confirm_windows": 2,
+      "rearm_windows": 2
+    },
+    "target_clips": 192,
+    "target_hits": 58,
+    "negative_seconds": 1088.558,
+    "negative_triggers": 11,
+    "negative_triggers_per_hour": 36.37840151833894,
+    "mixed_unmatched_triggers": 2,
+    "median_detection_from_clip_start_ms": 501.0,
+    "p95_detection_from_clip_start_ms": 941.5,
+    "median_detection_from_clip_end_ms": 23.0,
+    "target_groups": {
+      "clean/single": {
+        "hits": 11,
+        "targets": 32
+      },
+      "clean/pair_first": {
+        "hits": 2,
+        "targets": 32
+      },
+      "clean/pair_second": {
+        "hits": 11,
+        "targets": 32
+      },
+      "mixed/single": {
+        "hits": 10,
+        "targets": 32
+      },
+      "mixed/pair_first": {
+        "hits": 14,
+        "targets": 32
+      },
+      "mixed/pair_second": {
+        "hits": 10,
+        "targets": 32
+      }
+    },
+    "negative_groups": {
+      "clean": {
+        "seconds": 542.645,
+        "triggers": 10
+      },
+      "mixed": {
+        "seconds": 545.913,
+        "triggers": 1
+      }
+    }
+  },
+  "challenger": {
+    "hop_ms": 125,
+    "input_ms": 750,
+    "trigger": {
+      "weak_margin": 2,
+      "strong_margin": null,
+      "confirm_windows": 2,
+      "rearm_windows": 2,
+      "average_windows": 2
+    },
+    "target_clips": 192,
+    "target_hits": 62,
+    "negative_seconds": 1088.558,
+    "negative_triggers": 11,
+    "negative_triggers_per_hour": 36.37840151833894,
+    "mixed_unmatched_triggers": 3,
+    "median_detection_from_clip_start_ms": 511.5,
+    "p95_detection_from_clip_start_ms": 844.9499999999999,
+    "median_detection_from_clip_end_ms": 75.5,
+    "target_groups": {
+      "clean/single": {
+        "hits": 5,
+        "targets": 32
+      },
+      "clean/pair_first": {
+        "hits": 3,
+        "targets": 32
+      },
+      "clean/pair_second": {
+        "hits": 5,
+        "targets": 32
+      },
+      "mixed/single": {
+        "hits": 14,
+        "targets": 32
+      },
+      "mixed/pair_first": {
+        "hits": 19,
+        "targets": 32
+      },
+      "mixed/pair_second": {
+        "hits": 16,
+        "targets": 32
+      }
+    },
+    "negative_groups": {
+      "clean": {
+        "seconds": 542.645,
+        "triggers": 7
+      },
+      "mixed": {
+        "seconds": 545.913,
+        "triggers": 4
+      }
+    }
+  }
+}

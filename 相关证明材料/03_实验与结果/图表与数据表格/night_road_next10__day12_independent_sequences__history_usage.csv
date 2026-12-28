@@ -1,0 +1,23 @@
+﻿collection,role,photos,targets_or_boxes,evidence
+Day1 MIO,training,864,864,night_road_next10/day1_data_split/frames.csv
+Day1 MIO,development,108,108,night_road_next10/day1_data_split/frames.csv
+Day1 MIO,historical_reference,108,108,night_road_next10/day1_data_split/frames.csv
+Day1 TrafficNight,training,96,138,night_road_next10/day1_data_split/frames.csv
+Day1 TrafficNight,development,44,74,night_road_next10/day1_data_split/frames.csv
+Day1 TrafficNight,historical_reference,133,225,night_road_next10/day1_data_split/frames.csv
+Day1 TrafficNight,unused_same_training_date,1,0,night_road_next10/day1_data_split/frames.csv
+road333,historical_reference,241,333,road333_attribution/road333_index.csv
+independent182,historical_reference,152,182,road_followup_independent_20261206/frames.csv
+BDD100K domain train,training,1040,1040,image_domain_train_20261205/partitions.csv
+BDD100K domain dev,development,240,240,image_domain_train_20261205/partitions.csv
+BDD100K held,historical_board,292,292,image_vehicle_eval_groups_20261205/README.md
+BDD100K fresh,historical_board,93,93,image_vehicle_latency_20261205/fresh_bdd_photos.csv
+BDD100K road views,historical_board,233,233,image_road_views_20261205/dashcam/photos.csv
+BDD100K day11 candidates,review_group,58,3,night_road_next10/day11_independent_night/images.csv
+BDD100K day11 final,retained_final_review,15,0,night_road_next10/day11_independent_night/final_labels.csv
+UAVDT day11 final,retained_final_review,5,50,night_road_next10/day11_independent_night/uavdt_images.csv
+DroneVehicle-Night day11 final,retained_final_review,18,0,night_road_next10/day11_independent_night/dronevehicle_night/confirmed_no_vehicle.csv
+Night acceleration,board_per_vehicle,523,624,image_night_acceleration_20261205/per_vehicle.csv
+Night acceleration,board_raw_timing,54,108,image_night_acceleration_20261205/raw_timing.csv
+VisDrone road views,historical_board,295,295,image_road_views_20261205/README.md
+A2D2,historical_board,329,329,image_balanced_training_20261205/README.md

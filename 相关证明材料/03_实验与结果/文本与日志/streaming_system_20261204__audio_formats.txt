@@ -1,0 +1,28 @@
+ami_16000_PCM_16_2ch_4s.wav
+source_hz=16000 channels=2 bytes_per_sample=2 duration_s=4.373
+equal_pcm_samples=69968 equal_windows=14 single_file_features=equal
+reader=compare windows=14 elapsed_s=0.020 peak_traced_mib=2.412
+ami_22050_PCM_24_2ch_4s.wav
+source_hz=22050 channels=2 bytes_per_sample=3 duration_s=4.373
+equal_pcm_samples=69969 equal_windows=14 single_file_features=equal
+reader=compare windows=14 elapsed_s=0.041 peak_traced_mib=6.447
+ami_32000_PCM_32_1ch_4s.wav
+source_hz=32000 channels=1 bytes_per_sample=4 duration_s=4.373
+equal_pcm_samples=69968 equal_windows=14 single_file_features=equal
+reader=compare windows=14 elapsed_s=0.019 peak_traced_mib=2.679
+ami_44100_PCM_16_2ch_12s.wav
+source_hz=44100 channels=2 bytes_per_sample=2 duration_s=12.373
+equal_pcm_samples=197968 equal_windows=46 single_file_features=equal
+reader=compare windows=46 elapsed_s=0.098 peak_traced_mib=18.743
+ami_48000_PCM_24_2ch_12s.wav
+source_hz=48000 channels=2 bytes_per_sample=3 duration_s=12.373
+equal_pcm_samples=197968 equal_windows=46 single_file_features=equal
+reader=compare windows=46 elapsed_s=0.140 peak_traced_mib=39.658
+ami_8000_PCM_U8_1ch_4s.wav
+source_hz=8000 channels=1 bytes_per_sample=1 duration_s=4.373
+equal_pcm_samples=69968 equal_windows=14 single_file_features=equal
+reader=compare windows=14 elapsed_s=0.015 peak_traced_mib=1.239
+ami_96000_PCM_24_2ch_4s.wav
+source_hz=96000 channels=2 bytes_per_sample=3 duration_s=4.373
+equal_pcm_samples=69968 equal_windows=14 single_file_features=equal
+reader=compare windows=14 elapsed_s=0.113 peak_traced_mib=28.035

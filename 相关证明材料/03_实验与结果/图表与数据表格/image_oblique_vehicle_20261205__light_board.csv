@@ -1,0 +1,23 @@
+source,label,subset,photos,before,after,repaired,lost
+DroneVehicle main,1,all,72,38,37,0,1
+DroneVehicle main,1,brightened,9,9,8,0,1
+DroneVehicle main,9,all,72,28,30,2,0
+DroneVehicle main,9,brightened,11,0,2,2,0
+DroneVehicle main,all,all,144,66,67,2,1
+DroneVehicle main,all,brightened,20,9,10,2,1
+DroneVehicle marked truck,9,all,72,22,23,1,0
+DroneVehicle marked truck,9,brightened,11,1,2,1,0
+DroneVehicle marked truck,all,all,72,22,23,1,0
+DroneVehicle marked truck,all,brightened,11,1,2,1,0
+UAVDT reserved side main,1,all,30,20,20,0,0
+UAVDT reserved side main,9,all,3,1,1,0,0
+UAVDT reserved side main,all,all,33,21,21,0,0
+UAVDT reserved side marked target,1,all,29,21,21,0,0
+UAVDT reserved side marked target,9,all,3,0,0,0,0
+UAVDT reserved side marked target,all,all,32,21,21,0,0
+UAVDT side main,1,all,24,23,23,0,0
+UAVDT side main,9,all,2,2,2,0,0
+UAVDT side main,all,all,26,25,25,0,0
+UAVDT side marked target,1,all,54,45,45,0,0
+UAVDT side marked target,9,all,3,0,0,0,0
+UAVDT side marked target,all,all,57,45,45,0,0

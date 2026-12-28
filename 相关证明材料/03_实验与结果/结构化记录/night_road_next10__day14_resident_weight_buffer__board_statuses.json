@@ -1,0 +1,360 @@
+[
+  {
+    "arm": "old",
+    "old_resident": true,
+    "event": "connected",
+    "bit_sha256": "96a7433f5a9d0c145b27052a081723a4d3cc30eb51496918a8471eaaee3466a5",
+    "status": {
+      "ready": true,
+      "clock_mhz": 30.30303,
+      "image_size": 12,
+      "continuous_image": true,
+      "adaptive_image": true,
+      "shared_firmware": true,
+      "continuous_keyword": false,
+      "balanced_image": true,
+      "native_word_writer": true,
+      "model": "image10",
+      "program": "resident",
+      "model_sequence": 0,
+      "balanced_margin": 8,
+      "secondary_scale_q16": 0,
+      "resident_firmware": true,
+      "event_profile": null,
+      "image_sizes": {
+        "image": 8,
+        "image10": 12
+      },
+      "live_images": true
+    }
+  },
+  {
+    "arm": "formal",
+    "old_resident": false,
+    "event": "connected",
+    "bit_sha256": "96a7433f5a9d0c145b27052a081723a4d3cc30eb51496918a8471eaaee3466a5",
+    "status": {
+      "ready": true,
+      "clock_mhz": 30.30303,
+      "image_size": 8,
+      "continuous_image": true,
+      "adaptive_image": true,
+      "shared_firmware": true,
+      "continuous_keyword": false,
+      "balanced_image": true,
+      "native_word_writer": true,
+      "model": "image",
+      "program": "resident",
+      "model_sequence": 0,
+      "balanced_margin": 8,
+      "secondary_scale_q16": 0,
+      "resident_firmware": true,
+      "event_profile": null,
+      "image_sizes": {
+        "image": 8,
+        "image10": 12
+      },
+      "live_images": true
+    }
+  },
+  {
+    "arm": "resident",
+    "old_resident": false,
+    "event": "connected",
+    "bit_sha256": "dc018c22fc70651717891f252b38668ca230218ef7d2063ec2255dff9505236f",
+    "status": {
+      "ready": true,
+      "clock_mhz": 30.30303,
+      "image_size": 12,
+      "continuous_image": true,
+      "adaptive_image": true,
+      "shared_firmware": true,
+      "continuous_keyword": false,
+      "balanced_image": true,
+      "native_word_writer": true,
+      "model": "image10",
+      "program": "resident",
+      "model_sequence": 0,
+      "balanced_margin": 8,
+      "secondary_scale_q16": 0,
+      "resident_firmware": true,
+      "event_profile": null,
+      "image_sizes": {
+        "image": 8,
+        "image10": 12
+      },
+      "live_images": true
+    }
+  },
+  {
+    "arm": "resident",
+    "phase": "image_image10",
+    "image": {
+      "model": "image",
+      "program": "resident",
+      "image_size": 8,
+      "model_sequence": 0,
+      "continuous_keyword": false,
+      "balanced_image": true,
+      "balanced_margin": 8,
+      "secondary_scale_q16": 0,
+      "resident_firmware": true,
+      "event_profile": null,
+      "firmware_written": false,
+      "load_ms": 0.10835099965333939
+    },
+    "image10": {
+      "model": "image10",
+      "program": "resident",
+      "image_size": 12,
+      "model_sequence": 0,
+      "continuous_keyword": false,
+      "balanced_image": true,
+      "balanced_margin": 10,
+      "secondary_scale_q16": 0,
+      "resident_firmware": true,
+      "event_profile": null,
+      "firmware_written": false,
+      "load_ms": 0.10930400458164513
+    }
+  },
+  {
+    "arm": "resident",
+    "phase": "image_keyword",
+    "kws": {
+      "model": "kws",
+      "program": "resident",
+      "image_size": 8,
+      "model_sequence": 0,
+      "continuous_keyword": true,
+      "balanced_image": false,
+      "balanced_margin": 8,
+      "secondary_scale_q16": 0,
+      "resident_firmware": true,
+      "event_profile": null,
+      "firmware_written": false,
+      "load_ms": 0.10837498120963573
+    }
+  },
+  {
+    "arm": "resident",
+    "phase": "keyword_image",
+    "image10": {
+      "model": "image10",
+      "program": "resident",
+      "image_size": 12,
+      "model_sequence": 0,
+      "continuous_keyword": false,
+      "balanced_image": true,
+      "balanced_margin": 10,
+      "secondary_scale_q16": 0,
+      "resident_firmware": true,
+      "event_profile": null,
+      "firmware_written": false,
+      "load_ms": 0.10980898514389992
+    }
+  },
+  {
+    "arm": "resident",
+    "old_resident": false,
+    "event": "connected",
+    "bit_sha256": "dc018c22fc70651717891f252b38668ca230218ef7d2063ec2255dff9505236f",
+    "status": {
+      "ready": true,
+      "clock_mhz": 30.30303,
+      "image_size": 12,
+      "continuous_image": true,
+      "adaptive_image": true,
+      "shared_firmware": true,
+      "continuous_keyword": true,
+      "balanced_image": false,
+      "native_word_writer": true,
+      "model": "kws",
+      "program": "resident",
+      "model_sequence": 0,
+      "balanced_margin": 8,
+      "secondary_scale_q16": 0,
+      "resident_firmware": true,
+      "event_profile": null,
+      "image_sizes": {
+        "image": 8,
+        "image10": 12
+      },
+      "live_images": true
+    }
+  },
+  {
+    "arm": "current12_independent_formal",
+    "old_resident": false,
+    "event": "connected",
+    "bit_sha256": "96a7433f5a9d0c145b27052a081723a4d3cc30eb51496918a8471eaaee3466a5",
+    "status": {
+      "ready": true,
+      "clock_mhz": 30.30303,
+      "image_size": 12,
+      "continuous_image": true,
+      "adaptive_image": true,
+      "shared_firmware": true,
+      "continuous_keyword": false,
+      "balanced_image": true,
+      "native_word_writer": true,
+      "model": "image10",
+      "program": "image10",
+      "model_sequence": 0,
+      "balanced_margin": 8,
+      "secondary_scale_q16": 0,
+      "resident_firmware": false,
+      "event_profile": null,
+      "image_sizes": {
+        "image": 8,
+        "image10": 12
+      },
+      "live_images": true
+    }
+  },
+  {
+    "arm": "independent",
+    "old_resident": false,
+    "event": "connected",
+    "bit_sha256": "33d843c18bd1123c9e46159df6122f71002f27bf907c88610a8484356c6d0f07",
+    "status": {
+      "ready": true,
+      "clock_mhz": 30.30303,
+      "image_size": 12,
+      "continuous_image": true,
+      "adaptive_image": true,
+      "shared_firmware": true,
+      "continuous_keyword": false,
+      "balanced_image": true,
+      "native_word_writer": true,
+      "model": "image10",
+      "program": "image10",
+      "model_sequence": 0,
+      "balanced_margin": 8,
+      "secondary_scale_q16": 0,
+      "resident_firmware": false,
+      "event_profile": null,
+      "image_sizes": {
+        "image": 8,
+        "image10": 12
+      },
+      "live_images": true
+    }
+  },
+  {
+    "arm": "current10_independent_formal",
+    "old_resident": false,
+    "event": "connected",
+    "bit_sha256": "96a7433f5a9d0c145b27052a081723a4d3cc30eb51496918a8471eaaee3466a5",
+    "status": {
+      "ready": true,
+      "clock_mhz": 30.30303,
+      "image_size": 10,
+      "continuous_image": true,
+      "adaptive_image": true,
+      "shared_firmware": true,
+      "continuous_keyword": false,
+      "balanced_image": true,
+      "native_word_writer": true,
+      "model": "image10",
+      "program": "image10",
+      "model_sequence": 0,
+      "balanced_margin": 8,
+      "secondary_scale_q16": 0,
+      "resident_firmware": false,
+      "event_profile": null,
+      "image_sizes": {
+        "image": 8,
+        "image10": 10
+      },
+      "live_images": true
+    }
+  },
+  {
+    "arm": "current10_resident_formal",
+    "old_resident": false,
+    "event": "connected",
+    "bit_sha256": "96a7433f5a9d0c145b27052a081723a4d3cc30eb51496918a8471eaaee3466a5",
+    "status": {
+      "ready": true,
+      "clock_mhz": 30.30303,
+      "image_size": 10,
+      "continuous_image": true,
+      "adaptive_image": true,
+      "shared_firmware": true,
+      "continuous_keyword": false,
+      "balanced_image": true,
+      "native_word_writer": true,
+      "model": "image10",
+      "program": "resident",
+      "model_sequence": 0,
+      "balanced_margin": 8,
+      "secondary_scale_q16": 0,
+      "resident_firmware": true,
+      "event_profile": null,
+      "image_sizes": {
+        "image": 8,
+        "image10": 10
+      },
+      "live_images": true
+    }
+  },
+  {
+    "arm": "current10_resident",
+    "old_resident": false,
+    "event": "connected",
+    "bit_sha256": "e33cc68e5a1f1025610161c8e2695903e020c1530aec77bdfb24095914fc6d1c",
+    "status": {
+      "ready": true,
+      "clock_mhz": 30.30303,
+      "image_size": 10,
+      "continuous_image": true,
+      "adaptive_image": true,
+      "shared_firmware": true,
+      "continuous_keyword": true,
+      "balanced_image": false,
+      "native_word_writer": true,
+      "model": "kws",
+      "program": "resident",
+      "model_sequence": 0,
+      "balanced_margin": 8,
+      "secondary_scale_q16": 0,
+      "resident_firmware": true,
+      "event_profile": null,
+      "image_sizes": {
+        "image": 8,
+        "image10": 10
+      },
+      "live_images": true
+    }
+  },
+  {
+    "arm": "formal",
+    "old_resident": false,
+    "event": "connected",
+    "bit_sha256": "96a7433f5a9d0c145b27052a081723a4d3cc30eb51496918a8471eaaee3466a5",
+    "status": {
+      "ready": true,
+      "clock_mhz": 30.30303,
+      "image_size": 12,
+      "continuous_image": true,
+      "adaptive_image": true,
+      "shared_firmware": true,
+      "continuous_keyword": false,
+      "balanced_image": true,
+      "native_word_writer": true,
+      "model": "image10",
+      "program": "resident",
+      "model_sequence": 0,
+      "balanced_margin": 8,
+      "secondary_scale_q16": 0,
+      "resident_firmware": true,
+      "event_profile": null,
+      "image_sizes": {
+        "image": 8,
+        "image10": 12
+      },
+      "live_images": true
+    }
+  }
+]

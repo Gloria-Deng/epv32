@@ -1,0 +1,1 @@
+{'mode': 'strict90', 'candidate': 'epoch3', 'passes': False, 'cifar': 2350, 'cifar102': 915, 'stl': 431, 'coco': 166, 'coco_new': 271, 'bdd': 46, 'visdrone': 55, 'uavdt': 41, 'mio': 10, 'traffic': 4, 'mio_truck_gain': 2, 'traffic_truck_gain': 2}

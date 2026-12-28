@@ -1,0 +1,25 @@
+{
+  "dev": {
+    "requests": 1216,
+    "request_matches": 1216,
+    "targets": 728,
+    "target_matches": 728
+  },
+  "bdd_final": {
+    "requests": 120,
+    "request_matches": 120
+  },
+  "dronevehicle": {
+    "requests": 144,
+    "request_matches": 144
+  },
+  "uavdt": {
+    "requests": 40,
+    "request_matches": 40,
+    "targets": 200,
+    "target_matches": 200
+  },
+  "normal_entry_uses_same_decision": true,
+  "normal_entry_uses_same_preparation": true,
+  "all_match": true
+}

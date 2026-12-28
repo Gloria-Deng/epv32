@@ -1,0 +1,7 @@
+
+results/bench/image_conv2_weight_trace_20261205/firmware/current_bundle/image10/src/firmware.elf:     file format elf32-littleriscv
+
+
+Disassembly of section .text.init:
+
+Disassembly of section .text:

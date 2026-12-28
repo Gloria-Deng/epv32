@@ -1,0 +1,4 @@
+EPV32 FCLK0=30.303 MHz
+Speech replay: 29720 windows, 56 triggers, 356640 scores verified, keyword IDs 1 to 29720, core request IDs 1 to 29720
+EPV32 FCLK0=30.303 MHz
+Speech replay: 758 windows, 23 triggers, 9096 scores verified, keyword IDs 1 to 758, core request IDs 1 to 758

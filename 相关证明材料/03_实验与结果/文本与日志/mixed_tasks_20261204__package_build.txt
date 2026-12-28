@@ -1,0 +1,5 @@
+image.bin 28496 identical to rebuild
+image10.bin 31028 identical to rebuild
+kws.bin 21644 identical to rebuild
+.............................                                            [100%]
+29 passed in 7.28s

@@ -1,0 +1,5 @@
+Accuracy 6072/10000 (60.72%)
+Firmware mean 42616.91 cycles (1.4064 ms), p95 70434 cycles
+1 pass(es): 7755 images, 34565 median firmware cycles, 44.993 ms median reply, 82.526 ms p95
+2 pass(es): 2245 images, 70432 median firmware cycles, 45.662 ms median reply, 83.457 ms p95
+10000 requests at 30.303 MHz, elapsed 29.565 s (338.23 images/s), queue size 32

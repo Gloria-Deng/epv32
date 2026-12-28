@@ -1,0 +1,13 @@
+{'annotation': 21, 'auto': 33, 'replay': 15}
+prediction
+cat           8
+automobile    7
+deer          4
+ship          2
+Name: count, dtype: int64
+                      key  truck_iou    owner  nearest nearest_type  nearest_iou
+015b88d3-48cc2dc4-0000056   0.024177 00085463 00085463          car     0.903359
+015b88d3-48cc2dc4-0000110   0.000000          00085506          car     0.237869
+015b88d3-48cc2dc4-0000112   0.000000          00085499          car     0.000000
+0195c13b-01c07d6a-0000176   0.065963          00016904        truck     0.065963
+0195c13b-01c07d6a-0000180   0.366867          00016904        truck     0.366867

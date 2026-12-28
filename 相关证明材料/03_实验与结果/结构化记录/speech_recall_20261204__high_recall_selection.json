@@ -1,0 +1,1024 @@
+{
+  "hop_ms": 250,
+  "input_ms": 1000,
+  "trigger": {
+    "weak_margin": 34,
+    "strong_margin": 60,
+    "confirm_windows": 2,
+    "rearm_windows": 1,
+    "holdoff_windows": 2,
+    "score_weights": [
+      [
+        17,
+        7,
+        40,
+        4,
+        12,
+        23,
+        48,
+        17,
+        14,
+        -6,
+        -1,
+        -12,
+        -23,
+        -2
+      ],
+      [
+        49,
+        -18,
+        38,
+        16,
+        36,
+        25,
+        50,
+        53,
+        41,
+        21,
+        -14,
+        -32,
+        7,
+        9
+      ],
+      [
+        24,
+        -45,
+        23,
+        54,
+        -7,
+        25,
+        14,
+        9,
+        23,
+        54,
+        17,
+        -60,
+        63,
+        66
+      ],
+      [
+        7,
+        -66,
+        -9,
+        15,
+        -61,
+        -29,
+        -26,
+        -51,
+        -38,
+        44,
+        -19,
+        -109,
+        144,
+        114
+      ]
+    ],
+    "score_bias": 519
+  },
+  "selected": {
+    "model": "aligned_1/epoch05",
+    "regularization": 0.05,
+    "history": 4,
+    "trigger": {
+      "weak_margin": 34,
+      "strong_margin": 60,
+      "confirm_windows": 2,
+      "rearm_windows": 1,
+      "holdoff_windows": 2,
+      "score_weights": [
+        [
+          17,
+          7,
+          40,
+          4,
+          12,
+          23,
+          48,
+          17,
+          14,
+          -6,
+          -1,
+          -12,
+          -23,
+          -2
+        ],
+        [
+          49,
+          -18,
+          38,
+          16,
+          36,
+          25,
+          50,
+          53,
+          41,
+          21,
+          -14,
+          -32,
+          7,
+          9
+        ],
+        [
+          24,
+          -45,
+          23,
+          54,
+          -7,
+          25,
+          14,
+          9,
+          23,
+          54,
+          17,
+          -60,
+          63,
+          66
+        ],
+        [
+          7,
+          -66,
+          -9,
+          15,
+          -61,
+          -29,
+          -26,
+          -51,
+          -38,
+          44,
+          -19,
+          -109,
+          144,
+          114
+        ]
+      ],
+      "score_bias": 519
+    },
+    "validation": {
+      "target_clips": 192,
+      "target_hits": 73,
+      "negative_seconds": 1088.558,
+      "negative_triggers": 8,
+      "negative_triggers_per_hour": 26.457019286064686,
+      "mixed_unmatched_triggers": 1,
+      "median_detection_from_clip_start_ms": 370.0,
+      "p95_detection_from_clip_start_ms": 957.9999999999975,
+      "median_detection_from_clip_end_ms": 11.0,
+      "target_groups": {
+        "clean/single": {
+          "hits": 21,
+          "targets": 32
+        },
+        "clean/pair_first": {
+          "hits": 8,
+          "targets": 32
+        },
+        "clean/pair_second": {
+          "hits": 21,
+          "targets": 32
+        },
+        "mixed/single": {
+          "hits": 3,
+          "targets": 32
+        },
+        "mixed/pair_first": {
+          "hits": 10,
+          "targets": 32
+        },
+        "mixed/pair_second": {
+          "hits": 10,
+          "targets": 32
+        }
+      },
+      "negative_groups": {
+        "clean": {
+          "seconds": 542.645,
+          "triggers": 8
+        },
+        "mixed": {
+          "seconds": 545.913,
+          "triggers": 0
+        }
+      }
+    },
+    "published_rule": {
+      "target_clips": 192,
+      "target_hits": 81,
+      "negative_seconds": 1088.558,
+      "negative_triggers": 21,
+      "negative_triggers_per_hour": 69.4496756259198,
+      "mixed_unmatched_triggers": 7,
+      "median_detection_from_clip_start_ms": 480.0,
+      "p95_detection_from_clip_start_ms": 885.0,
+      "median_detection_from_clip_end_ms": 60.0,
+      "target_groups": {
+        "clean/single": {
+          "hits": 18,
+          "targets": 32
+        },
+        "clean/pair_first": {
+          "hits": 9,
+          "targets": 32
+        },
+        "clean/pair_second": {
+          "hits": 17,
+          "targets": 32
+        },
+        "mixed/single": {
+          "hits": 10,
+          "targets": 32
+        },
+        "mixed/pair_first": {
+          "hits": 15,
+          "targets": 32
+        },
+        "mixed/pair_second": {
+          "hits": 12,
+          "targets": 32
+        }
+      },
+      "negative_groups": {
+        "clean": {
+          "seconds": 542.645,
+          "triggers": 14
+        },
+        "mixed": {
+          "seconds": 545.913,
+          "triggers": 7
+        }
+      }
+    }
+  },
+  "candidates": [
+    {
+      "model": "kws/wuzhen_50487971_pool2",
+      "regularization": 0.5,
+      "history": 1,
+      "trigger": {
+        "weak_margin": 51,
+        "strong_margin": 67,
+        "confirm_windows": 2,
+        "rearm_windows": 1,
+        "holdoff_windows": 4,
+        "score_weights": [
+          [
+            203,
+            18,
+            17,
+            15,
+            4,
+            -140,
+            40,
+            -127,
+            13,
+            -71,
+            4,
+            -286,
+            129,
+            39
+          ]
+        ],
+        "score_bias": -1152
+      },
+      "validation": {
+        "target_clips": 192,
+        "target_hits": 59,
+        "negative_seconds": 1088.558,
+        "negative_triggers": 9,
+        "negative_triggers_per_hour": 29.76414669682277,
+        "mixed_unmatched_triggers": 0,
+        "median_detection_from_clip_start_ms": 315.0,
+        "p95_detection_from_clip_start_ms": 864.2999999999998,
+        "median_detection_from_clip_end_ms": -4.0,
+        "target_groups": {
+          "clean/single": {
+            "hits": 19,
+            "targets": 32
+          },
+          "clean/pair_first": {
+            "hits": 5,
+            "targets": 32
+          },
+          "clean/pair_second": {
+            "hits": 25,
+            "targets": 32
+          },
+          "mixed/single": {
+            "hits": 1,
+            "targets": 32
+          },
+          "mixed/pair_first": {
+            "hits": 1,
+            "targets": 32
+          },
+          "mixed/pair_second": {
+            "hits": 8,
+            "targets": 32
+          }
+        },
+        "negative_groups": {
+          "clean": {
+            "seconds": 542.645,
+            "triggers": 9
+          },
+          "mixed": {
+            "seconds": 545.913,
+            "triggers": 0
+          }
+        }
+      },
+      "published_rule": {
+        "target_clips": 192,
+        "target_hits": 58,
+        "negative_seconds": 1088.558,
+        "negative_triggers": 11,
+        "negative_triggers_per_hour": 36.37840151833894,
+        "mixed_unmatched_triggers": 2,
+        "median_detection_from_clip_start_ms": 501.0,
+        "p95_detection_from_clip_start_ms": 941.5,
+        "median_detection_from_clip_end_ms": 23.0,
+        "target_groups": {
+          "clean/single": {
+            "hits": 11,
+            "targets": 32
+          },
+          "clean/pair_first": {
+            "hits": 2,
+            "targets": 32
+          },
+          "clean/pair_second": {
+            "hits": 11,
+            "targets": 32
+          },
+          "mixed/single": {
+            "hits": 10,
+            "targets": 32
+          },
+          "mixed/pair_first": {
+            "hits": 14,
+            "targets": 32
+          },
+          "mixed/pair_second": {
+            "hits": 10,
+            "targets": 32
+          }
+        },
+        "negative_groups": {
+          "clean": {
+            "seconds": 542.645,
+            "triggers": 10
+          },
+          "mixed": {
+            "seconds": 545.913,
+            "triggers": 1
+          }
+        }
+      }
+    },
+    {
+      "model": "recent_1/epoch07",
+      "regularization": 0.5,
+      "history": 4,
+      "trigger": {
+        "weak_margin": 54,
+        "strong_margin": 62,
+        "confirm_windows": 2,
+        "rearm_windows": 1,
+        "holdoff_windows": 4,
+        "score_weights": [
+          [
+            -33,
+            31,
+            42,
+            -45,
+            -37,
+            141,
+            0,
+            44,
+            -54,
+            64,
+            6,
+            -57,
+            -6,
+            37
+          ],
+          [
+            3,
+            -29,
+            114,
+            14,
+            -33,
+            114,
+            -55,
+            68,
+            5,
+            62,
+            -12,
+            -7,
+            -23,
+            19
+          ],
+          [
+            60,
+            -104,
+            147,
+            132,
+            -7,
+            29,
+            -116,
+            -46,
+            15,
+            -32,
+            16,
+            -42,
+            55,
+            41
+          ],
+          [
+            57,
+            -166,
+            38,
+            119,
+            -154,
+            3,
+            -115,
+            -174,
+            40,
+            -73,
+            -15,
+            -295,
+            218,
+            169
+          ]
+        ],
+        "score_bias": -1200
+      },
+      "validation": {
+        "target_clips": 192,
+        "target_hits": 66,
+        "negative_seconds": 1088.558,
+        "negative_triggers": 7,
+        "negative_triggers_per_hour": 23.149891875306597,
+        "mixed_unmatched_triggers": 1,
+        "median_detection_from_clip_start_ms": 362.0,
+        "p95_detection_from_clip_start_ms": 728.5,
+        "median_detection_from_clip_end_ms": -25.0,
+        "target_groups": {
+          "clean/single": {
+            "hits": 16,
+            "targets": 32
+          },
+          "clean/pair_first": {
+            "hits": 6,
+            "targets": 32
+          },
+          "clean/pair_second": {
+            "hits": 24,
+            "targets": 32
+          },
+          "mixed/single": {
+            "hits": 4,
+            "targets": 32
+          },
+          "mixed/pair_first": {
+            "hits": 5,
+            "targets": 32
+          },
+          "mixed/pair_second": {
+            "hits": 11,
+            "targets": 32
+          }
+        },
+        "negative_groups": {
+          "clean": {
+            "seconds": 542.645,
+            "triggers": 7
+          },
+          "mixed": {
+            "seconds": 545.913,
+            "triggers": 0
+          }
+        }
+      },
+      "published_rule": {
+        "target_clips": 192,
+        "target_hits": 92,
+        "negative_seconds": 1088.558,
+        "negative_triggers": 40,
+        "negative_triggers_per_hour": 132.28509643032342,
+        "mixed_unmatched_triggers": 10,
+        "median_detection_from_clip_start_ms": 450.5,
+        "p95_detection_from_clip_start_ms": 1041.0500000000002,
+        "median_detection_from_clip_end_ms": 30.5,
+        "target_groups": {
+          "clean/single": {
+            "hits": 18,
+            "targets": 32
+          },
+          "clean/pair_first": {
+            "hits": 11,
+            "targets": 32
+          },
+          "clean/pair_second": {
+            "hits": 20,
+            "targets": 32
+          },
+          "mixed/single": {
+            "hits": 15,
+            "targets": 32
+          },
+          "mixed/pair_first": {
+            "hits": 24,
+            "targets": 32
+          },
+          "mixed/pair_second": {
+            "hits": 4,
+            "targets": 32
+          }
+        },
+        "negative_groups": {
+          "clean": {
+            "seconds": 542.645,
+            "triggers": 20
+          },
+          "mixed": {
+            "seconds": 545.913,
+            "triggers": 20
+          }
+        }
+      }
+    },
+    {
+      "model": "recent_2/epoch07",
+      "regularization": 0.05,
+      "history": 3,
+      "trigger": {
+        "weak_margin": 40,
+        "strong_margin": 56,
+        "confirm_windows": 2,
+        "rearm_windows": 1,
+        "holdoff_windows": 2,
+        "score_weights": [
+          [
+            30,
+            -19,
+            33,
+            3,
+            30,
+            37,
+            25,
+            22,
+            -2,
+            26,
+            -1,
+            -11,
+            -2,
+            21
+          ],
+          [
+            47,
+            -38,
+            56,
+            54,
+            29,
+            -10,
+            6,
+            -2,
+            1,
+            21,
+            17,
+            -44,
+            25,
+            48
+          ],
+          [
+            15,
+            -94,
+            3,
+            17,
+            -73,
+            -61,
+            -19,
+            -76,
+            -6,
+            32,
+            -22,
+            -131,
+            133,
+            128
+          ]
+        ],
+        "score_bias": -535
+      },
+      "validation": {
+        "target_clips": 192,
+        "target_hits": 68,
+        "negative_seconds": 1088.558,
+        "negative_triggers": 5,
+        "negative_triggers_per_hour": 16.535637053790428,
+        "mixed_unmatched_triggers": 0,
+        "median_detection_from_clip_start_ms": 405.5,
+        "p95_detection_from_clip_start_ms": 770.8499999999999,
+        "median_detection_from_clip_end_ms": 10.0,
+        "target_groups": {
+          "clean/single": {
+            "hits": 15,
+            "targets": 32
+          },
+          "clean/pair_first": {
+            "hits": 11,
+            "targets": 32
+          },
+          "clean/pair_second": {
+            "hits": 20,
+            "targets": 32
+          },
+          "mixed/single": {
+            "hits": 3,
+            "targets": 32
+          },
+          "mixed/pair_first": {
+            "hits": 10,
+            "targets": 32
+          },
+          "mixed/pair_second": {
+            "hits": 9,
+            "targets": 32
+          }
+        },
+        "negative_groups": {
+          "clean": {
+            "seconds": 542.645,
+            "triggers": 5
+          },
+          "mixed": {
+            "seconds": 545.913,
+            "triggers": 0
+          }
+        }
+      },
+      "published_rule": {
+        "target_clips": 192,
+        "target_hits": 72,
+        "negative_seconds": 1088.558,
+        "negative_triggers": 10,
+        "negative_triggers_per_hour": 33.071274107580855,
+        "mixed_unmatched_triggers": 3,
+        "median_detection_from_clip_start_ms": 486.5,
+        "p95_detection_from_clip_start_ms": 944.95,
+        "median_detection_from_clip_end_ms": 72.5,
+        "target_groups": {
+          "clean/single": {
+            "hits": 13,
+            "targets": 32
+          },
+          "clean/pair_first": {
+            "hits": 9,
+            "targets": 32
+          },
+          "clean/pair_second": {
+            "hits": 18,
+            "targets": 32
+          },
+          "mixed/single": {
+            "hits": 9,
+            "targets": 32
+          },
+          "mixed/pair_first": {
+            "hits": 16,
+            "targets": 32
+          },
+          "mixed/pair_second": {
+            "hits": 7,
+            "targets": 32
+          }
+        },
+        "negative_groups": {
+          "clean": {
+            "seconds": 542.645,
+            "triggers": 4
+          },
+          "mixed": {
+            "seconds": 545.913,
+            "triggers": 6
+          }
+        }
+      }
+    },
+    {
+      "model": "aligned_1/epoch05",
+      "regularization": 0.05,
+      "history": 4,
+      "trigger": {
+        "weak_margin": 34,
+        "strong_margin": 60,
+        "confirm_windows": 2,
+        "rearm_windows": 1,
+        "holdoff_windows": 2,
+        "score_weights": [
+          [
+            17,
+            7,
+            40,
+            4,
+            12,
+            23,
+            48,
+            17,
+            14,
+            -6,
+            -1,
+            -12,
+            -23,
+            -2
+          ],
+          [
+            49,
+            -18,
+            38,
+            16,
+            36,
+            25,
+            50,
+            53,
+            41,
+            21,
+            -14,
+            -32,
+            7,
+            9
+          ],
+          [
+            24,
+            -45,
+            23,
+            54,
+            -7,
+            25,
+            14,
+            9,
+            23,
+            54,
+            17,
+            -60,
+            63,
+            66
+          ],
+          [
+            7,
+            -66,
+            -9,
+            15,
+            -61,
+            -29,
+            -26,
+            -51,
+            -38,
+            44,
+            -19,
+            -109,
+            144,
+            114
+          ]
+        ],
+        "score_bias": 519
+      },
+      "validation": {
+        "target_clips": 192,
+        "target_hits": 73,
+        "negative_seconds": 1088.558,
+        "negative_triggers": 8,
+        "negative_triggers_per_hour": 26.457019286064686,
+        "mixed_unmatched_triggers": 1,
+        "median_detection_from_clip_start_ms": 370.0,
+        "p95_detection_from_clip_start_ms": 957.9999999999975,
+        "median_detection_from_clip_end_ms": 11.0,
+        "target_groups": {
+          "clean/single": {
+            "hits": 21,
+            "targets": 32
+          },
+          "clean/pair_first": {
+            "hits": 8,
+            "targets": 32
+          },
+          "clean/pair_second": {
+            "hits": 21,
+            "targets": 32
+          },
+          "mixed/single": {
+            "hits": 3,
+            "targets": 32
+          },
+          "mixed/pair_first": {
+            "hits": 10,
+            "targets": 32
+          },
+          "mixed/pair_second": {
+            "hits": 10,
+            "targets": 32
+          }
+        },
+        "negative_groups": {
+          "clean": {
+            "seconds": 542.645,
+            "triggers": 8
+          },
+          "mixed": {
+            "seconds": 545.913,
+            "triggers": 0
+          }
+        }
+      },
+      "published_rule": {
+        "target_clips": 192,
+        "target_hits": 81,
+        "negative_seconds": 1088.558,
+        "negative_triggers": 21,
+        "negative_triggers_per_hour": 69.4496756259198,
+        "mixed_unmatched_triggers": 7,
+        "median_detection_from_clip_start_ms": 480.0,
+        "p95_detection_from_clip_start_ms": 885.0,
+        "median_detection_from_clip_end_ms": 60.0,
+        "target_groups": {
+          "clean/single": {
+            "hits": 18,
+            "targets": 32
+          },
+          "clean/pair_first": {
+            "hits": 9,
+            "targets": 32
+          },
+          "clean/pair_second": {
+            "hits": 17,
+            "targets": 32
+          },
+          "mixed/single": {
+            "hits": 10,
+            "targets": 32
+          },
+          "mixed/pair_first": {
+            "hits": 15,
+            "targets": 32
+          },
+          "mixed/pair_second": {
+            "hits": 12,
+            "targets": 32
+          }
+        },
+        "negative_groups": {
+          "clean": {
+            "seconds": 542.645,
+            "triggers": 14
+          },
+          "mixed": {
+            "seconds": 545.913,
+            "triggers": 7
+          }
+        }
+      }
+    },
+    {
+      "model": "recent_1/epoch09",
+      "regularization": 0.05,
+      "history": 2,
+      "trigger": {
+        "weak_margin": 39,
+        "strong_margin": 55,
+        "confirm_windows": 2,
+        "rearm_windows": 1,
+        "holdoff_windows": 2,
+        "score_weights": [
+          [
+            47,
+            -32,
+            51,
+            62,
+            39,
+            3,
+            15,
+            -11,
+            12,
+            27,
+            16,
+            -48,
+            31,
+            52
+          ],
+          [
+            15,
+            -96,
+            -2,
+            18,
+            -78,
+            -50,
+            -18,
+            -71,
+            -17,
+            17,
+            -22,
+            -134,
+            142,
+            136
+          ]
+        ],
+        "score_bias": -1010
+      },
+      "validation": {
+        "target_clips": 192,
+        "target_hits": 71,
+        "negative_seconds": 1088.558,
+        "negative_triggers": 5,
+        "negative_triggers_per_hour": 16.535637053790428,
+        "mixed_unmatched_triggers": 1,
+        "median_detection_from_clip_start_ms": 412.0,
+        "p95_detection_from_clip_start_ms": 834.5,
+        "median_detection_from_clip_end_ms": 27.0,
+        "target_groups": {
+          "clean/single": {
+            "hits": 17,
+            "targets": 32
+          },
+          "clean/pair_first": {
+            "hits": 8,
+            "targets": 32
+          },
+          "clean/pair_second": {
+            "hits": 22,
+            "targets": 32
+          },
+          "mixed/single": {
+            "hits": 3,
+            "targets": 32
+          },
+          "mixed/pair_first": {
+            "hits": 11,
+            "targets": 32
+          },
+          "mixed/pair_second": {
+            "hits": 10,
+            "targets": 32
+          }
+        },
+        "negative_groups": {
+          "clean": {
+            "seconds": 542.645,
+            "triggers": 5
+          },
+          "mixed": {
+            "seconds": 545.913,
+            "triggers": 0
+          }
+        }
+      },
+      "published_rule": {
+        "target_clips": 192,
+        "target_hits": 72,
+        "negative_seconds": 1088.558,
+        "negative_triggers": 10,
+        "negative_triggers_per_hour": 33.071274107580855,
+        "mixed_unmatched_triggers": 6,
+        "median_detection_from_clip_start_ms": 459.0,
+        "p95_detection_from_clip_start_ms": 793.6500000000001,
+        "median_detection_from_clip_end_ms": 49.0,
+        "target_groups": {
+          "clean/single": {
+            "hits": 11,
+            "targets": 32
+          },
+          "clean/pair_first": {
+            "hits": 6,
+            "targets": 32
+          },
+          "clean/pair_second": {
+            "hits": 18,
+            "targets": 32
+          },
+          "mixed/single": {
+            "hits": 9,
+            "targets": 32
+          },
+          "mixed/pair_first": {
+            "hits": 18,
+            "targets": 32
+          },
+          "mixed/pair_second": {
+            "hits": 10,
+            "targets": 32
+          }
+        },
+        "negative_groups": {
+          "clean": {
+            "seconds": 542.645,
+            "triggers": 7
+          },
+          "mixed": {
+            "seconds": 545.913,
+            "triggers": 3
+          }
+        }
+      }
+    }
+  ],
+  "negative_budget": 9,
+  "extra_budget": 1
+}

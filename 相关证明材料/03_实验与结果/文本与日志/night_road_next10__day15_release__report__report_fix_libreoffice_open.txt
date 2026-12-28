@@ -1,0 +1,1 @@
+convert D:\Desktop\全国RISC-V高水平创新及应用大赛-高校赛道\01_项目源库_整合版\docs\参赛项目设计报告.docx as a Writer document -> E:\codexproject\rv_release_revision_20261211\render\参赛项目设计报告.pdf using filter : writer_pdf_Export

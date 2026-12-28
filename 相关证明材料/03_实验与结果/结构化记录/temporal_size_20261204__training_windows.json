@@ -1,0 +1,128 @@
+[
+  {
+    "meeting": "IN1008",
+    "microphone": "Mix-Headset",
+    "positive": 226,
+    "negative": 4249,
+    "near_word_windows": 531,
+    "near_word_tokens": 185,
+    "near_word_forms": [
+      "best",
+      "guess",
+      "less",
+      "test",
+      "yeah",
+      "yep"
+    ]
+  },
+  {
+    "meeting": "IN1008",
+    "microphone": "Array1-01",
+    "positive": 226,
+    "negative": 4341,
+    "near_word_windows": 531,
+    "near_word_tokens": 185,
+    "near_word_forms": [
+      "best",
+      "guess",
+      "less",
+      "test",
+      "yeah",
+      "yep"
+    ]
+  },
+  {
+    "meeting": "EN2006a",
+    "microphone": "Mix-Headset",
+    "positive": 175,
+    "negative": 4586,
+    "near_word_windows": 971,
+    "near_word_tokens": 350,
+    "near_word_forms": [
+      "guess",
+      "press",
+      "rest",
+      "yeah",
+      "yep"
+    ]
+  },
+  {
+    "meeting": "EN2006a",
+    "microphone": "Array1-01",
+    "positive": 175,
+    "negative": 4595,
+    "near_word_windows": 971,
+    "near_word_tokens": 350,
+    "near_word_forms": [
+      "guess",
+      "press",
+      "rest",
+      "yeah",
+      "yep"
+    ]
+  },
+  {
+    "meeting": "IS1008d",
+    "microphone": "Mix-Headset",
+    "positive": 148,
+    "negative": 3594,
+    "near_word_windows": 171,
+    "near_word_tokens": 78,
+    "near_word_forms": [
+      "gets",
+      "less",
+      "test",
+      "yeah",
+      "yep"
+    ]
+  },
+  {
+    "meeting": "IS1008d",
+    "microphone": "Array1-01",
+    "positive": 148,
+    "negative": 3573,
+    "near_word_windows": 171,
+    "near_word_tokens": 78,
+    "near_word_forms": [
+      "gets",
+      "less",
+      "test",
+      "yeah",
+      "yep"
+    ]
+  },
+  {
+    "meeting": "TS3008d",
+    "microphone": "Mix-Headset",
+    "positive": 223,
+    "negative": 4369,
+    "near_word_windows": 699,
+    "near_word_tokens": 283,
+    "near_word_forms": [
+      "best",
+      "gets",
+      "guess",
+      "less",
+      "press",
+      "yeah",
+      "yep"
+    ]
+  },
+  {
+    "meeting": "TS3008d",
+    "microphone": "Array1-01",
+    "positive": 223,
+    "negative": 4332,
+    "near_word_windows": 699,
+    "near_word_tokens": 283,
+    "near_word_forms": [
+      "best",
+      "gets",
+      "guess",
+      "less",
+      "press",
+      "yeah",
+      "yep"
+    ]
+  }
+]

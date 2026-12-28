@@ -1,0 +1,4 @@
+weights changed 3 rows [9]
+bias changed 1 rows [9]
+multiplier changed 1 rows [9]
+shift_equal True

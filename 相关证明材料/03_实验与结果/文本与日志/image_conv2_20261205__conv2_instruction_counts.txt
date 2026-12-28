@@ -1,0 +1,9 @@
+original +entry=80001d04 +end=8000205c +weights=80005fa4 +weights_end=800068a4 +activations=80007c1c +activations_end=8000802c +multipliers=80003e48 +multipliers_end=80003e88
+Conv2 cycles=17194 weight_words=3456 other_words=192 vector_words=3648 VMAC4=5184 vector_busy=4560 LVB_busy=4560 VMAC4_busy=0
+conv2 activation_reads=2304 scalar_other_reads=9 multiplier_words=96
+E:\codexproject\epv32_image_20261205\load_profile\pynq_conv2_loads.v:119: $finish called at 850810000 (1ps)
+
+optimized +entry=80001d04 +end=80001ff0 +weights=80005f38 +weights_end=80006838 +activations=80007dfc +activations_end=8000820c +multipliers=80003d9c +multipliers_end=80003ddc
+Conv2 cycles=16500 weight_words=3456 other_words=112 vector_words=3568 VMAC4=5184 vector_busy=4460 LVB_busy=4460 VMAC4_busy=0
+conv2 activation_reads=1920 scalar_other_reads=12 multiplier_words=16
+E:\codexproject\epv32_image_20261205\load_profile\pynq_conv2_loads.v:119: $finish called at 850810000 (1ps)

@@ -1,0 +1,2269 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.69 (git sha1 9f75ca1f9-dirty, Release, GNU E:/msys64/ucrt64/bin/g++.exe 16.2.0)
+
+-- Executing script file `flow/synth_core_noepv.ys' --
+
+1. Executing Verilog-2005 frontend: rtl/epv32_core.v
+Parsing Verilog input from `rtl/epv32_core.v' to AST representation.
+Generating RTLIL representation for module `\epv32_core'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: rtl/epv32_alu.v
+Parsing Verilog input from `rtl/epv32_alu.v' to AST representation.
+Generating RTLIL representation for module `\epv32_alu'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: rtl/epv32_rf.v
+Parsing Verilog input from `rtl/epv32_rf.v' to AST representation.
+Generating RTLIL representation for module `\epv32_rf'.
+Successfully finished Verilog frontend.
+
+4. Executing Verilog-2005 frontend: rtl/epv32_muldiv.v
+Parsing Verilog input from `rtl/epv32_muldiv.v' to AST representation.
+Generating RTLIL representation for module `\epv32_muldiv'.
+Successfully finished Verilog frontend.
+
+5. Executing Verilog-2005 frontend: rtl/epv32_epv.v
+Parsing Verilog input from `rtl/epv32_epv.v' to AST representation.
+Generating RTLIL representation for module `\epv32_tmac'.
+Generating RTLIL representation for module `\epv32_epv'.
+Warning: Replacing memory \vrf with list of registers. See rtl/epv32_epv.v:614
+Warning: Replacing memory \mac_word with list of registers. See rtl/epv32_epv.v:403, rtl/epv32_epv.v:398
+Successfully finished Verilog frontend.
+
+6. Executing Verilog-2005 frontend: rtl/epv32_csr.v
+Parsing Verilog input from `rtl/epv32_csr.v' to AST representation.
+Generating RTLIL representation for module `\epv32_csr'.
+Warning: Replacing memory \pmpaddr with list of registers. See rtl/epv32_csr.v:290
+Warning: Replacing memory \pmpcfg with list of registers. See rtl/epv32_csr.v:288
+Successfully finished Verilog frontend.
+
+7. Executing Verilog-2005 frontend: rtl/synth_wrappers.v
+Parsing Verilog input from `rtl/synth_wrappers.v' to AST representation.
+Generating RTLIL representation for module `\epv32_core_epv'.
+Generating RTLIL representation for module `\epv32_core_noepv'.
+Successfully finished Verilog frontend.
+
+8. Executing HIERARCHY pass (managing design hierarchy).
+
+8.1. Analyzing design hierarchy..
+Top module:  \epv32_core_noepv
+Used module:     \epv32_core
+Used module:         \epv32_epv
+Used module:             \epv32_tmac
+Used module:         \epv32_csr
+Used module:         \epv32_muldiv
+Used module:         \epv32_alu
+Used module:         \epv32_rf
+Parameter \MEM_SYNC = 0
+Parameter \DOT_LANES = 16
+Parameter \REQ_LANES = 4
+Parameter \MUL_IMPL = 24'011001000111001101110000
+Parameter \EPV_TMAC_ENABLE = 1
+Parameter \WBUF0_BASE = 0
+Parameter \WBUF0_END = 0
+Parameter \WBUF1_BASE = 0
+Parameter \WBUF1_END = 0
+Parameter \WBUF2_BASE = 0
+Parameter \WBUF2_END = 0
+Parameter \WBUF3_BASE = 0
+Parameter \WBUF3_END = 0
+
+8.2. Executing AST frontend in derive mode using pre-parsed AST for module `\epv32_epv'.
+Parameter \MEM_SYNC = 0
+Parameter \DOT_LANES = 16
+Parameter \REQ_LANES = 4
+Parameter \MUL_IMPL = 24'011001000111001101110000
+Parameter \EPV_TMAC_ENABLE = 1
+Parameter \WBUF0_BASE = 0
+Parameter \WBUF0_END = 0
+Parameter \WBUF1_BASE = 0
+Parameter \WBUF1_END = 0
+Parameter \WBUF2_BASE = 0
+Parameter \WBUF2_END = 0
+Parameter \WBUF3_BASE = 0
+Parameter \WBUF3_END = 0
+Generating RTLIL representation for module `$paramod$cb9551c7fb25c0506dbcdbec32fcc5ed378e7828\epv32_epv'.
+Warning: Replacing memory \vrf with list of registers. See rtl/epv32_epv.v:614
+Warning: Replacing memory \mac_word with list of registers. See rtl/epv32_epv.v:403, rtl/epv32_epv.v:398
+Parameter \IMPID = 3
+Parameter \PMP_N = 4
+
+8.3. Executing AST frontend in derive mode using pre-parsed AST for module `\epv32_csr'.
+Parameter \IMPID = 3
+Parameter \PMP_N = 4
+Generating RTLIL representation for module `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Warning: Replacing memory \pmpaddr with list of registers. See rtl/epv32_csr.v:290
+Warning: Replacing memory \pmpcfg with list of registers. See rtl/epv32_csr.v:288
+Parameter \MUL_IMPL = 24'011001000111001101110000
+
+8.4. Executing AST frontend in derive mode using pre-parsed AST for module `\epv32_muldiv'.
+Parameter \MUL_IMPL = 24'011001000111001101110000
+Generating RTLIL representation for module `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000'.
+Parameter \EPV_ENABLE = 0
+
+8.5. Executing AST frontend in derive mode using pre-parsed AST for module `\epv32_core'.
+Parameter \EPV_ENABLE = 0
+Generating RTLIL representation for module `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000'.
+
+8.6. Analyzing design hierarchy..
+Top module:  \epv32_core_noepv
+Used module:     $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000
+Used module:         \epv32_csr
+Used module:         \epv32_muldiv
+Used module:         \epv32_alu
+Used module:         \epv32_rf
+Parameter \IMPID = 3
+Parameter \PMP_N = 4
+Found cached RTLIL representation for module `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Parameter \MUL_IMPL = 24'011001000111001101110000
+Found cached RTLIL representation for module `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000'.
+
+8.7. Analyzing design hierarchy..
+Top module:  \epv32_core_noepv
+Used module:     $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000
+Used module:         $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr
+Used module:         $paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000
+Used module:         \epv32_alu
+Used module:         \epv32_rf
+
+8.8. Analyzing design hierarchy..
+Top module:  \epv32_core_noepv
+Used module:     $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000
+Used module:         $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr
+Used module:         $paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000
+Used module:         \epv32_alu
+Used module:         \epv32_rf
+Removing unused module `$paramod$cb9551c7fb25c0506dbcdbec32fcc5ed378e7828\epv32_epv'.
+Removing unused module `\epv32_core_epv'.
+Removing unused module `\epv32_csr'.
+Removing unused module `\epv32_epv'.
+Removing unused module `\epv32_tmac'.
+Removing unused module `\epv32_muldiv'.
+Removing unused module `\epv32_core'.
+Removed 7 unused modules.
+
+9. Executing PROC pass (convert processes to netlists).
+
+9.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 1 empty switch in `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:765$8535'.
+Found and cleaned up 1 empty switch in `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:751$8513'.
+Found and cleaned up 1 empty switch in `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:749$8491'.
+Found and cleaned up 1 empty switch in `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:728$8468'.
+Found and cleaned up 1 empty switch in `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:728$8445'.
+Found and cleaned up 1 empty switch in `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:727$8422'.
+Found and cleaned up 1 empty switch in `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:727$8400'.
+Found and cleaned up 1 empty switch in `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:714$8378'.
+Found and cleaned up 1 empty switch in `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:197$8351'.
+Found and cleaned up 4 empty switches in `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:180$7610'.
+Found and cleaned up 4 empty switches in `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:179$7500'.
+Found and cleaned up 4 empty switches in `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:178$7390'.
+Found and cleaned up 4 empty switches in `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:177$7280'.
+Found and cleaned up 4 empty switches in `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:175$7170'.
+Found and cleaned up 4 empty switches in `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:174$7060'.
+Found and cleaned up 4 empty switches in `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:173$6950'.
+Found and cleaned up 4 empty switches in `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:172$6840'.
+Cleaned up 41 empty switches.
+
+9.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$rtl/epv32_core.v:987$8557 in module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.
+Marked 2 switch rules as full_case in process $proc$rtl/epv32_core.v:347$8373 in module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.
+Marked 2 switch rules as full_case in process $proc$rtl/epv32_core.v:1001$8339 in module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.
+Marked 2 switch rules as full_case in process $proc$rtl/epv32_core.v:990$8335 in module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.
+Marked 2 switch rules as full_case in process $proc$rtl/epv32_core.v:884$8274 in module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.
+Marked 1 switch rules as full_case in process $proc$rtl/epv32_core.v:875$8268 in module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.
+Marked 7 switch rules as full_case in process $proc$rtl/epv32_core.v:772$8177 in module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.
+Marked 2 switch rules as full_case in process $proc$rtl/epv32_core.v:737$8148 in module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.
+Marked 3 switch rules as full_case in process $proc$rtl/epv32_core.v:632$8043 in module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.
+Marked 3 switch rules as full_case in process $proc$rtl/epv32_core.v:493$7999 in module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.
+Removed 2 dead cases from process $proc$rtl/epv32_core.v:416$7971 in module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.
+Marked 10 switch rules as full_case in process $proc$rtl/epv32_core.v:416$7971 in module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.
+Marked 1 switch rules as full_case in process $proc$rtl/epv32_core.v:284$7834 in module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.
+Marked 3 switch rules as full_case in process $proc$rtl/epv32_muldiv.v:128$7780 in module $paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000.
+Marked 1 switch rules as full_case in process $proc$rtl/epv32_rf.v:26$830 in module epv32_rf.
+Marked 3 switch rules as full_case in process $proc$rtl/epv32_csr.v:207$7720 in module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Marked 17 switch rules as full_case in process $proc$rtl/epv32_csr.v:180$7610 in module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Marked 17 switch rules as full_case in process $proc$rtl/epv32_csr.v:179$7500 in module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Marked 17 switch rules as full_case in process $proc$rtl/epv32_csr.v:178$7390 in module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Marked 17 switch rules as full_case in process $proc$rtl/epv32_csr.v:177$7280 in module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Marked 17 switch rules as full_case in process $proc$rtl/epv32_csr.v:175$7170 in module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Marked 17 switch rules as full_case in process $proc$rtl/epv32_csr.v:174$7060 in module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Marked 17 switch rules as full_case in process $proc$rtl/epv32_csr.v:173$6950 in module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Marked 17 switch rules as full_case in process $proc$rtl/epv32_csr.v:172$6840 in module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Marked 3 switch rules as full_case in process $proc$rtl/epv32_csr.v:282$6805 in module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Marked 1 switch rules as full_case in process $proc$rtl/epv32_csr.v:226$6785 in module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Removed a total of 2 dead cases.
+
+9.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 21 redundant assignments.
+Promoted 323 assignments to connections.
+
+9.4. Executing PROC_INIT pass (extract init attributes).
+
+9.5. Executing PROC_ARST pass (detect async resets in processes).
+Found async reset \rst_n in `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:347$8373'.
+Found async reset \rst_n in `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:1001$8339'.
+Found async reset \rst_n in `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:990$8335'.
+Found async reset \rst_n in `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:884$8274'.
+Found async reset \rst_n in `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:875$8268'.
+Found async reset \rst_n in `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:737$8148'.
+Found async reset \rst_n in `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:632$8043'.
+Found async reset \rst_n in `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:493$7999'.
+Found async reset \rst_n in `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:284$7834'.
+Found async reset \rst_n in `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000.$proc$rtl/epv32_muldiv.v:128$7780'.
+Found async reset \rst_n in `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:282$6805'.
+
+9.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~191 debug messages>
+
+9.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:987$8557'.
+     1/1: $1\ld_ext$func$rtl/epv32_core.v:987$7823.$result[31:0]$8564
+Creating decoders for process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:765$8535'.
+Creating decoders for process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:751$8513'.
+Creating decoders for process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:749$8491'.
+Creating decoders for process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:728$8468'.
+Creating decoders for process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:728$8445'.
+Creating decoders for process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:727$8422'.
+Creating decoders for process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:727$8400'.
+Creating decoders for process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:714$8378'.
+Creating decoders for process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:347$8373'.
+     1/4: $0\ifid_inst[31:0]
+     2/4: $0\ifid_pc4[31:0]
+     3/4: $0\ifid_pc[31:0]
+     4/4: $0\ifid_valid[0:0]
+Creating decoders for process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:197$8351'.
+Creating decoders for process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:1001$8339'.
+     1/9: $0\memwb_pc[31:0]
+     2/9: $0\memwb_raw[31:0]
+     3/9: $0\memwb_addr[31:0]
+     4/9: $0\memwb_be[3:0]
+     5/9: $0\memwb_mem_write[0:0]
+     6/9: $0\memwb_wdata[31:0]
+     7/9: $0\memwb_rd[4:0]
+     8/9: $0\memwb_reg_write[0:0]
+     9/9: $0\memwb_valid[0:0]
+Creating decoders for process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:990$8335'.
+     1/2: $0\mem_x_lo[31:0]
+     2/2: $0\mem_x_phase[0:0]
+Creating decoders for process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:884$8274'.
+     1/10: $0\exmem_pc[31:0]
+     2/10: $0\exmem_addr[31:0]
+     3/10: $0\exmem_rs2[31:0]
+     4/10: $0\exmem_result[31:0]
+     5/10: $0\exmem_f3[2:0]
+     6/10: $0\exmem_rd[4:0]
+     7/10: $0\exmem_mem_write[0:0]
+     8/10: $0\exmem_mem_read[0:0]
+     9/10: $0\exmem_reg_write[0:0]
+    10/10: $0\exmem_valid[0:0]
+Creating decoders for process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:875$8268'.
+     1/1: $0\pc_q[31:0]
+Creating decoders for process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:772$8177'.
+     1/14: $7\c_tval[31:0]
+     2/14: $7\c_cause[4:0]
+     3/14: $6\c_tval[31:0]
+     4/14: $6\c_cause[4:0]
+     5/14: $5\c_tval[31:0]
+     6/14: $5\c_cause[4:0]
+     7/14: $4\c_tval[31:0]
+     8/14: $4\c_cause[4:0]
+     9/14: $3\c_tval[31:0]
+    10/14: $3\c_cause[4:0]
+    11/14: $2\c_tval[31:0]
+    12/14: $2\c_cause[4:0]
+    13/14: $1\c_tval[31:0]
+    14/14: $1\c_cause[4:0]
+Creating decoders for process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:737$8148'.
+     1/3: $0\epv_pre_bus_q[0:0]
+     2/3: $0\epv_pre_ma_q[0:0]
+     3/3: $0\epv_pre_valid_q[0:0]
+Creating decoders for process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:632$8043'.
+     1/2: $0\ls_held_q[0:0]
+     2/2: $0\ls_addr_q[31:0]
+Creating decoders for process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:493$7999'.
+     1/35: $0\idex_valid[0:0]
+     2/35: $0\idex_fixed_target[31:0]
+     3/35: $0\idex_fixed_target_bad[0:0]
+     4/35: $0\idex_r2d[31:0]
+     5/35: $0\idex_r1d[31:0]
+     6/35: $0\idex_inst[31:0]
+     7/35: $0\idex_imm[31:0]
+     8/35: $0\idex_pc4[31:0]
+     9/35: $0\idex_pc[31:0]
+    10/35: $0\idex_rs2[4:0]
+    11/35: $0\idex_rs1[4:0]
+    12/35: $0\idex_rd[4:0]
+    13/35: $0\idex_opcode[6:0]
+    14/35: $0\idex_f7[6:0]
+    15/35: $0\idex_f3[2:0]
+    16/35: $0\idex_md_op[2:0]
+    17/35: $0\idex_b_imm[0:0]
+    18/35: $0\idex_a_immu[0:0]
+    19/35: $0\idex_a_pc[0:0]
+    20/35: $0\idex_alu_op[3:0]
+    21/35: $0\idex_jal_is[0:0]
+    22/35: $0\idex_do_mret[0:0]
+    23/35: $0\idex_do_ecall[0:0]
+    24/35: $0\idex_do_ebreak[0:0]
+    25/35: $0\idex_illegal[0:0]
+    26/35: $0\idex_wr_pc4[0:0]
+    27/35: $0\idex_is_br[0:0]
+    28/35: $0\idex_is_jmp[0:0]
+    29/35: $0\idex_is_csr[0:0]
+    30/35: $0\idex_is_epv[0:0]
+    31/35: $0\idex_is_md[0:0]
+    32/35: $0\idex_is_ldst[0:0]
+    33/35: $0\idex_mem_write[0:0]
+    34/35: $0\idex_mem_read[0:0]
+    35/35: $0\idex_reg_write[0:0]
+Creating decoders for process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:416$7971'.
+     1/66: $4\d_reg_write[0:0]
+     2/66: $6\d_do_mret[0:0]
+     3/66: $6\d_do_wfi[0:0]
+     4/66: $5\d_do_ebreak[0:0]
+     5/66: $5\d_do_wfi[0:0]
+     6/66: $5\d_do_mret[0:0]
+     7/66: $4\d_do_ecall[0:0]
+     8/66: $4\d_do_wfi[0:0]
+     9/66: $4\d_do_mret[0:0]
+    10/66: $4\d_do_ebreak[0:0]
+    11/66: $3\d_do_wfi[0:0]
+    12/66: $3\d_do_mret[0:0]
+    13/66: $3\d_do_ecall[0:0]
+    14/66: $3\d_do_ebreak[0:0]
+    15/66: $3\d_imm[31:0]
+    16/66: $6\d_alu_op[3:0]
+    17/66: $3\d_is_csr[0:0]
+    18/66: $3\d_reg_write[0:0]
+    19/66: $5\d_alu_op[3:0]
+    20/66: $3\d_md_op[2:0]
+    21/66: $3\d_is_md[0:0]
+    22/66: $4\d_alu_op[3:0]
+    23/66: $3\d_alu_op[3:0]
+    24/66: $2\d_alu_op[3:0]
+    25/66: $2\d_imm[31:0]
+    26/66: $2\d_a_immu[0:0]
+    27/66: $2\d_reg_write[0:0]
+    28/66: $2\d_md_op[2:0]
+    29/66: $2\d_b_imm[0:0]
+    30/66: $2\d_a_pc[0:0]
+    31/66: $2\d_do_wfi[0:0]
+    32/66: $2\d_do_mret[0:0]
+    33/66: $2\d_do_ecall[0:0]
+    34/66: $2\d_do_ebreak[0:0]
+    35/66: $2\d_jal_is[0:0]
+    36/66: $2\d_wr_pc4[0:0]
+    37/66: $2\d_is_br[0:0]
+    38/66: $2\d_is_jmp[0:0]
+    39/66: $2\d_is_csr[0:0]
+    40/66: $2\d_is_epv[0:0]
+    41/66: $2\d_is_md[0:0]
+    42/66: $2\d_is_ldst[0:0]
+    43/66: $2\d_mem_write[0:0]
+    44/66: $2\d_mem_read[0:0]
+    45/66: $1\d_alu_op[3:0]
+    46/66: $1\d_illegal[0:0]
+    47/66: $1\d_imm[31:0]
+    48/66: $1\d_md_op[2:0]
+    49/66: $1\d_b_imm[0:0]
+    50/66: $1\d_a_immu[0:0]
+    51/66: $1\d_a_pc[0:0]
+    52/66: $1\d_do_wfi[0:0]
+    53/66: $1\d_do_mret[0:0]
+    54/66: $1\d_do_ecall[0:0]
+    55/66: $1\d_do_ebreak[0:0]
+    56/66: $1\d_jal_is[0:0]
+    57/66: $1\d_wr_pc4[0:0]
+    58/66: $1\d_is_br[0:0]
+    59/66: $1\d_is_jmp[0:0]
+    60/66: $1\d_is_csr[0:0]
+    61/66: $1\d_is_epv[0:0]
+    62/66: $1\d_is_md[0:0]
+    63/66: $1\d_is_ldst[0:0]
+    64/66: $1\d_mem_write[0:0]
+    65/66: $1\d_mem_read[0:0]
+    66/66: $1\d_reg_write[0:0]
+Creating decoders for process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:284$7834'.
+     1/5: $0\o_dbg_trap_cnt[31:0]
+     2/5: $0\o_dbg_last_inst[31:0]
+     3/5: $0\o_dbg_mcause[31:0]
+     4/5: $0\o_dbg_mtval[31:0]
+     5/5: $0\o_dbg_mepc[31:0]
+Creating decoders for process `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000.$proc$rtl/epv32_muldiv.v:128$7780'.
+     1/12: $0\running[0:0]
+     2/12: $0\cnt[5:0]
+     3/12: $0\quo[31:0]
+     4/12: $0\rem[32:0]
+     5/12: $0\is_rem_r[0:0]
+     6/12: $0\ovf_r[0:0]
+     7/12: $0\zer_r[0:0]
+     8/12: $0\negq_r[0:0]
+     9/12: $0\rsign_r[0:0]
+    10/12: $0\dvrs_abs[31:0]
+    11/12: $0\dvnd_raw[31:0]
+    12/12: $0\dvnd_abs[31:0]
+Creating decoders for process `\epv32_rf.$proc$rtl/epv32_rf.v:22$883'.
+Creating decoders for process `\epv32_rf.$proc$rtl/epv32_rf.v:26$830'.
+     1/3: $1$memwr$\rf$rtl/epv32_rf.v:27$829_EN[31:0]$838
+     2/3: $1$memwr$\rf$rtl/epv32_rf.v:27$829_DATA[31:0]$837
+     3/3: $1$memwr$\rf$rtl/epv32_rf.v:27$829_ADDR[4:0]$836
+Creating decoders for process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:207$7720'.
+     1/3: $3\pick$func$rtl/epv32_csr.v:207$6759.$result[3:0]$7726
+     2/3: $2\pick$func$rtl/epv32_csr.v:207$6759.$result[3:0]$7725
+     3/3: $1\pick$func$rtl/epv32_csr.v:207$6759.$result[3:0]$7724
+Creating decoders for process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:180$7610'.
+     1/29: $13\pmp_deny$func$rtl/epv32_csr.v:180$6754.$result[0:0]$7719
+     2/29: $12\pmp_deny$func$rtl/epv32_csr.v:180$6754.$result[0:0]$7715
+     3/29: $11\pmp_deny$func$rtl/epv32_csr.v:180$6754.$result[0:0]$7714
+     4/29: $10\pmp_deny$func$rtl/epv32_csr.v:180$6754.$result[0:0]$7712
+     5/29: $4\pmp_deny$func$rtl/epv32_csr.v:180$6754.found[0:0]$7713
+     6/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6758.$result[0:0]$7698
+     7/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6758.m[31:0]$7699
+     8/29: $4\pmp_deny$func$rtl/epv32_csr.v:180$6754.any_lock[0:0]$7697
+     9/29: $9\pmp_deny$func$rtl/epv32_csr.v:180$6754.$result[0:0]$7695
+    10/29: $8\pmp_deny$func$rtl/epv32_csr.v:180$6754.$result[0:0]$7694
+    11/29: $7\pmp_deny$func$rtl/epv32_csr.v:180$6754.$result[0:0]$7692
+    12/29: $3\pmp_deny$func$rtl/epv32_csr.v:180$6754.found[0:0]$7693
+    13/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6757.$result[0:0]$7678
+    14/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6757.m[31:0]$7679
+    15/29: $3\pmp_deny$func$rtl/epv32_csr.v:180$6754.any_lock[0:0]$7677
+    16/29: $6\pmp_deny$func$rtl/epv32_csr.v:180$6754.$result[0:0]$7675
+    17/29: $5\pmp_deny$func$rtl/epv32_csr.v:180$6754.$result[0:0]$7674
+    18/29: $4\pmp_deny$func$rtl/epv32_csr.v:180$6754.$result[0:0]$7672
+    19/29: $2\pmp_deny$func$rtl/epv32_csr.v:180$6754.found[0:0]$7673
+    20/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6756.$result[0:0]$7658
+    21/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6756.m[31:0]$7659
+    22/29: $2\pmp_deny$func$rtl/epv32_csr.v:180$6754.any_lock[0:0]$7657
+    23/29: $3\pmp_deny$func$rtl/epv32_csr.v:180$6754.$result[0:0]$7655
+    24/29: $2\pmp_deny$func$rtl/epv32_csr.v:180$6754.$result[0:0]$7654
+    25/29: $1\pmp_deny$func$rtl/epv32_csr.v:180$6754.$result[0:0]$7652
+    26/29: $1\pmp_deny$func$rtl/epv32_csr.v:180$6754.found[0:0]$7653
+    27/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6755.$result[0:0]$7638
+    28/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6755.m[31:0]$7639
+    29/29: $1\pmp_deny$func$rtl/epv32_csr.v:180$6754.any_lock[0:0]$7637
+Creating decoders for process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:179$7500'.
+     1/29: $13\pmp_deny$func$rtl/epv32_csr.v:179$6749.$result[0:0]$7609
+     2/29: $12\pmp_deny$func$rtl/epv32_csr.v:179$6749.$result[0:0]$7605
+     3/29: $11\pmp_deny$func$rtl/epv32_csr.v:179$6749.$result[0:0]$7604
+     4/29: $10\pmp_deny$func$rtl/epv32_csr.v:179$6749.$result[0:0]$7602
+     5/29: $4\pmp_deny$func$rtl/epv32_csr.v:179$6749.found[0:0]$7603
+     6/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6753.$result[0:0]$7588
+     7/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6753.m[31:0]$7589
+     8/29: $4\pmp_deny$func$rtl/epv32_csr.v:179$6749.any_lock[0:0]$7587
+     9/29: $9\pmp_deny$func$rtl/epv32_csr.v:179$6749.$result[0:0]$7585
+    10/29: $8\pmp_deny$func$rtl/epv32_csr.v:179$6749.$result[0:0]$7584
+    11/29: $7\pmp_deny$func$rtl/epv32_csr.v:179$6749.$result[0:0]$7582
+    12/29: $3\pmp_deny$func$rtl/epv32_csr.v:179$6749.found[0:0]$7583
+    13/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6752.$result[0:0]$7568
+    14/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6752.m[31:0]$7569
+    15/29: $3\pmp_deny$func$rtl/epv32_csr.v:179$6749.any_lock[0:0]$7567
+    16/29: $6\pmp_deny$func$rtl/epv32_csr.v:179$6749.$result[0:0]$7565
+    17/29: $5\pmp_deny$func$rtl/epv32_csr.v:179$6749.$result[0:0]$7564
+    18/29: $4\pmp_deny$func$rtl/epv32_csr.v:179$6749.$result[0:0]$7562
+    19/29: $2\pmp_deny$func$rtl/epv32_csr.v:179$6749.found[0:0]$7563
+    20/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6751.$result[0:0]$7548
+    21/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6751.m[31:0]$7549
+    22/29: $2\pmp_deny$func$rtl/epv32_csr.v:179$6749.any_lock[0:0]$7547
+    23/29: $3\pmp_deny$func$rtl/epv32_csr.v:179$6749.$result[0:0]$7545
+    24/29: $2\pmp_deny$func$rtl/epv32_csr.v:179$6749.$result[0:0]$7544
+    25/29: $1\pmp_deny$func$rtl/epv32_csr.v:179$6749.$result[0:0]$7542
+    26/29: $1\pmp_deny$func$rtl/epv32_csr.v:179$6749.found[0:0]$7543
+    27/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6750.$result[0:0]$7528
+    28/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6750.m[31:0]$7529
+    29/29: $1\pmp_deny$func$rtl/epv32_csr.v:179$6749.any_lock[0:0]$7527
+Creating decoders for process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:178$7390'.
+     1/29: $13\pmp_deny$func$rtl/epv32_csr.v:178$6744.$result[0:0]$7499
+     2/29: $12\pmp_deny$func$rtl/epv32_csr.v:178$6744.$result[0:0]$7495
+     3/29: $11\pmp_deny$func$rtl/epv32_csr.v:178$6744.$result[0:0]$7494
+     4/29: $10\pmp_deny$func$rtl/epv32_csr.v:178$6744.$result[0:0]$7492
+     5/29: $4\pmp_deny$func$rtl/epv32_csr.v:178$6744.found[0:0]$7493
+     6/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6748.$result[0:0]$7478
+     7/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6748.m[31:0]$7479
+     8/29: $4\pmp_deny$func$rtl/epv32_csr.v:178$6744.any_lock[0:0]$7477
+     9/29: $9\pmp_deny$func$rtl/epv32_csr.v:178$6744.$result[0:0]$7475
+    10/29: $8\pmp_deny$func$rtl/epv32_csr.v:178$6744.$result[0:0]$7474
+    11/29: $7\pmp_deny$func$rtl/epv32_csr.v:178$6744.$result[0:0]$7472
+    12/29: $3\pmp_deny$func$rtl/epv32_csr.v:178$6744.found[0:0]$7473
+    13/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6747.$result[0:0]$7458
+    14/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6747.m[31:0]$7459
+    15/29: $3\pmp_deny$func$rtl/epv32_csr.v:178$6744.any_lock[0:0]$7457
+    16/29: $6\pmp_deny$func$rtl/epv32_csr.v:178$6744.$result[0:0]$7455
+    17/29: $5\pmp_deny$func$rtl/epv32_csr.v:178$6744.$result[0:0]$7454
+    18/29: $4\pmp_deny$func$rtl/epv32_csr.v:178$6744.$result[0:0]$7452
+    19/29: $2\pmp_deny$func$rtl/epv32_csr.v:178$6744.found[0:0]$7453
+    20/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6746.$result[0:0]$7438
+    21/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6746.m[31:0]$7439
+    22/29: $2\pmp_deny$func$rtl/epv32_csr.v:178$6744.any_lock[0:0]$7437
+    23/29: $3\pmp_deny$func$rtl/epv32_csr.v:178$6744.$result[0:0]$7435
+    24/29: $2\pmp_deny$func$rtl/epv32_csr.v:178$6744.$result[0:0]$7434
+    25/29: $1\pmp_deny$func$rtl/epv32_csr.v:178$6744.$result[0:0]$7432
+    26/29: $1\pmp_deny$func$rtl/epv32_csr.v:178$6744.found[0:0]$7433
+    27/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6745.$result[0:0]$7418
+    28/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6745.m[31:0]$7419
+    29/29: $1\pmp_deny$func$rtl/epv32_csr.v:178$6744.any_lock[0:0]$7417
+Creating decoders for process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:177$7280'.
+     1/29: $13\pmp_deny$func$rtl/epv32_csr.v:177$6739.$result[0:0]$7389
+     2/29: $12\pmp_deny$func$rtl/epv32_csr.v:177$6739.$result[0:0]$7385
+     3/29: $11\pmp_deny$func$rtl/epv32_csr.v:177$6739.$result[0:0]$7384
+     4/29: $10\pmp_deny$func$rtl/epv32_csr.v:177$6739.$result[0:0]$7382
+     5/29: $4\pmp_deny$func$rtl/epv32_csr.v:177$6739.found[0:0]$7383
+     6/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6743.$result[0:0]$7368
+     7/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6743.m[31:0]$7369
+     8/29: $4\pmp_deny$func$rtl/epv32_csr.v:177$6739.any_lock[0:0]$7367
+     9/29: $9\pmp_deny$func$rtl/epv32_csr.v:177$6739.$result[0:0]$7365
+    10/29: $8\pmp_deny$func$rtl/epv32_csr.v:177$6739.$result[0:0]$7364
+    11/29: $7\pmp_deny$func$rtl/epv32_csr.v:177$6739.$result[0:0]$7362
+    12/29: $3\pmp_deny$func$rtl/epv32_csr.v:177$6739.found[0:0]$7363
+    13/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6742.$result[0:0]$7348
+    14/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6742.m[31:0]$7349
+    15/29: $3\pmp_deny$func$rtl/epv32_csr.v:177$6739.any_lock[0:0]$7347
+    16/29: $6\pmp_deny$func$rtl/epv32_csr.v:177$6739.$result[0:0]$7345
+    17/29: $5\pmp_deny$func$rtl/epv32_csr.v:177$6739.$result[0:0]$7344
+    18/29: $4\pmp_deny$func$rtl/epv32_csr.v:177$6739.$result[0:0]$7342
+    19/29: $2\pmp_deny$func$rtl/epv32_csr.v:177$6739.found[0:0]$7343
+    20/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6741.$result[0:0]$7328
+    21/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6741.m[31:0]$7329
+    22/29: $2\pmp_deny$func$rtl/epv32_csr.v:177$6739.any_lock[0:0]$7327
+    23/29: $3\pmp_deny$func$rtl/epv32_csr.v:177$6739.$result[0:0]$7325
+    24/29: $2\pmp_deny$func$rtl/epv32_csr.v:177$6739.$result[0:0]$7324
+    25/29: $1\pmp_deny$func$rtl/epv32_csr.v:177$6739.$result[0:0]$7322
+    26/29: $1\pmp_deny$func$rtl/epv32_csr.v:177$6739.found[0:0]$7323
+    27/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6740.$result[0:0]$7308
+    28/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6740.m[31:0]$7309
+    29/29: $1\pmp_deny$func$rtl/epv32_csr.v:177$6739.any_lock[0:0]$7307
+Creating decoders for process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:175$7170'.
+     1/29: $13\pmp_deny$func$rtl/epv32_csr.v:175$6734.$result[0:0]$7279
+     2/29: $12\pmp_deny$func$rtl/epv32_csr.v:175$6734.$result[0:0]$7275
+     3/29: $11\pmp_deny$func$rtl/epv32_csr.v:175$6734.$result[0:0]$7274
+     4/29: $10\pmp_deny$func$rtl/epv32_csr.v:175$6734.$result[0:0]$7272
+     5/29: $4\pmp_deny$func$rtl/epv32_csr.v:175$6734.found[0:0]$7273
+     6/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6738.$result[0:0]$7258
+     7/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6738.m[31:0]$7259
+     8/29: $4\pmp_deny$func$rtl/epv32_csr.v:175$6734.any_lock[0:0]$7257
+     9/29: $9\pmp_deny$func$rtl/epv32_csr.v:175$6734.$result[0:0]$7255
+    10/29: $8\pmp_deny$func$rtl/epv32_csr.v:175$6734.$result[0:0]$7254
+    11/29: $7\pmp_deny$func$rtl/epv32_csr.v:175$6734.$result[0:0]$7252
+    12/29: $3\pmp_deny$func$rtl/epv32_csr.v:175$6734.found[0:0]$7253
+    13/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6737.$result[0:0]$7238
+    14/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6737.m[31:0]$7239
+    15/29: $3\pmp_deny$func$rtl/epv32_csr.v:175$6734.any_lock[0:0]$7237
+    16/29: $6\pmp_deny$func$rtl/epv32_csr.v:175$6734.$result[0:0]$7235
+    17/29: $5\pmp_deny$func$rtl/epv32_csr.v:175$6734.$result[0:0]$7234
+    18/29: $4\pmp_deny$func$rtl/epv32_csr.v:175$6734.$result[0:0]$7232
+    19/29: $2\pmp_deny$func$rtl/epv32_csr.v:175$6734.found[0:0]$7233
+    20/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6736.$result[0:0]$7218
+    21/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6736.m[31:0]$7219
+    22/29: $2\pmp_deny$func$rtl/epv32_csr.v:175$6734.any_lock[0:0]$7217
+    23/29: $3\pmp_deny$func$rtl/epv32_csr.v:175$6734.$result[0:0]$7215
+    24/29: $2\pmp_deny$func$rtl/epv32_csr.v:175$6734.$result[0:0]$7214
+    25/29: $1\pmp_deny$func$rtl/epv32_csr.v:175$6734.$result[0:0]$7212
+    26/29: $1\pmp_deny$func$rtl/epv32_csr.v:175$6734.found[0:0]$7213
+    27/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6735.$result[0:0]$7198
+    28/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6735.m[31:0]$7199
+    29/29: $1\pmp_deny$func$rtl/epv32_csr.v:175$6734.any_lock[0:0]$7197
+Creating decoders for process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:174$7060'.
+     1/29: $13\pmp_deny$func$rtl/epv32_csr.v:174$6729.$result[0:0]$7169
+     2/29: $12\pmp_deny$func$rtl/epv32_csr.v:174$6729.$result[0:0]$7165
+     3/29: $11\pmp_deny$func$rtl/epv32_csr.v:174$6729.$result[0:0]$7164
+     4/29: $10\pmp_deny$func$rtl/epv32_csr.v:174$6729.$result[0:0]$7162
+     5/29: $4\pmp_deny$func$rtl/epv32_csr.v:174$6729.found[0:0]$7163
+     6/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6733.$result[0:0]$7148
+     7/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6733.m[31:0]$7149
+     8/29: $4\pmp_deny$func$rtl/epv32_csr.v:174$6729.any_lock[0:0]$7147
+     9/29: $9\pmp_deny$func$rtl/epv32_csr.v:174$6729.$result[0:0]$7145
+    10/29: $8\pmp_deny$func$rtl/epv32_csr.v:174$6729.$result[0:0]$7144
+    11/29: $7\pmp_deny$func$rtl/epv32_csr.v:174$6729.$result[0:0]$7142
+    12/29: $3\pmp_deny$func$rtl/epv32_csr.v:174$6729.found[0:0]$7143
+    13/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6732.$result[0:0]$7128
+    14/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6732.m[31:0]$7129
+    15/29: $3\pmp_deny$func$rtl/epv32_csr.v:174$6729.any_lock[0:0]$7127
+    16/29: $6\pmp_deny$func$rtl/epv32_csr.v:174$6729.$result[0:0]$7125
+    17/29: $5\pmp_deny$func$rtl/epv32_csr.v:174$6729.$result[0:0]$7124
+    18/29: $4\pmp_deny$func$rtl/epv32_csr.v:174$6729.$result[0:0]$7122
+    19/29: $2\pmp_deny$func$rtl/epv32_csr.v:174$6729.found[0:0]$7123
+    20/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6731.$result[0:0]$7108
+    21/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6731.m[31:0]$7109
+    22/29: $2\pmp_deny$func$rtl/epv32_csr.v:174$6729.any_lock[0:0]$7107
+    23/29: $3\pmp_deny$func$rtl/epv32_csr.v:174$6729.$result[0:0]$7105
+    24/29: $2\pmp_deny$func$rtl/epv32_csr.v:174$6729.$result[0:0]$7104
+    25/29: $1\pmp_deny$func$rtl/epv32_csr.v:174$6729.$result[0:0]$7102
+    26/29: $1\pmp_deny$func$rtl/epv32_csr.v:174$6729.found[0:0]$7103
+    27/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6730.$result[0:0]$7088
+    28/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6730.m[31:0]$7089
+    29/29: $1\pmp_deny$func$rtl/epv32_csr.v:174$6729.any_lock[0:0]$7087
+Creating decoders for process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:173$6950'.
+     1/29: $13\pmp_deny$func$rtl/epv32_csr.v:173$6724.$result[0:0]$7059
+     2/29: $12\pmp_deny$func$rtl/epv32_csr.v:173$6724.$result[0:0]$7055
+     3/29: $11\pmp_deny$func$rtl/epv32_csr.v:173$6724.$result[0:0]$7054
+     4/29: $10\pmp_deny$func$rtl/epv32_csr.v:173$6724.$result[0:0]$7052
+     5/29: $4\pmp_deny$func$rtl/epv32_csr.v:173$6724.found[0:0]$7053
+     6/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6728.$result[0:0]$7038
+     7/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6728.m[31:0]$7039
+     8/29: $4\pmp_deny$func$rtl/epv32_csr.v:173$6724.any_lock[0:0]$7037
+     9/29: $9\pmp_deny$func$rtl/epv32_csr.v:173$6724.$result[0:0]$7035
+    10/29: $8\pmp_deny$func$rtl/epv32_csr.v:173$6724.$result[0:0]$7034
+    11/29: $7\pmp_deny$func$rtl/epv32_csr.v:173$6724.$result[0:0]$7032
+    12/29: $3\pmp_deny$func$rtl/epv32_csr.v:173$6724.found[0:0]$7033
+    13/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6727.$result[0:0]$7018
+    14/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6727.m[31:0]$7019
+    15/29: $3\pmp_deny$func$rtl/epv32_csr.v:173$6724.any_lock[0:0]$7017
+    16/29: $6\pmp_deny$func$rtl/epv32_csr.v:173$6724.$result[0:0]$7015
+    17/29: $5\pmp_deny$func$rtl/epv32_csr.v:173$6724.$result[0:0]$7014
+    18/29: $4\pmp_deny$func$rtl/epv32_csr.v:173$6724.$result[0:0]$7012
+    19/29: $2\pmp_deny$func$rtl/epv32_csr.v:173$6724.found[0:0]$7013
+    20/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6726.$result[0:0]$6998
+    21/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6726.m[31:0]$6999
+    22/29: $2\pmp_deny$func$rtl/epv32_csr.v:173$6724.any_lock[0:0]$6997
+    23/29: $3\pmp_deny$func$rtl/epv32_csr.v:173$6724.$result[0:0]$6995
+    24/29: $2\pmp_deny$func$rtl/epv32_csr.v:173$6724.$result[0:0]$6994
+    25/29: $1\pmp_deny$func$rtl/epv32_csr.v:173$6724.$result[0:0]$6992
+    26/29: $1\pmp_deny$func$rtl/epv32_csr.v:173$6724.found[0:0]$6993
+    27/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6725.$result[0:0]$6978
+    28/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6725.m[31:0]$6979
+    29/29: $1\pmp_deny$func$rtl/epv32_csr.v:173$6724.any_lock[0:0]$6977
+Creating decoders for process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:172$6840'.
+     1/29: $13\pmp_deny$func$rtl/epv32_csr.v:172$6719.$result[0:0]$6949
+     2/29: $12\pmp_deny$func$rtl/epv32_csr.v:172$6719.$result[0:0]$6945
+     3/29: $11\pmp_deny$func$rtl/epv32_csr.v:172$6719.$result[0:0]$6944
+     4/29: $10\pmp_deny$func$rtl/epv32_csr.v:172$6719.$result[0:0]$6942
+     5/29: $4\pmp_deny$func$rtl/epv32_csr.v:172$6719.found[0:0]$6943
+     6/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6723.$result[0:0]$6928
+     7/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6723.m[31:0]$6929
+     8/29: $4\pmp_deny$func$rtl/epv32_csr.v:172$6719.any_lock[0:0]$6927
+     9/29: $9\pmp_deny$func$rtl/epv32_csr.v:172$6719.$result[0:0]$6925
+    10/29: $8\pmp_deny$func$rtl/epv32_csr.v:172$6719.$result[0:0]$6924
+    11/29: $7\pmp_deny$func$rtl/epv32_csr.v:172$6719.$result[0:0]$6922
+    12/29: $3\pmp_deny$func$rtl/epv32_csr.v:172$6719.found[0:0]$6923
+    13/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6722.$result[0:0]$6908
+    14/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6722.m[31:0]$6909
+    15/29: $3\pmp_deny$func$rtl/epv32_csr.v:172$6719.any_lock[0:0]$6907
+    16/29: $6\pmp_deny$func$rtl/epv32_csr.v:172$6719.$result[0:0]$6905
+    17/29: $5\pmp_deny$func$rtl/epv32_csr.v:172$6719.$result[0:0]$6904
+    18/29: $4\pmp_deny$func$rtl/epv32_csr.v:172$6719.$result[0:0]$6902
+    19/29: $2\pmp_deny$func$rtl/epv32_csr.v:172$6719.found[0:0]$6903
+    20/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6721.$result[0:0]$6888
+    21/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6721.m[31:0]$6889
+    22/29: $2\pmp_deny$func$rtl/epv32_csr.v:172$6719.any_lock[0:0]$6887
+    23/29: $3\pmp_deny$func$rtl/epv32_csr.v:172$6719.$result[0:0]$6885
+    24/29: $2\pmp_deny$func$rtl/epv32_csr.v:172$6719.$result[0:0]$6884
+    25/29: $1\pmp_deny$func$rtl/epv32_csr.v:172$6719.$result[0:0]$6882
+    26/29: $1\pmp_deny$func$rtl/epv32_csr.v:172$6719.found[0:0]$6883
+    27/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6720.$result[0:0]$6868
+    28/29: $1\pmp_match$func$rtl/epv32_csr.v:157$6720.m[31:0]$6869
+    29/29: $1\pmp_deny$func$rtl/epv32_csr.v:172$6719.any_lock[0:0]$6867
+Creating decoders for process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:282$6805'.
+     1/28: $0\mstatus[31:0] [31:16]
+     2/28: $0\mstatus[31:0] [15:13]
+     3/28: $0\minstret[63:0] [31:0]
+     4/28: $0\mcycle[63:0] [31:0]
+     5/28: $0\mstatus[31:0] [10:8]
+     6/28: $0\mstatus[31:0] [7]
+     7/28: $0\mstatus[31:0] [6:4]
+     8/28: $0\mstatus[31:0] [3]
+     9/28: $0\mstatus[31:0] [2:0]
+    10/28: $0\mstatus[31:0] [12:11]
+    11/28: $0\pmpaddr[2][31:0]
+    12/28: $0\pmpaddr[1][31:0]
+    13/28: $0\pmpaddr[0][31:0]
+    14/28: $0\pmpcfg[3][7:0]
+    15/28: $0\pmpcfg[2][7:0]
+    16/28: $0\pmpcfg[1][7:0]
+    17/28: $0\pmpcfg[0][7:0]
+    18/28: $0\mcountinhibit[31:0]
+    19/28: $0\mcycle[63:0] [63:32]
+    20/28: $0\minstret[63:0] [63:32]
+    21/28: $0\mtval[31:0]
+    22/28: $0\mcause[31:0]
+    23/28: $0\mepc[31:0]
+    24/28: $0\mscratch[31:0]
+    25/28: $0\mtvec[31:0]
+    26/28: $0\mie[31:0]
+    27/28: $0\pmpaddr[3][31:0]
+    28/28: $0\o_dbg_mcause[31:0]
+Creating decoders for process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:226$6785'.
+     1/1: $1\cur[31:0]
+
+9.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\ld_ext$func$rtl/epv32_core.v:987$7813.$result' from process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:987$8557'.
+No latch inferred for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\addr_ok$func$rtl/epv32_core.v:765$7812.$result' from process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:765$8535'.
+No latch inferred for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\addr_ok$func$rtl/epv32_core.v:751$7811.$result' from process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:751$8513'.
+No latch inferred for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\addr_ok$func$rtl/epv32_core.v:749$7810.$result' from process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:749$8491'.
+No latch inferred for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\addr_ok$func$rtl/epv32_core.v:728$7809.$result' from process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:728$8468'.
+No latch inferred for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\addr_ok$func$rtl/epv32_core.v:728$7808.$result' from process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:728$8445'.
+No latch inferred for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\addr_ok$func$rtl/epv32_core.v:727$7807.$result' from process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:727$8422'.
+No latch inferred for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\addr_ok$func$rtl/epv32_core.v:727$7806.$result' from process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:727$8400'.
+No latch inferred for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\addr_ok$func$rtl/epv32_core.v:714$7805.$result' from process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:714$8378'.
+No latch inferred for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\addr_ok$func$rtl/epv32_core.v:197$7804.$result' from process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:197$8351'.
+No latch inferred for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\c_cause' from process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:772$8177'.
+No latch inferred for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\c_tval' from process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:772$8177'.
+No latch inferred for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\d_reg_write' from process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:416$7971'.
+No latch inferred for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\d_mem_read' from process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:416$7971'.
+No latch inferred for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\d_mem_write' from process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:416$7971'.
+No latch inferred for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\d_is_ldst' from process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:416$7971'.
+No latch inferred for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\d_is_md' from process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:416$7971'.
+No latch inferred for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\d_is_epv' from process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:416$7971'.
+No latch inferred for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\d_is_csr' from process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:416$7971'.
+No latch inferred for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\d_is_jmp' from process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:416$7971'.
+No latch inferred for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\d_is_br' from process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:416$7971'.
+No latch inferred for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\d_wr_pc4' from process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:416$7971'.
+No latch inferred for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\d_illegal' from process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:416$7971'.
+No latch inferred for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\d_jal_is' from process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:416$7971'.
+No latch inferred for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\d_do_ebreak' from process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:416$7971'.
+No latch inferred for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\d_do_ecall' from process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:416$7971'.
+No latch inferred for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\d_do_mret' from process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:416$7971'.
+No latch inferred for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\d_do_wfi' from process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:416$7971'.
+No latch inferred for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\d_alu_op' from process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:416$7971'.
+No latch inferred for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\d_a_pc' from process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:416$7971'.
+No latch inferred for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\d_a_immu' from process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:416$7971'.
+No latch inferred for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\d_b_imm' from process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:416$7971'.
+No latch inferred for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\d_md_op' from process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:416$7971'.
+No latch inferred for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\d_imm' from process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:416$7971'.
+No latch inferred for signal `\epv32_rf.\i' from process `\epv32_rf.$proc$rtl/epv32_rf.v:22$883'.
+No latch inferred for signal `\epv32_rf.$memwr$\rf$rtl/epv32_rf.v:23$797_EN' from process `\epv32_rf.$proc$rtl/epv32_rf.v:22$883'.
+No latch inferred for signal `\epv32_rf.$memwr$\rf$rtl/epv32_rf.v:23$798_EN' from process `\epv32_rf.$proc$rtl/epv32_rf.v:22$883'.
+No latch inferred for signal `\epv32_rf.$memwr$\rf$rtl/epv32_rf.v:23$799_EN' from process `\epv32_rf.$proc$rtl/epv32_rf.v:22$883'.
+No latch inferred for signal `\epv32_rf.$memwr$\rf$rtl/epv32_rf.v:23$800_EN' from process `\epv32_rf.$proc$rtl/epv32_rf.v:22$883'.
+No latch inferred for signal `\epv32_rf.$memwr$\rf$rtl/epv32_rf.v:23$801_EN' from process `\epv32_rf.$proc$rtl/epv32_rf.v:22$883'.
+No latch inferred for signal `\epv32_rf.$memwr$\rf$rtl/epv32_rf.v:23$802_EN' from process `\epv32_rf.$proc$rtl/epv32_rf.v:22$883'.
+No latch inferred for signal `\epv32_rf.$memwr$\rf$rtl/epv32_rf.v:23$803_EN' from process `\epv32_rf.$proc$rtl/epv32_rf.v:22$883'.
+No latch inferred for signal `\epv32_rf.$memwr$\rf$rtl/epv32_rf.v:23$804_EN' from process `\epv32_rf.$proc$rtl/epv32_rf.v:22$883'.
+No latch inferred for signal `\epv32_rf.$memwr$\rf$rtl/epv32_rf.v:23$805_EN' from process `\epv32_rf.$proc$rtl/epv32_rf.v:22$883'.
+No latch inferred for signal `\epv32_rf.$memwr$\rf$rtl/epv32_rf.v:23$806_EN' from process `\epv32_rf.$proc$rtl/epv32_rf.v:22$883'.
+No latch inferred for signal `\epv32_rf.$memwr$\rf$rtl/epv32_rf.v:23$807_EN' from process `\epv32_rf.$proc$rtl/epv32_rf.v:22$883'.
+No latch inferred for signal `\epv32_rf.$memwr$\rf$rtl/epv32_rf.v:23$808_EN' from process `\epv32_rf.$proc$rtl/epv32_rf.v:22$883'.
+No latch inferred for signal `\epv32_rf.$memwr$\rf$rtl/epv32_rf.v:23$809_EN' from process `\epv32_rf.$proc$rtl/epv32_rf.v:22$883'.
+No latch inferred for signal `\epv32_rf.$memwr$\rf$rtl/epv32_rf.v:23$810_EN' from process `\epv32_rf.$proc$rtl/epv32_rf.v:22$883'.
+No latch inferred for signal `\epv32_rf.$memwr$\rf$rtl/epv32_rf.v:23$811_EN' from process `\epv32_rf.$proc$rtl/epv32_rf.v:22$883'.
+No latch inferred for signal `\epv32_rf.$memwr$\rf$rtl/epv32_rf.v:23$812_EN' from process `\epv32_rf.$proc$rtl/epv32_rf.v:22$883'.
+No latch inferred for signal `\epv32_rf.$memwr$\rf$rtl/epv32_rf.v:23$813_EN' from process `\epv32_rf.$proc$rtl/epv32_rf.v:22$883'.
+No latch inferred for signal `\epv32_rf.$memwr$\rf$rtl/epv32_rf.v:23$814_EN' from process `\epv32_rf.$proc$rtl/epv32_rf.v:22$883'.
+No latch inferred for signal `\epv32_rf.$memwr$\rf$rtl/epv32_rf.v:23$815_EN' from process `\epv32_rf.$proc$rtl/epv32_rf.v:22$883'.
+No latch inferred for signal `\epv32_rf.$memwr$\rf$rtl/epv32_rf.v:23$816_EN' from process `\epv32_rf.$proc$rtl/epv32_rf.v:22$883'.
+No latch inferred for signal `\epv32_rf.$memwr$\rf$rtl/epv32_rf.v:23$817_EN' from process `\epv32_rf.$proc$rtl/epv32_rf.v:22$883'.
+No latch inferred for signal `\epv32_rf.$memwr$\rf$rtl/epv32_rf.v:23$818_EN' from process `\epv32_rf.$proc$rtl/epv32_rf.v:22$883'.
+No latch inferred for signal `\epv32_rf.$memwr$\rf$rtl/epv32_rf.v:23$819_EN' from process `\epv32_rf.$proc$rtl/epv32_rf.v:22$883'.
+No latch inferred for signal `\epv32_rf.$memwr$\rf$rtl/epv32_rf.v:23$820_EN' from process `\epv32_rf.$proc$rtl/epv32_rf.v:22$883'.
+No latch inferred for signal `\epv32_rf.$memwr$\rf$rtl/epv32_rf.v:23$821_EN' from process `\epv32_rf.$proc$rtl/epv32_rf.v:22$883'.
+No latch inferred for signal `\epv32_rf.$memwr$\rf$rtl/epv32_rf.v:23$822_EN' from process `\epv32_rf.$proc$rtl/epv32_rf.v:22$883'.
+No latch inferred for signal `\epv32_rf.$memwr$\rf$rtl/epv32_rf.v:23$823_EN' from process `\epv32_rf.$proc$rtl/epv32_rf.v:22$883'.
+No latch inferred for signal `\epv32_rf.$memwr$\rf$rtl/epv32_rf.v:23$824_EN' from process `\epv32_rf.$proc$rtl/epv32_rf.v:22$883'.
+No latch inferred for signal `\epv32_rf.$memwr$\rf$rtl/epv32_rf.v:23$825_EN' from process `\epv32_rf.$proc$rtl/epv32_rf.v:22$883'.
+No latch inferred for signal `\epv32_rf.$memwr$\rf$rtl/epv32_rf.v:23$826_EN' from process `\epv32_rf.$proc$rtl/epv32_rf.v:22$883'.
+No latch inferred for signal `\epv32_rf.$memwr$\rf$rtl/epv32_rf.v:23$827_EN' from process `\epv32_rf.$proc$rtl/epv32_rf.v:22$883'.
+No latch inferred for signal `\epv32_rf.$memwr$\rf$rtl/epv32_rf.v:23$828_EN' from process `\epv32_rf.$proc$rtl/epv32_rf.v:22$883'.
+No latch inferred for signal `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.\pick$func$rtl/epv32_csr.v:207$6718.$result' from process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:207$7720'.
+No latch inferred for signal `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.\pmp_deny$func$rtl/epv32_csr.v:180$6717.$result' from process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:180$7610'.
+No latch inferred for signal `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.\pmp_deny$func$rtl/epv32_csr.v:179$6716.$result' from process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:179$7500'.
+No latch inferred for signal `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.\pmp_deny$func$rtl/epv32_csr.v:178$6715.$result' from process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:178$7390'.
+No latch inferred for signal `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.\pmp_deny$func$rtl/epv32_csr.v:177$6714.$result' from process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:177$7280'.
+No latch inferred for signal `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.\pmp_deny$func$rtl/epv32_csr.v:175$6713.$result' from process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:175$7170'.
+No latch inferred for signal `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.\pmp_deny$func$rtl/epv32_csr.v:174$6712.$result' from process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:174$7060'.
+No latch inferred for signal `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.\pmp_deny$func$rtl/epv32_csr.v:173$6711.$result' from process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:173$6950'.
+No latch inferred for signal `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.\pmp_deny$func$rtl/epv32_csr.v:172$6710.$result' from process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:172$6840'.
+No latch inferred for signal `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.\cur' from process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:226$6785'.
+
+9.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\ifid_valid' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:347$8373'.
+  created $adff cell `$procdff$11365' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\ifid_pc' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:347$8373'.
+  created $adff cell `$procdff$11370' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\ifid_pc4' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:347$8373'.
+  created $adff cell `$procdff$11375' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\ifid_inst' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:347$8373'.
+  created $adff cell `$procdff$11380' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\memwb_valid' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:1001$8339'.
+  created $adff cell `$procdff$11385' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\memwb_reg_write' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:1001$8339'.
+  created $adff cell `$procdff$11390' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\memwb_mem_write' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:1001$8339'.
+  created $adff cell `$procdff$11395' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\memwb_rd' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:1001$8339'.
+  created $adff cell `$procdff$11400' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\memwb_be' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:1001$8339'.
+  created $adff cell `$procdff$11405' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\memwb_wdata' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:1001$8339'.
+  created $adff cell `$procdff$11410' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\memwb_addr' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:1001$8339'.
+  created $adff cell `$procdff$11415' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\memwb_raw' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:1001$8339'.
+  created $adff cell `$procdff$11420' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\memwb_pc' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:1001$8339'.
+  created $adff cell `$procdff$11425' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\mem_x_phase' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:990$8335'.
+  created $adff cell `$procdff$11430' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\mem_x_lo' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:990$8335'.
+  created $adff cell `$procdff$11435' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\exmem_valid' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:884$8274'.
+  created $adff cell `$procdff$11440' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\exmem_reg_write' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:884$8274'.
+  created $adff cell `$procdff$11445' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\exmem_mem_read' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:884$8274'.
+  created $adff cell `$procdff$11450' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\exmem_mem_write' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:884$8274'.
+  created $adff cell `$procdff$11455' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\exmem_rd' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:884$8274'.
+  created $adff cell `$procdff$11460' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\exmem_f3' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:884$8274'.
+  created $adff cell `$procdff$11465' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\exmem_result' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:884$8274'.
+  created $adff cell `$procdff$11470' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\exmem_rs2' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:884$8274'.
+  created $adff cell `$procdff$11475' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\exmem_addr' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:884$8274'.
+  created $adff cell `$procdff$11480' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\exmem_pc' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:884$8274'.
+  created $adff cell `$procdff$11485' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\pc_q' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:875$8268'.
+  created $adff cell `$procdff$11490' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\epv_pre_valid_q' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:737$8148'.
+  created $adff cell `$procdff$11495' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\epv_pre_ma_q' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:737$8148'.
+  created $adff cell `$procdff$11500' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\epv_pre_bus_q' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:737$8148'.
+  created $adff cell `$procdff$11505' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\ls_addr_q' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:632$8043'.
+  created $adff cell `$procdff$11510' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\ls_held_q' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:632$8043'.
+  created $adff cell `$procdff$11515' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\idex_valid' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:493$7999'.
+  created $adff cell `$procdff$11520' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\idex_reg_write' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:493$7999'.
+  created $adff cell `$procdff$11525' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\idex_mem_read' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:493$7999'.
+  created $adff cell `$procdff$11530' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\idex_mem_write' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:493$7999'.
+  created $adff cell `$procdff$11535' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\idex_is_ldst' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:493$7999'.
+  created $adff cell `$procdff$11540' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\idex_is_md' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:493$7999'.
+  created $adff cell `$procdff$11545' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\idex_is_epv' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:493$7999'.
+  created $adff cell `$procdff$11550' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\idex_is_csr' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:493$7999'.
+  created $adff cell `$procdff$11555' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\idex_is_jmp' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:493$7999'.
+  created $adff cell `$procdff$11560' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\idex_is_br' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:493$7999'.
+  created $adff cell `$procdff$11565' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\idex_wr_pc4' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:493$7999'.
+  created $adff cell `$procdff$11570' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\idex_illegal' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:493$7999'.
+  created $adff cell `$procdff$11575' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\idex_do_ebreak' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:493$7999'.
+  created $adff cell `$procdff$11580' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\idex_do_ecall' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:493$7999'.
+  created $adff cell `$procdff$11585' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\idex_do_mret' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:493$7999'.
+  created $adff cell `$procdff$11590' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\idex_jal_is' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:493$7999'.
+  created $adff cell `$procdff$11595' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\idex_alu_op' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:493$7999'.
+  created $adff cell `$procdff$11600' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\idex_a_pc' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:493$7999'.
+  created $adff cell `$procdff$11605' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\idex_a_immu' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:493$7999'.
+  created $adff cell `$procdff$11610' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\idex_b_imm' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:493$7999'.
+  created $adff cell `$procdff$11615' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\idex_md_op' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:493$7999'.
+  created $adff cell `$procdff$11620' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\idex_f3' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:493$7999'.
+  created $adff cell `$procdff$11625' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\idex_f7' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:493$7999'.
+  created $adff cell `$procdff$11630' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\idex_opcode' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:493$7999'.
+  created $adff cell `$procdff$11635' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\idex_rd' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:493$7999'.
+  created $adff cell `$procdff$11640' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\idex_rs1' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:493$7999'.
+  created $adff cell `$procdff$11645' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\idex_rs2' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:493$7999'.
+  created $adff cell `$procdff$11650' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\idex_pc' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:493$7999'.
+  created $adff cell `$procdff$11655' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\idex_pc4' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:493$7999'.
+  created $adff cell `$procdff$11660' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\idex_imm' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:493$7999'.
+  created $adff cell `$procdff$11665' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\idex_inst' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:493$7999'.
+  created $adff cell `$procdff$11670' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\idex_r1d' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:493$7999'.
+  created $adff cell `$procdff$11675' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\idex_r2d' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:493$7999'.
+  created $adff cell `$procdff$11680' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\idex_fixed_target_bad' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:493$7999'.
+  created $adff cell `$procdff$11685' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\idex_fixed_target' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:493$7999'.
+  created $adff cell `$procdff$11690' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\o_dbg_mepc' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:284$7834'.
+  created $adff cell `$procdff$11695' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\o_dbg_mtval' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:284$7834'.
+  created $adff cell `$procdff$11700' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\o_dbg_mcause' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:284$7834'.
+  created $adff cell `$procdff$11705' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\o_dbg_last_inst' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:284$7834'.
+  created $adff cell `$procdff$11710' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.\o_dbg_trap_cnt' using process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:284$7834'.
+  created $adff cell `$procdff$11715' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000.\dvnd_abs' using process `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000.$proc$rtl/epv32_muldiv.v:128$7780'.
+  created $adff cell `$procdff$11720' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000.\dvnd_raw' using process `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000.$proc$rtl/epv32_muldiv.v:128$7780'.
+  created $adff cell `$procdff$11725' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000.\dvrs_abs' using process `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000.$proc$rtl/epv32_muldiv.v:128$7780'.
+  created $adff cell `$procdff$11730' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000.\rsign_r' using process `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000.$proc$rtl/epv32_muldiv.v:128$7780'.
+  created $adff cell `$procdff$11735' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000.\negq_r' using process `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000.$proc$rtl/epv32_muldiv.v:128$7780'.
+  created $adff cell `$procdff$11740' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000.\zer_r' using process `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000.$proc$rtl/epv32_muldiv.v:128$7780'.
+  created $adff cell `$procdff$11745' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000.\ovf_r' using process `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000.$proc$rtl/epv32_muldiv.v:128$7780'.
+  created $adff cell `$procdff$11750' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000.\is_rem_r' using process `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000.$proc$rtl/epv32_muldiv.v:128$7780'.
+  created $adff cell `$procdff$11755' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000.\rem' using process `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000.$proc$rtl/epv32_muldiv.v:128$7780'.
+  created $adff cell `$procdff$11760' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000.\quo' using process `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000.$proc$rtl/epv32_muldiv.v:128$7780'.
+  created $adff cell `$procdff$11765' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000.\cnt' using process `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000.$proc$rtl/epv32_muldiv.v:128$7780'.
+  created $adff cell `$procdff$11770' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000.\running' using process `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000.$proc$rtl/epv32_muldiv.v:128$7780'.
+  created $adff cell `$procdff$11775' with positive edge clock and positive level reset.
+Creating register for signal `\epv32_rf.$memwr$\rf$rtl/epv32_rf.v:27$829_ADDR' using process `\epv32_rf.$proc$rtl/epv32_rf.v:26$830'.
+  created $dff cell `$procdff$11776' with positive edge clock.
+Creating register for signal `\epv32_rf.$memwr$\rf$rtl/epv32_rf.v:27$829_DATA' using process `\epv32_rf.$proc$rtl/epv32_rf.v:26$830'.
+  created $dff cell `$procdff$11777' with positive edge clock.
+Creating register for signal `\epv32_rf.$memwr$\rf$rtl/epv32_rf.v:27$829_EN' using process `\epv32_rf.$proc$rtl/epv32_rf.v:26$830'.
+  created $dff cell `$procdff$11778' with positive edge clock.
+Creating register for signal `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.\o_dbg_mcause' using process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:282$6805'.
+  created $dff cell `$procdff$11785' with positive edge clock.
+Creating register for signal `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.\mstatus' using process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:282$6805'.
+  created $adff cell `$procdff$11790' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.\mie' using process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:282$6805'.
+  created $adff cell `$procdff$11795' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.\mtvec' using process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:282$6805'.
+  created $adff cell `$procdff$11800' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.\mscratch' using process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:282$6805'.
+  created $adff cell `$procdff$11805' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.\mepc' using process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:282$6805'.
+  created $adff cell `$procdff$11810' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.\mcause' using process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:282$6805'.
+  created $adff cell `$procdff$11815' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.\mtval' using process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:282$6805'.
+  created $adff cell `$procdff$11820' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.\mcycle' using process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:282$6805'.
+  created $adff cell `$procdff$11825' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.\minstret' using process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:282$6805'.
+  created $adff cell `$procdff$11830' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.\mcountinhibit' using process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:282$6805'.
+  created $adff cell `$procdff$11835' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.\pmpcfg[0]' using process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:282$6805'.
+  created $adff cell `$procdff$11840' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.\pmpcfg[1]' using process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:282$6805'.
+  created $adff cell `$procdff$11845' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.\pmpcfg[2]' using process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:282$6805'.
+  created $adff cell `$procdff$11850' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.\pmpcfg[3]' using process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:282$6805'.
+  created $adff cell `$procdff$11855' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.\pmpaddr[0]' using process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:282$6805'.
+  created $adff cell `$procdff$11860' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.\pmpaddr[1]' using process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:282$6805'.
+  created $adff cell `$procdff$11865' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.\pmpaddr[2]' using process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:282$6805'.
+  created $adff cell `$procdff$11870' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.\pmpaddr[3]' using process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:282$6805'.
+  created $adff cell `$procdff$11875' with positive edge clock and positive level reset.
+
+9.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+9.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 1 empty switch in `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:987$8557'.
+Removing empty process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:987$8557'.
+Removing empty process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:765$8535'.
+Removing empty process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:751$8513'.
+Removing empty process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:749$8491'.
+Removing empty process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:728$8468'.
+Removing empty process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:728$8445'.
+Removing empty process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:727$8422'.
+Removing empty process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:727$8400'.
+Removing empty process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:714$8378'.
+Found and cleaned up 2 empty switches in `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:347$8373'.
+Removing empty process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:347$8373'.
+Removing empty process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:197$8351'.
+Found and cleaned up 1 empty switch in `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:1001$8339'.
+Removing empty process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:1001$8339'.
+Found and cleaned up 2 empty switches in `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:990$8335'.
+Removing empty process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:990$8335'.
+Found and cleaned up 1 empty switch in `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:884$8274'.
+Removing empty process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:884$8274'.
+Removing empty process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:875$8268'.
+Found and cleaned up 7 empty switches in `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:772$8177'.
+Removing empty process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:772$8177'.
+Found and cleaned up 2 empty switches in `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:737$8148'.
+Removing empty process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:737$8148'.
+Found and cleaned up 3 empty switches in `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:632$8043'.
+Removing empty process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:632$8043'.
+Found and cleaned up 2 empty switches in `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:493$7999'.
+Removing empty process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:493$7999'.
+Found and cleaned up 10 empty switches in `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:416$7971'.
+Removing empty process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:416$7971'.
+Found and cleaned up 1 empty switch in `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:284$7834'.
+Removing empty process `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.$proc$rtl/epv32_core.v:284$7834'.
+Found and cleaned up 3 empty switches in `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000.$proc$rtl/epv32_muldiv.v:128$7780'.
+Removing empty process `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000.$proc$rtl/epv32_muldiv.v:128$7780'.
+Removing empty process `epv32_rf.$proc$rtl/epv32_rf.v:22$883'.
+Found and cleaned up 1 empty switch in `\epv32_rf.$proc$rtl/epv32_rf.v:26$830'.
+Removing empty process `epv32_rf.$proc$rtl/epv32_rf.v:26$830'.
+Found and cleaned up 3 empty switches in `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:207$7720'.
+Removing empty process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:207$7720'.
+Found and cleaned up 17 empty switches in `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:180$7610'.
+Removing empty process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:180$7610'.
+Found and cleaned up 17 empty switches in `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:179$7500'.
+Removing empty process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:179$7500'.
+Found and cleaned up 17 empty switches in `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:178$7390'.
+Removing empty process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:178$7390'.
+Found and cleaned up 17 empty switches in `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:177$7280'.
+Removing empty process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:177$7280'.
+Found and cleaned up 17 empty switches in `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:175$7170'.
+Removing empty process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:175$7170'.
+Found and cleaned up 17 empty switches in `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:174$7060'.
+Removing empty process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:174$7060'.
+Found and cleaned up 17 empty switches in `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:173$6950'.
+Removing empty process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:173$6950'.
+Found and cleaned up 17 empty switches in `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:172$6840'.
+Removing empty process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:172$6840'.
+Found and cleaned up 15 empty switches in `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:282$6805'.
+Removing empty process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:282$6805'.
+Found and cleaned up 1 empty switch in `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:226$6785'.
+Removing empty process `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.$proc$rtl/epv32_csr.v:226$6785'.
+Cleaned up 191 empty switches.
+
+9.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.
+<suppressed ~270 debug messages>
+Optimizing module epv32_core_noepv.
+Optimizing module $paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000.
+<suppressed ~26 debug messages>
+Optimizing module epv32_rf.
+<suppressed ~3 debug messages>
+Optimizing module epv32_alu.
+<suppressed ~1 debug messages>
+Optimizing module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+<suppressed ~177 debug messages>
+
+10. Executing OPT pass (performing simple optimizations).
+
+10.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.
+Optimizing module epv32_core_noepv.
+Optimizing module $paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000.
+Optimizing module epv32_rf.
+Optimizing module epv32_alu.
+Optimizing module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+
+10.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000'.
+Computing hashes of 1139 cells of `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000'.
+Finding duplicate cells in `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000'.
+Computing hashes of 881 cells of `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000'.
+Finding duplicate cells in `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000'.
+Computing hashes of 866 cells of `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000'.
+Finding duplicate cells in `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000'.
+Computing hashes of 865 cells of `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000'.
+Finding duplicate cells in `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000'.
+<suppressed ~822 debug messages>
+Finding identical cells in module `\epv32_core_noepv'.
+Computing hashes of 2 cells of `\epv32_core_noepv'.
+Finding duplicate cells in `\epv32_core_noepv'.
+Finding identical cells in module `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000'.
+Computing hashes of 118 cells of `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000'.
+Finding duplicate cells in `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000'.
+Computing hashes of 96 cells of `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000'.
+Finding duplicate cells in `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000'.
+Computing hashes of 95 cells of `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000'.
+Finding duplicate cells in `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000'.
+<suppressed ~69 debug messages>
+Finding identical cells in module `\epv32_rf'.
+Computing hashes of 53 cells of `\epv32_rf'.
+Finding duplicate cells in `\epv32_rf'.
+Finding identical cells in module `\epv32_alu'.
+Computing hashes of 32 cells of `\epv32_alu'.
+Finding duplicate cells in `\epv32_alu'.
+Finding identical cells in module `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Computing hashes of 1192 cells of `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Finding duplicate cells in `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Computing hashes of 846 cells of `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Finding duplicate cells in `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Computing hashes of 802 cells of `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Finding duplicate cells in `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Computing hashes of 774 cells of `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Finding duplicate cells in `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Computing hashes of 758 cells of `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Finding duplicate cells in `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Computing hashes of 742 cells of `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Finding duplicate cells in `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+<suppressed ~1350 debug messages>
+Removed a total of 747 cells.
+
+10.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+      Replacing known input bits on port A of cell $procmux$8621: \mem_x_phase -> 1'0
+  Analyzing evaluation results.
+    dead port 2/2 on $mux $procmux$9115.
+    dead port 2/2 on $mux $procmux$9113.
+    dead port 1/2 on $mux $procmux$9111.
+    dead port 1/2 on $mux $procmux$9102.
+    dead port 2/2 on $mux $procmux$9102.
+    dead port 1/2 on $mux $procmux$9099.
+    dead port 2/2 on $mux $procmux$9099.
+    dead port 1/2 on $mux $procmux$9097.
+    dead port 2/2 on $mux $procmux$9097.
+    dead port 1/2 on $mux $procmux$9095.
+    dead port 2/2 on $mux $procmux$9095.
+    dead port 1/2 on $mux $procmux$9092.
+    dead port 2/2 on $mux $procmux$9092.
+    dead port 1/2 on $mux $procmux$9089.
+    dead port 2/2 on $mux $procmux$9089.
+    dead port 1/2 on $mux $procmux$9083.
+    dead port 2/2 on $mux $procmux$9080.
+    dead port 1/2 on $mux $procmux$9524.
+    dead port 2/2 on $mux $procmux$9078.
+    dead port 1/2 on $mux $procmux$9076.
+    dead port 1/2 on $mux $procmux$9073.
+    dead port 1/2 on $mux $procmux$9064.
+    dead port 2/2 on $mux $procmux$9061.
+    dead port 1/2 on $mux $procmux$9511.
+    dead port 1/2 on $mux $procmux$8816.
+    dead port 1/2 on $mux $procmux$8810.
+    dead port 1/2 on $mux $procmux$8804.
+    dead port 1/2 on $mux $procmux$8801.
+    dead port 1/2 on $mux $procmux$8795.
+    dead port 1/2 on $mux $procmux$8792.
+    dead port 1/2 on $mux $procmux$8786.
+    dead port 1/2 on $mux $procmux$8783.
+    dead port 1/2 on $mux $procmux$8780.
+    dead port 1/2 on $mux $procmux$8774.
+    dead port 1/2 on $mux $procmux$8771.
+    dead port 1/2 on $mux $procmux$8768.
+    dead port 1/2 on $mux $procmux$8762.
+    dead port 1/2 on $mux $procmux$8759.
+    dead port 1/2 on $mux $procmux$8756.
+    dead port 1/2 on $mux $procmux$8753.
+    dead port 1/2 on $mux $procmux$8747.
+    dead port 1/2 on $mux $procmux$8744.
+    dead port 1/2 on $mux $procmux$8741.
+    dead port 1/2 on $mux $procmux$8738.
+    dead port 1/2 on $mux $procmux$8732.
+    dead port 1/2 on $mux $procmux$8729.
+    dead port 1/2 on $mux $procmux$8726.
+    dead port 1/2 on $mux $procmux$8723.
+    dead port 1/2 on $mux $procmux$8720.
+    dead port 1/2 on $mux $procmux$8714.
+    dead port 1/2 on $mux $procmux$8711.
+    dead port 1/2 on $mux $procmux$8708.
+    dead port 1/2 on $mux $procmux$8705.
+    dead port 1/2 on $mux $procmux$8702.
+    dead port 1/2 on $mux $procmux$8696.
+    dead port 1/2 on $mux $procmux$8693.
+    dead port 1/2 on $mux $procmux$8690.
+    dead port 1/2 on $mux $procmux$8687.
+    dead port 1/2 on $mux $procmux$8684.
+    dead port 1/2 on $mux $procmux$8681.
+    dead port 1/2 on $mux $procmux$8675.
+    dead port 1/2 on $mux $procmux$8672.
+    dead port 1/2 on $mux $procmux$8669.
+    dead port 1/2 on $mux $procmux$8666.
+    dead port 1/2 on $mux $procmux$8663.
+    dead port 1/2 on $mux $procmux$8660.
+    dead port 1/2 on $mux $procmux$9496.
+    dead port 1/2 on $mux $procmux$9481.
+    dead port 1/2 on $mux $procmux$9474.
+    dead port 1/2 on $mux $procmux$9467.
+    dead port 1/2 on $mux $procmux$9460.
+    dead port 2/2 on $mux $procmux$9460.
+    dead port 1/2 on $mux $procmux$9457.
+    dead port 2/2 on $mux $procmux$9457.
+    dead port 1/2 on $mux $ternary$rtl/epv32_core.v:973$8319.
+    dead port 2/2 on $mux $ternary$rtl/epv32_core.v:973$8319.
+    dead port 1/2 on $mux $ternary$rtl/epv32_core.v:973$8318.
+    dead port 2/2 on $mux $ternary$rtl/epv32_core.v:973$8318.
+    dead port 1/2 on $mux $procmux$9453.
+    dead port 1/2 on $mux $ternary$rtl/epv32_core.v:970$8315.
+    dead port 2/2 on $mux $ternary$rtl/epv32_core.v:970$8315.
+    dead port 1/2 on $mux $procmux$9437.
+    dead port 2/2 on $mux $procmux$9158.
+    dead port 1/2 on $mux $procmux$9425.
+    dead port 1/2 on $mux $procmux$9416.
+    dead port 1/2 on $mux $ternary$rtl/epv32_core.v:779$8179.
+    dead port 2/2 on $mux $ternary$rtl/epv32_core.v:779$8179.
+    dead port 1/2 on $mux $procmux$9150.
+    dead port 2/2 on $mux $procmux$9147.
+    dead port 1/2 on $mux $procmux$9402.
+    dead port 1/2 on $mux $procmux$9385.
+    dead port 1/2 on $mux $procmux$9373.
+    dead port 1/2 on $mux $procmux$9539.
+    dead port 1/2 on $mux $procmux$9620.
+    dead port 2/2 on $mux $procmux$9620.
+    dead port 2/2 on $mux $procmux$9145.
+    dead port 1/2 on $mux $procmux$9143.
+    dead port 1/2 on $mux $procmux$9358.
+    dead port 2/2 on $mux $procmux$9355.
+    dead port 1/2 on $mux $procmux$9339.
+    dead port 2/2 on $mux $procmux$9336.
+    dead port 1/2 on $mux $procmux$9327.
+    dead port 2/2 on $mux $procmux$9324.
+    dead port 1/2 on $mux $procmux$9134.
+    dead port 2/2 on $mux $procmux$9134.
+    dead port 1/2 on $mux $procmux$9131.
+    dead port 2/2 on $mux $procmux$9131.
+    dead port 1/2 on $mux $procmux$9315.
+    dead port 2/2 on $mux $procmux$9312.
+    dead port 1/2 on $mux $procmux$9303.
+    dead port 2/2 on $mux $procmux$9300.
+    dead port 1/2 on $mux $procmux$9596.
+    dead port 1/2 on $mux $procmux$9298.
+    dead port 1/2 on $mux $procmux$9584.
+    dead port 1/2 on $mux $procmux$9573.
+    dead port 1/2 on $mux $procmux$9118.
+    dead port 1/2 on $mux $procmux$9129.
+    dead port 2/2 on $mux $procmux$9129.
+    dead port 1/2 on $mux $procmux$9282.
+    dead port 2/2 on $mux $procmux$9279.
+    dead port 1/2 on $mux $procmux$9272.
+    dead port 2/2 on $mux $procmux$9269.
+    dead port 1/2 on $mux $procmux$9561.
+    dead port 1/2 on $mux $procmux$9262.
+    dead port 2/2 on $mux $procmux$9259.
+    dead port 1/2 on $mux $procmux$9252.
+    dead port 2/2 on $mux $procmux$9249.
+    dead port 1/2 on $mux $procmux$9242.
+    dead port 1/2 on $mux $procmux$9127.
+    dead port 2/2 on $mux $procmux$9127.
+    dead port 2/2 on $mux $procmux$9239.
+    dead port 1/2 on $mux $procmux$9552.
+    dead port 1/2 on $mux $procmux$9232.
+    dead port 2/2 on $mux $procmux$9229.
+    dead port 1/2 on $mux $procmux$9222.
+    dead port 2/2 on $mux $procmux$9219.
+    dead port 1/2 on $mux $procmux$9124.
+    dead port 2/2 on $mux $procmux$9124.
+    dead port 1/2 on $mux $procmux$9212.
+    dead port 2/2 on $mux $procmux$9212.
+    dead port 1/2 on $mux $procmux$9209.
+    dead port 2/2 on $mux $procmux$9209.
+    dead port 1/2 on $mux $procmux$9207.
+    dead port 2/2 on $mux $procmux$9207.
+    dead port 1/2 on $mux $procmux$9202.
+    dead port 2/2 on $mux $procmux$9199.
+    dead port 2/2 on $mux $procmux$9197.
+    dead port 1/2 on $mux $procmux$9189.
+    dead port 2/2 on $mux $procmux$9186.
+    dead port 1/2 on $mux $procmux$9546.
+    dead port 2/2 on $mux $procmux$9184.
+    dead port 1/2 on $mux $procmux$9176.
+    dead port 2/2 on $mux $procmux$9176.
+    dead port 1/2 on $mux $procmux$9173.
+    dead port 2/2 on $mux $procmux$9173.
+    dead port 1/2 on $mux $procmux$9171.
+    dead port 2/2 on $mux $procmux$9171.
+    dead port 1/2 on $mux $procmux$9169.
+    dead port 2/2 on $mux $procmux$9169.
+    dead port 1/2 on $mux $procmux$9163.
+    dead port 2/2 on $mux $procmux$9160.
+Running muxtree optimizer on module \epv32_core_noepv..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module $paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+      Replacing known input bits on port A of cell $procmux$9677: \running -> 1'0
+      Replacing known input bits on port A of cell $procmux$9675: \running -> 1'1
+  Analyzing evaluation results.
+Running muxtree optimizer on module \epv32_rf..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \epv32_alu..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+      Replacing known input bits on port B of cell $procmux$11093: \pmpcfg[1] -> { \pmpcfg[1] [7:1] 1'1 }
+      Replacing known input bits on port B of cell $procmux$11061: \pmpcfg[3] -> { \pmpcfg[3] [7:1] 1'1 }
+      Replacing known input bits on port B of cell $procmux$11077: \pmpcfg[2] -> { \pmpcfg[2] [7:1] 1'1 }
+      Replacing known input bits on port B of cell $procmux$11109: \pmpcfg[0] -> { \pmpcfg[0] [7:1] 1'1 }
+  Analyzing evaluation results.
+    dead port 1/4 on $pmux $procmux$10221.
+    dead port 2/4 on $pmux $procmux$10221.
+    dead port 3/4 on $pmux $procmux$10221.
+    dead port 4/4 on $pmux $procmux$10221.
+    dead port 2/2 on $mux $procmux$10207.
+    dead port 2/2 on $mux $procmux$10201.
+    dead port 2/2 on $mux $procmux$10199.
+    dead port 1/4 on $pmux $procmux$10190.
+    dead port 2/4 on $pmux $procmux$10190.
+    dead port 3/4 on $pmux $procmux$10190.
+    dead port 4/4 on $pmux $procmux$10190.
+    dead port 2/2 on $mux $procmux$10176.
+    dead port 2/2 on $mux $procmux$10170.
+    dead port 2/2 on $mux $procmux$10168.
+    dead port 1/4 on $pmux $procmux$10159.
+    dead port 2/4 on $pmux $procmux$10159.
+    dead port 3/4 on $pmux $procmux$10159.
+    dead port 4/4 on $pmux $procmux$10159.
+    dead port 2/2 on $mux $procmux$10145.
+    dead port 2/2 on $mux $procmux$10139.
+    dead port 2/2 on $mux $procmux$10137.
+    dead port 1/4 on $pmux $procmux$10125.
+    dead port 2/4 on $pmux $procmux$10125.
+    dead port 3/4 on $pmux $procmux$10125.
+    dead port 4/4 on $pmux $procmux$10125.
+    dead port 2/2 on $mux $procmux$10111.
+    dead port 2/2 on $mux $procmux$10105.
+    dead port 2/2 on $mux $procmux$10103.
+    dead port 1/4 on $pmux $procmux$10094.
+    dead port 2/4 on $pmux $procmux$10094.
+    dead port 3/4 on $pmux $procmux$10094.
+    dead port 4/4 on $pmux $procmux$10094.
+    dead port 2/2 on $mux $procmux$10080.
+    dead port 2/2 on $mux $procmux$10074.
+    dead port 2/2 on $mux $procmux$10072.
+    dead port 1/4 on $pmux $procmux$10063.
+    dead port 2/4 on $pmux $procmux$10063.
+    dead port 3/4 on $pmux $procmux$10063.
+    dead port 4/4 on $pmux $procmux$10063.
+    dead port 2/2 on $mux $procmux$10049.
+    dead port 2/2 on $mux $procmux$10043.
+    dead port 2/2 on $mux $procmux$10041.
+    dead port 1/4 on $pmux $procmux$10032.
+    dead port 2/4 on $pmux $procmux$10032.
+    dead port 3/4 on $pmux $procmux$10032.
+    dead port 4/4 on $pmux $procmux$10032.
+    dead port 2/2 on $mux $procmux$10018.
+    dead port 2/2 on $mux $procmux$10012.
+    dead port 2/2 on $mux $procmux$10010.
+    dead port 1/4 on $pmux $procmux$9998.
+    dead port 2/4 on $pmux $procmux$9998.
+    dead port 3/4 on $pmux $procmux$9998.
+    dead port 4/4 on $pmux $procmux$9998.
+    dead port 2/2 on $mux $procmux$9984.
+    dead port 2/2 on $mux $procmux$9978.
+    dead port 2/2 on $mux $procmux$9976.
+    dead port 1/4 on $pmux $procmux$9967.
+    dead port 2/4 on $pmux $procmux$9967.
+    dead port 3/4 on $pmux $procmux$9967.
+    dead port 4/4 on $pmux $procmux$9967.
+    dead port 2/2 on $mux $procmux$9953.
+    dead port 2/2 on $mux $procmux$9947.
+    dead port 2/2 on $mux $procmux$9945.
+    dead port 1/4 on $pmux $procmux$9936.
+    dead port 2/4 on $pmux $procmux$9936.
+    dead port 3/4 on $pmux $procmux$9936.
+    dead port 4/4 on $pmux $procmux$9936.
+    dead port 2/2 on $mux $procmux$9922.
+    dead port 2/2 on $mux $procmux$9916.
+    dead port 2/2 on $mux $procmux$9914.
+    dead port 1/4 on $pmux $procmux$9905.
+    dead port 2/4 on $pmux $procmux$9905.
+    dead port 3/4 on $pmux $procmux$9905.
+    dead port 4/4 on $pmux $procmux$9905.
+    dead port 2/2 on $mux $procmux$9891.
+    dead port 2/2 on $mux $procmux$9885.
+    dead port 2/2 on $mux $procmux$9883.
+    dead port 1/4 on $pmux $procmux$9871.
+    dead port 2/4 on $pmux $procmux$9871.
+    dead port 3/4 on $pmux $procmux$9871.
+    dead port 4/4 on $pmux $procmux$9871.
+    dead port 2/2 on $mux $procmux$9857.
+    dead port 2/2 on $mux $procmux$9851.
+    dead port 2/2 on $mux $procmux$9849.
+    dead port 1/4 on $pmux $procmux$10760.
+    dead port 2/4 on $pmux $procmux$10760.
+    dead port 3/4 on $pmux $procmux$10760.
+    dead port 4/4 on $pmux $procmux$10760.
+    dead port 1/4 on $pmux $procmux$9840.
+    dead port 2/4 on $pmux $procmux$9840.
+    dead port 3/4 on $pmux $procmux$9840.
+    dead port 4/4 on $pmux $procmux$9840.
+    dead port 2/2 on $mux $procmux$9826.
+    dead port 2/2 on $mux $procmux$9820.
+    dead port 2/2 on $mux $procmux$9818.
+    dead port 1/4 on $pmux $procmux$9809.
+    dead port 2/4 on $pmux $procmux$9809.
+    dead port 3/4 on $pmux $procmux$9809.
+    dead port 4/4 on $pmux $procmux$9809.
+    dead port 2/2 on $mux $procmux$10746.
+    dead port 2/2 on $mux $procmux$10740.
+    dead port 2/2 on $mux $procmux$10738.
+    dead port 2/2 on $mux $procmux$9795.
+    dead port 2/2 on $mux $procmux$9789.
+    dead port 2/2 on $mux $procmux$9787.
+    dead port 1/4 on $pmux $procmux$9778.
+    dead port 2/4 on $pmux $procmux$9778.
+    dead port 3/4 on $pmux $procmux$9778.
+    dead port 4/4 on $pmux $procmux$9778.
+    dead port 1/4 on $pmux $procmux$10729.
+    dead port 2/4 on $pmux $procmux$10729.
+    dead port 3/4 on $pmux $procmux$10729.
+    dead port 4/4 on $pmux $procmux$10729.
+    dead port 2/2 on $mux $procmux$9764.
+    dead port 2/2 on $mux $procmux$9758.
+    dead port 2/2 on $mux $procmux$9756.
+    dead port 1/2 on $mux $procmux$9746.
+    dead port 1/2 on $mux $procmux$9740.
+    dead port 1/2 on $mux $procmux$9737.
+    dead port 2/2 on $mux $procmux$10715.
+    dead port 2/2 on $mux $procmux$10709.
+    dead port 2/2 on $mux $procmux$10707.
+    dead port 1/4 on $pmux $procmux$10698.
+    dead port 2/4 on $pmux $procmux$10698.
+    dead port 3/4 on $pmux $procmux$10698.
+    dead port 4/4 on $pmux $procmux$10698.
+    dead port 2/2 on $mux $procmux$10430.
+    dead port 2/2 on $mux $procmux$10334.
+    dead port 2/2 on $mux $procmux$10424.
+    dead port 2/2 on $mux $procmux$10422.
+    dead port 2/2 on $mux $procmux$10684.
+    dead port 2/2 on $mux $procmux$10328.
+    dead port 2/2 on $mux $procmux$10678.
+    dead port 2/2 on $mux $procmux$10326.
+    dead port 2/2 on $mux $procmux$10676.
+    dead port 1/4 on $pmux $procmux$10667.
+    dead port 2/4 on $pmux $procmux$10667.
+    dead port 3/4 on $pmux $procmux$10667.
+    dead port 4/4 on $pmux $procmux$10667.
+    dead port 1/4 on $pmux $procmux$10413.
+    dead port 2/4 on $pmux $procmux$10413.
+    dead port 3/4 on $pmux $procmux$10413.
+    dead port 4/4 on $pmux $procmux$10413.
+    dead port 1/4 on $pmux $procmux$10252.
+    dead port 2/4 on $pmux $procmux$10252.
+    dead port 3/4 on $pmux $procmux$10252.
+    dead port 4/4 on $pmux $procmux$10252.
+    dead port 1/4 on $pmux $procmux$10286.
+    dead port 2/4 on $pmux $procmux$10286.
+    dead port 3/4 on $pmux $procmux$10286.
+    dead port 4/4 on $pmux $procmux$10286.
+    dead port 2/2 on $mux $procmux$10653.
+    dead port 1/4 on $pmux $procmux$10317.
+    dead port 2/4 on $pmux $procmux$10317.
+    dead port 3/4 on $pmux $procmux$10317.
+    dead port 4/4 on $pmux $procmux$10317.
+    dead port 2/2 on $mux $procmux$10647.
+    dead port 2/2 on $mux $procmux$10645.
+    dead port 1/4 on $pmux $procmux$10633.
+    dead port 2/4 on $pmux $procmux$10633.
+    dead port 3/4 on $pmux $procmux$10633.
+    dead port 4/4 on $pmux $procmux$10633.
+    dead port 2/2 on $mux $procmux$10399.
+    dead port 2/2 on $mux $procmux$10619.
+    dead port 2/2 on $mux $procmux$10613.
+    dead port 2/2 on $mux $procmux$10611.
+    dead port 2/2 on $mux $procmux$10393.
+    dead port 1/4 on $pmux $procmux$10602.
+    dead port 2/4 on $pmux $procmux$10602.
+    dead port 3/4 on $pmux $procmux$10602.
+    dead port 4/4 on $pmux $procmux$10602.
+    dead port 2/2 on $mux $procmux$10391.
+    dead port 2/2 on $mux $procmux$10588.
+    dead port 2/2 on $mux $procmux$10582.
+    dead port 2/2 on $mux $procmux$10580.
+    dead port 1/4 on $pmux $procmux$10571.
+    dead port 2/4 on $pmux $procmux$10571.
+    dead port 3/4 on $pmux $procmux$10571.
+    dead port 4/4 on $pmux $procmux$10571.
+    dead port 1/4 on $pmux $procmux$10379.
+    dead port 2/4 on $pmux $procmux$10379.
+    dead port 3/4 on $pmux $procmux$10379.
+    dead port 4/4 on $pmux $procmux$10379.
+    dead port 2/2 on $mux $procmux$10238.
+    dead port 2/2 on $mux $procmux$10272.
+    dead port 2/2 on $mux $procmux$10557.
+    dead port 2/2 on $mux $procmux$10551.
+    dead port 2/2 on $mux $procmux$10549.
+    dead port 2/2 on $mux $procmux$10303.
+    dead port 1/4 on $pmux $procmux$10540.
+    dead port 2/4 on $pmux $procmux$10540.
+    dead port 3/4 on $pmux $procmux$10540.
+    dead port 4/4 on $pmux $procmux$10540.
+    dead port 2/2 on $mux $procmux$10232.
+    dead port 2/2 on $mux $procmux$10266.
+    dead port 2/2 on $mux $procmux$10526.
+    dead port 2/2 on $mux $procmux$10520.
+    dead port 2/2 on $mux $procmux$10518.
+    dead port 2/2 on $mux $procmux$10230.
+    dead port 2/2 on $mux $procmux$10264.
+    dead port 2/2 on $mux $procmux$10297.
+    dead port 2/2 on $mux $procmux$10365.
+    dead port 1/4 on $pmux $procmux$10506.
+    dead port 2/4 on $pmux $procmux$10506.
+    dead port 3/4 on $pmux $procmux$10506.
+    dead port 4/4 on $pmux $procmux$10506.
+    dead port 2/2 on $mux $procmux$10295.
+    dead port 2/2 on $mux $procmux$10359.
+    dead port 2/2 on $mux $procmux$10357.
+    dead port 2/2 on $mux $procmux$10492.
+    dead port 2/2 on $mux $procmux$10486.
+    dead port 2/2 on $mux $procmux$10484.
+    dead port 1/4 on $pmux $procmux$10475.
+    dead port 2/4 on $pmux $procmux$10475.
+    dead port 3/4 on $pmux $procmux$10475.
+    dead port 4/4 on $pmux $procmux$10475.
+    dead port 1/4 on $pmux $procmux$10348.
+    dead port 2/4 on $pmux $procmux$10348.
+    dead port 3/4 on $pmux $procmux$10348.
+    dead port 4/4 on $pmux $procmux$10348.
+    dead port 2/2 on $mux $procmux$10461.
+    dead port 2/2 on $mux $procmux$10455.
+    dead port 2/2 on $mux $procmux$10453.
+    dead port 1/4 on $pmux $procmux$10444.
+    dead port 2/4 on $pmux $procmux$10444.
+    dead port 3/4 on $pmux $procmux$10444.
+    dead port 4/4 on $pmux $procmux$10444.
+Removed 388 multiplexer ports.
+<suppressed ~2009 debug messages>
+
+10.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.
+    New ctrl vector for $pmux cell $procmux$9449: $auto$opt_reduce.cc:137:opt_pmux$11878
+    New ctrl vector for $pmux cell $procmux$9428: $auto$opt_reduce.cc:137:opt_pmux$11880
+    New ctrl vector for $pmux cell $procmux$9405: { $procmux$9062_CTRL $procmux$9544_CMP $auto$opt_reduce.cc:137:opt_pmux$11882 }
+    New ctrl vector for $pmux cell $procmux$9377: { $procmux$9544_CMP $procmux$9582_CMP $procmux$9522_CMP $procmux$9537_CMP $auto$opt_reduce.cc:137:opt_pmux$11884 }
+    New ctrl vector for $pmux cell $procmux$9361: { $auto$opt_reduce.cc:137:opt_pmux$11886 $procmux$9544_CMP $procmux$9559_CMP $procmux$9430_CMP $procmux$9522_CMP }
+    New ctrl vector for $pmux cell $procmux$9535: $auto$opt_reduce.cc:137:opt_pmux$11888
+    New ctrl vector for $pmux cell $procmux$9507: $auto$opt_reduce.cc:137:opt_pmux$11890
+    New ctrl vector for $pmux cell $procmux$9569: $auto$opt_reduce.cc:137:opt_pmux$11892
+    New input vector for $reduce_or cell $auto$opt_reduce.cc:131:opt_pmux$11879: { $procmux$9594_CMP $procmux$9582_CMP $procmux$9550_CMP $procmux$9537_CMP $procmux$9536_CMP $procmux$9451_CMP $procmux$9430_CMP }
+    New input vector for $reduce_or cell $auto$opt_reduce.cc:131:opt_pmux$11885: { $procmux$9594_CMP $procmux$9582_CMP $procmux$9550_CMP $procmux$9537_CMP $procmux$9536_CMP $procmux$9451_CMP }
+  Optimizing cells in module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.
+  Optimizing cells in module \epv32_core_noepv.
+  Optimizing cells in module $paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000.
+  Optimizing cells in module \epv32_rf.
+    Consolidated identical input bits for $mux cell $procmux$9725:
+      Old ports: A=0, B=32'11111111111111111111111111111111, Y=$procmux$9725_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$9725_Y [0]
+      New connections: $procmux$9725_Y [31:1] = { $procmux$9725_Y [0] $procmux$9725_Y [0] $procmux$9725_Y [0] $procmux$9725_Y [0] $procmux$9725_Y [0] $procmux$9725_Y [0] $procmux$9725_Y [0] $procmux$9725_Y [0] $procmux$9725_Y [0] $procmux$9725_Y [0] $procmux$9725_Y [0] $procmux$9725_Y [0] $procmux$9725_Y [0] $procmux$9725_Y [0] $procmux$9725_Y [0] $procmux$9725_Y [0] $procmux$9725_Y [0] $procmux$9725_Y [0] $procmux$9725_Y [0] $procmux$9725_Y [0] $procmux$9725_Y [0] $procmux$9725_Y [0] $procmux$9725_Y [0] $procmux$9725_Y [0] $procmux$9725_Y [0] $procmux$9725_Y [0] $procmux$9725_Y [0] $procmux$9725_Y [0] $procmux$9725_Y [0] $procmux$9725_Y [0] $procmux$9725_Y [0] }
+  Optimizing cells in module \epv32_rf.
+  Optimizing cells in module \epv32_alu.
+  Optimizing cells in module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+    New ctrl vector for $pmux cell $procmux$11328: { $procmux$11329_CMP $auto$opt_reduce.cc:137:opt_pmux$11900 $auto$opt_reduce.cc:137:opt_pmux$11898 $auto$opt_reduce.cc:137:opt_pmux$11896 $auto$opt_reduce.cc:137:opt_pmux$11894 $procmux$11338_CMP $procmux$11339_CMP $procmux$11340_CMP $procmux$11341_CMP $procmux$11342_CMP $procmux$11343_CMP $procmux$11344_CMP $procmux$11345_CMP $procmux$11346_CMP $procmux$11347_CMP $procmux$11348_CMP $procmux$11349_CMP $procmux$11350_CMP $procmux$11351_CMP $procmux$11352_CMP $procmux$11353_CMP $procmux$11354_CMP $procmux$11355_CMP $procmux$11356_CMP $procmux$11357_CMP $procmux$11358_CMP $procmux$11359_CMP $procmux$11360_CMP }
+  Optimizing cells in module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Performed a total of 13 changes.
+
+10.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000'.
+Computing hashes of 736 cells of `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000'.
+Finding duplicate cells in `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000'.
+Computing hashes of 733 cells of `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000'.
+Finding duplicate cells in `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000'.
+Computing hashes of 732 cells of `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000'.
+Finding duplicate cells in `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000'.
+Computing hashes of 731 cells of `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000'.
+Finding duplicate cells in `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000'.
+Computing hashes of 730 cells of `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000'.
+Finding duplicate cells in `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000'.
+<suppressed ~18 debug messages>
+Finding identical cells in module `\epv32_core_noepv'.
+Computing hashes of 2 cells of `\epv32_core_noepv'.
+Finding duplicate cells in `\epv32_core_noepv'.
+Finding identical cells in module `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000'.
+Computing hashes of 95 cells of `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000'.
+Finding duplicate cells in `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000'.
+Finding identical cells in module `\epv32_rf'.
+Computing hashes of 53 cells of `\epv32_rf'.
+Finding duplicate cells in `\epv32_rf'.
+Finding identical cells in module `\epv32_alu'.
+Computing hashes of 32 cells of `\epv32_alu'.
+Finding duplicate cells in `\epv32_alu'.
+Finding identical cells in module `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Computing hashes of 615 cells of `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Finding duplicate cells in `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Computing hashes of 586 cells of `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Finding duplicate cells in `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Computing hashes of 575 cells of `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Finding duplicate cells in `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Computing hashes of 564 cells of `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Finding duplicate cells in `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Computing hashes of 553 cells of `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Finding duplicate cells in `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Computing hashes of 549 cells of `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Finding duplicate cells in `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Computing hashes of 545 cells of `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Finding duplicate cells in `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Computing hashes of 541 cells of `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Finding duplicate cells in `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Computing hashes of 537 cells of `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Finding duplicate cells in `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Computing hashes of 533 cells of `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Finding duplicate cells in `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Computing hashes of 529 cells of `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Finding duplicate cells in `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Computing hashes of 525 cells of `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Finding duplicate cells in `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Computing hashes of 521 cells of `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Finding duplicate cells in `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Computing hashes of 517 cells of `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Finding duplicate cells in `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+<suppressed ~294 debug messages>
+Removed a total of 104 cells.
+
+10.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $procdff$11715 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = $add$rtl/epv32_core.v:293$7836_Y, Q = \o_dbg_trap_cnt).
+Adding EN signal on $procdff$11445 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = $logic_and$rtl/epv32_core.v:904$8276_Y, Q = \exmem_reg_write).
+Adding EN signal on $procdff$11625 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = \ifid_inst [14:12], Q = \idex_f3).
+Adding EN signal on $procdff$11440 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = $logic_and$rtl/epv32_core.v:807$8231_Y, Q = \exmem_valid).
+Adding EN signal on $procdff$11685 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = $procmux$8862_Y, Q = \idex_fixed_target_bad).
+Adding EN signal on $procdff$11435 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = \i_dmem_rdata, Q = \mem_x_lo).
+Adding EN signal on $procdff$11680 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = \rf_r2, Q = \idex_r2d).
+Adding EN signal on $procdff$11585 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = $procmux$8980_Y, Q = \idex_do_ecall).
+Adding EN signal on $procdff$11580 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = $procmux$8986_Y, Q = \idex_do_ebreak).
+Adding EN signal on $procdff$11595 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = $procmux$8968_Y, Q = \idex_jal_is).
+Adding EN signal on $procdff$11675 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = \rf_r1, Q = \idex_r1d).
+Adding EN signal on $procdff$11670 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = $procmux$8880_Y, Q = \idex_inst).
+Adding EN signal on $procdff$11575 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = $procmux$8992_Y, Q = \idex_illegal).
+Adding EN signal on $procdff$11700 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = \c_tval, Q = \o_dbg_mtval).
+Adding EN signal on $procdff$11560 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = $procmux$9010_Y, Q = \idex_is_jmp).
+Adding EN signal on $procdff$11710 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = \idex_inst, Q = \o_dbg_last_inst).
+Adding EN signal on $procdff$11550 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = $procmux$9022_Y, Q = \idex_is_epv).
+Adding EN signal on $procdff$11645 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = \ifid_inst [19:15], Q = \idex_rs1).
+Adding EN signal on $procdff$11525 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = $procmux$9052_Y, Q = \idex_reg_write).
+Adding EN signal on $procdff$11520 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = $procmux$8850_Y, Q = \idex_valid).
+Adding EN signal on $procdff$11650 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = \ifid_inst [24:20], Q = \idex_rs2).
+Adding EN signal on $procdff$11660 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = \ifid_pc4, Q = \idex_pc4).
+Adding EN signal on $procdff$11665 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = \d_imm, Q = \idex_imm).
+Adding EN signal on $procdff$11555 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = $procmux$9016_Y, Q = \idex_is_csr).
+Adding EN signal on $procdff$11540 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = $procmux$9034_Y, Q = \idex_is_ldst).
+Adding EN signal on $procdff$11530 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = $procmux$9046_Y, Q = \idex_mem_read).
+Adding EN signal on $procdff$11490 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = $ternary$rtl/epv32_core.v:870$8267_Y, Q = \pc_q).
+Adding EN signal on $procdff$11640 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = \ifid_inst [11:7], Q = \idex_rd).
+Adding EN signal on $procdff$11485 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = \idex_pc, Q = \exmem_pc).
+Adding EN signal on $procdff$11695 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = \idex_pc, Q = \o_dbg_mepc).
+Adding EN signal on $procdff$11610 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = \d_a_immu, Q = \idex_a_immu).
+Adding EN signal on $procdff$11365 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = $procmux$8589_Y, Q = \ifid_valid).
+Adding EN signal on $procdff$11620 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = \d_md_op, Q = \idex_md_op).
+Adding EN signal on $procdff$11600 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = \d_alu_op, Q = \idex_alu_op).
+Adding EN signal on $procdff$11480 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = \alu_y, Q = \exmem_addr).
+Adding EN signal on $procdff$11370 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = $procmux$8584_Y, Q = \ifid_pc).
+Adding EN signal on $procdff$11475 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = $ternary$rtl/epv32_core.v:547$8024_Y, Q = \exmem_rs2).
+Adding EN signal on $procdff$11635 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = \ifid_inst [6:0], Q = \idex_opcode).
+Adding EN signal on $procdff$11375 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = $procmux$8579_Y, Q = \ifid_pc4).
+Adding EN signal on $procdff$11705 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = \csr_dbg_mcause, Q = \o_dbg_mcause).
+Adding EN signal on $procdff$11380 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = $procmux$8574_Y, Q = \ifid_inst).
+Adding EN signal on $procdff$11590 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = $procmux$8974_Y, Q = \idex_do_mret).
+Adding EN signal on $procdff$11470 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = $ternary$rtl/epv32_core.v:800$8225_Y, Q = \exmem_result).
+Adding EN signal on $procdff$11465 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = \idex_f3, Q = \exmem_f3).
+Adding EN signal on $procdff$11605 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = \d_a_pc, Q = \idex_a_pc).
+Adding EN signal on $procdff$11460 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = \idex_rd, Q = \exmem_rd).
+Adding EN signal on $procdff$11630 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = \ifid_inst [31:25], Q = \idex_f7).
+Adding EN signal on $procdff$11455 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = $logic_and$rtl/epv32_core.v:906$8278_Y, Q = \exmem_mem_write).
+Adding EN signal on $procdff$11450 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = $logic_and$rtl/epv32_core.v:905$8277_Y, Q = \exmem_mem_read).
+Adding EN signal on $procdff$11615 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = \d_b_imm, Q = \idex_b_imm).
+Adding EN signal on $procdff$11570 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = $procmux$8998_Y, Q = \idex_wr_pc4).
+Adding EN signal on $procdff$11565 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = $procmux$9004_Y, Q = \idex_is_br).
+Adding EN signal on $procdff$11545 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = $procmux$9028_Y, Q = \idex_is_md).
+Adding EN signal on $procdff$11655 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = \ifid_pc, Q = \idex_pc).
+Adding EN signal on $procdff$11535 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = $procmux$9040_Y, Q = \idex_mem_write).
+Adding EN signal on $procdff$11690 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (D = $procmux$8856_Y, Q = \idex_fixed_target).
+Setting constant 0-bit at position 0 on $procdff$11495 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.
+Adding EN signal on $procdff$11720 ($adff) from module $paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000 (D = $ternary$rtl/epv32_muldiv.v:99$7757_Y, Q = \dvnd_abs).
+Adding EN signal on $procdff$11770 ($adff) from module $paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000 (D = $procmux$9688_Y, Q = \cnt).
+Adding EN signal on $procdff$11725 ($adff) from module $paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000 (D = \i_a, Q = \dvnd_raw).
+Adding EN signal on $procdff$11765 ($adff) from module $paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000 (D = $procmux$9693_Y, Q = \quo).
+Adding EN signal on $procdff$11760 ($adff) from module $paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000 (D = $procmux$9698_Y, Q = \rem).
+Adding EN signal on $procdff$11740 ($adff) from module $paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000 (D = $logic_and$rtl/epv32_muldiv.v:101$7765_Y, Q = \negq_r).
+Adding EN signal on $procdff$11730 ($adff) from module $paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000 (D = $ternary$rtl/epv32_muldiv.v:100$7762_Y, Q = \dvrs_abs).
+Adding EN signal on $procdff$11745 ($adff) from module $paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000 (D = $eq$rtl/epv32_muldiv.v:103$7771_Y, Q = \zer_r).
+Adding EN signal on $procdff$11735 ($adff) from module $paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000 (D = $logic_and$rtl/epv32_muldiv.v:138$7783_Y, Q = \rsign_r).
+Adding EN signal on $procdff$11755 ($adff) from module $paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000 (D = $logic_or$rtl/epv32_muldiv.v:57$7736_Y, Q = \is_rem_r).
+Adding EN signal on $procdff$11750 ($adff) from module $paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000 (D = $logic_and$rtl/epv32_muldiv.v:102$7770_Y, Q = \ovf_r).
+Adding EN signal on $procdff$11815 ($adff) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr (D = $procmux$11217_Y, Q = \mcause).
+Adding EN signal on $procdff$11855 ($adff) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr (D = $and$rtl/epv32_csr.v:338$6829_Y [7:1], Q = \pmpcfg[3] [7:1]).
+Adding EN signal on $procdff$11855 ($adff) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr (D = $procmux$11061_Y [0], Q = \pmpcfg[3] [0]).
+Adding EN signal on $procdff$11810 ($adff) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr (D = $procmux$11238_Y, Q = \mepc).
+Adding EN signal on $procdff$11875 ($adff) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr (D = $and$rtl/epv32_csr.v:343$6837_Y, Q = \pmpaddr[3]).
+Adding EN signal on $procdff$11805 ($adff) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr (D = $ternary$rtl/epv32_csr.v:277$6804_Y, Q = \mscratch).
+Adding EN signal on $procdff$11800 ($adff) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr (D = $ternary$rtl/epv32_csr.v:277$6804_Y, Q = \mtvec).
+Adding EN signal on $procdff$11850 ($adff) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr (D = $and$rtl/epv32_csr.v:337$6827_Y [7:1], Q = \pmpcfg[2] [7:1]).
+Adding EN signal on $procdff$11850 ($adff) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr (D = $procmux$11077_Y [0], Q = \pmpcfg[2] [0]).
+Adding EN signal on $procdff$11795 ($adff) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr (D = $ternary$rtl/epv32_csr.v:277$6804_Y, Q = \mie).
+Adding EN signal on $procdff$11790 ($adff) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr (D = $or$rtl/epv32_csr.v:315$6820_Y [31:16], Q = \mstatus [31:16]).
+Adding EN signal on $procdff$11790 ($adff) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr (D = $or$rtl/epv32_csr.v:315$6820_Y [10:8], Q = \mstatus [10:8]).
+Adding EN signal on $procdff$11790 ($adff) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr (D = $or$rtl/epv32_csr.v:315$6820_Y [6:4], Q = \mstatus [6:4]).
+Adding EN signal on $procdff$11790 ($adff) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr (D = $or$rtl/epv32_csr.v:315$6820_Y [2:0], Q = \mstatus [2:0]).
+Adding EN signal on $procdff$11790 ($adff) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr (D = { $procmux$11013_Y $procmux$10909_Y $procmux$10961_Y }, Q = { \mstatus [12:11] \mstatus [7] \mstatus [3] }).
+Adding EN signal on $procdff$11790 ($adff) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr (D = $procmux$10819_Y, Q = \mstatus [15:13]).
+Adding EN signal on $procdff$11840 ($adff) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr (D = $and$rtl/epv32_csr.v:335$6823_Y [7:1], Q = \pmpcfg[0] [7:1]).
+Adding EN signal on $procdff$11840 ($adff) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr (D = $procmux$11109_Y [0], Q = \pmpcfg[0] [0]).
+Adding EN signal on $procdff$11865 ($adff) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr (D = $and$rtl/epv32_csr.v:341$6833_Y, Q = \pmpaddr[1]).
+Adding EN signal on $procdff$11845 ($adff) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr (D = $and$rtl/epv32_csr.v:336$6825_Y [7:1], Q = \pmpcfg[1] [7:1]).
+Adding EN signal on $procdff$11845 ($adff) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr (D = $procmux$11093_Y [0], Q = \pmpcfg[1] [0]).
+Adding EN signal on $procdff$11835 ($adff) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr (D = $and$rtl/epv32_csr.v:321$6821_Y, Q = \mcountinhibit).
+Adding EN signal on $procdff$11785 ($dff) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr (D = { \i_is_irq 26'00000000000000000000000000 \i_cause }, Q = \o_dbg_mcause).
+Adding EN signal on $procdff$11860 ($adff) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr (D = $and$rtl/epv32_csr.v:340$6831_Y, Q = \pmpaddr[0]).
+Adding EN signal on $procdff$11870 ($adff) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr (D = $and$rtl/epv32_csr.v:342$6835_Y, Q = \pmpaddr[2]).
+Adding EN signal on $procdff$11820 ($adff) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr (D = $procmux$11197_Y, Q = \mtval).
+Setting constant 0-bit at position 5 on $auto$ff.cc:337:slice$12220 ($adffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 6 on $auto$ff.cc:337:slice$12220 ($adffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 5 on $auto$ff.cc:337:slice$12195 ($adffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 6 on $auto$ff.cc:337:slice$12195 ($adffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 5 on $auto$ff.cc:337:slice$12126 ($adffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 6 on $auto$ff.cc:337:slice$12126 ($adffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 5 on $auto$ff.cc:337:slice$12078 ($adffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 6 on $auto$ff.cc:337:slice$12078 ($adffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 30 on $auto$ff.cc:337:slice$12255 ($adffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 31 on $auto$ff.cc:337:slice$12255 ($adffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 30 on $auto$ff.cc:337:slice$12246 ($adffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 31 on $auto$ff.cc:337:slice$12246 ($adffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 5 on $auto$ff.cc:337:slice$12243 ($dffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 6 on $auto$ff.cc:337:slice$12243 ($dffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 7 on $auto$ff.cc:337:slice$12243 ($dffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 8 on $auto$ff.cc:337:slice$12243 ($dffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 9 on $auto$ff.cc:337:slice$12243 ($dffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 10 on $auto$ff.cc:337:slice$12243 ($dffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 11 on $auto$ff.cc:337:slice$12243 ($dffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 12 on $auto$ff.cc:337:slice$12243 ($dffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 13 on $auto$ff.cc:337:slice$12243 ($dffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 14 on $auto$ff.cc:337:slice$12243 ($dffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 15 on $auto$ff.cc:337:slice$12243 ($dffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 16 on $auto$ff.cc:337:slice$12243 ($dffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 17 on $auto$ff.cc:337:slice$12243 ($dffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 18 on $auto$ff.cc:337:slice$12243 ($dffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 19 on $auto$ff.cc:337:slice$12243 ($dffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 20 on $auto$ff.cc:337:slice$12243 ($dffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 21 on $auto$ff.cc:337:slice$12243 ($dffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 22 on $auto$ff.cc:337:slice$12243 ($dffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 23 on $auto$ff.cc:337:slice$12243 ($dffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 24 on $auto$ff.cc:337:slice$12243 ($dffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 25 on $auto$ff.cc:337:slice$12243 ($dffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 26 on $auto$ff.cc:337:slice$12243 ($dffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 27 on $auto$ff.cc:337:slice$12243 ($dffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 28 on $auto$ff.cc:337:slice$12243 ($dffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 29 on $auto$ff.cc:337:slice$12243 ($dffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 30 on $auto$ff.cc:337:slice$12243 ($dffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 1 on $auto$ff.cc:337:slice$12236 ($adffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 3 on $auto$ff.cc:337:slice$12236 ($adffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 4 on $auto$ff.cc:337:slice$12236 ($adffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 5 on $auto$ff.cc:337:slice$12236 ($adffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 6 on $auto$ff.cc:337:slice$12236 ($adffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 7 on $auto$ff.cc:337:slice$12236 ($adffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 8 on $auto$ff.cc:337:slice$12236 ($adffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 9 on $auto$ff.cc:337:slice$12236 ($adffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 10 on $auto$ff.cc:337:slice$12236 ($adffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 11 on $auto$ff.cc:337:slice$12236 ($adffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 12 on $auto$ff.cc:337:slice$12236 ($adffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 13 on $auto$ff.cc:337:slice$12236 ($adffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 14 on $auto$ff.cc:337:slice$12236 ($adffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 15 on $auto$ff.cc:337:slice$12236 ($adffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 16 on $auto$ff.cc:337:slice$12236 ($adffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 17 on $auto$ff.cc:337:slice$12236 ($adffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 18 on $auto$ff.cc:337:slice$12236 ($adffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 19 on $auto$ff.cc:337:slice$12236 ($adffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 20 on $auto$ff.cc:337:slice$12236 ($adffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 21 on $auto$ff.cc:337:slice$12236 ($adffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 22 on $auto$ff.cc:337:slice$12236 ($adffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 23 on $auto$ff.cc:337:slice$12236 ($adffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 24 on $auto$ff.cc:337:slice$12236 ($adffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 25 on $auto$ff.cc:337:slice$12236 ($adffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 26 on $auto$ff.cc:337:slice$12236 ($adffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 27 on $auto$ff.cc:337:slice$12236 ($adffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 28 on $auto$ff.cc:337:slice$12236 ($adffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 29 on $auto$ff.cc:337:slice$12236 ($adffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 30 on $auto$ff.cc:337:slice$12236 ($adffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 31 on $auto$ff.cc:337:slice$12236 ($adffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 30 on $auto$ff.cc:337:slice$12211 ($adffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 31 on $auto$ff.cc:337:slice$12211 ($adffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 30 on $auto$ff.cc:337:slice$12103 ($adffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Setting constant 0-bit at position 31 on $auto$ff.cc:337:slice$12103 ($adffe) from module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+
+10.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000..
+Finding unused cells or wires in module \epv32_core_noepv..
+Finding unused cells or wires in module $paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000..
+Finding unused cells or wires in module \epv32_rf..
+Finding unused cells or wires in module \epv32_alu..
+Finding unused cells or wires in module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr..
+Removed 259 unused cells and 3241 unused wires.
+<suppressed ~282 debug messages>
+
+10.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.
+<suppressed ~2 debug messages>
+Optimizing module epv32_core_noepv.
+Optimizing module $paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000.
+<suppressed ~3 debug messages>
+Optimizing module epv32_rf.
+Optimizing module epv32_alu.
+Optimizing module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+<suppressed ~10 debug messages>
+
+10.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+10.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \epv32_core_noepv..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module $paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \epv32_rf..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \epv32_alu..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~819 debug messages>
+
+10.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.
+  Optimizing cells in module \epv32_core_noepv.
+  Optimizing cells in module $paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000.
+  Optimizing cells in module \epv32_rf.
+  Optimizing cells in module \epv32_alu.
+  Optimizing cells in module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Performed a total of 0 changes.
+
+10.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000'.
+Computing hashes of 605 cells of `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000'.
+Finding duplicate cells in `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000'.
+Computing hashes of 577 cells of `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000'.
+Finding duplicate cells in `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000'.
+Computing hashes of 566 cells of `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000'.
+Finding duplicate cells in `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000'.
+<suppressed ~117 debug messages>
+Finding identical cells in module `\epv32_core_noepv'.
+Computing hashes of 2 cells of `\epv32_core_noepv'.
+Finding duplicate cells in `\epv32_core_noepv'.
+Finding identical cells in module `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000'.
+Computing hashes of 87 cells of `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000'.
+Finding duplicate cells in `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000'.
+Computing hashes of 85 cells of `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000'.
+Finding duplicate cells in `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000'.
+<suppressed ~6 debug messages>
+Finding identical cells in module `\epv32_rf'.
+Computing hashes of 50 cells of `\epv32_rf'.
+Finding duplicate cells in `\epv32_rf'.
+Finding identical cells in module `\epv32_alu'.
+Computing hashes of 32 cells of `\epv32_alu'.
+Finding duplicate cells in `\epv32_alu'.
+Finding identical cells in module `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Computing hashes of 539 cells of `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Finding duplicate cells in `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Computing hashes of 493 cells of `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Finding duplicate cells in `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Computing hashes of 487 cells of `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Finding duplicate cells in `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+<suppressed ~156 debug messages>
+Removed a total of 93 cells.
+
+10.13. Executing OPT_DFF pass (perform DFF optimizations).
+Handling D = Q on $procdff$11505 ($adff) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000 (removing D path).
+Setting constant 0-bit at position 0 on $procdff$11505 ($dlatch) from module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.
+
+10.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000..
+Finding unused cells or wires in module \epv32_core_noepv..
+Finding unused cells or wires in module $paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000..
+Finding unused cells or wires in module \epv32_rf..
+Finding unused cells or wires in module \epv32_alu..
+Finding unused cells or wires in module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr..
+Removed 0 unused cells and 93 unused wires.
+<suppressed ~3 debug messages>
+
+10.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.
+Optimizing module epv32_core_noepv.
+Optimizing module $paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000.
+Optimizing module epv32_rf.
+Optimizing module epv32_alu.
+Optimizing module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+
+10.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+10.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \epv32_core_noepv..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module $paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \epv32_rf..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \epv32_alu..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~836 debug messages>
+
+10.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.
+  Optimizing cells in module \epv32_core_noepv.
+  Optimizing cells in module $paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000.
+  Optimizing cells in module \epv32_rf.
+  Optimizing cells in module \epv32_alu.
+  Optimizing cells in module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Performed a total of 0 changes.
+
+10.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000'.
+Computing hashes of 565 cells of `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000'.
+Finding duplicate cells in `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000'.
+Finding identical cells in module `\epv32_core_noepv'.
+Computing hashes of 2 cells of `\epv32_core_noepv'.
+Finding duplicate cells in `\epv32_core_noepv'.
+Finding identical cells in module `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000'.
+Computing hashes of 85 cells of `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000'.
+Finding duplicate cells in `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000'.
+Finding identical cells in module `\epv32_rf'.
+Computing hashes of 50 cells of `\epv32_rf'.
+Finding duplicate cells in `\epv32_rf'.
+Finding identical cells in module `\epv32_alu'.
+Computing hashes of 32 cells of `\epv32_alu'.
+Finding duplicate cells in `\epv32_alu'.
+Finding identical cells in module `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Computing hashes of 487 cells of `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Finding duplicate cells in `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Removed a total of 0 cells.
+
+10.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+10.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000..
+Finding unused cells or wires in module \epv32_core_noepv..
+Finding unused cells or wires in module $paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000..
+Finding unused cells or wires in module \epv32_rf..
+Finding unused cells or wires in module \epv32_alu..
+Finding unused cells or wires in module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr..
+
+10.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.
+Optimizing module epv32_core_noepv.
+Optimizing module $paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000.
+Optimizing module epv32_rf.
+Optimizing module epv32_alu.
+Optimizing module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+
+10.23. Finished fast OPT passes. (There is nothing left to do.)
+
+11. Executing MEMORY pass.
+
+11.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+11.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+11.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+  Analyzing epv32_rf.rf write port 0.
+
+11.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+11.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+Checking read port `\rf'[0] in module `\epv32_rf': no output FF found.
+Checking read port `\rf'[1] in module `\epv32_rf': no output FF found.
+Checking read port address `\rf'[0] in module `\epv32_rf': no address FF found.
+Checking read port address `\rf'[1] in module `\epv32_rf': no address FF found.
+
+11.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000..
+Finding unused cells or wires in module \epv32_core_noepv..
+Finding unused cells or wires in module $paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000..
+Finding unused cells or wires in module \epv32_rf..
+Finding unused cells or wires in module \epv32_alu..
+Finding unused cells or wires in module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr..
+
+11.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+Consolidating read ports of memory epv32_rf.rf by address:
+
+11.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+11.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000..
+Finding unused cells or wires in module \epv32_core_noepv..
+Finding unused cells or wires in module $paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000..
+Finding unused cells or wires in module \epv32_rf..
+Finding unused cells or wires in module \epv32_alu..
+Finding unused cells or wires in module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr..
+
+11.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+12. Executing OPT pass (performing simple optimizations).
+
+12.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.
+Optimizing module epv32_core_noepv.
+Optimizing module $paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000.
+Optimizing module epv32_rf.
+Optimizing module epv32_alu.
+Optimizing module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+
+12.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000'.
+Computing hashes of 565 cells of `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000'.
+Finding duplicate cells in `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000'.
+Finding identical cells in module `\epv32_core_noepv'.
+Computing hashes of 2 cells of `\epv32_core_noepv'.
+Finding duplicate cells in `\epv32_core_noepv'.
+Finding identical cells in module `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000'.
+Computing hashes of 85 cells of `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000'.
+Finding duplicate cells in `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000'.
+Finding identical cells in module `\epv32_rf'.
+Computing hashes of 16 cells of `\epv32_rf'.
+Finding duplicate cells in `\epv32_rf'.
+Finding identical cells in module `\epv32_alu'.
+Computing hashes of 32 cells of `\epv32_alu'.
+Finding duplicate cells in `\epv32_alu'.
+Finding identical cells in module `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Computing hashes of 487 cells of `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Finding duplicate cells in `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Removed a total of 0 cells.
+
+12.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \epv32_core_noepv..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module $paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \epv32_rf..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \epv32_alu..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~836 debug messages>
+
+12.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.
+  Optimizing cells in module \epv32_core_noepv.
+  Optimizing cells in module $paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000.
+  Optimizing cells in module \epv32_rf.
+  Optimizing cells in module \epv32_alu.
+  Optimizing cells in module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+Performed a total of 0 changes.
+
+12.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000'.
+Computing hashes of 565 cells of `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000'.
+Finding duplicate cells in `$paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000'.
+Finding identical cells in module `\epv32_core_noepv'.
+Computing hashes of 2 cells of `\epv32_core_noepv'.
+Finding duplicate cells in `\epv32_core_noepv'.
+Finding identical cells in module `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000'.
+Computing hashes of 85 cells of `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000'.
+Finding duplicate cells in `$paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000'.
+Finding identical cells in module `\epv32_rf'.
+Computing hashes of 16 cells of `\epv32_rf'.
+Finding duplicate cells in `\epv32_rf'.
+Finding identical cells in module `\epv32_alu'.
+Computing hashes of 32 cells of `\epv32_alu'.
+Finding duplicate cells in `\epv32_alu'.
+Finding identical cells in module `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Computing hashes of 487 cells of `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Finding duplicate cells in `$paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr'.
+Removed a total of 0 cells.
+
+12.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+12.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000..
+Finding unused cells or wires in module \epv32_core_noepv..
+Finding unused cells or wires in module $paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000..
+Finding unused cells or wires in module \epv32_rf..
+Finding unused cells or wires in module \epv32_alu..
+Finding unused cells or wires in module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr..
+
+12.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.
+Optimizing module epv32_core_noepv.
+Optimizing module $paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000.
+Optimizing module epv32_rf.
+Optimizing module epv32_alu.
+Optimizing module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+
+12.9. Finished fast OPT passes. (There is nothing left to do.)
+
+13. Executing FLATTEN pass (flatten design).
+Deleting now unused module $paramod\epv32_core\EPV_ENABLE=s32'00000000000000000000000000000000.
+Deleting now unused module $paramod\epv32_muldiv\MUL_IMPL=t24'011001000111001101110000.
+Deleting now unused module epv32_rf.
+Deleting now unused module epv32_alu.
+Deleting now unused module $paramod$fec0b1c0ac84279e36f631b2ba55d7d75a0a4a3b\epv32_csr.
+<suppressed ~5 debug messages>
+
+14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \epv32_core_noepv..
+Removed 7 unused cells and 416 unused wires.
+<suppressed ~415 debug messages>
+
+15. Printing statistics.
+
+=== epv32_core_noepv ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     1184 wires
+    10451 wire bits
+      274 public wires
+     3957 public wire bits
+       42 ports
+      834 port bits
+     1180 cells
+        1   $add_30
+       18   $add_32
+        2   $add_4
+        1   $add_6
+        2   $add_64
+        5   $adff_1
+        4   $adff_32
+        1   $adff_4
+        1   $adff_5
+        2   $adff_64
+       32   $adffe_1
+        1   $adffe_16
+        1   $adffe_2
+        7   $adffe_3
+        4   $adffe_30
+       30   $adffe_32
+        1   $adffe_33
+        2   $adffe_4
+        8   $adffe_5
+        1   $adffe_6
+        8   $and_1
+       16   $and_30
+        3   $and_32
+        1   $and_4
+        1   $dffe_6
+       38   $eq_12
+       12   $eq_2
+       24   $eq_3
+       16   $eq_30
+        3   $eq_32
+       10   $eq_4
+        8   $eq_5
+        1   $eq_6
+       14   $eq_7
+       16   $ge_30
+       20   $ge_32
+        1   $ge_33
+        1   $gt_3
+        2   $gt_4
+       15   $le_32
+      149   $logic_and_1
+       38   $logic_not_1
+        1   $logic_not_12
+        4   $logic_not_2
+        4   $logic_not_3
+       16   $logic_not_30
+        2   $logic_not_32
+        1   $logic_not_4
+        2   $logic_not_5
+       63   $logic_or_1
+       16   $lt_30
+        9   $lt_32
+        1   $mem_v2
+        1   $mul_64
+      170   $mux_1
+        4   $mux_2
+       12   $mux_3
+      121   $mux_32
+        3   $mux_33
+       13   $mux_4
+       12   $mux_5
+        3   $mux_6
+        4   $mux_64
+        4   $mux_8
+        3   $ne_12
+        4   $ne_2
+        6   $ne_3
+        2   $ne_7
+       18   $not_1
+        4   $not_30
+        5   $not_32
+       29   $or_1
+        6   $or_32
+        1   $or_4
+       17   $pmux_1_3
+        1   $pmux_32_28
+        1   $pmux_32_4
+        1   $pmux_32_5
+        1   $pmux_4_5
+        2   $pmux_4_8
+        3   $reduce_and_2
+        3   $reduce_and_3
+        7   $reduce_and_4
+        8   $reduce_and_5
+        1   $reduce_bool_12
+        7   $reduce_bool_2
+        3   $reduce_bool_3
+        1   $reduce_bool_32
+        4   $reduce_bool_5
+        1   $reduce_bool_7
+        8   $reduce_or_2
+        2   $reduce_or_7
+        9   $reduce_or_8
+        1   $reduce_xor_764
+        1   $shl_32
+        2   $shl_64
+        1   $shr_33
+        2   $shr_64
+        1   $sshr_33
+        3   $sub_32
+        1   $sub_33
+        1   $sub_7
+        1   $xor_1
+       16   $xor_30
+        5   $xor_32
+
+Warnings: 4 unique messages, 8 total
+End of script. Logfile hash: c14aa81a96
+Yosys 0.69 (git sha1 9f75ca1f9-dirty, Release, GNU E:/msys64/ucrt64/bin/g++.exe 16.2.0)
+Time spent: 3% 8x read_verilog (0 sec), 3% 7x opt_expr (0 sec), ...

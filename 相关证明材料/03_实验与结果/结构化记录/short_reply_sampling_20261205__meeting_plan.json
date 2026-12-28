@@ -1,0 +1,97 @@
+{
+  "ami": {
+    "train": [
+      "IN1008",
+      "EN2006a",
+      "ES2013d",
+      "TS3010d",
+      "TS3008d",
+      "ES2015d",
+      "IB4004",
+      "TS3008b",
+      "TS3010b"
+    ],
+    "development": [
+      "TS3004d",
+      "TS3012b",
+      "ES2016d",
+      "IS1003d",
+      "ES2012b"
+    ],
+    "test": [
+      "IB4001",
+      "IN1002",
+      "EN2005a",
+      "ES2014b",
+      "TS3009d",
+      "TS3005c"
+    ]
+  },
+  "icsi": {
+    "train": [],
+    "development": [],
+    "test": []
+  },
+  "microphones": {
+    "IN1008": [
+      "Array1-01"
+    ],
+    "EN2006a": [
+      "Array1-01"
+    ],
+    "ES2013d": [
+      "Array1-01"
+    ],
+    "TS3010d": [
+      "Array1-01"
+    ],
+    "TS3008d": [
+      "Array1-01"
+    ],
+    "ES2015d": [
+      "Array1-01"
+    ],
+    "IB4004": [
+      "Array1-01"
+    ],
+    "TS3008b": [
+      "Array1-01"
+    ],
+    "TS3010b": [
+      "Array1-01"
+    ],
+    "TS3004d": [
+      "Array1-01"
+    ],
+    "TS3012b": [
+      "Array1-01"
+    ],
+    "ES2016d": [
+      "Array1-01"
+    ],
+    "IS1003d": [
+      "Array1-01"
+    ],
+    "ES2012b": [
+      "Array1-01"
+    ],
+    "IB4001": [
+      "Array1-01"
+    ],
+    "IN1002": [
+      "Array1-01"
+    ],
+    "EN2005a": [
+      "Array1-01"
+    ],
+    "ES2014b": [
+      "Array1-01"
+    ],
+    "TS3009d": [
+      "Array1-01"
+    ],
+    "TS3005c": [
+      "Array1-01"
+    ]
+  }
+}

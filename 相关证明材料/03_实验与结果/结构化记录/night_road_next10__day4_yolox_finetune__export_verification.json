@@ -1,0 +1,91 @@
+{
+  "status": "pass",
+  "checkpoint": "results\\bench\\night_road_next10\\day4_yolox_finetune\\epoch_3.pt",
+  "checkpoint_epoch": 3,
+  "output": "results\\bench\\night_road_next10\\day4_yolox_finetune\\yolox_nano_night_finetune.onnx",
+  "output_sha256": "72f72db2b781bd0d1484205a4b64089a0ea2e701c895541e556175bae0582818",
+  "output_bytes": 3723946,
+  "input_shape": [
+    1,
+    3,
+    416,
+    416
+  ],
+  "output_shape": [
+    1,
+    3549,
+    85
+  ],
+  "checks": [
+    {
+      "source": "traffic",
+      "photo": "DJI_20231027222445_0014_V.JPG",
+      "max_abs_difference": 5.7637691497802734e-05,
+      "class_argmax_mismatches": 0,
+      "confidence_max_abs_difference": 1.9371509552001953e-06
+    },
+    {
+      "source": "traffic",
+      "photo": "DJI_20231027222510_0016_V.JPG",
+      "max_abs_difference": 5.435943603515625e-05,
+      "class_argmax_mismatches": 0,
+      "confidence_max_abs_difference": 1.773238182067871e-06
+    },
+    {
+      "source": "traffic",
+      "photo": "DJI_20231027222559_0019_V.JPG",
+      "max_abs_difference": 3.540515899658203e-05,
+      "class_argmax_mismatches": 0,
+      "confidence_max_abs_difference": 2.726912498474121e-06
+    },
+    {
+      "source": "traffic",
+      "photo": "DJI_20231027222623_0031_V.JPG",
+      "max_abs_difference": 7.295608520507812e-05,
+      "class_argmax_mismatches": 0,
+      "confidence_max_abs_difference": 2.086162567138672e-06
+    },
+    {
+      "source": "traffic",
+      "photo": "DJI_20231027222647_0043_V.JPG",
+      "max_abs_difference": 5.480647087097168e-05,
+      "class_argmax_mismatches": 0,
+      "confidence_max_abs_difference": 2.3245811462402344e-06
+    },
+    {
+      "source": "mio",
+      "photo": "00003515.jpg",
+      "max_abs_difference": 3.983825445175171e-05,
+      "class_argmax_mismatches": 0,
+      "confidence_max_abs_difference": 2.175569534301758e-06
+    },
+    {
+      "source": "mio",
+      "photo": "00003899.jpg",
+      "max_abs_difference": 9.603053331375122e-05,
+      "class_argmax_mismatches": 0,
+      "confidence_max_abs_difference": 1.4603137969970703e-06
+    },
+    {
+      "source": "mio",
+      "photo": "00005945.jpg",
+      "max_abs_difference": 4.9073249101638794e-05,
+      "class_argmax_mismatches": 0,
+      "confidence_max_abs_difference": 1.2069940567016602e-06
+    },
+    {
+      "source": "mio",
+      "photo": "00007457.jpg",
+      "max_abs_difference": 5.5909156799316406e-05,
+      "class_argmax_mismatches": 0,
+      "confidence_max_abs_difference": 2.779066562652588e-06
+    },
+    {
+      "source": "mio",
+      "photo": "00009083.jpg",
+      "max_abs_difference": 4.684925079345703e-05,
+      "class_argmax_mismatches": 0,
+      "confidence_max_abs_difference": 2.1457672119140625e-06
+    }
+  ]
+}

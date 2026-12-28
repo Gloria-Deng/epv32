@@ -1,0 +1,7 @@
+{
+  "images": 35,
+  "annotations": 147,
+  "parameters_frozen_by_user": true,
+  "training_performed": false,
+  "model_files_modified": false
+}

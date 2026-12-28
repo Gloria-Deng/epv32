@@ -1,0 +1,10 @@
+profile,room,meeting,targets,hits,false_triggers,negative_seconds,windows,verified_class_scores
+current,Edinburgh,ES2005b,7,1,2,2304.033,9250,111000
+current,Idiap,IS1002c,5,0,9,2073.385,8320,99840
+current,ICSI Berkeley,Bmr003,18,0,10,4610.202,18495,221940
+older,Edinburgh,ES2005b,7,0,1,2304.033,9250,111000
+older,Idiap,IS1002c,5,0,8,2073.385,8320,99840
+older,ICSI Berkeley,Bmr003,18,0,15,4610.202,18495,221940
+pooled,Edinburgh,ES2005b,7,0,2,2304.033,9250,111000
+pooled,Idiap,IS1002c,5,0,9,2073.385,8320,99840
+pooled,ICSI Berkeley,Bmr003,18,0,8,4610.202,18495,221940

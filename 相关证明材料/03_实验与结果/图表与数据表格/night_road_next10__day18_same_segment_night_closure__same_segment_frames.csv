@@ -1,0 +1,34 @@
+﻿batch,sequence,split,scene,image_id,filename,ground_truth_state,vehicle_desc,located,report_vehicle,road_status,pred_class,car_or_truck_pred,matched_annotation,chosen_conf,chosen_box_xywh,host_ms,scores
+batch1_5segs,002b562f-e0ac84fe,train,residential,002b562f-e0ac84fe-0000087,0000086.jpg,有车,白色皮卡,1,0,vehicle_unconfirmed,cat,0,00108679,0.738864,408.58 362.86 127.19 78.04,47.929,-21 -20 -18 0 -10 -11 -25 -10 -14 -20
+batch1_5segs,002b562f-e0ac84fe,train,residential,002b562f-e0ac84fe-0000090,0000089.jpg,有车,白色皮卡,0,0,not_located,cat,0,,0.155903,,26.138,-23 -22 -17 6 -4 -16 -26 -14 -8 -14
+batch1_5segs,002b562f-e0ac84fe,train,residential,002b562f-e0ac84fe-0000197,0000196.jpg,确认无车,无车,0,0,not_located,cat,0,,0.000000,,26.781,-21 -20 -21 4 -8 -15 -30 -15 -13 -24
+batch1_5segs,002b562f-e0ac84fe,train,residential,002b562f-e0ac84fe-0000201,0000200.jpg,确认无车,无车,0,0,not_located,cat,0,,0.000000,,27.730,-21 -21 -22 -4 -17 -21 -43 -27 -6 -26
+batch1_5segs,00313a01-b53a2998,train,residential,00313a01-b53a2998-0000031,0000030.jpg,有车,白色皮卡,1,0,vehicle_unconfirmed,bird,0,00038227,0.637712,681.07 242.74 70.03 50.24,30.265,-30 -17 -9 -13 -24 -20 -43 -10 -47 -32
+batch1_5segs,00313a01-b53a2998,train,residential,00313a01-b53a2998-0000032,0000031.jpg,有车,白色皮卡,1,0,vehicle_unconfirmed,bird,0,00038227,0.705868,677.96 237.71 98.20 56.59,30.193,-21 -28 -11 -16 -28 -23 -37 -17 -52 -35
+batch1_5segs,00313a01-b53a2998,train,residential,00313a01-b53a2998-0000104,0000103.jpg,确认无车,无车,0,0,not_located,automobile,0,,0.000000,,28.386,-33 -11 -26 -13 -23 -25 -31 -19 -22 -17
+batch1_5segs,00313a01-b53a2998,train,residential,00313a01-b53a2998-0000107,0000106.jpg,确认无车,无车,0,0,not_located,automobile,0,,0.142999,,27.944,-36 -11 -28 -12 -25 -23 -29 -18 -30 -15
+batch1_5segs,015b88d3-48cc2dc4,train,city street,015b88d3-48cc2dc4-0000044,0000043.jpg,有车,白色蓝条皮卡,0,0,not_located,deer,0,,0.147911,,28.665,-26 -19 -11 -18 -9 -25 -20 -23 -44 -24
+batch1_5segs,015b88d3-48cc2dc4,train,city street,015b88d3-48cc2dc4-0000050,0000049.jpg,有车,白色蓝条皮卡,1,0,vehicle_unconfirmed,cat,0,00085462,0.559418,368.16 308.56 275.75 161.20,28.895,-42 -13 -24 -7 -9 -25 -26 -24 -32 -25
+batch1_5segs,015b88d3-48cc2dc4,train,city street,015b88d3-48cc2dc4-0000056,0000055.jpg,有车,白色蓝条皮卡,1,1,car,automobile,1,00085463,0.872017,517.25 360.24 175.59 118.02,30.537,-47 -15 -22 -18 -20 -27 -45 -27 -15 -19
+batch1_5segs,015b88d3-48cc2dc4,train,city street,015b88d3-48cc2dc4-0000110,0000109.jpg,有车,白色厢式配送货车,1,1,car,automobile,1,,0.380917,666.86 320.18 97.56 87.64,28.726,-27 10 -18 -42 -30 -43 -53 3 -30 1
+batch1_5segs,015b88d3-48cc2dc4,train,city street,015b88d3-48cc2dc4-0000112,0000111.jpg,有车,白色厢式配送货车,1,1,car,automobile,1,,0.251639,779.41 320.35 61.12 112.15,28.438,-39 -2 -13 -13 -21 -19 -36 -4 -38 -19
+batch1_5segs,015b88d3-48cc2dc4,train,city street,015b88d3-48cc2dc4-0000118,0000117.jpg,确认无车,无车,0,0,not_located,ship,0,,0.000000,,28.170,-32 -13 -31 -15 -28 -30 -64 -10 -8 -14
+batch1_5segs,0195c13b-01c07d6a,train,city street,0195c13b-01c07d6a-0000007,0000006.jpg,确认无车,无车,0,0,not_located,automobile,0,,0.000000,,28.656,-11 -2 -18 -15 -21 -29 -55 -3 -16 -5
+batch1_5segs,0195c13b-01c07d6a,train,city street,0195c13b-01c07d6a-0000009,0000008.jpg,确认无车,无车,0,0,not_located,automobile,0,,0.000000,,30.721,-12 0 -18 -17 -17 -30 -52 -6 -27 -6
+batch1_5segs,0195c13b-01c07d6a,train,city street,0195c13b-01c07d6a-0000176,0000175.jpg,有车,红色皮卡,1,1,car,automobile,1,,0.545463,517.68 441.10 122.92 87.23,31.734,-15 22 -32 -31 -35 -35 -20 -12 -50 5
+batch1_5segs,0195c13b-01c07d6a,train,city street,0195c13b-01c07d6a-0000180,0000179.jpg,有车,红色皮卡,1,1,car,automobile,1,,0.651294,682.51 382.49 227.82 136.82,29.245,-18 -4 -29 -23 -21 -22 -37 -7 -67 -10
+batch1_5segs,02fd08c1-f0e81827,train,city street,02fd08c1-f0e81827-0000027,0000026.jpg,有车,白色皮卡,1,0,vehicle_unconfirmed,deer,0,00009077,0.852484,376.25 371.70 269.92 209.89,29.622,-36 -9 -30 -15 -3 -27 -44 -30 -17 -16
+batch1_5segs,02fd08c1-f0e81827,train,city street,02fd08c1-f0e81827-0000031,0000030.jpg,有车,白色皮卡,1,0,vehicle_unconfirmed,deer,0,00009077,0.872196,404.54 375.81 245.40 172.89,29.003,-30 -12 -24 -23 -3 -32 -47 -29 -20 -10
+batch1_5segs,02fd08c1-f0e81827,train,city street,02fd08c1-f0e81827-0000039,0000038.jpg,有车,白色皮卡,1,0,vehicle_unconfirmed,deer,0,00009077,0.908457,503.49 377.53 170.84 127.59,28.948,-24 -24 -23 -15 4 -32 -36 -21 -22 -19
+batch1_5segs,02fd08c1-f0e81827,train,city street,02fd08c1-f0e81827-0000126,0000125.jpg,确认无车,无车,0,0,not_located,cat,0,,0.178566,,27.211,-25 -33 -18 4 -4 -12 -34 2 -39 -34
+batch2_2segs,026ebbcd-610bf3b0,train,城市道路桥下路口,026ebbcd-610bf3b0-0000069,0000068.jpg,有车,路边带货架皮卡,1,0,vehicle_unconfirmed,horse,0,,0.225440,612.63 368.87 40.89 30.06,28.569,-30 -10 -18 -28 -10 -29 -12 1 -18 -14
+batch2_2segs,026ebbcd-610bf3b0,train,城市道路桥下路口,026ebbcd-610bf3b0-0000070,0000069.jpg,有车,路边带货架皮卡,0,0,not_located,cat,0,,0.134234,,28.040,-19 -28 -20 -3 -3 -16 -22 -6 -17 -29
+batch2_2segs,026ebbcd-610bf3b0,train,城市道路桥下路口,026ebbcd-610bf3b0-0000071,0000070.jpg,有车,路边带货架皮卡,0,0,not_located,cat,0,,0.160517,,29.746,-19 -26 -22 -3 -4 -20 -21 -10 -7 -23
+batch2_2segs,026ebbcd-610bf3b0,train,城市道路桥下路口,026ebbcd-610bf3b0-0000104,0000103.jpg,确认无车,无车,0,0,not_located,cat,0,,0.000000,,29.404,-20 -11 -21 -8 -10 -28 -42 -9 -9 -13
+batch2_2segs,cb25d8ec-e52ef234,test,收费站出口及施工匝道,cb25d8ec-e52ef234-0000069,0000068.jpg,有车,白色牵引半挂车,0,0,not_located,automobile,0,,0.107899,,30.045,-24 4 -27 -11 -29 -22 -36 -28 -39 -21
+batch2_2segs,cb25d8ec-e52ef234,test,收费站出口及施工匝道,cb25d8ec-e52ef234-0000072,0000071.jpg,有车,白色牵引半挂车,1,0,vehicle_unconfirmed,cat,0,C01,0.424779,385.10 265.33 48.86 26.57,28.801,-35 -31 -36 -9 -30 -13 -39 -16 -45 -38
+batch2_2segs,cb25d8ec-e52ef234,test,收费站出口及施工匝道,cb25d8ec-e52ef234-0000100,0000099.jpg,有车,浅色皮卡,0,0,not_located,cat,0,,0.164496,,28.825,-24 -7 -28 -2 -15 -21 -31 -15 -9 -17
+batch2_2segs,cb25d8ec-e52ef234,test,收费站出口及施工匝道,cb25d8ec-e52ef234-0000102,0000101.jpg,有车,浅色皮卡,0,0,not_located,cat,0,,0.000000,,26.612,-24 -6 -28 -2 -13 -23 -34 -21 -3 -22
+batch2_2segs,cb25d8ec-e52ef234,test,收费站出口及施工匝道,cb25d8ec-e52ef234-0000114,0000113.jpg,确认无车,无车,0,0,not_located,automobile,0,,0.158738,,28.542,-24 1 -23 -1 -18 -19 -32 -22 -9 -17
+batch2_2segs,cb25d8ec-e52ef234,test,收费站出口及施工匝道,cb25d8ec-e52ef234-0000127,0000126.jpg,确认无车,无车,0,0,not_located,cat,0,,0.000000,,29.592,-23 -12 -23 1 -14 -21 -27 -19 -1 -14
+batch2_2segs,cb25d8ec-e52ef234,test,收费站出口及施工匝道,cb25d8ec-e52ef234-0000198,0000197.jpg,确认无车,无车,1,0,vehicle_unconfirmed,cat,0,,0.262857,731.65 257.10 99.99 38.06,30.098,-24 -8 -23 -1 -9 -25 -28 -19 -3 -10

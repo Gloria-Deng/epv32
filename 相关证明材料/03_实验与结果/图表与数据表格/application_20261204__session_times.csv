@@ -1,0 +1,7 @@
+order,version,inputs,firmware_cycles_per_image,correct,seconds
+1,previous,PNG+WAV+PNG+32 CIFAR images,48016.375,18,52.6248
+2,current,PNG+WAV+PNG+32 CIFAR images,48016.375,18,21.6967
+3,current,PNG+WAV+PNG+32 CIFAR images,48016.375,18,21.3013
+4,previous,PNG+WAV+PNG+32 CIFAR images,48016.375,18,40.7720
+5,previous,PNG+WAV+PNG+32 CIFAR images,48016.375,18,40.1777
+6,current,PNG+WAV+PNG+32 CIFAR images,48016.375,18,18.3371

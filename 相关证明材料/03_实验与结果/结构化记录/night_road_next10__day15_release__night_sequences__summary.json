@@ -1,0 +1,20 @@
+{
+  "status": "candidate",
+  "sequences": 9,
+  "frames": 20,
+  "vehicle_sequences": 5,
+  "no_vehicle_sequences": 4,
+  "road_negative_sequences": 1,
+  "non_road_negative_sequences": 3,
+  "development_sequences": 4,
+  "independent_evaluation_candidate_sequences": 5,
+  "annotations": 50,
+  "cars": 47,
+  "buses": 1,
+  "trucks": 2,
+  "uncertain_annotations": 30,
+  "second_review_complete": false,
+  "frozen_independent": false,
+  "frozen_day14_overlap": [],
+  "development_independent_overlap": []
+}

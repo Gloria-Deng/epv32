@@ -1,0 +1,256 @@
+{
+  "all_passed": true,
+  "checks": {
+    "inherited_day12_all_passed": true,
+    "resident_all_passed": true,
+    "resident_ready_for_publication": true,
+    "resident_layout_all_passed": true,
+    "resident_simulation_all_passed": true,
+    "current10_simulation_all_passed": true,
+    "resident_board_no_errors": true,
+    "resident_576_reads_each": true,
+    "resident_cycle_gain": true,
+    "road_all_passed": true,
+    "road_reproduces_day13": true,
+    "road_unique_assignment": true,
+    "road_formal_model_retained": true,
+    "road_integer_rule_not_adopted": true,
+    "uav_all_passed": true,
+    "uav_has_positive_and_negative": true,
+    "uav_has_sequence_identity": true,
+    "uav_has_manual_boxes": true,
+    "uav_has_road_negatives": true,
+    "uav_same_source": true
+  },
+  "resident": {
+    "status": "CANDIDATE_READY_FOR_ROOT_PUBLICATION",
+    "board_runs": 48,
+    "cycles": {
+      "independent_current12": {
+        "conv2_formal": 19123,
+        "conv2_candidate": 17395,
+        "whole_formal": 36504,
+        "whole_candidate": 34776,
+        "hits": 432,
+        "misses": 144
+      },
+      "resident_current12": {
+        "conv2_formal": 19135,
+        "conv2_candidate": 17407,
+        "whole_formal": 36514,
+        "whole_candidate": 34786,
+        "hits": 432,
+        "misses": 144
+      },
+      "resident_current10": {
+        "conv2_formal": 10577,
+        "conv2_candidate": 10001,
+        "whole_formal": 21879,
+        "whole_candidate": 21303,
+        "hits": 144,
+        "misses": 144
+      }
+    },
+    "vivado": {
+      "status": "built",
+      "targets": {
+        "resident": {
+          "status": "built",
+          "target": "resident",
+          "ranges": [
+            {
+              "base": "0x80002F3C",
+              "end_exclusive": "0x8000383C",
+              "bytes": 2304
+            },
+            {
+              "base": "0x8000384C",
+              "end_exclusive": "0x8000414C",
+              "bytes": 2304
+            }
+          ],
+          "design": "shared",
+          "clock_period_ns": 33.0,
+          "wns_ns": 1.366,
+          "whs_ns": 0.027,
+          "max_frequency_mhz": 31.611557185306946,
+          "slice_luts": 14787,
+          "slice_registers": 5702,
+          "block_ram_tiles": 13,
+          "lut_as_distributed_ram": 260,
+          "resident_bytes": 23980,
+          "resident_sha256": "45484de946d7dd446bd3f30f1aac90055c8a1f969883f586cd9a13aed5831c18",
+          "bit_sha256": "dc018c22fc70651717891f252b38668ca230218ef7d2063ec2255dff9505236f",
+          "work": "E:\\codexproject\\day14_resident_weight_buffer\\vivado_resident"
+        },
+        "independent": {
+          "status": "built",
+          "target": "independent",
+          "ranges": [
+            {
+              "base": "0x800075EC",
+              "end_exclusive": "0x80007EEC",
+              "bytes": 2304
+            }
+          ],
+          "design": "shared",
+          "clock_period_ns": 33.0,
+          "wns_ns": 1.068,
+          "whs_ns": 0.021,
+          "max_frequency_mhz": 31.316547663785546,
+          "slice_luts": 14806,
+          "slice_registers": 5705,
+          "block_ram_tiles": 13,
+          "lut_as_distributed_ram": 260,
+          "resident_bytes": 23980,
+          "resident_sha256": "45484de946d7dd446bd3f30f1aac90055c8a1f969883f586cd9a13aed5831c18",
+          "bit_sha256": "33d843c18bd1123c9e46159df6122f71002f27bf907c88610a8484356c6d0f07",
+          "work": "E:\\codexproject\\day14_resident_weight_buffer\\vivado_independent"
+        },
+        "current10_resident": {
+          "status": "built",
+          "target": "current10_resident",
+          "ranges": [
+            {
+              "base": "0x80002BAC",
+              "end_exclusive": "0x800034AC",
+              "bytes": 2304
+            },
+            {
+              "base": "0x800034BC",
+              "end_exclusive": "0x80003DBC",
+              "bytes": 2304
+            }
+          ],
+          "design": "shared",
+          "clock_period_ns": 33.0,
+          "wns_ns": 1.627,
+          "whs_ns": 0.075,
+          "max_frequency_mhz": 31.874541803461575,
+          "slice_luts": 14801,
+          "slice_registers": 5702,
+          "block_ram_tiles": 13,
+          "lut_as_distributed_ram": 260,
+          "resident_bytes": 23068,
+          "resident_sha256": "cc7913dca2ae60bda36c66dcf8a054e4ff1cb59c5d2ce743dbc4d558bbb02e14",
+          "bit_sha256": "e33cc68e5a1f1025610161c8e2695903e020c1530aec77bdfb24095914fc6d1c",
+          "work": "E:\\codexproject\\day14_resident_weight_buffer\\vivado_current10_resident"
+        }
+      }
+    }
+  },
+  "road": {
+    "reproduction": {
+      "oldloc_oldcls": {
+        "bdd_empty": 0,
+        "bdd_positive": 7,
+        "bdd_boxes": 2,
+        "bdd_tracks": 2,
+        "uav_boxes": 1,
+        "uav_tracks": 1
+      },
+      "newloc_oldcls": {
+        "bdd_empty": 0,
+        "bdd_positive": 4,
+        "bdd_boxes": 3,
+        "bdd_tracks": 2,
+        "uav_boxes": 2,
+        "uav_tracks": 1
+      },
+      "oldloc_newcls": {
+        "bdd_empty": 3,
+        "bdd_positive": 7,
+        "bdd_boxes": 3,
+        "bdd_tracks": 2,
+        "uav_boxes": 2,
+        "uav_tracks": 2
+      },
+      "newloc_newcls": {
+        "bdd_empty": 3,
+        "bdd_positive": 7,
+        "bdd_boxes": 5,
+        "bdd_tracks": 4,
+        "uav_boxes": 2,
+        "uav_tracks": 1
+      }
+    },
+    "adoption_decision": {
+      "retain_formal_model": true,
+      "adopt_integer_rule": false,
+      "clear_evidence_for_upgrade": false,
+      "reasons": [
+        "整数规则在训练纯背景上通过1/39，但定位合格车辆仅覆盖357/607，未达到预先要求的90%。",
+        "新定位整数规则在BDD有车图报车4/16，少于正式组合7/16；分对轨迹2/92，也少于道路分类4/92。",
+        "整数规则在冻结BDD上没有分对卡车轨迹；航拍没有夜间无车图，不能验证航拍误报。",
+        "正式定位整数规则虽在BDD分对3条轨迹，但有车图报车降到5/16，样本仅12个序列，不足以升级。"
+      ]
+    }
+  },
+  "uav": {
+    "source": {
+      "name": "NAT2021",
+      "version": "NAT2021-test",
+      "official_project": "https://vision4robotics.github.io/NAT2021/",
+      "official_repo": "https://github.com/vision4robotics/NAT2021",
+      "download_mirror": "https://huggingface.co/datasets/flora67/AirScape-Dataset",
+      "mirror_revision": "a2faf5f4326baa2968a6e6992aa65166b1c59479",
+      "mirror_is_official_release": false
+    },
+    "sequence_count": 5,
+    "frame_count": 12,
+    "vehicle_count": 24,
+    "evaluation_method": "pynq_z2",
+    "positive_coverage": {
+      "selected_targets": 4,
+      "vehicle_targets": 24,
+      "selected_and_correct": 4,
+      "missed_targets": 20,
+      "vehicle_images_reported": 4,
+      "vehicle_images_unlocated": 2
+    },
+    "no_vehicle_false_positives": {
+      "production_night": {
+        "total": {
+          "images": 6,
+          "legacy_reports": 0,
+          "located_reports": 0
+        },
+        "road": {
+          "images": 3,
+          "legacy_reports": 0,
+          "located_reports": 0
+        },
+        "nonroad": {
+          "images": 3,
+          "legacy_reports": 0,
+          "located_reports": 0
+        }
+      },
+      "normal_aerial": {
+        "total": {
+          "images": 6,
+          "legacy_reports": 5,
+          "located_reports": 1
+        },
+        "road": {
+          "images": 3,
+          "legacy_reports": 3,
+          "located_reports": 1
+        },
+        "nonroad": {
+          "images": 3,
+          "legacy_reports": 2,
+          "located_reports": 0
+        }
+      }
+    },
+    "limitations": [
+      "UAVDark135 官方百度分享需要图形验证码，本轮未绕过，最终使用 NAT2021 二次镜像。",
+      "AirScape 是二次镜像，不是官方新发布；固定 revision a2faf5f4326baa2968a6e6992aa65166b1c59479，镜像元数据标注 MIT，原始数据集许可未单独核实。",
+      "NAT2021 是单目标跟踪基准，本任务没有把跟踪框当检测真值；24 个框来自整帧和前后文人工复核，只覆盖可辨识车辆。",
+      "6 张无车图分为 3 张夜间桥梁路面远景和 3 张园区步道；N05005 的 3 张桥梁图很暗，置信度为中等。道路与步道误报分别统计。",
+      "正式定位在 N01006 的两帧未检出车辆，板端评估的有车目标覆盖较低；不能据此宣称道路模型已解决夜间航拍漏检。",
+      "样本只有 5 个序列、12 帧，道路负样本只有 3 帧且很暗；不能据此估计稳定的跨序列误报率。"
+    ]
+  }
+}

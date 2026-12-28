@@ -1,0 +1,8 @@
+Initial connection and preparation: 18.009 s
+FPGA clock 30.30303 MHz, native word writer True
+Resident firmware True
+Program writes during initial selection: 1
+24 switches and predictions verified
+Input preprocessing: median 1.933 ms, p95 2.946 ms
+Switch and result, excluding preprocessing: median 7.433 ms, p95 11.088 ms
+File to result, including preprocessing: median 9.591 ms, p95 12.919 ms

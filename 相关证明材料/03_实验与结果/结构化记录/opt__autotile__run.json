@@ -1,0 +1,752 @@
+{
+  "schema": "epv-autotile-run-v1",
+  "started_utc": "2026-11-28T13:02:32Z",
+  "command": "02_验证与工具/tools/autotile/run.py --input 03_实验与结果/results/bench/cifar10_int8.json --out 03_实验与结果/results/opt/autotile --sim",
+  "archive_dir": "03_实验与结果/results/opt/autotile",
+  "input": {
+    "path": "03_实验与结果/results/bench/cifar10_int8.json",
+    "sha256": "9508abf0676d24c6c5c2fe679e7be6a521064bdc5d3d1c4335d7356f85670184"
+  },
+  "gate": "PASS",
+  "gate_problems": [],
+  "open_items": [
+    "No board burn or FPGA timing; Verilator uses the project's single-cycle ideal memory.",
+    "Tile selection is a static cost-model search, not measured autotuning.",
+    "KWS is a callable 1D compiler interface with deterministic vectors, not trained accuracy.",
+    "ONNX is intentionally unsupported; project JSON+header is the prioritized adapter."
+  ],
+  "adapters": {
+    "onnx": {
+      "format": "ONNX",
+      "status": "UNSUPPORTED",
+      "reason": "DEPENDENCY_MISSING"
+    }
+  },
+  "kws_input": {
+    "path": "02_验证与工具/tools/autotile/models/kws.json",
+    "sha256": "5d5e9d93174b808c90c2640e4b7abbd1e4dad481f76427e16fdb1d8097cf85f3"
+  },
+  "search": {
+    "cost_model": "static traffic/operation units; NOT measured cycles",
+    "measured": false,
+    "candidate_count": 2450,
+    "pareto_objectives": [
+      "estimated_cost_units",
+      "weight_traffic_bytes",
+      "activation_traffic_bytes"
+    ],
+    "selected": {
+      "conv1": {
+        "ic_tile_blocks": 1,
+        "oc_tile": 16,
+        "spatial_tile": 1,
+        "packing": "pixel_major",
+        "loop_order": "k_ic_oc",
+        "weight_reuse": false,
+        "lane_pack": "vmac16",
+        "input_tail": "gather",
+        "output_tail": "vector"
+      },
+      "relu1": {
+        "ic_tile_blocks": 1,
+        "oc_tile": 4,
+        "spatial_tile": 1,
+        "packing": "pixel_major",
+        "loop_order": "k_ic_oc",
+        "weight_reuse": false,
+        "lane_pack": "nhwc16",
+        "input_tail": "gather",
+        "output_tail": "vector"
+      },
+      "conv2": {
+        "ic_tile_blocks": 1,
+        "oc_tile": 16,
+        "spatial_tile": 1,
+        "packing": "pixel_major",
+        "loop_order": "k_ic_oc",
+        "weight_reuse": false,
+        "lane_pack": "vmac16",
+        "input_tail": "gather",
+        "output_tail": "vector"
+      },
+      "relu2": {
+        "ic_tile_blocks": 1,
+        "oc_tile": 4,
+        "spatial_tile": 1,
+        "packing": "pixel_major",
+        "loop_order": "k_ic_oc",
+        "weight_reuse": false,
+        "lane_pack": "nhwc16",
+        "input_tail": "gather",
+        "output_tail": "vector"
+      },
+      "pool": {
+        "ic_tile_blocks": 1,
+        "oc_tile": 4,
+        "spatial_tile": 1,
+        "packing": "pixel_major",
+        "loop_order": "k_ic_oc",
+        "weight_reuse": false,
+        "lane_pack": "nhwc16",
+        "input_tail": "gather",
+        "output_tail": "vector"
+      },
+      "fc": {
+        "ic_tile_blocks": 1,
+        "oc_tile": 8,
+        "spatial_tile": 1,
+        "packing": "pixel_major",
+        "loop_order": "k_ic_oc",
+        "weight_reuse": false,
+        "lane_pack": "nhwc16",
+        "input_tail": "gather",
+        "output_tail": "vector"
+      },
+      "kws:conv1d_1": {
+        "ic_tile_blocks": 1,
+        "oc_tile": 8,
+        "spatial_tile": 8,
+        "packing": "pixel_major",
+        "loop_order": "k_ic_oc",
+        "weight_reuse": true,
+        "lane_pack": "nhwc16",
+        "input_tail": "gather",
+        "output_tail": "vector"
+      },
+      "kws:relu1": {
+        "ic_tile_blocks": 1,
+        "oc_tile": 4,
+        "spatial_tile": 1,
+        "packing": "pixel_major",
+        "loop_order": "k_ic_oc",
+        "weight_reuse": false,
+        "lane_pack": "nhwc16",
+        "input_tail": "gather",
+        "output_tail": "vector"
+      },
+      "kws:pool1": {
+        "ic_tile_blocks": 1,
+        "oc_tile": 4,
+        "spatial_tile": 1,
+        "packing": "pixel_major",
+        "loop_order": "k_ic_oc",
+        "weight_reuse": false,
+        "lane_pack": "nhwc16",
+        "input_tail": "gather",
+        "output_tail": "vector"
+      },
+      "kws:conv1d_2": {
+        "ic_tile_blocks": 1,
+        "oc_tile": 8,
+        "spatial_tile": 4,
+        "packing": "pixel_major",
+        "loop_order": "k_ic_oc",
+        "weight_reuse": true,
+        "lane_pack": "nhwc16",
+        "input_tail": "gather",
+        "output_tail": "vector"
+      },
+      "kws:relu2": {
+        "ic_tile_blocks": 1,
+        "oc_tile": 4,
+        "spatial_tile": 1,
+        "packing": "pixel_major",
+        "loop_order": "k_ic_oc",
+        "weight_reuse": false,
+        "lane_pack": "nhwc16",
+        "input_tail": "gather",
+        "output_tail": "vector"
+      },
+      "kws:fc": {
+        "ic_tile_blocks": 1,
+        "oc_tile": 4,
+        "spatial_tile": 1,
+        "packing": "pixel_major",
+        "loop_order": "k_ic_oc",
+        "weight_reuse": false,
+        "lane_pack": "nhwc16",
+        "input_tail": "gather",
+        "output_tail": "vector"
+      }
+    },
+    "archive": "search.json",
+    "sha256": "54a1201e730bb7359534060848f109fdcf31167d9e608d39a4e26791dcbeaafa"
+  },
+  "normalized_model": {
+    "path": "models/cifar10_int8.json",
+    "sha256": "5e58fd33b5588c8fef69ef9e1f0a1c834b27887b6f4f5dc1e09a2a9d91bbbf20"
+  },
+  "normalized_models": [
+    {
+      "path": "03_实验与结果/results/opt/autotile/models/cifar10_int8.json",
+      "sha256": "5e58fd33b5588c8fef69ef9e1f0a1c834b27887b6f4f5dc1e09a2a9d91bbbf20"
+    },
+    {
+      "path": "03_实验与结果/results/opt/autotile/models/kws_smoke.json",
+      "sha256": "49c0f67aba7231cfcf33d2090edaa968b3bd001ab1d8a1701aa168ad47ed5ef0"
+    }
+  ],
+  "generated_files": [
+    {
+      "path": "generated/autotile_cifar10_int8_weights.h",
+      "sha256": "86455d38f88a101330e9e238adfafcb9e2b30b8ca987fbf35bc17a70568d051c",
+      "bytes": 20841
+    },
+    {
+      "path": "generated/autotile_cifar10_int8.h",
+      "sha256": "13593f10cb5ef653815af343acdddbac7d232118d70a75eed38da52b50c1fad6",
+      "bytes": 530
+    },
+    {
+      "path": "generated/autotile_cifar10_int8.c",
+      "sha256": "0e102c56fd225c2b0eb5fc9d473de439727235a0ecdbd8ac31b837b573b46875",
+      "bytes": 10710
+    },
+    {
+      "path": "generated/autotile_cifar10_int8_expected.h",
+      "sha256": "09eb373c69d8bbd2045555ffa3c11176269f678583c87050ad96205e354a02c4",
+      "bytes": 237574
+    },
+    {
+      "path": "generated/autotile_cifar_compare.c",
+      "sha256": "dc3225cbe897d350cc82a7f7d956006c324b3575ba8e8acb451eee09c1cffe52",
+      "bytes": 4355
+    },
+    {
+      "path": "generated/autotile_kws_smoke_weights.h",
+      "sha256": "3c332c6cbb309ae153f8703fef9ebc9d5c4f2df674c73041255abe1b09992a85",
+      "bytes": 3167
+    },
+    {
+      "path": "generated/autotile_kws_smoke.h",
+      "sha256": "f149a8ee34c795927e7dfe9bb60f38cabf3b574a495b2e3b777829e160228add",
+      "bytes": 504
+    },
+    {
+      "path": "generated/autotile_kws_smoke.c",
+      "sha256": "63e499fb104f396b421c7cda73a1ba4578c070803b3d3c7f0de70d69b49ab3ea",
+      "bytes": 10528
+    },
+    {
+      "path": "generated/autotile_kws_smoke_expected.h",
+      "sha256": "870250bd80393642b719ad138cecc1f69ffd49ff9286e29dd94cf05e12f8445f",
+      "bytes": 3320
+    },
+    {
+      "path": "generated/autotile_kws_bench.c",
+      "sha256": "5fd84c6b3dcd24c79deba3c3698cf7f351ad575135e3eccd312832a462d9a1bb",
+      "bytes": 9067
+    }
+  ],
+  "register_allocation": {
+    "cifar10_int8": {
+      "conv1": {
+        "spills": 0,
+        "reloads": 0,
+        "max_live": 6,
+        "spill_slots": 0,
+        "intervals": {
+          "acc_1": [
+            0,
+            13
+          ],
+          "acc_2": [
+            1,
+            16
+          ],
+          "acc_3": [
+            2,
+            19
+          ],
+          "acc_4": [
+            3,
+            22
+          ],
+          "w_5": [
+            4,
+            11
+          ],
+          "mv_6": [
+            12,
+            22
+          ],
+          "q_7": [
+            13,
+            23
+          ]
+        },
+        "fixed_assignments": {
+          "acc_1": 4,
+          "acc_2": 5,
+          "acc_3": 6,
+          "acc_4": 7,
+          "w_5": 1,
+          "mv_6": 2,
+          "q_7": 3
+        }
+      },
+      "relu1": {
+        "spills": 0,
+        "reloads": 0,
+        "max_live": 1,
+        "spill_slots": 0,
+        "intervals": {
+          "q_1": [
+            0,
+            2
+          ]
+        },
+        "fixed_assignments": {
+          "q_1": 0
+        }
+      },
+      "conv2": {
+        "spills": 0,
+        "reloads": 0,
+        "max_live": 6,
+        "spill_slots": 0,
+        "intervals": {
+          "acc_1": [
+            0,
+            13
+          ],
+          "acc_2": [
+            1,
+            16
+          ],
+          "acc_3": [
+            2,
+            19
+          ],
+          "acc_4": [
+            3,
+            22
+          ],
+          "w_5": [
+            4,
+            11
+          ],
+          "mv_6": [
+            12,
+            22
+          ],
+          "q_7": [
+            13,
+            23
+          ]
+        },
+        "fixed_assignments": {
+          "acc_1": 4,
+          "acc_2": 5,
+          "acc_3": 6,
+          "acc_4": 7,
+          "w_5": 1,
+          "mv_6": 2,
+          "q_7": 3
+        }
+      },
+      "relu2": {
+        "spills": 0,
+        "reloads": 0,
+        "max_live": 1,
+        "spill_slots": 0,
+        "intervals": {
+          "q_1": [
+            0,
+            2
+          ]
+        },
+        "fixed_assignments": {
+          "q_1": 0
+        }
+      },
+      "pool": {
+        "spills": 0,
+        "reloads": 0,
+        "max_live": 2,
+        "spill_slots": 0,
+        "intervals": {
+          "acc_1": [
+            0,
+            31
+          ],
+          "tmp_2": [
+            1,
+            2
+          ],
+          "tmp_3": [
+            3,
+            4
+          ],
+          "tmp_4": [
+            5,
+            6
+          ],
+          "tmp_5": [
+            7,
+            8
+          ],
+          "tmp_6": [
+            9,
+            10
+          ],
+          "tmp_7": [
+            11,
+            12
+          ],
+          "tmp_8": [
+            13,
+            14
+          ],
+          "tmp_9": [
+            15,
+            16
+          ],
+          "tmp_10": [
+            17,
+            18
+          ],
+          "tmp_11": [
+            19,
+            20
+          ],
+          "tmp_12": [
+            21,
+            22
+          ],
+          "tmp_13": [
+            23,
+            24
+          ],
+          "tmp_14": [
+            25,
+            26
+          ],
+          "tmp_15": [
+            27,
+            28
+          ],
+          "tmp_16": [
+            29,
+            30
+          ]
+        },
+        "fixed_assignments": {
+          "acc_1": 0,
+          "tmp_2": 1,
+          "tmp_3": 1,
+          "tmp_4": 1,
+          "tmp_5": 1,
+          "tmp_6": 1,
+          "tmp_7": 1,
+          "tmp_8": 1,
+          "tmp_9": 1,
+          "tmp_10": 1,
+          "tmp_11": 1,
+          "tmp_12": 1,
+          "tmp_13": 1,
+          "tmp_14": 1,
+          "tmp_15": 1,
+          "tmp_16": 1
+        }
+      },
+      "fc": {
+        "spills": 0,
+        "reloads": 0,
+        "max_live": 3,
+        "spill_slots": 0,
+        "intervals": {
+          "a_1": [
+            0,
+            2
+          ],
+          "w_2": [
+            1,
+            2
+          ],
+          "av_3": [
+            3,
+            5
+          ],
+          "mv_4": [
+            4,
+            5
+          ],
+          "q_5": [
+            5,
+            6
+          ]
+        },
+        "fixed_assignments": {
+          "a_1": 0,
+          "w_2": 1,
+          "av_3": 2,
+          "mv_4": 3,
+          "q_5": 4
+        }
+      }
+    },
+    "kws_smoke": {
+      "conv1d_1": {
+        "spills": 0,
+        "reloads": 0,
+        "max_live": 3,
+        "spill_slots": 0,
+        "intervals": {
+          "w_1": [
+            0,
+            2
+          ],
+          "a_2": [
+            1,
+            2
+          ],
+          "av_3": [
+            3,
+            5
+          ],
+          "mv_4": [
+            4,
+            5
+          ],
+          "q_5": [
+            5,
+            6
+          ]
+        },
+        "fixed_assignments": {
+          "w_1": 1,
+          "a_2": 0,
+          "av_3": 2,
+          "mv_4": 3,
+          "q_5": 4
+        }
+      },
+      "relu1": {
+        "spills": 0,
+        "reloads": 0,
+        "max_live": 1,
+        "spill_slots": 0,
+        "intervals": {
+          "q_1": [
+            0,
+            2
+          ]
+        },
+        "fixed_assignments": {
+          "q_1": 0
+        }
+      },
+      "pool1": {
+        "spills": 0,
+        "reloads": 0,
+        "max_live": 2,
+        "spill_slots": 0,
+        "intervals": {
+          "acc_1": [
+            0,
+            3
+          ],
+          "tmp_2": [
+            1,
+            2
+          ]
+        },
+        "fixed_assignments": {
+          "acc_1": 0,
+          "tmp_2": 1
+        }
+      },
+      "conv1d_2": {
+        "spills": 0,
+        "reloads": 0,
+        "max_live": 3,
+        "spill_slots": 0,
+        "intervals": {
+          "w_1": [
+            0,
+            2
+          ],
+          "a_2": [
+            1,
+            2
+          ],
+          "av_3": [
+            3,
+            5
+          ],
+          "mv_4": [
+            4,
+            5
+          ],
+          "q_5": [
+            5,
+            6
+          ]
+        },
+        "fixed_assignments": {
+          "w_1": 1,
+          "a_2": 0,
+          "av_3": 2,
+          "mv_4": 3,
+          "q_5": 4
+        }
+      },
+      "relu2": {
+        "spills": 0,
+        "reloads": 0,
+        "max_live": 1,
+        "spill_slots": 0,
+        "intervals": {
+          "q_1": [
+            0,
+            2
+          ]
+        },
+        "fixed_assignments": {
+          "q_1": 0
+        }
+      },
+      "fc": {
+        "spills": 0,
+        "reloads": 0,
+        "max_live": 3,
+        "spill_slots": 0,
+        "intervals": {
+          "a_1": [
+            0,
+            2
+          ],
+          "w_2": [
+            1,
+            2
+          ],
+          "av_3": [
+            3,
+            5
+          ],
+          "mv_4": [
+            4,
+            5
+          ],
+          "q_5": [
+            5,
+            6
+          ]
+        },
+        "fixed_assignments": {
+          "a_1": 0,
+          "w_2": 1,
+          "av_3": 2,
+          "mv_4": 3,
+          "q_5": 4
+        }
+      }
+    }
+  },
+  "reference": {
+    "cifar10_int8": {
+      "samples": 24,
+      "bit_exact_with_exporter_logits": true,
+      "requant_semantics": "RTL VREQ4: arithmetic right shift after rounding"
+    },
+    "kws_smoke": {
+      "samples": 3,
+      "bit_exact_with_exporter_logits": true,
+      "requant_semantics": "RTL VREQ4: arithmetic right shift after rounding"
+    }
+  },
+  "source_files": [
+    {
+      "path": "01_设计源码/sw/bench/nn_cifar.c",
+      "sha256": "4d622a2c5d054803e37b5716eeaec65bf785177a78a0851124de90eb3104a2e2"
+    },
+    {
+      "path": "01_设计源码/sw/bench/cifar_int8.h",
+      "sha256": "99a3e881af988b52a308ae9cfb8e8907c360aebcccbbca523eadee433ca998a3"
+    },
+    {
+      "path": "02_验证与工具/tools/autotile/models/kws.json",
+      "sha256": "5d5e9d93174b808c90c2640e4b7abbd1e4dad481f76427e16fdb1d8097cf85f3"
+    }
+  ],
+  "correctness": {
+    "cifar": {
+      "status": "PASS",
+      "samples": 24,
+      "verdict": "PASS",
+      "commit_val": 0,
+      "mismatches": 0,
+      "NSAMP": 24,
+      "REF_CYC": 44936900,
+      "EPV_CYC": 2270592,
+      "AUTO_CYC": 1966728,
+      "REF_INST": 38925934,
+      "EPV_INST": 1433544,
+      "AUTO_INST": 1231224,
+      "MISMATCH_SCALAR_EPV": 0,
+      "MISMATCH_AUTO_SCALAR": 0,
+      "MISMATCH_AUTO_EPV": 0,
+      "MISMATCH_PY_SCALAR": 0,
+      "MISMATCH_PY_AUTO": 0,
+      "MISMATCH_PY_EPV": 0,
+      "total_cycles": 51012020,
+      "total_retired": 42870958,
+      "auto_cycles": 1966728,
+      "auto_instret": 1231224,
+      "sim_archive": "cifar_sim.json",
+      "sim_source_archive": "03_实验与结果/results/sim/autotile_cifar_compare_autotile.json"
+    },
+    "kws": {
+      "status": "PASS",
+      "samples": 3,
+      "verdict": "PASS",
+      "commit_val": 0,
+      "mismatches": 0,
+      "NSAMP": 3,
+      "AUTO_CYC": 37722,
+      "AUTO_INST": 29850,
+      "MISMATCH": 0,
+      "MISMATCH_SCALAR_AUTO": 0,
+      "MISMATCH_PY_SCALAR": 0,
+      "MISMATCH_PY_AUTO": 0,
+      "total_cycles": 122034,
+      "total_retired": 92578,
+      "auto_cycles": 37722,
+      "auto_instret": 29850,
+      "sim_archive": "kws_sim.json",
+      "sim_source_archive": "03_实验与结果/results/sim/autotile_kws_bench_autotile.json"
+    }
+  },
+  "performance": {
+    "basis": "VERILATOR_CYCLE_MEASURED",
+    "measured": true,
+    "cifar": {
+      "hand_scalar_cycles": 44936900,
+      "hand_epv_cycles": 2270592,
+      "generated_cycles": 1966728,
+      "scalar_vs_hand_epv": 19.791,
+      "scalar_vs_generated": 22.849,
+      "hand_epv_vs_generated": 1.155,
+      "generated_vs_hand_epv": 0.866,
+      "hand_scalar_instret": 38925934,
+      "hand_epv_instret": 1433544,
+      "generated_instret": 1231224
+    },
+    "kws": {
+      "generated_cycles": 37722,
+      "generated_instret": 29850
+    }
+  },
+  "tests": {
+    "pytest_returncode": 0,
+    "command": "python -m pytest 02_验证与工具/tools/autotile/tests -q"
+  },
+  "simulator": {
+    "fingerprint": "41d25f1122ad9e335855a85d0a02e6a208c3f979d859e4afdf118e9f5e9743fa",
+    "n_sources": 13,
+    "exe_sha256": "886b820433583e0df8be2017affd1efae5a1082b5889c97e9afa5787e1d5a47f",
+    "rebuilt": false
+  },
+  "finished_utc": "2026-11-28T13:03:07Z"
+}

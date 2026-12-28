@@ -1,0 +1,9 @@
+%Warning-WIDTHEXPAND: D:/Desktop/全国RISC-V高水平创新及应用大赛-高校赛道/01_项目源库_整合版/rtl\epv32_csr.v:349:49: Operator ASSIGNDLY expects 3 bits on the Assign RHS, but Assign RHS's VARREF 'XS_DIRTY' generates 2 bits.
+                                                                                                                  : ... note: In instance 'epv32_core.u_csr'
+  349 |       if (i_vrf_wr || i_vcfg_wr) mstatus[15:13] <= XS_DIRTY;
+      |                                                 ^~
+                      ... For warning description see https://verilator.org/warn/WIDTHEXPAND?v=5.050
+                      ... Use "/* verilator lint_off WIDTHEXPAND */" and lint_on around source to disable this message.
+- V e r i l a t i o n   R e p o r t: Verilator 5.050 2026-07-01 rev vUNKNOWN-built20260702
+- Verilator: Built from 1.461 MB sources in 17 modules, into 0.704 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.137 s (elab=0.014, cvt=0.066, bld=0.000); cpu 0.000 s on 1 threads; allocated 27.324 MB

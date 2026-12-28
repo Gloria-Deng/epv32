@@ -1,0 +1,179 @@
+{
+  "source": {
+    "name": "NAT2021",
+    "version": "NAT2021-test",
+    "official_project": "https://vision4robotics.github.io/NAT2021/",
+    "official_repo": "https://github.com/vision4robotics/NAT2021",
+    "download_mirror": "https://huggingface.co/datasets/flora67/AirScape-Dataset",
+    "mirror_revision": "a2faf5f4326baa2968a6e6992aa65166b1c59479",
+    "mirror_is_official_release": false
+  },
+  "sequence_count": 5,
+  "frame_count": 12,
+  "vehicle_image_count": 6,
+  "no_vehicle_image_count": 6,
+  "vehicle_count": 24,
+  "car_count": 19,
+  "truck_count": 5,
+  "positive_sequence_count": 3,
+  "negative_sequence_count": 2,
+  "evaluation_method": "pynq_z2",
+  "image_root": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\03_开发复现\\第14天航拍样本_20261208\\final_images",
+  "positive_coverage": {
+    "selected_targets": 4,
+    "vehicle_targets": 24,
+    "selected_and_correct": 4,
+    "missed_targets": 20,
+    "vehicle_images_reported": 4,
+    "vehicle_images_unlocated": 2
+  },
+  "no_vehicle_false_positives": {
+    "production_night": {
+      "total": {
+        "images": 6,
+        "legacy_reports": 0,
+        "located_reports": 0
+      },
+      "road": {
+        "images": 3,
+        "legacy_reports": 0,
+        "located_reports": 0
+      },
+      "nonroad": {
+        "images": 3,
+        "legacy_reports": 0,
+        "located_reports": 0
+      }
+    },
+    "normal_aerial": {
+      "total": {
+        "images": 6,
+        "legacy_reports": 5,
+        "located_reports": 1
+      },
+      "road": {
+        "images": 3,
+        "legacy_reports": 3,
+        "located_reports": 1
+      },
+      "nonroad": {
+        "images": 3,
+        "legacy_reports": 2,
+        "located_reports": 0
+      }
+    }
+  },
+  "false_positive_location": "普通航拍档唯一有效框误报位于 N05005 第0秒帧的背景亮灯建筑，不在前景桥面；不能解释为桥面车辆误判。",
+  "board_evidence": {
+    "inferences": 24,
+    "by_config": {
+      "production_night": 12,
+      "normal_aerial": 12
+    },
+    "clock_mhz": [
+      30.30303
+    ],
+    "errors": []
+  },
+  "configs": {
+    "production_night": {
+      "images": 12,
+      "vehicle_images": 6,
+      "no_vehicle_images": 6,
+      "vehicle_targets": 24,
+      "selected_targets": 4,
+      "selected_and_correct": 4,
+      "vehicle_images_reported": 4,
+      "vehicle_images_unlocated": 2,
+      "legacy_no_vehicle_reports": 0,
+      "located_no_vehicle_reports": 0,
+      "no_vehicle_unlocated": 5,
+      "no_vehicle_unconfirmed": 1
+    },
+    "normal_aerial": {
+      "images": 12,
+      "vehicle_images": 6,
+      "no_vehicle_images": 6,
+      "vehicle_targets": 24,
+      "selected_targets": 4,
+      "selected_and_correct": 4,
+      "vehicle_images_reported": 4,
+      "vehicle_images_unlocated": 2,
+      "legacy_no_vehicle_reports": 5,
+      "located_no_vehicle_reports": 1,
+      "no_vehicle_unlocated": 5,
+      "no_vehicle_unconfirmed": 0
+    }
+  },
+  "all_passed": true,
+  "checks": [
+    {
+      "name": "12 frozen frames",
+      "passed": true
+    },
+    {
+      "name": "6 vehicle and 6 no-vehicle frames",
+      "passed": true
+    },
+    {
+      "name": "5 official sequences",
+      "passed": true
+    },
+    {
+      "name": "3 road and 3 non-road no-vehicle frames",
+      "passed": true
+    },
+    {
+      "name": "24 manual vehicle boxes",
+      "passed": true
+    },
+    {
+      "name": "all frames manually reviewed with context",
+      "passed": true
+    },
+    {
+      "name": "negative frames have no boxes",
+      "passed": true
+    },
+    {
+      "name": "frame SHA-256 values match",
+      "passed": true
+    },
+    {
+      "name": "source video check skipped for frame-only data root",
+      "passed": true
+    },
+    {
+      "name": "manual boxes are inside frame bounds",
+      "passed": true
+    },
+    {
+      "name": "sequence IDs absent from historical manifests",
+      "passed": true
+    },
+    {
+      "name": "evaluation has both configurations",
+      "passed": true
+    },
+    {
+      "name": "evaluation has no errors",
+      "passed": true
+    },
+    {
+      "name": "normal road entry class used",
+      "passed": true
+    },
+    {
+      "name": "board evaluation completed",
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "UAVDark135 官方百度分享需要图形验证码，本轮未绕过，最终使用 NAT2021 二次镜像。",
+    "AirScape 是二次镜像，不是官方新发布；固定 revision a2faf5f4326baa2968a6e6992aa65166b1c59479，镜像元数据标注 MIT，原始数据集许可未单独核实。",
+    "NAT2021 是单目标跟踪基准，本任务没有把跟踪框当检测真值；24 个框来自整帧和前后文人工复核，只覆盖可辨识车辆。",
+    "6 张无车图分为 3 张夜间桥梁路面远景和 3 张园区步道；N05005 的 3 张桥梁图很暗，置信度为中等。道路与步道误报分别统计。",
+    "正式定位在 N01006 的两帧未检出车辆，板端评估的有车目标覆盖较低；不能据此宣称道路模型已解决夜间航拍漏检。",
+    "样本只有 5 个序列、12 帧，道路负样本只有 3 帧且很暗；不能据此估计稳定的跨序列误报率。"
+  ]
+}

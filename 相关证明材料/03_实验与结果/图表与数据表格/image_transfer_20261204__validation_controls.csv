@@ -1,0 +1,6 @@
+method,correct,total,replays
+single,2440,4000,0
+release,2494,4000,2152
+dual,2543,4000,2152
+fixed_first,2530,4000,2152
+fixed_mirror,2531,4000,2152

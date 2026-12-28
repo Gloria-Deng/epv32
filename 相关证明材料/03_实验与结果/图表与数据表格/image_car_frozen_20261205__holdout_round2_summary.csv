@@ -1,0 +1,6 @@
+label,images,baseline_correct,candidate_correct,changed_predictions
+automobile,256,75,75,1
+cat,256,76,76,0
+dog,256,55,55,0
+truck,256,93,93,0
+all,1024,299,299,1

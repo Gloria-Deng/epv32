@@ -1,0 +1,11 @@
+=== 1) 现实侧 A/B: 把 misalign_bisect 那一条从登记表里抹掉 ===
+INJECT dropped=results/sim/misalign_bisect.json rc=1 verdict=HIST_ARCHIVE_FAIL objects=176 current=149 historical=10 unsigned=17 cited_unsigned=13 weak_heads=1 registered=22 unregistered=1 bogus=0 problems=1
+EXPECT rc!=0 且 HIST_ARCHIVE_FAIL 且 problems>=1: got rc=1 OK
+RESTORED sha_equal=True (before=7e329911ad72 after=7e329911ad72)
+AFTER_RESTORE rc=0 verdict=HIST_ARCHIVE_OK objects=176 current=149 historical=10 unsigned=17 cited_unsigned=13 weak_heads=1 registered=23 unregistered=0 bogus=0 problems=0
+
+=== 2) 接线验收: 只跑 pair_gates 那一格 ===
+STEP_LINE PASS  pair_gates       {"official_coverage_total": 33, "official_coverage_covered": 31, "official_coverage_declared": 2, "official_coverage_fixture": "7/7", "official_covera
+STEP_LINE MATRIX  1/6  all_green=False  -> results/matrix_subset.json
+SUBSET_WRAPPER_RC=1 (子趟非零是设计如此, 不作结论)
+VERDICT pair_gates 行是否 PASS: True

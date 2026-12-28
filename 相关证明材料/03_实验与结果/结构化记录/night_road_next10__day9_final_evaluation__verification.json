@@ -1,0 +1,170 @@
+{
+  "status": "pass",
+  "checks": {
+    "formal_locator_unchanged": true,
+    "formal_classifier_unchanged": true,
+    "formal_head_unchanged": true,
+    "formal_firmware_unchanged": true,
+    "formal_generated_c_unchanged": true,
+    "mio_tar_unchanged": true,
+    "traffic_photos_unchanged": true,
+    "traffic_json_count_unchanged": true,
+    "no_new_no_vehicle_labels": true,
+    "formal_road_counts": true,
+    "formal_night_counts": true,
+    "retained_base_counts": true,
+    "chip_23645_unchanged": true,
+    "chip_333_unchanged": true,
+    "no_combo_adopted": true,
+    "kernel_candidate_rejected": true
+  },
+  "failed_checks": [],
+  "new_independent_night_groups": 0,
+  "new_confirmed_no_vehicle_images": 0,
+  "new_kernel_adopted": false,
+  "new_road_model_adopted": false,
+  "full_board_regression_required": false,
+  "reason": "No formal model, locator, firmware, kernel, or raw road data changed after the accepted baseline.",
+  "formal_road": {
+    "overall": {
+      "targets": 182,
+      "with_suitable_candidate": 56,
+      "selected": 37,
+      "selected_and_correct": 10,
+      "selected_another": 30,
+      "returned_full_image": 80,
+      "known_box_correct": 29
+    },
+    "by_source": {
+      "mio": {
+        "targets": 108,
+        "with_suitable_candidate": 47,
+        "selected": 32,
+        "selected_and_correct": 10,
+        "selected_another": 14,
+        "returned_full_image": 36,
+        "known_box_correct": 29
+      },
+      "traffic": {
+        "targets": 74,
+        "with_suitable_candidate": 9,
+        "selected": 5,
+        "selected_and_correct": 0,
+        "selected_another": 16,
+        "returned_full_image": 44,
+        "known_box_correct": 0
+      }
+    },
+    "by_date": {
+      "unknown": {
+        "targets": 108,
+        "with_suitable_candidate": 47,
+        "selected": 32,
+        "selected_and_correct": 10,
+        "selected_another": 14,
+        "returned_full_image": 36,
+        "known_box_correct": 29
+      },
+      "2023-10-27": {
+        "targets": 15,
+        "with_suitable_candidate": 0,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "selected_another": 0,
+        "returned_full_image": 15,
+        "known_box_correct": 0
+      },
+      "2023-11-01": {
+        "targets": 59,
+        "with_suitable_candidate": 9,
+        "selected": 5,
+        "selected_and_correct": 0,
+        "selected_another": 16,
+        "returned_full_image": 29,
+        "known_box_correct": 0
+      }
+    },
+    "by_class": {
+      "car": {
+        "targets": 98,
+        "with_suitable_candidate": 43,
+        "selected": 30,
+        "selected_and_correct": 8,
+        "selected_another": 12,
+        "returned_full_image": 42,
+        "known_box_correct": 20
+      },
+      "truck": {
+        "targets": 84,
+        "with_suitable_candidate": 13,
+        "selected": 7,
+        "selected_and_correct": 2,
+        "selected_another": 18,
+        "returned_full_image": 38,
+        "known_box_correct": 9
+      }
+    },
+    "frame_errors": {
+      "candidates": 2985,
+      "unmatched_candidates": 1706,
+      "locator_found_frames": 89,
+      "returned_full_image_frames": 63
+    },
+    "timing_ms": {
+      "image_load_ms": {
+        "median": 4.434000002220273,
+        "p95": 42.65496002044528
+      },
+      "yolox_forward_ms": {
+        "median": 11.987149948254228,
+        "p95": 20.900785003323108
+      },
+      "classifier_and_crop_ms": {
+        "median": 0.7467499817721546,
+        "p95": 0.8583049639128149
+      },
+      "repeated_total_ms": {
+        "median": 12.72475003497675,
+        "p95": 21.692370006348938
+      },
+      "cold_total_ms": {
+        "median": 17.12749997386709,
+        "p95": 64.52860499266535
+      }
+    }
+  },
+  "formal_chip": {
+    "eight_sources": {
+      "rows": 23645,
+      "score_and_decision_columns": 38,
+      "mismatches": 0,
+      "first_mismatch": null,
+      "accuracy_old": 12863,
+      "accuracy_new": 12863,
+      "mean_image_cycles_old": 36603.58,
+      "mean_image_cycles_new": 36511.58,
+      "p95_image_cycles_old": 36608.0,
+      "p95_image_cycles_new": 36516.0,
+      "mean_conv2_old": 19227,
+      "mean_conv2_new": 19135,
+      "mirror_rows_old": 0,
+      "mirror_rows_new": 0
+    },
+    "fixed_333": {
+      "rows": 333,
+      "score_and_decision_columns": 38,
+      "mismatches": 0,
+      "first_mismatch": null,
+      "accuracy_old": 13,
+      "accuracy_new": 13,
+      "mean_image_cycles_old": 36603.32,
+      "mean_image_cycles_new": 36511.32,
+      "p95_image_cycles_old": 36606.0,
+      "p95_image_cycles_new": 36514.0,
+      "mean_conv2_old": 19227,
+      "mean_conv2_new": 19135,
+      "mirror_rows_old": 0,
+      "mirror_rows_new": 0
+    }
+  }
+}

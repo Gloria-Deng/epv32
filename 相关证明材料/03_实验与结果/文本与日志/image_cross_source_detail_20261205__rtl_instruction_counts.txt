@@ -1,0 +1,19 @@
+10x10 before
+Conv2 cycles=15678 weight_words=3456 other_words=112 vector_words=3568 VMAC4=5184 vector_busy=4460 LVB_busy=4460 VMAC4_busy=0
+conv2 activation_reads=1920 scalar_other_reads=10 multiplier_words=16
+conv2 activation_counts branches=132 addi=1135
+
+10x10 paired
+Conv2 cycles=15438 weight_words=3456 other_words=112 vector_words=3568 VMAC4=5184 vector_busy=4460 LVB_busy=4460 VMAC4_busy=0
+conv2 activation_reads=1920 scalar_other_reads=10 multiplier_words=16
+conv2 activation_counts branches=84 addi=1087
+
+12x12 before
+Conv2 cycles=28133 weight_words=6336 other_words=192 vector_words=6528 VMAC4=9216 vector_busy=8160 LVB_busy=8160 VMAC4_busy=0
+conv2 activation_reads=3456 scalar_other_reads=12 multiplier_words=16
+conv2 activation_counts branches=228 addi=2017
+
+12x12 paired
+Conv2 cycles=27733 weight_words=6336 other_words=192 vector_words=6528 VMAC4=9216 vector_busy=8160 LVB_busy=8160 VMAC4_busy=0
+conv2 activation_reads=3456 scalar_other_reads=12 multiplier_words=16
+conv2 activation_counts branches=148 addi=1937

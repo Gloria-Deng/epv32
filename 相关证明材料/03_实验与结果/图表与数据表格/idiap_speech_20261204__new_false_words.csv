@@ -1,0 +1,84 @@
+﻿change,room,recording,fire_ms,acoustic_peak_ms,nearby_word,word_start_ms,word_end_ms,concurrent_words,words_in_window,original_yes_margin,retrained_yes_margin
+added,Edinburgh,ES2009a.Mix-Headset,162500,162250,yeah,161690,162020,2,like it yeah yeah yeah exactly,2,6
+added,Edinburgh,ES2009a.Mix-Headset,658500,658500,of,658120,658240,2,listening to of yeah course yeah,7,9
+added,Edinburgh,ES2009a.Mix-Headset,748000,748000,were,747580,747650,1,world yeah as we were discussing,4,7
+added,Edinburgh,ES2009a.Mix-Headset,982750,982750,yeah,982250,983240,1,yeah,6,4
+added,Edinburgh,ES2009a.Mix-Headset,1048000,1048000,a,1047220,1047680,1,a just true a yeah,3,7
+added,Edinburgh,ES2009a.Mix-Headset,1103000,1103000,n_t_s_c_,1102160,1102810,1,pal n_t_s_c_ region,1,4
+added,Edinburgh,ES2009a.Mix-Headset,1109750,1109750,okay,1109700,1109970,2,has a p_d_a_ okay,0,5
+removed,Edinburgh,ES2009a.Mix-Headset,1048250,1048250,a,1047220,1047680,1,true a yeah,6,3
+added,Edinburgh,ES2009a.Array1-01,679500,679500,yeah,678650,679220,1,but really what yeah part um,6,5
+added,Edinburgh,ES2009a.Array1-01,732000,732000,yeah,731600,731880,2,actually if you want to get real yeah specific my grandparents,3,6
+added,Edinburgh,ES2009a.Array1-01,748000,747750,we,747490,747580,2,world yeah as we were discussing,2,4
+added,Edinburgh,ES2009a.Array1-01,1173750,1173500,yeah,1173140,1173440,3,plate yeah yeah yeah,3,6
+removed,Edinburgh,ES2009a.Array1-01,162500,162500,yeah,162020,162230,2,like yeah yeah yeah exactly,7,4
+added,Idiap,IS1001a.Mix-Headset,144500,144500,yeah,143560,143880,0,soon yeah,8,10
+added,Idiap,IS1001a.Mix-Headset,306500,306500,to,306260,306360,1,sorry you have to imagine,2,4
+added,Idiap,IS1001a.Mix-Headset,466000,466000,yeah,465630,465880,1,yeah if,4,5
+added,Idiap,IS1001a.Mix-Headset,478500,478500,yeah,477800,478150,1,on all yeah you,7,7
+added,Idiap,IS1001a.Mix-Headset,665250,665250,yeah,664870,665780,1,case yeah,5,8
+removed,Idiap,IS1001a.Mix-Headset,306750,306250,you,306010,306100,1,sorry you have,3,3
+removed,Idiap,IS1001a.Mix-Headset,478250,478250,yeah,477800,478150,1,on defined at all yeah you,8,6
+added,Idiap,IS1001a.Array1-01,478250,478250,yeah,477800,478150,1,on defined at all yeah you,4,8
+added,Idiap,IS1001a.Array1-01,665500,665500,yeah,664870,665780,1,yeah,8,8
+added,Idiap,IS1001a.Array1-01,754750,754750,to,754420,754560,1,who's yeah we have to ask,8,7
+removed,Idiap,IS1001a.Array1-01,114750,114500,have,114070,114220,1,discuss if we have few,4,5
+removed,Idiap,IS1001a.Array1-01,478500,478500,yeah,477800,478150,1,on all yeah you,7,7
+removed,Idiap,IS1001a.Array1-01,754500,754500,we,754130,754290,1,budget who's yeah we have to,9,5
+added,Idiap,IS1004c.Mix-Headset,777500,777500,yeah,776840,777350,1,something yeah so actually,7,8
+added,Idiap,IS1004c.Mix-Headset,814250,814250,yeah,813710,814240,1,uh pointless yeah yeah comp,8,6
+added,Idiap,IS1004c.Mix-Headset,891750,891750,so,891510,891600,1,um yeah so if we,0,5
+added,Idiap,IS1004c.Mix-Headset,1147250,1147250,even,1146780,1147080,1,is you know even if we,4,4
+added,Idiap,IS1004c.Mix-Headset,2051000,2051000,have,2050700,2050840,2,here and and you have two wheels,4,8
+added,Idiap,IS1004c.Mix-Headset,2075750,2075500,yeah,2075160,2075410,1,yeah,4,7
+added,Idiap,IS1004c.Mix-Headset,2218000,2218000,that,2217920,2218030,2,prototypes n if if that,4,9
+removed,Idiap,IS1004c.Mix-Headset,323250,323000,yeah,321250,322640,1,yeah yeah,6,3
+removed,Idiap,IS1004c.Mix-Headset,337500,337500,um,336900,338060,1,um,0,-3
+removed,Idiap,IS1004c.Mix-Headset,1250000,1250000,yeah,1247960,1249700,2,yeah yeah so,9,7
+removed,Idiap,IS1004c.Mix-Headset,1548250,1548250,hear,1547700,1547940,1,then you may not hear the,8,6
+removed,Idiap,IS1004c.Mix-Headset,2230750,2230750,we'll,2230100,2230280,1,much we'll see,4,4
+added,Idiap,IS1004c.Array1-01,1765750,1765500,idea,1765000,1765380,1,of the idea of,-1,2
+added,Idiap,IS1004c.Array1-01,1913500,1913500,yeah,1912770,1913210,1,yeah so,5,6
+added,Idiap,IS1004c.Array1-01,2044250,2044000,maybe,2043170,2043400,1,have yeah maybe here,6,6
+removed,Idiap,IS1004c.Array1-01,2198250,2198250,really,2197550,2197790,1,and that's really uh,5,3
+added,ICSI Berkeley,Bro017.Mix-Headset,35000,34500,o,34220,34320,2,that would be great uh and o,5,5
+added,ICSI Berkeley,Bro017.Mix-Headset,316750,316750,are,316470,316590,1,for two years we are fighting,6,4
+added,ICSI Berkeley,Bro017.Mix-Headset,659500,659500,but,659325,659435,2,sound familiar i but yeah i,8,9
+added,ICSI Berkeley,Bro017.Mix-Headset,812000,811750,in,811292,811552,1,energy yeah in that band,6,8
+added,ICSI Berkeley,Bro017.Mix-Headset,993500,993500,yeah,993190,993450,1,yeah,4,9
+added,ICSI Berkeley,Bro017.Mix-Headset,1144250,1144250,yet,1143780,1144150,2,better yet yeah,4,6
+added,ICSI Berkeley,Bro017.Mix-Headset,1366000,1366000,yeah,1365670,1365930,2,recognition system c yeah and uh,7,8
+added,ICSI Berkeley,Bro017.Mix-Headset,1936250,1936250,yeah,1935860,1936050,2,think you yeah uh i yeah think have,4,8
+added,ICSI Berkeley,Bro017.Mix-Headset,2185250,2185250,you,2184930,2185050,1,is you train,8,12
+added,ICSI Berkeley,Bro017.Mix-Headset,2339750,2339500,yeah,2339320,2339510,1,yeah yeah,9,8
+added,ICSI Berkeley,Bro017.Mix-Headset,2433500,2433500,yeah,2432910,2433240,3,recognitions testing yeah yeah actually you you,7,9
+added,ICSI Berkeley,Bro017.Mix-Headset,2489750,2489750,then,2489360,2489510,1,cycles we yeah used then you are,7,10
+added,ICSI Berkeley,Bro017.Mix-Headset,2823000,2823000,actually,2822840,2823210,1,nowadays yeah actually,4,6
+added,ICSI Berkeley,Bro017.Mix-Headset,2828250,2828250,is,2827810,2828030,1,is the,-1,5
+added,ICSI Berkeley,Bro017.Mix-Headset,2844750,2844750,yeah,2844480,2844750,1,easier yeah yeah,8,8
+added,ICSI Berkeley,Bro017.Mix-Headset,2849000,2849000,yeah,2848700,2848910,2,something yeah yeah that would,5,12
+removed,ICSI Berkeley,Bro017.Mix-Headset,659750,659500,but,659325,659435,2,sound familiar i but yeah i,8,9
+removed,ICSI Berkeley,Bro017.Mix-Headset,993750,993250,yeah,993190,993450,1,here yeah,4,1
+removed,ICSI Berkeley,Bro017.Mix-Headset,1516250,1516250,is,1515600,1515820,0,yes which is,8,5
+removed,ICSI Berkeley,Bro017.Mix-Headset,1561500,1561500,yeah,1560980,1561300,1,yeah,6,5
+removed,ICSI Berkeley,Bro017.Mix-Headset,2238750,2238500,yeah,2237870,2238080,0,yeah yeah,8,2
+removed,ICSI Berkeley,Bro017.Mix-Headset,2339500,2339500,yeah,2339320,2339510,1,yeah yeah,9,8
+removed,ICSI Berkeley,Bro017.Mix-Headset,2828500,2828500,the,2828090,2828370,1,is the um,8,6
+removed,ICSI Berkeley,Bro017.Mix-Headset,2844500,2844500,yeah,2843800,2844290,1,much yeah easier yeah yeah,7,5
+added,ICSI Berkeley,Bed011.Mix-Headset,609000,608750,yeah,608320,608460,1,to yeah tricky,1,10
+added,ICSI Berkeley,Bed011.Mix-Headset,758500,758500,d,757994,758374,1,contribute to the d and,5,6
+added,ICSI Berkeley,Bed011.Mix-Headset,930750,930500,if,930180,930510,1,if,10,9
+added,ICSI Berkeley,Bed011.Mix-Headset,1214000,1214000,yeah,1213630,1213850,1,spot yeah but,3,5
+added,ICSI Berkeley,Bed011.Mix-Headset,1894250,1894250,immediately,1893550,1894380,1,immediately,3,5
+added,ICSI Berkeley,Bed011.Mix-Headset,1906750,1906750,idea,1906030,1906470,1,th the idea of,4,7
+added,ICSI Berkeley,Bed011.Mix-Headset,2868750,2868750,well,2868400,2868660,1,is is well,3,6
+added,ICSI Berkeley,Bed011.Mix-Headset,2937000,2937000,idea,2935850,2936420,1,idea is,8,12
+added,ICSI Berkeley,Bed011.Mix-Headset,3017500,3017500,be,3017070,3017200,1,uh be able to,4,5
+added,ICSI Berkeley,Bed011.Mix-Headset,3195000,3195000,the,3194460,3194770,1,s when is the uh santa,5,7
+removed,ICSI Berkeley,Bed011.Mix-Headset,385500,385500,is,385087,385377,1,did is to lay,10,6
+removed,ICSI Berkeley,Bed011.Mix-Headset,930500,930500,if,930180,930510,1,if,10,9
+removed,ICSI Berkeley,Bed011.Mix-Headset,947250,947250,and,946657,947847,1,and,1,-4
+removed,ICSI Berkeley,Bed011.Mix-Headset,975500,975250,easier,974372,975152,1,be easier,5,3
+removed,ICSI Berkeley,Bed011.Mix-Headset,1496500,1496500,if,1496130,1496310,1,if you if you can,4,4
+removed,ICSI Berkeley,Bed011.Mix-Headset,1911500,1911500,yeah,1911140,1911290,2,or yeah whatever ok yeah probably,9,8
+removed,ICSI Berkeley,Bed011.Mix-Headset,2936750,2936750,idea,2935850,2936420,1,the idea is,4,0

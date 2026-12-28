@@ -1,0 +1,9 @@
+EPV32 FCLK0=30.303 MHz
+Firmware image10: ARM 3.467 ms, computer 11.900 ms (switch and result)
+{"input": "deer_test26.png", "model": "image10", "label": "deer", "passes": 1, "cycles": 34563, "scores": [-44, -47, -13, 1, 19, -10, -1, 2, -56, -29], "elapsed_ms": 20.656}
+Firmware kws: ARM 0.117 ms, computer 5.514 ms (switch and result)
+{"input": "004ae714_nohash_0.wav", "model": "kws", "label": "yes", "passes": 1, "cycles": 39196, "scores": [-9, -8, 0, -4, -14, -17, -5, -8, -9, 2, -19, -3], "elapsed_ms": 14.475}
+Firmware image10: ARM 0.116 ms, computer 5.411 ms (switch and result)
+{"input": "deer_test26.png", "model": "image10", "label": "deer", "passes": 1, "cycles": 34563, "scores": [-44, -47, -13, 1, 19, -10, -1, 2, -56, -29], "elapsed_ms": 5.883}
+Speech Commands: 3668/4890 correct, 58680 scores verified, 39196 median cycles, 39196 p95 cycles, 15.646 s (312.53 clips/s)
+Up to 16 per send, from submission to reply: median 23.237 ms, p95 39.984 ms

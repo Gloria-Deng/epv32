@@ -1,0 +1,70 @@
+{
+  "status": "PASS",
+  "targets": 333,
+  "prediction_rows": 999,
+  "variants": {
+    "exact_bbox": {
+      "int8_shape": [
+        333,
+        12,
+        12,
+        3
+      ],
+      "rgb_shape": [
+        333,
+        32,
+        32,
+        3
+      ],
+      "scores_shape": [
+        333,
+        10
+      ],
+      "correct": 15
+    },
+    "pixel_training_1p24": {
+      "int8_shape": [
+        333,
+        12,
+        12,
+        3
+      ],
+      "rgb_shape": [
+        333,
+        32,
+        32,
+        3
+      ],
+      "scores_shape": [
+        333,
+        10
+      ],
+      "correct": 27
+    },
+    "aerial_region": {
+      "int8_shape": [
+        333,
+        12,
+        12,
+        3
+      ],
+      "rgb_shape": [
+        333,
+        32,
+        32,
+        3
+      ],
+      "scores_shape": [
+        333,
+        10
+      ],
+      "correct": 28
+    }
+  },
+  "exact_crop_rebuild_mismatches": [],
+  "exact_network_a0_matches_saved_int8": true,
+  "exact_network_scores_match_saved_scores": true,
+  "csv_score_prediction_hash_checks": true,
+  "group_totals_and_correct_counts": true,
+  "review_panels": 20
+}

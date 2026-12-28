@@ -1,0 +1,293 @@
+partition,photo,group,road_and_time,label,area,default_prediction,outdoor_prediction,road_rows_prediction,small_base_prediction,small_ordinary_prediction,small_teachers_prediction,road_ordinary_prediction,road_teachers_prediction
+holdout,c9197398-2fea0795.jpg,c9197398,city street / daytime,9,0.10950566516161878,truck,truck,truck,truck,truck,truck,truck,truck
+holdout,b94a9ed0-08112e6a.jpg,b94a9ed0,city street / daytime,9,0.052035302733436366,deer,truck,truck,airplane,truck,truck,truck,truck
+holdout,b8c1f257-22c2b2cc.jpg,b8c1f257,city street / night,9,0.3141836555440575,cat,cat,cat,cat,automobile,truck,automobile,cat
+holdout,bf183e49-9965b6a6.jpg,bf183e49,city street / night,9,0.06839925304304309,cat,cat,frog,cat,automobile,automobile,automobile,automobile
+holdout,c76fbaa1-990ee15a.jpg,c76fbaa1,highway / daytime,9,0.10444471424906684,ship,automobile,automobile,ship,automobile,automobile,automobile,automobile
+holdout,c4aa9a10-9e10483d.jpg,c4aa9a10,highway / daytime,9,0.02907878858282536,ship,truck,truck,ship,truck,truck,truck,truck
+holdout,c3968de8-21d6c364.jpg,c3968de8,highway / night,9,0.008828541431026501,cat,cat,cat,cat,automobile,truck,automobile,cat
+holdout,b2edfbf5-544c4e6e.jpg,b2edfbf5,residential / daytime,9,0.22557097925140845,truck,automobile,automobile,truck,automobile,automobile,automobile,automobile
+holdout,b2f4a409-5ddff11a.jpg,b2f4a409,residential / daytime,9,0.018518666251281644,airplane,truck,truck,ship,automobile,automobile,truck,truck
+holdout,b6db6674-74fe17d1.jpg,b6db6674,city street / daytime,9,0.116478448416277,horse,cat,truck,truck,truck,truck,truck,truck
+holdout,c0fb59eb-895d806d.jpg,c0fb59eb,city street / daytime,9,0.048998863648443594,truck,automobile,truck,ship,truck,truck,automobile,automobile
+holdout,c76e42a3-dac435c3.jpg,c76e42a3,city street / night,9,0.14061170460469236,cat,cat,cat,cat,automobile,automobile,automobile,automobile
+holdout,c8e79c93-00e1d82a.jpg,c8e79c93,city street / night,9,0.05153158164346269,cat,cat,cat,cat,truck,truck,automobile,truck
+holdout,ba5516aa-14ba6efa.jpg,ba5516aa,highway / daytime,9,0.30778946293632403,automobile,airplane,automobile,automobile,automobile,automobile,automobile,automobile
+holdout,c38bdba6-cb18e83a.jpg,c38bdba6,highway / daytime,9,0.019693383662415447,ship,truck,truck,ship,truck,truck,truck,truck
+holdout,b46efeed-4e09d4a1.jpg,b46efeed,highway / night,9,0.03950070482732497,cat,cat,cat,cat,truck,truck,automobile,cat
+holdout,c5a4ccc0-87c6df6e.jpg,c5a4ccc0,city street / daytime,9,0.08746039024886161,horse,dog,truck,airplane,automobile,automobile,automobile,automobile
+holdout,c1d63428-737aac1d.jpg,c1d63428,city street / daytime,9,0.013781236673106477,truck,truck,truck,truck,truck,truck,truck,truck
+holdout,b997ec7a-af29d0ca.jpg,b997ec7a,city street / night,9,0.13719733588174723,deer,cat,automobile,cat,automobile,automobile,automobile,automobile
+holdout,b38e631d-e2d95e18.jpg,b38e631d,city street / night,9,0.06801070022005498,cat,cat,automobile,cat,automobile,truck,automobile,automobile
+holdout,c897cc2b-4104fbc7.jpg,c897cc2b,highway / daytime,9,0.1036009315560387,ship,truck,truck,ship,truck,truck,truck,truck
+holdout,c1fa7950-56a78519.jpg,c1fa7950,highway / daytime,9,0.04204564475609754,ship,ship,ship,ship,ship,ship,automobile,ship
+holdout,c6148dad-32f6f2b2.jpg,c6148dad,city street / daytime,9,0.10185410831710519,airplane,truck,truck,ship,truck,truck,truck,truck
+holdout,c350632d-75a312d1.jpg,c350632d,city street / daytime,9,0.020814001753706343,airplane,airplane,ship,ship,automobile,automobile,truck,truck
+holdout,c003e0c6-ed98cc51.jpg,c003e0c6,city street / night,9,0.2521890490532636,deer,cat,automobile,deer,automobile,automobile,automobile,automobile
+holdout,c5568343-87284a3a.jpg,c5568343,city street / night,9,0.03029688999280795,cat,cat,automobile,cat,automobile,truck,automobile,automobile
+holdout,bc4712a2-b5a5966b.jpg,bc4712a2,highway / daytime,9,0.06098823128027477,horse,airplane,airplane,horse,truck,automobile,airplane,airplane
+holdout,b43eb946-c0cad251.jpg,b43eb946,city street / daytime,9,0.1627959758925967,truck,truck,truck,truck,truck,truck,truck,truck
+holdout,c4a19ba6-0d09788f.jpg,c4a19ba6,city street / daytime,9,0.040537052816977046,ship,truck,truck,ship,truck,truck,truck,truck
+holdout,b6b9069a-4908df6a.jpg,b6b9069a,city street / night,9,0.16821745612242348,horse,cat,cat,cat,truck,cat,truck,cat
+holdout,c1059f09-10ccdbd4.jpg,c1059f09,city street / night,9,0.023055421871841852,horse,cat,automobile,automobile,automobile,automobile,automobile,automobile
+holdout,bb5d0b6a-99b062c6.jpg,bb5d0b6a,highway / daytime,9,0.013192608577985774,airplane,airplane,airplane,airplane,automobile,automobile,truck,airplane
+holdout,ba893ca0-7ad6a523.jpg,ba893ca0,city street / daytime,9,0.27032426155662903,truck,truck,automobile,automobile,automobile,automobile,automobile,automobile
+holdout,bc3edef9-98053500.jpg,bc3edef9,city street / daytime,9,0.0373489220439329,truck,truck,truck,truck,truck,truck,truck,truck
+holdout,c75e23fe-fbadb3fa.jpg,c75e23fe,city street / night,9,0.013111306245232096,deer,frog,truck,deer,automobile,automobile,automobile,truck
+holdout,b1df722f-57d21f3f.jpg,b1df722f,highway / daytime,9,0.01301420165877932,airplane,ship,ship,airplane,truck,automobile,automobile,automobile
+holdout,c53986c1-9107e7a9.jpg,c53986c1,city street / daytime,9,0.20157137721038235,airplane,ship,truck,truck,truck,truck,truck,truck
+holdout,b4f4e648-58e39e89.jpg,b4f4e648,city street / daytime,9,0.03949268336707226,ship,cat,cat,cat,cat,cat,truck,ship
+holdout,c690ecdd-50b666c1.jpg,c690ecdd,city street / night,9,0.1758507697200465,cat,cat,cat,cat,automobile,automobile,automobile,automobile
+holdout,c6ed0e98-491efc53.jpg,c6ed0e98,city street / night,9,0.041890811588561436,cat,cat,automobile,cat,truck,truck,automobile,automobile
+holdout,bda1cdfa-5da26736.jpg,bda1cdfa,highway / daytime,9,0.047744095880271786,truck,truck,truck,truck,truck,truck,truck,truck
+holdout,c9a3a466-84e613da.jpg,c9a3a466,city street / daytime,9,0.2626684061560104,truck,airplane,truck,airplane,automobile,truck,truck,truck
+holdout,b85f5cc9-44db10f1.jpg,b85f5cc9,city street / daytime,9,0.05355170542166925,airplane,airplane,truck,airplane,automobile,truck,truck,truck
+holdout,c76141d9-21508c56.jpg,c76141d9,city street / night,9,0.12884887725351243,automobile,automobile,automobile,automobile,automobile,automobile,automobile,automobile
+holdout,ca1a87ef-783b4ceb.jpg,ca1a87ef,city street / night,9,0.015376956711478283,cat,cat,cat,cat,automobile,cat,automobile,cat
+holdout,c4130097-887da34f.jpg,c4130097,highway / daytime,9,0.013341787619793282,horse,horse,horse,horse,horse,horse,truck,truck
+holdout,be93769c-354d1d72.jpg,be93769c,city street / daytime,9,0.08292393459147104,truck,truck,truck,truck,truck,truck,automobile,automobile
+holdout,c8f61b8f-81c16429.jpg,c8f61b8f,city street / daytime,9,0.010143423004928475,ship,ship,truck,ship,ship,ship,automobile,airplane
+holdout,b9d11a21-9cc4a8bb.jpg,b9d11a21,city street / night,9,0.07273732765988081,cat,cat,cat,cat,truck,truck,automobile,automobile
+holdout,b3eafc22-1064ce9e.jpg,b3eafc22,highway / daytime,9,0.03218392563755957,ship,automobile,automobile,ship,ship,ship,automobile,automobile
+holdout,bdabbd46-59d2ac28.jpg,bdabbd46,city street / daytime,9,0.4196493843778761,truck,truck,truck,truck,truck,truck,truck,truck
+holdout,b31c98f7-a342fff6.jpg,b31c98f7,city street / daytime,9,0.04364330031896302,truck,truck,truck,truck,truck,truck,truck,truck
+holdout,ca098890-0947e76a.jpg,ca098890,city street / night,9,0.01584590532678323,cat,cat,cat,horse,automobile,automobile,automobile,automobile
+holdout,c3a94f80-27e0d36a.jpg,c3a94f80,highway / daytime,9,0.05183147131235271,ship,ship,ship,ship,truck,ship,ship,ship
+holdout,c49c1308-71384f70.jpg,c49c1308,city street / daytime,9,0.07842643799720617,cat,cat,truck,ship,automobile,truck,truck,truck
+holdout,b84da41b-fe80f694.jpg,b84da41b,city street / daytime,9,0.0602941345770699,airplane,airplane,airplane,airplane,automobile,automobile,airplane,airplane
+holdout,c1675e95-6e450bc4.jpg,c1675e95,city street / night,9,0.01640764498288185,deer,cat,cat,cat,cat,cat,automobile,cat
+holdout,c58a9085-abc0c295.jpg,c58a9085,highway / daytime,9,0.018944566496410544,ship,ship,truck,ship,automobile,automobile,truck,automobile
+holdout,b415973a-b39bd6de.jpg,b415973a,city street / daytime,9,0.2926642435309432,truck,truck,truck,truck,truck,truck,truck,truck
+holdout,bc140c47-7caca472.jpg,bc140c47,city street / daytime,9,0.029093563122480303,ship,ship,ship,ship,truck,ship,ship,ship
+holdout,b8ab4367-297944fb.jpg,b8ab4367,city street / night,9,0.054501921586935335,cat,cat,automobile,cat,automobile,automobile,automobile,automobile
+holdout,b61a8404-29009d48.jpg,b61a8404,highway / daytime,9,0.020468178011878838,ship,ship,truck,ship,truck,truck,truck,ship
+holdout,c0da399b-afffb28c.jpg,c0da399b,city street / daytime,9,0.13916200214116686,truck,truck,truck,truck,truck,truck,truck,truck
+holdout,c59500f0-d3272eb4.jpg,c59500f0,city street / daytime,9,0.03064030193238882,cat,cat,cat,cat,cat,cat,cat,cat
+holdout,bd1493ce-17a1f286.jpg,bd1493ce,highway / daytime,9,0.05891438701888506,automobile,automobile,automobile,automobile,automobile,automobile,automobile,automobile
+holdout,bac391de-5885bad6.jpg,bac391de,city street / daytime,9,0.09711900691410853,ship,automobile,automobile,ship,automobile,automobile,automobile,automobile
+holdout,b24071b8-b3ee1196.jpg,b24071b8,city street / daytime,9,0.06659930146047048,truck,airplane,airplane,truck,truck,truck,automobile,automobile
+holdout,b77f3729-fcbf9b93.jpg,b77f3729,highway / daytime,9,0.021650428629167502,truck,airplane,airplane,airplane,truck,truck,automobile,automobile
+holdout,c6da617f-f5c8afd5.jpg,c6da617f,city street / daytime,9,0.1717378447095939,cat,cat,cat,cat,cat,cat,cat,cat
+holdout,bb69d2b0-fc67c3d9.jpg,bb69d2b0,city street / daytime,9,0.07378262213935893,ship,ship,ship,ship,truck,truck,automobile,automobile
+holdout,b4aa2f44-0c91b13d.jpg,b4aa2f44,highway / daytime,9,0.024363264190107158,cat,cat,truck,cat,automobile,automobile,truck,truck
+holdout,b9f22148-bb552f30.jpg,b9f22148,city street / daytime,9,0.11215806628181262,truck,truck,truck,automobile,automobile,automobile,truck,truck
+holdout,bea74140-801c009e.jpg,bea74140,city street / daytime,9,0.01881823673683509,airplane,truck,truck,truck,truck,truck,truck,truck
+holdout,bf76fa8e-889c317d.jpg,bf76fa8e,highway / daytime,9,0.020429327454621546,automobile,ship,truck,ship,automobile,automobile,automobile,automobile
+holdout,b41d71c1-47e43030.jpg,b41d71c1,city street / daytime,9,0.09604798546666726,automobile,truck,automobile,airplane,automobile,automobile,automobile,automobile
+holdout,b3d6c39a-07f81865.jpg,b3d6c39a,city street / daytime,9,0.017359831677158606,automobile,automobile,automobile,airplane,automobile,automobile,automobile,automobile
+holdout,c53941d4-889b2e48.jpg,c53941d4,highway / daytime,9,0.020454625679022478,truck,truck,truck,ship,automobile,automobile,truck,truck
+holdout,b709801c-c2f5bc24.jpg,b709801c,city street / daytime,9,0.14656734484035575,ship,automobile,automobile,ship,automobile,automobile,automobile,automobile
+holdout,c2b0aeff-8116fb32.jpg,c2b0aeff,city street / daytime,9,0.011276724974938054,airplane,airplane,airplane,airplane,truck,truck,truck,airplane
+holdout,bc7a0adc-b360c4b1.jpg,bc7a0adc,highway / daytime,9,0.07361980819411977,truck,truck,truck,truck,truck,truck,truck,truck
+holdout,c84feccd-b5e6cf53.jpg,c84feccd,city street / daytime,9,0.12295891347250659,truck,truck,truck,truck,truck,truck,truck,truck
+holdout,c0945c0c-e16c694a.jpg,c0945c0c,city street / daytime,9,0.02907154374599788,dog,truck,truck,horse,horse,horse,truck,truck
+holdout,b7a9b166-01d09e6b.jpg,b7a9b166,city street / daytime,9,0.10837166777628182,truck,automobile,automobile,truck,truck,truck,automobile,automobile
+holdout,bce62e5c-19d7f2ce.jpg,bce62e5c,city street / daytime,9,0.06082253255071885,ship,truck,truck,truck,automobile,truck,truck,truck
+holdout,c02d0ae3-bce5af86.jpg,c02d0ae3,city street / daytime,9,0.13424514904582832,truck,truck,truck,ship,truck,truck,truck,truck
+holdout,c25f97e6-3fe484e6.jpg,c25f97e6,city street / daytime,9,0.049759568464539765,automobile,ship,automobile,ship,automobile,automobile,automobile,automobile
+holdout,bd026bc5-9418706c.jpg,bd026bc5,city street / daytime,9,0.14508679705829852,truck,truck,truck,ship,truck,truck,truck,truck
+holdout,b9586e5c-33b83562.jpg,b9586e5c,city street / daytime,9,0.021310239395261107,ship,truck,truck,ship,truck,truck,truck,truck
+holdout,bf8463c9-7f1810d4.jpg,bf8463c9,city street / daytime,9,0.1819425390386322,truck,truck,truck,truck,truck,truck,automobile,automobile
+holdout,c90b5398-8d49f2f2.jpg,c90b5398,city street / daytime,9,0.0558684760457759,ship,truck,truck,ship,truck,truck,truck,truck
+holdout,b487a2fa-b74b81bc.jpg,b487a2fa,city street / daytime,9,0.18782333296809675,truck,cat,cat,truck,truck,truck,truck,truck
+holdout,b270d8e4-0f565398.jpg,b270d8e4,city street / daytime,9,0.06355378521876352,ship,ship,truck,ship,automobile,automobile,truck,truck
+holdout,b2ddae9c-9aafceae.jpg,b2ddae9c,city street / daytime,9,0.3087775335328571,truck,truck,truck,truck,truck,truck,truck,truck
+holdout,c6f6368c-082957c9.jpg,c6f6368c,city street / daytime,9,0.02533597469397294,airplane,truck,truck,airplane,truck,truck,automobile,automobile
+holdout,c4c4db55-82c87232.jpg,c4c4db55,city street / daytime,9,0.42881747158704314,ship,truck,truck,truck,truck,truck,truck,truck
+holdout,c1d2a1ff-3fe5e395.jpg,c1d2a1ff,city street / daytime,9,0.07415157146574693,cat,truck,truck,truck,truck,truck,truck,truck
+holdout,b5c324dc-68f1aa1d.jpg,b5c324dc,city street / daytime,9,0.25595498778056147,horse,cat,truck,truck,truck,truck,truck,truck
+holdout,bb99539a-4fd21cfa.jpg,bb99539a,city street / daytime,9,0.057514942437243775,airplane,airplane,automobile,airplane,automobile,automobile,automobile,automobile
+holdout,c1d28a8a-6ce21619.jpg,c1d28a8a,city street / daytime,9,0.21978171172165215,truck,truck,truck,airplane,truck,truck,airplane,airplane
+holdout,b7b554e4-753c2c08.jpg,b7b554e4,city street / daytime,9,0.055848354136150906,airplane,bird,cat,airplane,horse,horse,truck,truck
+holdout,c0a7fac6-3b412647.jpg,c0a7fac6,city street / daytime,9,0.11651304253444737,truck,truck,truck,truck,truck,truck,truck,truck
+holdout,c61c91ec-1c678f63.jpg,c61c91ec,city street / daytime,9,0.044101376775010415,truck,cat,truck,truck,truck,truck,truck,truck
+holdout,bf97082f-7b5ec66c.jpg,bf97082f,city street / daytime,9,0.07934514746710794,truck,truck,truck,truck,truck,truck,truck,truck
+holdout,c7796b42-3936bdf3.jpg,c7796b42,city street / daytime,9,0.06960509699756388,airplane,truck,truck,ship,truck,truck,truck,truck
+holdout,b5b17442-2f6d4b97.jpg,b5b17442,city street / daytime,9,0.45708017237455256,truck,truck,truck,truck,truck,truck,truck,truck
+holdout,b3563bcf-1962e18d.jpg,b3563bcf,city street / daytime,9,0.05141581692686129,ship,truck,truck,ship,truck,truck,truck,truck
+holdout,bd0a1433-99c735e8.jpg,bd0a1433,city street / daytime,9,0.08704340742311122,automobile,ship,automobile,automobile,automobile,automobile,automobile,automobile
+holdout,b26cfcdc-7b00747d.jpg,b26cfcdc,city street / daytime,9,0.01678526418926479,cat,cat,cat,cat,truck,truck,truck,cat
+holdout,b71bf87d-894c1a21.jpg,b71bf87d,city street / daytime,9,0.1719126162670096,truck,truck,truck,truck,truck,truck,truck,truck
+holdout,c718a581-814b4e2d.jpg,c718a581,city street / daytime,9,0.04213926211710423,airplane,airplane,airplane,airplane,truck,truck,truck,airplane
+holdout,be83fbfa-53a6b842.jpg,be83fbfa,city street / daytime,9,0.06746746760349312,ship,ship,ship,ship,automobile,automobile,automobile,ship
+holdout,ba0a9afb-ba786259.jpg,ba0a9afb,city street / daytime,9,0.058087697533792934,truck,airplane,truck,truck,truck,truck,truck,truck
+holdout,c0c8efe2-2efe6ba7.jpg,c0c8efe2,city street / dawn/dusk,1,0.10507257684484379,ship,cat,automobile,ship,automobile,automobile,automobile,automobile
+holdout,bdf19076-c53d74c5.jpg,bdf19076,city street / dawn/dusk,1,0.015257801359377049,airplane,truck,truck,airplane,truck,truck,truck,truck
+holdout,ca56690a-05ed80e9.jpg,ca56690a,city street / daytime,1,0.3002066155298664,deer,automobile,automobile,ship,ship,ship,automobile,automobile
+holdout,bffbaf67-67882851.jpg,bffbaf67,city street / daytime,1,0.009262870599212922,ship,ship,truck,ship,truck,truck,truck,truck
+holdout,b6579e76-9da25188.jpg,b6579e76,city street / night,1,0.18764117813350611,deer,cat,automobile,deer,truck,truck,truck,truck
+holdout,beb53c44-1aa54ed7.jpg,beb53c44,city street / night,1,0.014613840343977516,deer,cat,automobile,horse,automobile,automobile,automobile,automobile
+holdout,b975a665-43da0ef1.jpg,b975a665,highway / dawn/dusk,1,0.23228213129521777,truck,truck,truck,truck,truck,truck,truck,truck
+holdout,bdd2e58a-f9784bf8.jpg,bdd2e58a,highway / dawn/dusk,1,0.017504523665306793,horse,truck,truck,horse,automobile,truck,truck,truck
+holdout,bd204fcd-75ab6967.jpg,bd204fcd,highway / daytime,1,0.08079591777029321,ship,airplane,ship,ship,ship,ship,ship,ship
+holdout,c0e7271a-a3c8d55f.jpg,c0e7271a,highway / daytime,1,0.017900329628403624,ship,truck,truck,ship,truck,truck,truck,truck
+holdout,b5bfa85b-f1387252.jpg,b5bfa85b,highway / night,1,0.1053715805135456,cat,cat,cat,cat,truck,truck,truck,truck
+holdout,c614250f-8197deb8.jpg,c614250f,highway / night,1,0.04514600166767658,cat,cat,cat,cat,cat,cat,automobile,cat
+holdout,b7bcc17a-3d51ea5e.jpg,b7bcc17a,residential / dawn/dusk,1,0.016424538102221185,airplane,ship,ship,ship,airplane,ship,ship,ship
+holdout,be926190-5293afb9.jpg,be926190,residential / daytime,1,0.13167702508210227,truck,truck,truck,truck,automobile,automobile,truck,truck
+holdout,c0726425-0b2f4892.jpg,c0726425,residential / daytime,1,0.03243907909751645,airplane,airplane,truck,airplane,truck,truck,truck,truck
+holdout,bd57e60e-d36607eb.jpg,bd57e60e,residential / night,1,0.09681888282631303,horse,truck,truck,horse,truck,truck,truck,truck
+holdout,c6b748e6-e281f93f.jpg,c6b748e6,residential / night,1,0.01163992666409196,deer,cat,frog,cat,automobile,automobile,automobile,automobile
+holdout,b783536b-93708b03.jpg,b783536b,city street / dawn/dusk,1,0.14554909941270003,airplane,airplane,airplane,airplane,automobile,automobile,automobile,automobile
+holdout,b3b4c0fe-2683b31e.jpg,b3b4c0fe,city street / dawn/dusk,1,0.07050580989584197,ship,ship,ship,ship,ship,ship,truck,ship
+holdout,bc2e185c-229fdd44.jpg,bc2e185c,city street / daytime,1,0.086567636758229,airplane,truck,truck,airplane,automobile,truck,truck,truck
+holdout,c4c5ba90-bb1f87c2.jpg,c4c5ba90,city street / daytime,1,0.02227356064265584,airplane,airplane,airplane,airplane,truck,truck,airplane,airplane
+holdout,c97fc7da-4bca948f.jpg,c97fc7da,city street / night,1,0.13259381119797975,deer,cat,cat,deer,automobile,automobile,automobile,automobile
+holdout,b9c66ce6-57fa7e69.jpg,b9c66ce6,city street / night,1,0.016202589554920172,cat,cat,cat,cat,truck,cat,automobile,cat
+holdout,bfd74a4a-94602dce.jpg,bfd74a4a,highway / dawn/dusk,1,0.10381621856982805,airplane,airplane,airplane,airplane,truck,airplane,truck,truck
+holdout,bc7b78f1-bdbc2b5a.jpg,bc7b78f1,highway / dawn/dusk,1,0.03141629639373183,truck,truck,truck,ship,truck,truck,automobile,automobile
+holdout,b2b2f563-ec318c61.jpg,b2b2f563,highway / daytime,1,0.19097716242101567,truck,truck,truck,truck,truck,truck,truck,truck
+holdout,bb9a3460-97d249c3.jpg,bb9a3460,highway / daytime,1,0.017237475370885498,cat,cat,cat,truck,automobile,truck,automobile,automobile
+holdout,c2021f20-5b9772ba.jpg,c2021f20,highway / night,1,0.0967637334600814,deer,cat,frog,cat,automobile,automobile,automobile,automobile
+holdout,c5f0cacd-3c4333b4.jpg,c5f0cacd,highway / night,1,0.04814662875659441,deer,cat,cat,cat,truck,truck,automobile,cat
+holdout,c4ab81ac-d0b2d9d3.jpg,c4ab81ac,residential / dawn/dusk,1,0.09374345838439074,ship,ship,truck,ship,truck,truck,truck,automobile
+holdout,ca309fd3-f767659b.jpg,ca309fd3,residential / dawn/dusk,1,0.02452216864128598,airplane,airplane,airplane,airplane,airplane,airplane,airplane,airplane
+holdout,bb7fd291-bf28c0b5.jpg,bb7fd291,residential / daytime,1,0.13740799595941328,truck,truck,truck,truck,truck,truck,truck,automobile
+holdout,c60deb3c-d8219cc9.jpg,c60deb3c,residential / daytime,1,0.009189976609491316,airplane,airplane,airplane,airplane,airplane,airplane,truck,airplane
+holdout,b821ab2e-089c3379.jpg,b821ab2e,residential / night,1,0.09525950362774893,frog,cat,deer,deer,automobile,automobile,automobile,automobile
+holdout,b81b8523-024d30e0.jpg,b81b8523,residential / night,1,0.023290983606781824,cat,cat,cat,cat,automobile,truck,automobile,cat
+holdout,c98232a2-4e9128ce.jpg,c98232a2,city street / dawn/dusk,1,0.12714602969880603,truck,truck,truck,ship,automobile,truck,automobile,automobile
+holdout,b61f19ba-48885e8c.jpg,b61f19ba,city street / dawn/dusk,1,0.06429048586640063,ship,truck,truck,ship,ship,ship,truck,truck
+holdout,c4adecb8-62235513.jpg,c4adecb8,city street / daytime,1,0.20447843783910957,automobile,automobile,automobile,automobile,automobile,automobile,automobile,automobile
+holdout,ca24a6cf-59fe35d2.jpg,ca24a6cf,city street / daytime,1,0.0748277783691757,ship,automobile,automobile,ship,truck,automobile,automobile,automobile
+holdout,c13b9590-54527388.jpg,c13b9590,city street / night,1,0.10940656519410175,deer,frog,frog,cat,automobile,automobile,automobile,automobile
+holdout,bdeec3db-2a9088a9.jpg,bdeec3db,city street / night,1,0.01620245427423824,deer,cat,truck,truck,automobile,truck,truck,truck
+holdout,c3a18207-504667c7.jpg,c3a18207,highway / dawn/dusk,1,0.33688049819832505,truck,truck,truck,truck,truck,truck,truck,truck
+holdout,b3a1e72b-f46924ca.jpg,b3a1e72b,highway / dawn/dusk,1,0.029068884000470422,airplane,airplane,truck,airplane,truck,truck,truck,truck
+holdout,b4ad971b-6ca3cd79.jpg,b4ad971b,highway / daytime,1,0.08360664957861637,truck,truck,truck,truck,truck,truck,truck,truck
+holdout,b3386c15-1c922cea.jpg,b3386c15,highway / daytime,1,0.013047263463535418,ship,airplane,truck,ship,truck,truck,automobile,truck
+holdout,c06defbe-fff19cfc.jpg,c06defbe,highway / night,1,0.07554868723574767,deer,cat,deer,deer,automobile,automobile,automobile,automobile
+holdout,b2331b83-648e56ca.jpg,b2331b83,highway / night,1,0.015186738343732319,airplane,cat,automobile,bird,automobile,automobile,automobile,automobile
+holdout,c6352da9-dbb06c04.jpg,c6352da9,residential / dawn/dusk,1,0.08211978069689231,ship,truck,truck,ship,automobile,truck,automobile,automobile
+holdout,c566026b-2879276d.jpg,c566026b,residential / dawn/dusk,1,0.06831816527543765,ship,truck,truck,airplane,truck,truck,automobile,truck
+holdout,c56f2163-005261fc.jpg,c56f2163,residential / daytime,1,0.09266403594638303,airplane,ship,ship,ship,truck,truck,truck,ship
+holdout,bbe95ad4-1df76d9d.jpg,bbe95ad4,residential / daytime,1,0.0319779857518158,ship,ship,automobile,ship,truck,automobile,automobile,automobile
+holdout,c748c1a1-b41ff490.jpg,c748c1a1,residential / night,1,0.12316663821276705,cat,cat,cat,cat,automobile,automobile,automobile,automobile
+holdout,ba9ac2e8-67f85af0.jpg,ba9ac2e8,residential / night,1,0.014931242926504534,cat,cat,cat,cat,truck,truck,automobile,automobile
+holdout,b5e6efc0-d83e76ab.jpg,b5e6efc0,city street / dawn/dusk,1,0.10729020851134852,truck,truck,truck,truck,truck,truck,truck,truck
+holdout,b3c094d3-75cda540.jpg,b3c094d3,city street / dawn/dusk,1,0.07189801120137783,cat,cat,cat,bird,cat,cat,cat,cat
+holdout,b213e4eb-09c01a17.jpg,b213e4eb,city street / daytime,1,0.0862441486035013,truck,airplane,airplane,truck,truck,truck,automobile,automobile
+holdout,b2da7e9c-6fe28d5e.jpg,b2da7e9c,city street / daytime,1,0.014337087038393767,cat,cat,automobile,automobile,automobile,automobile,automobile,automobile
+holdout,c3f50821-a7ea98ab.jpg,c3f50821,city street / night,1,0.24706158631027145,deer,cat,automobile,cat,truck,truck,truck,truck
+holdout,c00fffc0-bd41df0c.jpg,c00fffc0,city street / night,1,0.011184141512337929,horse,cat,automobile,truck,truck,truck,automobile,truck
+holdout,c680eea3-5a7f9086.jpg,c680eea3,highway / dawn/dusk,1,0.15180887381192032,ship,cat,truck,airplane,automobile,automobile,truck,truck
+holdout,b4253085-22b9e610.jpg,b4253085,highway / dawn/dusk,1,0.04178264898125774,truck,cat,cat,airplane,truck,truck,truck,truck
+holdout,b242929f-3051abca.jpg,b242929f,highway / daytime,1,0.08356271505289445,ship,ship,ship,ship,ship,ship,truck,ship
+holdout,c9dedfc8-b23ac57e.jpg,c9dedfc8,highway / daytime,1,0.05003250282092375,ship,ship,ship,ship,truck,ship,automobile,ship
+holdout,c8bf003e-c4202676.jpg,c8bf003e,highway / night,1,0.22430353821647203,horse,ship,ship,ship,ship,ship,ship,ship
+holdout,b81771ca-32f6b949.jpg,b81771ca,highway / night,1,0.00977930970794908,deer,automobile,automobile,truck,automobile,automobile,automobile,automobile
+holdout,b2036451-aa924fd1.jpg,b2036451,residential / dawn/dusk,1,0.0874519294349165,ship,truck,truck,ship,truck,truck,truck,truck
+holdout,b8bf322e-36122f48.jpg,b8bf322e,residential / dawn/dusk,1,0.019620134081096762,truck,cat,truck,truck,automobile,truck,truck,truck
+holdout,bfaa6e54-0aeb77a6.jpg,bfaa6e54,residential / daytime,1,0.4532622302881705,horse,truck,truck,horse,automobile,horse,truck,truck
+holdout,b5a72f23-72643897.jpg,b5a72f23,residential / daytime,1,0.013184895815358439,airplane,airplane,airplane,airplane,automobile,truck,truck,truck
+holdout,b3e08585-1fcf0877.jpg,b3e08585,residential / night,1,0.08568423896232645,cat,cat,cat,cat,truck,truck,automobile,truck
+holdout,b5465c6e-dd8af9d0.jpg,b5465c6e,residential / night,1,0.015376933905991813,truck,automobile,automobile,truck,truck,truck,automobile,automobile
+holdout,b2576c8c-2924c365.jpg,b2576c8c,city street / dawn/dusk,1,0.09157491251132482,horse,automobile,automobile,automobile,automobile,automobile,automobile,automobile
+holdout,c46ae02f-e7635cbf.jpg,c46ae02f,city street / dawn/dusk,1,0.06538001597156906,airplane,airplane,truck,airplane,automobile,airplane,truck,automobile
+holdout,be651ed5-5ee1f563.jpg,be651ed5,city street / daytime,1,0.31167273208773144,airplane,truck,truck,airplane,automobile,automobile,truck,truck
+holdout,b42df626-e358ca4a.jpg,b42df626,city street / daytime,1,0.045478964508178024,bird,bird,bird,bird,truck,truck,bird,bird
+holdout,bde48e24-e9aba0dc.jpg,bde48e24,city street / night,1,0.11104965272466134,frog,cat,automobile,cat,automobile,automobile,automobile,automobile
+holdout,c42e0040-72f94280.jpg,c42e0040,city street / night,1,0.016494147104486757,horse,cat,automobile,cat,automobile,automobile,automobile,automobile
+holdout,bd3bd3ab-cfd5b40e.jpg,bd3bd3ab,highway / dawn/dusk,1,0.13242329989123797,ship,truck,truck,ship,truck,truck,truck,truck
+holdout,bcb111bb-fed9e9ca.jpg,bcb111bb,highway / dawn/dusk,1,0.01903684376448771,ship,truck,truck,ship,truck,truck,truck,truck
+holdout,be819732-9cff62ba.jpg,be819732,highway / daytime,1,0.07999350702053405,ship,automobile,automobile,ship,automobile,ship,automobile,automobile
+holdout,b7f452e4-1e8b6f3a.jpg,b7f452e4,highway / daytime,1,0.010864451544758782,ship,ship,truck,airplane,automobile,automobile,truck,truck
+holdout,c2c8b275-cd37b639.jpg,c2c8b275,highway / night,1,0.14416666392359564,truck,automobile,automobile,automobile,automobile,automobile,automobile,automobile
+holdout,b510fa10-390f3d97.jpg,b510fa10,highway / night,1,0.011522686168814775,deer,deer,deer,horse,deer,deer,automobile,deer
+holdout,c417a291-7802692d.jpg,c417a291,residential / dawn/dusk,1,0.08248780240210117,truck,truck,truck,truck,truck,truck,truck,truck
+holdout,c793b29d-cdc60db3.jpg,c793b29d,residential / dawn/dusk,1,0.024263726929975228,ship,cat,truck,ship,truck,truck,truck,truck
+holdout,bed001a8-6cd3d8be.jpg,bed001a8,residential / daytime,1,0.1011329521318578,airplane,truck,truck,airplane,automobile,automobile,truck,truck
+holdout,bdaa85ab-e9df4c81.jpg,bdaa85ab,residential / daytime,1,0.01897029969531466,truck,truck,truck,truck,automobile,truck,truck,truck
+holdout,c0fc4716-6f3d5d3d.jpg,c0fc4716,residential / night,1,0.17803327144187994,automobile,automobile,automobile,automobile,automobile,automobile,automobile,automobile
+holdout,c138a567-c79aac4f.jpg,c138a567,residential / night,1,0.01983337076022117,bird,bird,bird,bird,automobile,bird,bird,bird
+holdout,b21c86ac-71205084.jpg,b21c86ac,city street / dawn/dusk,1,0.26445822215913267,truck,cat,truck,truck,truck,truck,automobile,truck
+holdout,b462d8a3-a32ccc75.jpg,b462d8a3,city street / dawn/dusk,1,0.023403596708768903,airplane,truck,truck,airplane,truck,truck,truck,truck
+holdout,bbe207fc-bee772a7.jpg,bbe207fc,city street / daytime,1,0.16223796748608718,truck,truck,truck,truck,truck,truck,truck,truck
+holdout,c1a2f331-c407620f.jpg,c1a2f331,city street / daytime,1,0.019370661266789643,truck,cat,truck,truck,truck,truck,truck,truck
+holdout,c6e3fc7e-9262d8ed.jpg,c6e3fc7e,city street / night,1,0.17252291190842145,cat,cat,automobile,cat,automobile,truck,automobile,automobile
+holdout,c5b6c311-9841604a.jpg,c5b6c311,city street / night,1,0.04145723012261745,deer,cat,deer,cat,automobile,automobile,automobile,cat
+holdout,b9fa66d8-a5fce3c5.jpg,b9fa66d8,highway / dawn/dusk,1,0.012720442598335666,ship,airplane,truck,ship,truck,truck,truck,truck
+holdout,c723ad21-efed33e5.jpg,c723ad21,highway / daytime,1,0.0959973283732889,dog,cat,frog,cat,cat,cat,automobile,truck
+holdout,c1f9f357-ab0da339.jpg,c1f9f357,highway / daytime,1,0.054623947942734424,truck,truck,truck,truck,truck,truck,truck,truck
+holdout,ca0eb18c-772780e0.jpg,ca0eb18c,highway / night,1,0.07628281212315448,deer,cat,cat,cat,truck,truck,automobile,truck
+holdout,be278041-2173a980.jpg,be278041,highway / night,1,0.014237406530125457,ship,airplane,airplane,ship,ship,ship,airplane,airplane
+holdout,c5ae7bf8-25901c98.jpg,c5ae7bf8,residential / daytime,1,0.08591767553983327,truck,truck,truck,ship,truck,truck,truck,truck
+holdout,b8c21917-b001727c.jpg,b8c21917,residential / daytime,1,0.03588380399727325,truck,truck,truck,truck,truck,truck,truck,truck
+holdout,bd14a97d-cb209ed9.jpg,bd14a97d,residential / night,1,0.10211085102134115,cat,cat,cat,cat,cat,truck,automobile,cat
+holdout,ba0a827b-06f3b51a.jpg,ba0a827b,residential / night,1,0.05389853111377554,deer,cat,deer,deer,automobile,truck,automobile,automobile
+holdout,bf165ce1-a936b909.jpg,bf165ce1,city street / dawn/dusk,1,0.10374375340174209,ship,truck,truck,ship,truck,truck,truck,truck
+holdout,bd5a0062-f462f63f.jpg,bd5a0062,city street / dawn/dusk,1,0.020847704123271457,ship,airplane,truck,ship,truck,truck,truck,truck
+holdout,c121b93f-b2ee73d4.jpg,c121b93f,city street / daytime,1,0.06861195360762917,ship,airplane,airplane,airplane,airplane,airplane,airplane,airplane
+holdout,c7429cad-6e71e583.jpg,c7429cad,city street / night,1,0.10876497158135463,deer,cat,cat,truck,truck,truck,automobile,automobile
+holdout,b54d9c61-9647a82e.jpg,b54d9c61,city street / night,1,0.01478663728985974,cat,cat,cat,cat,automobile,automobile,automobile,automobile
+holdout,b7b89e71-e92f6983.jpg,b7b89e71,highway / dawn/dusk,1,0.02805449296606814,airplane,airplane,airplane,airplane,automobile,automobile,automobile,automobile
+holdout,b5046f1e-0674657f.jpg,b5046f1e,highway / daytime,1,0.08509775281477004,airplane,airplane,airplane,ship,truck,truck,airplane,airplane
+holdout,b69191ad-9c9cfe44.jpg,b69191ad,highway / daytime,1,0.011644197145768132,ship,truck,truck,ship,truck,truck,truck,truck
+holdout,b4d18d1a-030f0601.jpg,b4d18d1a,highway / night,1,0.07808548787896048,frog,cat,automobile,automobile,automobile,automobile,automobile,automobile
+holdout,c69d1519-f8c8bbe8.jpg,c69d1519,highway / night,1,0.07090101901362499,deer,cat,deer,deer,automobile,automobile,automobile,cat
+holdout,b99aea27-68a2c988.jpg,b99aea27,residential / dawn/dusk,1,0.05551827010672072,deer,cat,truck,ship,truck,truck,truck,truck
+holdout,c1fbed4d-18be096c.jpg,c1fbed4d,residential / daytime,1,0.12106672994244781,truck,automobile,automobile,truck,automobile,truck,automobile,automobile
+holdout,bd0829be-8ed71976.jpg,bd0829be,residential / daytime,1,0.03966355005166902,automobile,automobile,automobile,automobile,automobile,automobile,automobile,automobile
+holdout,b5191523-9c2c4c83.jpg,b5191523,residential / night,1,0.2518114355847386,cat,cat,cat,cat,automobile,automobile,automobile,automobile
+holdout,b3c672a8-b7b886ae.jpg,b3c672a8,residential / night,1,0.03358077520692096,bird,cat,dog,horse,truck,truck,truck,dog
+holdout,ca095e13-ac7f314a.jpg,ca095e13,city street / dawn/dusk,1,0.14551153948353646,truck,truck,truck,truck,truck,truck,automobile,automobile
+holdout,b415cc29-7371aa85.jpg,b415cc29,city street / dawn/dusk,1,0.0612761608789352,ship,truck,truck,truck,truck,truck,automobile,automobile
+holdout,be3294d0-a580161f.jpg,be3294d0,city street / daytime,1,0.09035869941130084,ship,automobile,automobile,ship,automobile,automobile,automobile,automobile
+holdout,ba9baf3d-415342a2.jpg,ba9baf3d,city street / daytime,1,0.021374630272921618,ship,ship,ship,ship,automobile,automobile,automobile,automobile
+holdout,c0bbcd5e-e207560d.jpg,c0bbcd5e,city street / night,1,0.12027815416021366,deer,deer,deer,deer,deer,deer,deer,deer
+holdout,b5b023a6-de26d2b2.jpg,b5b023a6,city street / night,1,0.06912835069280092,frog,cat,automobile,cat,automobile,automobile,automobile,automobile
+holdout,c8ef6dea-8a327e57.jpg,c8ef6dea,highway / dawn/dusk,1,0.009219486063243503,ship,ship,ship,ship,ship,ship,ship,ship
+holdout,b843ef1b-f173bd21.jpg,b843ef1b,highway / daytime,1,0.08886646507535273,ship,ship,ship,ship,ship,ship,ship,ship
+holdout,c6bf8d8a-b5474262.jpg,c6bf8d8a,highway / daytime,1,0.04423069985523856,airplane,airplane,airplane,airplane,airplane,airplane,airplane,airplane
+holdout,bbcf6d54-4923f0f0.jpg,bbcf6d54,highway / night,1,0.08398753199451629,deer,cat,automobile,automobile,automobile,automobile,automobile,automobile
+holdout,b7c8c7f6-54290bbc.jpg,b7c8c7f6,highway / night,1,0.00862704483725312,cat,cat,automobile,cat,automobile,automobile,automobile,automobile
+holdout,b86413b9-c5b79892.jpg,b86413b9,residential / dawn/dusk,1,0.04244197166451532,airplane,truck,truck,ship,truck,truck,truck,truck
+holdout,c703904e-4aae94cd.jpg,c703904e,residential / daytime,1,0.1694783274675721,airplane,cat,automobile,ship,automobile,ship,truck,truck
+holdout,be47d849-da84aa8a.jpg,be47d849,residential / daytime,1,0.04574049329072221,ship,truck,truck,truck,truck,truck,truck,truck
+holdout,b5780de7-94313c5f.jpg,b5780de7,residential / night,1,0.09762250771449331,cat,cat,cat,cat,cat,truck,automobile,cat
+holdout,c66cd6fa-73c96046.jpg,c66cd6fa,residential / night,1,0.02661186324961516,deer,cat,cat,cat,truck,truck,automobile,cat
+holdout,bff4bb8b-8a96fd04.jpg,bff4bb8b,city street / dawn/dusk,1,0.1101026093559357,truck,truck,truck,truck,truck,truck,truck,truck
+holdout,bae16c60-e19bbf7a.jpg,bae16c60,city street / dawn/dusk,1,0.039868279470318575,ship,truck,truck,ship,automobile,automobile,automobile,automobile
+holdout,b3ea802a-c689de9a.jpg,b3ea802a,city street / daytime,1,0.07993430574080264,truck,truck,truck,truck,automobile,truck,truck,truck
+holdout,b690989d-07e39c92.jpg,b690989d,city street / daytime,1,0.013753288701907177,truck,airplane,airplane,airplane,truck,truck,truck,airplane
+holdout,b4b09f5b-11633a17.jpg,b4b09f5b,city street / night,1,0.1062383346976744,deer,cat,cat,cat,automobile,automobile,truck,cat
+holdout,c2f57401-4dbd1948.jpg,c2f57401,city street / night,1,0.031964440730080645,cat,cat,horse,dog,dog,dog,automobile,horse
+holdout,b757ae91-a9093726.jpg,b757ae91,highway / dawn/dusk,1,0.013262397635872886,ship,airplane,airplane,ship,automobile,airplane,airplane,ship
+holdout,b8b15e54-f8461121.jpg,b8b15e54,highway / daytime,1,0.07875623297420363,airplane,ship,ship,ship,automobile,ship,automobile,ship
+holdout,c3593016-43a3f33f.jpg,c3593016,highway / daytime,1,0.0334345945673446,truck,truck,truck,truck,truck,truck,truck,truck
+holdout,b83ec6be-c9cddfb2.jpg,b83ec6be,highway / night,1,0.04782878487350498,deer,automobile,automobile,automobile,automobile,automobile,automobile,automobile
+holdout,c723a926-c9bf868b.jpg,c723a926,residential / dawn/dusk,1,0.015590326479354221,truck,truck,truck,truck,truck,truck,truck,truck
+holdout,c7d72934-2162b615.jpg,c7d72934,residential / daytime,1,0.15126731761687612,ship,ship,ship,ship,automobile,automobile,truck,automobile
+holdout,c85ca3b9-72a968aa.jpg,c85ca3b9,residential / daytime,1,0.05728530389444075,truck,truck,truck,truck,truck,truck,truck,truck
+holdout,b5479087-69c9f292.jpg,b5479087,residential / night,1,0.08780061543831588,deer,cat,cat,deer,automobile,automobile,automobile,automobile
+holdout,c08493f0-0afee671.jpg,c08493f0,residential / night,1,0.043303804887514716,deer,cat,cat,cat,automobile,truck,automobile,automobile
+holdout,bf622d4e-cfdc02ae.jpg,bf622d4e,city street / dawn/dusk,1,0.08126950539150982,automobile,truck,truck,automobile,automobile,automobile,truck,truck
+holdout,c327ace4-9dfe6490.jpg,c327ace4,city street / daytime,1,0.14403082103611675,automobile,automobile,automobile,automobile,automobile,automobile,automobile,automobile
+holdout,b47262a4-b17e0871.jpg,b47262a4,city street / daytime,1,0.05886324113424419,airplane,airplane,truck,airplane,automobile,truck,automobile,truck
+holdout,c2216e26-f9faa96a.jpg,c2216e26,city street / night,1,0.10414973723904508,automobile,automobile,automobile,automobile,automobile,automobile,automobile,automobile
+holdout,bb185003-ebc11af9.jpg,bb185003,city street / night,1,0.026570531107588176,deer,deer,deer,deer,automobile,automobile,automobile,automobile
+holdout,ba5c759c-2bfd1d3c.jpg,ba5c759c,highway / dawn/dusk,1,0.029539398317841015,ship,ship,truck,ship,truck,truck,automobile,ship
+holdout,b2db41a2-721e0f4e.jpg,b2db41a2,highway / daytime,1,0.21222577211833457,airplane,truck,truck,ship,truck,truck,truck,truck
+holdout,bb34331a-41c530d0.jpg,bb34331a,highway / daytime,1,0.009211366061045025,ship,ship,ship,ship,automobile,ship,automobile,automobile
+holdout,b2cf78ec-6043f571.jpg,b2cf78ec,highway / night,1,0.09510267023780535,deer,cat,cat,cat,automobile,automobile,automobile,automobile
+holdout,b6741a2c-5fd7704c.jpg,b6741a2c,highway / night,1,0.018600489221140472,deer,cat,automobile,deer,automobile,automobile,automobile,automobile
+holdout,bb0475d9-dda53a5a.jpg,bb0475d9,residential / dawn/dusk,1,0.0432944928438797,ship,airplane,truck,ship,truck,truck,truck,truck
+holdout,bab692c9-3cd892ff.jpg,bab692c9,residential / daytime,1,0.1885875405226961,truck,airplane,truck,airplane,truck,truck,truck,truck
+holdout,bbb46ace-1e415c05.jpg,bbb46ace,residential / daytime,1,0.024428519532150934,truck,truck,truck,ship,automobile,automobile,truck,truck
+holdout,c39375fb-4de2d085.jpg,c39375fb,residential / night,1,0.08602673130845587,deer,cat,cat,cat,automobile,automobile,automobile,automobile
+holdout,bf7355b8-f5de162f.jpg,bf7355b8,residential / night,1,0.026966244154177376,deer,cat,cat,cat,automobile,automobile,automobile,automobile
+holdout,bfa23f26-588ee4a8.jpg,bfa23f26,city street / dawn/dusk,1,0.10014314651629869,automobile,automobile,truck,automobile,automobile,automobile,automobile,automobile
+holdout,b6decb24-fffc40f7.jpg,b6decb24,city street / dawn/dusk,1,0.019595189502418526,truck,truck,truck,truck,truck,truck,automobile,automobile
+holdout,c911f50f-e7958776.jpg,c911f50f,city street / daytime,1,0.08770401549740811,truck,automobile,automobile,truck,automobile,automobile,automobile,automobile
+holdout,b486e8ba-a96e55e5.jpg,b486e8ba,city street / daytime,1,0.03261041991696465,truck,truck,automobile,truck,automobile,truck,automobile,automobile
+holdout,b1ca8418-84a133a0.jpg,b1ca8418,city street / night,1,0.10433894358051223,cat,cat,automobile,cat,automobile,automobile,automobile,automobile
+holdout,b63368bc-17582ebd.jpg,b63368bc,city street / night,1,0.040172663764529326,cat,cat,cat,cat,automobile,automobile,automobile,automobile
+holdout,c1c8cf02-3ada98f8.jpg,c1c8cf02,highway / dawn/dusk,1,0.008012698631696104,truck,truck,truck,truck,automobile,automobile,truck,truck
+holdout,c5bd516c-decd0287.jpg,c5bd516c,highway / daytime,1,0.1151810385631763,truck,truck,truck,truck,truck,truck,truck,truck
+holdout,c5588233-76a1ecf3.jpg,c5588233,highway / daytime,1,0.04231094471284277,airplane,airplane,airplane,airplane,truck,truck,automobile,airplane
+holdout,c43df889-173cde62.jpg,c43df889,highway / night,1,0.07547338164841381,deer,automobile,automobile,truck,automobile,truck,automobile,automobile
+holdout,c65d48bf-be0f479e.jpg,c65d48bf,highway / night,1,0.008656579473616392,deer,cat,cat,deer,automobile,automobile,automobile,automobile
+holdout,b2ae0446-4b0bfda7.jpg,b2ae0446,residential / dawn/dusk,1,0.017087491942400505,airplane,airplane,truck,airplane,automobile,truck,automobile,automobile
+holdout,c82d1b73-4138f567.jpg,c82d1b73,residential / daytime,1,0.08787752695493288,ship,truck,truck,truck,truck,truck,automobile,automobile
+holdout,c1f5ccf1-3db75c28.jpg,c1f5ccf1,residential / night,1,0.09873170478444697,deer,cat,automobile,truck,automobile,automobile,automobile,automobile
+holdout,c877c1e3-d9eaa422.jpg,c877c1e3,residential / night,1,0.042938209475009426,frog,cat,cat,cat,automobile,truck,automobile,truck

@@ -1,0 +1,69 @@
+{
+  "model": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\image_cifar102_adaptation_20261205\\vehicle_selected",
+  "model_cifar_int8_sha256": "442c23ab4becdb48a8fe67fa1dd6f38236621e5b6a9566e91544c2428916ef7c",
+  "model_head_sha256": "34a1d15126f28038933597bda0d6f56a2700427c6bb1f87e8270552f34d1c38a",
+  "archived_correct": 13,
+  "archived_correct_by_class": {
+    "truck": 9,
+    "automobile": 4
+  },
+  "manual_correct": 28,
+  "manual_correct_by_source": {
+    "mio": 18,
+    "traffic": 10
+  },
+  "manual_correct_by_class": {
+    "truck": 15,
+    "automobile": 13
+  },
+  "auto_correct_by_class_name": 15,
+  "auto_correct_by_source": {
+    "mio": 13,
+    "traffic": 2
+  },
+  "auto_correct_but_not_selected_old_rule": 7,
+  "auto_correct_and_selected_old_rule": 8,
+  "auto_correct_but_not_selected_geometric": 7,
+  "auto_frames": 241,
+  "auto_classifications": 241,
+  "archived_board_score_or_prediction_differences": [],
+  "manual_historical_argmax_differences": [],
+  "manual_historical_partial_score_differences": [],
+  "auto_historical_argmax_differences": [],
+  "traffic_manual_int8_equal_to_archived": 225,
+  "traffic_manual_int8_mismatches": 0,
+  "traffic_manual_scores_equal_to_archived": 225,
+  "first_archived_board_difference": null,
+  "first_manual_historical_difference": null,
+  "first_auto_historical_difference": null,
+  "manual_npz": {
+    "shape": [
+      333,
+      12,
+      12,
+      3
+    ],
+    "dtype": "int8",
+    "scores_shape": [
+      333,
+      10
+    ],
+    "scores_dtype": "int16",
+    "ids_dtype": "<U4"
+  },
+  "auto_npz": {
+    "shape": [
+      241,
+      12,
+      12,
+      3
+    ],
+    "dtype": "int8",
+    "scores_shape": [
+      241,
+      10
+    ],
+    "scores_dtype": "int16",
+    "ids_dtype": "<U52"
+  }
+}

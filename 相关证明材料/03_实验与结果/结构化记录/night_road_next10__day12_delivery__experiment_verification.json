@@ -1,0 +1,24 @@
+{
+  "all_passed": true,
+  "checks": {
+    "road_expected_metrics": true,
+    "road_result_counts": true,
+    "legacy_replay_all_match": true,
+    "shared_road_decision": true,
+    "chip_all_passed": true,
+    "chip_cycles": true,
+    "vreq_default_19": true,
+    "vreq_production_256": true,
+    "vreq_combined_20": true,
+    "classifier_all_passed": true,
+    "independent_run_complete": true,
+    "independent_manifest_verified": true,
+    "three_real_examples": true
+  },
+  "road_result_counts": {
+    "frames": 760,
+    "requests": 1520,
+    "targets": 928
+  },
+  "independent_sequences_confirmed": 0
+}

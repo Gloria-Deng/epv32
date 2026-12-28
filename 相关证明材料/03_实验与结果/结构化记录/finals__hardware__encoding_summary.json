@@ -1,0 +1,40 @@
+{
+  "default": {
+    "comparable": 7,
+    "R": 7,
+    "S": 7,
+    "E": 7,
+    "T": 7,
+    "B": 7,
+    "complete": 7,
+    "instructions_seen": 19,
+    "instructions_total": 20,
+    "all_agree": true
+  },
+  "production": {
+    "comparable": 1,
+    "R": 1,
+    "S": 1,
+    "E": 1,
+    "T": 1,
+    "B": 1,
+    "complete": 1,
+    "instructions_seen": 19,
+    "instructions_total": 20,
+    "vreq4_relu_dynamic_rtl": 256,
+    "vreq4_relu_dynamic_iss": 256,
+    "vreq4_relu_vectors_agree": true,
+    "final_logits_agree": true,
+    "uart_agree": true,
+    "all_agree": true
+  },
+  "combined": {
+    "instructions_seen": 20,
+    "instructions_total": 20,
+    "missing": [],
+    "coverage": "20/20",
+    "all_agree": true
+  },
+  "public_file_changes_required": false,
+  "work_directory": "E:\\codexproject\\rvfinal26\\output\\resident_work\\encoding_work"
+}

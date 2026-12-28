@@ -1,0 +1,535 @@
+{
+  "all_passed": true,
+  "data": "E:\\codexproject\\epv32_cifar102_adaptation_20261205\\all_sources.npz",
+  "data_sha256": "2d323dd82a9cdfbd8b0e1ca78fb44b4f6d9910b61b82167847c5862f94ec9415",
+  "images": 23645,
+  "full_rows": 23645,
+  "batch_size": 32,
+  "policy": "single pass, adaptive=False, 12-by-12, same frozen arrays and archived score order",
+  "full_new_resident": {
+    "correct": 12863,
+    "score_mismatches": 0,
+    "image_cycles": {
+      "samples": 23645,
+      "mean": 34783.57927680271,
+      "median": 34784.0,
+      "p95": 34788.0,
+      "min": 34770.0,
+      "max": 34790.0
+    },
+    "conv1_cycles": {
+      "samples": 23645,
+      "mean": 13124.0,
+      "median": 13124.0,
+      "p95": 13124.0,
+      "min": 13124.0,
+      "max": 13124.0
+    },
+    "conv2_cycles": {
+      "samples": 23645,
+      "mean": 17407.0,
+      "median": 17407.0,
+      "p95": 17407.0,
+      "min": 17407.0,
+      "max": 17407.0
+    },
+    "pool_fc_cycles": {
+      "samples": 23645,
+      "mean": 3820.0,
+      "median": 3820.0,
+      "p95": 3820.0,
+      "min": 3820.0,
+      "max": 3820.0
+    },
+    "board_worker_ms": {
+      "samples": 23645,
+      "mean": 1.648216029350814,
+      "median": 1.631569,
+      "p95": 1.7391638,
+      "min": 1.5627079999999998,
+      "max": 11.740393999999998
+    },
+    "resident_firmware_values": [
+      1
+    ]
+  },
+  "archived_old": {
+    "rows": 23645,
+    "correct": 12863,
+    "image_cycles": {
+      "samples": 23645,
+      "mean": 36511.57927680271,
+      "median": 36512.0,
+      "p95": 36516.0,
+      "min": 36498.0,
+      "max": 36518.0
+    },
+    "conv2_cycles": {
+      "samples": 23645,
+      "mean": 19135.0,
+      "median": 19135.0,
+      "p95": 19135.0,
+      "min": 19135.0,
+      "max": 19135.0
+    }
+  },
+  "paired_old_new_independent": {
+    "images": 64,
+    "cycle_delta": {
+      "samples": 64,
+      "mean": 1728.0,
+      "median": 1728.0,
+      "p95": 1728.0,
+      "min": 1728.0,
+      "max": 1728.0
+    },
+    "score_mismatches": 0
+  },
+  "by_source": [
+    {
+      "source": "CIFAR-10",
+      "images": 10000,
+      "correct": 5975,
+      "image_cycles": {
+        "samples": 10000,
+        "mean": 34783.5178,
+        "median": 34784.0,
+        "p95": 34788.0,
+        "min": 34772.0,
+        "max": 34790.0
+      },
+      "conv2_cycles": {
+        "samples": 10000,
+        "mean": 17407.0,
+        "median": 17407.0,
+        "p95": 17407.0,
+        "min": 17407.0,
+        "max": 17407.0
+      },
+      "board_worker_ms": {
+        "samples": 10000,
+        "mean": 1.6435528818999998,
+        "median": 1.6298705,
+        "p95": 1.72916345,
+        "min": 1.564099,
+        "max": 7.220904
+      }
+    },
+    {
+      "source": "CIFAR-10.1",
+      "images": 2000,
+      "correct": 948,
+      "image_cycles": {
+        "samples": 2000,
+        "mean": 34783.257,
+        "median": 34784.0,
+        "p95": 34788.0,
+        "min": 34770.0,
+        "max": 34790.0
+      },
+      "conv2_cycles": {
+        "samples": 2000,
+        "mean": 17407.0,
+        "median": 17407.0,
+        "p95": 17407.0,
+        "min": 17407.0,
+        "max": 17407.0
+      },
+      "board_worker_ms": {
+        "samples": 2000,
+        "mean": 1.63891948,
+        "median": 1.628317,
+        "p95": 1.7361986999999999,
+        "min": 1.565619,
+        "max": 3.133225
+      }
+    },
+    {
+      "source": "CIFAR-10.2",
+      "images": 2000,
+      "correct": 985,
+      "image_cycles": {
+        "samples": 2000,
+        "mean": 34783.267,
+        "median": 34784.0,
+        "p95": 34788.0,
+        "min": 34772.0,
+        "max": 34790.0
+      },
+      "conv2_cycles": {
+        "samples": 2000,
+        "mean": 17407.0,
+        "median": 17407.0,
+        "p95": 17407.0,
+        "min": 17407.0,
+        "max": 17407.0
+      },
+      "board_worker_ms": {
+        "samples": 2000,
+        "mean": 1.6577071289999998,
+        "median": 1.6278925000000002,
+        "p95": 1.7351255,
+        "min": 1.565335,
+        "max": 11.740393999999998
+      }
+    },
+    {
+      "source": "STL-10",
+      "images": 7200,
+      "correct": 3846,
+      "image_cycles": {
+        "samples": 7200,
+        "mean": 34783.801666666666,
+        "median": 34784.0,
+        "p95": 34788.0,
+        "min": 34772.0,
+        "max": 34790.0
+      },
+      "conv2_cycles": {
+        "samples": 7200,
+        "mean": 17407.0,
+        "median": 17407.0,
+        "p95": 17407.0,
+        "min": 17407.0,
+        "max": 17407.0
+      },
+      "board_worker_ms": {
+        "samples": 7200,
+        "mean": 1.6476679591666665,
+        "median": 1.6354739999999999,
+        "p95": 1.743317,
+        "min": 1.5627079999999998,
+        "max": 9.150314
+      }
+    },
+    {
+      "source": "COCO",
+      "images": 269,
+      "correct": 104,
+      "image_cycles": {
+        "samples": 269,
+        "mean": 34784.28996282528,
+        "median": 34784.0,
+        "p95": 34788.0,
+        "min": 34774.0,
+        "max": 34790.0
+      },
+      "conv2_cycles": {
+        "samples": 269,
+        "mean": 17407.0,
+        "median": 17407.0,
+        "p95": 17407.0,
+        "min": 17407.0,
+        "max": 17407.0
+      },
+      "board_worker_ms": {
+        "samples": 269,
+        "mean": 1.6610727769516729,
+        "median": 1.676074,
+        "p95": 1.7967056,
+        "min": 1.565687,
+        "max": 1.903028
+      }
+    },
+    {
+      "source": "Open Images test",
+      "images": 512,
+      "correct": 218,
+      "image_cycles": {
+        "samples": 512,
+        "mean": 34783.96875,
+        "median": 34784.0,
+        "p95": 34788.0,
+        "min": 34772.0,
+        "max": 34790.0
+      },
+      "conv2_cycles": {
+        "samples": 512,
+        "mean": 17407.0,
+        "median": 17407.0,
+        "p95": 17407.0,
+        "min": 17407.0,
+        "max": 17407.0
+      },
+      "board_worker_ms": {
+        "samples": 512,
+        "mean": 1.69155431640625,
+        "median": 1.6804245,
+        "p95": 1.8281888499999999,
+        "min": 1.5650590000000002,
+        "max": 9.080271
+      }
+    },
+    {
+      "source": "Open Images validation",
+      "images": 384,
+      "correct": 197,
+      "image_cycles": {
+        "samples": 384,
+        "mean": 34783.541666666664,
+        "median": 34784.0,
+        "p95": 34788.0,
+        "min": 34772.0,
+        "max": 34790.0
+      },
+      "conv2_cycles": {
+        "samples": 384,
+        "mean": 17407.0,
+        "median": 17407.0,
+        "p95": 17407.0,
+        "min": 17407.0,
+        "max": 17407.0
+      },
+      "board_worker_ms": {
+        "samples": 384,
+        "mean": 1.6315739401041667,
+        "median": 1.626246,
+        "p95": 1.68155805,
+        "min": 1.585723,
+        "max": 1.774996
+      }
+    },
+    {
+      "source": "CINIC-10 ImageNet",
+      "images": 1280,
+      "correct": 590,
+      "image_cycles": {
+        "samples": 1280,
+        "mean": 34783.50625,
+        "median": 34784.0,
+        "p95": 34788.0,
+        "min": 34772.0,
+        "max": 34790.0
+      },
+      "conv2_cycles": {
+        "samples": 1280,
+        "mean": 17407.0,
+        "median": 17407.0,
+        "p95": 17407.0,
+        "min": 17407.0,
+        "max": 17407.0
+      },
+      "board_worker_ms": {
+        "samples": 1280,
+        "mean": 1.67238116484375,
+        "median": 1.6721659999999998,
+        "p95": 1.8308845999999999,
+        "min": 1.5631570000000001,
+        "max": 2.194899
+      }
+    }
+  ],
+  "connections": [
+    {
+      "config": "old_independent",
+      "connect_ms": 17790.05229996983,
+      "bit_sha256": "96a7433f5a9d0c145b27052a081723a4d3cc30eb51496918a8471eaaee3466a5",
+      "ready": {
+        "ready": true,
+        "clock_mhz": 30.30303,
+        "image_size": 12,
+        "continuous_image": true,
+        "adaptive_image": true,
+        "shared_firmware": true,
+        "continuous_keyword": false,
+        "balanced_image": true,
+        "native_word_writer": true,
+        "model": "image10",
+        "program": "image10",
+        "model_sequence": 0,
+        "balanced_margin": 8,
+        "secondary_scale_q16": 0,
+        "resident_firmware": false,
+        "event_profile": null,
+        "image_sizes": {
+          "image": 8,
+          "image10": 12
+        },
+        "live_images": true
+      },
+      "selected": {
+        "model": "image10",
+        "program": "image10",
+        "image_size": 12,
+        "model_sequence": 0,
+        "continuous_keyword": false,
+        "balanced_image": true,
+        "balanced_margin": 10,
+        "secondary_scale_q16": 0,
+        "resident_firmware": false,
+        "event_profile": null,
+        "firmware_written": true,
+        "load_ms": 8.740554010728374
+      }
+    },
+    {
+      "config": "new_independent",
+      "connect_ms": 25949.751800042577,
+      "bit_sha256": "33d843c18bd1123c9e46159df6122f71002f27bf907c88610a8484356c6d0f07",
+      "ready": {
+        "ready": true,
+        "clock_mhz": 30.30303,
+        "image_size": 12,
+        "continuous_image": true,
+        "adaptive_image": true,
+        "shared_firmware": true,
+        "continuous_keyword": false,
+        "balanced_image": true,
+        "native_word_writer": true,
+        "model": "image10",
+        "program": "image10",
+        "model_sequence": 0,
+        "balanced_margin": 8,
+        "secondary_scale_q16": 0,
+        "resident_firmware": false,
+        "event_profile": null,
+        "image_sizes": {
+          "image": 8,
+          "image10": 12
+        },
+        "live_images": true
+      },
+      "selected": {
+        "model": "image10",
+        "program": "image10",
+        "image_size": 12,
+        "model_sequence": 0,
+        "continuous_keyword": false,
+        "balanced_image": true,
+        "balanced_margin": 10,
+        "secondary_scale_q16": 0,
+        "resident_firmware": false,
+        "event_profile": null,
+        "firmware_written": true,
+        "load_ms": 8.60960001591593
+      }
+    },
+    {
+      "config": "old_independent",
+      "connect_ms": 30748.333299998194,
+      "bit_sha256": "96a7433f5a9d0c145b27052a081723a4d3cc30eb51496918a8471eaaee3466a5",
+      "ready": {
+        "ready": true,
+        "clock_mhz": 30.30303,
+        "image_size": 12,
+        "continuous_image": true,
+        "adaptive_image": true,
+        "shared_firmware": true,
+        "continuous_keyword": false,
+        "balanced_image": true,
+        "native_word_writer": true,
+        "model": "image10",
+        "program": "image10",
+        "model_sequence": 0,
+        "balanced_margin": 8,
+        "secondary_scale_q16": 0,
+        "resident_firmware": false,
+        "event_profile": null,
+        "image_sizes": {
+          "image": 8,
+          "image10": 12
+        },
+        "live_images": true
+      },
+      "selected": {
+        "model": "image10",
+        "program": "image10",
+        "image_size": 12,
+        "model_sequence": 0,
+        "continuous_keyword": false,
+        "balanced_image": true,
+        "balanced_margin": 10,
+        "secondary_scale_q16": 0,
+        "resident_firmware": false,
+        "event_profile": null,
+        "firmware_written": true,
+        "load_ms": 8.524620992830023
+      }
+    },
+    {
+      "config": "new_independent",
+      "connect_ms": 26784.694700036198,
+      "bit_sha256": "33d843c18bd1123c9e46159df6122f71002f27bf907c88610a8484356c6d0f07",
+      "ready": {
+        "ready": true,
+        "clock_mhz": 30.30303,
+        "image_size": 12,
+        "continuous_image": true,
+        "adaptive_image": true,
+        "shared_firmware": true,
+        "continuous_keyword": false,
+        "balanced_image": true,
+        "native_word_writer": true,
+        "model": "image10",
+        "program": "image10",
+        "model_sequence": 0,
+        "balanced_margin": 8,
+        "secondary_scale_q16": 0,
+        "resident_firmware": false,
+        "event_profile": null,
+        "image_sizes": {
+          "image": 8,
+          "image10": 12
+        },
+        "live_images": true
+      },
+      "selected": {
+        "model": "image10",
+        "program": "image10",
+        "image_size": 12,
+        "model_sequence": 0,
+        "continuous_keyword": false,
+        "balanced_image": true,
+        "balanced_margin": 10,
+        "secondary_scale_q16": 0,
+        "resident_firmware": false,
+        "event_profile": null,
+        "firmware_written": true,
+        "load_ms": 9.274750977056101
+      }
+    },
+    {
+      "config": "new_resident",
+      "connect_ms": 22327.281999983825,
+      "bit_sha256": "dc018c22fc70651717891f252b38668ca230218ef7d2063ec2255dff9505236f",
+      "ready": {
+        "ready": true,
+        "clock_mhz": 30.30303,
+        "image_size": 12,
+        "continuous_image": true,
+        "adaptive_image": true,
+        "shared_firmware": true,
+        "continuous_keyword": false,
+        "balanced_image": true,
+        "native_word_writer": true,
+        "model": "image10",
+        "program": "resident",
+        "model_sequence": 0,
+        "balanced_margin": 8,
+        "secondary_scale_q16": 0,
+        "resident_firmware": true,
+        "event_profile": null,
+        "image_sizes": {
+          "image": 8,
+          "image10": 12
+        },
+        "live_images": true
+      },
+      "selected": {
+        "model": "image10",
+        "program": "resident",
+        "image_size": 12,
+        "model_sequence": 0,
+        "continuous_keyword": false,
+        "balanced_image": true,
+        "balanced_margin": 10,
+        "secondary_scale_q16": 0,
+        "resident_firmware": true,
+        "event_profile": null,
+        "firmware_written": true,
+        "load_ms": 5.719409004086629
+      }
+    }
+  ],
+  "timing_note": "board_worker_ms is the board process upload plus wait plus read; batch_elapsed_ms is host time for a whole batch and is not a single-request latency"
+}

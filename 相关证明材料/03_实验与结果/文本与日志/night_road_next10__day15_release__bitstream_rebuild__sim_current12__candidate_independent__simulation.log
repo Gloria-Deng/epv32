@@ -1,0 +1,27 @@
+$ I:\sim_current12\candidate_independent\obj\Vepv32_pynq_top.exe independent_image10 31 1 I:\sim_current12\image10_original.mem
+independent_image10,13123,17395,3847,23,53,-26,-53,-52,-71,-72,-56,33,37,4097,0,34776,23,53,-26,-53,-52,-71,-72,-56,33,37
+TRACE 800075ec in_range=1
+TRACE 8000762c in_range=1
+TRACE 8000766c in_range=1
+TRACE 800076ac in_range=1
+TRACE 800076ec in_range=1
+TRACE 8000772c in_range=1
+TRACE 8000776c in_range=1
+TRACE 800077ac in_range=1
+TRACE 800077ec in_range=1
+TRACE 800075fc in_range=1
+TRACE 8000763c in_range=1
+TRACE 8000767c in_range=1
+TRACE 800076bc in_range=1
+TRACE 800076fc in_range=1
+TRACE 8000773c in_range=1
+TRACE 8000777c in_range=1
+TRACE 800077bc in_range=1
+TRACE 800077fc in_range=1
+TRACE 8000760c in_range=1
+TRACE 8000764c in_range=1
+TRACE 8000768c in_range=1
+TRACE 800076cc in_range=1
+TRACE 8000770c in_range=1
+TRACE 8000774c in_range=1
+STATE independent_image10 ranges=800075ec-80007eec,0-0,0-0 pc=80004038 extra8=250021 WBUF hits=432 misses=144 fills=144 groups=4

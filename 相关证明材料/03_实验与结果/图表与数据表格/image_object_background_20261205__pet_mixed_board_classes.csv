@@ -1,0 +1,7 @@
+comparison,source,label,images,original_correct,mixed_correct,corrected,regressed,original_predicted_airplane,original_predicted_automobile,original_predicted_bird,original_predicted_cat,original_predicted_deer,original_predicted_dog,original_predicted_frog,original_predicted_horse,original_predicted_ship,original_predicted_truck,original_most_frequent_error,original_most_frequent_error_count,mixed_predicted_airplane,mixed_predicted_automobile,mixed_predicted_bird,mixed_predicted_cat,mixed_predicted_deer,mixed_predicted_dog,mixed_predicted_frog,mixed_predicted_horse,mixed_predicted_ship,mixed_predicted_truck,mixed_most_frequent_error,mixed_most_frequent_error_count
+regular_mixed_pair,AFHQ,cat,500,262,239,8,31,1,20,1,262,2,165,42,2,0,5,dog,165,1,21,0,239,2,188,42,2,0,5,dog,188
+regular_mixed_pair,AFHQ,dog,500,320,349,34,5,1,28,1,113,6,320,21,4,1,5,cat,113,1,26,1,82,6,349,23,4,2,6,cat,82
+regular_mixed_pair,Oxford,cat,300,169,151,1,19,1,19,4,169,3,77,8,3,3,13,dog,77,1,22,3,151,4,88,10,3,3,15,dog,88
+regular_mixed_pair,Oxford,dog,300,162,180,23,5,3,6,5,79,10,162,9,13,3,10,cat,79,3,6,3,57,12,180,11,15,3,10,cat,57
+regular_mixed_pair,all,cat,800,431,390,9,50,2,39,5,431,5,242,50,5,3,18,dog,242,2,43,3,390,6,276,52,5,3,20,dog,276
+regular_mixed_pair,all,dog,800,482,529,57,10,4,34,6,192,16,482,30,17,4,15,cat,192,4,32,4,139,18,529,34,19,5,16,cat,139

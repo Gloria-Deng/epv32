@@ -1,0 +1,135 @@
+{
+  "schema": "epv32.optimization.baseline.v1",
+  "generated_utc": "2026-11-28T10:33:14Z",
+  "root": "D:/Desktop/全国RISC-V高水平创新及应用大赛-高校赛道/01_项目源库_整合版",
+  "scope": "优化前只读审计；未执行 02_验证与工具/flow/run_all.py 或任何会改写 results 的工程脚本",
+  "official": {
+    "source": "赛题/赛题全文.md",
+    "sections": {
+      "项目摘要": "200字左右",
+      "设计背景": "1000字以内",
+      "设计方案": "4000字以内",
+      "技术创新点": "800字以内",
+      "方案测试及总结": "2000字以内"
+    },
+    "weights": {
+      "技术创新性": 25,
+      "技术难度与实现完整度": 30,
+      "技术实际应用价值": 25,
+      "软硬件方案展示": 20
+    },
+    "demo": {
+      "max_duration_s": 600,
+      "max_bytes": 104857600
+    },
+    "final": {
+      "max_presentation_minutes": 20,
+      "physical_demo_required": true
+    }
+  },
+  "tools": {
+    "verilator": "5.050",
+    "riscv_gcc": "16.1.0",
+    "python": "3.11.9",
+    "yosys_pinned_path": "D:/yosys_build/bucrt/yosys.exe",
+    "yosys_pinned_rc": 127
+  },
+  "git": {
+    "head": "0993ac7",
+    "tracked_files": 3222,
+    "status_entries": 205,
+    "untracked_files": 323,
+    "untracked_size_approx": "6.2GiB",
+    "committed_matrix_valid_for_worktree": false
+  },
+  "source_sha256": {
+    "01_设计源码/rtl/epv32_core.v": "56938e1be6a4f8e3b5a680d505840701c0a33d3c1922f7514fb136fb04b5a8a4",
+    "01_设计源码/rtl/epv32_epv.v": "a478da9953a532db0e73f11b14b7fc9de5a5800b34a26e8d91e46f461afa1c7c",
+    "01_设计源码/rtl/epv32_defs.vh": "73bed1522b0620bc30ccde168917cad0c9e4b6bcad41b6ec628dbcf25ec2073d",
+    "01_设计源码/sw/bench/nn_cifar.c": "4d622a2c5d054803e37b5716eeaec65bf785177a78a0851124de90eb3104a2e2",
+    "01_设计源码/sw/bench/nn_bench.c": "a7f78417b9e850fd3e923dfef329d339de0a1f2774336b674b5e3bf8628525d4",
+    "01_设计源码/sw/bench/nn_net.c": "4ad080b3701080861209a31346992cb0a61c1d6c1f8da69e8227347070e22f64"
+  },
+  "committed_control_arm": {
+    "archive": "03_实验与结果/results/matrix.json",
+    "started_utc": "2026-10-17T06:52:04Z",
+    "steps": 32,
+    "n_pass": 32,
+    "all_green": true,
+    "rtl_sha256_head": "6192d45d963ea0f3",
+    "valid_for_current_worktree": false,
+    "nn_bench": {
+      "speedup": 15.734,
+      "ref_cycles": 361967,
+      "epv_cycles": 23005,
+      "bit_exact": true
+    },
+    "nn_net": {
+      "speedup": 19.823,
+      "ref_cycles": 2172053,
+      "epv_cycles": 109569,
+      "bit_exact_per_layer": true
+    },
+    "cifar10_net": {
+      "speedup": 19.782,
+      "ref_cycles": 44937277,
+      "epv_cycles": 2271576,
+      "lane_efficiency_pct": 43.83,
+      "bit_exact_three_ways": true,
+      "samples": 24
+    },
+    "epv_instruction_coverage": "3/17",
+    "epv_never_compared": [
+      "CFG",
+      "LVB",
+      "MVX",
+      "SVB",
+      "VADD8",
+      "VMAC4",
+      "VMAX8",
+      "VMIN8",
+      "VPOOL2",
+      "VRELU8",
+      "VREQ4",
+      "VSRA4",
+      "VSUB8",
+      "VZERO"
+    ],
+    "random_trace": {
+      "programs": 13,
+      "agree": 13,
+      "corner_stop": "max_steps",
+      "valid_for_current_worktree": false
+    }
+  },
+  "delivery": {
+    "report_han_chars": {
+      "项目摘要": 190,
+      "设计背景": 930,
+      "设计方案": 3299,
+      "技术创新点": 709,
+      "方案测试及总结": 1605
+    },
+    "demo_duration_s": 511.0,
+    "demo_bytes": 55901386,
+    "demo_audio": false,
+    "demo_physical_board_footage": false,
+    "energy_measured": false,
+    "realtime_microphone_measured": false
+  },
+  "missing_capabilities": [
+    "EPV 17/17 指令级差分与形式证明",
+    "同步 Release SoC 功能闭环与当前代矩阵",
+    "Kernel A-F 实验与参数化模板",
+    "EPV-AutoTile 编译器",
+    "DSP-neutral DSE/Pareto",
+    "离线 KWS 数据、模型、EPV 映射与基准",
+    "当前代报告/PPT/Demo 与提交包"
+  ],
+  "control_arm_rule": "异步 MEM_SYNC=0 为控制臂；每轮只改一个主要变量，新读数必须带当前源码哈希并落 03_实验与结果/results/opt/ 或正式 results 归档",
+  "reproduce_commands": [
+    "python 02_验证与工具/flow/run_all.py",
+    "python 02_验证与工具/flow/iss_compare_epv.py epv",
+    "python 02_验证与工具/flow/rand_trace.py"
+  ]
+}

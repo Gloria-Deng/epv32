@@ -1,0 +1,5 @@
+﻿historical_manifest,path,rows,candidate_photo_overlap,candidate_uuid_prefix_overlap
+bdd_train_1040,results/bench/image_domain_train_20261205/partitions.csv,1572,0,0
+bdd_fresh_93,results/bench/image_vehicle_latency_20261205/fresh_bdd_photos.csv,93,0,0
+bdd_road_views_233,results/bench/image_road_views_20261205/dashcam/photos.csv,233,0,0
+bdd_day11_58,results/bench/night_road_next10/day11_independent_night/images.csv,58,0,0

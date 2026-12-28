@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "selection_status": "candidate",
+  "first_reviewer": "night-sequences",
+  "second_reviewer": "",
+  "selection_rule": "按官方序列号整组划分；候选帧先看无框原图和前后文，再用现有 RoadPreparation 提供定位线索。模型框和视频描述均不作为真值。同序列多帧只算一个场景。小联系图只用于定位，结论以1280×720原帧为准。",
+  "mirror_revision": "a2faf5f4326baa2968a6e6992aa65166b1c59479",
+  "license_note": "AirScape 是二次镜像，不是官方新发布；镜像元数据标注 MIT，NAT2021 原始数据许可未单独核实。仅限研究复核，不宣称已获原始作者单独授权。",
+  "frozen_day14_sequences": ["N01001", "N01006", "N01008", "N04013", "N05005"],
+  "sequences": [
+    {
+      "official_sequence_id": "N04042",
+      "split": "development",
+      "road_use": "no_vehicle",
+      "scene": "夜间道路",
+      "clip": "01255_NAT2021_test_N04042_0.mp4",
+      "selected_seconds": [0.0, 2.0, 4.0],
+      "context_seconds": [0.0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 4.5],
+      "selection_note": "整帧原图未见汽车、公交车或卡车，可见行人和道路；画面很暗，无车置信度中等。"
+    },
+    {
+      "official_sequence_id": "N04014",
+      "split": "development",
+      "road_use": "no_vehicle",
+      "scene": "夜间园区步道",
+      "clip": "01170_NAT2021_test_N04014_0.mp4",
+      "selected_seconds": [0.0, 2.0, 4.0],
+      "context_seconds": [0.0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 4.5],
+      "selection_note": "非道路负样本，不计入5个道路负序列目标；整帧未见汽车、公交车或卡车。"
+    },
+    {
+      "official_sequence_id": "N05007",
+      "split": "independent_evaluation_candidate",
+      "road_use": "no_vehicle",
+      "scene": "夜间园区广场",
+      "clip": "01298_NAT2021_test_N05007_3.mp4",
+      "selected_seconds": [0.0, 2.0],
+      "context_seconds": [0.0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 4.5],
+      "selection_note": "非道路负样本，不计入5个道路负序列目标；画面很暗，需第二人确认无可辨识车辆。"
+    },
+    {
+      "official_sequence_id": "N04043",
+      "split": "independent_evaluation_candidate",
+      "road_use": "no_vehicle",
+      "scene": "夜间园区步道",
+      "clip": "01257_NAT2021_test_N04043_0.mp4",
+      "selected_seconds": [0.0, 2.0],
+      "context_seconds": [0.0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 4.5],
+      "selection_note": "非道路负样本，不计入5个道路负序列目标；整帧未见汽车、公交车或卡车。"
+    },
+    {
+      "official_sequence_id": "N02044",
+      "split": "development",
+      "road_use": "vehicle",
+      "scene": "夜间城市交叉口",
+      "clip": "01063_NAT2021_test_N02044_0.mp4",
+      "selected_seconds": [0.0, 2.0],
+      "context_seconds": [0.0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 4.5],
+      "selection_note": "交叉口及道路可见车辆；只标可辨识车辆，与开发集负样本按序列隔离。"
+    },
+    {
+      "official_sequence_id": "N08003",
+      "split": "development",
+      "road_use": "vehicle",
+      "scene": "夜间桥梁道路",
+      "clip": "01313_NAT2021_test_N08003_0.mp4",
+      "selected_seconds": [0.0, 2.0],
+      "context_seconds": [0.0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 4.5],
+      "selection_note": "桥面及引道有多辆汽车；与 N04042 的暗光道路样本形成场景类型对照。"
+    },
+    {
+      "official_sequence_id": "N08019",
+      "split": "independent_evaluation_candidate",
+      "road_use": "vehicle",
+      "scene": "夜间城市道路",
+      "clip": "01354_NAT2021_test_N08019_0.mp4",
+      "selected_seconds": [0.0, 1.0],
+      "context_seconds": [0.0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 4.5],
+      "selection_note": "道路中有真实车辆；需在整帧原图上确认车型和边界。"
+    },
+    {
+      "official_sequence_id": "N09001",
+      "split": "independent_evaluation_candidate",
+      "road_use": "vehicle",
+      "scene": "夜间城市道路",
+      "clip": "01376_NAT2021_test_N09001_1.mp4",
+      "selected_seconds": [1.0, 2.0],
+      "context_seconds": [0.0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 4.5],
+      "selection_note": "道路中有真实车辆；需在整帧原图上确认车型和边界。"
+    },
+    {
+      "official_sequence_id": "N02054",
+      "split": "independent_evaluation_candidate",
+      "road_use": "vehicle",
+      "scene": "夜间城市道路",
+      "clip": "01080_NAT2021_test_N02054_1.mp4",
+      "selected_seconds": [1.0, 3.0],
+      "context_seconds": [0.0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 4.5],
+      "selection_note": "俯视道路中有真实车辆；与开发集序列不共用。"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "source_root": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版",
+  "yolox_model": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\image_vehicle_locator_20261205\\yolox_nano.onnx",
+  "yolox_sha256": "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d",
+  "classifier": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\image_cifar102_adaptation_20261205\\vehicle_selected",
+  "classifier_sha256": "442c23ab4becdb48a8fe67fa1dd6f38236621e5b6a9566e91544c2428916ef7c",
+  "head_sha256": "34a1d15126f28038933597bda0d6f56a2700427c6bb1f87e8270552f34d1c38a",
+  "input_side": 416,
+  "candidate_threshold": 0.1,
+  "crop_threshold": 0.2,
+  "iou_threshold": 0.5,
+  "classifier_input": "12x12 INT8, single forward",
+  "selection_formula": "confidence * (0.05 + sqrt(w*h)) * exp(-18*((cx-0.5)^2+(cy-0.5)^2))",
+  "subsets": {
+    "stage1_whole182": 182,
+    "stage2_partial_outside111": 111
+  },
+  "variant_specs": {
+    "baseline_076": {
+      "stage": "stage1_whole182",
+      "kind": "single",
+      "extent": 0.76
+    },
+    "local_zoom1p5": {
+      "stage": "stage1_whole182",
+      "kind": "single",
+      "extent": 0.5066666666666667
+    },
+    "central_square_100": {
+      "stage": "stage2_partial_outside111",
+      "kind": "single",
+      "extent": 1.0
+    },
+    "full_frame_3tiles": {
+      "stage": "stage2_partial_outside111",
+      "kind": "tiles",
+      "tiles": 3
+    }
+  },
+  "source_sha256": {
+    "results\\bench\\image_vehicle_locator_20261205\\yolox_nano.onnx": "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d",
+    "results\\bench\\image_cifar102_adaptation_20261205\\vehicle_selected\\cifar_int8.h": "442c23ab4becdb48a8fe67fa1dd6f38236621e5b6a9566e91544c2428916ef7c",
+    "results\\bench\\image_cifar102_adaptation_20261205\\vehicle_selected\\cifar_quadrants.npz": "34a1d15126f28038933597bda0d6f56a2700427c6bb1f87e8270552f34d1c38a",
+    "results\\bench\\image_vehicle_locator_20261205\\aerial_crop.py": "6745dea3ba2879239e01b8cbec24a7259421b3bb44ad8a3bfe708c8f427674e6",
+    "results\\bench\\image_vehicle_locator_20261205\\reference_locator.py": "0a5a203ba59451d7a9a18329153e4965116ce161fc098af0dac2a1cbbd6474c7",
+    "results\\bench\\image_vehicle_locator_20261205\\vehicle_locator.py": "121d455971efe12813e1742761b9763718c333022d8855e8d999ce3dc89b4543",
+    "results\\bench\\road333_attribution\\geometry_corrected\\targets.csv": "469e67c9594f0962eb80327e676ce6ea61bb5bdd71b5d85548e95077b0c0699b",
+    "results\\bench\\road333_attribution\\day3_frames.csv": "f401ca1320eb8bf2e5591ed3f65b5570e346d262a41ab6a12edbf657edd49a12",
+    "results\\bench\\road333_attribution\\day3_all_annotations.csv": "06d705a9a4bec54b445af358e38cf1a7f8f3805ef1d2c8f48a1bb0c37030b554",
+    "results\\bench\\road333_attribution\\road333_index.csv": "582562d6e52f5ac0f49addaee1e6dffab4f3ad59070b9d3af4cd0a4fa7fd7157"
+  },
+  "completed_unix_time": 1796611266.0984082,
+  "elapsed_seconds": 66.2724400999723,
+  "actual_yolox_forward_calls": 14,
+  "classifier_forward_calls": 10,
+  "frame_variant_rows": 10,
+  "target_variant_rows": 10,
+  "smoke_test_limit_per_stage": 2,
+  "baseline_historical_matches": 4,
+  "baseline_historical_checks": 4,
+  "classification_historical_matches": 4,
+  "classification_historical_checks": 4
+}

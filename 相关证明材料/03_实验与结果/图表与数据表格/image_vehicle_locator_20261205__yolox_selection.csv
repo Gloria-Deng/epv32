@@ -1,0 +1,2 @@
+method,scale,confidence,cars,trucks,kept_cars,kept_trucks,cropped,images
+locator,1.35,0.45,87,60,111,109,186,240

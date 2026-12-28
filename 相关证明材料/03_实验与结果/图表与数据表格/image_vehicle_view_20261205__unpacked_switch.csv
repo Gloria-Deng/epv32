@@ -1,0 +1,6 @@
+input,model,label,passes,cycles,scores,elapsed_ms
+camera8_A_119.png,image10,truck,1,50170,-32 -12 -14 -18 -13 -26 -21 -35 -32 -10,91.974
+004ae714_nohash_0.wav,kws,yes,1,39196,-9 -8 0 -4 -14 -17 -5 -8 -9 2 -19 -3,15.808
+cam1-04516.png,image10,truck,1,50172,-16 0 -27 -32 -27 -29 -51 -33 -3 2,22.503
+2021-02-25-13-16-52_frame_2181.jpg,image10,automobile,1,50174,-7 16 -35 -33 -45 -39 -38 -31 -23 16,35.901
+camera8_A_119.png,image10,truck,1,50170,-32 -12 -14 -18 -13 -26 -21 -35 -32 -10,42.013

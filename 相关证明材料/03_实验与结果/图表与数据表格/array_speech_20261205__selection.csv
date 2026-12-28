@@ -1,0 +1,2 @@
+mode,weights,trigger,hop_ms,development_total_gain,development_short_gain,development_false_change,higher_false_rooms
+steer_0,continuous_noise_20261204,official,250,1,0,-9,0

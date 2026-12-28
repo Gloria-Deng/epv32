@@ -1,0 +1,53 @@
+KWS_HOP_MS=250
+KWS_INPUT_MS=1000
+KWS_PROGRAM=kws_events
+KWS_NOISE_REDUCTION=1
+KWS_TIMING_SOURCE=pynq_arm
+KWS_TRIGGER_DEVICE=epv32
+KWS_WINDOW step=0 end_ms=1000 cycles=38814 host_ms=3031.694 predicted=up trigger=0 scores=-11 -9 -3 -11 -1 0 -2 -3 3 -7 -9 1 keyword_id=1 core_request_id=1
+KWS_WINDOW step=1 end_ms=1250 cycles=38814 host_ms=62.819 predicted=on trigger=0 scores=-10 -13 -1 -15 0 1 0 -9 -1 -4 -5 0 keyword_id=2 core_request_id=2
+KWS_WINDOW step=2 end_ms=1500 cycles=38814 host_ms=10.556 predicted=unknown trigger=0 scores=-6 -4 -6 -5 -5 -4 -7 -2 -1 -5 -24 2 keyword_id=3 core_request_id=3
+KWS_WINDOW step=3 end_ms=1750 cycles=38814 host_ms=10.063 predicted=unknown trigger=0 scores=-10 0 -5 -3 -9 -7 -6 -4 -4 -6 -34 5 keyword_id=4 core_request_id=4
+KWS_WINDOW step=4 end_ms=2000 cycles=38814 host_ms=9.931 predicted=unknown trigger=0 scores=-13 -5 -1 -8 -3 -7 -5 -4 -2 -6 -26 0 keyword_id=5 core_request_id=5
+KWS_WINDOW step=5 end_ms=2250 cycles=38814 host_ms=61.650 predicted=unknown trigger=0 scores=-7 -5 -5 -7 -4 0 -2 -2 -3 -8 -14 2 keyword_id=6 core_request_id=6
+KWS_WINDOW step=6 end_ms=2500 cycles=38814 host_ms=10.098 predicted=unknown trigger=0 scores=-8 -7 -4 -11 -5 -4 -5 -3 -2 -5 -21 3 keyword_id=7 core_request_id=7
+KWS_WINDOW step=7 end_ms=2750 cycles=38814 host_ms=10.074 predicted=unknown trigger=0 scores=-16 -5 1 -10 -3 -4 -4 -6 0 -6 -28 3 keyword_id=8 core_request_id=8
+KWS_WINDOW step=8 end_ms=3000 cycles=38814 host_ms=9.937 predicted=unknown trigger=0 scores=-7 -1 -6 -4 -2 -1 -7 -1 1 -7 -23 2 keyword_id=9 core_request_id=9
+KWS_WINDOW step=9 end_ms=3250 cycles=38814 host_ms=60.848 predicted=unknown trigger=0 scores=-10 1 -5 -4 -2 -1 -5 -4 1 -8 -21 2 keyword_id=10 core_request_id=10
+KWS_WINDOW step=10 end_ms=3500 cycles=38814 host_ms=9.940 predicted=stop trigger=0 scores=-5 -1 -6 -2 -2 -2 -7 0 0 -6 -23 0 keyword_id=11 core_request_id=11
+KWS_WINDOW step=11 end_ms=3750 cycles=38814 host_ms=10.149 predicted=up trigger=0 scores=-8 -3 -5 -5 -3 -2 -5 -1 1 -7 -21 1 keyword_id=12 core_request_id=12
+KWS_WINDOW step=12 end_ms=4000 cycles=38814 host_ms=10.073 predicted=unknown trigger=0 scores=-8 -5 -5 -8 -11 -6 -2 -2 -3 -6 -22 2 keyword_id=13 core_request_id=13
+KWS_WINDOW step=13 end_ms=4250 cycles=38814 host_ms=60.862 predicted=yes trigger=0 scores=-1 -1 -2 -1 -25 -18 -2 -14 -18 5 -65 2 keyword_id=14 core_request_id=14
+KWS_WINDOW step=14 end_ms=4500 cycles=38814 host_ms=10.001 predicted=yes trigger=0 scores=1 1 -5 3 -26 -17 -5 -11 -19 5 -62 5 keyword_id=15 core_request_id=15
+KWS_WINDOW step=15 end_ms=4750 cycles=38814 host_ms=9.996 predicted=yes trigger=1 scores=-8 -4 4 -1 -33 -35 -7 -19 -26 15 -70 1 keyword_id=16 core_request_id=16
+KWS_WINDOW step=16 end_ms=5000 cycles=38814 host_ms=9.942 predicted=yes trigger=0 scores=-6 -10 1 -5 -25 -33 -11 -8 -18 10 -54 -4 keyword_id=17 core_request_id=17
+KWS_WINDOW step=17 end_ms=5250 cycles=38814 host_ms=60.713 predicted=yes trigger=0 scores=-12 -14 0 -13 -16 -20 -7 -5 -8 1 -36 1 keyword_id=18 core_request_id=18
+KWS_WINDOW step=18 end_ms=5500 cycles=38814 host_ms=10.121 predicted=yes trigger=0 scores=-4 -7 -4 -8 -14 -15 -6 -5 -8 0 -27 -3 keyword_id=19 core_request_id=19
+KWS_WINDOW step=19 end_ms=5750 cycles=38814 host_ms=10.027 predicted=yes trigger=0 scores=-6 -9 -3 -8 -15 -13 -5 -4 -8 1 -32 1 keyword_id=20 core_request_id=20
+KWS_WINDOW step=20 end_ms=6000 cycles=38814 host_ms=9.835 predicted=unknown trigger=0 scores=-9 -8 -6 -9 -13 -9 -5 -2 -4 -5 -34 4 keyword_id=21 core_request_id=21
+KWS_WINDOW step=21 end_ms=6250 cycles=38814 host_ms=61.264 predicted=unknown trigger=0 scores=-7 -3 -5 -4 -9 -12 -10 -1 -5 -3 -36 3 keyword_id=22 core_request_id=22
+KWS_WINDOW step=22 end_ms=6500 cycles=38814 host_ms=9.795 predicted=stop trigger=0 scores=-7 -5 -3 -5 -8 -21 -15 2 -6 0 -40 -3 keyword_id=23 core_request_id=23
+KWS_WINDOW step=23 end_ms=6750 cycles=38814 host_ms=9.918 predicted=unknown trigger=0 scores=-9 -1 -4 -6 -3 -5 -9 -2 -1 -6 -31 2 keyword_id=24 core_request_id=24
+KWS_WINDOW step=24 end_ms=7000 cycles=38814 host_ms=9.737 predicted=unknown trigger=0 scores=-10 -5 -2 -5 -6 -12 -10 0 -2 -4 -34 1 keyword_id=25 core_request_id=25
+KWS_WINDOW step=25 end_ms=7250 cycles=38814 host_ms=60.480 predicted=unknown trigger=0 scores=-19 -9 0 -14 -13 -15 -4 -3 -3 -8 -40 2 keyword_id=26 core_request_id=26
+KWS_WINDOW step=26 end_ms=7500 cycles=38814 host_ms=9.834 predicted=stop trigger=0 scores=-11 -6 -5 -8 -13 -12 -8 1 -1 -8 -31 1 keyword_id=27 core_request_id=27
+KWS_WINDOW step=27 end_ms=7750 cycles=38814 host_ms=9.956 predicted=unknown trigger=0 scores=-13 -5 -4 -9 -14 -8 -3 -7 -6 -6 -41 6 keyword_id=28 core_request_id=28
+KWS_WINDOW step=28 end_ms=8000 cycles=38814 host_ms=9.772 predicted=unknown trigger=0 scores=-13 -7 -2 -10 -15 -9 -2 -9 -4 -4 -44 5 keyword_id=29 core_request_id=29
+KWS_WINDOW step=29 end_ms=8250 cycles=38814 host_ms=61.185 predicted=unknown trigger=0 scores=-3 -2 -5 -3 -18 -10 -2 -11 -12 1 -37 3 keyword_id=30 core_request_id=30
+KWS_WINDOW step=30 end_ms=8500 cycles=38814 host_ms=10.076 predicted=unknown trigger=0 scores=-4 -5 -4 -5 -14 -10 -3 -7 -9 0 -37 2 keyword_id=31 core_request_id=31
+KWS_WINDOW step=31 end_ms=8750 cycles=38814 host_ms=10.181 predicted=unknown trigger=0 scores=-4 -5 -7 -6 -20 -12 -2 -8 -12 0 -42 6 keyword_id=32 core_request_id=32
+KWS_WINDOW step=32 end_ms=9000 cycles=38814 host_ms=9.894 predicted=yes trigger=0 scores=-5 -3 -3 -1 -19 -23 -10 -5 -11 6 -51 0 keyword_id=33 core_request_id=33
+KWS_WINDOW step=33 end_ms=9250 cycles=38814 host_ms=61.114 predicted=down trigger=0 scores=1 -3 -10 -4 -9 -5 -7 -5 -7 -3 -32 0 keyword_id=34 core_request_id=34
+KWS_WINDOW step=34 end_ms=9500 cycles=38814 host_ms=9.971 predicted=down trigger=0 scores=3 -4 -11 -4 -7 -5 -8 1 -4 -4 -31 0 keyword_id=35 core_request_id=35
+KWS_WINDOW step=35 end_ms=9750 cycles=38814 host_ms=9.995 predicted=down trigger=0 scores=2 -6 -10 -3 -12 -10 -7 -2 -9 -2 -39 0 keyword_id=36 core_request_id=36
+KWS_WINDOW step=36 end_ms=10000 cycles=38814 host_ms=9.857 predicted=on trigger=0 scores=-2 -1 -6 -4 -2 4 -1 -5 -4 -5 -20 3 keyword_id=37 core_request_id=37
+KWS_WINDOW step=37 end_ms=10250 cycles=38814 host_ms=61.632 predicted=on trigger=0 scores=-7 -4 -5 -10 1 6 1 -7 0 -10 -37 3 keyword_id=38 core_request_id=38
+KWS_WINDOW step=38 end_ms=10500 cycles=38814 host_ms=9.859 predicted=unknown trigger=0 scores=-7 -8 -7 -10 0 2 -4 0 1 -12 -30 4 keyword_id=39 core_request_id=39
+KWS_WINDOW step=39 end_ms=10750 cycles=38814 host_ms=10.071 predicted=on trigger=0 scores=-10 -5 -6 -11 0 4 -2 -3 2 -11 -30 3 keyword_id=40 core_request_id=40
+KWS_WINDOW step=40 end_ms=11000 cycles=38814 host_ms=9.888 predicted=unknown trigger=0 scores=-9 -6 -4 -11 -8 -8 -5 -4 -3 -6 -46 -2 keyword_id=41 core_request_id=41
+KWS_WINDOW step=41 end_ms=11250 cycles=38814 host_ms=60.713 predicted=yes trigger=0 scores=-11 -13 1 -12 -11 -18 -6 -10 -9 3 -36 -6 keyword_id=42 core_request_id=42
+KWS_WINDOW step=42 end_ms=11500 cycles=38814 host_ms=10.117 predicted=yes trigger=0 scores=-12 -12 1 -14 -11 -17 -5 -11 -5 3 -42 -2 keyword_id=43 core_request_id=43
+KWS_WINDOW step=43 end_ms=11750 cycles=38814 host_ms=10.172 predicted=yes trigger=0 scores=-13 -14 1 -19 -19 -17 -1 -19 -12 2 -54 0 keyword_id=44 core_request_id=44
+KWS_WINDOW step=44 end_ms=12000 cycles=38814 host_ms=9.858 predicted=left trigger=0 scores=-13 -15 1 -19 -14 -15 -1 -11 -8 -2 -44 0 keyword_id=45 core_request_id=45
+KWS_WINDOW step=45 end_ms=12250 cycles=38814 host_ms=29.231 predicted=unknown trigger=0 scores=-19 -15 1 -20 -11 -7 1 -9 -2 -8 -36 4 keyword_id=46 core_request_id=46
+EPV32_PYNQ_OK

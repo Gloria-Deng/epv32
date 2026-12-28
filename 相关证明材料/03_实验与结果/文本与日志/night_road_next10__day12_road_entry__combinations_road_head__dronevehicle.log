@@ -1,0 +1,1419 @@
+frame 1/18 dvn_test_05942
+frame 2/18 dvn_test_06074
+frame 3/18 dvn_test_06489
+frame 4/18 dvn_test_07060
+frame 5/18 dvn_test_07339
+frame 6/18 dvn_test_07972
+frame 7/18 dvn_train_00810
+frame 8/18 dvn_train_09630
+frame 9/18 dvn_train_10753
+frame 10/18 dvn_train_12503
+frame 11/18 dvn_train_13489
+frame 12/18 dvn_train_14798
+frame 13/18 dvn_train_15167
+frame 14/18 dvn_train_15970
+frame 15/18 dvn_train_16069
+frame 16/18 dvn_train_17554
+frame 17/18 dvn_train_17726
+frame 18/18 dvn_val_01320
+{
+  "dataset": "dronevehicle",
+  "frames": 18,
+  "targets": 0,
+  "initialization_seconds": 3.455939200008288,
+  "combos": {
+    "oldloc_oldcls": {
+      "frame_metrics": {
+        "frames": 18,
+        "locator_found": 0,
+        "legacy_reported_vehicle": 15,
+        "reported_vehicle": 0,
+        "no_box_reported_vehicle": 15,
+        "not_located": 18,
+        "vehicle_unconfirmed": 0,
+        "car": 0,
+        "truck": 0
+      },
+      "target_metrics": null,
+      "by_group": {
+        "source": {
+          "dronevehicle": {
+            "frames": 18,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 15,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 15,
+            "not_located": 18,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          }
+        },
+        "group": {
+          "dvn_test_05942_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_test_06074_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_test_06489_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_test_07060_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_test_07339_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_test_07972_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_train_00810_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 0,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 0,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_train_09630_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_train_10753_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_train_12503_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_train_13489_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_train_14798_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_train_15167_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 0,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 0,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_train_15970_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_train_16069_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 0,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 0,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_train_17554_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_train_17726_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_val_01320_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          }
+        }
+      },
+      "timing_ms": {
+        "first/all": {
+          "samples": 18,
+          "input_ready_ms": {
+            "median": 17.170750012155622,
+            "p95": 18.53222997742705
+          },
+          "local_total_ms": {
+            "median": 17.774500011000782,
+            "p95": 19.02240492636338
+          },
+          "classifier_ms": {
+            "median": 0.47580007230862975,
+            "p95": 0.7536200631875544
+          },
+          "locate_ms": {
+            "median": 8.599749999120831,
+            "p95": 10.345109988702458
+          },
+          "crop_ms": {
+            "median": 0.031150004360824823,
+            "p95": 0.05964498850516975
+          },
+          "quantize_ms": {
+            "median": 0.07325003389269114,
+            "p95": 0.12935505365021527
+          }
+        },
+        "first/dronevehicle": {
+          "samples": 18,
+          "input_ready_ms": {
+            "median": 17.170750012155622,
+            "p95": 18.53222997742705
+          },
+          "local_total_ms": {
+            "median": 17.774500011000782,
+            "p95": 19.02240492636338
+          },
+          "classifier_ms": {
+            "median": 0.47580007230862975,
+            "p95": 0.7536200631875544
+          },
+          "locate_ms": {
+            "median": 8.599749999120831,
+            "p95": 10.345109988702458
+          },
+          "crop_ms": {
+            "median": 0.031150004360824823,
+            "p95": 0.05964498850516975
+          },
+          "quantize_ms": {
+            "median": 0.07325003389269114,
+            "p95": 0.12935505365021527
+          }
+        },
+        "duplicate/all": {
+          "samples": 18,
+          "input_ready_ms": {
+            "median": 9.137449960689992,
+            "p95": 9.776955068809912
+          },
+          "local_total_ms": {
+            "median": 9.732250007800758,
+            "p95": 10.510675032855943
+          },
+          "classifier_ms": {
+            "median": 0.4925999674014747,
+            "p95": 0.7862649799790232
+          },
+          "locate_ms": {
+            "median": 8.654800010845065,
+            "p95": 9.437735064420849
+          },
+          "crop_ms": {
+            "median": 0.03365002339705825,
+            "p95": 0.0657900178339332
+          },
+          "quantize_ms": {
+            "median": 0.06600003689527512,
+            "p95": 0.10846999357454477
+          }
+        },
+        "duplicate/dronevehicle": {
+          "samples": 18,
+          "input_ready_ms": {
+            "median": 9.137449960689992,
+            "p95": 9.776955068809912
+          },
+          "local_total_ms": {
+            "median": 9.732250007800758,
+            "p95": 10.510675032855943
+          },
+          "classifier_ms": {
+            "median": 0.4925999674014747,
+            "p95": 0.7862649799790232
+          },
+          "locate_ms": {
+            "median": 8.654800010845065,
+            "p95": 9.437735064420849
+          },
+          "crop_ms": {
+            "median": 0.03365002339705825,
+            "p95": 0.0657900178339332
+          },
+          "quantize_ms": {
+            "median": 0.06600003689527512,
+            "p95": 0.10846999357454477
+          }
+        }
+      },
+      "annotated_frame_metrics": {
+        "frames": 0,
+        "legacy_reported_vehicle": 0,
+        "reported_vehicle": 0,
+        "missed_annotated_frames": 0,
+        "unlocated_annotated_frames": 0
+      }
+    },
+    "newloc_oldcls": {
+      "frame_metrics": {
+        "frames": 18,
+        "locator_found": 0,
+        "legacy_reported_vehicle": 15,
+        "reported_vehicle": 0,
+        "no_box_reported_vehicle": 15,
+        "not_located": 18,
+        "vehicle_unconfirmed": 0,
+        "car": 0,
+        "truck": 0
+      },
+      "target_metrics": null,
+      "by_group": {
+        "source": {
+          "dronevehicle": {
+            "frames": 18,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 15,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 15,
+            "not_located": 18,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          }
+        },
+        "group": {
+          "dvn_test_05942_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_test_06074_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_test_06489_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_test_07060_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_test_07339_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_test_07972_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_train_00810_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 0,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 0,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_train_09630_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_train_10753_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_train_12503_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_train_13489_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_train_14798_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_train_15167_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 0,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 0,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_train_15970_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_train_16069_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 0,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 0,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_train_17554_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_train_17726_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_val_01320_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          }
+        }
+      },
+      "timing_ms": {
+        "first/all": {
+          "samples": 18,
+          "input_ready_ms": {
+            "median": 16.539049975108355,
+            "p95": 23.00702999345958
+          },
+          "local_total_ms": {
+            "median": 17.061099933926016,
+            "p95": 26.083224953617894
+          },
+          "classifier_ms": {
+            "median": 0.44440000783652067,
+            "p95": 1.7535649589262814
+          },
+          "locate_ms": {
+            "median": 8.18364997394383,
+            "p95": 9.913410013541576
+          },
+          "crop_ms": {
+            "median": 0.030499999411404133,
+            "p95": 0.05199502920731899
+          },
+          "quantize_ms": {
+            "median": 0.06619998021051288,
+            "p95": 0.10606507421471174
+          }
+        },
+        "first/dronevehicle": {
+          "samples": 18,
+          "input_ready_ms": {
+            "median": 16.539049975108355,
+            "p95": 23.00702999345958
+          },
+          "local_total_ms": {
+            "median": 17.061099933926016,
+            "p95": 26.083224953617894
+          },
+          "classifier_ms": {
+            "median": 0.44440000783652067,
+            "p95": 1.7535649589262814
+          },
+          "locate_ms": {
+            "median": 8.18364997394383,
+            "p95": 9.913410013541576
+          },
+          "crop_ms": {
+            "median": 0.030499999411404133,
+            "p95": 0.05199502920731899
+          },
+          "quantize_ms": {
+            "median": 0.06619998021051288,
+            "p95": 0.10606507421471174
+          }
+        },
+        "duplicate/all": {
+          "samples": 18,
+          "input_ready_ms": {
+            "median": 8.7214499944821,
+            "p95": 9.812150074867532
+          },
+          "local_total_ms": {
+            "median": 9.217500046361238,
+            "p95": 10.453775036148725
+          },
+          "classifier_ms": {
+            "median": 0.4682499566115439,
+            "p95": 0.884045026032254
+          },
+          "locate_ms": {
+            "median": 8.390750037506223,
+            "p95": 9.442314994521439
+          },
+          "crop_ms": {
+            "median": 0.0363999861292541,
+            "p95": 0.06468992796726523
+          },
+          "quantize_ms": {
+            "median": 0.06814993685111403,
+            "p95": 0.1334149681497365
+          }
+        },
+        "duplicate/dronevehicle": {
+          "samples": 18,
+          "input_ready_ms": {
+            "median": 8.7214499944821,
+            "p95": 9.812150074867532
+          },
+          "local_total_ms": {
+            "median": 9.217500046361238,
+            "p95": 10.453775036148725
+          },
+          "classifier_ms": {
+            "median": 0.4682499566115439,
+            "p95": 0.884045026032254
+          },
+          "locate_ms": {
+            "median": 8.390750037506223,
+            "p95": 9.442314994521439
+          },
+          "crop_ms": {
+            "median": 0.0363999861292541,
+            "p95": 0.06468992796726523
+          },
+          "quantize_ms": {
+            "median": 0.06814993685111403,
+            "p95": 0.1334149681497365
+          }
+        }
+      },
+      "annotated_frame_metrics": {
+        "frames": 0,
+        "legacy_reported_vehicle": 0,
+        "reported_vehicle": 0,
+        "missed_annotated_frames": 0,
+        "unlocated_annotated_frames": 0
+      }
+    },
+    "oldloc_newcls": {
+      "frame_metrics": {
+        "frames": 18,
+        "locator_found": 0,
+        "legacy_reported_vehicle": 10,
+        "reported_vehicle": 0,
+        "no_box_reported_vehicle": 10,
+        "not_located": 18,
+        "vehicle_unconfirmed": 0,
+        "car": 0,
+        "truck": 0
+      },
+      "target_metrics": null,
+      "by_group": {
+        "source": {
+          "dronevehicle": {
+            "frames": 18,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 10,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 10,
+            "not_located": 18,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          }
+        },
+        "group": {
+          "dvn_test_05942_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 0,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 0,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_test_06074_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_test_06489_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_test_07060_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_test_07339_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 0,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 0,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_test_07972_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_train_00810_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 0,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 0,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_train_09630_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 0,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 0,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_train_10753_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 0,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 0,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_train_12503_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_train_13489_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_train_14798_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_train_15167_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 0,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 0,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_train_15970_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_train_16069_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 0,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 0,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_train_17554_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 0,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 0,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_train_17726_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_val_01320_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          }
+        }
+      },
+      "timing_ms": {
+        "first/all": {
+          "samples": 18,
+          "input_ready_ms": {
+            "median": 16.443700005766004,
+            "p95": 20.316339988494278
+          },
+          "local_total_ms": {
+            "median": 17.285750014707446,
+            "p95": 21.08929999521932
+          },
+          "classifier_ms": {
+            "median": 0.6976500153541565,
+            "p95": 1.0872899263631552
+          },
+          "locate_ms": {
+            "median": 8.22579994564876,
+            "p95": 10.813024960225441
+          },
+          "crop_ms": {
+            "median": 0.028399983420968056,
+            "p95": 0.04213007050566374
+          },
+          "quantize_ms": {
+            "median": 0.06054999539628625,
+            "p95": 0.10278004920110104
+          }
+        },
+        "first/dronevehicle": {
+          "samples": 18,
+          "input_ready_ms": {
+            "median": 16.443700005766004,
+            "p95": 20.316339988494278
+          },
+          "local_total_ms": {
+            "median": 17.285750014707446,
+            "p95": 21.08929999521932
+          },
+          "classifier_ms": {
+            "median": 0.6976500153541565,
+            "p95": 1.0872899263631552
+          },
+          "locate_ms": {
+            "median": 8.22579994564876,
+            "p95": 10.813024960225441
+          },
+          "crop_ms": {
+            "median": 0.028399983420968056,
+            "p95": 0.04213007050566374
+          },
+          "quantize_ms": {
+            "median": 0.06054999539628625,
+            "p95": 0.10278004920110104
+          }
+        },
+        "duplicate/all": {
+          "samples": 18,
+          "input_ready_ms": {
+            "median": 9.026399988215417,
+            "p95": 10.46723996987566
+          },
+          "local_total_ms": {
+            "median": 9.798749990295619,
+            "p95": 12.221609946573151
+          },
+          "classifier_ms": {
+            "median": 0.8236999856308103,
+            "p95": 1.68142999173142
+          },
+          "locate_ms": {
+            "median": 8.641250024084002,
+            "p95": 9.935250005219128
+          },
+          "crop_ms": {
+            "median": 0.03319996176287532,
+            "p95": 0.09633001754991709
+          },
+          "quantize_ms": {
+            "median": 0.06610003765672445,
+            "p95": 0.14705998473800708
+          }
+        },
+        "duplicate/dronevehicle": {
+          "samples": 18,
+          "input_ready_ms": {
+            "median": 9.026399988215417,
+            "p95": 10.46723996987566
+          },
+          "local_total_ms": {
+            "median": 9.798749990295619,
+            "p95": 12.221609946573151
+          },
+          "classifier_ms": {
+            "median": 0.8236999856308103,
+            "p95": 1.68142999173142
+          },
+          "locate_ms": {
+            "median": 8.641250024084002,
+            "p95": 9.935250005219128
+          },
+          "crop_ms": {
+            "median": 0.03319996176287532,
+            "p95": 0.09633001754991709
+          },
+          "quantize_ms": {
+            "median": 0.06610003765672445,
+            "p95": 0.14705998473800708
+          }
+        }
+      },
+      "annotated_frame_metrics": {
+        "frames": 0,
+        "legacy_reported_vehicle": 0,
+        "reported_vehicle": 0,
+        "missed_annotated_frames": 0,
+        "unlocated_annotated_frames": 0
+      }
+    },
+    "newloc_newcls": {
+      "frame_metrics": {
+        "frames": 18,
+        "locator_found": 0,
+        "legacy_reported_vehicle": 10,
+        "reported_vehicle": 0,
+        "no_box_reported_vehicle": 10,
+        "not_located": 18,
+        "vehicle_unconfirmed": 0,
+        "car": 0,
+        "truck": 0
+      },
+      "target_metrics": null,
+      "by_group": {
+        "source": {
+          "dronevehicle": {
+            "frames": 18,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 10,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 10,
+            "not_located": 18,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          }
+        },
+        "group": {
+          "dvn_test_05942_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 0,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 0,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_test_06074_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_test_06489_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_test_07060_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_test_07339_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 0,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 0,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_test_07972_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_train_00810_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 0,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 0,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_train_09630_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 0,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 0,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_train_10753_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 0,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 0,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_train_12503_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_train_13489_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_train_14798_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_train_15167_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 0,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 0,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_train_15970_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_train_16069_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 0,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 0,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_train_17554_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 0,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 0,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_train_17726_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          },
+          "dvn_val_01320_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "legacy_reported_vehicle": 1,
+            "reported_vehicle": 0,
+            "no_box_reported_vehicle": 1,
+            "not_located": 1,
+            "vehicle_unconfirmed": 0,
+            "car": 0,
+            "truck": 0
+          }
+        }
+      },
+      "timing_ms": {
+        "first/all": {
+          "samples": 18,
+          "input_ready_ms": {
+            "median": 16.55959995696321,
+            "p95": 20.204564940650016
+          },
+          "local_total_ms": {
+            "median": 17.271599906962365,
+            "p95": 21.08818501001224
+          },
+          "classifier_ms": {
+            "median": 0.7308000349439681,
+            "p95": 1.2369150354061271
+          },
+          "locate_ms": {
+            "median": 8.291600039228797,
+            "p95": 11.471334984526038
+          },
+          "crop_ms": {
+            "median": 0.031750008929520845,
+            "p95": 0.07507498958148061
+          },
+          "quantize_ms": {
+            "median": 0.06734998896718025,
+            "p95": 0.12696502963080988
+          }
+        },
+        "first/dronevehicle": {
+          "samples": 18,
+          "input_ready_ms": {
+            "median": 16.55959995696321,
+            "p95": 20.204564940650016
+          },
+          "local_total_ms": {
+            "median": 17.271599906962365,
+            "p95": 21.08818501001224
+          },
+          "classifier_ms": {
+            "median": 0.7308000349439681,
+            "p95": 1.2369150354061271
+          },
+          "locate_ms": {
+            "median": 8.291600039228797,
+            "p95": 11.471334984526038
+          },
+          "crop_ms": {
+            "median": 0.031750008929520845,
+            "p95": 0.07507498958148061
+          },
+          "quantize_ms": {
+            "median": 0.06734998896718025,
+            "p95": 0.12696502963080988
+          }
+        },
+        "duplicate/all": {
+          "samples": 18,
+          "input_ready_ms": {
+            "median": 9.014800016302615,
+            "p95": 10.263784974813461
+          },
+          "local_total_ms": {
+            "median": 9.818249964155257,
+            "p95": 11.124335054773837
+          },
+          "classifier_ms": {
+            "median": 0.7502500084228814,
+            "p95": 0.9236900776159017
+          },
+          "locate_ms": {
+            "median": 8.64005001494661,
+            "p95": 9.787760069593787
+          },
+          "crop_ms": {
+            "median": 0.03855000250041485,
+            "p95": 0.05683494964614509
+          },
+          "quantize_ms": {
+            "median": 0.06925000343471766,
+            "p95": 0.08873997721821068
+          }
+        },
+        "duplicate/dronevehicle": {
+          "samples": 18,
+          "input_ready_ms": {
+            "median": 9.014800016302615,
+            "p95": 10.263784974813461
+          },
+          "local_total_ms": {
+            "median": 9.818249964155257,
+            "p95": 11.124335054773837
+          },
+          "classifier_ms": {
+            "median": 0.7502500084228814,
+            "p95": 0.9236900776159017
+          },
+          "locate_ms": {
+            "median": 8.64005001494661,
+            "p95": 9.787760069593787
+          },
+          "crop_ms": {
+            "median": 0.03855000250041485,
+            "p95": 0.05683494964614509
+          },
+          "quantize_ms": {
+            "median": 0.06925000343471766,
+            "p95": 0.08873997721821068
+          }
+        }
+      },
+      "annotated_frame_metrics": {
+        "frames": 0,
+        "legacy_reported_vehicle": 0,
+        "reported_vehicle": 0,
+        "missed_annotated_frames": 0,
+        "unlocated_annotated_frames": 0
+      }
+    }
+  },
+  "score_columns": "formal ten-class base scores; road_small prediction is separate",
+  "timing_scope": "Actual RoadPreparation.prepare plus local integer classifier. First and duplicate are separate calls; no stage is subtracted. Model initialization excluded.",
+  "models": {
+    "old_locator_sha256": "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d",
+    "new_locator_sha256": "bb821407a85282d42be05e162c12d4142571068f423f42d8501d305dce9136f8",
+    "old_classifier_sha256": "442c23ab4becdb48a8fe67fa1dd6f38236621e5b6a9566e91544c2428916ef7c",
+    "new_classifier": "road_small",
+    "new_classifier_sha256": "956098dd8c9d64896a5e66fb870bcbb858dcee82290314f0b39c516ac282859e"
+  }
+}

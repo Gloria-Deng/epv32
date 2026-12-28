@@ -1,0 +1,2 @@
+rows 23645 shape (23645, 10) (23645, 10) identical True
+max_abs_diff 0

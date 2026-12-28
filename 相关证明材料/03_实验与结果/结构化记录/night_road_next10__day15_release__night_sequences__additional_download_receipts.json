@@ -1,0 +1,156 @@
+[
+  {
+    "clip": "01024_NAT2021_test_N02026_0.mp4",
+    "local_video": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\night_sequences\\raw_videos\\01024_NAT2021_test_N02026_0.mp4",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/a2faf5f4326baa2968a6e6992aa65166b1c59479/test/01024_NAT2021_test_N02026_0.mp4",
+    "bytes": 4196358,
+    "sha256": "edd3b7bfbb67effaa4ea5bb328eff8f19484bcc5f965f3f73aa4cad91588e9f5",
+    "sha256_match": true,
+    "mirror_revision": "a2faf5f4326baa2968a6e6992aa65166b1c59479",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The drone moves forward while maintaining its altitude, capturing footage of a brightly lit bridge at night, and the camera gimbal remains stable with no observable tilt adjustments during the flight.",
+    "description_is_truth": false
+  },
+  {
+    "clip": "01031_NAT2021_test_N02029_0.mp4",
+    "local_video": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\night_sequences\\raw_videos\\01031_NAT2021_test_N02029_0.mp4",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/a2faf5f4326baa2968a6e6992aa65166b1c59479/test/01031_NAT2021_test_N02029_0.mp4",
+    "bytes": 5380407,
+    "sha256": "a898f153d8e2616c80a6117afa840d3022310b17f69d483801208bcfd980598c",
+    "sha256_match": true,
+    "mirror_revision": "a2faf5f4326baa2968a6e6992aa65166b1c59479",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The drone appears to be tracking a white car moving forward along a bridge, with the drone flying forward while maintaining a stable altitude, and the camera gimbal adjusting to keep the car centered in the frame.",
+    "description_is_truth": false
+  },
+  {
+    "clip": "01034_NAT2021_test_N02029_3.mp4",
+    "local_video": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\night_sequences\\raw_videos\\01034_NAT2021_test_N02029_3.mp4",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/a2faf5f4326baa2968a6e6992aa65166b1c59479/test/01034_NAT2021_test_N02029_3.mp4",
+    "bytes": 8311592,
+    "sha256": "369078b356a54c7e556044debac199e99cec884c1e060ab982d8ba023ae31b60",
+    "sha256_match": true,
+    "mirror_revision": "a2faf5f4326baa2968a6e6992aa65166b1c59479",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The video shows the drone moving forward while maintaining a relatively stable altitude, keeping the camera gimbal angled downwards to capture a broad aerial view of a street with illuminated decorations; no tracked target is clearly visible.",
+    "description_is_truth": false
+  },
+  {
+    "clip": "01120_NAT2021_test_N03008_0.mp4",
+    "local_video": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\night_sequences\\raw_videos\\01120_NAT2021_test_N03008_0.mp4",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/a2faf5f4326baa2968a6e6992aa65166b1c59479/test/01120_NAT2021_test_N03008_0.mp4",
+    "bytes": 8253838,
+    "sha256": "7c88326924882f446908d875ce81c0dd67fbf857f7e8610bae0b75840b498764",
+    "sha256_match": true,
+    "mirror_revision": "a2faf5f4326baa2968a6e6992aa65166b1c59479",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The drone moves forward and downward while the camera captures a panoramic nighttime city scene with illuminated buildings and streets, and there is no clear indication of a specific target being tracked or significant changes in camera gimbal angle.",
+    "description_is_truth": false
+  },
+  {
+    "clip": "01232_NAT2021_test_N04035_2.mp4",
+    "local_video": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\night_sequences\\raw_videos\\01232_NAT2021_test_N04035_2.mp4",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/a2faf5f4326baa2968a6e6992aa65166b1c59479/test/01232_NAT2021_test_N04035_2.mp4",
+    "bytes": 6713435,
+    "sha256": "444f92302a60064a3e8cc6eb626c610c84487960260836f530dbbf565aacbc12",
+    "sha256_match": true,
+    "mirror_revision": "a2faf5f4326baa2968a6e6992aa65166b1c59479",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The drone rotates leftward for 45 degree and moves forward along a riverbank, maintaining altitude, while its camera gimbal angle remains stable, capturing a wide view of a lit urban street and pedestrians without clear signs of tracking a specific target.",
+    "description_is_truth": false
+  },
+  {
+    "clip": "01304_NAT2021_test_N07003_1.mp4",
+    "local_video": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\night_sequences\\raw_videos\\01304_NAT2021_test_N07003_1.mp4",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/a2faf5f4326baa2968a6e6992aa65166b1c59479/test/01304_NAT2021_test_N07003_1.mp4",
+    "bytes": 4358412,
+    "sha256": "ee8ed1730885ed0e66da19cb30423e5be3f96e98d8489a57701204da5e45319b",
+    "sha256_match": true,
+    "mirror_revision": "a2faf5f4326baa2968a6e6992aa65166b1c59479",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The video shows the drone moving forward along a brightly illuminated street at night, slightly lowering its altitude while capturing footage with its camera gimbal fixed directly downward, without any noticeable tracking of a specific target.",
+    "description_is_truth": false
+  },
+  {
+    "clip": "01311_NAT2021_test_N08001_1.mp4",
+    "local_video": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\night_sequences\\raw_videos\\01311_NAT2021_test_N08001_1.mp4",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/a2faf5f4326baa2968a6e6992aa65166b1c59479/test/01311_NAT2021_test_N08001_1.mp4",
+    "bytes": 4690388,
+    "sha256": "fac3970c3c3ac6832621485d82dfc4b068a931207452aa41ace177b1e3444b9f",
+    "sha256_match": true,
+    "mirror_revision": "a2faf5f4326baa2968a6e6992aa65166b1c59479",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The video shows a night scene of a city with lit buildings and a bridge, from a drone's perspective; the drone rotates left and right and moves leftward, suggesting no significant tracking.",
+    "description_is_truth": false
+  },
+  {
+    "clip": "01320_NAT2021_test_N08004_3.mp4",
+    "local_video": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\night_sequences\\raw_videos\\01320_NAT2021_test_N08004_3.mp4",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/a2faf5f4326baa2968a6e6992aa65166b1c59479/test/01320_NAT2021_test_N08004_3.mp4",
+    "bytes": 4740943,
+    "sha256": "9792c8cf55fb8b653a40b8beab7a6f2d5b43c351eacb78bbbd67029b6387e296",
+    "sha256_match": true,
+    "mirror_revision": "a2faf5f4326baa2968a6e6992aa65166b1c59479",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The drone moves steadily rightward while slightly rotating to the right to capture more of the bridge and the scene below, eventually reaching a position where the bridge lights and light reflections on the water become prominent.",
+    "description_is_truth": false
+  },
+  {
+    "clip": "01343_NAT2021_test_N08013_2.mp4",
+    "local_video": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\night_sequences\\raw_videos\\01343_NAT2021_test_N08013_2.mp4",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/a2faf5f4326baa2968a6e6992aa65166b1c59479/test/01343_NAT2021_test_N08013_2.mp4",
+    "bytes": 11665811,
+    "sha256": "e223ee6021ba17d34053078c1f68a85e31379f72d81f269086a7443ad793a5b4",
+    "sha256_match": true,
+    "mirror_revision": "a2faf5f4326baa2968a6e6992aa65166b1c59479",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The drone moves leftward while capturing footage of a brightly lit bridge at night, with no clear indication of target tracking, and the camera gimbal angle appears fixed, focusing on the bridge's surface and light displays.",
+    "description_is_truth": false
+  },
+  {
+    "clip": "01157_NAT2021_test_N04010_2.mp4",
+    "local_video": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\night_sequences\\raw_videos\\01157_NAT2021_test_N04010_2.mp4",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/a2faf5f4326baa2968a6e6992aa65166b1c59479/test/01157_NAT2021_test_N04010_2.mp4",
+    "bytes": 2576884,
+    "sha256": "99c3c05455d6513db3ab825948d96bb2abe524fe10a280d9fd4215fe52e64c10",
+    "sha256_match": true,
+    "mirror_revision": "a2faf5f4326baa2968a6e6992aa65166b1c59479",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The video does not show obvious tracking of a target; the drone moves forward and turns right slightly with the camera pointed downward, capturing a wide aerial view of the street and people below.",
+    "description_is_truth": false
+  },
+  {
+    "clip": "01240_NAT2021_test_N04037_1.mp4",
+    "local_video": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\night_sequences\\raw_videos\\01240_NAT2021_test_N04037_1.mp4",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/a2faf5f4326baa2968a6e6992aa65166b1c59479/test/01240_NAT2021_test_N04037_1.mp4",
+    "bytes": 1623538,
+    "sha256": "5a115603a7973d7ca2b42fd311d3198c60677fa9b906f0892f04d7239d33c0ba",
+    "sha256_match": true,
+    "mirror_revision": "a2faf5f4326baa2968a6e6992aa65166b1c59479",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The drone moves forward and then upward above the road while tilting down the camera to capture the person moving forward along the road.",
+    "description_is_truth": false
+  },
+  {
+    "clip": "01255_NAT2021_test_N04042_0.mp4",
+    "local_video": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\night_sequences\\raw_videos\\01255_NAT2021_test_N04042_0.mp4",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/a2faf5f4326baa2968a6e6992aa65166b1c59479/test/01255_NAT2021_test_N04042_0.mp4",
+    "bytes": 1543144,
+    "sha256": "2e0165e2aaf7a0a10df645c27c892f4145f4914f0e0551b9f5fb645de07b0857",
+    "sha256_match": true,
+    "mirror_revision": "a2faf5f4326baa2968a6e6992aa65166b1c59479",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The drone appears to follow two targets running forward along a road, with its camera gimbal slightly adjusting upward to keep the subjects in view.",
+    "description_is_truth": false
+  },
+  {
+    "clip": "01257_NAT2021_test_N04043_0.mp4",
+    "local_video": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\night_sequences\\raw_videos\\01257_NAT2021_test_N04043_0.mp4",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/a2faf5f4326baa2968a6e6992aa65166b1c59479/test/01257_NAT2021_test_N04043_0.mp4",
+    "bytes": 4236421,
+    "sha256": "44632f785bb01b92f9fd6fefcc663d40aae77ec2da1519a3066364af36cc94c5",
+    "sha256_match": true,
+    "mirror_revision": "a2faf5f4326baa2968a6e6992aa65166b1c59479",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The drone rotates leftward slightly while its camera gimbal pans slightly downward to capture a broader view of a staircase area with illuminated paths, and a person is seen walking across the scene toward the staircase.",
+    "description_is_truth": false
+  },
+  {
+    "clip": "01170_NAT2021_test_N04014_0.mp4",
+    "local_video": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\night_sequences\\raw_videos\\01170_NAT2021_test_N04014_0.mp4",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/a2faf5f4326baa2968a6e6992aa65166b1c59479/test/01170_NAT2021_test_N04014_0.mp4",
+    "bytes": 1831410,
+    "sha256": "7868888d6c45d306ae218fcdb038e5b475e819103339447b1e651aae3b395f52",
+    "sha256_match": true,
+    "mirror_revision": "a2faf5f4326baa2968a6e6992aa65166b1c59479",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The drone captures two individuals moving forward along a well-lit path, and the drone simultaneously descends and adjusts its camera gimbal angle upward while maintaining a stationary position, ultimately showing a broader view of the surrounding area.",
+    "description_is_truth": false
+  }
+]

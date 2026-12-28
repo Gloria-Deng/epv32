@@ -1,0 +1,11 @@
+file,bytes_previous,bytes_rebuilt,identical,comparison,count
+epv32_pynq.bit,4045773,4045773,1,configuration_words,1011391
+epv32_pynq.hwh,194836,194850,1,excluding_timestamp_and_local_firmware_directories,197062
+resident.bin,22476,22476,1,entire_file,22476
+image.bin,28496,28496,1,entire_file,28496
+image10.bin,35620,35620,1,entire_file,35620
+kws.bin,21644,21644,1,entire_file,21644
+kws_events.bin,25789,25789,1,entire_file,25789
+cifar_input.txt,6,6,1,entire_file,6
+cifar_input10.txt,7,7,1,entire_file,7
+resident_memory.txt,183,183,1,entire_file,183

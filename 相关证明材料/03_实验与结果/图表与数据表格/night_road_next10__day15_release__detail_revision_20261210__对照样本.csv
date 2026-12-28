@@ -1,0 +1,5 @@
+类别,文件名,定位配置,标注编号,预测
+TrafficNight选对汽车,DJI_20231031222339_0249_V.JPG,formal,TN_holdout_DJI_20231031222339_0249_V_J003,automobile
+TrafficNight选对汽车,DJI_20231102195917_0352_V.JPG,generic,TN_holdout_DJI_20231102195917_0352_V_J001,automobile
+TrafficNight背景灯光,DJI_20231102194843_0047_V.JPG,formal,,cat
+TrafficNight背景灯光,DJI_20231029052641_0205_V.JPG,formal,,frog

@@ -1,0 +1,199 @@
+{
+  "seed": 20261207,
+  "epochs": 3,
+  "steps_per_epoch": 40,
+  "torch_version": "2.14.0+cpu",
+  "device": "cpu",
+  "threads": 6,
+  "initial": "vehicle_selected",
+  "initial_model_sha256": "7be8618c1ada355ce7ba7c9ceea9c8c25df99cb3a94cdd773864523ef44edd7c",
+  "initial_definition_sha256": "442c23ab4becdb48a8fe67fa1dd6f38236621e5b6a9566e91544c2428916ef7c",
+  "recipe": "day6 ordinary fine-tuning: freeze first convolution/BN and automobile head row; AdamW; cosine schedule; no teacher",
+  "trainable_scope": "second convolution, its BatchNorm, and non-automobile classifier rows",
+  "road_draws_per_step": {
+    "mio": 32,
+    "traffic": 32
+  },
+  "road_class_balance": "16 automobile + 16 truck per source per step",
+  "excluded_duplicate_photos": 13,
+  "framing": "pixel_training_1p24",
+  "input_resolution": 12,
+  "arms": {
+    "broad": {
+      "arm": "broad",
+      "epochs": 3,
+      "steps_per_epoch": 40,
+      "total_steps": 120,
+      "final_loss": 14.452555418014526,
+      "epoch_losses": [
+        {
+          "arm": "broad",
+          "seed": 20261207,
+          "epoch": 1,
+          "steps": 40,
+          "loss": 16.991309309005736
+        },
+        {
+          "arm": "broad",
+          "seed": 20261207,
+          "epoch": 2,
+          "steps": 40,
+          "loss": 14.84113838672638
+        },
+        {
+          "arm": "broad",
+          "seed": 20261207,
+          "epoch": 3,
+          "steps": 40,
+          "loss": 14.452555418014526
+        }
+      ],
+      "trainable_parameters": 3642,
+      "automobile_head_row_unchanged": true,
+      "model_files": {
+        "model.pt": "d069a22cfe036cb637a5cfcc56a741c6271bd5a7f938c21ee15f944730456d8c",
+        "cifar_int8.h": "6526de1e4f68bbe5ca149198131b1bb17e404ef753f2a7d47af48fca1e9ca3a6",
+        "cifar_quadrants.npz": "82ab512048726d28fb5e399f6cd57d3bf2d7d23ad278275ae33057277bd315c2"
+      },
+      "drawn_samples_per_step": {
+        "cifar": 64,
+        "cifar102": 24,
+        "stl": 12,
+        "coco": 12,
+        "coco_new": 16,
+        "bdd": 24,
+        "visdrone": 16,
+        "uavdt": 12,
+        "drone": 12,
+        "mio": 32,
+        "traffic": 32
+      },
+      "source_loss_weights": {
+        "cifar": 1.0,
+        "cifar102": 1.0,
+        "stl": 0.8,
+        "coco": 0.8,
+        "coco_new": 1.0,
+        "bdd": 1.0,
+        "visdrone": 1.0,
+        "uavdt": 1.0,
+        "drone": 1.0,
+        "mio": 1.2,
+        "traffic": 1.2
+      },
+      "actual_road_class_counts_per_step": {
+        "mio": {
+          "car": 16,
+          "truck": 16
+        },
+        "traffic": {
+          "car": 16,
+          "truck": 16
+        }
+      },
+      "actual_steps_checked": 120,
+      "road_training_inputs": {
+        "mio": {
+          "samples": 2865,
+          "car": 1855,
+          "truck": 1010,
+          "sha256": "fd3978e18156df74c96d3eb266b1a2d6c95bd805b6279ae1da709715d72d64ed"
+        },
+        "traffic": {
+          "samples": 1767,
+          "car": 1101,
+          "truck": 666,
+          "sha256": "3c732d11d04401cd6f08e4a6fa51985532bf94cdf317b91b35b8b6b972b080b1"
+        }
+      }
+    },
+    "explicit": {
+      "arm": "explicit",
+      "epochs": 3,
+      "steps_per_epoch": 40,
+      "total_steps": 120,
+      "final_loss": 14.287981700897216,
+      "epoch_losses": [
+        {
+          "arm": "explicit",
+          "seed": 20261207,
+          "epoch": 1,
+          "steps": 40,
+          "loss": 16.649275541305542
+        },
+        {
+          "arm": "explicit",
+          "seed": 20261207,
+          "epoch": 2,
+          "steps": 40,
+          "loss": 14.627886176109314
+        },
+        {
+          "arm": "explicit",
+          "seed": 20261207,
+          "epoch": 3,
+          "steps": 40,
+          "loss": 14.287981700897216
+        }
+      ],
+      "trainable_parameters": 3642,
+      "automobile_head_row_unchanged": true,
+      "model_files": {
+        "model.pt": "10ebb68e185bb5ee0281d86fc0dc50d013e9118aba46f094fbbffedc3ca0fba1",
+        "cifar_int8.h": "9911998627fa78d0a5a4e16e75b8260b2620ac09abebe40455c6479d19298dd8",
+        "cifar_quadrants.npz": "384c78b2219ba59136b5d7dded5bc1258e1e95790a4e099950d9c2e0bf306229"
+      },
+      "drawn_samples_per_step": {
+        "cifar": 64,
+        "cifar102": 24,
+        "stl": 12,
+        "coco": 12,
+        "coco_new": 16,
+        "bdd": 24,
+        "visdrone": 16,
+        "uavdt": 12,
+        "drone": 12,
+        "mio": 32,
+        "traffic": 32
+      },
+      "source_loss_weights": {
+        "cifar": 1.0,
+        "cifar102": 1.0,
+        "stl": 0.8,
+        "coco": 0.8,
+        "coco_new": 1.0,
+        "bdd": 1.0,
+        "visdrone": 1.0,
+        "uavdt": 1.0,
+        "drone": 1.0,
+        "mio": 1.2,
+        "traffic": 1.2
+      },
+      "actual_road_class_counts_per_step": {
+        "mio": {
+          "car": 16,
+          "truck": 16
+        },
+        "traffic": {
+          "car": 16,
+          "truck": 16
+        }
+      },
+      "actual_steps_checked": 120,
+      "road_training_inputs": {
+        "mio": {
+          "samples": 2390,
+          "car": 1855,
+          "truck": 535,
+          "sha256": "d56a0df4d195f93c57e2db442b24f456cb1b77df50df7723147e441b9fbe4f35"
+        },
+        "traffic": {
+          "samples": 1229,
+          "car": 1101,
+          "truck": 128,
+          "sha256": "74851a3783892eec730a21b975b75a87c97530283f35817740da32d2839dbd9c"
+        }
+      }
+    }
+  }
+}

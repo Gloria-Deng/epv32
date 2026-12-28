@@ -1,0 +1,203 @@
+--- a/results/bench/night_road_next10/day4_yolox_finetune/prepare_dataset.py
++++ b/results/bench/night_road_next10/day4_yolox_finetune/prepare_dataset.py
+@@ -4,6 +4,7 @@
+ 
+ import csv
+ import json
++import os
+ import shutil
+ import tarfile
+ from collections import Counter, defaultdict
+@@ -16,7 +17,7 @@
+ ROOT = HERE.parents[3]
+ BENCH = ROOT / "results/bench"
+ DAY1 = BENCH / "night_road_next10/day1_data_split"
+-OUT = Path("E:/codexproject/epv32_yolox_night_20261207")
++OUT = Path(os.environ.get("EPV32_YOLOX_DATA", "E:/codexproject/epv32_yolox_night_20261207"))
+ MIO_TAR = Path("G:/我的云端硬盘/CIE高校/01_复现数据/公开图像原始包/epv32_vehicle_resolution_router_20261205/mio-official.tar")
+ 
+ 
+@@ -32,7 +33,8 @@
+         writer.writerows(rows)
+ 
+ 
+-def coco_class(source, source_class):
++def road_label(source, source_class):
++    """Return the stored road label. The YOLOX trainer maps it to a COCO index."""
+     if source == "mio":
+         return {
+             "car": 0,
+@@ -98,7 +100,7 @@
+             objects = []
+             skipped = Counter()
+             for annotation in grouped[frame["frame_id"]]:
+-                class_id = coco_class(source, annotation["source_class"])
++                class_id = road_label(source, annotation["source_class"])
+                 if class_id is None:
+                     skipped["unmapped_class"] += 1
+                     continue
+--- a/results/bench/night_road_next10/day4_yolox_finetune/verify_dataset.py
++++ b/results/bench/night_road_next10/day4_yolox_finetune/verify_dataset.py
+@@ -5,11 +5,12 @@
+ import csv
+ import hashlib
+ import json
++import os
+ from collections import Counter
+ from pathlib import Path
+ 
+ HERE = Path(__file__).resolve().parent
+-DATA = Path("E:/codexproject/epv32_yolox_night_20261207")
++DATA = Path(os.environ.get("EPV32_YOLOX_DATA", "E:/codexproject/epv32_yolox_night_20261207"))
+ 
+ 
+ def read_csv(path):
+--- a/results/bench/night_road_next10/day4_yolox_finetune/train_yolox.py
++++ b/results/bench/night_road_next10/day4_yolox_finetune/train_yolox.py
+@@ -6,6 +6,7 @@
+ import csv
+ import json
+ import math
++import os
+ import random
+ import sys
+ import time
+@@ -19,7 +20,7 @@
+ HERE = Path(__file__).resolve().parent
+ ROOT = HERE.parents[3]
+ YOLOX_ROOT = Path("E:/codexproject/YOLOX")
+-DATA = Path("E:/codexproject/epv32_yolox_night_20261207")
++DATA = Path(os.environ.get("EPV32_YOLOX_DATA", "E:/codexproject/epv32_yolox_night_20261207"))
+ sys.path[:0] = [str(YOLOX_ROOT), "E:/codexproject/yolox_deps"]
+ from yolox.models import YOLOX, YOLOPAFPN, YOLOXHead
+ from yolox.utils.model_utils import fuse_model
+@@ -27,7 +28,10 @@
+ SIDE = 416
+ EXTENT = 0.76
+ STRIDES = (8, 16, 32)
+-VEHICLES = (2, 5, 7)
++COCO_CAR, COCO_BUS, COCO_TRUCK = 2, 5, 7
++VEHICLES = (COCO_CAR, COCO_BUS, COCO_TRUCK)
++# The stored road labels use 0 for a car. YOLOX uses COCO index 0 for a person.
++ROAD_LABEL_TO_COCO = {0: COCO_CAR, 5: COCO_BUS, 7: COCO_TRUCK}
+ SEED = 20261207
+ 
+ 
+@@ -54,7 +58,7 @@
+     with Path(path).open(encoding="utf-8") as stream:
+         for line in stream:
+             class_id, cx, cy, width, height = line.split()
+-            rows.append((int(class_id), float(cx), float(cy), float(width), float(height)))
++            rows.append((ROAD_LABEL_TO_COCO[int(class_id)], float(cx), float(cy), float(width), float(height)))
+     return rows
+ 
+ 
+@@ -161,13 +165,13 @@
+             boxes, confidence = candidate_boxes(output)
+             source = row["source"]
+             for class_id, cx, cy, width, height in objects:
+-                if class_id not in {0, 7}:
++                if class_id not in {COCO_CAR, COCO_TRUCK}:
+                     continue
+                 target = (cx - width / 2, cy - height / 2, width, height)
+                 best = max((iou_xywh(box, target) for box in boxes), default=0.)
+                 stats[source]["objects"] += 1
+                 stats[source]["recalled"] += int(best >= 0.50)
+-                if class_id == 0:
++                if class_id == COCO_CAR:
+                     stats[source]["car_objects"] += 1
+                     stats[source]["car_recalled"] += int(best >= 0.50)
+                 else:
+--- a/results/bench/night_road_next10/day4_yolox_finetune/export_onnx.py
++++ b/results/bench/night_road_next10/day4_yolox_finetune/export_onnx.py
+@@ -61,7 +61,7 @@
+         input_shape=[1, 3, 416, 416],
+         output_shape=[dim.dim_value if dim.dim_value else dim.dim_param for dim in graph.graph.output[0].type.tensor_type.shape.dim],
+         checks=checks)
+-    (HERE / "export_verification.json").write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
++    (args.out.parent / "export_verification.json").write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+     print(json.dumps(result, ensure_ascii=False, indent=2))
+     if result["status"] != "pass":
+         raise SystemExit(1)
+--- a/results/bench/night_road_next10/day7_combinations/run_combinations.py
++++ b/results/bench/night_road_next10/day7_combinations/run_combinations.py
+@@ -2,6 +2,7 @@
+ """Cross old/new locators and classifiers on the same 152 original road photos."""
+ from __future__ import annotations
+ 
++import argparse
+ import csv
+ import json
+ import sys
+@@ -59,6 +60,11 @@
+ 
+ 
+ def main():
++    parser = argparse.ArgumentParser(description=__doc__)
++    parser.add_argument("--new-locator", type=Path, default=NEW_LOCATOR)
++    parser.add_argument("--out", type=Path, default=HERE)
++    args = parser.parse_args()
++    args.out.mkdir(parents=True, exist_ok=True)
+     frames = read_csv(INDEPENDENT / "frames.csv")
+     targets = read_csv(INDEPENDENT / "targets.csv")
+     targets_by_frame = grouped(targets, "frame_id")
+@@ -75,7 +81,7 @@
+             expected_owner[row["target_id"]] = corrected["matched_json_annotation_ids"]
+ 
+     locators = {"old": ReferenceLocator(OLD_LOCATOR, optimized=True, threads=6),
+-                "new": ReferenceLocator(NEW_LOCATOR, optimized=True, threads=6)}
++                "new": ReferenceLocator(args.new_locator, optimized=True, threads=6)}
+     _, base_reference = image_reference(BASE_CLASSIFIER, True)
+     _, new_reference = image_reference(NEW_CLASSIFIER, True)
+     references = {"oldcls": base_reference, "newcls": new_reference}
+@@ -174,16 +180,15 @@
+     frame_rows.sort(key=lambda row: (row["combo"], row["source"], row["frame_id"]))
+     target_rows.sort(key=lambda row: (row["combo"], row["target_id"]))
+     known_rows.sort(key=lambda row: (row["classifier"], row["target_id"]))
+-    write_csv(HERE / "frames.csv", frame_rows)
+-    write_csv(HERE / "targets.csv", target_rows)
+-    write_csv(HERE / "known_box_classification.csv", known_rows)
++    write_csv(args.out / "frames.csv", frame_rows)
++    write_csv(args.out / "known_box_classification.csv", known_rows)
+ 
+     by_combo = grouped(target_rows, "combo")
+     known_by_classifier = grouped(known_rows, "classifier")
+     for row in target_rows:
+         row["known_box_correct"] = int(next(item for item in known_by_classifier[row["classifier"]]
+                                             if item["target_id"] == row["target_id"])["known_box_correct"])
+-    write_csv(HERE / "targets.csv", target_rows)
++    write_csv(args.out / "targets.csv", target_rows)
+ 
+     paired = []
+     baseline = {row["target_id"]: row for row in by_combo["oldloc_oldcls"]}
+@@ -206,18 +211,18 @@
+                 lost_selected=int(old["selected"] and not int(new["selected"])),
+                 newly_correct=int(new["selected_and_correct"] and not int(old["selected_and_correct"])),
+                 lost_correct=int(old["selected_and_correct"] and not int(new["selected_and_correct"]))))
+-    write_csv(HERE / "paired_changes.csv", paired)
++    write_csv(args.out / "paired_changes.csv", paired)
+ 
+     summary = dict(frames=len(frames), targets=len(targets), actual_yolox_forward_calls=actual_yolox_calls,
+                    adoption_criteria=dict(night_correct_must_increase=True, mio_correct_must_not_decrease=True,
+                                           retained_sources_must_not_decrease=True, false_trigger_must_not_increase=True,
+                                           cold_p95_max_ratio=1.25),
+                    combos={}, paired={}, known_box={}, run=dict(elapsed_seconds=time.perf_counter() - started,
+-                                                                 old_locator_sha256=sha256(OLD_LOCATOR), new_locator_sha256=sha256(NEW_LOCATOR),
++                                                                 old_locator_sha256=sha256(OLD_LOCATOR), new_locator_sha256=sha256(args.new_locator),
+                                                                  old_classifier_sha256=sha256(BASE_CLASSIFIER / "cifar_int8.h"),
+                                                                  new_classifier_sha256=sha256(NEW_CLASSIFIER / "cifar_int8.h"),
+                                                                  script_sha256=sha256(Path(__file__)),
+-                                                                 timing_scope="Cold includes image read/decode, locator and classifier. Repeated excludes image read/decode. Both exclude model load and board round-trip."))
++                                                                 timing_scope="Partial stage sums. Crop construction and candidate ranking are outside the timers. The repeated value subtracts image reading from the same request."))
+     for combo in COMBOS:
+         rows = by_combo[combo]
+         combo_frames = [row for row in frame_rows if row["combo"] == combo]
+@@ -259,7 +264,7 @@
+         summary["adoption"][combo] = dict(night_ok=night_ok, mio_ok=mio_ok, retained_ok=retained_ok,
+                                           false_trigger_ok=false_ok, timing_ok=timing_ok,
+                                           adopted=bool(night_ok and mio_ok and retained_ok and false_ok and timing_ok))
+-    (HERE / "summary.json").write_text(json.dumps(summary, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
++    (args.out / "summary.json").write_text(json.dumps(summary, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+     print(json.dumps(summary, ensure_ascii=False, indent=2))
+ 
+ 

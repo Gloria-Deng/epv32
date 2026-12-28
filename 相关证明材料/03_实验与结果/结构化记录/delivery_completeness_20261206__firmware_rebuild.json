@@ -1,0 +1,86 @@
+{
+  "source": "current source after separating dedicated VMAC4S test",
+  "rows": [
+    {
+      "configuration": "10x10",
+      "file": "image10.bin",
+      "packaged_sha256": "8d7165d7d5aafd08c79d1e50ed1cb8b1b1e2e4d403a179f8fcef6f8d9b8ea08a",
+      "rebuilt_sha256": "8d7165d7d5aafd08c79d1e50ed1cb8b1b1e2e4d403a179f8fcef6f8d9b8ea08a",
+      "equal": true,
+      "bytes": 32532
+    },
+    {
+      "configuration": "10x10",
+      "file": "image.bin",
+      "packaged_sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42",
+      "rebuilt_sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42",
+      "equal": true,
+      "bytes": 28496
+    },
+    {
+      "configuration": "10x10",
+      "file": "kws.bin",
+      "packaged_sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a",
+      "rebuilt_sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a",
+      "equal": true,
+      "bytes": 21644
+    },
+    {
+      "configuration": "10x10",
+      "file": "kws_events.bin",
+      "packaged_sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf",
+      "rebuilt_sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf",
+      "equal": true,
+      "bytes": 25789
+    },
+    {
+      "configuration": "10x10",
+      "file": "resident.bin",
+      "packaged_sha256": "e8def37af895e4c083b9502e46525b0009c262208fe621860ca9dc59e9fb39b3",
+      "rebuilt_sha256": "e8def37af895e4c083b9502e46525b0009c262208fe621860ca9dc59e9fb39b3",
+      "equal": true,
+      "bytes": 22428
+    },
+    {
+      "configuration": "12x12",
+      "file": "image10.bin",
+      "packaged_sha256": "cc18bb6777320b9e669f6eb8499c66a8a26d63971e36212c3485d689c6c82a3b",
+      "rebuilt_sha256": "cc18bb6777320b9e669f6eb8499c66a8a26d63971e36212c3485d689c6c82a3b",
+      "equal": true,
+      "bytes": 36892
+    },
+    {
+      "configuration": "12x12",
+      "file": "image.bin",
+      "packaged_sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42",
+      "rebuilt_sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42",
+      "equal": true,
+      "bytes": 28496
+    },
+    {
+      "configuration": "12x12",
+      "file": "kws.bin",
+      "packaged_sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a",
+      "rebuilt_sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a",
+      "equal": true,
+      "bytes": 21644
+    },
+    {
+      "configuration": "12x12",
+      "file": "kws_events.bin",
+      "packaged_sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf",
+      "rebuilt_sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf",
+      "equal": true,
+      "bytes": 25789
+    },
+    {
+      "configuration": "12x12",
+      "file": "resident.bin",
+      "packaged_sha256": "5592c1b89dde32fb12208a5e42993f64c982afc5712b7626e1255d48e4c8c5d4",
+      "rebuilt_sha256": "5592c1b89dde32fb12208a5e42993f64c982afc5712b7626e1255d48e4c8c5d4",
+      "equal": true,
+      "bytes": 23720
+    }
+  ],
+  "all_equal": true
+}

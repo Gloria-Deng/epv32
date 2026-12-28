@@ -1,0 +1,7 @@
+E:\codexproject\epv32dec12\u4\tools\finals_summary.py:50: Pandas4Warning: 'str' is not supported as a fill value for float64 dtype. In a future version, calling fillna with an incompatible value will raise. Explicitly cast to a common dtype before filling.
+  print(result.round(5).fillna("").to_string(index=False))
+policy program  images  correct  twice       mean     p50     p95  maximum  max_id  saved_vs_row_pct  slower_vs_row saved_vs_fixed_pct slower_vs_fixed
+ quick     row   10000     5848   1981 33496.9235 27834.0 56423.0    56427     111           0.00000              0                                   
+ quick   fixed   10000     5848   1981 22572.6477 18716.0 38187.0    38191     111          32.61277              0                                   
+ quick   final   10000     5848   1981 13332.6035 11077.0 22466.0    22470     111          60.19753              0           40.93469             0.0
+20 scores per image and program, labels, passes and predictions all match

@@ -1,0 +1,54 @@
+formal: connected, clock=30.30303 MHz, image_size=8
+formal/formal_initial/1: conv1=13123 conv2=19123 pool_fc=3847 cycles=36093 scores=[23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+formal/formal_initial/2: conv1=13123 conv2=19123 pool_fc=3847 cycles=36093 scores=[23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+formal/formal_initial/3: conv1=13123 conv2=19123 pool_fc=3847 cycles=36093 scores=[23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+candidate: connected, clock=30.30303 MHz, image_size=8
+ERROR candidate/candidate_initial: RuntimeError: Expected an overlay that supports firmware switching
+candidate: connected, clock=30.30303 MHz, image_size=8
+ERROR candidate/candidate_after_bit_reload: RuntimeError: Expected an overlay that supports firmware switching
+ERROR candidate/candidate_after_firmware_switch: RuntimeError: firmware switch failed: {'error': 'Expected an overlay that supports firmware switching'}; {'error': 'Expected an overlay that supports firmware switching'}
+candidate: connected, clock=30.30303 MHz, image_size=8
+ERROR candidate/candidate_after_second_bit_reload: RuntimeError: Expected an overlay that supports firmware switching
+formal: connected, clock=30.30303 MHz, image_size=8
+formal/formal_return/1: conv1=13123 conv2=19123 pool_fc=3847 cycles=36093 scores=[23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+candidate: connected, clock=30.30303 MHz, image_size=8
+ERROR candidate/candidate_final_reload: RuntimeError: Expected an overlay that supports firmware switching
+{
+  "runs": 4,
+  "errors": [
+    {
+      "arm": "candidate",
+      "phase": "candidate_initial",
+      "error_type": "RuntimeError",
+      "error": "Expected an overlay that supports firmware switching"
+    },
+    {
+      "arm": "candidate",
+      "phase": "candidate_after_bit_reload",
+      "error_type": "RuntimeError",
+      "error": "Expected an overlay that supports firmware switching"
+    },
+    {
+      "arm": "candidate",
+      "phase": "candidate_after_firmware_switch",
+      "error_type": "RuntimeError",
+      "error": "firmware switch failed: {'error': 'Expected an overlay that supports firmware switching'}; {'error': 'Expected an overlay that supports firmware switching'}"
+    },
+    {
+      "arm": "candidate",
+      "phase": "candidate_after_second_bit_reload",
+      "error_type": "RuntimeError",
+      "error": "Expected an overlay that supports firmware switching"
+    },
+    {
+      "arm": "candidate",
+      "phase": "candidate_final_reload",
+      "error_type": "RuntimeError",
+      "error": "Expected an overlay that supports firmware switching"
+    }
+  ],
+  "phases": {
+    "formal_initial": 3,
+    "formal_return": 1
+  }
+}

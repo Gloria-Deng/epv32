@@ -1,0 +1,26 @@
+10000 10000 index,labels,passes,predictions,first/final score errors
+{'index': 0, 'label': 0, 'passes': 0, 'prediction': 0, 's0': 0, 's1': 0, 's2': 0, 's3': 0, 's4': 0, 's5': 0, 's6': 0, 's7': 0, 's8': 0, 's9': 0, 'f0': 0, 'f1': 0, 'f2': 0, 'f3': 0, 'f4': 0, 'f5': 0, 'f6': 0, 'f7': 0, 'f8': 0, 'f9': 0}
+slowest [111, 0, 56427]
+correct 5908 mean 43085.0033 median 56417.0 P95 56425.0
+        size          mean   median    min    max
+passes                                           
+1       4665  27834.092176  27834.0  27820  27840
+2       5335  56420.617245  56421.0  56409  56427
+slowest [111, 0, 38191]
+correct 5908 mean 29102.5503 median 38181.0 P95 38189.0
+        size          mean   median    min    max
+passes                                           
+1       4665  18716.092176  18716.0  18702  18722
+2       5335  38184.617245  38185.0  38173  38191
+saving 0.3245317843575516 slower 0
+PNG [4.228, 5.325]
+21200 [4.221, 5.284]
+269 [4.948, 6.556599999999999]
+896 [13.940000000000001, 20.335]
+1280 [4.248, 5.52215]
+23645 [4.247, 6.280999999999993]
+                       whole_request_ms  board_compute_ms  prepare_ms  prepare_locate_ms
+config                                                                                  
+new_night_independent          27.21905          1.147608    22.19110           11.51180
+new_night_resident             23.96585          1.147938    19.41895           10.20845
+old_night_independent          25.17620          1.204632    20.19570           10.45720

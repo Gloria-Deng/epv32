@@ -1,0 +1,7 @@
+layer,rule,predicted,fastest,cycles,extra_min,extra_max,excess_pct_max
+1,hit fraction,6x3|3x6|6x2|2x6|3x3,6x3,11969,0,556,4.6453
+1,fewest reads,6x3|3x6,6x3,11969,0,293,2.448
+1,AutoTile,6x3,6x3,11969,0,0,0.0
+2,hit fraction,4x2,4x4,18720,875,875,4.6741
+2,fewest reads,4x4,4x4,18720,0,0,0.0
+2,AutoTile,4x4,4x4,18720,0,0,0.0

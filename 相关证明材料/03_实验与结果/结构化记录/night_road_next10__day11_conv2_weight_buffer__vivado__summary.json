@@ -1,0 +1,36 @@
+{
+  "baseline": {
+    "slice_luts": 14211,
+    "slice_registers": 5626,
+    "block_ram_tiles": 13,
+    "clock_period_ns": 33.0,
+    "clock_mhz": 30.303,
+    "wns_ns": 1.932,
+    "whs_ns": 0.098,
+    "max_frequency_mhz": 32.18745976567529,
+    "setup_slack_pct": 5.8545454545454545,
+    "tool_version": "Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026",
+    "device": "7z020-clg400"
+  },
+  "candidate": {
+    "slice_luts": 15630,
+    "slice_registers": 10299,
+    "block_ram_tiles": 13,
+    "clock_period_ns": 33.0,
+    "clock_mhz": 30.303,
+    "wns_ns": 1.97,
+    "whs_ns": 0.081,
+    "max_frequency_mhz": 32.22687721559781,
+    "setup_slack_pct": 5.96969696969697,
+    "tool_version": "Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026",
+    "device": "7z020-clg400"
+  },
+  "delta_candidate_minus_baseline": {
+    "slice_luts": 1419,
+    "slice_registers": 4673,
+    "block_ram_tiles": 0,
+    "wns_ns": 0.038000000000000034,
+    "whs_ns": -0.017,
+    "max_frequency_mhz": 0.03941744992251728
+  }
+}

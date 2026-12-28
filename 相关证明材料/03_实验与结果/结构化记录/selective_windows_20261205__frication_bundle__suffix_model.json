@@ -1,0 +1,32 @@
+{
+  "weights": [
+    [
+      0,
+      11,
+      0,
+      2
+    ],
+    [
+      -4,
+      0,
+      15,
+      0
+    ]
+  ],
+  "bias": [
+    49,
+    39
+  ],
+  "layout": "frication_fast",
+  "shift": 4,
+  "residual_centre": 0,
+  "residual_shift": 0,
+  "margin_range": [
+    -24,
+    16
+  ],
+  "correction_range": [
+    -10,
+    0
+  ]
+}

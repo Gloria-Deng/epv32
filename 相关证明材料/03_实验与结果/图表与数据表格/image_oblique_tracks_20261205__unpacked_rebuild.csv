@@ -1,0 +1,17 @@
+mode,artifact,bytes,matches
+truck,cifar_input.txt,6,True
+truck,cifar_input10.txt,7,True
+truck,image.bin,28496,True
+truck,image10.bin,35684,True
+truck,kws.bin,21644,True
+truck,kws_events.bin,25789,True
+truck,resident.bin,22540,True
+truck,resident_memory.txt,183,True
+official,cifar_input.txt,6,True
+official,cifar_input10.txt,7,True
+official,image.bin,28496,True
+official,image10.bin,31304,True
+official,kws.bin,21644,True
+official,kws_events.bin,25789,True
+official,resident.bin,21204,True
+official,resident_memory.txt,183,True

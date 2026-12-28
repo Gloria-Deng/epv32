@@ -1,0 +1,38 @@
+conv1 2 23645 {'index': 0, 'label': 0, 'passes': 0, 'prediction': 0, 'first': 0, 'last': 0}
+conv1 4 23645 {'index': 0, 'label': 0, 'passes': 0, 'prediction': 0, 'first': 0, 'last': 0}
+conv1 8 23645 {'index': 0, 'label': 0, 'passes': 0, 'prediction': 0, 'first': 0, 'last': 0}
+0 3 2 [ -7 -12 -17  10 -15   8 -21 -36   1 -28] [-13 -23  -5   5 -22   4 -23 -34  -6 -29] 3
+1 8 15 [ 29  23 -11 -43 -20 -52 -69 -29  44  19] [ 25  36 -19 -34 -27 -45 -56 -38  37  30] 8
+8 3 0 [-27 -33   5   5  -3   5 -24  -4 -27 -38] [-30 -57  -1  12  -6   9 -20   0 -33 -51] 3
+17 7 1 [-25 -17 -17  -6 -11 -10 -42   9 -11   8] [-24 -18 -15 -14 -20 -17 -35 -17 -25   2] 9
+previous firmware estimate only, first 10k, gap 4 25097.777
+change                    不变  换成另一错误类别   改对   改错
+source                                          
+CIFAR-10                9440       210  205  145
+CIFAR-10.1              1854        61   53   32
+CIFAR-10.2              1865        66   46   23
+CINIC-10 ImageNet       1176        48   33   23
+COCO                     252        10    5    2
+Open Images test         474        16   11   11
+Open Images validation   367        12    5    0
+STL-10 九类               6745       202  160   93
+source policy  images  reflected  correct  correct12          avg     p50     p95  maximum   avg_ms   p95_ms  extra_correct  extra_cycles  cost_per_gain
+    合计 single   23645          0    11811      12863          NaN     NaN     NaN      NaN      NaN      NaN            NaN           NaN            NaN
+    合计      2   23645       4952    12089      12863 13461.707126 11079.0 22466.0  22470.0 0.444236 0.741378            NaN           NaN            NaN
+    合计      4   23645       8259    12198      12863 15054.297907 11079.0 22466.0  22470.0 0.496792 0.741378          109.0    37656809.0  345475.311927
+    合计      8   23645      13310    12278      12863 17486.767224 22460.0 22468.0  22470.0 0.577063 0.741444           80.0    57515737.0  718946.712500
+    合计   both   23645      23645    12291      12863          NaN     NaN     NaN      NaN      NaN      NaN            NaN           NaN            NaN
+12x12 30.30303 28480
+12x12 2560 correct 1153 cycles mean, median, p95, max 34783.471875 34784.0 34788.0 34790
+independent 2 2560 {'index': 0, 'label': 0, 'passes': 0, 'prediction': 0, 'first': 0, 'last': 0}
+independent 4 2560 {'index': 0, 'label': 0, 'passes': 0, 'prediction': 0, 'first': 0, 'last': 0}
+independent 8 2560 {'index': 0, 'label': 0, 'passes': 0, 'prediction': 0, 'first': 0, 'last': 0}
+change         不变  换成另一错误类别  改对  改错
+source                             
+CINIC-10 另选  2390        78  37  55
+source policy  images  reflected  correct  correct12          avg     p50     p95  maximum   avg_ms   p95_ms  extra_correct  extra_cycles
+    合计 single    2560          0     1113       1153          NaN     NaN     NaN      NaN      NaN      NaN            NaN           NaN
+    合计      2    2560        545     1126       1153 13500.989453 11077.0 22464.0  22470.0 0.445533 0.741312            NaN           NaN
+    合计      4    2560        930     1117       1153 15213.487500 11079.0 22466.0  22470.0 0.502045 0.741378           -9.0     4383995.0
+    合计      8    2560       1474     1108       1153 17633.225000 22460.0 22468.0  22470.0 0.581896 0.741444           -9.0     6194528.0
+    合计   both    2560       2560     1111       1153          NaN     NaN     NaN      NaN      NaN      NaN            NaN           NaN

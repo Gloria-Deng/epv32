@@ -1,0 +1,14 @@
+EPV32 FCLK0=30.303 MHz
+Firmware image10: ARM 3.478 ms, computer 11.061 ms (switch and result)
+{"input": "deer_test26.png", "model": "image10", "label": "deer", "passes": 1, "cycles": 34563, "scores": [-44, -47, -13, 1, 19, -10, -1, 2, -56, -29], "elapsed_ms": 18.668}
+Firmware kws: ARM 0.119 ms, computer 5.908 ms (switch and result)
+{"input": "004ae714_nohash_0.wav", "model": "kws", "label": "yes", "passes": 1, "cycles": 39196, "scores": [-9, -8, 0, -4, -14, -17, -5, -8, -9, 2, -19, -3], "elapsed_ms": 9.459}
+Firmware image10: ARM 0.123 ms, computer 5.753 ms (switch and result)
+{"input": "deer_test26.png", "model": "image10", "label": "deer", "passes": 1, "cycles": 34563, "scores": [-44, -47, -13, 1, 19, -10, -1, 2, -56, -29], "elapsed_ms": 6.236}
+{"windows": 14, "triggers": 2, "feature_device": "pynq_arm", "classification_device": "epv32", "trigger_device": "epv32", "program": "kws_events", "clock_mhz": 30.30303, "window_compute_ms": 3273.209869978018, "feature_compute_ms": 110.19308901450131, "board_elapsed_ms": 3276.4308199984953, "feature_fft_frames": 371, "inference_cycles": 543396, "event_cycles": 25665, "model": "kws_events", "wav_uploads": 1, "wav_upload_bytes": 1686862, "wav_upload_ms": 161.96679999120533, "ssh_execution_and_results_ms": 7493.641800014302, "reference_device": "computer", "reference_windows_compared": 14, "reference_scores_compared": 168, "reference_triggers_compared": 14, "reference_elapsed_ms": 672.2453000256792}
+{"windows": 14, "triggers": 2, "feature_device": "pynq_arm", "classification_device": "epv32", "trigger_device": "epv32", "program": "kws_events", "clock_mhz": 30.30303, "window_compute_ms": 335.93088599445764, "feature_compute_ms": 110.1893900486175, "board_elapsed_ms": 339.1265780082904, "feature_fft_frames": 371, "inference_cycles": 543396, "event_cycles": 25665, "model": "kws_events", "wav_uploads": 1, "wav_upload_bytes": 1686788, "wav_upload_ms": 143.498899997212, "ssh_execution_and_results_ms": 345.29780002776533, "reference_device": "computer", "reference_windows_compared": 14, "reference_scores_compared": 168, "reference_triggers_compared": 14, "reference_elapsed_ms": 8.17990000359714}
+Accuracy 984/2000 (49.20%)
+Firmware mean 57053.25 cycles (1.8828 ms), p95 70436 cycles
+1 pass(es): 746 images, 34565 median firmware cycles, 50.912 ms median reply, 98.240 ms p95
+2 pass(es): 1254 images, 70432 median firmware cycles, 54.558 ms median reply, 100.544 ms p95
+2000 requests at 30.303 MHz, elapsed 6.878 s (290.77 images/s), queue size 32

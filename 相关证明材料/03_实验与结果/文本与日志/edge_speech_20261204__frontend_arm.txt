@@ -1,0 +1,4 @@
+noise_reduction=0 dense=1 windows=192 mean_ms=10.5596 median_ms=10.5883 p95_ms=10.9621
+noise_reduction=0 dense=0 windows=192 mean_ms=8.8152 median_ms=8.8577 p95_ms=9.1403
+noise_reduction=1 dense=1 windows=192 mean_ms=13.0173 median_ms=13.0516 p95_ms=13.5493
+noise_reduction=1 dense=0 windows=192 mean_ms=10.8382 median_ms=10.9256 p95_ms=11.3321

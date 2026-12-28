@@ -1,0 +1,9 @@
+{
+  "history_unique_bdd_video_ids": 2001,
+  "history_mention_rows": 7835,
+  "official_detection_labels": 80000,
+  "train_night_labels": 28028,
+  "train_night_unused_labels": 27563,
+  "val_night_labels": 3929,
+  "val_night_unused_labels": 3670
+}

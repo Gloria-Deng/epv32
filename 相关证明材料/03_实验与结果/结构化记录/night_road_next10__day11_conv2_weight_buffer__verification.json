@@ -1,0 +1,39 @@
+{
+  "all_passed": true,
+  "checks": {
+    "same_input": true,
+    "same_firmware": true,
+    "firmware_hash": true,
+    "baseline_cycles_match_old_control": true,
+    "candidate_cycles": true,
+    "all_profile_checks": true,
+    "layer_outputs_equal": true,
+    "ten_scores_equal": true,
+    "first_pass_and_mirror_equal": true,
+    "event_rows": true,
+    "hit_count": true,
+    "miss_count": true,
+    "saved_cycles": true,
+    "four_groups": true,
+    "indices_0_to_35": true,
+    "hit_timing": true,
+    "miss_timing": true,
+    "core_copy_identical": true,
+    "defs_copy_identical": true,
+    "codegen_copy_identical": true,
+    "codegen_diff_empty": true,
+    "directed_test_pass": true,
+    "autotile_40_pass": true,
+    "vivado_same_clock": true,
+    "vivado_no_setup_violation": true,
+    "vivado_no_hold_violation": true
+  },
+  "formal_files_read_only_by_task": [
+    "rtl",
+    "tools",
+    "sw",
+    "firmware"
+  ],
+  "firmware_sha256": "153bf12aaab6a1409dc1f6ca0de80019ff5e49153257e0b70de5681998344a8b",
+  "input_sha256": "a780b433bbc7f19e3f787888528b7d55593d8cb3129c80ed10dea1791544b38a"
+}

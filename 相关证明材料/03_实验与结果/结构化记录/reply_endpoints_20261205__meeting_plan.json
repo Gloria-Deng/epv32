@@ -1,0 +1,8 @@
+{
+  "train": [
+    "IN1008", "EN2006a", "ES2013d", "TS3010d", "TS3008d", "ES2015d",
+    "IB4004", "TS3008b", "TS3010b", "IS1008c", "IS1008d"
+  ],
+  "development": ["TS3004d", "TS3012b", "ES2016d", "IS1003d", "ES2012b"],
+  "test": ["IS1007c", "IN1013", "ES2005c", "ES2005d", "TS3005a", "TS3005b"]
+}

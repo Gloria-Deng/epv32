@@ -1,0 +1,3 @@
+scope,images,both_correct,only_8_correct,only_10_correct,both_wrong
+all,10000,4894,805,1049,3252
+routed,2665,593,359,568,1145

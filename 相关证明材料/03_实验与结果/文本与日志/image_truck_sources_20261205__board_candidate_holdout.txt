@@ -1,0 +1,8 @@
+EPV32 FCLK0=30.303 MHz
+Accuracy 240/512 (46.88%)
+Class       images  first  final  corrected  regressed  most common final error
+automobile    256    146    146          0          0  truck (52)
+truck         256     94     94          0          0  automobile (108)
+Firmware mean 48282.54 cycles (1.5933 ms), p95 48287 cycles
+1 pass(es): 512 images, 48283 median firmware cycles, 52.049 ms median reply, 93.254 ms p95
+512 requests at 30.303 MHz, elapsed 1.770 s (289.29 images/s), queue size 32

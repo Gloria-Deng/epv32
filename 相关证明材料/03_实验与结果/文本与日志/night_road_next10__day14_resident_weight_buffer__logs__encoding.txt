@@ -1,0 +1,12 @@
+epv_selftest   R=2343  /2343   AGREE  S=176   /176    AGREE  EPV退休=56     不同指令=17/20 设备读豁免=80 {'UART': 80}
+epv_vmac4s_selftest R=388   /388    AGREE  S=66    /66     AGREE  EPV退休=4      不同指令=3/20 设备读豁免=51 {'UART': 51}
+epv_directed   R=6225  /6225   AGREE  S=434   /434    AGREE  EPV退休=112    不同指令=17/20 设备读豁免=0 {}
+epv_mem_traps  R=349   /349    AGREE  S=33    /33     AGREE  EPV退休=9      不同指令=3/20 设备读豁免=0 {}
+epv_bisect     R=4523  /4523   AGREE  S=564   /564    AGREE  EPV退休=20     不同指令=5/20 设备读豁免=824 {'UART': 824}
+nn_bench       R=575879/575879 AGREE  S=14830 /14830  AGREE  EPV退休=10882  不同指令=6/20 设备读豁免=301 {'UART': 301}
+nn_net         R=3751110/3751110 AGREE  S=32151 /32151  AGREE  EPV退休=19092  不同指令=7/20 设备读豁免=857 {'UART': 857}
+tmac_directed  R=299773/299773 AGREE  S=11875 /11875  AGREE  EPV退休=1595   不同指令=4/20 设备读豁免=0 {}
+ISCO epv: R=7/7 S=7/7 E=7/7 T=7/7 B=7/7 complete=7/7  EPV=19/20 trap_contract=True all_agree=True -> results/isco_probe/epv.json
+DEFAULT 19/20 instructions, all_agree=True
+PRODUCTION VREQ4.RELU dynamic=256/256 vectors_agree=True final_logits_agree=True all_agree=True
+COMBINED 20/20 all_agree=True

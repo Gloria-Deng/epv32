@@ -1,0 +1,11 @@
+combo,source,frame_id,group,photo,road_status,prediction
+oldloc_oldcls,bdd,c0c33c60-bb2f7822,c0c33c60,c0c33c60-bb2f7822.jpg,car,1
+newloc_oldcls,bdd,b6aa41ba-768fdf21,b6aa41ba,b6aa41ba-768fdf21.jpg,truck,9
+newloc_oldcls,bdd,bb52662e-0257c8b3,bb52662e,bb52662e-0257c8b3.jpg,truck,9
+oldloc_newcls,bdd,b6aa41ba-768fdf21,b6aa41ba,b6aa41ba-768fdf21.jpg,truck,9
+oldloc_newcls,bdd,c0c33c60-bb2f7822,c0c33c60,c0c33c60-bb2f7822.jpg,car,1
+oldloc_newcls,bdd,c5895bc5-f14bcbec,c5895bc5,c5895bc5-f14bcbec.jpg,truck,9
+newloc_newcls,bdd,b5868878-8faf33a2,b5868878,b5868878-8faf33a2.jpg,car,1
+newloc_newcls,bdd,b6aa41ba-768fdf21,b6aa41ba,b6aa41ba-768fdf21.jpg,truck,9
+newloc_newcls,bdd,bb52662e-0257c8b3,bb52662e,bb52662e-0257c8b3.jpg,truck,9
+newloc_newcls,bdd,c213a6ff-1ee61516,c213a6ff,c213a6ff-1ee61516.jpg,car,1

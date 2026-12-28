@@ -1,0 +1,6 @@
+mode,main_photos,main_correct,main_center,main_balanced,truck_main,truck_main_photos,all_photos,all_correct,all_center
+selected,37,30,13,0.5643939393939394,1,4,85,66,20
+near,37,29,16,0.5492424242424243,1,4,85,64,22
+nearest,37,28,17,0.5340909090909092,1,4,85,63,23
+neutral,37,29,14,0.5492424242424243,1,4,85,64,21
+neutral_near,37,29,17,0.5492424242424243,1,4,85,64,24

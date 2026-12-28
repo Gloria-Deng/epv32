@@ -1,0 +1,133 @@
+[
+  {
+    "case": "car_valid_box",
+    "input": "M0205_000362.jpg",
+    "model": "image10",
+    "label": "automobile",
+    "prediction": 1,
+    "scores": [
+      16,
+      37,
+      -4,
+      -44,
+      -38,
+      -40,
+      -26,
+      -19,
+      -25,
+      17
+    ],
+    "score_names": [
+      "airplane",
+      "automobile",
+      "bird",
+      "cat",
+      "deer",
+      "dog",
+      "frog",
+      "horse",
+      "ship",
+      "truck"
+    ],
+    "measurement": "host integer reference; not a board request",
+    "road": {
+      "status": "car",
+      "vehicle_type": "汽车",
+      "located": true,
+      "vehicle_confirmed": true,
+      "meets_current_standard": true,
+      "report_vehicle": true,
+      "selected_box": [
+        0.5178508477944594,
+        0.2632804394685305,
+        0.1586675137739915,
+        0.08434410792130691,
+        0.8270248174667358
+      ],
+      "selected_box_pixels": [
+        478.7992290900304,
+        119.39852817425361,
+        85.6804574379554,
+        45.54581827750573
+      ]
+    },
+    "road_status": "car",
+    "road_reported_vehicle": true
+  },
+  {
+    "case": "dark_no_box",
+    "input": "05942.jpg",
+    "model": "image10",
+    "label": "truck",
+    "prediction": 9,
+    "scores": [
+      -27,
+      -26,
+      -44,
+      0,
+      -37,
+      -25,
+      -33,
+      -42,
+      -7,
+      15
+    ],
+    "score_names": [
+      "airplane",
+      "automobile",
+      "bird",
+      "cat",
+      "deer",
+      "dog",
+      "frog",
+      "horse",
+      "ship",
+      "truck"
+    ],
+    "measurement": "host integer reference; not a board request",
+    "road": {
+      "status": "not_located",
+      "vehicle_type": "未定位",
+      "located": false,
+      "vehicle_confirmed": false,
+      "meets_current_standard": false,
+      "report_vehicle": false,
+      "selected_box": null,
+      "selected_box_pixels": null
+    },
+    "road_status": "not_located",
+    "road_reported_vehicle": false
+  },
+  {
+    "case": "ordinary_image",
+    "input": "deer_test26.png",
+    "model": "image10",
+    "label": "deer",
+    "prediction": 4,
+    "scores": [
+      -46,
+      -30,
+      -25,
+      -1,
+      8,
+      -14,
+      -1,
+      -18,
+      -52,
+      -30
+    ],
+    "score_names": [
+      "airplane",
+      "automobile",
+      "bird",
+      "cat",
+      "deer",
+      "dog",
+      "frog",
+      "horse",
+      "ship",
+      "truck"
+    ],
+    "measurement": "host integer reference; not a board request"
+  }
+]

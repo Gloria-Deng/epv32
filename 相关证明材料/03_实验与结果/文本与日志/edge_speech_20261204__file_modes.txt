@@ -1,0 +1,4 @@
+Repeated file in one connection: 57 windows each, same events ['KWS_EVENT step=14 end_ms=4500'], current version kws_events.
+Custom trigger settings: pynq_arm, 684 matching scores, 57 matching decisions.
+Ordinary resident audio: pynq_arm, 684 matching scores, current selection kws.
+Half-second WAV: minimum duration reported; preceding file preserved; next ordinary request succeeded.

@@ -1,0 +1,8 @@
+A/B rem 除零那一格：定向角例会不会咬（第二版，带每臂二进制指纹）
+rtl_fixed_sha256=56462174dfde2e522230349415abc842f4114e3c2af24d3c3d686f76b46b8341
+ARM[bug-reverted] build_rc=0 sim_sha=fd375915c018eef6 run_rc=1 corner=rand__corner rtl=81     iss=81     DIVERGE@69 verdict=RAND_TRACE_PROBLEM DIVERGING 2 则不一致
+ARM[fixed] build_rc=0 sim_sha=5854885c2aab10af run_rc=0 corner=rand__corner rtl=81     iss=81     AGREE verdict=RAND_TRACE_OK programs=3 agree=3 diverging=0 retired=310 problems=0
+VERDICT bites=True fixed_clean=True arms_distinct=True (sha fd375915c018eef6 vs 5854885c2aab10af)
+restored_equal=True sha=56462174dfde2e52
+final build rc=0 sim_sha=5854885c2aab10af（这一份才是交付用的仿真器）
+AB_DONE fails=0

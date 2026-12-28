@@ -1,0 +1,37 @@
+[
+  {
+    "sequence": "N01001",
+    "url": "https://raw.githubusercontent.com/vision4robotics/UDAT/main/raw_results/NAT2021/UDAT-BAN/N01001.txt",
+    "status": 200,
+    "bytes": 73102,
+    "note": "official tracker result file exists; not used as detection truth"
+  },
+  {
+    "sequence": "N01006",
+    "url": "https://raw.githubusercontent.com/vision4robotics/UDAT/main/raw_results/NAT2021/UDAT-BAN/N01006.txt",
+    "status": 200,
+    "bytes": 96380,
+    "note": "official tracker result file exists; not used as detection truth"
+  },
+  {
+    "sequence": "N01008",
+    "url": "https://raw.githubusercontent.com/vision4robotics/UDAT/main/raw_results/NAT2021/UDAT-BAN/N01008.txt",
+    "status": 200,
+    "bytes": 101513,
+    "note": "official tracker result file exists; not used as detection truth"
+  },
+  {
+    "sequence": "N04013",
+    "url": "https://raw.githubusercontent.com/vision4robotics/UDAT/main/raw_results/NAT2021/UDAT-BAN/N04013.txt",
+    "status": 200,
+    "bytes": 92743,
+    "note": "official tracker result file exists; not used as detection truth"
+  },
+  {
+    "sequence": "N05005",
+    "url": "https://raw.githubusercontent.com/vision4robotics/UDAT/main/raw_results/NAT2021/UDAT-BAN/N05005.txt",
+    "status": 200,
+    "bytes": 98251,
+    "note": "official tracker result file exists; not used as detection truth"
+  }
+]

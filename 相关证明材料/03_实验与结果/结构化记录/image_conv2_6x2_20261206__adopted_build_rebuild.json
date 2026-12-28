@@ -1,0 +1,65 @@
+{
+  "rows": [
+    {
+      "overlay": "image10_conv1_wide_30mhz",
+      "file": "image10.bin",
+      "equal": true,
+      "sha256": "1fdc5d1106381c1be6b711ecee0a5dd13dc41109d2fc9379adfc8d9bcf68ca2a"
+    },
+    {
+      "overlay": "image10_conv1_wide_30mhz",
+      "file": "image.bin",
+      "equal": true,
+      "sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42"
+    },
+    {
+      "overlay": "image10_conv1_wide_30mhz",
+      "file": "kws.bin",
+      "equal": true,
+      "sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a"
+    },
+    {
+      "overlay": "image10_conv1_wide_30mhz",
+      "file": "kws_events.bin",
+      "equal": true,
+      "sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf"
+    },
+    {
+      "overlay": "image10_conv1_wide_30mhz",
+      "file": "resident.bin",
+      "equal": true,
+      "sha256": "36dc980034636b291e36ac8db4d1622636ef9574c909191793dffb3125e7933f"
+    },
+    {
+      "overlay": "image_night12_bias_reuse_30mhz",
+      "file": "image10.bin",
+      "equal": true,
+      "sha256": "3698e865c37c3a8495862414bf4b043f170355e6e01dc03ea9b2d92cde54e265"
+    },
+    {
+      "overlay": "image_night12_bias_reuse_30mhz",
+      "file": "image.bin",
+      "equal": true,
+      "sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42"
+    },
+    {
+      "overlay": "image_night12_bias_reuse_30mhz",
+      "file": "kws.bin",
+      "equal": true,
+      "sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a"
+    },
+    {
+      "overlay": "image_night12_bias_reuse_30mhz",
+      "file": "kws_events.bin",
+      "equal": true,
+      "sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf"
+    },
+    {
+      "overlay": "image_night12_bias_reuse_30mhz",
+      "file": "resident.bin",
+      "equal": true,
+      "sha256": "9ecd6eb7926a427fbfbec855e63bc1b3afc77314c6db5f1f1c22252e186c5857"
+    }
+  ],
+  "all_equal": true
+}

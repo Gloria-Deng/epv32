@@ -1,0 +1,19 @@
+{
+  "mode": "mixed-source",
+  "seed": 20261252,
+  "epoch": 8,
+  "threshold": 8,
+  "calibration_replays": 1065,
+  "cifar_single": 2361,
+  "cifar_correct": 2471,
+  "cifar_replays": 2033,
+  "stl_single": 477,
+  "stl_correct": 474,
+  "stl_replays": 496,
+  "rank": [
+    -0.00575,
+    0.02425,
+    -0.00575,
+    -2529
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "group": "existing day11 final 38; not a new day12 sequence",
+  "fitting_used": false,
+  "confidence_threshold": 0.35,
+  "vehicle_margin_threshold": -60,
+  "datasets": {
+    "bdd_final15": {
+      "images": 15,
+      "valid_box_images": 4,
+      "formal_reported_vehicle": 2,
+      "road_small_reported_vehicle": 13,
+      "gated_reported_vehicle": 1,
+      "formal_valid_box_false_reports": 2,
+      "road_small_valid_box_false_reports": 4,
+      "gated_valid_box_false_reports": 1
+    },
+    "dronevehicle": {
+      "images": 18,
+      "valid_box_images": 0,
+      "formal_reported_vehicle": 15,
+      "road_small_reported_vehicle": 10,
+      "gated_reported_vehicle": 0,
+      "formal_valid_box_false_reports": 0,
+      "road_small_valid_box_false_reports": 0,
+      "gated_valid_box_false_reports": 0
+    },
+    "uavdt": {
+      "images": 5,
+      "targets": 50,
+      "formal_selected_and_correct": 2,
+      "road_small_selected_and_correct": 2,
+      "gated_selected_and_correct": 2
+    }
+  },
+  "no_vehicle_total": {
+    "images": 33,
+    "formal_reported_vehicle": 17,
+    "road_small_reported_vehicle": 23,
+    "gated_reported_vehicle": 1
+  },
+  "official_legacy_vs_candidate_valid_box": {
+    "bdd_final15/oldloc_oldcls": {
+      "images": 15,
+      "valid_box_images": 3,
+      "valid_box_reported_vehicle": 1
+    },
+    "bdd_final15/newloc_newcls": {
+      "images": 15,
+      "valid_box_images": 4,
+      "valid_box_reported_vehicle": 4
+    },
+    "dronevehicle/oldloc_oldcls": {
+      "images": 18,
+      "valid_box_images": 0,
+      "valid_box_reported_vehicle": 0
+    },
+    "dronevehicle/newloc_newcls": {
+      "images": 18,
+      "valid_box_images": 0,
+      "valid_box_reported_vehicle": 0
+    },
+    "total": {
+      "oldloc_oldcls": 1,
+      "newloc_newcls": 4
+    }
+  }
+}

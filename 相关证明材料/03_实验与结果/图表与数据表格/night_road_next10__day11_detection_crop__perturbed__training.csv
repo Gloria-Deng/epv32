@@ -1,0 +1,4 @@
+mode,seed,epoch,loss,mio_train_error_draws,traffic_train_error_draws
+train_error_perturbed,20261207,1,17.455861687660217,288,608
+train_error_perturbed,20261207,2,15.086342096328735,672,1344
+train_error_perturbed,20261207,3,14.635648369789124,1056,2048

@@ -1,0 +1,8 @@
+baseline_audit {"total": 986, "sources": {"cifar": 321, "cifar102": 248, "stl": 150, "coco": 94, "coco_new": 90, "bdd": 39, "visdrone": 23, "uavdt": 19, "drone": 2}, "classes": {"1": 201, "2": 59, "3": 69}, "score": 944.3595590591431, "margin_sum": -832.8088188171387}
+{"seed": 20261443, "mode": "accuracy", "epoch": 1, "loss": 83.91164665222168, "projected_batches": 35, "fallback_batches": 0, "accuracy_rejects": 0, "audit_total": 1018, "audit_score": 985.4063533306122, "gate": "smooth", "max_positive_projection": 2.042132507540373e-08}
+BN_FOLD_MAX_ABS_DEV 5.884e-15
+WROTE cifar_int8.h 213675 bytes
+{"seed": 20261443, "mode": "accuracy", "epoch": 2, "loss": 80.36365337371826, "projected_batches": 11, "fallback_batches": 0, "accuracy_rejects": 0, "audit_total": 1037, "audit_score": 1005.0637122631073, "gate": "smooth", "max_positive_projection": 1.0200312594577099e-08}
+{"seed": 20261443, "mode": "accuracy", "epoch": 3, "loss": 78.36811332702636, "projected_batches": 12, "fallback_batches": 0, "accuracy_rejects": 0, "audit_total": 1037, "audit_score": 1003.6985001564026, "gate": "smooth", "max_positive_projection": 6.975402921938212e-09}
+BN_FOLD_MAX_ABS_DEV 6.217e-15
+WROTE cifar_int8.h 213675 bytes

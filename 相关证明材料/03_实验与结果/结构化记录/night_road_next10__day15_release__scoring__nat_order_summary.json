@@ -1,0 +1,20 @@
+{
+  "orders": [
+    "original",
+    "reversed",
+    "annotation_id_sorted"
+  ],
+  "per_image_rows": 24,
+  "per_target_rows": 48,
+  "per_image_differences": {
+    "reversed": 0,
+    "annotation_id_sorted": 0
+  },
+  "per_target_differences": {
+    "reversed": 0,
+    "annotation_id_sorted": 0
+  },
+  "correct_track_sets_equal": true,
+  "all_passed": true,
+  "correct_track_set_size": 8
+}

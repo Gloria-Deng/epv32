@@ -1,0 +1,9 @@
+scalar_cycles 2932372.5
+epv_cycles 294615.0
+autotile_cycles 46315.0
+conv1_cycles 19847.0
+conv2_cycles 23830.0
+pool_fc_cycles 2638.0
+Same 24 built-in images, INT8 weights and measured clock 30.30303
+Single-pass scalar / AutoTile paired speedup: median 63.314x, range 63.208x to 63.388x
+Resumed resident 10x10: expected deer

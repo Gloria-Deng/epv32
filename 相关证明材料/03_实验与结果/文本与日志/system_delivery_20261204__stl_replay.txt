@@ -1,0 +1,16 @@
+EPV32 FCLK0=30.303 MHz
+Accuracy 3670/7200 (50.97%)
+Class       images  first  final  corrected  regressed  most common final error
+airplane      800    473    490         55         38  ship (168)
+automobile    800    559    603         69         25  truck (83)
+bird          800    271    278         48         41  frog (119)
+cat           800    241    224         49         66  frog (177)
+deer          800    381    394         52         39  horse (108)
+dog           800    192    231         74         35  cat (174)
+horse         800    434    469         68         33  dog (96)
+ship          800    601    619         41         23  truck (53)
+truck         800    368    362         53         59  automobile (184)
+Firmware mean 55482.69 cycles (1.8309 ms), p95 70149 cycles
+1 pass(es): 2958 images, 34460 median firmware cycles, 51.540 ms median reply, 95.075 ms p95
+2 pass(es): 4242 images, 70143 median firmware cycles, 53.095 ms median reply, 96.817 ms p95
+7200 requests at 30.303 MHz, elapsed 24.475 s (294.18 images/s), queue size 32

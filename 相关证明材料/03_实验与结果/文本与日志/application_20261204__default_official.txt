@@ -1,0 +1,8 @@
+EPV32 FCLK0=30.303 MHz
+Speech Commands: 3668/4890 correct, 58680 scores verified, 39196 median cycles, 39196 p95 cycles, 15.767 s (310.14 clips/s)
+Up to 16 per send, from submission to reply: median 23.257 ms, p95 40.045 ms
+Accuracy 6140/10000 (61.40%)
+Firmware mean 54065.66 cycles (1.7842 ms), p95 70436 cycles
+1 pass(es): 4563 images, 34565 median firmware cycles, 51.441 ms median reply, 94.603 ms p95
+2 pass(es): 5437 images, 70432 median firmware cycles, 51.669 ms median reply, 95.193 ms p95
+10000 requests at 30.303 MHz, elapsed 34.698 s (288.20 images/s), queue size 32

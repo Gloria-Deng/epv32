@@ -1,0 +1,63 @@
+{
+  "evaluation_method": "host_reference",
+  "fitting_used": false,
+  "frames": 12,
+  "sequences": 5,
+  "manual_vehicle_boxes": 24,
+  "configs": {
+    "production_night": {
+      "name": "生产夜间档＋正式定位",
+      "backend": "host_reference",
+      "overlay": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_conv2_bias_reuse_30mhz",
+      "classifier": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\image_cifar102_adaptation_20261205\\vehicle_selected",
+      "locator": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\image_vehicle_locator_20261205\\yolox_nano.onnx",
+      "metrics": {
+        "images": 12,
+        "vehicle_images": 6,
+        "no_vehicle_images": 6,
+        "vehicle_targets": 24,
+        "selected_targets": 4,
+        "selected_and_correct": 4,
+        "vehicle_images_reported": 4,
+        "vehicle_images_unlocated": 2,
+        "legacy_no_vehicle_reports": 0,
+        "located_no_vehicle_reports": 0,
+        "no_vehicle_unlocated": 5,
+        "no_vehicle_unconfirmed": 1
+      }
+    },
+    "normal_aerial": {
+      "name": "普通航拍入口＋正式定位",
+      "backend": "host_reference",
+      "overlay": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_aerial_vehicle_30mhz",
+      "classifier": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\image_aerial_vehicle_20261205\\weights\\small_ordinary_plain",
+      "locator": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\image_vehicle_locator_20261205\\yolox_nano.onnx",
+      "metrics": {
+        "images": 12,
+        "vehicle_images": 6,
+        "no_vehicle_images": 6,
+        "vehicle_targets": 24,
+        "selected_targets": 4,
+        "selected_and_correct": 4,
+        "vehicle_images_reported": 4,
+        "vehicle_images_unlocated": 2,
+        "legacy_no_vehicle_reports": 5,
+        "located_no_vehicle_reports": 1,
+        "no_vehicle_unlocated": 5,
+        "no_vehicle_unconfirmed": 0
+      }
+    }
+  },
+  "errors": [],
+  "normal_entry_class_verified": true,
+  "image_root": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道",
+  "locator_sha256": "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d",
+  "overlay_sha256": {
+    "production_night": "96a7433f5a9d0c145b27052a081723a4d3cc30eb51496918a8471eaaee3466a5",
+    "normal_aerial": "9bde9567519087f0d9915c443cffd131dab0b5c3ff778d770e9cf6df10d1bd64"
+  },
+  "firmware_sha256": {
+    "production_night": "153bf12aaab6a1409dc1f6ca0de80019ff5e49153257e0b70de5681998344a8b",
+    "normal_aerial": "c9c651214204c425b5563f3c917312786206c4f1ed783fa7294ce0211a24b16d"
+  }
+}

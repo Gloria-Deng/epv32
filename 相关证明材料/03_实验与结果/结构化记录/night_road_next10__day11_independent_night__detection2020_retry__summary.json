@@ -1,0 +1,33 @@
+{
+  "label_file": "E:\\codexproject\\bdd2020_retry_download\\kaggle_candidate\\bdd100k_det_20_labels_trainval\\bdd100k\\labels\\det_20\\det_val.json",
+  "label_bytes": 65897652,
+  "label_sha256": "1a1b42ff519fce67b03daf41c0122c81bc31452e333b7ccb956a0a5fd72ac04c",
+  "frame_count": 10000,
+  "night_road_count": 3868,
+  "detection2020_candidate_count": 58,
+  "legacy_candidate_count": 53,
+  "intersection_count": 53,
+  "added_count": 5,
+  "removed_count": 0,
+  "added": [
+    "b51daa04-f4e62d2f.jpg",
+    "b9d42546-22bbbe03.jpg",
+    "c3ac34e8-2701e034.jpg",
+    "c55fef10-97ed70d9.jpg",
+    "c5b7b466-eac86195.jpg"
+  ],
+  "removed": [],
+  "vehicle_categories": [
+    "bike",
+    "bus",
+    "car",
+    "motor",
+    "train",
+    "truck"
+  ],
+  "scenes": [
+    "city street",
+    "highway",
+    "residential"
+  ]
+}

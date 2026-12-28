@@ -1,0 +1,3 @@
+name,conv2_cycles,firmware_conv2_cycles,pc_active_cycles,weight_words,weight_lvb_events,activation_reads,vector_words,total_lvb_events,vmac4,vector_busy,weight_stall_cycles,other_stall_cycles,conv2_bytes
+fused_unpaired,15678,15678,15670,3456,864,1920,3568,892,5184,4460,4320,140,708
+current,15438,15438,15430,3456,864,1920,3568,892,5184,4460,4320,140,1076

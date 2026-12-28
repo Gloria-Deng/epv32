@@ -1,0 +1,625 @@
+combo,image_id,source,view,official_sequence_id,annotation_id,evaluation_class,unique_output_id,unique_selected,unique_iou,prediction,reported_vehicle,unique_and_correct
+oldloc_newcls,day13_002,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008610,truck,0,1,0.7248319950278678,1,1,0
+oldloc_newcls,day13_002,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008613,car,,0,0.0,1,1,0
+oldloc_newcls,day13_002,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008614,car,,0,0.0,1,1,0
+oldloc_newcls,day13_002,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008616,truck,,0,0.0,1,1,0
+oldloc_newcls,day13_002,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008617,car,,0,0.0,1,1,0
+oldloc_newcls,day13_002,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008618,car,,0,0.0,1,1,0
+oldloc_newcls,day13_002,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008619,car,,0,0.0,1,1,0
+oldloc_newcls,day13_002,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008621,car,,0,0.0,1,1,0
+oldloc_newcls,day13_002,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008622,truck,,0,0.0,1,1,0
+oldloc_newcls,day13_002,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008623,truck,,0,0.0,1,1,0
+newloc_newcls,day13_002,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008610,truck,,0,0.0,7,0,0
+newloc_newcls,day13_002,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008613,car,,0,0.0,7,0,0
+newloc_newcls,day13_002,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008614,car,,0,0.0,7,0,0
+newloc_newcls,day13_002,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008616,truck,,0,0.0,7,0,0
+newloc_newcls,day13_002,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008617,car,,0,0.0,7,0,0
+newloc_newcls,day13_002,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008618,car,,0,0.0,7,0,0
+newloc_newcls,day13_002,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008619,car,,0,0.0,7,0,0
+newloc_newcls,day13_002,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008621,car,,0,0.0,7,0,0
+newloc_newcls,day13_002,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008622,truck,,0,0.0,7,0,0
+newloc_newcls,day13_002,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008623,truck,,0,0.0,7,0,0
+oldloc_oldcls,day13_002,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008610,truck,0,1,0.7248319950278678,3,0,0
+oldloc_oldcls,day13_002,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008613,car,,0,0.0,3,0,0
+oldloc_oldcls,day13_002,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008614,car,,0,0.0,3,0,0
+oldloc_oldcls,day13_002,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008616,truck,,0,0.0,3,0,0
+oldloc_oldcls,day13_002,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008617,car,,0,0.0,3,0,0
+oldloc_oldcls,day13_002,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008618,car,,0,0.0,3,0,0
+oldloc_oldcls,day13_002,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008619,car,,0,0.0,3,0,0
+oldloc_oldcls,day13_002,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008621,car,,0,0.0,3,0,0
+oldloc_oldcls,day13_002,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008622,truck,,0,0.0,3,0,0
+oldloc_oldcls,day13_002,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008623,truck,,0,0.0,3,0,0
+newloc_oldcls,day13_002,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008610,truck,,0,0.0,7,0,0
+newloc_oldcls,day13_002,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008613,car,,0,0.0,7,0,0
+newloc_oldcls,day13_002,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008614,car,,0,0.0,7,0,0
+newloc_oldcls,day13_002,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008616,truck,,0,0.0,7,0,0
+newloc_oldcls,day13_002,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008617,car,,0,0.0,7,0,0
+newloc_oldcls,day13_002,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008618,car,,0,0.0,7,0,0
+newloc_oldcls,day13_002,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008619,car,,0,0.0,7,0,0
+newloc_oldcls,day13_002,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008621,car,,0,0.0,7,0,0
+newloc_oldcls,day13_002,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008622,truck,,0,0.0,7,0,0
+newloc_oldcls,day13_002,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008623,truck,,0,0.0,7,0,0
+newloc_newcls,day13_003,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008637,truck,0,1,0.5297365756120663,9,1,1
+newloc_newcls,day13_003,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008641,car,,0,0.0,9,1,0
+newloc_newcls,day13_003,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008642,car,,0,0.0,9,1,0
+newloc_newcls,day13_003,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008643,car,,0,0.0,9,1,0
+newloc_newcls,day13_003,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008646,car,,0,0.0,9,1,0
+newloc_newcls,day13_003,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008645,car,,0,0.0,9,1,0
+oldloc_oldcls,day13_003,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008637,truck,,0,0.0,3,0,0
+oldloc_oldcls,day13_003,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008641,car,,0,0.0,3,0,0
+oldloc_oldcls,day13_003,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008642,car,,0,0.0,3,0,0
+oldloc_oldcls,day13_003,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008643,car,,0,0.0,3,0,0
+oldloc_oldcls,day13_003,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008646,car,,0,0.0,3,0,0
+oldloc_oldcls,day13_003,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008645,car,,0,0.0,3,0,0
+newloc_oldcls,day13_003,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008637,truck,0,1,0.5297365756120663,3,0,0
+newloc_oldcls,day13_003,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008641,car,,0,0.0,3,0,0
+newloc_oldcls,day13_003,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008642,car,,0,0.0,3,0,0
+newloc_oldcls,day13_003,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008643,car,,0,0.0,3,0,0
+newloc_oldcls,day13_003,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008646,car,,0,0.0,3,0,0
+newloc_oldcls,day13_003,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008645,car,,0,0.0,3,0,0
+oldloc_newcls,day13_003,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008637,truck,,0,0.0,1,0,0
+oldloc_newcls,day13_003,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008641,car,,0,0.0,1,0,0
+oldloc_newcls,day13_003,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008642,car,,0,0.0,1,0,0
+oldloc_newcls,day13_003,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008643,car,,0,0.0,1,0,0
+oldloc_newcls,day13_003,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008646,car,,0,0.0,1,0,0
+oldloc_newcls,day13_003,BDD100K MOT 2020,dashcam,006bb043-fe4bbaf6,00008645,car,,0,0.0,1,0,0
+oldloc_newcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023729,car,,0,0.0,1,1,0
+oldloc_newcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023732,car,,0,0.0,1,1,0
+oldloc_newcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023735,car,,0,0.0,1,1,0
+oldloc_newcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023737,car,,0,0.0,1,1,0
+oldloc_newcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023738,car,,0,0.0,1,1,0
+oldloc_newcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023739,truck,,0,0.0,1,1,0
+oldloc_newcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023733,car,,0,0.0,1,1,0
+oldloc_newcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023730,car,,0,0.0,1,1,0
+oldloc_newcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023727,car,,0,0.0,1,1,0
+oldloc_newcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023728,car,,0,0.0,1,1,0
+oldloc_newcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023731,car,,0,0.0,1,1,0
+oldloc_newcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023734,car,,0,0.0,1,1,0
+oldloc_newcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023736,car,,0,0.0,1,1,0
+newloc_newcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023729,car,,0,0.0,9,1,0
+newloc_newcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023732,car,,0,0.0,9,1,0
+newloc_newcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023735,car,,0,0.0,9,1,0
+newloc_newcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023737,car,,0,0.0,9,1,0
+newloc_newcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023738,car,,0,0.0,9,1,0
+newloc_newcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023739,truck,,0,0.0,9,1,0
+newloc_newcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023733,car,,0,0.0,9,1,0
+newloc_newcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023730,car,,0,0.0,9,1,0
+newloc_newcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023727,car,,0,0.0,9,1,0
+newloc_newcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023728,car,,0,0.0,9,1,0
+newloc_newcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023731,car,,0,0.0,9,1,0
+newloc_newcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023734,car,,0,0.0,9,1,0
+newloc_newcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023736,car,,0,0.0,9,1,0
+oldloc_oldcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023729,car,,0,0.0,9,1,0
+oldloc_oldcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023732,car,,0,0.0,9,1,0
+oldloc_oldcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023735,car,,0,0.0,9,1,0
+oldloc_oldcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023737,car,,0,0.0,9,1,0
+oldloc_oldcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023738,car,,0,0.0,9,1,0
+oldloc_oldcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023739,truck,,0,0.0,9,1,0
+oldloc_oldcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023733,car,,0,0.0,9,1,0
+oldloc_oldcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023730,car,,0,0.0,9,1,0
+oldloc_oldcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023727,car,,0,0.0,9,1,0
+oldloc_oldcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023728,car,,0,0.0,9,1,0
+oldloc_oldcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023731,car,,0,0.0,9,1,0
+oldloc_oldcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023734,car,,0,0.0,9,1,0
+oldloc_oldcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023736,car,,0,0.0,9,1,0
+newloc_oldcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023729,car,,0,0.0,9,1,0
+newloc_oldcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023732,car,,0,0.0,9,1,0
+newloc_oldcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023735,car,,0,0.0,9,1,0
+newloc_oldcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023737,car,,0,0.0,9,1,0
+newloc_oldcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023738,car,,0,0.0,9,1,0
+newloc_oldcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023739,truck,,0,0.0,9,1,0
+newloc_oldcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023733,car,,0,0.0,9,1,0
+newloc_oldcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023730,car,,0,0.0,9,1,0
+newloc_oldcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023727,car,,0,0.0,9,1,0
+newloc_oldcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023728,car,,0,0.0,9,1,0
+newloc_oldcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023731,car,,0,0.0,9,1,0
+newloc_oldcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023734,car,,0,0.0,9,1,0
+newloc_oldcls,day13_006,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023736,car,,0,0.0,9,1,0
+newloc_newcls,day13_007,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023771,car,,0,0.0,10,0,0
+newloc_newcls,day13_007,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023774,car,,0,0.0,10,0,0
+newloc_newcls,day13_007,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023777,car,,0,0.0,10,0,0
+newloc_newcls,day13_007,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023768,car,,0,0.0,10,0,0
+newloc_newcls,day13_007,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023772,car,,0,0.0,10,0,0
+newloc_newcls,day13_007,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023773,car,,0,0.0,10,0,0
+newloc_newcls,day13_007,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023739,truck,,0,0.0,10,0,0
+newloc_newcls,day13_007,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023775,car,,0,0.0,10,0,0
+newloc_newcls,day13_007,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023776,car,,0,0.0,10,0,0
+newloc_newcls,day13_007,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023770,car,0,1,0.7995968156668204,10,0,0
+newloc_newcls,day13_007,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023735,car,,0,0.0,10,0,0
+oldloc_oldcls,day13_007,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023771,car,,0,0.0,9,1,0
+oldloc_oldcls,day13_007,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023774,car,,0,0.0,9,1,0
+oldloc_oldcls,day13_007,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023777,car,,0,0.0,9,1,0
+oldloc_oldcls,day13_007,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023768,car,,0,0.0,9,1,0
+oldloc_oldcls,day13_007,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023772,car,,0,0.0,9,1,0
+oldloc_oldcls,day13_007,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023773,car,,0,0.0,9,1,0
+oldloc_oldcls,day13_007,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023739,truck,,0,0.0,9,1,0
+oldloc_oldcls,day13_007,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023775,car,,0,0.0,9,1,0
+oldloc_oldcls,day13_007,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023776,car,,0,0.0,9,1,0
+oldloc_oldcls,day13_007,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023770,car,0,1,0.8245921509467359,9,1,0
+oldloc_oldcls,day13_007,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023735,car,,0,0.0,9,1,0
+newloc_oldcls,day13_007,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023771,car,,0,0.0,7,0,0
+newloc_oldcls,day13_007,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023774,car,,0,0.0,7,0,0
+newloc_oldcls,day13_007,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023777,car,,0,0.0,7,0,0
+newloc_oldcls,day13_007,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023768,car,,0,0.0,7,0,0
+newloc_oldcls,day13_007,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023772,car,,0,0.0,7,0,0
+newloc_oldcls,day13_007,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023773,car,,0,0.0,7,0,0
+newloc_oldcls,day13_007,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023739,truck,,0,0.0,7,0,0
+newloc_oldcls,day13_007,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023775,car,,0,0.0,7,0,0
+newloc_oldcls,day13_007,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023776,car,,0,0.0,7,0,0
+newloc_oldcls,day13_007,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023770,car,0,1,0.7995968156668204,7,0,0
+newloc_oldcls,day13_007,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023735,car,,0,0.0,7,0,0
+oldloc_newcls,day13_007,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023771,car,,0,0.0,10,0,0
+oldloc_newcls,day13_007,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023774,car,,0,0.0,10,0,0
+oldloc_newcls,day13_007,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023777,car,,0,0.0,10,0,0
+oldloc_newcls,day13_007,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023768,car,,0,0.0,10,0,0
+oldloc_newcls,day13_007,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023772,car,,0,0.0,10,0,0
+oldloc_newcls,day13_007,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023773,car,,0,0.0,10,0,0
+oldloc_newcls,day13_007,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023739,truck,,0,0.0,10,0,0
+oldloc_newcls,day13_007,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023775,car,,0,0.0,10,0,0
+oldloc_newcls,day13_007,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023776,car,,0,0.0,10,0,0
+oldloc_newcls,day13_007,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023770,car,0,1,0.8245921509467359,10,0,0
+oldloc_newcls,day13_007,BDD100K MOT 2020,dashcam,0096bcca-369281bd,00023735,car,,0,0.0,10,0,0
+oldloc_oldcls,day13_008,BDD100K MOT 2020,dashcam,0135988f-9fcccf88,00002215,car,,0,0.0,8,0,0
+oldloc_oldcls,day13_008,BDD100K MOT 2020,dashcam,0135988f-9fcccf88,00002216,truck,,0,0.0,8,0,0
+oldloc_oldcls,day13_008,BDD100K MOT 2020,dashcam,0135988f-9fcccf88,00002218,truck,,0,0.0,8,0,0
+newloc_oldcls,day13_008,BDD100K MOT 2020,dashcam,0135988f-9fcccf88,00002215,car,,0,0.0,8,0,0
+newloc_oldcls,day13_008,BDD100K MOT 2020,dashcam,0135988f-9fcccf88,00002216,truck,,0,0.0,8,0,0
+newloc_oldcls,day13_008,BDD100K MOT 2020,dashcam,0135988f-9fcccf88,00002218,truck,,0,0.0,8,0,0
+oldloc_newcls,day13_008,BDD100K MOT 2020,dashcam,0135988f-9fcccf88,00002215,car,,0,0.0,9,0,0
+oldloc_newcls,day13_008,BDD100K MOT 2020,dashcam,0135988f-9fcccf88,00002216,truck,,0,0.0,9,0,0
+oldloc_newcls,day13_008,BDD100K MOT 2020,dashcam,0135988f-9fcccf88,00002218,truck,,0,0.0,9,0,0
+newloc_newcls,day13_008,BDD100K MOT 2020,dashcam,0135988f-9fcccf88,00002215,car,,0,0.0,9,0,0
+newloc_newcls,day13_008,BDD100K MOT 2020,dashcam,0135988f-9fcccf88,00002216,truck,,0,0.0,9,0,0
+newloc_newcls,day13_008,BDD100K MOT 2020,dashcam,0135988f-9fcccf88,00002218,truck,,0,0.0,9,0,0
+newloc_newcls,day13_011,BDD100K MOT 2020,dashcam,0135988f-9fcccf88,00002268,other_vehicle,,0,0.0,9,1,0
+newloc_newcls,day13_011,BDD100K MOT 2020,dashcam,0135988f-9fcccf88,00002266,truck,,0,0.0,9,1,0
+oldloc_oldcls,day13_011,BDD100K MOT 2020,dashcam,0135988f-9fcccf88,00002268,other_vehicle,,0,0.0,9,1,0
+oldloc_oldcls,day13_011,BDD100K MOT 2020,dashcam,0135988f-9fcccf88,00002266,truck,,0,0.0,9,1,0
+newloc_oldcls,day13_011,BDD100K MOT 2020,dashcam,0135988f-9fcccf88,00002268,other_vehicle,,0,0.0,3,0,0
+newloc_oldcls,day13_011,BDD100K MOT 2020,dashcam,0135988f-9fcccf88,00002266,truck,,0,0.0,3,0,0
+oldloc_newcls,day13_011,BDD100K MOT 2020,dashcam,0135988f-9fcccf88,00002268,other_vehicle,,0,0.0,1,1,0
+oldloc_newcls,day13_011,BDD100K MOT 2020,dashcam,0135988f-9fcccf88,00002266,truck,,0,0.0,1,1,0
+oldloc_newcls,day13_014,BDD100K MOT 2020,dashcam,015f23ad-5049df48,00087003,car,,0,0.0,3,0,0
+oldloc_newcls,day13_014,BDD100K MOT 2020,dashcam,015f23ad-5049df48,00087004,truck,,0,0.0,3,0,0
+newloc_newcls,day13_014,BDD100K MOT 2020,dashcam,015f23ad-5049df48,00087003,car,,0,0.0,3,0,0
+newloc_newcls,day13_014,BDD100K MOT 2020,dashcam,015f23ad-5049df48,00087004,truck,,0,0.0,3,0,0
+oldloc_oldcls,day13_014,BDD100K MOT 2020,dashcam,015f23ad-5049df48,00087003,car,,0,0.0,3,0,0
+oldloc_oldcls,day13_014,BDD100K MOT 2020,dashcam,015f23ad-5049df48,00087004,truck,,0,0.0,3,0,0
+newloc_oldcls,day13_014,BDD100K MOT 2020,dashcam,015f23ad-5049df48,00087003,car,,0,0.0,3,0,0
+newloc_oldcls,day13_014,BDD100K MOT 2020,dashcam,015f23ad-5049df48,00087004,truck,,0,0.0,3,0,0
+newloc_newcls,day13_015,BDD100K MOT 2020,dashcam,015f23ad-5049df48,00087003,car,,0,0.0,7,0,0
+newloc_newcls,day13_015,BDD100K MOT 2020,dashcam,015f23ad-5049df48,00087005,truck,,0,0.0,7,0,0
+newloc_newcls,day13_015,BDD100K MOT 2020,dashcam,015f23ad-5049df48,00087006,truck,,0,0.0,7,0,0
+newloc_newcls,day13_015,BDD100K MOT 2020,dashcam,015f23ad-5049df48,00087004,truck,,0,0.0,7,0,0
+oldloc_oldcls,day13_015,BDD100K MOT 2020,dashcam,015f23ad-5049df48,00087003,car,,0,0.0,7,0,0
+oldloc_oldcls,day13_015,BDD100K MOT 2020,dashcam,015f23ad-5049df48,00087005,truck,,0,0.0,7,0,0
+oldloc_oldcls,day13_015,BDD100K MOT 2020,dashcam,015f23ad-5049df48,00087006,truck,,0,0.0,7,0,0
+oldloc_oldcls,day13_015,BDD100K MOT 2020,dashcam,015f23ad-5049df48,00087004,truck,,0,0.0,7,0,0
+newloc_oldcls,day13_015,BDD100K MOT 2020,dashcam,015f23ad-5049df48,00087003,car,,0,0.0,7,0,0
+newloc_oldcls,day13_015,BDD100K MOT 2020,dashcam,015f23ad-5049df48,00087005,truck,,0,0.0,7,0,0
+newloc_oldcls,day13_015,BDD100K MOT 2020,dashcam,015f23ad-5049df48,00087006,truck,,0,0.0,7,0,0
+newloc_oldcls,day13_015,BDD100K MOT 2020,dashcam,015f23ad-5049df48,00087004,truck,,0,0.0,7,0,0
+oldloc_newcls,day13_015,BDD100K MOT 2020,dashcam,015f23ad-5049df48,00087003,car,,0,0.0,7,0,0
+oldloc_newcls,day13_015,BDD100K MOT 2020,dashcam,015f23ad-5049df48,00087005,truck,,0,0.0,7,0,0
+oldloc_newcls,day13_015,BDD100K MOT 2020,dashcam,015f23ad-5049df48,00087006,truck,,0,0.0,7,0,0
+oldloc_newcls,day13_015,BDD100K MOT 2020,dashcam,015f23ad-5049df48,00087004,truck,,0,0.0,7,0,0
+oldloc_newcls,day13_018,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063295,car,0,1,0.7001469158539507,1,1,1
+oldloc_newcls,day13_018,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063302,truck,,0,0.0,1,1,0
+oldloc_newcls,day13_018,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063304,car,,0,0.0,1,1,0
+oldloc_newcls,day13_018,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063305,car,,0,0.0,1,1,0
+oldloc_newcls,day13_018,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063306,car,,0,0.0,1,1,0
+oldloc_newcls,day13_018,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063307,car,,0,0.0,1,1,0
+oldloc_newcls,day13_018,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063308,car,,0,0.0,1,1,0
+oldloc_newcls,day13_018,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063309,car,,0,0.0,1,1,0
+oldloc_newcls,day13_018,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063310,car,,0,0.0,1,1,0
+newloc_newcls,day13_018,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063295,car,0,1,0.6013348541089676,1,1,1
+newloc_newcls,day13_018,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063302,truck,,0,0.0,1,1,0
+newloc_newcls,day13_018,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063304,car,,0,0.0,1,1,0
+newloc_newcls,day13_018,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063305,car,,0,0.0,1,1,0
+newloc_newcls,day13_018,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063306,car,,0,0.0,1,1,0
+newloc_newcls,day13_018,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063307,car,,0,0.0,1,1,0
+newloc_newcls,day13_018,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063308,car,,0,0.0,1,1,0
+newloc_newcls,day13_018,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063309,car,,0,0.0,1,1,0
+newloc_newcls,day13_018,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063310,car,,0,0.0,1,1,0
+oldloc_oldcls,day13_018,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063295,car,0,1,0.7001469158539507,1,1,1
+oldloc_oldcls,day13_018,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063302,truck,,0,0.0,1,1,0
+oldloc_oldcls,day13_018,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063304,car,,0,0.0,1,1,0
+oldloc_oldcls,day13_018,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063305,car,,0,0.0,1,1,0
+oldloc_oldcls,day13_018,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063306,car,,0,0.0,1,1,0
+oldloc_oldcls,day13_018,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063307,car,,0,0.0,1,1,0
+oldloc_oldcls,day13_018,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063308,car,,0,0.0,1,1,0
+oldloc_oldcls,day13_018,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063309,car,,0,0.0,1,1,0
+oldloc_oldcls,day13_018,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063310,car,,0,0.0,1,1,0
+newloc_oldcls,day13_018,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063295,car,0,1,0.6013348541089676,1,1,1
+newloc_oldcls,day13_018,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063302,truck,,0,0.0,1,1,0
+newloc_oldcls,day13_018,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063304,car,,0,0.0,1,1,0
+newloc_oldcls,day13_018,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063305,car,,0,0.0,1,1,0
+newloc_oldcls,day13_018,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063306,car,,0,0.0,1,1,0
+newloc_oldcls,day13_018,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063307,car,,0,0.0,1,1,0
+newloc_oldcls,day13_018,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063308,car,,0,0.0,1,1,0
+newloc_oldcls,day13_018,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063309,car,,0,0.0,1,1,0
+newloc_oldcls,day13_018,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063310,car,,0,0.0,1,1,0
+newloc_newcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063295,car,0,1,0.7419175401410537,1,1,1
+newloc_newcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063302,truck,,0,0.0,1,1,0
+newloc_newcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063305,car,,0,0.0,1,1,0
+newloc_newcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063313,car,,0,0.0,1,1,0
+newloc_newcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063306,car,,0,0.0,1,1,0
+newloc_newcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063307,car,,0,0.0,1,1,0
+newloc_newcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063312,truck,,0,0.0,1,1,0
+newloc_newcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063308,car,,0,0.0,1,1,0
+newloc_newcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063314,car,,0,0.0,1,1,0
+newloc_newcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063309,car,,0,0.0,1,1,0
+newloc_newcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063310,car,,0,0.0,1,1,0
+newloc_newcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063311,truck,,0,0.0,1,1,0
+oldloc_oldcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063295,car,0,1,0.8008808433666033,9,1,0
+oldloc_oldcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063302,truck,,0,0.0,9,1,0
+oldloc_oldcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063305,car,,0,0.0,9,1,0
+oldloc_oldcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063313,car,,0,0.0,9,1,0
+oldloc_oldcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063306,car,,0,0.0,9,1,0
+oldloc_oldcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063307,car,,0,0.0,9,1,0
+oldloc_oldcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063312,truck,,0,0.0,9,1,0
+oldloc_oldcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063308,car,,0,0.0,9,1,0
+oldloc_oldcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063314,car,,0,0.0,9,1,0
+oldloc_oldcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063309,car,,0,0.0,9,1,0
+oldloc_oldcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063310,car,,0,0.0,9,1,0
+oldloc_oldcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063311,truck,,0,0.0,9,1,0
+newloc_oldcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063295,car,0,1,0.7419175401410537,1,1,1
+newloc_oldcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063302,truck,,0,0.0,1,1,0
+newloc_oldcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063305,car,,0,0.0,1,1,0
+newloc_oldcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063313,car,,0,0.0,1,1,0
+newloc_oldcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063306,car,,0,0.0,1,1,0
+newloc_oldcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063307,car,,0,0.0,1,1,0
+newloc_oldcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063312,truck,,0,0.0,1,1,0
+newloc_oldcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063308,car,,0,0.0,1,1,0
+newloc_oldcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063314,car,,0,0.0,1,1,0
+newloc_oldcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063309,car,,0,0.0,1,1,0
+newloc_oldcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063310,car,,0,0.0,1,1,0
+newloc_oldcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063311,truck,,0,0.0,1,1,0
+oldloc_newcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063295,car,0,1,0.8008808433666033,1,1,1
+oldloc_newcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063302,truck,,0,0.0,1,1,0
+oldloc_newcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063305,car,,0,0.0,1,1,0
+oldloc_newcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063313,car,,0,0.0,1,1,0
+oldloc_newcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063306,car,,0,0.0,1,1,0
+oldloc_newcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063307,car,,0,0.0,1,1,0
+oldloc_newcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063312,truck,,0,0.0,1,1,0
+oldloc_newcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063308,car,,0,0.0,1,1,0
+oldloc_newcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063314,car,,0,0.0,1,1,0
+oldloc_newcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063309,car,,0,0.0,1,1,0
+oldloc_newcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063310,car,,0,0.0,1,1,0
+oldloc_newcls,day13_019,BDD100K MOT 2020,dashcam,02bb67ae-8c3d61f8,00063311,truck,,0,0.0,1,1,0
+oldloc_oldcls,day13_020,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047775,truck,,0,0.0,7,0,0
+oldloc_oldcls,day13_020,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047777,car,,0,0.0,7,0,0
+oldloc_oldcls,day13_020,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047778,car,,0,0.0,7,0,0
+oldloc_oldcls,day13_020,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047779,car,,0,0.0,7,0,0
+oldloc_oldcls,day13_020,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047780,car,,0,0.0,7,0,0
+oldloc_oldcls,day13_020,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047781,truck,,0,0.0,7,0,0
+oldloc_oldcls,day13_020,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047783,car,,0,0.0,7,0,0
+oldloc_oldcls,day13_020,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047784,car,,0,0.0,7,0,0
+oldloc_oldcls,day13_020,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047785,truck,,0,0.0,7,0,0
+oldloc_oldcls,day13_020,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047786,car,,0,0.0,7,0,0
+newloc_oldcls,day13_020,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047775,truck,,0,0.0,6,0,0
+newloc_oldcls,day13_020,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047777,car,,0,0.0,6,0,0
+newloc_oldcls,day13_020,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047778,car,,0,0.0,6,0,0
+newloc_oldcls,day13_020,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047779,car,,0,0.0,6,0,0
+newloc_oldcls,day13_020,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047780,car,,0,0.0,6,0,0
+newloc_oldcls,day13_020,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047781,truck,0,1,0.5814574122594355,6,0,0
+newloc_oldcls,day13_020,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047783,car,,0,0.0,6,0,0
+newloc_oldcls,day13_020,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047784,car,,0,0.0,6,0,0
+newloc_oldcls,day13_020,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047785,truck,,0,0.0,6,0,0
+newloc_oldcls,day13_020,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047786,car,,0,0.0,6,0,0
+oldloc_newcls,day13_020,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047775,truck,,0,0.0,10,0,0
+oldloc_newcls,day13_020,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047777,car,,0,0.0,10,0,0
+oldloc_newcls,day13_020,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047778,car,,0,0.0,10,0,0
+oldloc_newcls,day13_020,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047779,car,,0,0.0,10,0,0
+oldloc_newcls,day13_020,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047780,car,,0,0.0,10,0,0
+oldloc_newcls,day13_020,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047781,truck,,0,0.0,10,0,0
+oldloc_newcls,day13_020,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047783,car,,0,0.0,10,0,0
+oldloc_newcls,day13_020,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047784,car,,0,0.0,10,0,0
+oldloc_newcls,day13_020,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047785,truck,,0,0.0,10,0,0
+oldloc_newcls,day13_020,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047786,car,,0,0.0,10,0,0
+newloc_newcls,day13_020,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047775,truck,,0,0.0,9,1,0
+newloc_newcls,day13_020,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047777,car,,0,0.0,9,1,0
+newloc_newcls,day13_020,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047778,car,,0,0.0,9,1,0
+newloc_newcls,day13_020,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047779,car,,0,0.0,9,1,0
+newloc_newcls,day13_020,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047780,car,,0,0.0,9,1,0
+newloc_newcls,day13_020,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047781,truck,0,1,0.5814574122594355,9,1,1
+newloc_newcls,day13_020,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047783,car,,0,0.0,9,1,0
+newloc_newcls,day13_020,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047784,car,,0,0.0,9,1,0
+newloc_newcls,day13_020,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047785,truck,,0,0.0,9,1,0
+newloc_newcls,day13_020,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047786,car,,0,0.0,9,1,0
+oldloc_newcls,day13_022,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047792,car,,0,0.0,3,0,0
+oldloc_newcls,day13_022,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047793,car,,0,0.0,3,0,0
+oldloc_newcls,day13_022,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047794,truck,,0,0.0,3,0,0
+newloc_newcls,day13_022,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047792,car,,0,0.0,3,0,0
+newloc_newcls,day13_022,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047793,car,,0,0.0,3,0,0
+newloc_newcls,day13_022,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047794,truck,,0,0.0,3,0,0
+oldloc_oldcls,day13_022,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047792,car,,0,0.0,3,0,0
+oldloc_oldcls,day13_022,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047793,car,,0,0.0,3,0,0
+oldloc_oldcls,day13_022,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047794,truck,,0,0.0,3,0,0
+newloc_oldcls,day13_022,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047792,car,,0,0.0,3,0,0
+newloc_oldcls,day13_022,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047793,car,,0,0.0,3,0,0
+newloc_oldcls,day13_022,BDD100K MOT 2020,dashcam,02da8a10-630b1157,00047794,truck,,0,0.0,3,0,0
+oldloc_oldcls,day13_024,BDD100K MOT 2020,dashcam,b1c81faa-3df17267,00121792,other_vehicle,,0,0.0,3,0,0
+oldloc_oldcls,day13_024,BDD100K MOT 2020,dashcam,b1c81faa-3df17267,00121793,other_vehicle,,0,0.0,3,0,0
+oldloc_oldcls,day13_024,BDD100K MOT 2020,dashcam,b1c81faa-3df17267,00121794,truck,,0,0.0,3,0,0
+newloc_oldcls,day13_024,BDD100K MOT 2020,dashcam,b1c81faa-3df17267,00121792,other_vehicle,,0,0.0,3,0,0
+newloc_oldcls,day13_024,BDD100K MOT 2020,dashcam,b1c81faa-3df17267,00121793,other_vehicle,,0,0.0,3,0,0
+newloc_oldcls,day13_024,BDD100K MOT 2020,dashcam,b1c81faa-3df17267,00121794,truck,,0,0.0,3,0,0
+oldloc_newcls,day13_024,BDD100K MOT 2020,dashcam,b1c81faa-3df17267,00121792,other_vehicle,,0,0.0,1,0,0
+oldloc_newcls,day13_024,BDD100K MOT 2020,dashcam,b1c81faa-3df17267,00121793,other_vehicle,,0,0.0,1,0,0
+oldloc_newcls,day13_024,BDD100K MOT 2020,dashcam,b1c81faa-3df17267,00121794,truck,,0,0.0,1,0,0
+newloc_newcls,day13_024,BDD100K MOT 2020,dashcam,b1c81faa-3df17267,00121792,other_vehicle,,0,0.0,1,0,0
+newloc_newcls,day13_024,BDD100K MOT 2020,dashcam,b1c81faa-3df17267,00121793,other_vehicle,,0,0.0,1,0,0
+newloc_newcls,day13_024,BDD100K MOT 2020,dashcam,b1c81faa-3df17267,00121794,truck,,0,0.0,1,0,0
+oldloc_newcls,day13_026,BDD100K MOT 2020,dashcam,b1c81faa-3df17267,00121796,car,,0,0.0,1,1,0
+oldloc_newcls,day13_026,BDD100K MOT 2020,dashcam,b1c81faa-3df17267,00121800,car,,0,0.0,1,1,0
+oldloc_newcls,day13_026,BDD100K MOT 2020,dashcam,b1c81faa-3df17267,00121795,truck,,0,0.0,1,1,0
+oldloc_newcls,day13_026,BDD100K MOT 2020,dashcam,b1c81faa-3df17267,00121797,car,,0,0.0,1,1,0
+oldloc_newcls,day13_026,BDD100K MOT 2020,dashcam,b1c81faa-3df17267,00121799,car,,0,0.0,1,1,0
+oldloc_newcls,day13_026,BDD100K MOT 2020,dashcam,b1c81faa-3df17267,00121801,car,,0,0.0,1,1,0
+newloc_newcls,day13_026,BDD100K MOT 2020,dashcam,b1c81faa-3df17267,00121796,car,,0,0.0,3,0,0
+newloc_newcls,day13_026,BDD100K MOT 2020,dashcam,b1c81faa-3df17267,00121800,car,,0,0.0,3,0,0
+newloc_newcls,day13_026,BDD100K MOT 2020,dashcam,b1c81faa-3df17267,00121795,truck,,0,0.0,3,0,0
+newloc_newcls,day13_026,BDD100K MOT 2020,dashcam,b1c81faa-3df17267,00121797,car,,0,0.0,3,0,0
+newloc_newcls,day13_026,BDD100K MOT 2020,dashcam,b1c81faa-3df17267,00121799,car,,0,0.0,3,0,0
+newloc_newcls,day13_026,BDD100K MOT 2020,dashcam,b1c81faa-3df17267,00121801,car,,0,0.0,3,0,0
+oldloc_oldcls,day13_026,BDD100K MOT 2020,dashcam,b1c81faa-3df17267,00121796,car,,0,0.0,1,1,0
+oldloc_oldcls,day13_026,BDD100K MOT 2020,dashcam,b1c81faa-3df17267,00121800,car,,0,0.0,1,1,0
+oldloc_oldcls,day13_026,BDD100K MOT 2020,dashcam,b1c81faa-3df17267,00121795,truck,,0,0.0,1,1,0
+oldloc_oldcls,day13_026,BDD100K MOT 2020,dashcam,b1c81faa-3df17267,00121797,car,,0,0.0,1,1,0
+oldloc_oldcls,day13_026,BDD100K MOT 2020,dashcam,b1c81faa-3df17267,00121799,car,,0,0.0,1,1,0
+oldloc_oldcls,day13_026,BDD100K MOT 2020,dashcam,b1c81faa-3df17267,00121801,car,,0,0.0,1,1,0
+newloc_oldcls,day13_026,BDD100K MOT 2020,dashcam,b1c81faa-3df17267,00121796,car,,0,0.0,3,0,0
+newloc_oldcls,day13_026,BDD100K MOT 2020,dashcam,b1c81faa-3df17267,00121800,car,,0,0.0,3,0,0
+newloc_oldcls,day13_026,BDD100K MOT 2020,dashcam,b1c81faa-3df17267,00121795,truck,,0,0.0,3,0,0
+newloc_oldcls,day13_026,BDD100K MOT 2020,dashcam,b1c81faa-3df17267,00121797,car,,0,0.0,3,0,0
+newloc_oldcls,day13_026,BDD100K MOT 2020,dashcam,b1c81faa-3df17267,00121799,car,,0,0.0,3,0,0
+newloc_oldcls,day13_026,BDD100K MOT 2020,dashcam,b1c81faa-3df17267,00121801,car,,0,0.0,3,0,0
+newloc_oldcls,day13_029,BDD100K MOT 2020,dashcam,b255cd6c-0bdf0ac7,00122396,truck,,0,0.0,4,0,0
+oldloc_newcls,day13_029,BDD100K MOT 2020,dashcam,b255cd6c-0bdf0ac7,00122396,truck,,0,0.0,1,0,0
+newloc_newcls,day13_029,BDD100K MOT 2020,dashcam,b255cd6c-0bdf0ac7,00122396,truck,,0,0.0,1,0,0
+oldloc_oldcls,day13_029,BDD100K MOT 2020,dashcam,b255cd6c-0bdf0ac7,00122396,truck,,0,0.0,4,0,0
+oldloc_newcls,day13_030,BDD100K MOT 2020,dashcam,b255cd6c-0bdf0ac7,00122376,car,0,1,0.9654209921727958,1,1,1
+oldloc_newcls,day13_030,BDD100K MOT 2020,dashcam,b255cd6c-0bdf0ac7,00122397,car,,0,0.0,1,1,0
+oldloc_newcls,day13_030,BDD100K MOT 2020,dashcam,b255cd6c-0bdf0ac7,00122396,truck,,0,0.0,1,1,0
+oldloc_newcls,day13_030,BDD100K MOT 2020,dashcam,b255cd6c-0bdf0ac7,00122400,car,,0,0.0,1,1,0
+oldloc_newcls,day13_030,BDD100K MOT 2020,dashcam,b255cd6c-0bdf0ac7,00122401,car,,0,0.0,1,1,0
+oldloc_newcls,day13_030,BDD100K MOT 2020,dashcam,b255cd6c-0bdf0ac7,00122402,car,,0,0.0,1,1,0
+oldloc_newcls,day13_030,BDD100K MOT 2020,dashcam,b255cd6c-0bdf0ac7,00122403,car,,0,0.0,1,1,0
+oldloc_newcls,day13_030,BDD100K MOT 2020,dashcam,b255cd6c-0bdf0ac7,00122407,car,,0,0.0,1,1,0
+oldloc_newcls,day13_030,BDD100K MOT 2020,dashcam,b255cd6c-0bdf0ac7,00122405,car,,0,0.0,1,1,0
+oldloc_newcls,day13_030,BDD100K MOT 2020,dashcam,b255cd6c-0bdf0ac7,00122406,car,,0,0.0,1,1,0
+newloc_newcls,day13_030,BDD100K MOT 2020,dashcam,b255cd6c-0bdf0ac7,00122376,car,0,1,0.9743291182554729,1,1,1
+newloc_newcls,day13_030,BDD100K MOT 2020,dashcam,b255cd6c-0bdf0ac7,00122397,car,,0,0.0,1,1,0
+newloc_newcls,day13_030,BDD100K MOT 2020,dashcam,b255cd6c-0bdf0ac7,00122396,truck,,0,0.0,1,1,0
+newloc_newcls,day13_030,BDD100K MOT 2020,dashcam,b255cd6c-0bdf0ac7,00122400,car,,0,0.0,1,1,0
+newloc_newcls,day13_030,BDD100K MOT 2020,dashcam,b255cd6c-0bdf0ac7,00122401,car,,0,0.0,1,1,0
+newloc_newcls,day13_030,BDD100K MOT 2020,dashcam,b255cd6c-0bdf0ac7,00122402,car,,0,0.0,1,1,0
+newloc_newcls,day13_030,BDD100K MOT 2020,dashcam,b255cd6c-0bdf0ac7,00122403,car,,0,0.0,1,1,0
+newloc_newcls,day13_030,BDD100K MOT 2020,dashcam,b255cd6c-0bdf0ac7,00122407,car,,0,0.0,1,1,0
+newloc_newcls,day13_030,BDD100K MOT 2020,dashcam,b255cd6c-0bdf0ac7,00122405,car,,0,0.0,1,1,0
+newloc_newcls,day13_030,BDD100K MOT 2020,dashcam,b255cd6c-0bdf0ac7,00122406,car,,0,0.0,1,1,0
+oldloc_oldcls,day13_030,BDD100K MOT 2020,dashcam,b255cd6c-0bdf0ac7,00122376,car,0,1,0.9654209921727958,1,1,1
+oldloc_oldcls,day13_030,BDD100K MOT 2020,dashcam,b255cd6c-0bdf0ac7,00122397,car,,0,0.0,1,1,0
+oldloc_oldcls,day13_030,BDD100K MOT 2020,dashcam,b255cd6c-0bdf0ac7,00122396,truck,,0,0.0,1,1,0
+oldloc_oldcls,day13_030,BDD100K MOT 2020,dashcam,b255cd6c-0bdf0ac7,00122400,car,,0,0.0,1,1,0
+oldloc_oldcls,day13_030,BDD100K MOT 2020,dashcam,b255cd6c-0bdf0ac7,00122401,car,,0,0.0,1,1,0
+oldloc_oldcls,day13_030,BDD100K MOT 2020,dashcam,b255cd6c-0bdf0ac7,00122402,car,,0,0.0,1,1,0
+oldloc_oldcls,day13_030,BDD100K MOT 2020,dashcam,b255cd6c-0bdf0ac7,00122403,car,,0,0.0,1,1,0
+oldloc_oldcls,day13_030,BDD100K MOT 2020,dashcam,b255cd6c-0bdf0ac7,00122407,car,,0,0.0,1,1,0
+oldloc_oldcls,day13_030,BDD100K MOT 2020,dashcam,b255cd6c-0bdf0ac7,00122405,car,,0,0.0,1,1,0
+oldloc_oldcls,day13_030,BDD100K MOT 2020,dashcam,b255cd6c-0bdf0ac7,00122406,car,,0,0.0,1,1,0
+newloc_oldcls,day13_030,BDD100K MOT 2020,dashcam,b255cd6c-0bdf0ac7,00122376,car,0,1,0.9743291182554729,1,1,1
+newloc_oldcls,day13_030,BDD100K MOT 2020,dashcam,b255cd6c-0bdf0ac7,00122397,car,,0,0.0,1,1,0
+newloc_oldcls,day13_030,BDD100K MOT 2020,dashcam,b255cd6c-0bdf0ac7,00122396,truck,,0,0.0,1,1,0
+newloc_oldcls,day13_030,BDD100K MOT 2020,dashcam,b255cd6c-0bdf0ac7,00122400,car,,0,0.0,1,1,0
+newloc_oldcls,day13_030,BDD100K MOT 2020,dashcam,b255cd6c-0bdf0ac7,00122401,car,,0,0.0,1,1,0
+newloc_oldcls,day13_030,BDD100K MOT 2020,dashcam,b255cd6c-0bdf0ac7,00122402,car,,0,0.0,1,1,0
+newloc_oldcls,day13_030,BDD100K MOT 2020,dashcam,b255cd6c-0bdf0ac7,00122403,car,,0,0.0,1,1,0
+newloc_oldcls,day13_030,BDD100K MOT 2020,dashcam,b255cd6c-0bdf0ac7,00122407,car,,0,0.0,1,1,0
+newloc_oldcls,day13_030,BDD100K MOT 2020,dashcam,b255cd6c-0bdf0ac7,00122405,car,,0,0.0,1,1,0
+newloc_oldcls,day13_030,BDD100K MOT 2020,dashcam,b255cd6c-0bdf0ac7,00122406,car,,0,0.0,1,1,0
+newloc_newcls,day13_031,VisDrone2019 MOT,aerial,uav0000071_03240_v,45,car,0,1,0.8399139724450169,1,1,1
+newloc_newcls,day13_031,VisDrone2019 MOT,aerial,uav0000071_03240_v,46,car,,0,0.0,1,1,0
+newloc_newcls,day13_031,VisDrone2019 MOT,aerial,uav0000071_03240_v,47,car,,0,0.0,1,1,0
+newloc_newcls,day13_031,VisDrone2019 MOT,aerial,uav0000071_03240_v,48,car,,0,0.0,1,1,0
+newloc_newcls,day13_031,VisDrone2019 MOT,aerial,uav0000071_03240_v,62,car,,0,0.0,1,1,0
+newloc_newcls,day13_031,VisDrone2019 MOT,aerial,uav0000071_03240_v,68,car,,0,0.0,1,1,0
+newloc_newcls,day13_031,VisDrone2019 MOT,aerial,uav0000071_03240_v,69,car,,0,0.0,1,1,0
+oldloc_oldcls,day13_031,VisDrone2019 MOT,aerial,uav0000071_03240_v,45,car,0,1,0.7644744304128036,1,1,1
+oldloc_oldcls,day13_031,VisDrone2019 MOT,aerial,uav0000071_03240_v,46,car,,0,0.0,1,1,0
+oldloc_oldcls,day13_031,VisDrone2019 MOT,aerial,uav0000071_03240_v,47,car,,0,0.0,1,1,0
+oldloc_oldcls,day13_031,VisDrone2019 MOT,aerial,uav0000071_03240_v,48,car,,0,0.0,1,1,0
+oldloc_oldcls,day13_031,VisDrone2019 MOT,aerial,uav0000071_03240_v,62,car,,0,0.0,1,1,0
+oldloc_oldcls,day13_031,VisDrone2019 MOT,aerial,uav0000071_03240_v,68,car,,0,0.0,1,1,0
+oldloc_oldcls,day13_031,VisDrone2019 MOT,aerial,uav0000071_03240_v,69,car,,0,0.0,1,1,0
+newloc_oldcls,day13_031,VisDrone2019 MOT,aerial,uav0000071_03240_v,45,car,0,1,0.8399139724450169,1,1,1
+newloc_oldcls,day13_031,VisDrone2019 MOT,aerial,uav0000071_03240_v,46,car,,0,0.0,1,1,0
+newloc_oldcls,day13_031,VisDrone2019 MOT,aerial,uav0000071_03240_v,47,car,,0,0.0,1,1,0
+newloc_oldcls,day13_031,VisDrone2019 MOT,aerial,uav0000071_03240_v,48,car,,0,0.0,1,1,0
+newloc_oldcls,day13_031,VisDrone2019 MOT,aerial,uav0000071_03240_v,62,car,,0,0.0,1,1,0
+newloc_oldcls,day13_031,VisDrone2019 MOT,aerial,uav0000071_03240_v,68,car,,0,0.0,1,1,0
+newloc_oldcls,day13_031,VisDrone2019 MOT,aerial,uav0000071_03240_v,69,car,,0,0.0,1,1,0
+oldloc_newcls,day13_031,VisDrone2019 MOT,aerial,uav0000071_03240_v,45,car,0,1,0.7644744304128036,1,1,1
+oldloc_newcls,day13_031,VisDrone2019 MOT,aerial,uav0000071_03240_v,46,car,,0,0.0,1,1,0
+oldloc_newcls,day13_031,VisDrone2019 MOT,aerial,uav0000071_03240_v,47,car,,0,0.0,1,1,0
+oldloc_newcls,day13_031,VisDrone2019 MOT,aerial,uav0000071_03240_v,48,car,,0,0.0,1,1,0
+oldloc_newcls,day13_031,VisDrone2019 MOT,aerial,uav0000071_03240_v,62,car,,0,0.0,1,1,0
+oldloc_newcls,day13_031,VisDrone2019 MOT,aerial,uav0000071_03240_v,68,car,,0,0.0,1,1,0
+oldloc_newcls,day13_031,VisDrone2019 MOT,aerial,uav0000071_03240_v,69,car,,0,0.0,1,1,0
+oldloc_oldcls,day13_032,VisDrone2019 MOT,aerial,uav0000071_03240_v,45,car,0,1,0.8191178890236416,9,1,0
+oldloc_oldcls,day13_032,VisDrone2019 MOT,aerial,uav0000071_03240_v,46,car,,0,0.0,9,1,0
+oldloc_oldcls,day13_032,VisDrone2019 MOT,aerial,uav0000071_03240_v,47,car,,0,0.0,9,1,0
+oldloc_oldcls,day13_032,VisDrone2019 MOT,aerial,uav0000071_03240_v,48,car,,0,0.0,9,1,0
+oldloc_oldcls,day13_032,VisDrone2019 MOT,aerial,uav0000071_03240_v,62,car,,0,0.0,9,1,0
+oldloc_oldcls,day13_032,VisDrone2019 MOT,aerial,uav0000071_03240_v,68,car,,0,0.0,9,1,0
+oldloc_oldcls,day13_032,VisDrone2019 MOT,aerial,uav0000071_03240_v,69,car,,0,0.0,9,1,0
+newloc_oldcls,day13_032,VisDrone2019 MOT,aerial,uav0000071_03240_v,45,car,0,1,0.9281018560554251,1,1,1
+newloc_oldcls,day13_032,VisDrone2019 MOT,aerial,uav0000071_03240_v,46,car,,0,0.0,1,1,0
+newloc_oldcls,day13_032,VisDrone2019 MOT,aerial,uav0000071_03240_v,47,car,,0,0.0,1,1,0
+newloc_oldcls,day13_032,VisDrone2019 MOT,aerial,uav0000071_03240_v,48,car,,0,0.0,1,1,0
+newloc_oldcls,day13_032,VisDrone2019 MOT,aerial,uav0000071_03240_v,62,car,,0,0.0,1,1,0
+newloc_oldcls,day13_032,VisDrone2019 MOT,aerial,uav0000071_03240_v,68,car,,0,0.0,1,1,0
+newloc_oldcls,day13_032,VisDrone2019 MOT,aerial,uav0000071_03240_v,69,car,,0,0.0,1,1,0
+oldloc_newcls,day13_032,VisDrone2019 MOT,aerial,uav0000071_03240_v,45,car,0,1,0.8191178890236416,9,1,0
+oldloc_newcls,day13_032,VisDrone2019 MOT,aerial,uav0000071_03240_v,46,car,,0,0.0,9,1,0
+oldloc_newcls,day13_032,VisDrone2019 MOT,aerial,uav0000071_03240_v,47,car,,0,0.0,9,1,0
+oldloc_newcls,day13_032,VisDrone2019 MOT,aerial,uav0000071_03240_v,48,car,,0,0.0,9,1,0
+oldloc_newcls,day13_032,VisDrone2019 MOT,aerial,uav0000071_03240_v,62,car,,0,0.0,9,1,0
+oldloc_newcls,day13_032,VisDrone2019 MOT,aerial,uav0000071_03240_v,68,car,,0,0.0,9,1,0
+oldloc_newcls,day13_032,VisDrone2019 MOT,aerial,uav0000071_03240_v,69,car,,0,0.0,9,1,0
+newloc_newcls,day13_032,VisDrone2019 MOT,aerial,uav0000071_03240_v,45,car,0,1,0.9281018560554251,1,1,1
+newloc_newcls,day13_032,VisDrone2019 MOT,aerial,uav0000071_03240_v,46,car,,0,0.0,1,1,0
+newloc_newcls,day13_032,VisDrone2019 MOT,aerial,uav0000071_03240_v,47,car,,0,0.0,1,1,0
+newloc_newcls,day13_032,VisDrone2019 MOT,aerial,uav0000071_03240_v,48,car,,0,0.0,1,1,0
+newloc_newcls,day13_032,VisDrone2019 MOT,aerial,uav0000071_03240_v,62,car,,0,0.0,1,1,0
+newloc_newcls,day13_032,VisDrone2019 MOT,aerial,uav0000071_03240_v,68,car,,0,0.0,1,1,0
+newloc_newcls,day13_032,VisDrone2019 MOT,aerial,uav0000071_03240_v,69,car,,0,0.0,1,1,0
+newloc_oldcls,day13_033,VisDrone2019 MOT,aerial,uav0000072_04488_v,2,car,,0,0.0,6,0,0
+newloc_oldcls,day13_033,VisDrone2019 MOT,aerial,uav0000072_04488_v,9,truck,,0,0.0,6,0,0
+newloc_oldcls,day13_033,VisDrone2019 MOT,aerial,uav0000072_04488_v,11,other_vehicle,,0,0.0,6,0,0
+newloc_oldcls,day13_033,VisDrone2019 MOT,aerial,uav0000072_04488_v,12,car,0,1,0.7395083022107908,6,0,0
+newloc_oldcls,day13_033,VisDrone2019 MOT,aerial,uav0000072_04488_v,13,car,,0,0.0,6,0,0
+newloc_oldcls,day13_033,VisDrone2019 MOT,aerial,uav0000072_04488_v,20,car,,0,0.0,6,0,0
+newloc_oldcls,day13_033,VisDrone2019 MOT,aerial,uav0000072_04488_v,90,car,,0,0.0,6,0,0
+oldloc_newcls,day13_033,VisDrone2019 MOT,aerial,uav0000072_04488_v,2,car,,0,0.0,10,0,0
+oldloc_newcls,day13_033,VisDrone2019 MOT,aerial,uav0000072_04488_v,9,truck,,0,0.0,10,0,0
+oldloc_newcls,day13_033,VisDrone2019 MOT,aerial,uav0000072_04488_v,11,other_vehicle,,0,0.0,10,0,0
+oldloc_newcls,day13_033,VisDrone2019 MOT,aerial,uav0000072_04488_v,12,car,0,1,0.6665828571637538,10,0,0
+oldloc_newcls,day13_033,VisDrone2019 MOT,aerial,uav0000072_04488_v,13,car,,0,0.0,10,0,0
+oldloc_newcls,day13_033,VisDrone2019 MOT,aerial,uav0000072_04488_v,20,car,,0,0.0,10,0,0
+oldloc_newcls,day13_033,VisDrone2019 MOT,aerial,uav0000072_04488_v,90,car,,0,0.0,10,0,0
+newloc_newcls,day13_033,VisDrone2019 MOT,aerial,uav0000072_04488_v,2,car,,0,0.0,10,0,0
+newloc_newcls,day13_033,VisDrone2019 MOT,aerial,uav0000072_04488_v,9,truck,,0,0.0,10,0,0
+newloc_newcls,day13_033,VisDrone2019 MOT,aerial,uav0000072_04488_v,11,other_vehicle,,0,0.0,10,0,0
+newloc_newcls,day13_033,VisDrone2019 MOT,aerial,uav0000072_04488_v,12,car,0,1,0.7395083022107908,10,0,0
+newloc_newcls,day13_033,VisDrone2019 MOT,aerial,uav0000072_04488_v,13,car,,0,0.0,10,0,0
+newloc_newcls,day13_033,VisDrone2019 MOT,aerial,uav0000072_04488_v,20,car,,0,0.0,10,0,0
+newloc_newcls,day13_033,VisDrone2019 MOT,aerial,uav0000072_04488_v,90,car,,0,0.0,10,0,0
+oldloc_oldcls,day13_033,VisDrone2019 MOT,aerial,uav0000072_04488_v,2,car,,0,0.0,2,0,0
+oldloc_oldcls,day13_033,VisDrone2019 MOT,aerial,uav0000072_04488_v,9,truck,,0,0.0,2,0,0
+oldloc_oldcls,day13_033,VisDrone2019 MOT,aerial,uav0000072_04488_v,11,other_vehicle,,0,0.0,2,0,0
+oldloc_oldcls,day13_033,VisDrone2019 MOT,aerial,uav0000072_04488_v,12,car,0,1,0.6665828571637538,2,0,0
+oldloc_oldcls,day13_033,VisDrone2019 MOT,aerial,uav0000072_04488_v,13,car,,0,0.0,2,0,0
+oldloc_oldcls,day13_033,VisDrone2019 MOT,aerial,uav0000072_04488_v,20,car,,0,0.0,2,0,0
+oldloc_oldcls,day13_033,VisDrone2019 MOT,aerial,uav0000072_04488_v,90,car,,0,0.0,2,0,0
+oldloc_newcls,day13_034,VisDrone2019 MOT,aerial,uav0000072_04488_v,2,car,,0,0.0,1,1,0
+oldloc_newcls,day13_034,VisDrone2019 MOT,aerial,uav0000072_04488_v,9,truck,,0,0.0,1,1,0
+oldloc_newcls,day13_034,VisDrone2019 MOT,aerial,uav0000072_04488_v,11,other_vehicle,,0,0.0,1,1,0
+oldloc_newcls,day13_034,VisDrone2019 MOT,aerial,uav0000072_04488_v,12,car,0,1,0.7299988301429208,1,1,1
+oldloc_newcls,day13_034,VisDrone2019 MOT,aerial,uav0000072_04488_v,13,car,,0,0.0,1,1,0
+oldloc_newcls,day13_034,VisDrone2019 MOT,aerial,uav0000072_04488_v,20,car,,0,0.0,1,1,0
+oldloc_newcls,day13_034,VisDrone2019 MOT,aerial,uav0000072_04488_v,90,car,,0,0.0,1,1,0
+newloc_newcls,day13_034,VisDrone2019 MOT,aerial,uav0000072_04488_v,2,car,,0,0.0,10,0,0
+newloc_newcls,day13_034,VisDrone2019 MOT,aerial,uav0000072_04488_v,9,truck,,0,0.0,10,0,0
+newloc_newcls,day13_034,VisDrone2019 MOT,aerial,uav0000072_04488_v,11,other_vehicle,,0,0.0,10,0,0
+newloc_newcls,day13_034,VisDrone2019 MOT,aerial,uav0000072_04488_v,12,car,0,1,0.8349375044553781,10,0,0
+newloc_newcls,day13_034,VisDrone2019 MOT,aerial,uav0000072_04488_v,13,car,,0,0.0,10,0,0
+newloc_newcls,day13_034,VisDrone2019 MOT,aerial,uav0000072_04488_v,20,car,,0,0.0,10,0,0
+newloc_newcls,day13_034,VisDrone2019 MOT,aerial,uav0000072_04488_v,90,car,,0,0.0,10,0,0
+oldloc_oldcls,day13_034,VisDrone2019 MOT,aerial,uav0000072_04488_v,2,car,,0,0.0,2,0,0
+oldloc_oldcls,day13_034,VisDrone2019 MOT,aerial,uav0000072_04488_v,9,truck,,0,0.0,2,0,0
+oldloc_oldcls,day13_034,VisDrone2019 MOT,aerial,uav0000072_04488_v,11,other_vehicle,,0,0.0,2,0,0
+oldloc_oldcls,day13_034,VisDrone2019 MOT,aerial,uav0000072_04488_v,12,car,0,1,0.7299988301429208,2,0,0
+oldloc_oldcls,day13_034,VisDrone2019 MOT,aerial,uav0000072_04488_v,13,car,,0,0.0,2,0,0
+oldloc_oldcls,day13_034,VisDrone2019 MOT,aerial,uav0000072_04488_v,20,car,,0,0.0,2,0,0
+oldloc_oldcls,day13_034,VisDrone2019 MOT,aerial,uav0000072_04488_v,90,car,,0,0.0,2,0,0
+newloc_oldcls,day13_034,VisDrone2019 MOT,aerial,uav0000072_04488_v,2,car,,0,0.0,2,0,0
+newloc_oldcls,day13_034,VisDrone2019 MOT,aerial,uav0000072_04488_v,9,truck,,0,0.0,2,0,0
+newloc_oldcls,day13_034,VisDrone2019 MOT,aerial,uav0000072_04488_v,11,other_vehicle,,0,0.0,2,0,0
+newloc_oldcls,day13_034,VisDrone2019 MOT,aerial,uav0000072_04488_v,12,car,0,1,0.8349375044553781,2,0,0
+newloc_oldcls,day13_034,VisDrone2019 MOT,aerial,uav0000072_04488_v,13,car,,0,0.0,2,0,0
+newloc_oldcls,day13_034,VisDrone2019 MOT,aerial,uav0000072_04488_v,20,car,,0,0.0,2,0,0
+newloc_oldcls,day13_034,VisDrone2019 MOT,aerial,uav0000072_04488_v,90,car,,0,0.0,2,0,0
+newloc_newcls,day13_035,VisDrone2019 MOT,aerial,uav0000072_05448_v,92,other_vehicle,,0,0.0,1,1,0
+newloc_newcls,day13_035,VisDrone2019 MOT,aerial,uav0000072_05448_v,93,car,,0,0.0,1,1,0
+newloc_newcls,day13_035,VisDrone2019 MOT,aerial,uav0000072_05448_v,94,other_vehicle,,0,0.0,1,1,0
+newloc_newcls,day13_035,VisDrone2019 MOT,aerial,uav0000072_05448_v,97,other_vehicle,,0,0.0,1,1,0
+newloc_newcls,day13_035,VisDrone2019 MOT,aerial,uav0000072_05448_v,98,car,,0,0.0,1,1,0
+oldloc_oldcls,day13_035,VisDrone2019 MOT,aerial,uav0000072_05448_v,92,other_vehicle,,0,0.0,9,0,0
+oldloc_oldcls,day13_035,VisDrone2019 MOT,aerial,uav0000072_05448_v,93,car,,0,0.0,9,0,0
+oldloc_oldcls,day13_035,VisDrone2019 MOT,aerial,uav0000072_05448_v,94,other_vehicle,,0,0.0,9,0,0
+oldloc_oldcls,day13_035,VisDrone2019 MOT,aerial,uav0000072_05448_v,97,other_vehicle,,0,0.0,9,0,0
+oldloc_oldcls,day13_035,VisDrone2019 MOT,aerial,uav0000072_05448_v,98,car,,0,0.0,9,0,0
+newloc_oldcls,day13_035,VisDrone2019 MOT,aerial,uav0000072_05448_v,92,other_vehicle,,0,0.0,1,1,0
+newloc_oldcls,day13_035,VisDrone2019 MOT,aerial,uav0000072_05448_v,93,car,,0,0.0,1,1,0
+newloc_oldcls,day13_035,VisDrone2019 MOT,aerial,uav0000072_05448_v,94,other_vehicle,,0,0.0,1,1,0
+newloc_oldcls,day13_035,VisDrone2019 MOT,aerial,uav0000072_05448_v,97,other_vehicle,,0,0.0,1,1,0
+newloc_oldcls,day13_035,VisDrone2019 MOT,aerial,uav0000072_05448_v,98,car,,0,0.0,1,1,0
+oldloc_newcls,day13_035,VisDrone2019 MOT,aerial,uav0000072_05448_v,92,other_vehicle,,0,0.0,1,0,0
+oldloc_newcls,day13_035,VisDrone2019 MOT,aerial,uav0000072_05448_v,93,car,,0,0.0,1,0,0
+oldloc_newcls,day13_035,VisDrone2019 MOT,aerial,uav0000072_05448_v,94,other_vehicle,,0,0.0,1,0,0
+oldloc_newcls,day13_035,VisDrone2019 MOT,aerial,uav0000072_05448_v,97,other_vehicle,,0,0.0,1,0,0
+oldloc_newcls,day13_035,VisDrone2019 MOT,aerial,uav0000072_05448_v,98,car,,0,0.0,1,0,0
+oldloc_oldcls,day13_036,VisDrone2019 MOT,aerial,uav0000072_05448_v,92,other_vehicle,,0,0.0,1,1,0
+oldloc_oldcls,day13_036,VisDrone2019 MOT,aerial,uav0000072_05448_v,93,car,,0,0.0,1,1,0
+oldloc_oldcls,day13_036,VisDrone2019 MOT,aerial,uav0000072_05448_v,97,other_vehicle,,0,0.0,1,1,0
+oldloc_oldcls,day13_036,VisDrone2019 MOT,aerial,uav0000072_05448_v,98,car,,0,0.0,1,1,0
+newloc_oldcls,day13_036,VisDrone2019 MOT,aerial,uav0000072_05448_v,92,other_vehicle,,0,0.0,1,1,0
+newloc_oldcls,day13_036,VisDrone2019 MOT,aerial,uav0000072_05448_v,93,car,,0,0.0,1,1,0
+newloc_oldcls,day13_036,VisDrone2019 MOT,aerial,uav0000072_05448_v,97,other_vehicle,,0,0.0,1,1,0
+newloc_oldcls,day13_036,VisDrone2019 MOT,aerial,uav0000072_05448_v,98,car,,0,0.0,1,1,0
+oldloc_newcls,day13_036,VisDrone2019 MOT,aerial,uav0000072_05448_v,92,other_vehicle,,0,0.0,1,1,0
+oldloc_newcls,day13_036,VisDrone2019 MOT,aerial,uav0000072_05448_v,93,car,,0,0.0,1,1,0
+oldloc_newcls,day13_036,VisDrone2019 MOT,aerial,uav0000072_05448_v,97,other_vehicle,,0,0.0,1,1,0
+oldloc_newcls,day13_036,VisDrone2019 MOT,aerial,uav0000072_05448_v,98,car,,0,0.0,1,1,0
+newloc_newcls,day13_036,VisDrone2019 MOT,aerial,uav0000072_05448_v,92,other_vehicle,,0,0.0,1,1,0
+newloc_newcls,day13_036,VisDrone2019 MOT,aerial,uav0000072_05448_v,93,car,,0,0.0,1,1,0
+newloc_newcls,day13_036,VisDrone2019 MOT,aerial,uav0000072_05448_v,97,other_vehicle,,0,0.0,1,1,0
+newloc_newcls,day13_036,VisDrone2019 MOT,aerial,uav0000072_05448_v,98,car,,0,0.0,1,1,0
+newloc_oldcls,day13_037,VisDrone2019 MOT,aerial,uav0000072_06432_v,1,car,,0,0.0,3,0,0
+newloc_oldcls,day13_037,VisDrone2019 MOT,aerial,uav0000072_06432_v,24,car,,0,0.0,3,0,0
+newloc_oldcls,day13_037,VisDrone2019 MOT,aerial,uav0000072_06432_v,30,other_vehicle,,0,0.0,3,0,0
+newloc_oldcls,day13_037,VisDrone2019 MOT,aerial,uav0000072_06432_v,32,car,,0,0.0,3,0,0
+newloc_oldcls,day13_037,VisDrone2019 MOT,aerial,uav0000072_06432_v,33,car,,0,0.0,3,0,0
+newloc_oldcls,day13_037,VisDrone2019 MOT,aerial,uav0000072_06432_v,34,car,,0,0.0,3,0,0
+newloc_oldcls,day13_037,VisDrone2019 MOT,aerial,uav0000072_06432_v,35,other_vehicle,,0,0.0,3,0,0
+oldloc_newcls,day13_037,VisDrone2019 MOT,aerial,uav0000072_06432_v,1,car,,0,0.0,1,1,0
+oldloc_newcls,day13_037,VisDrone2019 MOT,aerial,uav0000072_06432_v,24,car,,0,0.0,1,1,0
+oldloc_newcls,day13_037,VisDrone2019 MOT,aerial,uav0000072_06432_v,30,other_vehicle,,0,0.0,1,1,0
+oldloc_newcls,day13_037,VisDrone2019 MOT,aerial,uav0000072_06432_v,32,car,,0,0.0,1,1,0
+oldloc_newcls,day13_037,VisDrone2019 MOT,aerial,uav0000072_06432_v,33,car,,0,0.0,1,1,0
+oldloc_newcls,day13_037,VisDrone2019 MOT,aerial,uav0000072_06432_v,34,car,,0,0.0,1,1,0
+oldloc_newcls,day13_037,VisDrone2019 MOT,aerial,uav0000072_06432_v,35,other_vehicle,,0,0.0,1,1,0
+newloc_newcls,day13_037,VisDrone2019 MOT,aerial,uav0000072_06432_v,1,car,,0,0.0,1,1,0
+newloc_newcls,day13_037,VisDrone2019 MOT,aerial,uav0000072_06432_v,24,car,,0,0.0,1,1,0
+newloc_newcls,day13_037,VisDrone2019 MOT,aerial,uav0000072_06432_v,30,other_vehicle,,0,0.0,1,1,0
+newloc_newcls,day13_037,VisDrone2019 MOT,aerial,uav0000072_06432_v,32,car,,0,0.0,1,1,0
+newloc_newcls,day13_037,VisDrone2019 MOT,aerial,uav0000072_06432_v,33,car,,0,0.0,1,1,0
+newloc_newcls,day13_037,VisDrone2019 MOT,aerial,uav0000072_06432_v,34,car,,0,0.0,1,1,0
+newloc_newcls,day13_037,VisDrone2019 MOT,aerial,uav0000072_06432_v,35,other_vehicle,,0,0.0,1,1,0
+oldloc_oldcls,day13_037,VisDrone2019 MOT,aerial,uav0000072_06432_v,1,car,,0,0.0,3,0,0
+oldloc_oldcls,day13_037,VisDrone2019 MOT,aerial,uav0000072_06432_v,24,car,,0,0.0,3,0,0
+oldloc_oldcls,day13_037,VisDrone2019 MOT,aerial,uav0000072_06432_v,30,other_vehicle,,0,0.0,3,0,0
+oldloc_oldcls,day13_037,VisDrone2019 MOT,aerial,uav0000072_06432_v,32,car,,0,0.0,3,0,0
+oldloc_oldcls,day13_037,VisDrone2019 MOT,aerial,uav0000072_06432_v,33,car,,0,0.0,3,0,0
+oldloc_oldcls,day13_037,VisDrone2019 MOT,aerial,uav0000072_06432_v,34,car,,0,0.0,3,0,0
+oldloc_oldcls,day13_037,VisDrone2019 MOT,aerial,uav0000072_06432_v,35,other_vehicle,,0,0.0,3,0,0
+oldloc_newcls,day13_038,VisDrone2019 MOT,aerial,uav0000072_06432_v,1,car,,0,0.0,9,1,0
+oldloc_newcls,day13_038,VisDrone2019 MOT,aerial,uav0000072_06432_v,24,car,,0,0.0,9,1,0
+oldloc_newcls,day13_038,VisDrone2019 MOT,aerial,uav0000072_06432_v,30,other_vehicle,,0,0.0,9,1,0
+oldloc_newcls,day13_038,VisDrone2019 MOT,aerial,uav0000072_06432_v,32,car,,0,0.0,9,1,0
+oldloc_newcls,day13_038,VisDrone2019 MOT,aerial,uav0000072_06432_v,33,car,,0,0.0,9,1,0
+oldloc_newcls,day13_038,VisDrone2019 MOT,aerial,uav0000072_06432_v,34,car,,0,0.0,9,1,0
+oldloc_newcls,day13_038,VisDrone2019 MOT,aerial,uav0000072_06432_v,35,other_vehicle,,0,0.0,9,1,0
+newloc_newcls,day13_038,VisDrone2019 MOT,aerial,uav0000072_06432_v,1,car,,0,0.0,9,1,0
+newloc_newcls,day13_038,VisDrone2019 MOT,aerial,uav0000072_06432_v,24,car,,0,0.0,9,1,0
+newloc_newcls,day13_038,VisDrone2019 MOT,aerial,uav0000072_06432_v,30,other_vehicle,,0,0.0,9,1,0
+newloc_newcls,day13_038,VisDrone2019 MOT,aerial,uav0000072_06432_v,32,car,,0,0.0,9,1,0
+newloc_newcls,day13_038,VisDrone2019 MOT,aerial,uav0000072_06432_v,33,car,,0,0.0,9,1,0
+newloc_newcls,day13_038,VisDrone2019 MOT,aerial,uav0000072_06432_v,34,car,,0,0.0,9,1,0
+newloc_newcls,day13_038,VisDrone2019 MOT,aerial,uav0000072_06432_v,35,other_vehicle,,0,0.0,9,1,0
+oldloc_oldcls,day13_038,VisDrone2019 MOT,aerial,uav0000072_06432_v,1,car,,0,0.0,1,1,0
+oldloc_oldcls,day13_038,VisDrone2019 MOT,aerial,uav0000072_06432_v,24,car,,0,0.0,1,1,0
+oldloc_oldcls,day13_038,VisDrone2019 MOT,aerial,uav0000072_06432_v,30,other_vehicle,,0,0.0,1,1,0
+oldloc_oldcls,day13_038,VisDrone2019 MOT,aerial,uav0000072_06432_v,32,car,,0,0.0,1,1,0
+oldloc_oldcls,day13_038,VisDrone2019 MOT,aerial,uav0000072_06432_v,33,car,,0,0.0,1,1,0
+oldloc_oldcls,day13_038,VisDrone2019 MOT,aerial,uav0000072_06432_v,34,car,,0,0.0,1,1,0
+oldloc_oldcls,day13_038,VisDrone2019 MOT,aerial,uav0000072_06432_v,35,other_vehicle,,0,0.0,1,1,0
+newloc_oldcls,day13_038,VisDrone2019 MOT,aerial,uav0000072_06432_v,1,car,,0,0.0,3,0,0
+newloc_oldcls,day13_038,VisDrone2019 MOT,aerial,uav0000072_06432_v,24,car,,0,0.0,3,0,0
+newloc_oldcls,day13_038,VisDrone2019 MOT,aerial,uav0000072_06432_v,30,other_vehicle,,0,0.0,3,0,0
+newloc_oldcls,day13_038,VisDrone2019 MOT,aerial,uav0000072_06432_v,32,car,,0,0.0,3,0,0
+newloc_oldcls,day13_038,VisDrone2019 MOT,aerial,uav0000072_06432_v,33,car,,0,0.0,3,0,0
+newloc_oldcls,day13_038,VisDrone2019 MOT,aerial,uav0000072_06432_v,34,car,,0,0.0,3,0,0
+newloc_oldcls,day13_038,VisDrone2019 MOT,aerial,uav0000072_06432_v,35,other_vehicle,,0,0.0,3,0,0

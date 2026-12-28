@@ -1,0 +1,85 @@
+{
+  "status": "pass",
+  "checks": {
+    "frame_count": true,
+    "target_count": true,
+    "annotation_count": true,
+    "unique_frame_ids": true,
+    "unique_target_ids": true,
+    "target_frames_exist": true,
+    "annotation_frames_exist": true,
+    "registered_annotations_match_targets": true,
+    "frame_target_counts": true,
+    "mio_frame_annotation_counts": true,
+    "traffic_target_boxes_match_json_objects": true,
+    "traffic_coordinate_correction_count": true,
+    "traffic_json_canvas_mismatch_photos": true,
+    "road333_count": true,
+    "independent182_count": true,
+    "road333_ids_exact": true,
+    "independent182_ids_exact": true,
+    "history_photo_disjoint": true,
+    "group_photo_sum": true,
+    "group_target_sum": true,
+    "group_class_sum": true,
+    "recommended_photo_sum": true,
+    "recommended_target_sum": true,
+    "training_exclusions": true,
+    "recommended_training_photos": true,
+    "excluded_frames_are_training_duplicates": true,
+    "traffic_sequences_single_split": true,
+    "traffic_dates_single_split": true,
+    "traffic_photo_count": true,
+    "traffic_json_annotation_count": true,
+    "unused_photo_same_training_date": true,
+    "no_confirmed_negative_frames": true,
+    "traffic_annotation_complete": true,
+    "mio_annotation_complete": true,
+    "duplicate_pair_count": true,
+    "cross_split_duplicate_count": true,
+    "all_raw_images_match": true,
+    "source_counts_match_manifest": true
+  },
+  "failed_checks": [],
+  "raw_image_mismatches": [],
+  "recomputed": {
+    "photos": 1354,
+    "targets": 1517,
+    "annotations": 8856,
+    "group_sums": {
+      "photos": 1354,
+      "registered_targets": 1517,
+      "car": 812,
+      "truck": 705
+    },
+    "recommended_sums": {
+      "photos": 1354,
+      "registered_targets": 1517
+    },
+    "source_counts": {
+      "mio": {
+        "photos": 1080,
+        "targets": 1080,
+        "car": 540,
+        "truck": 540
+      },
+      "traffic": {
+        "photos": 274,
+        "targets": 437,
+        "car": 272,
+        "truck": 165
+      }
+    },
+    "history_targets": {
+      "independent182": 182,
+      "road333": 333
+    },
+    "traffic_sequences": 273,
+    "traffic_local_sequences": 274,
+    "traffic_dates": 7,
+    "duplicate_pairs": 13,
+    "traffic_targets_matched_to_json": 437,
+    "traffic_json_canvas_mismatch_photos": 8,
+    "confirmed_no_vehicle_photos": 0
+  }
+}

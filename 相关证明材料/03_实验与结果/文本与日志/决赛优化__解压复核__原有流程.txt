@@ -1,0 +1,36 @@
+PASS  lint             {"LINT_CORE_RC": "0", "LINT_NOEPV_RC": "0"}
+PASS  build_sim        {"n_sources": 14, "fp12": "5d29a27eb8d1", "clean_rebuild": true, "sim_sha16": "a249708445468a22", "exe_mtime": 1797058768}
+PASS  iss_selftest     {"assertions": 738, "failed": 0}
+PASS  epv_bisect       {"cycles": 9869, "retired": 6738, "verdict": "PASS", "src_sha": "b019e43b02f5143a"}
+PASS  epv_selftest     {"cycles": 4680, "retired": 3356, "verdict": "PASS", "src_sha": "d512a311044e83bc"}
+PASS  epv_profile      {"cycles": 3441, "retired": 2297, "verdict": "PASS", "src_sha": "7119cf3d64e10ea2", "profile": {"PROFILE_MEM_WORDS": 20, "PROFILE_DOT_OPS": 1, "PROFILE_MAC_OPS": 1, "PROFILE_ACTIVE_LANES": 17, "PROFILE_TOTAL_LANES": 32, "PROFILE_STALL_CYCLES": 17, "PROFILE_TRAPS": 1}, "lane_fill": 15, "negative_injections": 4}
+PASS  nn_bench         {"speedup": 15.734, "mismatch": 0, "ref_cyc": 361967, "epv_cyc": 23005, "src_sha": "a7f78417b9e850fd"}
+PASS  nn_net           {"speedup": 19.823, "bit_exact_per_layer": true, "samples": 3, "macs": 138432, "cyc_per_mac": [15.69, 0.7915]}
+PASS  cifar10_net      {"speedup": 19.782, "nsamp": 24, "top1_in_sim": [11, 11], "lane_efficiency_pct": 43.83, "bit_exact_three_ways": true, "test_set_top1": 0.4548}
+PASS  mem_sensitivity  {"case": "nn_bench", "words_ref_data": 75288, "words_epv_data_range": [1026, 17684], "speedup_w0": 15.7343, "pessimistic_w4_w16": [7.0739, 5.1204], "curves": 1, "unavailable": 2}
+PASS  rv32ui           {"suite": "rv32ui", "pass": 42, "of": 42, "known_failing": []}
+PASS  rv32um           {"suite": "rv32um", "pass": 8, "of": 8, "known_failing": []}
+PASS  rv32mi           {"suite": "rv32mi", "pass": 16, "of": 16, "known_failing": []}
+PASS  micro_bisect     {"cycles": 32259, "retired": 21132, "verdict": "PASS", "src_sha": "d964183a0b44f977"}
+PASS  isco_trace       {"suites": {"rv32um": "8/8", "rv32ui": "42/42", "rv32mi": "16/16"}, "compared_commits": 14700, "diverging": [], "inject": "3 条 (wdata 扰动 / 少一条退休 / 正对照) + 1 条哈希扰动 A/B"}
+PASS  rand_trace       {"programs": 13, "agree": 13, "diverging": 0, "retired": 1687, "problems": 0, "programs_total": 13, "fixtures": "11/11", "gate_rc": 0}
+PASS  synthesis        {"core_epv": 2820, "core_noepv": 1180, "overhead": 1640}
+PASS  encoding_gate    {"injected_rc": 1}
+PASS  doc_gate         {"checked_anchors": 15, "archive_refs": 13, "readme_refs": 24, "demo_anchors": 12, "demo_refs": 4, "cited_paths_policed": 187, "injected_anchors": 14}
+PASS  word_gate        {"sections": 5, "tightest": "设计背景", "tightest_pct": 85.4, "word_style_over": 0, "word_style_tightest_units": 59, "word_style_age_vs_source_sec": 538.7}
+PASS  figures          {"figures": 8, "numbers_policed": 92}
+PASS  docx             {"title_runs": 418, "bold_runs": 0, "max_level": 3, "selftest_rc": 0, "report_cover_lines": 2, "report_fixtures": "3", "attachment_runs": 2817, "attachment_anchors": 165}
+PASS  ppt              {"slides": 33, "tokens": 428, "tiers": {"A": 415, "B": 10, "C": 3}, "selftest_rc": 0}
+PASS  consistency      {"rules": 21, "docs_policed": 4, "sentences_policed": 761, "problems": 0, "fixture_rules": 21, "fixture_failed": 0, "gate_rc_live": 0, "gate_rc_selftest": 0}
+PASS  pair_gates       {"elf_manifest_elfs": 86, "elf_manifest_mapped": 86, "elf_manifest_fixture": "5/5", "elf_manifest_rc": "0/0", "dump_official_template_paras": 40, "dump_official_template_fixture": "5/5", "dump_official_template_rc": "0/0", "official_coverage_total": 36, "official_coverage_covered": 33, "official_coverage_declared": 3, "official_coverage_fixture": "7/7", "official_coverage_rc": "0/0", "third_party_licenses_copied": 17, "third_party_licenses_expected": 17, "third_party_licenses_fixture": "8/8", "third_party_licenses_rc": "0/0", "fixture_claims_scripts": 17, "fixture_claims_computed": 13, "fixture_claims_literal_declared": 4, "fixture_claims_fixture": "7/7", "fixture_claims_rc": "0/0", "historical_archives_objects": 1195, "historical_archives_current": 173, "historical_archives_historical": 179, "historical_archives_unsigned": 843, "historical_archives_registered": 223, "historical_archives_fixture": "21/21", "historical_archives_rc": "0/0", "defect_count_gate_total": 34, "defect_count_gate_claims": 1, "defect_count_gate_fixture": "9/9", "defect_count_gate_rc": "0/0", "coverage_report_programs": 72, "coverage_report_buckets": 41634, "coverage_report_covered": 33532, "coverage_report_fixture": "5/5", "coverage_report_rc": "0/0", "assert_selfcheck_programs": 13, "assert_selfcheck_tags": 18, "assert_selfcheck_proven": 6, "assert_selfcheck_no_cheap": 12, "assert_selfcheck_fixture": "2/2", "assert_selfcheck_rc": "0/0", "sim_fingerprint_n_sources": 14, "sim_fingerprint_fixture": "9/9", "sim_fingerprint_rc": "0/0"}
+--- results/matrix.json 已落盘(25/25), 跑后置同源核对 ---
+PASS  archive_clobber  {"violations": 0, "gate_rc": 0, "checked": "epv_bisect,epv_selftest,nn_bench"}
+PASS  compact_traces   {"compacted_files": 3, "bytes_saved": 904107134, "gate_rc": 0, "fixture_cases": 3, "threshold_bytes": 4194304}
+PASS  deliverables     {"verdict": "ALL-DELIVERABLE-CHECKS-PASS", "fail_lines": 0, "checks": 17, "gate_rc": 0}
+PASS  table_shape      {"tables": 45, "body_rows": 322, "problems": 0, "fixtures": "5/5", "gate_rc": 0}
+PASS  navigation       {"files": 5, "results_entries": 29, "logs": 11, "used_refs": 8, "fixtures": "9/9", "gate_rc": 0}
+PASS  demo_artifacts   {"readings": 115, "duration_s": 479.0, "size_mib": 4.13, "audio": true, "problems": 0}
+PASS  package_hygiene  {"scanned": 7802, "hits": 0, "cleaned": 107, "still_there": 0, "gate_rc": 0, "fixtures": "13/13"}
+NAVIGATION_WROTE files=5 changed=2 results_entries=29 unregistered=0 logs=11 used_refs=8 figures=34 figure_mismatch=0 absent_roles=2 refs_listed=8 refs_resolved=8 refs_unmatched=0 refs_rejected=5 flow_steps=32 flow_unknown=5 feedback=0
+VERDICT_CACHE started_utc=2026-12-12T06:58:32Z matrix_mtime=2026-12-12T07:18:14Z newest_archive_mtime=2026-12-12T07:16:12Z newest=results/traces/compact.json stale=False reason=OK matrix_stage=FINAL steps=32/32 tail_excluded=2
+MATRIX  32/32  all_green=True  -> results/matrix.json

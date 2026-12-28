@@ -1,0 +1,2 @@
+comparison,threshold,if_true,if_false,correct,best_control_correct,valid_total,valid_replays,calibration_replays,calibration_total,primary_scale,secondary_scale,numerator
+relative_margin,0,2,1,2548,2543,4000,2152,1135,2048,0.10698772790176266,0.1945717768747301,119186

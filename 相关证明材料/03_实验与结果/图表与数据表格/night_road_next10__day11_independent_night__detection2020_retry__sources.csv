@@ -1,0 +1,12 @@
+source,asset,url,file_path_or_remote_path,bytes,sha256,status,notes
+Kaggle mirror,BDD100K Detection 2020 det_val.json,https://www.kaggle.com/datasets/andreaperini/bdd100k,bdd100k_det_20_labels_trainval/bdd100k/labels/det_20/det_val.json,65897652,1a1b42ff519fce67b03daf41c0122c81bc31452e333b7ccb956a0a5fd72ac04c,downloaded_and_verified,10000 frames; exact filter returns 58 candidates
+Kaggle mirror,BDD100K val candidate JPEGs,https://www.kaggle.com/datasets/andreaperini/bdd100k,100k_images_val/bdd100k/images/100k/val/,,,downloaded_and_verified,Five added candidates downloaded individually; per-image sizes and SHA-256 in difference_images.csv
+Berkeley official file server,BDD100K file index,http://128.32.162.150/bdd100k/,bdd100k_det_20_labels.zip,231196019,,indexed_only,Previously inspected 220M archive contains visualization JPGs only; no det_val.json
+ETHZ official mirror,BDD100K data index,https://dl.cv.ethz.ch/bdd100k/data/,,,,blocked,DNS resolution fails from this machine
+AWS S3,BDD release bucket,https://bdd-data-storage-release.s3.amazonaws.com/,,,,not_found,Tested paths return 404
+Hugging Face,Hugging Face dataset API,https://huggingface.co/api/datasets?search=bdd100k&limit=100,,,,blocked,Connection to huggingface.co times out from this machine
+Hugging Face mirror,dronefreak/BDD100K,https://hf-mirror.com/datasets/dronefreak/BDD100K,,,,inspected,README states it mirrors Berkeley bdd100k_labels.zip legacy per-image labels; not Detection 2020
+ModelScope,iic/BDD100K val.zip,https://www.modelscope.cn/datasets/iic/BDD100K/,val.zip,582040947,203c1edb256df86ebb23ac87135982a85fd28e63cc708a6bb59611b488db7b95,downloaded_and_inspected,Contains val/annotations/bdd100k_labels_images_val.json legacy single-file format; no det_20/det_val.json
+Quark Netdisk,BDD100K shared folder,https://pan.quark.cn/s/7392a2a4a20f,bdd100k_det_20_labels.zip,231196019,,listed_only,Same size as Berkeley visualization archive; no JSON listed
+SysCV PCAN,Pre-converted Detection 2020 COCO labels,https://hkustconnect-my.sharepoint.com/:u:/g/personal/lkeab_connect_ust_hk/EWhaLPcWjQtKv9-X1dWsKwgBXdQWwP7uCpRQGUPH9uklLw?e=tlY1yz,,,,not_found,SharePoint link returns 404
+GitHub,BDD100K releases,https://github.com/bdd100k/bdd100k/releases,,,,inspected,Only v1.0 source release; no data assets

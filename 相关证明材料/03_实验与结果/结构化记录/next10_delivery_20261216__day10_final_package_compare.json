@@ -1,0 +1,100 @@
+{
+  "archive": "..\\02_\u6b63\u5f0f\u63d0\u4ea4\\\u7aef\u4fa7\u795e\u7ecf\u7f51\u7edc\u52a0\u901f\u82af\u7247_\u9ad8\u6821\u8d5b\u9053_\u8f66\u8f86\u5f52\u56e0\u590d\u6838\u4e0e\u9996\u5c425x3\u91c7\u7eb3\u7248_20261216.zip",
+  "bytes": 276111037,
+  "sha256": "b6d4023e86f60a19997196aabd74dd87f31ce509861b7f9c30500c59877c0d4d",
+  "entries": 4756,
+  "compared_members": 15,
+  "all_code_and_firmware_identical": true,
+  "rows": [
+    {
+      "member": "02_验证与工具/tools/autotile/codegen.py",
+      "tested_unpack_sha256": "7615e8c534f801672f06eed530d093bbf76621c21225d0741699652593219305",
+      "final_package_sha256": "7615e8c534f801672f06eed530d093bbf76621c21225d0741699652593219305",
+      "identical": true
+    },
+    {
+      "member": "02_验证与工具/flow/pynq_z2/build.py",
+      "tested_unpack_sha256": "5bdb2bc74dffdfa93b3731c7b9297306cfccbbfaf4cbeeb9c6f458aff055ee04",
+      "final_package_sha256": "5bdb2bc74dffdfa93b3731c7b9297306cfccbbfaf4cbeeb9c6f458aff055ee04",
+      "identical": true
+    },
+    {
+      "member": "02_验证与工具/tools/build_shared_inference.ps1",
+      "tested_unpack_sha256": "7bfe16d3d326ea39ff6b00c3fe2474d9d6851954542f72910deeb4452bd458f1",
+      "final_package_sha256": "7bfe16d3d326ea39ff6b00c3fe2474d9d6851954542f72910deeb4452bd458f1",
+      "identical": true
+    },
+    {
+      "member": "02_验证与工具/tools/run_shared_inference.py",
+      "tested_unpack_sha256": "ecbd1a29d58c589f9c87a3d4411e091b1e62ae62ac305d9f468b5887611961e7",
+      "final_package_sha256": "ecbd1a29d58c589f9c87a3d4411e091b1e62ae62ac305d9f468b5887611961e7",
+      "identical": true
+    },
+    {
+      "member": "02_验证与工具/tools/autotile/tests/test_autotile.py",
+      "tested_unpack_sha256": "7b7274f8c09ebca653a838b4a2527667455c35d1149bda41e468da475be55259",
+      "final_package_sha256": "7b7274f8c09ebca653a838b4a2527667455c35d1149bda41e468da475be55259",
+      "identical": true
+    },
+    {
+      "member": "03_实验与结果/results/pynq_z2/image10_conv1_4x4_30mhz/image.bin",
+      "tested_unpack_sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42",
+      "final_package_sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42",
+      "identical": true
+    },
+    {
+      "member": "03_实验与结果/results/pynq_z2/image10_conv1_4x4_30mhz/image10.bin",
+      "tested_unpack_sha256": "ee686aed385a7df6024efa4b3c34a0d069601b6fc16d3f38196471b386591ba5",
+      "final_package_sha256": "ee686aed385a7df6024efa4b3c34a0d069601b6fc16d3f38196471b386591ba5",
+      "identical": true
+    },
+    {
+      "member": "03_实验与结果/results/pynq_z2/image10_conv1_4x4_30mhz/resident.bin",
+      "tested_unpack_sha256": "2431fa6fdd8ce4581ce081df8c3268b1b434ece54d5a4c96d2433b3be0bc4427",
+      "final_package_sha256": "2431fa6fdd8ce4581ce081df8c3268b1b434ece54d5a4c96d2433b3be0bc4427",
+      "identical": true
+    },
+    {
+      "member": "03_实验与结果/results/pynq_z2/image10_conv1_4x4_30mhz/kws.bin",
+      "tested_unpack_sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a",
+      "final_package_sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a",
+      "identical": true
+    },
+    {
+      "member": "03_实验与结果/results/pynq_z2/image10_conv1_4x4_30mhz/kws_events.bin",
+      "tested_unpack_sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf",
+      "final_package_sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf",
+      "identical": true
+    },
+    {
+      "member": "03_实验与结果/results/pynq_z2/image_night12_conv1_5x3_30mhz/image.bin",
+      "tested_unpack_sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42",
+      "final_package_sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42",
+      "identical": true
+    },
+    {
+      "member": "03_实验与结果/results/pynq_z2/image_night12_conv1_5x3_30mhz/image10.bin",
+      "tested_unpack_sha256": "039b88bf0fa1ffd3e97e1c929685100d4d7c9b6552ab592a44adefb5fb658616",
+      "final_package_sha256": "039b88bf0fa1ffd3e97e1c929685100d4d7c9b6552ab592a44adefb5fb658616",
+      "identical": true
+    },
+    {
+      "member": "03_实验与结果/results/pynq_z2/image_night12_conv1_5x3_30mhz/resident.bin",
+      "tested_unpack_sha256": "f4e22f67f65b52eb54d55a7856325d43e39d75b6291e35d0a604c1b0612693b9",
+      "final_package_sha256": "f4e22f67f65b52eb54d55a7856325d43e39d75b6291e35d0a604c1b0612693b9",
+      "identical": true
+    },
+    {
+      "member": "03_实验与结果/results/pynq_z2/image_night12_conv1_5x3_30mhz/kws.bin",
+      "tested_unpack_sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a",
+      "final_package_sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a",
+      "identical": true
+    },
+    {
+      "member": "03_实验与结果/results/pynq_z2/image_night12_conv1_5x3_30mhz/kws_events.bin",
+      "tested_unpack_sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf",
+      "final_package_sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf",
+      "identical": true
+    }
+  ]
+}

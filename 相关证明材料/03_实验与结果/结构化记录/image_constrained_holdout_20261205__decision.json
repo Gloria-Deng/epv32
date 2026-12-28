@@ -1,0 +1,23 @@
+{
+  "adopted": false,
+  "default_changed": false,
+  "optional_changed": false,
+  "candidate": "selection_bias_cat_base/best_constrained",
+  "development_gate_passed": false,
+  "independent_holdout": {
+    "images": 1853,
+    "baseline_correct": 652,
+    "candidate_correct": 676,
+    "automobile_delta": -25,
+    "cat_delta": 23,
+    "dog_delta": 18,
+    "truck_delta": 8
+  },
+  "regression": {
+    "images": 23645,
+    "baseline_correct": 12863,
+    "candidate_correct": 12831,
+    "delta": -32
+  },
+  "reason": "The candidate improves cat/dog/truck but causes a one-way automobile regression and fails the no-regression gate."
+}

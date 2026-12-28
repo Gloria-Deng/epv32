@@ -1,0 +1,74 @@
+Windows x64, Python 3.11.9, NumPy 2.4.6, OPENBLAS_NUM_THREADS=1
+
+AMI EN2001b.Mix-Headset.wav, step 250 ms, input 1000 ms
+standard_mel=0 noise_reduction=0 reuse=0 windows=13804 compared_values=7067648 fft_frames=441728 mean_ms=0.1997 median_ms=0.1896 p95_ms=0.2307
+standard_mel=0 noise_reduction=0 reuse=1 windows=13804 compared_values=7067648 fft_frames=345121 mean_ms=0.1476 median_ms=0.1402 p95_ms=0.1726
+standard_mel=0 noise_reduction=1 reuse=0 windows=13804 compared_values=7067648 fft_frames=441728 mean_ms=0.3087 median_ms=0.2894 p95_ms=0.4333
+standard_mel=0 noise_reduction=1 reuse=1 windows=13804 compared_values=7067648 fft_frames=345121 mean_ms=0.2599 median_ms=0.2422 p95_ms=0.3715
+standard_mel=1 noise_reduction=0 reuse=0 windows=13804 compared_values=7067648 fft_frames=441728 mean_ms=0.2052 median_ms=0.1882 p95_ms=0.2793
+standard_mel=1 noise_reduction=0 reuse=1 windows=13804 compared_values=7067648 fft_frames=345121 mean_ms=0.1646 median_ms=0.1502 p95_ms=0.2229
+standard_mel=1 noise_reduction=1 reuse=0 windows=13804 compared_values=7067648 fft_frames=441728 mean_ms=0.3165 median_ms=0.2932 p95_ms=0.4611
+standard_mel=1 noise_reduction=1 reuse=1 windows=13804 compared_values=7067648 fft_frames=345121 mean_ms=0.2751 median_ms=0.2550 p95_ms=0.4019
+
+AMI EN2001b.Array1-01.wav, step 250 ms, input 1000 ms
+standard_mel=0 noise_reduction=0 reuse=0 windows=13804 compared_values=7067648 fft_frames=441728 mean_ms=0.2023 median_ms=0.1911 p95_ms=0.2486
+standard_mel=0 noise_reduction=0 reuse=1 windows=13804 compared_values=7067648 fft_frames=345121 mean_ms=0.1513 median_ms=0.1420 p95_ms=0.1880
+standard_mel=0 noise_reduction=1 reuse=0 windows=13804 compared_values=7067648 fft_frames=441728 mean_ms=0.3151 median_ms=0.3016 p95_ms=0.3946
+standard_mel=0 noise_reduction=1 reuse=1 windows=13804 compared_values=7067648 fft_frames=345121 mean_ms=0.2647 median_ms=0.2532 p95_ms=0.3374
+standard_mel=1 noise_reduction=0 reuse=0 windows=13804 compared_values=7067648 fft_frames=441728 mean_ms=0.2024 median_ms=0.1961 p95_ms=0.2314
+standard_mel=1 noise_reduction=0 reuse=1 windows=13804 compared_values=7067648 fft_frames=345121 mean_ms=0.1631 median_ms=0.1576 p95_ms=0.1928
+standard_mel=1 noise_reduction=1 reuse=0 windows=13804 compared_values=7067648 fft_frames=441728 mean_ms=0.3103 median_ms=0.2977 p95_ms=0.3751
+standard_mel=1 noise_reduction=1 reuse=1 windows=13804 compared_values=7067648 fft_frames=345121 mean_ms=0.2719 median_ms=0.2600 p95_ms=0.3320
+
+Synthetic, step 125 ms, input 1000 ms
+standard_mel=0 noise_reduction=0 reuse=0 windows=233 compared_values=119296 fft_frames=7456 mean_ms=0.1973 median_ms=0.1911 p95_ms=0.2201
+standard_mel=0 noise_reduction=0 reuse=1 windows=233 compared_values=119296 fft_frames=5867 mean_ms=0.1435 median_ms=0.1403 p95_ms=0.1598
+standard_mel=0 noise_reduction=1 reuse=0 windows=233 compared_values=119296 fft_frames=7456 mean_ms=0.2890 median_ms=0.2816 p95_ms=0.3186
+standard_mel=0 noise_reduction=1 reuse=1 windows=233 compared_values=119296 fft_frames=5867 mean_ms=0.2397 median_ms=0.2327 p95_ms=0.2791
+standard_mel=1 noise_reduction=0 reuse=0 windows=233 compared_values=119296 fft_frames=7456 mean_ms=0.1908 median_ms=0.1894 p95_ms=0.2013
+standard_mel=1 noise_reduction=0 reuse=1 windows=233 compared_values=119296 fft_frames=5867 mean_ms=0.1524 median_ms=0.1503 p95_ms=0.1644
+standard_mel=1 noise_reduction=1 reuse=0 windows=233 compared_values=119296 fft_frames=7456 mean_ms=0.2974 median_ms=0.2906 p95_ms=0.3306
+standard_mel=1 noise_reduction=1 reuse=1 windows=233 compared_values=119296 fft_frames=5867 mean_ms=0.2639 median_ms=0.2523 p95_ms=0.3156
+
+Synthetic, step 240 ms, input 1000 ms
+standard_mel=0 noise_reduction=0 reuse=0 windows=121 compared_values=61952 fft_frames=3872 mean_ms=0.1982 median_ms=0.1940 p95_ms=0.2165
+standard_mel=0 noise_reduction=0 reuse=1 windows=121 compared_values=61952 fft_frames=992 mean_ms=0.1044 median_ms=0.1022 p95_ms=0.1193
+standard_mel=0 noise_reduction=1 reuse=0 windows=121 compared_values=61952 fft_frames=3872 mean_ms=0.3061 median_ms=0.2999 p95_ms=0.3439
+standard_mel=0 noise_reduction=1 reuse=1 windows=121 compared_values=61952 fft_frames=992 mean_ms=0.2146 median_ms=0.2068 p95_ms=0.2634
+standard_mel=1 noise_reduction=0 reuse=0 windows=121 compared_values=61952 fft_frames=3872 mean_ms=0.1980 median_ms=0.1936 p95_ms=0.2165
+standard_mel=1 noise_reduction=0 reuse=1 windows=121 compared_values=61952 fft_frames=992 mean_ms=0.1102 median_ms=0.1078 p95_ms=0.1265
+standard_mel=1 noise_reduction=1 reuse=0 windows=121 compared_values=61952 fft_frames=3872 mean_ms=0.3051 median_ms=0.3030 p95_ms=0.3357
+standard_mel=1 noise_reduction=1 reuse=1 windows=121 compared_values=61952 fft_frames=992 mean_ms=0.2167 median_ms=0.2135 p95_ms=0.2503
+
+Synthetic, step 250 ms, input 1000 ms
+standard_mel=0 noise_reduction=0 reuse=0 windows=117 compared_values=59904 fft_frames=3744 mean_ms=0.2012 median_ms=0.1970 p95_ms=0.2239
+standard_mel=0 noise_reduction=0 reuse=1 windows=117 compared_values=59904 fft_frames=2946 mean_ms=0.1541 median_ms=0.1488 p95_ms=0.1838
+standard_mel=0 noise_reduction=1 reuse=0 windows=117 compared_values=59904 fft_frames=3744 mean_ms=0.3170 median_ms=0.3090 p95_ms=0.3612
+standard_mel=0 noise_reduction=1 reuse=1 windows=117 compared_values=59904 fft_frames=2946 mean_ms=0.2692 median_ms=0.2625 p95_ms=0.3063
+standard_mel=1 noise_reduction=0 reuse=0 windows=117 compared_values=59904 fft_frames=3744 mean_ms=0.2118 median_ms=0.2048 p95_ms=0.2806
+standard_mel=1 noise_reduction=0 reuse=1 windows=117 compared_values=59904 fft_frames=2946 mean_ms=0.1694 median_ms=0.1653 p95_ms=0.1986
+standard_mel=1 noise_reduction=1 reuse=0 windows=117 compared_values=59904 fft_frames=3744 mean_ms=0.3205 median_ms=0.3136 p95_ms=0.3582
+standard_mel=1 noise_reduction=1 reuse=1 windows=117 compared_values=59904 fft_frames=2946 mean_ms=0.2749 median_ms=0.2708 p95_ms=0.3148
+
+Synthetic, step 400 ms, input 1000 ms
+standard_mel=0 noise_reduction=0 reuse=0 windows=73 compared_values=37376 fft_frames=2336 mean_ms=0.2074 median_ms=0.1951 p95_ms=0.2534
+standard_mel=0 noise_reduction=0 reuse=1 windows=73 compared_values=37376 fft_frames=2336 mean_ms=0.2025 median_ms=0.1959 p95_ms=0.2303
+standard_mel=0 noise_reduction=1 reuse=0 windows=73 compared_values=37376 fft_frames=2336 mean_ms=0.3167 median_ms=0.3073 p95_ms=0.3475
+standard_mel=0 noise_reduction=1 reuse=1 windows=73 compared_values=37376 fft_frames=2336 mean_ms=0.3255 median_ms=0.3118 p95_ms=0.4546
+standard_mel=1 noise_reduction=0 reuse=0 windows=73 compared_values=37376 fft_frames=2336 mean_ms=0.2013 median_ms=0.1963 p95_ms=0.2297
+standard_mel=1 noise_reduction=0 reuse=1 windows=73 compared_values=37376 fft_frames=2336 mean_ms=0.1995 median_ms=0.1952 p95_ms=0.2246
+standard_mel=1 noise_reduction=1 reuse=0 windows=73 compared_values=37376 fft_frames=2336 mean_ms=0.3076 median_ms=0.3007 p95_ms=0.3375
+standard_mel=1 noise_reduction=1 reuse=1 windows=73 compared_values=37376 fft_frames=2336 mean_ms=0.3121 median_ms=0.3034 p95_ms=0.3781
+
+Synthetic, step 250 ms, input 600 ms
+standard_mel=0 noise_reduction=0 reuse=0 windows=117 compared_values=59904 fft_frames=3744 mean_ms=0.2298 median_ms=0.2237 p95_ms=0.2655
+standard_mel=0 noise_reduction=0 reuse=1 windows=117 compared_values=59904 fft_frames=3744 mean_ms=0.2318 median_ms=0.2290 p95_ms=0.2603
+standard_mel=0 noise_reduction=1 reuse=0 windows=117 compared_values=59904 fft_frames=3744 mean_ms=0.3514 median_ms=0.3394 p95_ms=0.4218
+standard_mel=0 noise_reduction=1 reuse=1 windows=117 compared_values=59904 fft_frames=3744 mean_ms=0.3506 median_ms=0.3413 p95_ms=0.3876
+standard_mel=1 noise_reduction=0 reuse=0 windows=117 compared_values=59904 fft_frames=3744 mean_ms=0.2302 median_ms=0.2283 p95_ms=0.2492
+standard_mel=1 noise_reduction=0 reuse=1 windows=117 compared_values=59904 fft_frames=3744 mean_ms=0.2375 median_ms=0.2310 p95_ms=0.2695
+standard_mel=1 noise_reduction=1 reuse=0 windows=117 compared_values=59904 fft_frames=3744 mean_ms=0.3293 median_ms=0.3259 p95_ms=0.3561
+standard_mel=1 noise_reduction=1 reuse=1 windows=117 compared_values=59904 fft_frames=3744 mean_ms=0.3451 median_ms=0.3335 p95_ms=0.4019
+
+Synthetic magnitude/projection and nonuniform step comparison
+equal_spectrum_magnitudes=1452672 equal_projected_energies=239616 equal_features_on_discontinuous_windows=22528

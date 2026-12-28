@@ -1,0 +1,85 @@
+{
+  "ami": {
+    "train": [
+      "EN2006a",
+      "ES2013d",
+      "TS3010d",
+      "TS3008d",
+      "IS1008d",
+      "ES2015d",
+      "TS3005d",
+      "IS1007d",
+      "IB4004",
+      "ES2005b",
+      "IS1008c",
+      "TS3008b",
+      "TS3010b"
+    ],
+    "development": [
+      "EN2009b",
+      "TS3004d",
+      "ES2014d",
+      "IS1006d",
+      "TS3012b",
+      "ES2016d",
+      "IS1003d",
+      "TS3009c",
+      "ES2012b"
+    ],
+    "test": [
+      "IN1009",
+      "IS1002b",
+      "ES2008a",
+      "EN2003a",
+      "TS3007b",
+      "TS3003b"
+    ]
+  },
+  "icsi": {
+    "train": [
+      "Btr001",
+      "Btr002",
+      "Bns003",
+      "Bsr001",
+      "Bmr003"
+    ],
+    "development": [],
+    "test": []
+  },
+  "microphones": {
+    "TS3010b": [
+      "Array1-01"
+    ],
+    "TS3009c": [
+      "Array1-01"
+    ],
+    "ES2012b": [
+      "Array1-01"
+    ],
+    "IN1009": [
+      "Array1-01"
+    ],
+    "IS1002b": [
+      "Array1-01"
+    ],
+    "ES2008a": [
+      "Array1-01"
+    ],
+    "EN2003a": [
+      "Array1-01"
+    ],
+    "TS3007b": [
+      "Array1-01"
+    ],
+    "TS3003b": [
+      "Array1-01"
+    ]
+  },
+  "near_words": [
+    "idea",
+    "okay",
+    "yet",
+    "maybe",
+    "even"
+  ]
+}

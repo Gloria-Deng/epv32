@@ -1,0 +1,51 @@
+{
+  "photo": "E:\\codexproject\\epv32_night_vehicle_20261205\\traffic\\photos\\DJI_20231031220350_0017_V.JPG",
+  "samples_per_implementation": 61,
+  "warmup_pairs": 5,
+  "cold_cache_per_sample": false,
+  "operations": {
+    "before": {
+      "hits": 66,
+      "misses": 1,
+      "ordinary_hits": 66,
+      "ordinary_misses": 1,
+      "locator_hits": 0,
+      "locator_misses": 0
+    },
+    "full": {
+      "hits": 65,
+      "misses": 1,
+      "ordinary_hits": 65,
+      "ordinary_misses": 1,
+      "locator_hits": 65,
+      "locator_misses": 1
+    }
+  },
+  "onnx_forward_calls": 133,
+  "expected_forward_calls": 133,
+  "int8_sha256": "515816d5818e54731e15c0d66f3d37a661033a305e7db994c3404c1baabce50c",
+  "all_samples_byte_equal": true,
+  "implementations": {
+    "before": {
+      "n": 61,
+      "median_ms": 15.836300095543265,
+      "p95_ms": 17.813399899750948,
+      "min_ms": 14.023499912582338,
+      "max_ms": 20.60060005169362
+    },
+    "full": {
+      "n": 61,
+      "median_ms": 7.350200088694692,
+      "p95_ms": 9.626099956221879,
+      "min_ms": 6.197200040332973,
+      "max_ms": 10.401600040495396
+    }
+  },
+  "median_saved_ms": 8.486100006848574,
+  "median_saved_percent": 53.58638037704765,
+  "paired_full_minus_before_ms": {
+    "n": 61,
+    "median": -8.382500032894313,
+    "p95": -6.934599834494293
+  }
+}

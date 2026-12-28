@@ -1,0 +1,1 @@
+30.30303 MHz. All 24 built-in 10x10 images match scalar and vector layer outputs.

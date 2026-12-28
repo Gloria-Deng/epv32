@@ -1,0 +1,12 @@
+{
+  "source": "NAT2021",
+  "source_version": "NAT2021-test",
+  "mirror_revision": "a2faf5f4326baa2968a6e6992aa65166b1c59479",
+  "sequences": 5,
+  "frames": 12,
+  "vehicle_images": 6,
+  "no_vehicle_images": 6,
+  "manual_vehicle_boxes": 24,
+  "new_sequence_confirmed": true,
+  "images_root": "03_开发复现/第14天航拍样本_20261208/final_images"
+}

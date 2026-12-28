@@ -1,0 +1,11 @@
+resident.bin: 21032 bytes, packaged and rebuilt files identical
+image.bin: 28496 bytes, packaged and rebuilt files identical
+image10.bin: 31088 bytes, packaged and rebuilt files identical
+kws.bin: 21644 bytes, packaged and rebuilt files identical
+cifar_input.txt: 6 bytes, packaged and rebuilt files identical
+cifar_input10.txt: 7 bytes, packaged and rebuilt files identical
+RAM: 49,152 bytes
+Firmware image: 21,032 bytes
+Static memory including zero-initialized data and alignment: 27,124 bytes
+Host input area: 512 bytes
+Available stack: 21,516 bytes

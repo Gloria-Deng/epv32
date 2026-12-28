@@ -1,0 +1,34 @@
+{
+  "status": "pass",
+  "checks": {
+    "fixed_detector_sha256": true,
+    "fixed_formal_sha256": true,
+    "fixed_ordinary_sha256": true,
+    "dev_targets_182": true,
+    "train_frames_948": true,
+    "train_car_truck_4632": true,
+    "train_source_class_counts": true,
+    "train_errors_only_matched": true,
+    "train_missed_explicit": true,
+    "perturbations_from_train_only": true,
+    "perturbed_dev_not_automatic": true,
+    "view_counts": true,
+    "auto_78": true,
+    "manual_scores_match_day7": true,
+    "auto_scores_match_epoch2": true,
+    "summary_recomputes": true,
+    "matched_training_budget": true,
+    "fixed_start": true,
+    "retained_formal_reproduced": true
+  },
+  "failed_checks": [],
+  "view_counts": {
+    "manual_pixel_training": 182,
+    "perturbed_train_error": 182,
+    "detector_matched": 128,
+    "detector_auto": 78
+  },
+  "train_matched": 1463,
+  "train_missed": 3169,
+  "summary_mismatches": []
+}

@@ -1,0 +1,225 @@
+[
+  {
+    "recording": "EN2006a.Mix-Headset",
+    "words": {
+      "guess": 12,
+      "yeah": 63,
+      "yep": 2,
+      "yes": 25
+    },
+    "frames": 3337
+  },
+  {
+    "recording": "EN2006a.Array1-01",
+    "words": {
+      "guess": 12,
+      "yeah": 63,
+      "yep": 2,
+      "yes": 25
+    },
+    "frames": 3340
+  },
+  {
+    "recording": "ES2013d.Mix-Headset",
+    "words": {
+      "guess": 2,
+      "yeah": 57,
+      "yes": 11
+    },
+    "frames": 2364
+  },
+  {
+    "recording": "ES2013d.Array1-01",
+    "words": {
+      "guess": 2,
+      "yeah": 57,
+      "yes": 11
+    },
+    "frames": 2358
+  },
+  {
+    "recording": "TS3010d.Mix-Headset",
+    "words": {
+      "less": 1,
+      "yeah": 33,
+      "yep": 1,
+      "yes": 18
+    },
+    "frames": 1810
+  },
+  {
+    "recording": "TS3010d.Array1-01",
+    "words": {
+      "less": 1,
+      "yeah": 33,
+      "yep": 1,
+      "yes": 18
+    },
+    "frames": 1795
+  },
+  {
+    "recording": "TS3008d.Mix-Headset",
+    "words": {
+      "guess": 6,
+      "less": 3,
+      "yeah": 79,
+      "yes": 52
+    },
+    "frames": 4138
+  },
+  {
+    "recording": "TS3008d.Array1-01",
+    "words": {
+      "guess": 6,
+      "less": 3,
+      "yeah": 79,
+      "yes": 52
+    },
+    "frames": 4129
+  },
+  {
+    "recording": "IS1008d.Mix-Headset",
+    "words": {
+      "yeah": 23,
+      "yep": 2,
+      "yes": 20
+    },
+    "frames": 1831
+  },
+  {
+    "recording": "IS1008d.Array1-01",
+    "words": {
+      "yeah": 23,
+      "yep": 2,
+      "yes": 20
+    },
+    "frames": 1831
+  },
+  {
+    "recording": "ES2015d.Mix-Headset",
+    "words": {
+      "guess": 5,
+      "yeah": 53,
+      "yes": 5
+    },
+    "frames": 2174
+  },
+  {
+    "recording": "ES2015d.Array1-01",
+    "words": {
+      "guess": 5,
+      "yeah": 53,
+      "yes": 5
+    },
+    "frames": 2177
+  },
+  {
+    "recording": "TS3005d.Mix-Headset",
+    "words": {
+      "guess": 3,
+      "less": 2,
+      "yeah": 82,
+      "yep": 3,
+      "yes": 1
+    },
+    "frames": 2290
+  },
+  {
+    "recording": "TS3005d.Array1-01",
+    "words": {
+      "guess": 3,
+      "less": 2,
+      "yeah": 82,
+      "yep": 3,
+      "yes": 1
+    },
+    "frames": 2299
+  },
+  {
+    "recording": "IS1007d.Mix-Headset",
+    "words": {
+      "less": 5,
+      "yeah": 59,
+      "yes": 2
+    },
+    "frames": 1963
+  },
+  {
+    "recording": "IS1007d.Array2-02",
+    "words": {
+      "less": 5,
+      "yeah": 59,
+      "yes": 2
+    },
+    "frames": 1960
+  },
+  {
+    "recording": "IB4004.Array1-01",
+    "words": {
+      "less": 4,
+      "yeah": 70,
+      "yes": 7
+    },
+    "frames": 2081
+  },
+  {
+    "recording": "ES2005b.Mix-Headset",
+    "words": {
+      "guess": 5,
+      "yeah": 49,
+      "yep": 1,
+      "yes": 3
+    },
+    "frames": 1888
+  },
+  {
+    "recording": "IS1008c.Mix-Headset",
+    "words": {
+      "less": 2,
+      "yeah": 13,
+      "yes": 6
+    },
+    "frames": 1067
+  },
+  {
+    "recording": "IS1008c.Array1-01",
+    "words": {
+      "less": 2,
+      "yeah": 13,
+      "yes": 6
+    },
+    "frames": 1058
+  },
+  {
+    "recording": "TS3008b.Mix-Headset",
+    "words": {
+      "guess": 7,
+      "less": 3,
+      "yeah": 79,
+      "yep": 2,
+      "yes": 27
+    },
+    "frames": 3246
+  },
+  {
+    "recording": "TS3008b.Array1-01",
+    "words": {
+      "guess": 7,
+      "less": 3,
+      "yeah": 79,
+      "yep": 2,
+      "yes": 27
+    },
+    "frames": 3249
+  },
+  {
+    "recording": "TS3010b.Array1-01",
+    "words": {
+      "guess": 1,
+      "less": 2,
+      "yeah": 23,
+      "yes": 12
+    },
+    "frames": 1326
+  }
+]

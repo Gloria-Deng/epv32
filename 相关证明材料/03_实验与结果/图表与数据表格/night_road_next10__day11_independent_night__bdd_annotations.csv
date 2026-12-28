@@ -1,0 +1,4 @@
+﻿photo,annotation_id,category,left,top,width,height,source,final_class_id
+b4ef573f-a98f72d3.jpg,visual_car_001,car,588,354,100,58,manual visual box from original JPEG,1
+c1d49e85-c8f5e1a5.jpg,visual_car_001,car,595,357,60,50,manual visual box from original JPEG,1
+c3ac34e8-2701e034.jpg,visual_car_001,car,615,385,85,50,manual visual box from original JPEG,1

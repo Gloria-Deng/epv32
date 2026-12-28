@@ -1,0 +1,7 @@
+FPGA clock 30.30303 MHz, native word writer True
+Resident firmware False
+Program writes during initial selection: 3
+72 switches and predictions verified
+Input preprocessing: median 0.563 ms, p95 0.798 ms
+Switch and result, excluding preprocessing: median 10.631 ms, p95 15.426 ms
+File to result, including preprocessing: median 11.269 ms, p95 16.002 ms

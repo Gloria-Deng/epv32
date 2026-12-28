@@ -1,0 +1,147 @@
+{
+  "conv2_tile": [
+    4,
+    4
+  ],
+  "candidate_selection": "wide-4x4-bias-reuse",
+  "baseline_selection": "wide-4x4",
+  "formal_parameters": {
+    "vrf_words": 20,
+    "input_shape": [
+      12,
+      12,
+      3
+    ],
+    "conv1_tile": [
+      5,
+      3
+    ],
+    "conv2_tile": [
+      4,
+      4
+    ],
+    "reuse_wide_conv2_bias_baseline": false
+  },
+  "baseline_c_equals_formal_archived_c": true,
+  "baseline_c_sha256": "da70ee878d8be7a8e7c798d7e8e804930fd2b5bc0bf27abfb4a37370e7e819ff",
+  "baseline_c_raw_sha256": "2fc4d89ea97a5af18223a128ca9d38c3d16f8c58e113297657d4f5b6c4339e4c",
+  "candidate_c_sha256": "01cb4fd8b741583eca92b1a6809adc25018e79343cc79e8d7f61c4b10b07d507",
+  "only_conv2_changed": true,
+  "weights_header_unchanged": true,
+  "baseline_firmware_bytes": 37096,
+  "baseline_firmware_sha256": "039b88bf0fa1ffd3e97e1c929685100d4d7c9b6552ab592a44adefb5fb658616",
+  "candidate_firmware_bytes": 37100,
+  "candidate_firmware_sha256": "153bf12aaab6a1409dc1f6ca0de80019ff5e49153257e0b70de5681998344a8b",
+  "allocation": {
+    "spills": 0,
+    "reloads": 0,
+    "max_live": 18,
+    "spill_slots": 0,
+    "intervals": {
+      "bias_1": [
+        0,
+        2
+      ],
+      "m_3": [
+        1,
+        201
+      ],
+      "acc_4": [
+        2,
+        172
+      ],
+      "acc_5": [
+        3,
+        174
+      ],
+      "acc_6": [
+        4,
+        176
+      ],
+      "acc_7": [
+        5,
+        178
+      ],
+      "acc_8": [
+        6,
+        180
+      ],
+      "acc_9": [
+        7,
+        182
+      ],
+      "acc_10": [
+        8,
+        184
+      ],
+      "acc_11": [
+        9,
+        186
+      ],
+      "acc_12": [
+        10,
+        188
+      ],
+      "acc_13": [
+        11,
+        190
+      ],
+      "acc_14": [
+        12,
+        192
+      ],
+      "acc_15": [
+        13,
+        194
+      ],
+      "acc_16": [
+        14,
+        196
+      ],
+      "acc_17": [
+        15,
+        198
+      ],
+      "acc_18": [
+        16,
+        200
+      ],
+      "acc_19": [
+        17,
+        202
+      ],
+      "w_2": [
+        18,
+        170
+      ]
+    },
+    "fixed_assignments": {
+      "bias_1": 18,
+      "m_3": 17,
+      "acc_4": 0,
+      "acc_5": 1,
+      "acc_6": 2,
+      "acc_7": 3,
+      "acc_8": 4,
+      "acc_9": 5,
+      "acc_10": 6,
+      "acc_11": 7,
+      "acc_12": 8,
+      "acc_13": 9,
+      "acc_14": 10,
+      "acc_15": 11,
+      "acc_16": 12,
+      "acc_17": 13,
+      "acc_18": 14,
+      "acc_19": 15,
+      "w_2": 16
+    }
+  },
+  "configured_vrf_words": 19,
+  "max_live_note": "v18 is pinned and allocated, but bias dies before the first weight load; allocator peak is 18",
+  "conv2_bias_lvb_static": 1,
+  "conv2_bias_lvb_expected_dynamic": 4,
+  "baseline_conv2_bias_lvb_expected_dynamic": 16,
+  "baseline_src": "E:\\codexproject\\epv32_20vrf_next10\\day10_rebuild12\\image10\\src",
+  "candidate_src": "E:\\codexproject\\epv32_conv2_bias_reuse_20261206\\candidate"
+}

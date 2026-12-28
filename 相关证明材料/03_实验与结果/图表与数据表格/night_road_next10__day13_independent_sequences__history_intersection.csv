@@ -1,0 +1,13 @@
+﻿source,official_sequence_id,history_sequence_intersection,history_evidence,history_scope
+BDD100K MOT 2020,006bb043-fe4bbaf6,0,bdd_history_mentions.csv,"all CSV/JSON/Markdown/text/Python files in the main project, excluding .git and day13 output"
+BDD100K MOT 2020,0096bcca-369281bd,0,bdd_history_mentions.csv,"all CSV/JSON/Markdown/text/Python files in the main project, excluding .git and day13 output"
+BDD100K MOT 2020,0135988f-9fcccf88,0,bdd_history_mentions.csv,"all CSV/JSON/Markdown/text/Python files in the main project, excluding .git and day13 output"
+BDD100K MOT 2020,015f23ad-5049df48,0,bdd_history_mentions.csv,"all CSV/JSON/Markdown/text/Python files in the main project, excluding .git and day13 output"
+BDD100K MOT 2020,02bb67ae-8c3d61f8,0,bdd_history_mentions.csv,"all CSV/JSON/Markdown/text/Python files in the main project, excluding .git and day13 output"
+BDD100K MOT 2020,02da8a10-630b1157,0,bdd_history_mentions.csv,"all CSV/JSON/Markdown/text/Python files in the main project, excluding .git and day13 output"
+BDD100K MOT 2020,b1c81faa-3df17267,0,bdd_history_mentions.csv,"all CSV/JSON/Markdown/text/Python files in the main project, excluding .git and day13 output"
+BDD100K MOT 2020,b255cd6c-0bdf0ac7,0,bdd_history_mentions.csv,"all CSV/JSON/Markdown/text/Python files in the main project, excluding .git and day13 output"
+VisDrone2019 MOT,uav0000071_03240_v,0,visdrone_history_mentions.csv,"all CSV/JSON/Markdown/text/Python files in the main project, excluding .git and day13 output"
+VisDrone2019 MOT,uav0000072_04488_v,0,visdrone_history_mentions.csv,"all CSV/JSON/Markdown/text/Python files in the main project, excluding .git and day13 output"
+VisDrone2019 MOT,uav0000072_05448_v,0,visdrone_history_mentions.csv,"all CSV/JSON/Markdown/text/Python files in the main project, excluding .git and day13 output"
+VisDrone2019 MOT,uav0000072_06432_v,0,visdrone_history_mentions.csv,"all CSV/JSON/Markdown/text/Python files in the main project, excluding .git and day13 output"

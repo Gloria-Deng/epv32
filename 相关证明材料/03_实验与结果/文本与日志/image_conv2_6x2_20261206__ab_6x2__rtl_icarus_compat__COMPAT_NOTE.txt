@@ -1,0 +1,1 @@
+Derived simulation-only copy. The sole edit is moving `reg mrun;` above its first use so Icarus 13 can elaborate the otherwise unchanged formal RTL.

@@ -1,0 +1,310 @@
+{
+  "autotile_regression": "37 passed in 9.38s",
+  "byte_check": {
+    "samples": 63,
+    "model_samples": 24,
+    "random_samples": 32,
+    "constant_samples": 5,
+    "alternating_extreme_samples": 2,
+    "bytes_per_sample": 1024,
+    "compared_bytes": 64512,
+    "mismatches": 0,
+    "exit_code": 0,
+    "tile_name": "4x4",
+    "selections": {
+      "conv1": "wide_rgb-tiled",
+      "conv2": "wide-4x4"
+    },
+    "register_model": {
+      "accumulators": "v0..v15",
+      "weights": "v16",
+      "multiplier": "v17",
+      "words": 18
+    },
+    "method": "independent naive Python logical conv2 -> native 18-register byte-lane EPV instruction model",
+    "model_sample_inputs": "independent naive Python conv1+ReLU from compact RGB model inputs"
+  },
+  "default_source_sha256": "73bdab59f7dc49ca6b95a143fe8f1b7b6db634ca745d0eebd050be1a837abf0e",
+  "candidate_source_sha256": "916fcd33a555b9b7cffbb3a475aab7f2d74da6f059db864487b7195040ca4fc0",
+  "firmware": {
+    "baseline_bytes": 36892,
+    "candidate_bytes": 36216,
+    "delta_bytes": -676,
+    "candidate_sha256": "b877f7f67428fbaa126c26894f890eee8070d43882b63fbd8012c2bde4f3caa1"
+  },
+  "allocation": {
+    "spills": 0,
+    "reloads": 0,
+    "max_live": 18,
+    "spill_slots": 0,
+    "intervals": {
+      "m_2": [
+        0,
+        200
+      ],
+      "acc_3": [
+        1,
+        171
+      ],
+      "acc_4": [
+        2,
+        173
+      ],
+      "acc_5": [
+        3,
+        175
+      ],
+      "acc_6": [
+        4,
+        177
+      ],
+      "acc_7": [
+        5,
+        179
+      ],
+      "acc_8": [
+        6,
+        181
+      ],
+      "acc_9": [
+        7,
+        183
+      ],
+      "acc_10": [
+        8,
+        185
+      ],
+      "acc_11": [
+        9,
+        187
+      ],
+      "acc_12": [
+        10,
+        189
+      ],
+      "acc_13": [
+        11,
+        191
+      ],
+      "acc_14": [
+        12,
+        193
+      ],
+      "acc_15": [
+        13,
+        195
+      ],
+      "acc_16": [
+        14,
+        197
+      ],
+      "acc_17": [
+        15,
+        199
+      ],
+      "acc_18": [
+        16,
+        201
+      ],
+      "w_1": [
+        17,
+        169
+      ]
+    },
+    "fixed_assignments": {
+      "m_2": 17,
+      "acc_3": 0,
+      "acc_4": 1,
+      "acc_5": 2,
+      "acc_6": 3,
+      "acc_7": 4,
+      "acc_8": 5,
+      "acc_9": 6,
+      "acc_10": 7,
+      "acc_11": 8,
+      "acc_12": 9,
+      "acc_13": 10,
+      "acc_14": 11,
+      "acc_15": 12,
+      "acc_16": 13,
+      "acc_17": 14,
+      "acc_18": 15,
+      "w_1": 16
+    }
+  },
+  "decoded_conv2_instructions": {
+    "vmac4s_instruction_sites": 288,
+    "vmac4s_destinations": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "vmac4s_weight_register": [
+      16
+    ],
+    "vreq4_relu_instruction_sites": 16,
+    "vreq4_relu_multiplier_register": [
+      17
+    ],
+    "lvb_weight_register_sites": 18,
+    "lvb_multiplier_register_sites": 1
+  },
+  "icarus_ab": {
+    "input": "E:\\codexproject\\epv32_vrf18_work\\results\\bench\\image_resolution_20261205\\image12.mem",
+    "tile_name": "4x4",
+    "rtl": "formal 18-register RTL; Icarus compatibility copy only moves mrun declaration",
+    "rtl_defs_sha256": "c340f70eb2ce50b2a69527429ad5fbba8d8c3078b989360d9048ce7f199329fc",
+    "rtl_epv_sha256": "2fc2844b8eae329b1ee32c123953296cab9f173b71680f8b98057d209e9ee402",
+    "bench": "existing ab_bench12.v plus read-only issue counters",
+    "previous": {
+      "weight_words": 3456,
+      "weight_events": 864,
+      "weight_lvb_issues": 864,
+      "bias_lvb_issues": 24,
+      "multiplier_lvb_issues": 4,
+      "scalar_reads": 2768,
+      "word_reads": 2768,
+      "conv1_cycles": 16304,
+      "conv2_cycles": 21723,
+      "pool_fc_cycles": 3847,
+      "first_scores_0": 3420861719,
+      "first_scores_1": 3367549388,
+      "first_scores_2": 9505,
+      "decision": 4097,
+      "mirror_cycles": 0,
+      "whole_image_cycles": 42285,
+      "final_scores_0": 3473431,
+      "final_scores_1": 4291559398,
+      "final_scores_2": 4290379724,
+      "final_scores_3": 4291362744,
+      "final_scores_4": 2424865
+    },
+    "candidate": {
+      "weight_words": 2304,
+      "weight_events": 576,
+      "weight_lvb_issues": 576,
+      "bias_lvb_issues": 16,
+      "multiplier_lvb_issues": 4,
+      "scalar_reads": 2464,
+      "word_reads": 2464,
+      "conv1_cycles": 16304,
+      "conv2_cycles": 19231,
+      "pool_fc_cycles": 3847,
+      "first_scores_0": 3420861719,
+      "first_scores_1": 3367549388,
+      "first_scores_2": 9505,
+      "decision": 4097,
+      "mirror_cycles": 0,
+      "whole_image_cycles": 39793,
+      "final_scores_0": 3473431,
+      "final_scores_1": 4291559398,
+      "final_scores_2": 4290379724,
+      "final_scores_3": 4291362744,
+      "final_scores_4": 2424865
+    },
+    "scores_and_mirror_equal": true,
+    "conv2_cycle_delta": -2492,
+    "whole_image_cycle_delta": -2492,
+    "previous_firmware_bytes": 36892,
+    "candidate_firmware_bytes": 36216,
+    "previous_firmware_sha256": "cc18bb6777320b9e669f6eb8499c66a8a26d63971e36212c3485d689c6c82a3b",
+    "candidate_firmware_sha256": "b877f7f67428fbaa126c26894f890eee8070d43882b63fbd8012c2bde4f3caa1",
+    "boundary": {
+      "image_input_shape": [
+        12,
+        12,
+        3
+      ],
+      "conv2_input_shape": [
+        10,
+        10,
+        16
+      ],
+      "output_shape": [
+        8,
+        8,
+        16
+      ],
+      "four_rows": {
+        "tile_width": 3,
+        "tile_height": 4,
+        "tiles": 6,
+        "sections_y": [
+          [
+            0,
+            4
+          ],
+          [
+            4,
+            8
+          ]
+        ],
+        "sections_x": [
+          [
+            0,
+            3
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            6,
+            8
+          ]
+        ],
+        "weight_lvb": 864,
+        "weight_words": 3456,
+        "bias_lvb": 24
+      },
+      "candidate": {
+        "tile_width": 4,
+        "tile_height": 4,
+        "tiles": 4,
+        "sections_y": [
+          [
+            0,
+            4
+          ],
+          [
+            4,
+            8
+          ]
+        ],
+        "sections_x": [
+          [
+            0,
+            4
+          ],
+          [
+            4,
+            8
+          ]
+        ],
+        "registers": {
+          "accumulators": "v0..v15",
+          "weight": "v16",
+          "multiplier": "v17"
+        },
+        "spill_reload_operations": 0,
+        "weight_lvb": 576,
+        "weight_words": 2304,
+        "bias_lvb": 16
+      }
+    }
+  },
+  "rtl_compat_diff": "rtl_mrun_only.diff (declaration move only)"
+}

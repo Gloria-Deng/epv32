@@ -1,0 +1,16 @@
+source,category,photos,original,changed,corrected,regressed,predicted_as
+subject_reduced,all,384,183,136,34,81,ship
+subject_reduced,automobile,96,61,40,2,23,ship
+subject_reduced,cat,96,37,58,23,2,deer
+subject_reduced,dog,96,41,11,2,32,cat
+subject_reduced,truck,96,44,27,7,24,ship
+context_reduced,all,384,183,173,10,20,automobile
+context_reduced,automobile,96,61,57,1,5,truck
+context_reduced,cat,96,37,38,3,2,dog
+context_reduced,dog,96,41,39,2,4,deer
+context_reduced,truck,96,44,39,4,9,automobile
+whole_photo_10,all,384,183,123,32,92,ship
+whole_photo_10,automobile,96,61,39,3,25,ship
+whole_photo_10,cat,96,37,57,23,3,deer
+whole_photo_10,dog,96,41,5,0,36,cat
+whole_photo_10,truck,96,44,22,6,28,ship

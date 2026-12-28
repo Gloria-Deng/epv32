@@ -1,0 +1,3 @@
+meeting,microphone,targets,has_window,classifier_first,classifier_top_three,eligible_without_holdoff,current_hits,misses_after_holdoff_or_rearm
+IN1007,Mix-Headset,15,15,7,11,0,0,0
+IN1007,Array1-01,15,15,2,11,0,0,0

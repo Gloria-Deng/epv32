@@ -1,0 +1,41 @@
+登记的 A/B 原始输出（Icarus 13，加宽后 RTL，HOST_FEATURES=4，-DEPV_ENABLE_VREQ4_RELU）
+================================================================================
+
+结果字布局（resident image10/image12 固件，board_demo.c write_image_pass / IMAGE_EXT_RESULT）：
+  word0=conv1 周期  word1=conv2 周期  word2=pool+fc 周期
+  word3..5 = 首遍十类 int8 分数（4 字节打包）
+  word6 = mirror|margin|prediction  word7 = mirror 周期  word8 = 整图周期
+  word9..13 = 最终十类 int16 分数（2 字节打包）
+  尾部 weight_words / weight_events = 本 A/B testbench 的权重读追踪
+
+10×10（输入 results/bench/cifar10_conv2_20261204/image10.mem）
+--------------------------------------------------------------------------------
+current(3×2 tile):
+  RESULTS 14319 15438 2600 233171436 3722707948 58384 769 0 32770 4293525484 917477 262124 4292739044 4293132304 weight_words=3456 weight_events=864
+four-rows(4×3 tile):
+  RESULTS 14319 11887 2600 233171436 3722707948 58384 769 0 29219 4293525484 917477 262124 4292739044 4293132304 weight_words=1728 weight_events=432
+SCORE_WORDS_IDENTICAL: True
+conv2 周期差: 15438 - 11887 = -3551 (-23.0%)
+整图周期差: 32770 - 29219 = -3551 (-10.8%)
+
+12×12（输入 results/bench/image_resolution_20261205/image12.mem，夜景权重）
+--------------------------------------------------------------------------------
+base(three-rows):
+  RESULTS 16304 27733 3847 3537774611 3602890958 7185 3073 0 48297 2621459 4292018142 4290838478 4292280255 1835025 weight_words=6336 weight_events=1584
+four-rows:
+  RESULTS 16304 21723 3847 3537774611 3602890958 7185 3073 0 42287 2621459 4292018142 4290838478 4292280255 1835025 weight_words=3456 weight_events=864
+SCORE_WORDS_IDENTICAL: True
+conv2 周期差: 27733 - 21723 = -6010 (-21.7%)
+整图周期差: 48297 - 42287 = -6010 (-12.4%)
+
+conv2 内核逐字节校验（E:/codexproject/day8_ab/conv2_check.py，探针输入 + 朴素 C 参考）
+--------------------------------------------------------------------------------
+old kernel:  CONV2CHECK mismatches=0（旧基准，验证校验器自身）
+new kernel（首版自由分配）: mismatches=162 first=50  ← 循环体内溢出槽覆盖 bug，已修
+new kernel（钉 v14/v15）:   VERDICT=PASS code=0 mismatches=0 first=0
+
+回归（加宽后 RTL / 工具）
+--------------------------------------------------------------------------------
+rv32ui 42/42 PASS   rv32um 8/8 PASS   rv32mi 16/16 PASS  → 66/66
+ISS 自检 391/391    AutoTile 29/29    编码一致性 20 条三方一致
+EPV RTL 自检固件: VERDICT=PASS code=0 uart='EPV-SELFTEST begin\r\nEPV-SELFTEST fails=0\r\n'

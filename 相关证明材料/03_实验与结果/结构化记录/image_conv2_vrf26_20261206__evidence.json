@@ -1,0 +1,89 @@
+{
+  "machine_code": {
+    "function": "at_cifar10_int8_op_conv2.constprop.0",
+    "decoded_word_count": 757,
+    "vmac4s_static_instructions": 360,
+    "vmac4s_destinations": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "vmac4s_weight_sources": [
+      24
+    ],
+    "vreq4_relu_static_instructions": 40,
+    "vreq4_relu_destinations": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "vreq4_relu_multiplier_sources": [
+      25
+    ],
+    "weight_lvb_static_instructions": 18,
+    "multiplier_lvb_static_instructions": 1
+  },
+  "firmware": {
+    "baseline_bytes": 36216,
+    "candidate_bytes": 37044,
+    "delta_bytes": 828,
+    "delta_percent": 2.2863,
+    "baseline_sha256": "b877f7f67428fbaa126c26894f890eee8070d43882b63fbd8012c2bde4f3caa1",
+    "candidate_sha256": "82b4169e1e90d635ad8d023345707282003e5428bf9ae86fc38c161f18280767"
+  },
+  "rtl_compatibility_diff": {
+    "removed": [
+      "-  reg          mrun;"
+    ],
+    "added": [
+      "+  reg          mrun;"
+    ]
+  },
+  "source_sha256": {
+    "candidate_c": "c875d3dddf9612a108f8f00fe90e547d05a97bf6eadf26ef4c399ab79ce5b59c",
+    "candidate_elf": "764cc6da35e4b61d2eaf20dcd1e5e08dc8354fb2eeff8310a7363931372c779d",
+    "candidate_bin": "82b4169e1e90d635ad8d023345707282003e5428bf9ae86fc38c161f18280767"
+  }
+}

@@ -1,0 +1,493 @@
+frame 1/152 VM001 variants=2
+frame 2/152 VM002 variants=2
+frame 3/152 VM003 variants=2
+frame 4/152 VM004 variants=2
+frame 5/152 VM005 variants=2
+frame 6/152 VM006 variants=2
+frame 7/152 VM007 variants=2
+frame 8/152 VM008 variants=2
+frame 9/152 VM009 variants=2
+frame 10/152 VM010 variants=2
+frame 11/152 VM011 variants=2
+frame 12/152 VM012 variants=2
+frame 13/152 VM013 variants=2
+frame 14/152 VM014 variants=2
+frame 15/152 VM015 variants=2
+frame 16/152 VM016 variants=2
+frame 17/152 VM017 variants=2
+frame 18/152 VM018 variants=2
+frame 19/152 VM019 variants=2
+frame 20/152 VM020 variants=2
+frame 21/152 VM021 variants=2
+frame 22/152 VM022 variants=2
+frame 23/152 VM023 variants=2
+frame 24/152 VM024 variants=2
+frame 25/152 VM025 variants=2
+frame 26/152 VM026 variants=2
+frame 27/152 VM027 variants=2
+frame 28/152 VM028 variants=2
+frame 29/152 VM029 variants=2
+frame 30/152 VM030 variants=2
+frame 31/152 VM031 variants=2
+frame 32/152 VM032 variants=2
+frame 33/152 VM033 variants=2
+frame 34/152 VM034 variants=2
+frame 35/152 VM035 variants=2
+frame 36/152 VM036 variants=2
+frame 37/152 VM037 variants=2
+frame 38/152 VM038 variants=2
+frame 39/152 VM039 variants=2
+frame 40/152 VM040 variants=2
+frame 41/152 VM041 variants=2
+frame 42/152 VM042 variants=2
+frame 43/152 VM043 variants=2
+frame 44/152 VM044 variants=2
+frame 45/152 VM045 variants=2
+frame 46/152 VM046 variants=2
+frame 47/152 VM047 variants=2
+frame 48/152 VM048 variants=2
+frame 49/152 VM049 variants=2
+frame 50/152 VM050 variants=2
+frame 51/152 VM051 variants=2
+frame 52/152 VM052 variants=2
+frame 53/152 VM053 variants=2
+frame 54/152 VM054 variants=2
+frame 55/152 VM055 variants=2
+frame 56/152 VM056 variants=2
+frame 57/152 VM057 variants=2
+frame 58/152 VM058 variants=2
+frame 59/152 VM059 variants=2
+frame 60/152 VM060 variants=2
+frame 61/152 VM061 variants=2
+frame 62/152 VM062 variants=2
+frame 63/152 VM063 variants=2
+frame 64/152 VM064 variants=2
+frame 65/152 VM065 variants=2
+frame 66/152 VM066 variants=2
+frame 67/152 VM067 variants=2
+frame 68/152 VM068 variants=2
+frame 69/152 VM069 variants=2
+frame 70/152 VM070 variants=2
+frame 71/152 VM071 variants=2
+frame 72/152 VM072 variants=2
+frame 73/152 VM073 variants=2
+frame 74/152 VM074 variants=2
+frame 75/152 VM075 variants=2
+frame 76/152 VM076 variants=2
+frame 77/152 VM077 variants=2
+frame 78/152 VM078 variants=2
+frame 79/152 VM079 variants=2
+frame 80/152 VM080 variants=2
+frame 81/152 VM081 variants=2
+frame 82/152 VM082 variants=2
+frame 83/152 VM083 variants=2
+frame 84/152 VM084 variants=2
+frame 85/152 VM085 variants=2
+frame 86/152 VM086 variants=2
+frame 87/152 VM087 variants=2
+frame 88/152 VM088 variants=2
+frame 89/152 VM089 variants=2
+frame 90/152 VM090 variants=2
+frame 91/152 VM091 variants=2
+frame 92/152 VM092 variants=2
+frame 93/152 VM093 variants=2
+frame 94/152 VM094 variants=2
+frame 95/152 VM095 variants=2
+frame 96/152 VM096 variants=2
+frame 97/152 VM097 variants=2
+frame 98/152 VM098 variants=2
+frame 99/152 VM099 variants=2
+frame 100/152 VM100 variants=2
+frame 101/152 VM101 variants=2
+frame 102/152 VM102 variants=2
+frame 103/152 VM103 variants=2
+frame 104/152 VM104 variants=2
+frame 105/152 VM105 variants=2
+frame 106/152 VM106 variants=2
+frame 107/152 VM107 variants=2
+frame 108/152 VM108 variants=2
+frame 109/152 VT001 variants=2
+frame 110/152 VT002 variants=2
+frame 111/152 VT003 variants=2
+frame 112/152 VT004 variants=2
+frame 113/152 VT005 variants=2
+frame 114/152 VT006 variants=2
+frame 115/152 VT007 variants=2
+frame 116/152 VT008 variants=2
+frame 117/152 VT009 variants=2
+frame 118/152 VT010 variants=2
+frame 119/152 VT011 variants=2
+frame 120/152 VT012 variants=2
+frame 121/152 VT013 variants=2
+frame 122/152 VT014 variants=2
+frame 123/152 VT015 variants=2
+frame 124/152 VT016 variants=2
+frame 125/152 VT017 variants=2
+frame 126/152 VT018 variants=2
+frame 127/152 VT019 variants=2
+frame 128/152 VT020 variants=2
+frame 129/152 VT021 variants=2
+frame 130/152 VT022 variants=2
+frame 131/152 VT023 variants=2
+frame 132/152 VT024 variants=2
+frame 133/152 VT025 variants=2
+frame 134/152 VT026 variants=2
+frame 135/152 VT027 variants=2
+frame 136/152 VT028 variants=2
+frame 137/152 VT029 variants=2
+frame 138/152 VT030 variants=2
+frame 139/152 VT031 variants=2
+frame 140/152 VT032 variants=2
+frame 141/152 VT033 variants=2
+frame 142/152 VT034 variants=2
+frame 143/152 VT035 variants=2
+frame 144/152 VT036 variants=2
+frame 145/152 VT037 variants=2
+frame 146/152 VT038 variants=2
+frame 147/152 VT039 variants=2
+frame 148/152 VT040 variants=2
+frame 149/152 VT041 variants=2
+frame 150/152 VT042 variants=2
+frame 151/152 VT043 variants=2
+frame 152/152 VT044 variants=2
+{
+  "frames": 152,
+  "targets": 182,
+  "gamma": 0.5,
+  "variants": {
+    "baseline_076": {
+      "overall": {
+        "targets": 182,
+        "with_suitable_candidate": 56,
+        "selected": 37,
+        "selected_and_correct": 10
+      },
+      "by_source": {
+        "mio": {
+          "targets": 108,
+          "with_suitable_candidate": 47,
+          "selected": 32,
+          "selected_and_correct": 10
+        },
+        "traffic": {
+          "targets": 74,
+          "with_suitable_candidate": 9,
+          "selected": 5,
+          "selected_and_correct": 0
+        }
+      },
+      "by_date": {
+        "unknown": {
+          "targets": 108,
+          "with_suitable_candidate": 47,
+          "selected": 32,
+          "selected_and_correct": 10
+        },
+        "2023-10-27": {
+          "targets": 15,
+          "with_suitable_candidate": 0,
+          "selected": 0,
+          "selected_and_correct": 0
+        },
+        "2023-11-01": {
+          "targets": 59,
+          "with_suitable_candidate": 9,
+          "selected": 5,
+          "selected_and_correct": 0
+        }
+      },
+      "by_class": {
+        "car": {
+          "targets": 98,
+          "with_suitable_candidate": 43,
+          "selected": 30,
+          "selected_and_correct": 8
+        },
+        "truck": {
+          "targets": 84,
+          "with_suitable_candidate": 13,
+          "selected": 7,
+          "selected_and_correct": 2
+        }
+      },
+      "by_first_loss": {
+        "vehicle_score_below_0.10": {
+          "targets": 90,
+          "with_suitable_candidate": 0,
+          "selected": 0,
+          "selected_and_correct": 0
+        },
+        "outside_search_area": {
+          "targets": 6,
+          "with_suitable_candidate": 0,
+          "selected": 0,
+          "selected_and_correct": 0
+        },
+        "selected_correct": {
+          "targets": 10,
+          "with_suitable_candidate": 10,
+          "selected": 10,
+          "selected_and_correct": 10
+        },
+        "formal_priority_selected_other": {
+          "targets": 7,
+          "with_suitable_candidate": 7,
+          "selected": 0,
+          "selected_and_correct": 0
+        },
+        "no_anchor_iou_050": {
+          "targets": 30,
+          "with_suitable_candidate": 0,
+          "selected": 0,
+          "selected_and_correct": 0
+        },
+        "candidate_below_crop_threshold": {
+          "targets": 11,
+          "with_suitable_candidate": 11,
+          "selected": 0,
+          "selected_and_correct": 0
+        },
+        "selected_classification_wrong": {
+          "targets": 27,
+          "with_suitable_candidate": 27,
+          "selected": 27,
+          "selected_and_correct": 0
+        },
+        "selection_owner_mismatch": {
+          "targets": 1,
+          "with_suitable_candidate": 1,
+          "selected": 0,
+          "selected_and_correct": 0
+        }
+      },
+      "frame_errors": {
+        "candidates": 2985,
+        "unmatched_candidates": 1706,
+        "frames_with_unmatched_candidates": 99,
+        "locator_found_frames": 89,
+        "returned_full_image_frames": 63
+      },
+      "timing_ms": {
+        "preprocess_ms": {
+          "median": 0.1868000254034996,
+          "p95": 2.8173799917567517
+        },
+        "yolox_forward_ms": {
+          "median": 15.404650010168552,
+          "p95": 27.50208498910069
+        },
+        "classifier_and_crop_ms": {
+          "median": 3.113049955572933,
+          "p95": 31.267555005615574
+        },
+        "locate_and_classify_ms": {
+          "median": 18.52630003122613,
+          "p95": 59.80197993339971
+        }
+      }
+    },
+    "gamma_050_076": {
+      "overall": {
+        "targets": 182,
+        "with_suitable_candidate": 49,
+        "selected": 34,
+        "selected_and_correct": 9
+      },
+      "by_source": {
+        "mio": {
+          "targets": 108,
+          "with_suitable_candidate": 39,
+          "selected": 29,
+          "selected_and_correct": 9
+        },
+        "traffic": {
+          "targets": 74,
+          "with_suitable_candidate": 10,
+          "selected": 5,
+          "selected_and_correct": 0
+        }
+      },
+      "by_date": {
+        "unknown": {
+          "targets": 108,
+          "with_suitable_candidate": 39,
+          "selected": 29,
+          "selected_and_correct": 9
+        },
+        "2023-10-27": {
+          "targets": 15,
+          "with_suitable_candidate": 0,
+          "selected": 0,
+          "selected_and_correct": 0
+        },
+        "2023-11-01": {
+          "targets": 59,
+          "with_suitable_candidate": 10,
+          "selected": 5,
+          "selected_and_correct": 0
+        }
+      },
+      "by_class": {
+        "car": {
+          "targets": 98,
+          "with_suitable_candidate": 41,
+          "selected": 29,
+          "selected_and_correct": 8
+        },
+        "truck": {
+          "targets": 84,
+          "with_suitable_candidate": 8,
+          "selected": 5,
+          "selected_and_correct": 1
+        }
+      },
+      "by_first_loss": {
+        "vehicle_score_below_0.10": {
+          "targets": 99,
+          "with_suitable_candidate": 0,
+          "selected": 0,
+          "selected_and_correct": 0
+        },
+        "outside_search_area": {
+          "targets": 6,
+          "with_suitable_candidate": 0,
+          "selected": 0,
+          "selected_and_correct": 0
+        },
+        "selected_correct": {
+          "targets": 9,
+          "with_suitable_candidate": 9,
+          "selected": 9,
+          "selected_and_correct": 9
+        },
+        "formal_priority_selected_other": {
+          "targets": 4,
+          "with_suitable_candidate": 4,
+          "selected": 0,
+          "selected_and_correct": 0
+        },
+        "no_anchor_iou_050": {
+          "targets": 28,
+          "with_suitable_candidate": 0,
+          "selected": 0,
+          "selected_and_correct": 0
+        },
+        "selected_classification_wrong": {
+          "targets": 25,
+          "with_suitable_candidate": 25,
+          "selected": 25,
+          "selected_and_correct": 0
+        },
+        "candidate_below_crop_threshold": {
+          "targets": 11,
+          "with_suitable_candidate": 11,
+          "selected": 0,
+          "selected_and_correct": 0
+        }
+      },
+      "frame_errors": {
+        "candidates": 2295,
+        "unmatched_candidates": 1281,
+        "frames_with_unmatched_candidates": 86,
+        "locator_found_frames": 72,
+        "returned_full_image_frames": 80
+      },
+      "timing_ms": {
+        "preprocess_ms": {
+          "median": 1.1062000412493944,
+          "p95": 18.2222300209105
+        },
+        "yolox_forward_ms": {
+          "median": 15.479349938686937,
+          "p95": 26.908805029233918
+        },
+        "classifier_and_crop_ms": {
+          "median": 3.1672000186517835,
+          "p95": 30.38125997991301
+        },
+        "locate_and_classify_ms": {
+          "median": 19.63235007133335,
+          "p95": 74.31796496384777
+        }
+      }
+    }
+  },
+  "paired": {
+    "mio": {
+      "newly_suitable": 1,
+      "lost_suitable": 9,
+      "newly_selected": 3,
+      "lost_selected": 6,
+      "newly_correct": 3,
+      "lost_correct": 4,
+      "newly_suitable_ids": [
+        "VM015_T01"
+      ],
+      "lost_suitable_ids": [
+        "VM009_T01",
+        "VM011_T01",
+        "VM044_T01",
+        "VM050_T01",
+        "VM053_T01",
+        "VM055_T01",
+        "VM091_T01",
+        "VM092_T01",
+        "VM108_T01"
+      ],
+      "newly_selected_ids": [
+        "VM034_T01",
+        "VM065_T01",
+        "VM080_T01"
+      ],
+      "lost_selected_ids": [
+        "VM044_T01",
+        "VM050_T01",
+        "VM053_T01",
+        "VM091_T01",
+        "VM099_T01",
+        "VM106_T01"
+      ],
+      "newly_correct_ids": [
+        "VM010_T01",
+        "VM034_T01",
+        "VM103_T01"
+      ],
+      "lost_correct_ids": [
+        "VM043_T01",
+        "VM053_T01",
+        "VM099_T01",
+        "VM106_T01"
+      ]
+    },
+    "traffic": {
+      "newly_suitable": 2,
+      "lost_suitable": 1,
+      "newly_selected": 0,
+      "lost_selected": 0,
+      "newly_correct": 0,
+      "lost_correct": 0,
+      "newly_suitable_ids": [
+        "VT036_T01",
+        "VT044_T02"
+      ],
+      "lost_suitable_ids": [
+        "VT035_T01"
+      ],
+      "newly_selected_ids": [],
+      "lost_selected_ids": [],
+      "newly_correct_ids": [],
+      "lost_correct_ids": []
+    }
+  },
+  "run": {
+    "completed_unix_time": 1796616312.003437,
+    "elapsed_seconds": 82.36638270004187,
+    "actual_yolox_forward_calls": 304,
+    "yolox_sha256": "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d",
+    "classifier_sha256": "442c23ab4becdb48a8fe67fa1dd6f38236621e5b6a9566e91544c2428916ef7c",
+    "head_sha256": "34a1d15126f28038933597bda0d6f56a2700427c6bb1f87e8270552f34d1c38a",
+    "script_sha256": "acf8510ecbc5c6cf2fd601226836216b7549ef2415254660b9918a753ff2234e",
+    "day2_targets_sha256": "f3db574202b5ab358cf00dc8fbb56c484052312c27b528813ca93cc7271af072",
+    "note": "Only locator input gamma changed. Classification always uses original pixels. No no-vehicle frames are available."
+  }
+}

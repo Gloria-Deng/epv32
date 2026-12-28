@@ -1,0 +1,4 @@
+model,total,correct,repeated,corrected,new_errors
+candidate_mirror,4000,2543,2152,251,202
+candidate_original,4000,2531,2152,232,195
+released,4000,2494,2152,0,0

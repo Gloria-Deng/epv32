@@ -1,0 +1,2 @@
+packaged: uploaded 10x10 image agrees with scalar comparison; built-in image 0 agrees with stored scores; resumed yes matches all 12 reference scores; final image class 4, program resident, core request 2
+previous standalone release: uploaded 10x10 image agrees with scalar comparison; built-in image 0 agrees with stored scores; resumed yes matches all 12 reference scores; final image class 4, program image10, core request 1

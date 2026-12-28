@@ -1,0 +1,9 @@
+mode,input,model,label,passes,cycles,scores,elapsed_ms
+Aerial,M0701_000438.jpg,image10,truck,1,49114,-26 1 -16 -32 -21 -45 -16 -45 -40 7,67.966
+Aerial,004ae714_nohash_0.wav,kws,yes,1,39196,-9 -8 0 -4 -14 -17 -5 -8 -9 2 -19 -3,13.669
+Aerial,DJI_0017-26_jpg.rf.128aea290522b5b2e1a084d074b00bb6.jpg,image10,automobile,1,49118,-34 20 -28 -16 -35 -22 -30 -58 -27 2,27.761
+Aerial,a1-48_jpg.rf.2f64ffe0fdbcaff6f7716d5f2844bbb0.jpg,image10,truck,1,49116,-9 17 -31 -36 -39 -35 -54 -26 -23 19,20.98
+Aerial,M0701_000438.jpg,image10,truck,1,49114,-26 1 -16 -32 -21 -45 -16 -45 -40 7,17.829
+Official,deer_test26.png,image10,deer,1,33116,-44 -47 -13 1 19 -10 -1 2 -56 -29,23.944
+Official,004ae714_nohash_0.wav,kws,yes,1,39196,-9 -8 0 -4 -14 -17 -5 -8 -9 2 -19 -3,9.567
+Official,deer_test26.png,image10,deer,1,33116,-44 -47 -13 1 19 -10 -1 2 -56 -29,6.173

@@ -1,0 +1,1446 @@
+{
+  "devices": {
+    "current": {
+      "Mix-Headset": {
+        "targets": 53,
+        "hits": 3,
+        "false_triggers": 29,
+        "negative_seconds": 8988.082,
+        "false_per_hour": 11.615381346098088,
+        "p95_delay_ms": 509.0
+      },
+      "Array1-01": {
+        "targets": 53,
+        "hits": 2,
+        "false_triggers": 20,
+        "negative_seconds": 8988.082,
+        "false_per_hour": 8.010607824895233,
+        "p95_delay_ms": 487.5
+      }
+    },
+    "linear": {
+      "Mix-Headset": {
+        "targets": 53,
+        "hits": 7,
+        "false_triggers": 83,
+        "negative_seconds": 8988.082,
+        "false_per_hour": 33.24402247331522,
+        "p95_delay_ms": 847.9999999999999
+      },
+      "Array1-01": {
+        "targets": 53,
+        "hits": 2,
+        "false_triggers": 25,
+        "negative_seconds": 8988.082,
+        "false_per_hour": 10.013259781119041,
+        "p95_delay_ms": 630.0
+      }
+    }
+  },
+  "recordings": [
+    {
+      "method": "current",
+      "meeting": "EN2001b",
+      "microphone": "Mix-Headset",
+      "targets": 24,
+      "hits": 3,
+      "false_triggers": 15,
+      "negative_seconds": 3431.617,
+      "words": [
+        {
+          "speaker": "MEO069",
+          "start_ms": 106430,
+          "end_ms": 106730,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MEE068",
+          "start_ms": 224680,
+          "end_ms": 224960,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MEO069",
+          "start_ms": 272490,
+          "end_ms": 272930,
+          "trigger_ms": 273000
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 282790,
+          "end_ms": 283120,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 299920,
+          "end_ms": 300250,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 476860,
+          "end_ms": 477300,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 671490,
+          "end_ms": 671820,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 783530,
+          "end_ms": 783860,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 842190,
+          "end_ms": 842620,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 897450,
+          "end_ms": 897880,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 1093370,
+          "end_ms": 1093620,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 1232790,
+          "end_ms": 1233280,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 1271800,
+          "end_ms": 1272020,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO065",
+          "start_ms": 1526680,
+          "end_ms": 1527080,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MEO069",
+          "start_ms": 1747860,
+          "end_ms": 1748500,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MEO069",
+          "start_ms": 1748500,
+          "end_ms": 1748750,
+          "trigger_ms": 1748750
+        },
+        {
+          "speaker": "MEO069",
+          "start_ms": 1837700,
+          "end_ms": 1837910,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 1978720,
+          "end_ms": 1979130,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 2062260,
+          "end_ms": 2062560,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 2475900,
+          "end_ms": 2477590,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 2662610,
+          "end_ms": 2662980,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 2690460,
+          "end_ms": 2690740,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 3210600,
+          "end_ms": 3210970,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MEO069",
+          "start_ms": 3397750,
+          "end_ms": 3398140,
+          "trigger_ms": 3398250
+        }
+      ]
+    },
+    {
+      "method": "linear",
+      "meeting": "EN2001b",
+      "microphone": "Mix-Headset",
+      "targets": 24,
+      "hits": 5,
+      "false_triggers": 36,
+      "negative_seconds": 3431.617,
+      "words": [
+        {
+          "speaker": "MEO069",
+          "start_ms": 106430,
+          "end_ms": 106730,
+          "trigger_ms": 107000
+        },
+        {
+          "speaker": "MEE068",
+          "start_ms": 224680,
+          "end_ms": 224960,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MEO069",
+          "start_ms": 272490,
+          "end_ms": 272930,
+          "trigger_ms": 273000
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 282790,
+          "end_ms": 283120,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 299920,
+          "end_ms": 300250,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 476860,
+          "end_ms": 477300,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 671490,
+          "end_ms": 671820,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 783530,
+          "end_ms": 783860,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 842190,
+          "end_ms": 842620,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 897450,
+          "end_ms": 897880,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 1093370,
+          "end_ms": 1093620,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 1232790,
+          "end_ms": 1233280,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 1271800,
+          "end_ms": 1272020,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO065",
+          "start_ms": 1526680,
+          "end_ms": 1527080,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MEO069",
+          "start_ms": 1747860,
+          "end_ms": 1748500,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MEO069",
+          "start_ms": 1748500,
+          "end_ms": 1748750,
+          "trigger_ms": 1748750
+        },
+        {
+          "speaker": "MEO069",
+          "start_ms": 1837700,
+          "end_ms": 1837910,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 1978720,
+          "end_ms": 1979130,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 2062260,
+          "end_ms": 2062560,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 2475900,
+          "end_ms": 2477590,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 2662610,
+          "end_ms": 2662980,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 2690460,
+          "end_ms": 2690740,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 3210600,
+          "end_ms": 3210970,
+          "trigger_ms": 3211250
+        },
+        {
+          "speaker": "MEO069",
+          "start_ms": 3397750,
+          "end_ms": 3398140,
+          "trigger_ms": 3398500
+        }
+      ]
+    },
+    {
+      "method": "current",
+      "meeting": "EN2001b",
+      "microphone": "Array1-01",
+      "targets": 24,
+      "hits": 2,
+      "false_triggers": 17,
+      "negative_seconds": 3431.617,
+      "words": [
+        {
+          "speaker": "MEO069",
+          "start_ms": 106430,
+          "end_ms": 106730,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MEE068",
+          "start_ms": 224680,
+          "end_ms": 224960,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MEO069",
+          "start_ms": 272490,
+          "end_ms": 272930,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 282790,
+          "end_ms": 283120,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 299920,
+          "end_ms": 300250,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 476860,
+          "end_ms": 477300,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 671490,
+          "end_ms": 671820,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 783530,
+          "end_ms": 783860,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 842190,
+          "end_ms": 842620,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 897450,
+          "end_ms": 897880,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 1093370,
+          "end_ms": 1093620,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 1232790,
+          "end_ms": 1233280,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 1271800,
+          "end_ms": 1272020,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO065",
+          "start_ms": 1526680,
+          "end_ms": 1527080,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MEO069",
+          "start_ms": 1747860,
+          "end_ms": 1748500,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MEO069",
+          "start_ms": 1748500,
+          "end_ms": 1748750,
+          "trigger_ms": 1748750
+        },
+        {
+          "speaker": "MEO069",
+          "start_ms": 1837700,
+          "end_ms": 1837910,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 1978720,
+          "end_ms": 1979130,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 2062260,
+          "end_ms": 2062560,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 2475900,
+          "end_ms": 2477590,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 2662610,
+          "end_ms": 2662980,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 2690460,
+          "end_ms": 2690740,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 3210600,
+          "end_ms": 3210970,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MEO069",
+          "start_ms": 3397750,
+          "end_ms": 3398140,
+          "trigger_ms": 3398250
+        }
+      ]
+    },
+    {
+      "method": "linear",
+      "meeting": "EN2001b",
+      "microphone": "Array1-01",
+      "targets": 24,
+      "hits": 2,
+      "false_triggers": 21,
+      "negative_seconds": 3431.617,
+      "words": [
+        {
+          "speaker": "MEO069",
+          "start_ms": 106430,
+          "end_ms": 106730,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MEE068",
+          "start_ms": 224680,
+          "end_ms": 224960,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MEO069",
+          "start_ms": 272490,
+          "end_ms": 272930,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 282790,
+          "end_ms": 283120,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 299920,
+          "end_ms": 300250,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 476860,
+          "end_ms": 477300,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 671490,
+          "end_ms": 671820,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 783530,
+          "end_ms": 783860,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 842190,
+          "end_ms": 842620,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 897450,
+          "end_ms": 897880,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 1093370,
+          "end_ms": 1093620,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 1232790,
+          "end_ms": 1233280,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 1271800,
+          "end_ms": 1272020,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO065",
+          "start_ms": 1526680,
+          "end_ms": 1527080,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MEO069",
+          "start_ms": 1747860,
+          "end_ms": 1748500,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MEO069",
+          "start_ms": 1748500,
+          "end_ms": 1748750,
+          "trigger_ms": 1748750
+        },
+        {
+          "speaker": "MEO069",
+          "start_ms": 1837700,
+          "end_ms": 1837910,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 1978720,
+          "end_ms": 1979130,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 2062260,
+          "end_ms": 2062560,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 2475900,
+          "end_ms": 2477590,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 2662610,
+          "end_ms": 2662980,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 2690460,
+          "end_ms": 2690740,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO066",
+          "start_ms": 3210600,
+          "end_ms": 3210970,
+          "trigger_ms": 3211250
+        },
+        {
+          "speaker": "MEO069",
+          "start_ms": 3397750,
+          "end_ms": 3398140,
+          "trigger_ms": null
+        }
+      ]
+    },
+    {
+      "method": "current",
+      "meeting": "EN2004a",
+      "microphone": "Mix-Headset",
+      "targets": 19,
+      "hits": 0,
+      "false_triggers": 5,
+      "negative_seconds": 3429.805,
+      "words": [
+        {
+          "speaker": "FEO079",
+          "start_ms": 424630,
+          "end_ms": 424790,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO079",
+          "start_ms": 514310,
+          "end_ms": 514740,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE080",
+          "start_ms": 1172160,
+          "end_ms": 1172570,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE078",
+          "start_ms": 1242820,
+          "end_ms": 1243880,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE078",
+          "start_ms": 1246850,
+          "end_ms": 1247160,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE078",
+          "start_ms": 1255420,
+          "end_ms": 1256020,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE078",
+          "start_ms": 1406960,
+          "end_ms": 1407600,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE078",
+          "start_ms": 1407600,
+          "end_ms": 1407860,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE078",
+          "start_ms": 1407860,
+          "end_ms": 1408110,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE078",
+          "start_ms": 1519030,
+          "end_ms": 1519350,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE078",
+          "start_ms": 1521860,
+          "end_ms": 1522090,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE078",
+          "start_ms": 1847800,
+          "end_ms": 1848180,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE080",
+          "start_ms": 2183620,
+          "end_ms": 2184280,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE078",
+          "start_ms": 2525590,
+          "end_ms": 2526230,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE078",
+          "start_ms": 2526230,
+          "end_ms": 2526790,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE080",
+          "start_ms": 3107050,
+          "end_ms": 3107760,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE080",
+          "start_ms": 3217470,
+          "end_ms": 3217620,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE080",
+          "start_ms": 3286190,
+          "end_ms": 3286500,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE081",
+          "start_ms": 3286350,
+          "end_ms": 3287100,
+          "trigger_ms": null
+        }
+      ]
+    },
+    {
+      "method": "linear",
+      "meeting": "EN2004a",
+      "microphone": "Mix-Headset",
+      "targets": 19,
+      "hits": 1,
+      "false_triggers": 32,
+      "negative_seconds": 3429.805,
+      "words": [
+        {
+          "speaker": "FEO079",
+          "start_ms": 424630,
+          "end_ms": 424790,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO079",
+          "start_ms": 514310,
+          "end_ms": 514740,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE080",
+          "start_ms": 1172160,
+          "end_ms": 1172570,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE078",
+          "start_ms": 1242820,
+          "end_ms": 1243880,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE078",
+          "start_ms": 1246850,
+          "end_ms": 1247160,
+          "trigger_ms": 1247500
+        },
+        {
+          "speaker": "FEE078",
+          "start_ms": 1255420,
+          "end_ms": 1256020,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE078",
+          "start_ms": 1406960,
+          "end_ms": 1407600,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE078",
+          "start_ms": 1407600,
+          "end_ms": 1407860,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE078",
+          "start_ms": 1407860,
+          "end_ms": 1408110,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE078",
+          "start_ms": 1519030,
+          "end_ms": 1519350,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE078",
+          "start_ms": 1521860,
+          "end_ms": 1522090,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE078",
+          "start_ms": 1847800,
+          "end_ms": 1848180,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE080",
+          "start_ms": 2183620,
+          "end_ms": 2184280,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE078",
+          "start_ms": 2525590,
+          "end_ms": 2526230,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE078",
+          "start_ms": 2526230,
+          "end_ms": 2526790,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE080",
+          "start_ms": 3107050,
+          "end_ms": 3107760,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE080",
+          "start_ms": 3217470,
+          "end_ms": 3217620,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE080",
+          "start_ms": 3286190,
+          "end_ms": 3286500,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE081",
+          "start_ms": 3286350,
+          "end_ms": 3287100,
+          "trigger_ms": null
+        }
+      ]
+    },
+    {
+      "method": "current",
+      "meeting": "EN2004a",
+      "microphone": "Array1-01",
+      "targets": 19,
+      "hits": 0,
+      "false_triggers": 2,
+      "negative_seconds": 3429.805,
+      "words": [
+        {
+          "speaker": "FEO079",
+          "start_ms": 424630,
+          "end_ms": 424790,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO079",
+          "start_ms": 514310,
+          "end_ms": 514740,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE080",
+          "start_ms": 1172160,
+          "end_ms": 1172570,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE078",
+          "start_ms": 1242820,
+          "end_ms": 1243880,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE078",
+          "start_ms": 1246850,
+          "end_ms": 1247160,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE078",
+          "start_ms": 1255420,
+          "end_ms": 1256020,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE078",
+          "start_ms": 1406960,
+          "end_ms": 1407600,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE078",
+          "start_ms": 1407600,
+          "end_ms": 1407860,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE078",
+          "start_ms": 1407860,
+          "end_ms": 1408110,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE078",
+          "start_ms": 1519030,
+          "end_ms": 1519350,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE078",
+          "start_ms": 1521860,
+          "end_ms": 1522090,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE078",
+          "start_ms": 1847800,
+          "end_ms": 1848180,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE080",
+          "start_ms": 2183620,
+          "end_ms": 2184280,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE078",
+          "start_ms": 2525590,
+          "end_ms": 2526230,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE078",
+          "start_ms": 2526230,
+          "end_ms": 2526790,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE080",
+          "start_ms": 3107050,
+          "end_ms": 3107760,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE080",
+          "start_ms": 3217470,
+          "end_ms": 3217620,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE080",
+          "start_ms": 3286190,
+          "end_ms": 3286500,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE081",
+          "start_ms": 3286350,
+          "end_ms": 3287100,
+          "trigger_ms": null
+        }
+      ]
+    },
+    {
+      "method": "linear",
+      "meeting": "EN2004a",
+      "microphone": "Array1-01",
+      "targets": 19,
+      "hits": 0,
+      "false_triggers": 4,
+      "negative_seconds": 3429.805,
+      "words": [
+        {
+          "speaker": "FEO079",
+          "start_ms": 424630,
+          "end_ms": 424790,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO079",
+          "start_ms": 514310,
+          "end_ms": 514740,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE080",
+          "start_ms": 1172160,
+          "end_ms": 1172570,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE078",
+          "start_ms": 1242820,
+          "end_ms": 1243880,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE078",
+          "start_ms": 1246850,
+          "end_ms": 1247160,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE078",
+          "start_ms": 1255420,
+          "end_ms": 1256020,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE078",
+          "start_ms": 1406960,
+          "end_ms": 1407600,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE078",
+          "start_ms": 1407600,
+          "end_ms": 1407860,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE078",
+          "start_ms": 1407860,
+          "end_ms": 1408110,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE078",
+          "start_ms": 1519030,
+          "end_ms": 1519350,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE078",
+          "start_ms": 1521860,
+          "end_ms": 1522090,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE078",
+          "start_ms": 1847800,
+          "end_ms": 1848180,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE080",
+          "start_ms": 2183620,
+          "end_ms": 2184280,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE078",
+          "start_ms": 2525590,
+          "end_ms": 2526230,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE078",
+          "start_ms": 2526230,
+          "end_ms": 2526790,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE080",
+          "start_ms": 3107050,
+          "end_ms": 3107760,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE080",
+          "start_ms": 3217470,
+          "end_ms": 3217620,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE080",
+          "start_ms": 3286190,
+          "end_ms": 3286500,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEE081",
+          "start_ms": 3286350,
+          "end_ms": 3287100,
+          "trigger_ms": null
+        }
+      ]
+    },
+    {
+      "method": "current",
+      "meeting": "EN2002a",
+      "microphone": "Mix-Headset",
+      "targets": 10,
+      "hits": 0,
+      "false_triggers": 9,
+      "negative_seconds": 2126.66,
+      "words": [
+        {
+          "speaker": "MEE073",
+          "start_ms": 247460,
+          "end_ms": 249040,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO072",
+          "start_ms": 367980,
+          "end_ms": 369330,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO072",
+          "start_ms": 386860,
+          "end_ms": 387530,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MEE073",
+          "start_ms": 940500,
+          "end_ms": 943740,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO072",
+          "start_ms": 963720,
+          "end_ms": 964460,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MEE073",
+          "start_ms": 1173630,
+          "end_ms": 1174010,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO072",
+          "start_ms": 1427690,
+          "end_ms": 1428910,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO072",
+          "start_ms": 1439280,
+          "end_ms": 1439750,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO072",
+          "start_ms": 1440530,
+          "end_ms": 1441430,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO070",
+          "start_ms": 2140810,
+          "end_ms": 2141090,
+          "trigger_ms": null
+        }
+      ]
+    },
+    {
+      "method": "linear",
+      "meeting": "EN2002a",
+      "microphone": "Mix-Headset",
+      "targets": 10,
+      "hits": 1,
+      "false_triggers": 15,
+      "negative_seconds": 2126.66,
+      "words": [
+        {
+          "speaker": "MEE073",
+          "start_ms": 247460,
+          "end_ms": 249040,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO072",
+          "start_ms": 367980,
+          "end_ms": 369330,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO072",
+          "start_ms": 386860,
+          "end_ms": 387530,
+          "trigger_ms": 387750
+        },
+        {
+          "speaker": "MEE073",
+          "start_ms": 940500,
+          "end_ms": 943740,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO072",
+          "start_ms": 963720,
+          "end_ms": 964460,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MEE073",
+          "start_ms": 1173630,
+          "end_ms": 1174010,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO072",
+          "start_ms": 1427690,
+          "end_ms": 1428910,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO072",
+          "start_ms": 1439280,
+          "end_ms": 1439750,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO072",
+          "start_ms": 1440530,
+          "end_ms": 1441430,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO070",
+          "start_ms": 2140810,
+          "end_ms": 2141090,
+          "trigger_ms": null
+        }
+      ]
+    },
+    {
+      "method": "current",
+      "meeting": "EN2002a",
+      "microphone": "Array1-01",
+      "targets": 10,
+      "hits": 0,
+      "false_triggers": 1,
+      "negative_seconds": 2126.66,
+      "words": [
+        {
+          "speaker": "MEE073",
+          "start_ms": 247460,
+          "end_ms": 249040,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO072",
+          "start_ms": 367980,
+          "end_ms": 369330,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO072",
+          "start_ms": 386860,
+          "end_ms": 387530,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MEE073",
+          "start_ms": 940500,
+          "end_ms": 943740,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO072",
+          "start_ms": 963720,
+          "end_ms": 964460,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MEE073",
+          "start_ms": 1173630,
+          "end_ms": 1174010,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO072",
+          "start_ms": 1427690,
+          "end_ms": 1428910,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO072",
+          "start_ms": 1439280,
+          "end_ms": 1439750,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO072",
+          "start_ms": 1440530,
+          "end_ms": 1441430,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO070",
+          "start_ms": 2140810,
+          "end_ms": 2141090,
+          "trigger_ms": null
+        }
+      ]
+    },
+    {
+      "method": "linear",
+      "meeting": "EN2002a",
+      "microphone": "Array1-01",
+      "targets": 10,
+      "hits": 0,
+      "false_triggers": 0,
+      "negative_seconds": 2126.66,
+      "words": [
+        {
+          "speaker": "MEE073",
+          "start_ms": 247460,
+          "end_ms": 249040,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO072",
+          "start_ms": 367980,
+          "end_ms": 369330,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO072",
+          "start_ms": 386860,
+          "end_ms": 387530,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MEE073",
+          "start_ms": 940500,
+          "end_ms": 943740,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO072",
+          "start_ms": 963720,
+          "end_ms": 964460,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MEE073",
+          "start_ms": 1173630,
+          "end_ms": 1174010,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO072",
+          "start_ms": 1427690,
+          "end_ms": 1428910,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO072",
+          "start_ms": 1439280,
+          "end_ms": 1439750,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO072",
+          "start_ms": 1440530,
+          "end_ms": 1441430,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "FEO070",
+          "start_ms": 2140810,
+          "end_ms": 2141090,
+          "trigger_ms": null
+        }
+      ]
+    }
+  ]
+}

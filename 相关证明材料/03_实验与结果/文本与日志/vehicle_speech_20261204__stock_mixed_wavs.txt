@@ -1,0 +1,11 @@
+EPV32 FCLK0=30.303 MHz
+Firmware image10: ARM 5.564 ms, computer 12.666 ms (switch and result)
+{"input": "deer_test26.png", "model": "image10", "label": "deer", "passes": 1, "cycles": 34563, "scores": [-44, -47, -13, 1, 19, -10, -1, 2, -56, -29], "elapsed_ms": 50.128}
+Firmware kws: ARM 0.119 ms, computer 5.783 ms (switch and result)
+{"input": "004ae714_nohash_0.wav", "model": "kws", "label": "yes", "passes": 1, "cycles": 39196, "scores": [-9, -8, 0, -4, -14, -17, -5, -8, -9, 2, -19, -3], "elapsed_ms": 19.598}
+Firmware image10: ARM 0.124 ms, computer 5.579 ms (switch and result)
+{"input": "deer_test26.png", "model": "image10", "label": "deer", "passes": 1, "cycles": 34563, "scores": [-44, -47, -13, 1, 19, -10, -1, 2, -56, -29], "elapsed_ms": 6.336}
+Speech Commands: 3668/4890 correct, 58680 scores verified, 39196 median cycles, 39196 p95 cycles, 18.564 s (263.41 clips/s)
+Up to 16 per send, from submission to reply: median 23.198 ms, p95 39.839 ms
+{"windows": 14, "triggers": 2, "feature_device": "pynq_arm", "classification_device": "epv32", "trigger_device": "epv32", "program": "kws_events", "clock_mhz": 30.30303, "window_compute_ms": 3257.5469840230653, "feature_compute_ms": 110.95520100207068, "board_elapsed_ms": 3260.821286996361, "feature_fft_frames": 371, "inference_cycles": 543396, "event_cycles": 25665, "model": "kws_events", "wav_uploads": 1, "wav_upload_bytes": 1686862, "wav_upload_ms": 145.9093999583274, "ssh_execution_and_results_ms": 3443.747300072573, "reference_device": "computer", "reference_windows_compared": 14, "reference_scores_compared": 168, "reference_triggers_compared": 14, "reference_elapsed_ms": 1934.9777000024915}
+{"windows": 29, "triggers": 2, "feature_device": "pynq_arm", "classification_device": "epv32", "trigger_device": "epv32", "program": "kws_events", "clock_mhz": 30.30303, "window_compute_ms": 724.8381859099027, "feature_compute_ms": 228.41355299169663, "board_elapsed_ms": 732.3535989999073, "feature_fft_frames": 746, "inference_cycles": 1125606, "event_cycles": 53049, "model": "kws_events", "wav_uploads": 1, "wav_upload_bytes": 1411244, "wav_upload_ms": 123.19129996467382, "ssh_execution_and_results_ms": 738.4541999781504, "reference_device": "computer", "reference_windows_compared": 29, "reference_scores_compared": 348, "reference_triggers_compared": 29, "reference_elapsed_ms": 40.539100067690015}

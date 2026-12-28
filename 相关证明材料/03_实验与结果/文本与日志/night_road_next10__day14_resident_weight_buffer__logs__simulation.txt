@@ -1,0 +1,29 @@
+formal [('image10_original', '13124', '19135', '3820', '4097', '0'), ('image10_zero', '13124', '19135', '3820', '514', '36079'), ('image10_changed', '13124', '19135', '3820', '770', '36079'), ('image10_original_again', '13124', '19135', '3820', '4097', '0'), ('image10_no_mirror', '13124', '19135', '3820', '4097', '0'), ('image10_balanced', '13124', '19135', '3820', '4097', '0'), ('image8_fast', '11357', '14062', '1998', '7937', '0'), ('image8_balanced', '11357', '14062', '1998', '7937', '0'), ('keyword_zero', '39196', '4210817023', '4194303740', '0', '0'), ('keyword_changed', '39196', '4076794361', '4143247879', '0', '0'), ('keyword_zero_again', '39196', '4210817023', '4194303740', '0', '0'), ('image10_after_keyword', '13124', '19135', '3820', '4097', '0'), ('image10_offset_-12', '13124', '19135', '3820', '258', '36079'), ('image10_offset_-6', '13124', '19135', '3820', '770', '36079'), ('image10_offset_6', '13124', '19135', '3820', '514', '36079'), ('image10_offset_12', '13124', '19135', '3820', '258', '36079'), ('image10_offset_24', '13124', '19135', '3820', '258', '36079')]
+candidate [('image10_original', '13124', '17407', '3820', '4097', '0'), ('image10_zero', '13124', '17407', '3820', '514', '34351'), ('image10_changed', '13124', '17407', '3820', '770', '34351'), ('image10_original_again', '13124', '17407', '3820', '4097', '0'), ('image10_no_mirror', '13124', '17407', '3820', '4097', '0'), ('image10_balanced', '13124', '17407', '3820', '4097', '0'), ('image8_fast', '11357', '14062', '1998', '7937', '0'), ('image8_balanced', '11357', '14062', '1998', '7937', '0'), ('keyword_zero', '39196', '4210817023', '4194303740', '0', '0'), ('keyword_changed', '39196', '4076794361', '4143247879', '0', '0'), ('keyword_zero_again', '39196', '4210817023', '4194303740', '0', '0'), ('image10_after_keyword', '13124', '17407', '3820', '4097', '0'), ('image10_offset_-12', '13124', '17407', '3820', '258', '34351'), ('image10_offset_-6', '13124', '17407', '3820', '770', '34351'), ('image10_offset_6', '13124', '17407', '3820', '514', '34351'), ('image10_offset_12', '13124', '17407', '3820', '258', '34351'), ('image10_offset_24', '13124', '17407', '3820', '258', '34351')]
+formal_independent [('independent_image10', '13123', '19123', '3847', '4097', '0')]
+candidate_independent [('independent_image10', '13123', '17395', '3847', '4097', '0')]
+{
+  "all_cases_completed": true,
+  "writable_image_changes_scores": true,
+  "writable_keyword_changes_scores": true,
+  "keyword_reload_same": true,
+  "image_after_keyword_same": true,
+  "mirror_triggered": true,
+  "mirror_not_triggered": true,
+  "all_rtl_outputs_equal": true,
+  "conv1_cycles_unchanged": true,
+  "keyword_cycles_unchanged": true,
+  "range_outside_keyword_no_buffer_activity": true,
+  "image10_hit_432_miss_144": true,
+  "image8_access_pattern_no_cycle_change": true,
+  "independent_hit_432_miss_144": true,
+  "image10_reference_scores": true,
+  "independent_image10_scores": true,
+  "independent_image10_conv2_17395": true,
+  "independent_image10_whole_34776": true,
+  "independent_formal_candidate_scores_equal": true,
+  "independent_cycle_gain_1728": true,
+  "image10_original_cycle_gain": true,
+  "image10_balanced_cycle_gain": true,
+  "image10_after_keyword_cycle_gain": true
+}

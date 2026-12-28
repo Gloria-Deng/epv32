@@ -1,0 +1,11 @@
+dataset,model,label,images,correct,candidate_correct,model_correct,candidate_to_model_corrected,candidate_to_model_regressed
+coco_train_holdout_round2,candidate,automobile,256,75,75,75,0,0
+coco_train_holdout_round2,candidate,cat,256,76,76,76,0,0
+coco_train_holdout_round2,candidate,dog,256,55,55,55,0,0
+coco_train_holdout_round2,candidate,truck,256,93,93,93,0,0
+coco_train_holdout_round2,candidate,all,1024,299,299,299,0,0
+coco_train_holdout_round2,vehicle_selected,automobile,256,75,75,75,0,0
+coco_train_holdout_round2,vehicle_selected,cat,256,76,76,76,0,0
+coco_train_holdout_round2,vehicle_selected,dog,256,55,55,55,0,0
+coco_train_holdout_round2,vehicle_selected,truck,256,93,93,93,0,0
+coco_train_holdout_round2,vehicle_selected,all,1024,299,299,299,0,0

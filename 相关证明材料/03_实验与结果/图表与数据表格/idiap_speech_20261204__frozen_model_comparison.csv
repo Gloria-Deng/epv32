@@ -1,0 +1,7 @@
+﻿model,command_hits,mixed_hits,no_target_false,target_clip_extra,Idiap_hits,Idiap_short_hits,Idiap_false,Edinburgh_hits,Edinburgh_short_hits,Edinburgh_false,TNO_hits,TNO_short_hits,TNO_false
+reference,68,28,6,0,1,1,7,0,0,1,0,0,4
+phonetic_distant,68,28,6,0,1,1,7,0,0,1,0,0,4
+seed_20261291,72,27,7,0,2,1,12,0,0,0,0,0,5
+seed_20261292,64,27,7,0,2,1,7,0,0,0,0,0,6
+paired_idiap,68,29,10,1,3,1,18,0,0,5,0,0,14
+previous_start,66,27,6,0,2,1,12,0,0,2,0,0,6

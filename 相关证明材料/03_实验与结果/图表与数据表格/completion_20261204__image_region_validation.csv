@@ -1,0 +1,7 @@
+initial,head,correct,mirror_threshold,mirrors,corrected,regressed
+1,published,2477,5,1338,0,0
+1,control,2466,5,1328,89,100
+1,centre,2456,4,1125,109,130
+2,published,2482,5,1321,0,0
+2,control,2442,4,1272,100,140
+2,centre,2443,4,1219,95,134

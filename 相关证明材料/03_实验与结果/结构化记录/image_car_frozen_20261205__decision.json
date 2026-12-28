@@ -1,0 +1,35 @@
+{
+  "adopted": false,
+  "default_changed": false,
+  "optional_changed": false,
+  "candidate": "fit_truck_only/selected",
+  "development_gate_passed": true,
+  "car_row_frozen": true,
+  "development": {
+    "cifar102_truck_before": 123,
+    "cifar102_truck_after": 124,
+    "cifar102_total_before": 976,
+    "cifar102_total_after": 977,
+    "stl_total_before": 470,
+    "stl_total_after": 472
+  },
+  "historical_regression": {
+    "images": 23645,
+    "baseline_correct": 12863,
+    "candidate_correct": 12858,
+    "delta": -5,
+    "automobile_delta": -2
+  },
+  "independent_holdout_round2": {
+    "images": 1024,
+    "baseline_correct": 299,
+    "candidate_correct": 299,
+    "truck_before": 93,
+    "truck_after": 93,
+    "automobile_before": 75,
+    "automobile_after": 75,
+    "changed_predictions": 1,
+    "changed_correctness": 0
+  },
+  "reason": "The truck-only candidate passes development but regresses historical sources and does not improve the fresh COCO holdout."
+}

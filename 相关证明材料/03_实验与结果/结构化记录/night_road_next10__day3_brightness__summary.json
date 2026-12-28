@@ -1,0 +1,341 @@
+{
+  "frames": 152,
+  "targets": 182,
+  "gamma": 0.5,
+  "variants": {
+    "baseline_076": {
+      "overall": {
+        "targets": 182,
+        "with_suitable_candidate": 56,
+        "selected": 37,
+        "selected_and_correct": 10
+      },
+      "by_source": {
+        "mio": {
+          "targets": 108,
+          "with_suitable_candidate": 47,
+          "selected": 32,
+          "selected_and_correct": 10
+        },
+        "traffic": {
+          "targets": 74,
+          "with_suitable_candidate": 9,
+          "selected": 5,
+          "selected_and_correct": 0
+        }
+      },
+      "by_date": {
+        "unknown": {
+          "targets": 108,
+          "with_suitable_candidate": 47,
+          "selected": 32,
+          "selected_and_correct": 10
+        },
+        "2023-10-27": {
+          "targets": 15,
+          "with_suitable_candidate": 0,
+          "selected": 0,
+          "selected_and_correct": 0
+        },
+        "2023-11-01": {
+          "targets": 59,
+          "with_suitable_candidate": 9,
+          "selected": 5,
+          "selected_and_correct": 0
+        }
+      },
+      "by_class": {
+        "car": {
+          "targets": 98,
+          "with_suitable_candidate": 43,
+          "selected": 30,
+          "selected_and_correct": 8
+        },
+        "truck": {
+          "targets": 84,
+          "with_suitable_candidate": 13,
+          "selected": 7,
+          "selected_and_correct": 2
+        }
+      },
+      "by_first_loss": {
+        "vehicle_score_below_0.10": {
+          "targets": 90,
+          "with_suitable_candidate": 0,
+          "selected": 0,
+          "selected_and_correct": 0
+        },
+        "outside_search_area": {
+          "targets": 6,
+          "with_suitable_candidate": 0,
+          "selected": 0,
+          "selected_and_correct": 0
+        },
+        "selected_correct": {
+          "targets": 10,
+          "with_suitable_candidate": 10,
+          "selected": 10,
+          "selected_and_correct": 10
+        },
+        "formal_priority_selected_other": {
+          "targets": 7,
+          "with_suitable_candidate": 7,
+          "selected": 0,
+          "selected_and_correct": 0
+        },
+        "no_anchor_iou_050": {
+          "targets": 30,
+          "with_suitable_candidate": 0,
+          "selected": 0,
+          "selected_and_correct": 0
+        },
+        "candidate_below_crop_threshold": {
+          "targets": 11,
+          "with_suitable_candidate": 11,
+          "selected": 0,
+          "selected_and_correct": 0
+        },
+        "selected_classification_wrong": {
+          "targets": 27,
+          "with_suitable_candidate": 27,
+          "selected": 27,
+          "selected_and_correct": 0
+        },
+        "selection_owner_mismatch": {
+          "targets": 1,
+          "with_suitable_candidate": 1,
+          "selected": 0,
+          "selected_and_correct": 0
+        }
+      },
+      "frame_errors": {
+        "candidates": 2985,
+        "unmatched_candidates": 1706,
+        "frames_with_unmatched_candidates": 99,
+        "locator_found_frames": 89,
+        "returned_full_image_frames": 63
+      },
+      "timing_ms": {
+        "preprocess_ms": {
+          "median": 0.1868000254034996,
+          "p95": 2.8173799917567517
+        },
+        "yolox_forward_ms": {
+          "median": 15.404650010168552,
+          "p95": 27.50208498910069
+        },
+        "classifier_and_crop_ms": {
+          "median": 3.113049955572933,
+          "p95": 31.267555005615574
+        },
+        "locate_and_classify_ms": {
+          "median": 18.52630003122613,
+          "p95": 59.80197993339971
+        }
+      }
+    },
+    "gamma_050_076": {
+      "overall": {
+        "targets": 182,
+        "with_suitable_candidate": 49,
+        "selected": 34,
+        "selected_and_correct": 9
+      },
+      "by_source": {
+        "mio": {
+          "targets": 108,
+          "with_suitable_candidate": 39,
+          "selected": 29,
+          "selected_and_correct": 9
+        },
+        "traffic": {
+          "targets": 74,
+          "with_suitable_candidate": 10,
+          "selected": 5,
+          "selected_and_correct": 0
+        }
+      },
+      "by_date": {
+        "unknown": {
+          "targets": 108,
+          "with_suitable_candidate": 39,
+          "selected": 29,
+          "selected_and_correct": 9
+        },
+        "2023-10-27": {
+          "targets": 15,
+          "with_suitable_candidate": 0,
+          "selected": 0,
+          "selected_and_correct": 0
+        },
+        "2023-11-01": {
+          "targets": 59,
+          "with_suitable_candidate": 10,
+          "selected": 5,
+          "selected_and_correct": 0
+        }
+      },
+      "by_class": {
+        "car": {
+          "targets": 98,
+          "with_suitable_candidate": 41,
+          "selected": 29,
+          "selected_and_correct": 8
+        },
+        "truck": {
+          "targets": 84,
+          "with_suitable_candidate": 8,
+          "selected": 5,
+          "selected_and_correct": 1
+        }
+      },
+      "by_first_loss": {
+        "vehicle_score_below_0.10": {
+          "targets": 99,
+          "with_suitable_candidate": 0,
+          "selected": 0,
+          "selected_and_correct": 0
+        },
+        "outside_search_area": {
+          "targets": 6,
+          "with_suitable_candidate": 0,
+          "selected": 0,
+          "selected_and_correct": 0
+        },
+        "selected_correct": {
+          "targets": 9,
+          "with_suitable_candidate": 9,
+          "selected": 9,
+          "selected_and_correct": 9
+        },
+        "formal_priority_selected_other": {
+          "targets": 4,
+          "with_suitable_candidate": 4,
+          "selected": 0,
+          "selected_and_correct": 0
+        },
+        "no_anchor_iou_050": {
+          "targets": 28,
+          "with_suitable_candidate": 0,
+          "selected": 0,
+          "selected_and_correct": 0
+        },
+        "selected_classification_wrong": {
+          "targets": 25,
+          "with_suitable_candidate": 25,
+          "selected": 25,
+          "selected_and_correct": 0
+        },
+        "candidate_below_crop_threshold": {
+          "targets": 11,
+          "with_suitable_candidate": 11,
+          "selected": 0,
+          "selected_and_correct": 0
+        }
+      },
+      "frame_errors": {
+        "candidates": 2295,
+        "unmatched_candidates": 1281,
+        "frames_with_unmatched_candidates": 86,
+        "locator_found_frames": 72,
+        "returned_full_image_frames": 80
+      },
+      "timing_ms": {
+        "preprocess_ms": {
+          "median": 1.1062000412493944,
+          "p95": 18.2222300209105
+        },
+        "yolox_forward_ms": {
+          "median": 15.479349938686937,
+          "p95": 26.908805029233918
+        },
+        "classifier_and_crop_ms": {
+          "median": 3.1672000186517835,
+          "p95": 30.38125997991301
+        },
+        "locate_and_classify_ms": {
+          "median": 19.63235007133335,
+          "p95": 74.31796496384777
+        }
+      }
+    }
+  },
+  "paired": {
+    "mio": {
+      "newly_suitable": 1,
+      "lost_suitable": 9,
+      "newly_selected": 3,
+      "lost_selected": 6,
+      "newly_correct": 3,
+      "lost_correct": 4,
+      "newly_suitable_ids": [
+        "VM015_T01"
+      ],
+      "lost_suitable_ids": [
+        "VM009_T01",
+        "VM011_T01",
+        "VM044_T01",
+        "VM050_T01",
+        "VM053_T01",
+        "VM055_T01",
+        "VM091_T01",
+        "VM092_T01",
+        "VM108_T01"
+      ],
+      "newly_selected_ids": [
+        "VM034_T01",
+        "VM065_T01",
+        "VM080_T01"
+      ],
+      "lost_selected_ids": [
+        "VM044_T01",
+        "VM050_T01",
+        "VM053_T01",
+        "VM091_T01",
+        "VM099_T01",
+        "VM106_T01"
+      ],
+      "newly_correct_ids": [
+        "VM010_T01",
+        "VM034_T01",
+        "VM103_T01"
+      ],
+      "lost_correct_ids": [
+        "VM043_T01",
+        "VM053_T01",
+        "VM099_T01",
+        "VM106_T01"
+      ]
+    },
+    "traffic": {
+      "newly_suitable": 2,
+      "lost_suitable": 1,
+      "newly_selected": 0,
+      "lost_selected": 0,
+      "newly_correct": 0,
+      "lost_correct": 0,
+      "newly_suitable_ids": [
+        "VT036_T01",
+        "VT044_T02"
+      ],
+      "lost_suitable_ids": [
+        "VT035_T01"
+      ],
+      "newly_selected_ids": [],
+      "lost_selected_ids": [],
+      "newly_correct_ids": [],
+      "lost_correct_ids": []
+    }
+  },
+  "run": {
+    "completed_unix_time": 1796616312.003437,
+    "elapsed_seconds": 82.36638270004187,
+    "actual_yolox_forward_calls": 304,
+    "yolox_sha256": "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d",
+    "classifier_sha256": "442c23ab4becdb48a8fe67fa1dd6f38236621e5b6a9566e91544c2428916ef7c",
+    "head_sha256": "34a1d15126f28038933597bda0d6f56a2700427c6bb1f87e8270552f34d1c38a",
+    "script_sha256": "acf8510ecbc5c6cf2fd601226836216b7549ef2415254660b9918a753ff2234e",
+    "day2_targets_sha256": "f3db574202b5ab358cf00dc8fbb56c484052312c27b528813ca93cc7271af072",
+    "note": "Only locator input gamma changed. Classification always uses original pixels. No no-vehicle frames are available."
+  }
+}

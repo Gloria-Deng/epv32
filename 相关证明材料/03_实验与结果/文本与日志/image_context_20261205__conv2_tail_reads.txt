@@ -1,0 +1,9 @@
+before
+Conv2 cycles=30912 weight_words=6912 other_words=208 vector_words=7120 VMAC4=9216 vector_busy=8900 LVB_busy=8900 VMAC4_busy=0
+conv2 activation_reads=3584 scalar_other_reads=52 multiplier_words=16
+D:\Desktop\全国RISC-V高水平创新及应用大赛-高校赛道\01_项目源库_整合版\results\bench\image_resolution_20261205\pynq_conv2_profile12.v:119: $finish called at 1301140000 (1ps)
+
+after
+Conv2 cycles=29610 weight_words=6336 other_words=192 vector_words=6528 VMAC4=9216 vector_busy=8160 LVB_busy=8160 VMAC4_busy=0
+conv2 activation_reads=3456 scalar_other_reads=92 multiplier_words=16
+D:\Desktop\全国RISC-V高水平创新及应用大赛-高校赛道\01_项目源库_整合版\results\bench\image_resolution_20261205\pynq_conv2_profile12.v:119: $finish called at 1301140000 (1ps)

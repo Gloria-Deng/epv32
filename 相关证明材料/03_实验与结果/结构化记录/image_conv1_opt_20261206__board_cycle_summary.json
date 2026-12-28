@@ -1,0 +1,51 @@
+{
+  "conv1_cycles": {
+    "old_mean": 14322.0,
+    "new_mean": 8747.0,
+    "old_p95": 14322.0,
+    "new_p95": 8747.0,
+    "delta_mean": -5575.0,
+    "delta_p95": -5575.0,
+    "all_rows_improved": true
+  },
+  "conv2_cycles": {
+    "old_mean": 11863.0,
+    "new_mean": 11887.0,
+    "old_p95": 11863.0,
+    "new_p95": 11887.0,
+    "delta_mean": 24.0,
+    "delta_p95": 24.0,
+    "all_rows_improved": null
+  },
+  "pool_fc_cycles": {
+    "old_mean": 2609.0,
+    "new_mean": 2600.0,
+    "old_p95": 2609.0,
+    "new_p95": 2600.0,
+    "delta_mean": -9.0,
+    "delta_p95": -9.0,
+    "all_rows_improved": true
+  },
+  "image_cycles": {
+    "old_mean": 46844.19,
+    "new_mean": 38042.86,
+    "old_p95": 59762.0,
+    "new_p95": 48600.0,
+    "delta_mean": -8801.34,
+    "delta_p95": -11162.0,
+    "all_rows_improved": true
+  },
+  "passes_1": {
+    "rows": 9081,
+    "old_mean": 29228.1,
+    "new_mean": 23647.1,
+    "reduction_pct": 19.09
+  },
+  "passes_2": {
+    "rows": 12388,
+    "old_mean": 59757.64,
+    "new_mean": 48595.64,
+    "reduction_pct": 18.68
+  },
+  "overall_reduction_pct": 18.79
+}

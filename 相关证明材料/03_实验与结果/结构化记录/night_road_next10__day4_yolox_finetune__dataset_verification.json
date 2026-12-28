@@ -1,0 +1,26 @@
+{
+  "status": "pass",
+  "checks": {
+    "train_images_948": true,
+    "dev_images_152": true,
+    "train_objects_4662": true,
+    "dev_objects_1324": true,
+    "no_vehicle_images_0": true,
+    "traffic_dates_isolated": true,
+    "mio_photo_ids_disjoint": true,
+    "labels_valid": true,
+    "content_disjoint": true,
+    "class_counts_match": true
+  },
+  "failed_checks": [],
+  "bad_labels": [],
+  "cross_split_content_duplicates": 0,
+  "object_counts": {
+    "dev_0": 729,
+    "dev_5": 19,
+    "dev_7": 576,
+    "train_0": 2956,
+    "train_5": 30,
+    "train_7": 1676
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "pairs": 3,
+  "rows_per_pair": 8,
+  "identical_columns": 38,
+  "mismatches": 0,
+  "formal_repeat_scores_and_cycles_identical": true,
+  "candidate_repeat_scores_and_cycles_identical": true,
+  "image_cycle_deltas": [
+    [
+      -3181,
+      -3181,
+      -3181,
+      -3181,
+      -3181,
+      -3181,
+      -3181,
+      -3181
+    ],
+    [
+      -3181,
+      -3181,
+      -3181,
+      -3181,
+      -3181,
+      -3181,
+      -3181,
+      -3181
+    ],
+    [
+      -3181,
+      -3181,
+      -3181,
+      -3181,
+      -3181,
+      -3181,
+      -3181,
+      -3181
+    ]
+  ],
+  "all_3181": true
+}

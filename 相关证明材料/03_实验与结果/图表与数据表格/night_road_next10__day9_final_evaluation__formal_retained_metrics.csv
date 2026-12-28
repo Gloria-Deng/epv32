@@ -1,0 +1,9 @@
+dataset,model,total,correct,accuracy,car_total,car_correct,truck_total,truck_correct,cat_total,cat_correct,dog_total,dog_correct,corrected_vs_base,regressed_vs_base
+cifar10,base,10000,5975,0.5975,1000,652,1000,709,1000,382,1000,545,0,0
+cifar101,base,2000,948,0.474,200,73,200,123,200,67,200,94,0,0
+cifar102,base,2000,985,0.4925,200,104,200,121,200,55,200,117,0,0
+stl10,base,7200,3846,0.5341666666666667,800,586,800,446,800,214,800,284,0,0
+coco,base,269,104,0.38661710037174724,48,20,48,15,48,12,48,15,0,0
+open_images_test,base,512,218,0.42578125,128,85,128,48,128,38,128,47,0,0
+open_images_validation,base,384,197,0.5130208333333334,96,64,96,55,96,35,96,43,0,0
+cinic10_imagenet,base,1280,590,0.4609375,128,66,128,70,128,33,128,49,0,0

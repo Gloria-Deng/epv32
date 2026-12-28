@@ -1,0 +1,4 @@
+candidate,cifar,cifar_n,cifar_car,cifar_car_n,cifar_cat,cifar_cat_n,cifar_dog,cifar_dog_n,cifar_truck,cifar_truck_n,stl,stl_n,stl_car,stl_car_n,stl_cat,stl_cat_n,stl_dog,stl_dog_n,stl_truck,stl_truck_n,cifar102,cifar102_n,cifar102_car,cifar102_car_n,cifar102_cat,cifar102_cat_n,cifar102_dog,cifar102_dog_n,cifar102_truck,cifar102_truck_n,context,context_n,context_car,context_car_n,context_cat,context_cat_n,context_dog,context_dog_n,context_truck,context_truck_n
+initial,2459,4000,294,399,172,398,185,386,288,399,504,900,80,100,27,100,32,100,57,100,920,2000,95,200,71,200,93,200,105,200,70,470,15,111,13,108,9,139,33,112
+epoch2,2430,4000,287,399,189,398,169,386,294,399,474,900,75,100,36,100,30,100,54,100,904,2000,90,200,85,200,77,200,123,200,102,470,23,111,23,108,18,139,38,112
+epoch4,2424,4000,305,399,184,398,194,386,276,399,479,900,79,100,32,100,31,100,50,100,912,2000,96,200,83,200,88,200,113,200,100,470,23,111,18,108,21,139,38,112

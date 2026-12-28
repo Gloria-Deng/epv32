@@ -1,0 +1,16 @@
+EPV32 FCLK0=30.303 MHz
+Accuracy 19581/38132 (51.35%)
+Class       images  first  final  corrected  regressed  most common final error
+airplane     3686   2204   2204          0          0  ship (581)
+automobile   4054   2341   2341          0          0  truck (920)
+bird         3952   1421   1421          0          0  deer (496)
+cat          4270   1606   1606          0          0  dog (857)
+deer         3586   1814   1814          0          0  horse (376)
+dog          4507   1754   1754          0          0  cat (864)
+frog         2791   1620   1620          0          0  cat (331)
+horse        3750   2108   2108          0          0  dog (406)
+ship         3672   2459   2459          0          0  airplane (433)
+truck        3864   2254   2254          0          0  automobile (694)
+Firmware mean 51635.06 cycles (1.7040 ms), p95 51939 cycles
+1 pass(es): 38132 images, 51613 median firmware cycles, 54.404 ms median reply, 97.377 ms p95
+38132 requests at 30.303 MHz, elapsed 130.745 s (291.65 images/s), queue size 32

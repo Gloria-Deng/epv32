@@ -1,0 +1,14 @@
+seconds,event
+0.0,choose a sample
+3.023,sample 08 shown
+11.418,chose two passes
+15.003,start board comparison
+15.044,show reads
+26.02,show hits
+34.83,board returned 0
+51.669,explanation complete
+55.001,check terminal
+55.035,show comparison
+71.302,cycle comparison complete
+75.05,open scores
+88.652,end

@@ -1,0 +1,98 @@
+{
+  "archive": "..\\02_正式提交\\端侧神经网络加速芯片_高校赛道_车辆归因复核与首层5x3采纳版_20261216.zip",
+  "programs_checked": 10,
+  "failures": [],
+  "all_ten_identical": true,
+  "rows": [
+    {
+      "configuration": "10x10",
+      "program": "image.bin",
+      "member": "03_实验与结果/results/pynq_z2/image10_conv1_4x4_30mhz/image.bin",
+      "bytes": 28496,
+      "rebuilt_sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42",
+      "package_sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42",
+      "identical": true
+    },
+    {
+      "configuration": "10x10",
+      "program": "image10.bin",
+      "member": "03_实验与结果/results/pynq_z2/image10_conv1_4x4_30mhz/image10.bin",
+      "bytes": 33152,
+      "rebuilt_sha256": "ee686aed385a7df6024efa4b3c34a0d069601b6fc16d3f38196471b386591ba5",
+      "package_sha256": "ee686aed385a7df6024efa4b3c34a0d069601b6fc16d3f38196471b386591ba5",
+      "identical": true
+    },
+    {
+      "configuration": "10x10",
+      "program": "resident.bin",
+      "member": "03_实验与结果/results/pynq_z2/image10_conv1_4x4_30mhz/resident.bin",
+      "bytes": 23036,
+      "rebuilt_sha256": "2431fa6fdd8ce4581ce081df8c3268b1b434ece54d5a4c96d2433b3be0bc4427",
+      "package_sha256": "2431fa6fdd8ce4581ce081df8c3268b1b434ece54d5a4c96d2433b3be0bc4427",
+      "identical": true
+    },
+    {
+      "configuration": "10x10",
+      "program": "kws.bin",
+      "member": "03_实验与结果/results/pynq_z2/image10_conv1_4x4_30mhz/kws.bin",
+      "bytes": 21644,
+      "rebuilt_sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a",
+      "package_sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a",
+      "identical": true
+    },
+    {
+      "configuration": "10x10",
+      "program": "kws_events.bin",
+      "member": "03_实验与结果/results/pynq_z2/image10_conv1_4x4_30mhz/kws_events.bin",
+      "bytes": 25789,
+      "rebuilt_sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf",
+      "package_sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf",
+      "identical": true
+    },
+    {
+      "configuration": "12x12",
+      "program": "image.bin",
+      "member": "03_实验与结果/results/pynq_z2/image_night12_conv1_5x3_30mhz/image.bin",
+      "bytes": 28496,
+      "rebuilt_sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42",
+      "package_sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42",
+      "identical": true
+    },
+    {
+      "configuration": "12x12",
+      "program": "image10.bin",
+      "member": "03_实验与结果/results/pynq_z2/image_night12_conv1_5x3_30mhz/image10.bin",
+      "bytes": 37096,
+      "rebuilt_sha256": "039b88bf0fa1ffd3e97e1c929685100d4d7c9b6552ab592a44adefb5fb658616",
+      "package_sha256": "039b88bf0fa1ffd3e97e1c929685100d4d7c9b6552ab592a44adefb5fb658616",
+      "identical": true
+    },
+    {
+      "configuration": "12x12",
+      "program": "resident.bin",
+      "member": "03_实验与结果/results/pynq_z2/image_night12_conv1_5x3_30mhz/resident.bin",
+      "bytes": 23936,
+      "rebuilt_sha256": "f4e22f67f65b52eb54d55a7856325d43e39d75b6291e35d0a604c1b0612693b9",
+      "package_sha256": "f4e22f67f65b52eb54d55a7856325d43e39d75b6291e35d0a604c1b0612693b9",
+      "identical": true
+    },
+    {
+      "configuration": "12x12",
+      "program": "kws.bin",
+      "member": "03_实验与结果/results/pynq_z2/image_night12_conv1_5x3_30mhz/kws.bin",
+      "bytes": 21644,
+      "rebuilt_sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a",
+      "package_sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a",
+      "identical": true
+    },
+    {
+      "configuration": "12x12",
+      "program": "kws_events.bin",
+      "member": "03_实验与结果/results/pynq_z2/image_night12_conv1_5x3_30mhz/kws_events.bin",
+      "bytes": 25789,
+      "rebuilt_sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf",
+      "package_sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf",
+      "identical": true
+    }
+  ]
+}

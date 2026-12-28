@@ -1,0 +1,3 @@
+source,official_sequence_id,frame_number,reason,local_image_path,image_url
+VisDrone2019 MOT,uav0000145_00000_v,1,首帧亮度偏高，可能为黄昏或阴天；未取得官方时段字段，不纳入夜间冻结清单,,https://hf-mirror.com/datasets/huseyincavus/visdrone2019-mot/resolve/main/VisDrone2019-MOT-train/VisDrone2019-MOT-train/sequences/uav0000145_00000_v/0000001.jpg
+BDD100K MOT 2020,02da8a10-630b1157,155,官方无车辆标注，但原图远处有不能排除为车辆的小目标；未纳入冻结清单,E:\codexproject\day13_data\bdd_selected\02da8a10-630b1157\0000155.jpg,https://hf-mirror.com/datasets/dronefreak/BDD100K-MOT/resolve/main/data/images/track/train/02da8a10-630b1157/02da8a10-630b1157-0000156.jpg

@@ -1,0 +1,2 @@
+all_sources {'candidate': 12429, 'vehicle_selected': 12863}
+diverse_holdout_combined {'candidate': 28, 'vehicle_selected': 13}

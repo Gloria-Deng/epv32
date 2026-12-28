@@ -1,0 +1,8 @@
+{
+  "variant": "aligned",
+  "seed": 20261221,
+  "epoch": 3,
+  "steps_per_epoch": 214,
+  "lr": 0.0005,
+  "jitter": 0.0
+}

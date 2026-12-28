@@ -1,0 +1,5 @@
+﻿model,features,command_hits,mixed_hits,no_target_false,target_clip_extra,cycles_per_meeting_window
+reference,pynq_arm,68,28,6,0,38814.0
+frication_fast,computer,68,28,6,0,39238.42
+frication_pair,computer,69,28,6,0,39241.52
+frication_fast,pynq_arm,68,28,6,0,39238.42

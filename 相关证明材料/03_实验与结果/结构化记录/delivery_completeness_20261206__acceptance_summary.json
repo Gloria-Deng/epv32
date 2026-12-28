@@ -1,0 +1,432 @@
+{
+  "date": "2026-12-06",
+  "baseline": "端侧神经网络加速芯片_高校赛道_卷积提速复核版_20261206.zip",
+  "clock_mhz": 30.303,
+  "architecture": {
+    "vrf_words": 16,
+    "vrf_bits": 128,
+    "epv_instructions": 20,
+    "conv2_tile_rows": 4,
+    "conv2_tile_cols": 3,
+    "conv2_accumulators": 12
+  },
+  "board_recheck": {
+    "total_inferences": 45114,
+    "compared_fields_per_row": 38,
+    "mismatches": 0,
+    "configs": [
+      {
+        "name": "10x10_balanced",
+        "rows": 21469,
+        "correct_old": 11788,
+        "correct_new": 11788,
+        "mean_cycles_old": 52373.22,
+        "mean_cycles_new": 46844.19,
+        "reduction_pct": 10.56,
+        "p95_cycles_old": 66774,
+        "p95_cycles_new": 59762,
+        "conv2_cycles_old": 15405,
+        "conv2_cycles_new": 11863,
+        "weight_lvb_old": 864,
+        "weight_lvb_new": 432
+      },
+      {
+        "name": "12x12_single",
+        "rows": 23645,
+        "correct_old": 12863,
+        "correct_new": 12863,
+        "mean_cycles_old": 48282.58,
+        "mean_cycles_new": 42274.58,
+        "reduction_pct": 12.44,
+        "p95_cycles_old": 48287,
+        "p95_cycles_new": 42279,
+        "conv2_cycles_old": 27725,
+        "conv2_cycles_new": 21717,
+        "weight_lvb_old": 1584,
+        "weight_lvb_new": 864
+      },
+      {
+        "name": "vehicle333",
+        "rows": 333,
+        "correct_old": 13,
+        "correct_new": 13,
+        "mean_cycles_old": 48282.32,
+        "mean_cycles_new": 42274.32,
+        "reduction_pct": 12.44,
+        "p95_cycles_old": 48285,
+        "p95_cycles_new": 42277,
+        "conv2_cycles_old": 27725,
+        "conv2_cycles_new": 21717,
+        "weight_lvb_old": 1584,
+        "weight_lvb_new": 864
+      }
+    ],
+    "official_cifar10": {
+      "rows": 10000,
+      "correct": 6140,
+      "mean_cycles": 45826.93
+    }
+  },
+  "resources": {
+    "lut": 13314,
+    "registers": 5110,
+    "bram": 13,
+    "dsp": 20,
+    "lut_delta": 729,
+    "register_delta": 1032,
+    "setup_margin_ns": 1.118,
+    "hold_margin_ns": 0.074
+  },
+  "regressions": {
+    "autotile_passed": 38,
+    "autotile_total": 38,
+    "iss_assertions_passed": 738,
+    "iss_assertions_total": 738,
+    "riscv_passed": 66,
+    "riscv_total": 66,
+    "encoding_entries": 20,
+    "rtl_selftest": "PASS",
+    "epv_trace_seen": 19,
+    "epv_trace_total": 20,
+    "epv_trace_excluded": [
+      "VREQ4_RELU"
+    ],
+    "epv_trace_exclusion_reason": "generic simulation build does not define EPV_ENABLE_VREQ4_RELU; production PYNQ build and widened-kernel A/B cover it",
+    "epv_selftest_instructions": 17,
+    "tmac_directed_adds": [
+      "VDOT2T"
+    ],
+    "vmac4s_selftest_adds": [
+      "VMAC4S"
+    ]
+  },
+  "entry_latency_ms": {
+    "ordinary_photo_median": 6.05,
+    "known_box_median": 47.24,
+    "known_box_prepare_median": 41.14,
+    "auto_aerial_median": 60.25,
+    "auto_aerial_prepare_median": 54.41
+  },
+  "continuous_speech": {
+    "audio_seconds": 2329,
+    "windows": 9313,
+    "triggers": 74,
+    "scores": 111756,
+    "all_match_reference": true
+  },
+  "sources": {
+    "counts": "03_实验与结果/results/bench/image_conv2_wide_vrf_20261206/recheck_counts.csv",
+    "decisions": "03_实验与结果/results/bench/image_conv2_wide_vrf_20261206/DAY10_DECISIONS.md",
+    "entry_timing": "03_实验与结果/results/bench/image_day9_entry_timing_20261206/entry_times.csv"
+  },
+  "followup": {
+    "host_prep": {
+      "method": "same-process alternating paired measurement, identical encoded photo and road box",
+      "samples_per_implementation": 61,
+      "baseline_median_ms": 59.97090006712824,
+      "cached_median_ms": 28.711399994790554,
+      "median_saved_ms": 31.259500072337687,
+      "median_saved_percent": 52.124447085749026,
+      "cold_median_ms": 56.82,
+      "validation_photos": 274,
+      "all_rgb_int8_boxes_scores_labels_equal": true,
+      "cache_hits_during_validation": 0,
+      "opt_out": "--road-no-image-cache / -RoadNoImageCache",
+      "source": "03_实验与结果/results/bench/image_host_prep_20261206/README.md"
+    },
+    "conv1_candidate": {
+      "status": "adopted as default 10x10 after PYNQ-Z2 batch verification",
+      "simulator": "Icarus cycle-accurate RTL",
+      "conv1_cycles_old": 14319,
+      "conv1_cycles_new": 8747,
+      "conv1_reduction_pct": 38.92,
+      "first_pass_cycles_old": 29219,
+      "first_pass_cycles_new": 23647,
+      "first_pass_reduction_pct": 19.07,
+      "firmware_bytes_old": 32532,
+      "firmware_bytes_new": 33940,
+      "probe_samples": 63,
+      "compared_bytes": 64512,
+      "mismatches": 0,
+      "scores_and_mirror_decision_equal": true,
+      "source": "03_实验与结果/results/bench/image_conv1_opt_20261206/README.md"
+    },
+    "delivery": {
+      "previous_archive_missing": [
+        "MANIFEST_提交包.md",
+        "docs/",
+        "03_实验与结果/results/demo/",
+        "赛题/附件/",
+        "02_验证与工具/flow/build_docx.py",
+        "02_验证与工具/flow/build_ppt.py",
+        "02_验证与工具/tools/verify_ppt.py"
+      ],
+      "new_archive": "端侧神经网络加速芯片_高校赛道_首层四乘四提速版_20261206.zip",
+      "package_gate": "02_验证与工具/tools/package_resident_project.py --check"
+    }
+  },
+  "conv1_adopted": {
+    "date": "2026-12-06",
+    "status": "adopted as default 10x10 image firmware",
+    "overlay": "03_实验与结果/results/pynq_z2/image10_conv1_wide_30mhz",
+    "firmware_sha256": "1fdc5d1106381c1be6b711ecee0a5dd13dc41109d2fc9379adfc8d9bcf68ca2a",
+    "resident_sha256": "36dc980034636b291e36ac8db4d1622636ef9574c909191793dffb3125e7933f",
+    "rows": 21469,
+    "correct": 11788,
+    "compared_fields": 38,
+    "mismatches": 0,
+    "mean_cycles_old": 46844.19,
+    "mean_cycles_new": 38053.9,
+    "mean_reduction_pct": 18.76,
+    "p95_cycles_old": 59762,
+    "p95_cycles_new": 48614,
+    "p95_reduction_pct": 18.65,
+    "conv1_cycles_old": 14322,
+    "conv1_cycles_new": 8748,
+    "conv2_cycles_old": 11863,
+    "conv2_cycles_new": 11863,
+    "pool_fc_cycles_old": 2609,
+    "pool_fc_cycles_new": 2609,
+    "one_pass_mean_old": 29228.1,
+    "one_pass_mean_new": 23654.1,
+    "two_pass_mean_old": 59757.64,
+    "two_pass_mean_new": 48609.64,
+    "firmware_bytes": 33940,
+    "resident_bytes": 23832,
+    "source": "03_实验与结果/results/bench/image_conv1_opt_20261206/board_batch_resident_candidate.csv"
+  },
+  "conv2_bias_adopted": {
+    "date": "2026-12-06",
+    "status": "adopted for 12x12 single-pass firmware",
+    "overlay": "03_实验与结果/results/pynq_z2/image_night12_bias_reuse_30mhz",
+    "firmware_sha256": "3698e865c37c3a8495862414bf4b043f170355e6e01dc03ea9b2d92cde54e265",
+    "resident_sha256": "9ecd6eb7926a427fbfbec855e63bc1b3afc77314c6db5f1f1c22252e186c5857",
+    "rows": 23645,
+    "correct": 12863,
+    "compared_fields": 38,
+    "mismatches": 0,
+    "mean_cycles_before": 42274.58,
+    "mean_cycles_after": 42142.58,
+    "mean_reduction_pct": 0.312,
+    "p95_cycles_before": 42279,
+    "p95_cycles_after": 42147,
+    "p95_reduction_pct": 0.312,
+    "conv2_cycles_before": 21717,
+    "conv2_cycles_after": 21585,
+    "conv1_cycles_unchanged": 16305,
+    "pool_fc_cycles_unchanged": 3820,
+    "firmware_bytes_before": 36892,
+    "firmware_bytes_after": 36888,
+    "resident_bytes_before": 23720,
+    "resident_bytes_after": 23724,
+    "vehicle333_rows": 333,
+    "vehicle333_correct": 13,
+    "vehicle333_mismatches": 0,
+    "source": "03_实验与结果/results/bench/image_conv2_6x2_20261206/board_batch_bias_reuse.csv"
+  },
+  "vrf18_adopted": {
+    "date": "2026-12-06",
+    "status": "adopted; 10x10 firmware unchanged, 12x12 uses 4x4 conv2",
+    "vrf_words": 18,
+    "bitstream_sha256": "28aa7fa10f23b82571752ef172da11f9ba48883f6a7f40ebfe8e1563efe266be",
+    "resources": {
+      "lut": 14029,
+      "registers": 5363,
+      "bram": 13,
+      "dsp": 20,
+      "lut_delta": 715,
+      "register_delta": 253,
+      "wns_ns": 0.633,
+      "whs_ns": 0.069
+    },
+    "board_12x12": {
+      "rows": 23645,
+      "vehicle_rows": 333,
+      "correct": 12863,
+      "vehicle_correct": 13,
+      "mismatches": 0,
+      "mean_cycles_before": 42142.58,
+      "mean_cycles_after": 39784.58,
+      "mean_reduction_pct": 5.6,
+      "p95_cycles_before": 42147,
+      "p95_cycles_after": 39789,
+      "conv2_cycles_before": 21585,
+      "conv2_cycles_after": 19227,
+      "cumulative_reduction_from_original_pct": 17.6
+    },
+    "compat_10x10": {
+      "rows": 21469,
+      "mismatches": 0,
+      "mean_cycles": 38042.86,
+      "p95_cycles": 48600,
+      "same_as_16vrf_standalone": true
+    },
+    "continuous_speech": {
+      "windows": 9313,
+      "scores": 111756,
+      "triggers": 74,
+      "all_match": true
+    },
+    "firmware": {
+      "image10_12x12_bytes": 36216,
+      "resident_12x12_bytes": 23056,
+      "image10_12x12_sha256": "b877f7f67428fbaa126c26894f890eee8070d43882b63fbd8012c2bde4f3caa1",
+      "resident_12x12_sha256": "7013fe1deeb13118ea168be29ee5a005023194de6ec00ffb034e84fcb01792ca"
+    },
+    "source": "03_实验与结果/results/bench/image_conv2_vrf18_20261206/README.md"
+  },
+  "vrf20_adopted": {
+    "date": "2026-12-06",
+    "status": "adopted; 10x10 uses 6x3 conv2, 12x12 keeps 4x4 firmware",
+    "vrf_words": 20,
+    "bitstream_sha256": "96a7433f5a9d0c145b27052a081723a4d3cc30eb51496918a8471eaaee3466a5",
+    "resources": {
+      "lut": 14260,
+      "registers": 5626,
+      "bram": 13,
+      "dsp": 20,
+      "lut_delta": 231,
+      "register_delta": 263,
+      "wns_ns": 1.8,
+      "whs_ns": 0.027
+    },
+    "board_10x10": {
+      "rows": 21469,
+      "correct": 11788,
+      "mismatches": 0,
+      "mean_cycles_before": 38053.9,
+      "mean_cycles_after": 36025.85,
+      "mean_reduction_pct": 5.33,
+      "p95_cycles_before": 48614,
+      "p95_cycles_after": 46042,
+      "p95_reduction_pct": 5.29,
+      "conv2_cycles_before": 11863,
+      "conv2_cycles_after": 10577
+    },
+    "compat_12x12": {
+      "rows": 23645,
+      "vehicle_rows": 333,
+      "correct": 12863,
+      "vehicle_correct": 13,
+      "mismatches": 0,
+      "mean_cycles": 39784.58,
+      "p95_cycles": 39789,
+      "same_as_18vrf": true
+    },
+    "continuous_speech": {
+      "windows": 9313,
+      "scores": 111756,
+      "triggers": 74,
+      "all_match": true
+    },
+    "firmware": {
+      "image10_10x10_bytes": 33468,
+      "resident_10x10_bytes": 23352,
+      "image10_10x10_sha256": "cd03cbcd948eecda12bf5dc210d8721fad90debc432aa2c1db936c054f74a721",
+      "resident_10x10_sha256": "68ea6bcd66907f77bc910a0747a3bf16502aae726d2d31da026a18b05197c5e8"
+    },
+    "source": "03_实验与结果/results/bench/image_conv2_vrf20_20261206/README.md"
+  },
+  "host_context_cache_adopted": {
+    "date": "2026-12-06",
+    "status": "adopted; decoded RGB, full-frame ORDINARY 32x32 Lanczos array, and automatic locator input",
+    "repeated_known_box": {
+      "samples": 61,
+      "median_before_ms": 40.6436,
+      "median_after_ms": 0.7406,
+      "p95_before_ms": 48.0356,
+      "p95_after_ms": 1.2039,
+      "reduction_pct": 98.18
+    },
+    "cold_cache": {
+      "samples": 61,
+      "median_before_ms": 64.5605,
+      "median_after_ms": 63.2799,
+      "p95_before_ms": 67.3203,
+      "p95_after_ms": 65.4824
+    },
+    "validation": {
+      "photos": 274,
+      "all_rgb_int8_boxes_scores_labels_equal": true,
+      "fallback_formats": 6,
+      "cache_misses": 274
+    },
+    "source": "03_实验与结果/results/bench/image_host_prep_20261206/README.md",
+    "automatic_locator": {
+      "samples": 61,
+      "median_before_ms": 15.8363,
+      "median_after_ms": 7.3502,
+      "p95_before_ms": 17.8134,
+      "p95_after_ms": 9.6261,
+      "reduction_pct": 53.59,
+      "onnx_forward_calls": 133,
+      "expected_forward_calls": 133,
+      "cold_median_before_ms": 52.1294,
+      "cold_median_after_ms": 52.3715,
+      "cold_p95_before_ms": 54.632,
+      "cold_p95_after_ms": 54.4596,
+      "parallel_cold_path": {
+        "samples": 61,
+        "median_before_ms": 72.7799,
+        "median_after_ms": 61.9716,
+        "p95_before_ms": 78.1584,
+        "p95_after_ms": 68.4424,
+        "reduction_pct": 14.85,
+        "onnx_forward_calls": 133,
+        "expected_forward_calls": 133
+      }
+    }
+  },
+  "vrf26_rejected": {
+    "date": "2026-12-06",
+    "status": "rejected before board batch; 20 VRF remains adopted",
+    "reason": "8x3 saves only 70 whole-image cycles (0.176%), adds 828 firmware bytes and 348 scalar reads, and costs 810 LUT plus 773 registers",
+    "simulation": {
+      "conv2_before": 19231,
+      "conv2_after": 19161,
+      "whole_image_before": 39793,
+      "whole_image_after": 39723,
+      "weight_lvb_before": 576,
+      "weight_lvb_after": 432,
+      "firmware_before": 36216,
+      "firmware_after": 37044,
+      "mismatches": 0
+    },
+    "vivado": {
+      "lut": 15070,
+      "registers": 6399,
+      "bram": 13,
+      "dsp": 20,
+      "wns_ns": 0.173,
+      "whs_ns": 0.082
+    },
+    "board_tested": false,
+    "source": "03_实验与结果/results/bench/image_conv2_vrf26_20261206/README.md"
+  },
+  "conv1_4x4_adopted": {
+    "date": "2026-12-06",
+    "status": "adopted; 10x10 default conv1 is 4x4, bitstream unchanged",
+    "vrf_words": 20,
+    "board_10x10": {
+      "rows": 21469,
+      "correct": 11788,
+      "mismatches": 0,
+      "mean_cycles_before": 36025.85,
+      "mean_cycles_after": 35245.23,
+      "mean_reduction_pct": 2.17,
+      "p95_cycles_before": 46042,
+      "p95_cycles_after": 45052,
+      "p95_reduction_pct": 2.15,
+      "conv1_cycles_before": 8748,
+      "conv1_cycles_after": 8253,
+      "conv2_cycles": 10577
+    },
+    "firmware": {
+      "image10_bytes": 33152,
+      "resident_bytes": 23036,
+      "image10_sha256": "ee686aed385a7df6024efa4b3c34a0d069601b6fc16d3f38196471b386591ba5",
+      "resident_sha256": "2431fa6fdd8ce4581ce081df8c3268b1b434ece54d5a4c96d2433b3be0bc4427"
+    },
+    "source": "03_实验与结果/results/bench/image_conv1_4x4_20261206/README.md"
+  }
+}

@@ -1,0 +1,17 @@
+PASS  lint             {"LINT_CORE_RC": "0", "LINT_NOEPV_RC": "0"}
+PASS  build_sim        {"exe_mtime": 1790240879}
+PASS  iss_selftest     {"assertions": 312, "failed": 0}
+PASS  epv_bisect       {"cycles": 9869, "retired": 6738, "verdict": "PASS"}
+PASS  epv_selftest     {"cycles": 4532, "retired": 3277, "verdict": "PASS"}
+PASS  nn_bench         {"speedup": 15.734, "mismatch": 0, "ref_cyc": 361967, "epv_cyc": 23005}
+PASS  rv32ui           {"suite": "rv32ui", "pass": 42, "of": 42, "known_failing": []}
+PASS  rv32um           {"suite": "rv32um", "pass": 8, "of": 8, "known_failing": []}
+PASS  synthesis        {"core_epv": 1431, "core_noepv": 771, "overhead": 660}
+PASS  encoding_gate    {"injected_rc": 1}
+PASS  doc_gate         {"checked_anchors": 26, "archive_refs": 8, "readme_refs": 10, "injected_anchors": 26}
+PASS  word_gate        {"sections": 5, "tightest": "方案测试及总结", "tightest_pct": 99.8}
+PASS  docx             {"title_runs": 715, "bold_runs": 0, "max_level": 3, "selftest_rc": 0}
+PASS  ppt              {"slides": 19, "tokens": 195, "tiers": {"B": 2, "A": 189, "D": 1, "C": 3}, "selftest_rc": 0}
+--- matrix.json 已落盘(15/15), 跑后置同源核对 ---
+PASS  archive_clobber  {"violations": 0, "gate_rc": 0, "checked": "epv_bisect,epv_selftest,nn_bench"}
+MATRIX  16/16  all_green=True  -> results/matrix.json

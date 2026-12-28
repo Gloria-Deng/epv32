@@ -1,0 +1,4 @@
+corrected_brightness_bin,targets,with_suitable_candidate,selected,selected_and_correct,raw_vehicle_score_median,scaled_short_side_median,first_loss
+40_80,26,2,1,0,0.004114858623982975,29.996186117467584,"{""candidate_below_crop_threshold"": 1, ""no_anchor_iou_050"": 3, ""selected_classification_wrong"": 1, ""vehicle_score_below_0.10"": 21}"
+ge80,45,6,3,0,0.0060097334966080496,27.51716247139588,"{""candidate_below_crop_threshold"": 2, ""formal_priority_selected_other"": 1, ""no_anchor_iou_050"": 6, ""selected_classification_wrong"": 3, ""vehicle_score_below_0.10"": 33}"
+lt40,3,1,1,0,2.762250232990482e-07,42.32288329519451,"{""no_anchor_iou_050"": 1, ""selected_classification_wrong"": 1, ""vehicle_score_below_0.10"": 1}"

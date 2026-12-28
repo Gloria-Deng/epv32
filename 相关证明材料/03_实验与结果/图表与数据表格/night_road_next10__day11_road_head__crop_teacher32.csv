@@ -1,0 +1,4 @@
+view,total,teacher32_correct,car_correct,car_total,truck_correct,truck_total
+manual_pixel_training,182,28,10,98,18,84
+detector_matched,128,19,9,83,10,45
+perturbed_train_error,182,27,10,98,17,84

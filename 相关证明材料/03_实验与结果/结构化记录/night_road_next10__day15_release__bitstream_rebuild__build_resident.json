@@ -1,0 +1,30 @@
+{
+  "status": "built",
+  "target": "resident",
+  "ranges": [
+    {
+      "base": "0x80002F3C",
+      "end_exclusive": "0x8000383C",
+      "bytes": 2304
+    },
+    {
+      "base": "0x8000384C",
+      "end_exclusive": "0x8000414C",
+      "bytes": 2304
+    }
+  ],
+  "design": "shared",
+  "clock_period_ns": 33.0,
+  "wns_ns": 1.366,
+  "whs_ns": 0.027,
+  "max_frequency_mhz": 31.611557185306946,
+  "slice_luts": 14787,
+  "slice_registers": 5702,
+  "dsp_slices": 20,
+  "block_ram_tiles": 13,
+  "lut_as_distributed_ram": 260,
+  "resident_bytes": 23980,
+  "resident_sha256": "45484de946d7dd446bd3f30f1aac90055c8a1f969883f586cd9a13aed5831c18",
+  "bit_sha256": "9991663cb769f12f39b1857b96af593bec6f9df0aa050b57d16ed96ba6a1a752",
+  "work": "F:\\work\\vivado_resident"
+}

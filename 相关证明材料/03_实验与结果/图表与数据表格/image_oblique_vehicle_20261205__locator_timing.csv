@@ -1,0 +1,8 @@
+source,photos,old_median_host_ms,new_median_host_ms
+all,364,24.602,79.809
+DroneVehicle main,144,24.452,82.198
+DroneVehicle marked truck,72,23.375,80.294
+UAVDT reserved side main,33,24.989,81.294
+UAVDT reserved side marked target,32,25.468,79.439
+UAVDT side main,26,26.592,78.797
+UAVDT side marked target,57,25.194,75.805

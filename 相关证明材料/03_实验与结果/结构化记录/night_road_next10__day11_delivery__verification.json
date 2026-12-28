@@ -1,0 +1,26 @@
+{
+  "checks": {
+    "dev_182_targets": true,
+    "formal_56_37_10": true,
+    "formal_night_9_5_0": true,
+    "corrected_128_78_14": true,
+    "dev_archive_scores_152": true,
+    "dev_archive_boxes_152": true,
+    "road_small_night_2_mio_34": true,
+    "bdd_final_15": true,
+    "bdd_formal_3_1": true,
+    "bdd_both_4_13": true,
+    "dronevehicle_18": true,
+    "dronevehicle_formal_0_15": true,
+    "dronevehicle_both_0_10": true,
+    "uavdt_50": true,
+    "uavdt_formal_1": true,
+    "uavdt_both_2": true,
+    "dev_p95_within_1p25": true,
+    "combined_no_vehicle_formal_16": true,
+    "combined_no_vehicle_candidate_23": true,
+    "candidate_rejected_on_no_vehicle_false_trigger": true
+  },
+  "all_passed": true,
+  "decision": "不采用 road_small 道路组合，正式配置不变"
+}

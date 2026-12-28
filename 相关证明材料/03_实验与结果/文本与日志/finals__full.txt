@@ -1,0 +1,8 @@
+8 cifar_mean_20261204 10000 index/label errors 0 0
+original_ score errors 0 top1 errors 0 correct 5699 first []
+10 cifar10x10_20261204 21469 index/label errors 0 0
+original_ score errors 0 top1 errors 0 correct 11432 first []
+final_ score errors 0 top1 errors 0 correct 11788 first []
+mirrored 12388 decision errors 0
+12 vehicle_selected 23645 index/label errors 0 0
+score_ score errors 0 top1 errors 0 correct 12863 first []

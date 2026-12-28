@@ -1,0 +1,6 @@
+﻿model,command_hits,mixed_hits,no_target_false,target_clip_extra,Idiap_hits,Idiap_short_hits,Idiap_false,Edinburgh_hits,Edinburgh_short_hits,Edinburgh_false,TNO_hits,TNO_short_hits,TNO_false
+frication_pair,69,28,6,0,0,0,10,0,0,5,1,0,4
+frication_pair_short,67,27,6,0,0,0,8,0,0,2,1,0,1
+frication_single,69,28,6,0,0,0,10,0,0,5,1,0,4
+reference,68,28,6,0,0,0,10,0,0,5,1,0,4
+frication_fast,68,28,6,0,0,0,10,0,0,2,1,0,2

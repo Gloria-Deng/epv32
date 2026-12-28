@@ -1,0 +1,7 @@
+cifar_input.txt 6
+cifar_input10.txt 7
+image.bin 28496
+image10.bin 31320
+kws.bin 21644
+resident.bin 21220
+kws_events.bin 25789

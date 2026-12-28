@@ -1,0 +1,10 @@
+{'step': 'initial', 'status': 200, 'live': True, 'reconnect': True, 'elapsed_ms': 20245.394, 'scores': None, 'cycles': None, 'written': 28480}
+{'step': 'board', 'status': 200, 'live': True, 'reconnect': None, 'elapsed_ms': 239.647, 'scores': [-21, -23, -24, 11, -25, -3, -30, -45, 7, -32], 'cycles': 34784, 'written': 0}
+[2026-12-12 14:42:02,789] WARNING in server: PYNQ-Z2 unreachable (lost reply (rehearsal)); switching to verified offline-replay mode
+{'step': 'fallback', 'status': 200, 'live': False, 'reconnect': None, 'elapsed_ms': 71.727, 'scores': [-21, -23, -24, 11, -25, -3, -30, -45, 7, -32], 'cycles': None, 'written': None}
+[2026-12-12 14:42:02,860] WARNING in server: PYNQ-Z2: lost reply (rehearsal)
+{'step': 'strict', 'status': 503, 'live': None, 'reconnect': None, 'elapsed_ms': 2.527, 'scores': None, 'cycles': None, 'written': None}
+{'step': 'reconnect', 'status': 200, 'live': True, 'reconnect': True, 'elapsed_ms': 19277.301, 'scores': None, 'cycles': None, 'written': 28480}
+{'step': 'board again', 'status': 200, 'live': True, 'reconnect': None, 'elapsed_ms': 13.857, 'scores': [-21, -23, -24, 11, -25, -3, -30, -45, 7, -32], 'cycles': 34784, 'written': 0}
+WAV routes matched 16 correct 11
+8 kHz PCM down [0, -3, -13, -7, -8, -4, -8, -5, -5, -8, -18, -1]

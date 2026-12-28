@@ -1,0 +1,1362 @@
+{
+  "schema": "epv32.kws.benchmark.v1",
+  "benchmark": "KWS 1D DS-CNN INT8, 16 public WAV functional smoke",
+  "run_archive": "03_实验与结果/results/sim/kws_bench_kws.json",
+  "verdict": "PASS",
+  "nsamp": 16,
+  "macs": 707584,
+  "weight_bytes": 1568,
+  "parameters": 1660,
+  "weights_bin_bytes": 1568,
+  "samples_bin_bytes": 8192,
+  "elf_bytes": 90036,
+  "image_bytes": 21548,
+  "ref_cycles_by_layer": [
+    6501438,
+    1298966,
+    2770184,
+    1270756,
+    2695408,
+    53168,
+    59232
+  ],
+  "epv_cycles_by_layer": [
+    732480,
+    608384,
+    501056,
+    608384,
+    501056,
+    80560,
+    6544
+  ],
+  "ref_cycles": 14649152,
+  "epv_cycles": 3038464,
+  "ref_cycles_per_sample": 915572.0,
+  "epv_cycles_per_sample": 189904.0,
+  "ref_instret_by_layer": [
+    5565438,
+    1077206,
+    2344136,
+    1048996,
+    2269360,
+    36720,
+    49856
+  ],
+  "epv_instret_by_layer": [
+    489184,
+    453696,
+    342784,
+    453696,
+    342784,
+    57248,
+    4688
+  ],
+  "ref_instret": 12391712,
+  "epv_instret": 2144080,
+  "speedup": 4.821,
+  "cycles_per_mac_ref": 20.703057163531113,
+  "cycles_per_mac_epv": 4.294138929088278,
+  "latency_ms": null,
+  "latency_reason": "this archive records simulation cycles; see the PYNQ WAV run for on-board timing",
+  "layer_outputs_file": "03_实验与结果/results/bench/kws/layer_outputs.npz",
+  "layer_outputs_sha256": "e9cdfae9449acdde9f2b4cee34286423e66cf62093c46873ffc53c6b3a2f6a0a",
+  "layer_outputs": {
+    "conv1": {
+      "shape": [
+        16,
+        32,
+        16
+      ],
+      "dtype": "int8",
+      "sha256": "aa9a8be93451b3dbe04db649a230ef190ecb5a2546536ea3beae9a27a7d6c908",
+      "bytesums": [
+        2425,
+        3110,
+        7513,
+        3374,
+        2348,
+        1557,
+        1672,
+        3555,
+        1826,
+        4237,
+        2005,
+        3143,
+        3155,
+        3596,
+        1907,
+        2574
+      ],
+      "sample0_first16": [
+        10,
+        3,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        11,
+        0,
+        6,
+        0,
+        0,
+        13,
+        7,
+        0
+      ]
+    },
+    "dw1": {
+      "shape": [
+        16,
+        32,
+        16
+      ],
+      "dtype": "int8",
+      "sha256": "9872ccf1e5e6aeac1558863eab6953bb9803cff26d47fdb5a02c331b71bf564d",
+      "bytesums": [
+        1077,
+        1294,
+        2818,
+        1289,
+        1060,
+        767,
+        810,
+        1380,
+        883,
+        1549,
+        952,
+        1238,
+        1384,
+        1424,
+        832,
+        1066
+      ],
+      "sample0_first16": [
+        7,
+        0,
+        0,
+        0,
+        1,
+        0,
+        3,
+        0,
+        0,
+        0,
+        6,
+        2,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    "pw1": {
+      "shape": [
+        16,
+        32,
+        16
+      ],
+      "dtype": "int8",
+      "sha256": "8d2e59c25ed74e9aba3c136d5f4fd3e0a03b6703d0598a4eea1be208eb036cb9",
+      "bytesums": [
+        1929,
+        2628,
+        7413,
+        2412,
+        2038,
+        1364,
+        1349,
+        2991,
+        1671,
+        3703,
+        1753,
+        2354,
+        3016,
+        2901,
+        1639,
+        2301
+      ],
+      "sample0_first16": [
+        1,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        14,
+        0,
+        0,
+        0
+      ]
+    },
+    "dw2": {
+      "shape": [
+        16,
+        32,
+        16
+      ],
+      "dtype": "int8",
+      "sha256": "bc1aaacb1541be31d1b20d9a1197edf3c54d542df6d2f1de08b775e57c86e375",
+      "bytesums": [
+        17404,
+        17353,
+        17800,
+        17437,
+        17453,
+        17326,
+        17325,
+        17539,
+        17317,
+        17658,
+        17316,
+        17445,
+        17651,
+        17544,
+        17312,
+        17505
+      ],
+      "sample0_first16": [
+        5,
+        36,
+        45,
+        0,
+        0,
+        0,
+        73,
+        81,
+        19,
+        68,
+        81,
+        0,
+        33,
+        0,
+        66,
+        28
+      ]
+    },
+    "pw2": {
+      "shape": [
+        16,
+        32,
+        16
+      ],
+      "dtype": "int8",
+      "sha256": "e8f7550cc9161236558b7164dbbde2ca79518f27f2c4a62bdbe1753cff75b9a8",
+      "bytesums": [
+        18089,
+        18084,
+        18175,
+        18094,
+        18095,
+        18089,
+        18090,
+        18108,
+        18092,
+        18129,
+        18082,
+        18091,
+        18115,
+        18107,
+        18086,
+        18096
+      ],
+      "sample0_first16": [
+        20,
+        73,
+        21,
+        0,
+        37,
+        0,
+        0,
+        14,
+        86,
+        0,
+        60,
+        69,
+        39,
+        50,
+        96,
+        0
+      ]
+    },
+    "pool": {
+      "shape": [
+        16,
+        16
+      ],
+      "dtype": "int8",
+      "sha256": "e27288bf4ee64b3faba6584e934829a7b796409bb0726c4fb326cc90a0b7ea7e",
+      "bytesums": [
+        566,
+        566,
+        568,
+        565,
+        566,
+        565,
+        565,
+        567,
+        567,
+        567,
+        567,
+        566,
+        567,
+        567,
+        566,
+        566
+      ],
+      "sample0_first16": [
+        19,
+        74,
+        21,
+        0,
+        38,
+        0,
+        0,
+        12,
+        87,
+        0,
+        60,
+        69,
+        40,
+        50,
+        96,
+        0
+      ]
+    },
+    "logits": {
+      "shape": [
+        16,
+        12
+      ],
+      "dtype": "int8",
+      "sha256": "0a6529b01c7b31e08e27a75bcc587b4b9b290bec74549de71efd53afb02b358c",
+      "bytesums": [
+        393,
+        393,
+        393,
+        393,
+        392,
+        392,
+        392,
+        394,
+        391,
+        395,
+        391,
+        392,
+        394,
+        394,
+        391,
+        392
+      ],
+      "sample0_first16": [
+        23,
+        42,
+        117,
+        63,
+        70,
+        -88,
+        -69,
+        38,
+        126,
+        -51,
+        26,
+        96
+      ]
+    }
+  },
+  "layer_rows": [
+    {
+      "sample": 0,
+      "layer": "conv1",
+      "ref_bytesum": 2425,
+      "epv_bytesum": 2425,
+      "mismatch": 0
+    },
+    {
+      "sample": 0,
+      "layer": "dw1",
+      "ref_bytesum": 1077,
+      "epv_bytesum": 1077,
+      "mismatch": 0
+    },
+    {
+      "sample": 0,
+      "layer": "pw1",
+      "ref_bytesum": 1929,
+      "epv_bytesum": 1929,
+      "mismatch": 0
+    },
+    {
+      "sample": 0,
+      "layer": "dw2",
+      "ref_bytesum": 17404,
+      "epv_bytesum": 17404,
+      "mismatch": 0
+    },
+    {
+      "sample": 0,
+      "layer": "pw2",
+      "ref_bytesum": 18089,
+      "epv_bytesum": 18089,
+      "mismatch": 0
+    },
+    {
+      "sample": 0,
+      "layer": "pool",
+      "ref_bytesum": 566,
+      "epv_bytesum": 566,
+      "mismatch": 0
+    },
+    {
+      "sample": 0,
+      "layer": "logits",
+      "ref_bytesum": 393,
+      "epv_bytesum": 393,
+      "mismatch": 0
+    },
+    {
+      "sample": 1,
+      "layer": "conv1",
+      "ref_bytesum": 3110,
+      "epv_bytesum": 3110,
+      "mismatch": 0
+    },
+    {
+      "sample": 1,
+      "layer": "dw1",
+      "ref_bytesum": 1294,
+      "epv_bytesum": 1294,
+      "mismatch": 0
+    },
+    {
+      "sample": 1,
+      "layer": "pw1",
+      "ref_bytesum": 2628,
+      "epv_bytesum": 2628,
+      "mismatch": 0
+    },
+    {
+      "sample": 1,
+      "layer": "dw2",
+      "ref_bytesum": 17353,
+      "epv_bytesum": 17353,
+      "mismatch": 0
+    },
+    {
+      "sample": 1,
+      "layer": "pw2",
+      "ref_bytesum": 18084,
+      "epv_bytesum": 18084,
+      "mismatch": 0
+    },
+    {
+      "sample": 1,
+      "layer": "pool",
+      "ref_bytesum": 566,
+      "epv_bytesum": 566,
+      "mismatch": 0
+    },
+    {
+      "sample": 1,
+      "layer": "logits",
+      "ref_bytesum": 393,
+      "epv_bytesum": 393,
+      "mismatch": 0
+    },
+    {
+      "sample": 2,
+      "layer": "conv1",
+      "ref_bytesum": 7513,
+      "epv_bytesum": 7513,
+      "mismatch": 0
+    },
+    {
+      "sample": 2,
+      "layer": "dw1",
+      "ref_bytesum": 2818,
+      "epv_bytesum": 2818,
+      "mismatch": 0
+    },
+    {
+      "sample": 2,
+      "layer": "pw1",
+      "ref_bytesum": 7413,
+      "epv_bytesum": 7413,
+      "mismatch": 0
+    },
+    {
+      "sample": 2,
+      "layer": "dw2",
+      "ref_bytesum": 17800,
+      "epv_bytesum": 17800,
+      "mismatch": 0
+    },
+    {
+      "sample": 2,
+      "layer": "pw2",
+      "ref_bytesum": 18175,
+      "epv_bytesum": 18175,
+      "mismatch": 0
+    },
+    {
+      "sample": 2,
+      "layer": "pool",
+      "ref_bytesum": 568,
+      "epv_bytesum": 568,
+      "mismatch": 0
+    },
+    {
+      "sample": 2,
+      "layer": "logits",
+      "ref_bytesum": 393,
+      "epv_bytesum": 393,
+      "mismatch": 0
+    },
+    {
+      "sample": 3,
+      "layer": "conv1",
+      "ref_bytesum": 3374,
+      "epv_bytesum": 3374,
+      "mismatch": 0
+    },
+    {
+      "sample": 3,
+      "layer": "dw1",
+      "ref_bytesum": 1289,
+      "epv_bytesum": 1289,
+      "mismatch": 0
+    },
+    {
+      "sample": 3,
+      "layer": "pw1",
+      "ref_bytesum": 2412,
+      "epv_bytesum": 2412,
+      "mismatch": 0
+    },
+    {
+      "sample": 3,
+      "layer": "dw2",
+      "ref_bytesum": 17437,
+      "epv_bytesum": 17437,
+      "mismatch": 0
+    },
+    {
+      "sample": 3,
+      "layer": "pw2",
+      "ref_bytesum": 18094,
+      "epv_bytesum": 18094,
+      "mismatch": 0
+    },
+    {
+      "sample": 3,
+      "layer": "pool",
+      "ref_bytesum": 565,
+      "epv_bytesum": 565,
+      "mismatch": 0
+    },
+    {
+      "sample": 3,
+      "layer": "logits",
+      "ref_bytesum": 393,
+      "epv_bytesum": 393,
+      "mismatch": 0
+    },
+    {
+      "sample": 4,
+      "layer": "conv1",
+      "ref_bytesum": 2348,
+      "epv_bytesum": 2348,
+      "mismatch": 0
+    },
+    {
+      "sample": 4,
+      "layer": "dw1",
+      "ref_bytesum": 1060,
+      "epv_bytesum": 1060,
+      "mismatch": 0
+    },
+    {
+      "sample": 4,
+      "layer": "pw1",
+      "ref_bytesum": 2038,
+      "epv_bytesum": 2038,
+      "mismatch": 0
+    },
+    {
+      "sample": 4,
+      "layer": "dw2",
+      "ref_bytesum": 17453,
+      "epv_bytesum": 17453,
+      "mismatch": 0
+    },
+    {
+      "sample": 4,
+      "layer": "pw2",
+      "ref_bytesum": 18095,
+      "epv_bytesum": 18095,
+      "mismatch": 0
+    },
+    {
+      "sample": 4,
+      "layer": "pool",
+      "ref_bytesum": 566,
+      "epv_bytesum": 566,
+      "mismatch": 0
+    },
+    {
+      "sample": 4,
+      "layer": "logits",
+      "ref_bytesum": 392,
+      "epv_bytesum": 392,
+      "mismatch": 0
+    },
+    {
+      "sample": 5,
+      "layer": "conv1",
+      "ref_bytesum": 1557,
+      "epv_bytesum": 1557,
+      "mismatch": 0
+    },
+    {
+      "sample": 5,
+      "layer": "dw1",
+      "ref_bytesum": 767,
+      "epv_bytesum": 767,
+      "mismatch": 0
+    },
+    {
+      "sample": 5,
+      "layer": "pw1",
+      "ref_bytesum": 1364,
+      "epv_bytesum": 1364,
+      "mismatch": 0
+    },
+    {
+      "sample": 5,
+      "layer": "dw2",
+      "ref_bytesum": 17326,
+      "epv_bytesum": 17326,
+      "mismatch": 0
+    },
+    {
+      "sample": 5,
+      "layer": "pw2",
+      "ref_bytesum": 18089,
+      "epv_bytesum": 18089,
+      "mismatch": 0
+    },
+    {
+      "sample": 5,
+      "layer": "pool",
+      "ref_bytesum": 565,
+      "epv_bytesum": 565,
+      "mismatch": 0
+    },
+    {
+      "sample": 5,
+      "layer": "logits",
+      "ref_bytesum": 392,
+      "epv_bytesum": 392,
+      "mismatch": 0
+    },
+    {
+      "sample": 6,
+      "layer": "conv1",
+      "ref_bytesum": 1672,
+      "epv_bytesum": 1672,
+      "mismatch": 0
+    },
+    {
+      "sample": 6,
+      "layer": "dw1",
+      "ref_bytesum": 810,
+      "epv_bytesum": 810,
+      "mismatch": 0
+    },
+    {
+      "sample": 6,
+      "layer": "pw1",
+      "ref_bytesum": 1349,
+      "epv_bytesum": 1349,
+      "mismatch": 0
+    },
+    {
+      "sample": 6,
+      "layer": "dw2",
+      "ref_bytesum": 17325,
+      "epv_bytesum": 17325,
+      "mismatch": 0
+    },
+    {
+      "sample": 6,
+      "layer": "pw2",
+      "ref_bytesum": 18090,
+      "epv_bytesum": 18090,
+      "mismatch": 0
+    },
+    {
+      "sample": 6,
+      "layer": "pool",
+      "ref_bytesum": 565,
+      "epv_bytesum": 565,
+      "mismatch": 0
+    },
+    {
+      "sample": 6,
+      "layer": "logits",
+      "ref_bytesum": 392,
+      "epv_bytesum": 392,
+      "mismatch": 0
+    },
+    {
+      "sample": 7,
+      "layer": "conv1",
+      "ref_bytesum": 3555,
+      "epv_bytesum": 3555,
+      "mismatch": 0
+    },
+    {
+      "sample": 7,
+      "layer": "dw1",
+      "ref_bytesum": 1380,
+      "epv_bytesum": 1380,
+      "mismatch": 0
+    },
+    {
+      "sample": 7,
+      "layer": "pw1",
+      "ref_bytesum": 2991,
+      "epv_bytesum": 2991,
+      "mismatch": 0
+    },
+    {
+      "sample": 7,
+      "layer": "dw2",
+      "ref_bytesum": 17539,
+      "epv_bytesum": 17539,
+      "mismatch": 0
+    },
+    {
+      "sample": 7,
+      "layer": "pw2",
+      "ref_bytesum": 18108,
+      "epv_bytesum": 18108,
+      "mismatch": 0
+    },
+    {
+      "sample": 7,
+      "layer": "pool",
+      "ref_bytesum": 567,
+      "epv_bytesum": 567,
+      "mismatch": 0
+    },
+    {
+      "sample": 7,
+      "layer": "logits",
+      "ref_bytesum": 394,
+      "epv_bytesum": 394,
+      "mismatch": 0
+    },
+    {
+      "sample": 8,
+      "layer": "conv1",
+      "ref_bytesum": 1826,
+      "epv_bytesum": 1826,
+      "mismatch": 0
+    },
+    {
+      "sample": 8,
+      "layer": "dw1",
+      "ref_bytesum": 883,
+      "epv_bytesum": 883,
+      "mismatch": 0
+    },
+    {
+      "sample": 8,
+      "layer": "pw1",
+      "ref_bytesum": 1671,
+      "epv_bytesum": 1671,
+      "mismatch": 0
+    },
+    {
+      "sample": 8,
+      "layer": "dw2",
+      "ref_bytesum": 17317,
+      "epv_bytesum": 17317,
+      "mismatch": 0
+    },
+    {
+      "sample": 8,
+      "layer": "pw2",
+      "ref_bytesum": 18092,
+      "epv_bytesum": 18092,
+      "mismatch": 0
+    },
+    {
+      "sample": 8,
+      "layer": "pool",
+      "ref_bytesum": 567,
+      "epv_bytesum": 567,
+      "mismatch": 0
+    },
+    {
+      "sample": 8,
+      "layer": "logits",
+      "ref_bytesum": 391,
+      "epv_bytesum": 391,
+      "mismatch": 0
+    },
+    {
+      "sample": 9,
+      "layer": "conv1",
+      "ref_bytesum": 4237,
+      "epv_bytesum": 4237,
+      "mismatch": 0
+    },
+    {
+      "sample": 9,
+      "layer": "dw1",
+      "ref_bytesum": 1549,
+      "epv_bytesum": 1549,
+      "mismatch": 0
+    },
+    {
+      "sample": 9,
+      "layer": "pw1",
+      "ref_bytesum": 3703,
+      "epv_bytesum": 3703,
+      "mismatch": 0
+    },
+    {
+      "sample": 9,
+      "layer": "dw2",
+      "ref_bytesum": 17658,
+      "epv_bytesum": 17658,
+      "mismatch": 0
+    },
+    {
+      "sample": 9,
+      "layer": "pw2",
+      "ref_bytesum": 18129,
+      "epv_bytesum": 18129,
+      "mismatch": 0
+    },
+    {
+      "sample": 9,
+      "layer": "pool",
+      "ref_bytesum": 567,
+      "epv_bytesum": 567,
+      "mismatch": 0
+    },
+    {
+      "sample": 9,
+      "layer": "logits",
+      "ref_bytesum": 395,
+      "epv_bytesum": 395,
+      "mismatch": 0
+    },
+    {
+      "sample": 10,
+      "layer": "conv1",
+      "ref_bytesum": 2005,
+      "epv_bytesum": 2005,
+      "mismatch": 0
+    },
+    {
+      "sample": 10,
+      "layer": "dw1",
+      "ref_bytesum": 952,
+      "epv_bytesum": 952,
+      "mismatch": 0
+    },
+    {
+      "sample": 10,
+      "layer": "pw1",
+      "ref_bytesum": 1753,
+      "epv_bytesum": 1753,
+      "mismatch": 0
+    },
+    {
+      "sample": 10,
+      "layer": "dw2",
+      "ref_bytesum": 17316,
+      "epv_bytesum": 17316,
+      "mismatch": 0
+    },
+    {
+      "sample": 10,
+      "layer": "pw2",
+      "ref_bytesum": 18082,
+      "epv_bytesum": 18082,
+      "mismatch": 0
+    },
+    {
+      "sample": 10,
+      "layer": "pool",
+      "ref_bytesum": 567,
+      "epv_bytesum": 567,
+      "mismatch": 0
+    },
+    {
+      "sample": 10,
+      "layer": "logits",
+      "ref_bytesum": 391,
+      "epv_bytesum": 391,
+      "mismatch": 0
+    },
+    {
+      "sample": 11,
+      "layer": "conv1",
+      "ref_bytesum": 3143,
+      "epv_bytesum": 3143,
+      "mismatch": 0
+    },
+    {
+      "sample": 11,
+      "layer": "dw1",
+      "ref_bytesum": 1238,
+      "epv_bytesum": 1238,
+      "mismatch": 0
+    },
+    {
+      "sample": 11,
+      "layer": "pw1",
+      "ref_bytesum": 2354,
+      "epv_bytesum": 2354,
+      "mismatch": 0
+    },
+    {
+      "sample": 11,
+      "layer": "dw2",
+      "ref_bytesum": 17445,
+      "epv_bytesum": 17445,
+      "mismatch": 0
+    },
+    {
+      "sample": 11,
+      "layer": "pw2",
+      "ref_bytesum": 18091,
+      "epv_bytesum": 18091,
+      "mismatch": 0
+    },
+    {
+      "sample": 11,
+      "layer": "pool",
+      "ref_bytesum": 566,
+      "epv_bytesum": 566,
+      "mismatch": 0
+    },
+    {
+      "sample": 11,
+      "layer": "logits",
+      "ref_bytesum": 392,
+      "epv_bytesum": 392,
+      "mismatch": 0
+    },
+    {
+      "sample": 12,
+      "layer": "conv1",
+      "ref_bytesum": 3155,
+      "epv_bytesum": 3155,
+      "mismatch": 0
+    },
+    {
+      "sample": 12,
+      "layer": "dw1",
+      "ref_bytesum": 1384,
+      "epv_bytesum": 1384,
+      "mismatch": 0
+    },
+    {
+      "sample": 12,
+      "layer": "pw1",
+      "ref_bytesum": 3016,
+      "epv_bytesum": 3016,
+      "mismatch": 0
+    },
+    {
+      "sample": 12,
+      "layer": "dw2",
+      "ref_bytesum": 17651,
+      "epv_bytesum": 17651,
+      "mismatch": 0
+    },
+    {
+      "sample": 12,
+      "layer": "pw2",
+      "ref_bytesum": 18115,
+      "epv_bytesum": 18115,
+      "mismatch": 0
+    },
+    {
+      "sample": 12,
+      "layer": "pool",
+      "ref_bytesum": 567,
+      "epv_bytesum": 567,
+      "mismatch": 0
+    },
+    {
+      "sample": 12,
+      "layer": "logits",
+      "ref_bytesum": 394,
+      "epv_bytesum": 394,
+      "mismatch": 0
+    },
+    {
+      "sample": 13,
+      "layer": "conv1",
+      "ref_bytesum": 3596,
+      "epv_bytesum": 3596,
+      "mismatch": 0
+    },
+    {
+      "sample": 13,
+      "layer": "dw1",
+      "ref_bytesum": 1424,
+      "epv_bytesum": 1424,
+      "mismatch": 0
+    },
+    {
+      "sample": 13,
+      "layer": "pw1",
+      "ref_bytesum": 2901,
+      "epv_bytesum": 2901,
+      "mismatch": 0
+    },
+    {
+      "sample": 13,
+      "layer": "dw2",
+      "ref_bytesum": 17544,
+      "epv_bytesum": 17544,
+      "mismatch": 0
+    },
+    {
+      "sample": 13,
+      "layer": "pw2",
+      "ref_bytesum": 18107,
+      "epv_bytesum": 18107,
+      "mismatch": 0
+    },
+    {
+      "sample": 13,
+      "layer": "pool",
+      "ref_bytesum": 567,
+      "epv_bytesum": 567,
+      "mismatch": 0
+    },
+    {
+      "sample": 13,
+      "layer": "logits",
+      "ref_bytesum": 394,
+      "epv_bytesum": 394,
+      "mismatch": 0
+    },
+    {
+      "sample": 14,
+      "layer": "conv1",
+      "ref_bytesum": 1907,
+      "epv_bytesum": 1907,
+      "mismatch": 0
+    },
+    {
+      "sample": 14,
+      "layer": "dw1",
+      "ref_bytesum": 832,
+      "epv_bytesum": 832,
+      "mismatch": 0
+    },
+    {
+      "sample": 14,
+      "layer": "pw1",
+      "ref_bytesum": 1639,
+      "epv_bytesum": 1639,
+      "mismatch": 0
+    },
+    {
+      "sample": 14,
+      "layer": "dw2",
+      "ref_bytesum": 17312,
+      "epv_bytesum": 17312,
+      "mismatch": 0
+    },
+    {
+      "sample": 14,
+      "layer": "pw2",
+      "ref_bytesum": 18086,
+      "epv_bytesum": 18086,
+      "mismatch": 0
+    },
+    {
+      "sample": 14,
+      "layer": "pool",
+      "ref_bytesum": 566,
+      "epv_bytesum": 566,
+      "mismatch": 0
+    },
+    {
+      "sample": 14,
+      "layer": "logits",
+      "ref_bytesum": 391,
+      "epv_bytesum": 391,
+      "mismatch": 0
+    },
+    {
+      "sample": 15,
+      "layer": "conv1",
+      "ref_bytesum": 2574,
+      "epv_bytesum": 2574,
+      "mismatch": 0
+    },
+    {
+      "sample": 15,
+      "layer": "dw1",
+      "ref_bytesum": 1066,
+      "epv_bytesum": 1066,
+      "mismatch": 0
+    },
+    {
+      "sample": 15,
+      "layer": "pw1",
+      "ref_bytesum": 2301,
+      "epv_bytesum": 2301,
+      "mismatch": 0
+    },
+    {
+      "sample": 15,
+      "layer": "dw2",
+      "ref_bytesum": 17505,
+      "epv_bytesum": 17505,
+      "mismatch": 0
+    },
+    {
+      "sample": 15,
+      "layer": "pw2",
+      "ref_bytesum": 18096,
+      "epv_bytesum": 18096,
+      "mismatch": 0
+    },
+    {
+      "sample": 15,
+      "layer": "pool",
+      "ref_bytesum": 566,
+      "epv_bytesum": 566,
+      "mismatch": 0
+    },
+    {
+      "sample": 15,
+      "layer": "logits",
+      "ref_bytesum": 392,
+      "epv_bytesum": 392,
+      "mismatch": 0
+    }
+  ],
+  "samples": [
+    {
+      "sample": 0,
+      "label": 0,
+      "ref_pred": 8,
+      "epv_pred": 8,
+      "ref_logitsum": 393
+    },
+    {
+      "sample": 1,
+      "label": 0,
+      "ref_pred": 8,
+      "epv_pred": 8,
+      "ref_logitsum": 393
+    },
+    {
+      "sample": 2,
+      "label": 1,
+      "ref_pred": 8,
+      "epv_pred": 8,
+      "ref_logitsum": 393
+    },
+    {
+      "sample": 3,
+      "label": 1,
+      "ref_pred": 8,
+      "epv_pred": 8,
+      "ref_logitsum": 393
+    },
+    {
+      "sample": 4,
+      "label": 2,
+      "ref_pred": 8,
+      "epv_pred": 8,
+      "ref_logitsum": 392
+    },
+    {
+      "sample": 5,
+      "label": 2,
+      "ref_pred": 8,
+      "epv_pred": 8,
+      "ref_logitsum": 392
+    },
+    {
+      "sample": 6,
+      "label": 3,
+      "ref_pred": 8,
+      "epv_pred": 8,
+      "ref_logitsum": 392
+    },
+    {
+      "sample": 7,
+      "label": 3,
+      "ref_pred": 8,
+      "epv_pred": 8,
+      "ref_logitsum": 394
+    },
+    {
+      "sample": 8,
+      "label": 6,
+      "ref_pred": 8,
+      "epv_pred": 8,
+      "ref_logitsum": 391
+    },
+    {
+      "sample": 9,
+      "label": 6,
+      "ref_pred": 8,
+      "epv_pred": 8,
+      "ref_logitsum": 395
+    },
+    {
+      "sample": 10,
+      "label": 7,
+      "ref_pred": 8,
+      "epv_pred": 8,
+      "ref_logitsum": 391
+    },
+    {
+      "sample": 11,
+      "label": 7,
+      "ref_pred": 8,
+      "epv_pred": 8,
+      "ref_logitsum": 392
+    },
+    {
+      "sample": 12,
+      "label": 8,
+      "ref_pred": 8,
+      "epv_pred": 8,
+      "ref_logitsum": 394
+    },
+    {
+      "sample": 13,
+      "label": 8,
+      "ref_pred": 8,
+      "epv_pred": 8,
+      "ref_logitsum": 394
+    },
+    {
+      "sample": 14,
+      "label": 9,
+      "ref_pred": 8,
+      "epv_pred": 8,
+      "ref_logitsum": 391
+    },
+    {
+      "sample": 15,
+      "label": 9,
+      "ref_pred": 8,
+      "epv_pred": 8,
+      "ref_logitsum": 392
+    }
+  ],
+  "bit_exact_ref_vs_epv": true,
+  "bit_exact_vs_python": true,
+  "layer_mismatch": 0,
+  "expected_mismatch": 0,
+  "argmax_agree": 16,
+  "top1_ref_in_sim": 2,
+  "top1_epv_in_sim": 2,
+  "top1_small_sample": 0.125,
+  "target_samples": 2,
+  "misses_ref": 2,
+  "misses_epv": 2,
+  "miss_rate": 1.0,
+  "non_target_command_samples": 14,
+  "non_target_command_false_triggers_ref": 0,
+  "non_target_command_false_triggers_epv": 0,
+  "non_target_command_false_trigger_rate": 0.0,
+  "false_alarm_rate": null,
+  "false_alarm_rate_reason": "no silence/background/unknown clips in the 16-WAV mini subset",
+  "full_test_top1": null,
+  "full_training_done": false,
+  "full_evaluation_done": false,
+  "replay": {
+    "firmware": "01_设计源码/sw/kws/kws_replay.c",
+    "host": "02_验证与工具/tools/kws_replay.py",
+    "firmware_compile_verified": true,
+    "elf_bytes": 52320,
+    "elf_sha256": "ef25065812fb86e3df7a1271f21c97fad25436115132dd1db5bd86a757b698c4",
+    "host_dry_run_verified": true,
+    "frame_bytes": 521,
+    "frame_sha256": "7feefac679f7e24ff596bf20f6831d6cc4c6ea2990b4e1e8945106ce60c909a0",
+    "uart_hardware_tested": false,
+    "led_hardware_tested": false,
+    "led_scheme": "external USB-UART DTR/RTS adapter; EPV32 has no GPIO/LED register",
+    "microphone": false
+  },
+  "autotile_gate": "PASS",
+  "source_generation_match": true,
+  "autotile_check": "03_实验与结果/results/bench/kws/autotile_check.json",
+  "vmac_probe": "03_实验与结果/results/bench/kws/vmac_accumulator_probe.json",
+  "total_cycles": 18851751,
+  "total_retired": 15384469,
+  "wall_s": 9.964,
+  "toolchain": {
+    "simulator": "Verilator 5.050 2026-07-01 rev vUNKNOWN-built20260702",
+    "cc": "riscv64-unknown-elf-gcc.exe (GCC) 16.1.0",
+    "march": "rv32im_zicsr_zifencei",
+    "mabi": "ilp32",
+    "opt": "-O2 -nostdlib -lgcc"
+  },
+  "provenance": {
+    "03_实验与结果/results/bench/kws/weights.bin": "17f981b8e6a4b800c04b11a090b5ae0084799d1f0fbb95a700737c62be01e1d5",
+    "03_实验与结果/results/bench/kws/quant.json": "46fc16e607745035fcbee2119159786bb70ab1b8ce2e3e05bcc368e07d61769b",
+    "03_实验与结果/results/bench/kws/samples.bin": "302f7959122b170cec86f37da2fd89c36401ece49745c682e864acad38b57615",
+    "03_实验与结果/results/bench/kws/autotile.json": "1503d4b060d77419eb259b1ea6f05630267c45ce8585c7ddd95cf1b7fdbc43a5",
+    "03_实验与结果/results/bench/kws/samples/manifest.json": "edcbf05fd04e9ea30a1b1c453eabb7d097a35ccc230f0687e9dd87773bbcef74",
+    "03_实验与结果/results/bench/kws/vmac_accumulator_probe.json": "87bf95e9ffd46cb150ddcf247dae72a131259ff3d67a3998e8342470767e2e78",
+    "01_设计源码/sw/kws/kws_runtime.c": "b156b60ab623360491dce54bafaa614642eea5c5b2b89ffaba9c03ac11ad2e25",
+    "01_设计源码/sw/kws/kws_bench.c": "c9efbc4ca350ea1a025704d1f5a117ab305a6ff3325a388af3da38d7e6386351",
+    "01_设计源码/sw/kws/kws_int8.c": "97387deff6b539a97cc6bfe61d81e8540edb0fad8a8ff043105d51b8d90ae022",
+    "02_验证与工具/tools/kws_data.py": "02065feb9c3b4fbbae259c9a7de14e6ca712d1bbdcfe089d2854600d9c4bcd12",
+    "02_验证与工具/tools/kws_model.py": "976b94df6f7668d9efa7521cafacdaf7a6f2111191d6b79c3fd90359f261e8da",
+    "02_验证与工具/tools/train_kws.py": "4fb5075a6ee233f6214b7cc3f620cbfac01d5f6d368d025b4da5dc6324663bd1",
+    "02_验证与工具/tools/kws_replay.py": "1e32e4b6d0110870fb94b5546cc8e4c3bcb5609d7b616e84f165b8af772b0e85",
+    "02_验证与工具/tools/kws_autotile_check.py": "148ef23767de5b6ff510ca4ac77a89ee389db18675a28599a7cb843430638a3b"
+  },
+  "rtl_sha256": {
+    "epv32_alu.v": "a5ddcc35bbd676b02fd1cb0efbc0afcd2513fbcdee5d3517cdaa8636d96a89ae",
+    "epv32_assert_core.vh": "e79bca325a42cfc5c5e57887f879cf84c92040a7cb100a2d0ae4a24a05056dd2",
+    "epv32_assert_epv.vh": "7a375a09b4c8cf0e058237aeae33d3d966d1c3b3a3f21fc3d7be277fd123541e",
+    "epv32_core.v": "90f32e2e57d3c608aa641d9d997103654cb7b9bf4a030a2394bebdbe7275b2af",
+    "epv32_csr.v": "0fb7f17946382d1ce239dae49ab2e4679335c541b14c3df9bb6709463fe250be",
+    "epv32_defs.vh": "a9ae4c7a81329ae3e009da7fe59498d82ff03b5792ffdee26868c18d75cb043d",
+    "epv32_epv.v": "f9b69235266d117b4f4448413f8820c3dbbd5b3334aaca60d76dfb86382d29ef",
+    "epv32_muldiv.v": "85c414139faa7edf6984314210e5c0987079d87b9733837e01882486aad6d44a",
+    "epv32_ram.v": "9f200d0d3f01ae1ab5eb692a28857131ed30f984a157a8481af1253830f0f64f",
+    "epv32_rf.v": "ab5b9e94b0167f3a6ec5f56733e0dfb9c73cde16007d11409a29c8d5e46fe989",
+    "epv32_soc.v": "5a8e8cc205434fa34b7ccfd6f68f885fd8ac570aadf6ca4cf83b350642bdaf5c",
+    "synth_wrappers.v": "b0c2929316b6523e3ad3a27de70472ccd73b45ff0edcda44da6120e8b561fde2"
+  },
+  "sim_sha256": "a5925722f4abfbb40e2011f1d2bca2eac687ba184c8aa4cd9c0e0a4555811cac",
+  "caveats": [
+    "Weights are deterministic and untrained.",
+    "The 16 mini WAVs are not the official v0.02 split and were not used for remote training.",
+    "No silence/background/unknown smoke audio: acoustic false-alarm rate is null.",
+    "Use the 16 clips to compare numerical outputs. Official-set accuracy requires a trained checkpoint."
+  ],
+  "gate_problems": [],
+  "gate": "PASS"
+}

@@ -1,0 +1,24 @@
+{
+  "clock_mhz": 30.30303,
+  "input_size": 8,
+  "compared": true,
+  "prediction": 9,
+  "scores": [
+    13,
+    29,
+    -35,
+    -16,
+    -32,
+    -18,
+    -53,
+    -19,
+    12,
+    32
+  ],
+  "autotile_cycles": 44381,
+  "autotile_layers": [
+    21019,
+    22891,
+    471
+  ]
+}

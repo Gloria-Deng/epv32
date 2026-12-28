@@ -1,0 +1,21 @@
+scenario,effective_box_count,metric,variant,images,pairs,sequential_images,batch_images,classification_calls,locator_forwards,sequential_classification_calls,batch_classification_calls,sequential_locator_forwards,batch_locator_forwards,sequential_median_ms,sequential_p95_ms,batch_median_ms,batch_p95_ms,batch_minus_sequential_median_ms,batch_faster_pairs,comparison_status,note
+多框,0,整请求,,7,21,7,7,,,21,21,21,21,16.770599992014468,20.089900004677474,12.717299978248775,18.12620006967336,-5.7487000012770295,14,paired,有效框数按 signature 统计，分类次数另列
+多框,0,板端提交,,7,21,7,7,,,21,21,21,21,4.045800073072314,4.613999975845218,4.049899987876415,4.854299942962825,0.033800024539232254,9,paired,有效框数按 signature 统计，分类次数另列
+多框,1,整请求,,0,0,0,0,,,0,0,0,0,,,,,,0,paired,有效框数按 signature 统计，分类次数另列
+多框,1,板端提交,,0,0,0,0,,,0,0,0,0,,,,,,0,paired,有效框数按 signature 统计，分类次数另列
+多框,2,整请求,,2,6,2,2,,,12,12,6,6,20.603799959644675,23.68609997211024,15.265349997207522,24.87759996438399,-7.102149946149439,4,paired,有效框数按 signature 统计，分类次数另列
+多框,2,板端提交,,2,6,2,2,,,12,12,6,6,7.961749972309917,8.762250014115125,6.631550029851496,7.000300043728203,-1.2990499380975962,6,paired,有效框数按 signature 统计，分类次数另列
+多框,3,整请求,,3,9,3,3,,,27,27,9,9,27.40519994404167,51.01483999751507,18.41949997469783,24.546299991197884,-9.317200048826635,7,paired,有效框数按 signature 统计，分类次数另列
+多框,3,板端提交,,3,9,3,3,,,27,27,9,9,11.66780001949519,37.57137998472898,9.321099962107837,9.404880017973483,-2.312099910341203,9,paired,有效框数按 signature 统计，分类次数另列
+连续不同图，单框设置,0,整请求,,0,0,0,0,,,0,0,0,0,,,,,,0,paired,有效框数按 signature 统计，分类次数另列
+连续不同图，单框设置,0,板端提交,,0,0,0,0,,,0,0,0,0,,,,,,0,paired,有效框数按 signature 统计，分类次数另列
+连续不同图，单框设置,1,整请求,,0,0,0,0,,,0,0,0,0,,,,,,0,paired,有效框数按 signature 统计，分类次数另列
+连续不同图，单框设置,1,板端提交,,0,0,0,0,,,0,0,0,0,,,,,,0,paired,有效框数按 signature 统计，分类次数另列
+同图立即重复,0,整请求,,0,0,0,0,,,0,0,0,0,,,,,,0,paired,有效框数按 signature 统计，分类次数另列
+同图立即重复,0,板端提交,,0,0,0,0,,,0,0,0,0,,,,,,0,paired,有效框数按 signature 统计，分类次数另列
+同图立即重复,1,整请求,,0,0,0,0,,,0,0,0,0,,,,,,0,paired,有效框数按 signature 统计，分类次数另列
+同图立即重复,1,板端提交,,0,0,0,0,,,0,0,0,0,,,,,,0,paired,有效框数按 signature 统计，分类次数另列
+关键词切换（单列，不比较）,3,整请求,new_sequential,1,,1,,3,1,,,,,25.759499985724688,25.759499985724688,,,,,not_comparable,"sequential is the first image after the keyword; batch follows sequential on the same board, so this pair cannot compare keyword-switch latency"
+关键词切换（单列，不比较）,3,板端提交,new_sequential,1,,1,,3,1,,,,,11.724099982529879,11.724099982529879,,,,,not_comparable,"sequential is the first image after the keyword; batch follows sequential on the same board, so this pair cannot compare keyword-switch latency"
+关键词切换（单列，不比较）,3,整请求,new_batch,1,,,1,3,1,,,,,,,18.527799984440207,18.527799984440207,,,not_comparable,"sequential is the first image after the keyword; batch follows sequential on the same board, so this pair cannot compare keyword-switch latency"
+关键词切换（单列，不比较）,3,板端提交,new_batch,1,,,1,3,1,,,,,,,9.047799976542592,9.047799976542592,,,not_comparable,"sequential is the first image after the keyword; batch follows sequential on the same board, so this pair cannot compare keyword-switch latency"

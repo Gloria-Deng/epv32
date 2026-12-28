@@ -1,0 +1,7 @@
+meeting,microphone,targets,has_window,classifier_first,classifier_top_three,eligible_without_holdoff,current_hits,misses_after_holdoff_or_rearm
+EN2001b,Mix-Headset,24,24,15,22,3,3,0
+EN2001b,Array1-01,24,24,14,24,2,2,0
+EN2004a,Mix-Headset,19,18,11,17,0,0,0
+EN2004a,Array1-01,19,18,11,15,0,0,0
+EN2002a,Mix-Headset,10,10,3,9,0,0,0
+EN2002a,Array1-01,10,10,3,9,0,0,0

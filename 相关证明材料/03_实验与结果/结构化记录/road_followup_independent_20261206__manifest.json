@@ -1,0 +1,37 @@
+{
+  "purpose": "Photo/date-disjoint validation for road follow-up experiments; no detector or classifier has been run by this script.",
+  "sources": {
+    "mio": {
+      "frames": 108,
+      "targets": 108,
+      "car": 54,
+      "truck": 54,
+      "dates": [
+        "unknown"
+      ]
+    },
+    "traffic": {
+      "frames": 44,
+      "targets": 74,
+      "car": 44,
+      "truck": 30,
+      "dates": [
+        "2023-10-27",
+        "2023-11-01"
+      ]
+    }
+  },
+  "frames": 152,
+  "targets": 182,
+  "classes": {
+    "car": 98,
+    "truck": 84
+  },
+  "photo_overlap_with_road333": 0,
+  "independence_limit": "TrafficNight uses dates 2023-10-27 and 2023-11-01, disjoint from the 333-target held dates. MIO has no camera/sequence metadata; its 108 dev photos are photo-disjoint only.",
+  "mio_tar": "G:\\我的云端硬盘\\CIE高校\\01_复现数据\\公开图像原始包\\epv32_vehicle_resolution_router_20261205\\mio-official.tar",
+  "mio_tar_sha256": "0801d0ee34e7fb211945cd5ef836551efadac3a1ec876b126608ec5fbe7fab64",
+  "traffic_photos_csv_sha256": "def59c65fdd5ef88eb9b4ddc7ec9922922564bb5228c1b29394f742290e45695",
+  "traffic_splits_sha256": "4a9118a78674c4d51f803e86d9a273a70d78d8a0aefda1feb4a96400afe74121",
+  "mio_splits_sha256": "6b075d1acee238f25a940cd302e87edc1783d47a36b6590b3ef6b2cb8b32a707"
+}

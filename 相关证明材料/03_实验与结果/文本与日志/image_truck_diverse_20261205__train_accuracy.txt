@@ -1,0 +1,8 @@
+baseline_audit {"total": 986, "sources": {"cifar": 321, "cifar102": 248, "stl": 150, "coco": 94, "coco_new": 90, "bdd": 39, "visdrone": 23, "uavdt": 19, "drone": 2}, "classes": {"1": 201, "2": 59, "3": 69}}
+{"seed": 20261442, "mode": "accuracy", "epoch": 1, "loss": 88.90818767547607, "projected_batches": 20, "fallback_batches": 0, "accuracy_rejects": 40, "audit_total": 986, "max_positive_projection": 1.1554495138454968e-08}
+BN_FOLD_MAX_ABS_DEV 6.217e-15
+WROTE cifar_int8.h 213669 bytes
+{"seed": 20261442, "mode": "accuracy", "epoch": 2, "loss": 89.54799880981446, "projected_batches": 22, "fallback_batches": 0, "accuracy_rejects": 40, "audit_total": 986, "max_positive_projection": 1.009199657175941e-08}
+{"seed": 20261442, "mode": "accuracy", "epoch": 3, "loss": 89.28825073242187, "projected_batches": 23, "fallback_batches": 0, "accuracy_rejects": 39, "audit_total": 992, "max_positive_projection": 9.16790288130187e-09}
+BN_FOLD_MAX_ABS_DEV 8.882e-15
+WROTE cifar_int8.h 213665 bytes

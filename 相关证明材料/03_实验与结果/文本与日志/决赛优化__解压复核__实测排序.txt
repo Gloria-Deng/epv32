@@ -1,0 +1,6 @@
+{'layer': '1', 'rule': 'hit fraction', 'predicted': '6x3|3x6|6x2|2x6|3x3', 'fastest': '6x3', 'cycles': 11969, 'extra_min': 0, 'extra_max': 556, 'excess_pct_max': 4.6453}
+{'layer': '1', 'rule': 'fewest reads', 'predicted': '6x3|3x6', 'fastest': '6x3', 'cycles': 11969, 'extra_min': 0, 'extra_max': 293, 'excess_pct_max': 2.448}
+{'layer': '1', 'rule': 'AutoTile', 'predicted': '6x3', 'fastest': '6x3', 'cycles': 11969, 'extra_min': 0, 'extra_max': 0, 'excess_pct_max': 0.0}
+{'layer': '2', 'rule': 'hit fraction', 'predicted': '4x2', 'fastest': '4x4', 'cycles': 18720, 'extra_min': 875, 'extra_max': 875, 'excess_pct_max': 4.6741}
+{'layer': '2', 'rule': 'fewest reads', 'predicted': '4x4', 'fastest': '4x4', 'cycles': 18720, 'extra_min': 0, 'extra_max': 0, 'excess_pct_max': 0.0}
+{'layer': '2', 'rule': 'AutoTile', 'predicted': '4x4', 'fastest': '4x4', 'cycles': 18720, 'extra_min': 0, 'extra_max': 0, 'excess_pct_max': 0.0}

@@ -1,0 +1,23 @@
+{
+  "target": "image10_wbuf36_resident_30mhz",
+  "weight_buffer_target": "current10_resident",
+  "prefer_resident": true,
+  "input_size": 10,
+  "reference_model": "03_实验与结果/results/bench/cifar10x10_20261204",
+  "image_model": "image10",
+  "ranges": [
+    {
+      "base": "0x80002BAC",
+      "end_exclusive": "0x800034AC",
+      "bytes": 2304
+    },
+    {
+      "base": "0x800034BC",
+      "end_exclusive": "0x80003DBC",
+      "bytes": 2304
+    }
+  ],
+  "bit_sha256": "e33cc68e5a1f1025610161c8e2695903e020c1530aec77bdfb24095914fc6d1c",
+  "resident_sha256": "cc7913dca2ae60bda36c66dcf8a054e4ff1cb59c5d2ce743dbc4d558bbb02e14",
+  "source_summary": "03_实验与结果/results/bench/night_road_next10/day14_resident_weight_buffer/summary.json"
+}

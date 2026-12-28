@@ -1,0 +1,3 @@
+windows=758, covered_seconds=190.250000, triggers=25, crossing_recordings=14
+sentences_with_trigger=23/32
+word_hits=23/33, aligned_clips=32/32, unmatched_triggers_in_aligned_clips=2

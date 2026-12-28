@@ -1,0 +1,41 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>同一辆皮卡的三次分类</title><style>
+*{box-sizing:border-box}body{font:16px/1.6 "Microsoft YaHei",sans-serif;background:#f2f5f5;color:#0c293e;margin:0 auto;padding:2vw 3vw;max-width:1680px}
+header{color:#006957;font-weight:700;letter-spacing:1px}h1{font-size:clamp(24px,2.4vw,38px);margin:.28em 0}
+h2{font-size:clamp(16px,1.4vw,24px);display:flex;justify-content:space-between;margin:0 0 10px}span{color:#a14412}
+main{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+section{background:white;border-top:4px solid #006957;padding:16px}section:last-child{border-color:#b96c22}
+svg,img{display:block;width:100%;overflow:hidden}img{image-rendering:pixelated}figure{margin:0;text-align:center}
+div{display:grid;grid-template-columns:2fr 1fr;align-items:end;gap:12px}
+p,figcaption{font-size:clamp(13px,1.05vw,17px);margin:10px 0}figcaption{margin-bottom:0;color:#415b70}
+.scores{font:clamp(12px,1vw,16px)/1.6 Consolas,"Microsoft YaHei",sans-serif;padding-top:10px;border-top:1px solid #ccd7da}
+footer{margin-top:15px}a{color:#006957} @media(max-width:950px){main{grid-template-columns:1fr}body{max-width:630px}}
+@media(min-width:951px){body{padding:1vw 3vw .3vw}h1{margin:0}p,figcaption{margin-top:5px;margin-bottom:5px}footer{font-size:clamp(13px,1.05vw,17px);margin-top:8px}section{padding:12px 16px 6px}h2{margin-bottom:5px}}
+@media print{body{background:white;padding:0}main{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style><header>EPV32　/　BDD100K MOT　/　015b88d3 · 第 50 帧　/　12×12 单遍实板</header>
+<h1>框住了同一辆皮卡，为什么仍然判成猫？</h1>
+<p>前两次原图和坐标相同，板上输入与分数逐项一致。第三次直接给出标注框，输入发生变化，最高分仍属于猫。</p>
+<main><section>
+<h2>自动框<span>猫　-7 分</span></h2>
+<svg viewBox="0 0 1280 720" role="img" aria-label="原图和自动框"><image href="../../bench/night_road_next10/day18_same_segment_night_closure/data/batch1_5segs/frames/015b88d3-48cc2dc4/0000049.jpg" width="1280" height="720"/><rect x="368.159296314533" y="308.56190779759334" width="275.7475958017202" height="161.20440286489634" fill="none" stroke="#52fae1" stroke-width="4"/></svg>
+<p>与标注框的交并比 <b>0.881</b>　整图 <b>34,784</b> 周期</p>
+<div><figure><svg viewBox="335.0695848183265 291.47067528886066 341.92701879413295 195.38686788236168" role="img" aria-label="原图采样区域"><image href="../../bench/night_road_next10/day18_same_segment_night_closure/data/batch1_5segs/frames/015b88d3-48cc2dc4/0000049.jpg" width="1280" height="720"/></svg><figcaption>原图取景范围</figcaption></figure>
+<figure><img alt="12 乘 12 整数输入预览" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAwAAAAMCAIAAADZF8uwAAABfklEQVR4nBXRTW/TQBSF4XvvzMTxZ2M7NpgYopKAQKiAxJp/zoYdYsMCiY+QVII0qlIciknssWvPDPKzfzfnYBROHEuMGGt6o4wxhpgQvufnD7M09Nu7VsqWA1CvwQAoA0jc99yny8eeZ188f7berLfbq8ARnDNGRMBYOg0Xi0d5nkVB+PX7lygKgr0dhcGTPMTF+fk8m07joDOUpPdW6x+vXr6o62YkeJ7G97Ps86eP/O2bi1+73eby5219Z11ux2P73fsPs9kD37WX85kTnFWy4Vf7w+FYF4eTI4Q81fVRvl7OI985VtXq26oo5eG25Lvra0RkDJFT37YTzy3KEkA7gq022/hfVdWS//lbGgPEkBPFvmuUuvld1Keya5sgSUl3lWwxS2IAQARChAEBoeBcNm0yDS2Le66NSTihASIxyxJcCKVU32vAIer6XinFO6VQKxz0WnVAxBgDRKOH+W3bsUaCaw29Gv7gjJwzHwCFNdrfFLY91lprU0sJ/wHJXK916awpLAAAAABJRU5ErkJggg=="><figcaption>12×12 输入</figcaption></figure></div>
+<p class="scores">十类分数　-42 -13 -24 -7 -9 -25 -26 -24 -32 -25</p>
+</section><section>
+<h2>原坐标重放<span>猫　-7 分</span></h2>
+<svg viewBox="0 0 1280 720" role="img" aria-label="原图和原坐标重放"><image href="../../bench/night_road_next10/day18_same_segment_night_closure/data/batch1_5segs/frames/015b88d3-48cc2dc4/0000049.jpg" width="1280" height="720"/><rect x="368.159296314533" y="308.56190779759334" width="275.7475958017202" height="161.20440286489634" fill="none" stroke="#52fae1" stroke-width="4"/></svg>
+<p>与标注框的交并比 <b>0.881</b>　整图 <b>34,784</b> 周期</p>
+<div><figure><svg viewBox="335.0695848183265 291.47067528886066 341.92701879413295 195.38686788236168" role="img" aria-label="原图采样区域"><image href="../../bench/night_road_next10/day18_same_segment_night_closure/data/batch1_5segs/frames/015b88d3-48cc2dc4/0000049.jpg" width="1280" height="720"/></svg><figcaption>原图取景范围</figcaption></figure>
+<figure><img alt="12 乘 12 整数输入预览" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAwAAAAMCAIAAADZF8uwAAABfklEQVR4nBXRTW/TQBSF4XvvzMTxZ2M7NpgYopKAQKiAxJp/zoYdYsMCiY+QVII0qlIciknssWvPDPKzfzfnYBROHEuMGGt6o4wxhpgQvufnD7M09Nu7VsqWA1CvwQAoA0jc99yny8eeZ188f7berLfbq8ARnDNGRMBYOg0Xi0d5nkVB+PX7lygKgr0dhcGTPMTF+fk8m07joDOUpPdW6x+vXr6o62YkeJ7G97Ps86eP/O2bi1+73eby5219Z11ux2P73fsPs9kD37WX85kTnFWy4Vf7w+FYF4eTI4Q81fVRvl7OI985VtXq26oo5eG25Lvra0RkDJFT37YTzy3KEkA7gq022/hfVdWS//lbGgPEkBPFvmuUuvld1Keya5sgSUl3lWwxS2IAQARChAEBoeBcNm0yDS2Le66NSTihASIxyxJcCKVU32vAIer6XinFO6VQKxz0WnVAxBgDRKOH+W3bsUaCaw29Gv7gjJwzHwCFNdrfFLY91lprU0sJ/wHJXK916awpLAAAAABJRU5ErkJggg=="><figcaption>12×12 输入</figcaption></figure></div>
+<p class="scores">十类分数　-42 -13 -24 -7 -9 -25 -26 -24 -32 -25</p>
+</section><section>
+<h2>人工标注框<span>猫　-11 分</span></h2>
+<svg viewBox="0 0 1280 720" role="img" aria-label="原图和人工标注框"><image href="../../bench/night_road_next10/day18_same_segment_night_closure/data/batch1_5segs/frames/015b88d3-48cc2dc4/0000049.jpg" width="1280" height="720"/><rect x="357.37609329446065" y="313.8192419825073" width="287.5801749271138" height="164.7813411078717" fill="none" stroke="#ffc66a" stroke-width="4"/></svg>
+<p>与标注框的交并比 <b>1.000</b>　整图 <b>34,786</b> 周期</p>
+<div><figure><svg viewBox="322.86647230320693 294.32436484798 356.599416909621 203.77109537692638" role="img" aria-label="原图采样区域"><image href="../../bench/night_road_next10/day18_same_segment_night_closure/data/batch1_5segs/frames/015b88d3-48cc2dc4/0000049.jpg" width="1280" height="720"/></svg><figcaption>原图取景范围</figcaption></figure>
+<figure><img alt="12 乘 12 整数输入预览" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAwAAAAMCAIAAADZF8uwAAABf0lEQVR4nBWRSW/TUBRG731Dnv08JHadKK4dQoipKFLFgi1/nQ0rxIIFiKGokFYJUt2mKLPt5A3IZ/0tjr6DcdSTgncorZXV1lpLKOeBH+SjdBAFzbGpqoYBEGXAAmgLSFjgexfFC993ry5f3fy+mc8XoeSMUUoIAUoHSTSdPsvzNA6jH9ff4zgMSzeOwpd5hMVkkg+TdNDdHyHpJ39u715fFlV9dIQYDeI0y75+/sjevb2a/b2//jV72jXS9yml7z98ys6Hva5fjM+F5+8PNVvcL401j5uKA2n2e0vom1GWDpPVZvvzy7fb+cO/1RYvJs89zy0fn6TrAECHUUA8871hIGbrejLOdpslW2+3q/UG0FY1SMHtyRoLa9wtyrKYjimqQ33EtH+GAIQgIRSgXVgARKK0ltJxBE/iEPtRj7QgEioEZ5xrrZUygIgAJ6W01uykNRqNLcroExBCaatlTXu/60rR4cwYULrtwSiR3QAAueiUD0vXdYwxxh6qCv4DBrmpPgRrofEAAAAASUVORK5CYII="><figcaption>12×12 输入</figcaption></figure></div>
+<p class="scores">十类分数　-39 -12 -27 -11 -14 -27 -25 -22 -26 -20</p>
+</section></main>
+<footer>取景按长边的 1.24 倍计算。放大区域与周围画面合成 32×32，再缩至 12×12。十类顺序为飞机、汽车、鸟、猫、鹿、狗、青蛙、马、船、卡车。
+<p>这次仅调整定位无法纠正分类。缩小和模型各自影响多少，还需单独比较。　<a href="road-replay.csv">查看 69 次实板结果</a>　<a href="README.md">返回使用测量</a></p></footer></html>

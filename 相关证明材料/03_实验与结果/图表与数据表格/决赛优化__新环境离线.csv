@@ -1,0 +1,7 @@
+﻿action,live,model,program,written_bytes,request_id,clock_mhz,layers,kernel_cycles,image_cycles,speech_cycles,scores,source,api_ms
+connect,False,image10,offline-verified-reference,,,30.303,,,,,,,5.401
+image,False,,,,,,,,,,"[-21, -23, -24, 11, -25, -3, -30, -45, 7, -32]",,193.203
+keyword,False,,,,,,,,,,"[0, -3, -13, -7, -8, -4, -8, -5, -5, -8, -19, -1]",down/004ae714_nohash_0.wav,14.806
+image,False,,,,,,,,,,"[-21, -23, -24, 11, -25, -3, -30, -45, 7, -32]",,3.521
+0,False,,,,,,,,,,"[-21, -23, -24, 11, -25, -3, -30, -45, 7, -32]",,5.459
+road,False,,,,,,,,,,"[-30, -17, -9, -13, -24, -20, -43, -10, -47, -32]",夜间皮卡与多车路口 (BDD 00313a01-0000031),397.788

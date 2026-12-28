@@ -1,0 +1,6 @@
+model,epoch,balanced_correct,single_correct,threshold,validation_repeated
+init2_teacher,10,2512,2439,8,2004
+init2_control,10,2501,2416,9,2110
+init1_control,10,2485,2471,9,2073
+init1_teacher,10,2462,2441,8,2003
+released,,2494,2440,10,2152

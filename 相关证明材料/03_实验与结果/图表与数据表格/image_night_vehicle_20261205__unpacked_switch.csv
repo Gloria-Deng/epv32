@@ -1,0 +1,8 @@
+workflow,view,input,label,cycles,scores
+before,marked,DJI_20231028211351_0217_V.JPG,automobile,48939,-34 9 -15 -36 -16 -37 -12 -42 -45 8
+switch,marked,DJI_20231028211351_0217_V.JPG,truck,48935,-26 11 -11 -35 -16 -37 -11 -37 -32 12
+switch,speech,004ae714_nohash_0.wav,yes,39196,-9 -8 0 -4 -14 -17 -5 -8 -9 2 -19 -3
+switch,marked,DJI_20231028211351_0217_V.JPG,truck,48935,-26 11 -11 -35 -16 -37 -11 -37 -32 12
+auto_switch,night_locator_640,DJI_0007-39_jpg.rf.6e3dc715fd133d3e3fc64a7e4ebee08a.jpg,truck,48931,-40 5 -27 -21 -8 -17 -14 -22 -46 11
+auto_switch,speech,004ae714_nohash_0.wav,yes,39196,-9 -8 0 -4 -14 -17 -5 -8 -9 2 -19 -3
+auto_switch,night_locator_640,DJI_20231028204745_0016_V.JPG,truck,48933,-48 -3 -22 -24 -22 -26 -28 -21 -63 4

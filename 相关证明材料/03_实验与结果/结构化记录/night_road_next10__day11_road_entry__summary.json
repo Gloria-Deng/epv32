@@ -1,0 +1,257 @@
+{
+  "normal_entry_uses_same_class": true,
+  "frames": 152,
+  "targets": 182,
+  "requests": 304,
+  "archive_pixels_matches": 152,
+  "archive_pixels_checks": 152,
+  "archive_scores_matches": 152,
+  "archive_scores_checks": 152,
+  "archive_box_matches": 152,
+  "archive_box_checks": 152,
+  "metrics": {
+    "all": {
+      "targets": 182,
+      "with_suitable_candidate": 56,
+      "selected": 37,
+      "selected_and_correct": 10,
+      "selected_another": 30,
+      "returned_full_image": 80
+    },
+    "mio": {
+      "targets": 108,
+      "with_suitable_candidate": 47,
+      "selected": 32,
+      "selected_and_correct": 10,
+      "selected_another": 14,
+      "returned_full_image": 36
+    },
+    "traffic": {
+      "targets": 74,
+      "with_suitable_candidate": 9,
+      "selected": 5,
+      "selected_and_correct": 0,
+      "selected_another": 16,
+      "returned_full_image": 44
+    }
+  },
+  "timing": {
+    "first/all": {
+      "samples": 152,
+      "input_ready_ms": {
+        "median": 15.407700033392757,
+        "p95": 68.51805992191656
+      },
+      "local_total_ms": {
+        "median": 16.107299947179854,
+        "p95": 69.34367002104409
+      },
+      "classifier_ms": {
+        "median": 0.712399953044951,
+        "p95": 0.9703650022856889
+      },
+      "read_decode_ms": {
+        "median": 1.8869999912567437,
+        "p95": 30.44372005970217
+      },
+      "input_prepare_ms": {
+        "median": 3.394200000911951,
+        "p95": 27.513864974025633
+      },
+      "locate_ms": {
+        "median": 9.76454996271059,
+        "p95": 11.514854989945887
+      },
+      "crop_ms": {
+        "median": 0.3086499636992812,
+        "p95": 0.7501150073949248
+      },
+      "quantize_ms": {
+        "median": 0.07810001261532307,
+        "p95": 0.13041506172157824
+      }
+    },
+    "first/mio": {
+      "samples": 108,
+      "input_ready_ms": {
+        "median": 14.982699940446764,
+        "p95": 17.035430000396442
+      },
+      "local_total_ms": {
+        "median": 15.668349980842322,
+        "p95": 17.781840055249628
+      },
+      "classifier_ms": {
+        "median": 0.7153999758884311,
+        "p95": 0.8833199797663834
+      },
+      "read_decode_ms": {
+        "median": 1.7576499376446009,
+        "p95": 2.2442299756221473
+      },
+      "input_prepare_ms": {
+        "median": 3.1608500285074115,
+        "p95": 4.054919996997341
+      },
+      "locate_ms": {
+        "median": 9.650599968153983,
+        "p95": 10.882629943080246
+      },
+      "crop_ms": {
+        "median": 0.34010002855211496,
+        "p95": 0.7568849832750856
+      },
+      "quantize_ms": {
+        "median": 0.07770000956952572,
+        "p95": 0.1305550627876073
+      }
+    },
+    "first/traffic": {
+      "samples": 44,
+      "input_ready_ms": {
+        "median": 66.17994996486232,
+        "p95": 71.85361005249433
+      },
+      "local_total_ms": {
+        "median": 66.89140002708882,
+        "p95": 72.5646349368617
+      },
+      "classifier_ms": {
+        "median": 0.7110000005923212,
+        "p95": 0.9788400202523917
+      },
+      "read_decode_ms": {
+        "median": 28.815199970267713,
+        "p95": 31.350805005058646
+      },
+      "input_prepare_ms": {
+        "median": 26.803750020917505,
+        "p95": 28.53326498880051
+      },
+      "locate_ms": {
+        "median": 9.930700063705444,
+        "p95": 11.805849993834272
+      },
+      "crop_ms": {
+        "median": 0.058999983593821526,
+        "p95": 0.6964999483898282
+      },
+      "quantize_ms": {
+        "median": 0.07964996621012688,
+        "p95": 0.1257000432815403
+      }
+    },
+    "duplicate/all": {
+      "samples": 152,
+      "input_ready_ms": {
+        "median": 10.350900003686547,
+        "p95": 12.197105051018298
+      },
+      "local_total_ms": {
+        "median": 11.096750036813319,
+        "p95": 12.927409983240066
+      },
+      "classifier_ms": {
+        "median": 0.7185499998740852,
+        "p95": 0.9673599794041364
+      },
+      "read_decode_ms": {
+        "median": 0.08994998643174767,
+        "p95": 0.599070021416992
+      },
+      "input_prepare_ms": {
+        "median": 0.001300009898841381,
+        "p95": 0.0033900258131325223
+      },
+      "locate_ms": {
+        "median": 9.758949978277087,
+        "p95": 11.350109963677822
+      },
+      "crop_ms": {
+        "median": 0.30040007550269365,
+        "p95": 0.7472099852748215
+      },
+      "quantize_ms": {
+        "median": 0.0734499772079289,
+        "p95": 0.12606996460817751
+      }
+    },
+    "duplicate/mio": {
+      "samples": 108,
+      "input_ready_ms": {
+        "median": 10.169400018639863,
+        "p95": 11.788190045626834
+      },
+      "local_total_ms": {
+        "median": 10.896600026171654,
+        "p95": 12.513340020086616
+      },
+      "classifier_ms": {
+        "median": 0.70905004395172,
+        "p95": 0.9233950171619647
+      },
+      "read_decode_ms": {
+        "median": 0.07940002251416445,
+        "p95": 0.13522998197004196
+      },
+      "input_prepare_ms": {
+        "median": 0.001300009898841381,
+        "p95": 0.003664952237159013
+      },
+      "locate_ms": {
+        "median": 9.687250014394522,
+        "p95": 11.166059965034947
+      },
+      "crop_ms": {
+        "median": 0.312149990350008,
+        "p95": 0.7540449616499244
+      },
+      "quantize_ms": {
+        "median": 0.07219996768981218,
+        "p95": 0.14464997802861027
+      }
+    },
+    "duplicate/traffic": {
+      "samples": 44,
+      "input_ready_ms": {
+        "median": 10.955350007861853,
+        "p95": 12.774369993712753
+      },
+      "local_total_ms": {
+        "median": 11.660250020213425,
+        "p95": 13.56208497309126
+      },
+      "classifier_ms": {
+        "median": 0.7400500471703708,
+        "p95": 1.0314750717952847
+      },
+      "read_decode_ms": {
+        "median": 0.5439000087790191,
+        "p95": 0.6668199726846069
+      },
+      "input_prepare_ms": {
+        "median": 0.001400010660290718,
+        "p95": 0.0018850143533200028
+      },
+      "locate_ms": {
+        "median": 10.083750006742775,
+        "p95": 11.937215010402724
+      },
+      "crop_ms": {
+        "median": 0.046850007493048906,
+        "p95": 0.6760700256563723
+      },
+      "quantize_ms": {
+        "median": 0.07474998710677028,
+        "p95": 0.09437492117285728
+      }
+    }
+  },
+  "timing_scope": "Each first and duplicate is an actual call to RoadPreparation.prepare followed by the local integer classifier. No stage is subtracted. Model initialization is excluded and measured separately.",
+  "initialization_seconds": 0.2784240000182763,
+  "locator": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\image_vehicle_locator_20261205\\yolox_nano.onnx",
+  "locator_sha256": "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d",
+  "classifier": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\image_cifar102_adaptation_20261205\\vehicle_selected",
+  "classifier_sha256": "442c23ab4becdb48a8fe67fa1dd6f38236621e5b6a9566e91544c2428916ef7c",
+  "script_sha256": "f49f7451ff88ee88671c3a5542100e25f50d4bbc593d51cc34b9e2af7faa490d"
+}

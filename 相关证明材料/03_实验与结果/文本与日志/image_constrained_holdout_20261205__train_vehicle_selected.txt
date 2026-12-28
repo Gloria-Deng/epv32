@@ -1,0 +1,10 @@
+{"seed": 20261310, "epoch": 1, "loss": 1.3651463985443115}
+{"seed": 20261310, "epoch": 2, "loss": 1.44808828830719}
+{"seed": 20261310, "epoch": 3, "loss": 1.5549182891845703}
+BN_FOLD_MAX_ABS_DEV 6.217e-15
+WROTE cifar_int8.h 213671 bytes
+{"seed": 20261310, "epoch": 4, "loss": 1.6619592905044556}
+{"seed": 20261310, "epoch": 5, "loss": 1.3911737203598022}
+{"seed": 20261310, "epoch": 6, "loss": 1.5582207441329956}
+BN_FOLD_MAX_ABS_DEV 6.217e-15
+WROTE cifar_int8.h 213667 bytes

@@ -1,0 +1,34 @@
+diff --git a/rtl/epv32_core.v b/results/bench/night_road_next10/day14_resident_weight_buffer/rtl/epv32_core.v
+index 216e5c0..2b9cf8b 100644
+--- a/rtl/epv32_core.v
++++ b/results/bench/night_road_next10/day14_resident_weight_buffer/rtl/epv32_core.v
+@@ -45,7 +45,15 @@ module epv32_core #(
+   /* DSE 微架构参数：只改变吞吐/实现，不进入 ISA、编码或 vcfg。 */
+   parameter DOT_LANES  = 16,
+   parameter REQ_LANES  = 4,
+-  parameter MUL_IMPL   = "dsp"
++  parameter MUL_IMPL   = "dsp",
++  parameter [31:0] WBUF0_BASE = 32'd0,
++  parameter [31:0] WBUF0_END = 32'd0,
++  parameter [31:0] WBUF1_BASE = 32'd0,
++  parameter [31:0] WBUF1_END = 32'd0,
++  parameter [31:0] WBUF2_BASE = 32'd0,
++  parameter [31:0] WBUF2_END = 32'd0,
++  parameter [31:0] WBUF3_BASE = 32'd0,
++  parameter [31:0] WBUF3_END = 32'd0
+ )(
+   input  wire        clk,
+   input  wire        rst_n,
+@@ -560,7 +568,11 @@ module epv32_core #(
+   generate if (EPV_ENABLE != 0) begin : G_EPV
+   epv32_epv #(.MEM_SYNC(MEM_SYNC), .DOT_LANES(DOT_LANES),
+              .REQ_LANES(REQ_LANES), .MUL_IMPL(MUL_IMPL),
+-             .EPV_TMAC_ENABLE(EPV_TMAC_ENABLE)) u_epv (.clk(clk), .rst_n(rst_n),
++             .EPV_TMAC_ENABLE(EPV_TMAC_ENABLE),
++             .WBUF0_BASE(WBUF0_BASE), .WBUF0_END(WBUF0_END),
++             .WBUF1_BASE(WBUF1_BASE), .WBUF1_END(WBUF1_END),
++             .WBUF2_BASE(WBUF2_BASE), .WBUF2_END(WBUF2_END),
++              .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_epv (.clk(clk), .rst_n(rst_n),
+     .i_valid(idex_valid && idex_is_epv),
+     .i_is_c0(idex_opcode == `OP_CUSTOM0),
+     .i_f3(idex_f3), .i_f7(idex_f7), .i_rd(idex_rd), .i_rs1f(idex_rs1),

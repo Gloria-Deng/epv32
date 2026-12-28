@@ -1,0 +1,836 @@
+{
+  "frames": 152,
+  "targets": 182,
+  "variants": {
+    "formal_priority": {
+      "formal": {
+        "all": {
+          "targets": 182,
+          "suitable": 128,
+          "selected": 78,
+          "correct": 14,
+          "selected_another": 54,
+          "fallback": 24
+        },
+        "by_source": {
+          "mio": {
+            "targets": 108,
+            "suitable": 76,
+            "selected": 58,
+            "correct": 14,
+            "selected_another": 11,
+            "fallback": 22
+          },
+          "traffic": {
+            "targets": 74,
+            "suitable": 52,
+            "selected": 20,
+            "correct": 0,
+            "selected_another": 43,
+            "fallback": 2
+          }
+        },
+        "oracle_top2": {
+          "all": 17,
+          "by_source": {
+            "mio": 17,
+            "traffic": 0
+          }
+        },
+        "two_call_rule": {
+          "correct": 16,
+          "by_source": {
+            "mio": 16,
+            "traffic": 0
+          }
+        },
+        "second_call": {
+          "rule": "first prediction is neither automobile nor truck, and a second distinct vehicle exists",
+          "calls": 93,
+          "frames": 152,
+          "extra_ms_median": 0.5425000563263893,
+          "extra_ms_p95": 1.0081599932163952
+        }
+      },
+      "ordinary": {
+        "all": {
+          "targets": 182,
+          "suitable": 128,
+          "selected": 78,
+          "correct": 43,
+          "selected_another": 54,
+          "fallback": 24
+        },
+        "by_source": {
+          "mio": {
+            "targets": 108,
+            "suitable": 76,
+            "selected": 58,
+            "correct": 38,
+            "selected_another": 11,
+            "fallback": 22
+          },
+          "traffic": {
+            "targets": 74,
+            "suitable": 52,
+            "selected": 20,
+            "correct": 5,
+            "selected_another": 43,
+            "fallback": 2
+          }
+        },
+        "oracle_top2": {
+          "all": 47,
+          "by_source": {
+            "mio": 39,
+            "traffic": 8
+          }
+        },
+        "two_call_rule": {
+          "correct": 44,
+          "by_source": {
+            "mio": 38,
+            "traffic": 6
+          }
+        },
+        "second_call": {
+          "rule": "first prediction is neither automobile nor truck, and a second distinct vehicle exists",
+          "calls": 14,
+          "frames": 152,
+          "extra_ms_median": 0.313500058837235,
+          "extra_ms_p95": 0.41605996666476125
+        }
+      }
+    },
+    "threshold_first": {
+      "formal": {
+        "all": {
+          "targets": 182,
+          "suitable": 128,
+          "selected": 79,
+          "correct": 14,
+          "selected_another": 54,
+          "fallback": 17
+        },
+        "by_source": {
+          "mio": {
+            "targets": 108,
+            "suitable": 76,
+            "selected": 59,
+            "correct": 14,
+            "selected_another": 11,
+            "fallback": 17
+          },
+          "traffic": {
+            "targets": 74,
+            "suitable": 52,
+            "selected": 20,
+            "correct": 0,
+            "selected_another": 43,
+            "fallback": 0
+          }
+        },
+        "oracle_top2": {
+          "all": 17,
+          "by_source": {
+            "mio": 17,
+            "traffic": 0
+          }
+        },
+        "two_call_rule": {
+          "correct": 16,
+          "by_source": {
+            "mio": 16,
+            "traffic": 0
+          }
+        },
+        "second_call": {
+          "rule": "first prediction is neither automobile nor truck, and a second distinct vehicle exists",
+          "calls": 97,
+          "frames": 152,
+          "extra_ms_median": 0.5324999801814556,
+          "extra_ms_p95": 1.0053799720481036
+        }
+      },
+      "ordinary": {
+        "all": {
+          "targets": 182,
+          "suitable": 128,
+          "selected": 79,
+          "correct": 43,
+          "selected_another": 54,
+          "fallback": 17
+        },
+        "by_source": {
+          "mio": {
+            "targets": 108,
+            "suitable": 76,
+            "selected": 59,
+            "correct": 38,
+            "selected_another": 11,
+            "fallback": 17
+          },
+          "traffic": {
+            "targets": 74,
+            "suitable": 52,
+            "selected": 20,
+            "correct": 5,
+            "selected_another": 43,
+            "fallback": 0
+          }
+        },
+        "oracle_top2": {
+          "all": 47,
+          "by_source": {
+            "mio": 39,
+            "traffic": 8
+          }
+        },
+        "two_call_rule": {
+          "correct": 44,
+          "by_source": {
+            "mio": 38,
+            "traffic": 6
+          }
+        },
+        "second_call": {
+          "rule": "first prediction is neither automobile nor truck, and a second distinct vehicle exists",
+          "calls": 16,
+          "frames": 152,
+          "extra_ms_median": 0.313500058837235,
+          "extra_ms_p95": 0.40009996155276895
+        }
+      }
+    },
+    "merge_then_threshold": {
+      "formal": {
+        "all": {
+          "targets": 182,
+          "suitable": 128,
+          "selected": 78,
+          "correct": 14,
+          "selected_another": 54,
+          "fallback": 17
+        },
+        "by_source": {
+          "mio": {
+            "targets": 108,
+            "suitable": 76,
+            "selected": 58,
+            "correct": 14,
+            "selected_another": 11,
+            "fallback": 17
+          },
+          "traffic": {
+            "targets": 74,
+            "suitable": 52,
+            "selected": 20,
+            "correct": 0,
+            "selected_another": 43,
+            "fallback": 0
+          }
+        },
+        "oracle_top2": {
+          "all": 17,
+          "by_source": {
+            "mio": 17,
+            "traffic": 0
+          }
+        },
+        "two_call_rule": {
+          "correct": 14,
+          "by_source": {
+            "mio": 14,
+            "traffic": 0
+          }
+        },
+        "second_call": {
+          "rule": "first prediction is neither automobile nor truck, and a second distinct vehicle exists",
+          "calls": 71,
+          "frames": 152,
+          "extra_ms_median": 0.5480999825522304,
+          "extra_ms_p95": 1.0501500801183283
+        }
+      },
+      "ordinary": {
+        "all": {
+          "targets": 182,
+          "suitable": 128,
+          "selected": 78,
+          "correct": 43,
+          "selected_another": 54,
+          "fallback": 17
+        },
+        "by_source": {
+          "mio": {
+            "targets": 108,
+            "suitable": 76,
+            "selected": 58,
+            "correct": 38,
+            "selected_another": 11,
+            "fallback": 17
+          },
+          "traffic": {
+            "targets": 74,
+            "suitable": 52,
+            "selected": 20,
+            "correct": 5,
+            "selected_another": 43,
+            "fallback": 0
+          }
+        },
+        "oracle_top2": {
+          "all": 51,
+          "by_source": {
+            "mio": 43,
+            "traffic": 8
+          }
+        },
+        "two_call_rule": {
+          "correct": 43,
+          "by_source": {
+            "mio": 38,
+            "traffic": 5
+          }
+        },
+        "second_call": {
+          "rule": "first prediction is neither automobile nor truck, and a second distinct vehicle exists",
+          "calls": 14,
+          "frames": 152,
+          "extra_ms_median": 0.32349996035918593,
+          "extra_ms_p95": 0.5670000216923652
+        }
+      }
+    },
+    "threshold_then_merge": {
+      "formal": {
+        "all": {
+          "targets": 182,
+          "suitable": 128,
+          "selected": 79,
+          "correct": 14,
+          "selected_another": 54,
+          "fallback": 17
+        },
+        "by_source": {
+          "mio": {
+            "targets": 108,
+            "suitable": 76,
+            "selected": 59,
+            "correct": 14,
+            "selected_another": 11,
+            "fallback": 17
+          },
+          "traffic": {
+            "targets": 74,
+            "suitable": 52,
+            "selected": 20,
+            "correct": 0,
+            "selected_another": 43,
+            "fallback": 0
+          }
+        },
+        "oracle_top2": {
+          "all": 17,
+          "by_source": {
+            "mio": 17,
+            "traffic": 0
+          }
+        },
+        "two_call_rule": {
+          "correct": 14,
+          "by_source": {
+            "mio": 14,
+            "traffic": 0
+          }
+        },
+        "second_call": {
+          "rule": "first prediction is neither automobile nor truck, and a second distinct vehicle exists",
+          "calls": 71,
+          "frames": 152,
+          "extra_ms_median": 0.5480999825522304,
+          "extra_ms_p95": 1.0501500801183283
+        }
+      },
+      "ordinary": {
+        "all": {
+          "targets": 182,
+          "suitable": 128,
+          "selected": 79,
+          "correct": 43,
+          "selected_another": 54,
+          "fallback": 17
+        },
+        "by_source": {
+          "mio": {
+            "targets": 108,
+            "suitable": 76,
+            "selected": 59,
+            "correct": 38,
+            "selected_another": 11,
+            "fallback": 17
+          },
+          "traffic": {
+            "targets": 74,
+            "suitable": 52,
+            "selected": 20,
+            "correct": 5,
+            "selected_another": 43,
+            "fallback": 0
+          }
+        },
+        "oracle_top2": {
+          "all": 51,
+          "by_source": {
+            "mio": 43,
+            "traffic": 8
+          }
+        },
+        "two_call_rule": {
+          "correct": 43,
+          "by_source": {
+            "mio": 38,
+            "traffic": 5
+          }
+        },
+        "second_call": {
+          "rule": "first prediction is neither automobile nor truck, and a second distinct vehicle exists",
+          "calls": 14,
+          "frames": 152,
+          "extra_ms_median": 0.32349996035918593,
+          "extra_ms_p95": 0.5670000216923652
+        }
+      }
+    },
+    "merge_confidence_then_threshold": {
+      "formal": {
+        "all": {
+          "targets": 182,
+          "suitable": 128,
+          "selected": 63,
+          "correct": 12,
+          "selected_another": 68,
+          "fallback": 17
+        },
+        "by_source": {
+          "mio": {
+            "targets": 108,
+            "suitable": 76,
+            "selected": 49,
+            "correct": 12,
+            "selected_another": 22,
+            "fallback": 17
+          },
+          "traffic": {
+            "targets": 74,
+            "suitable": 52,
+            "selected": 14,
+            "correct": 0,
+            "selected_another": 46,
+            "fallback": 0
+          }
+        },
+        "oracle_top2": {
+          "all": 14,
+          "by_source": {
+            "mio": 14,
+            "traffic": 0
+          }
+        },
+        "two_call_rule": {
+          "correct": 12,
+          "by_source": {
+            "mio": 12,
+            "traffic": 0
+          }
+        },
+        "second_call": {
+          "rule": "first prediction is neither automobile nor truck, and a second distinct vehicle exists",
+          "calls": 65,
+          "frames": 152,
+          "extra_ms_median": 0.555100035853684,
+          "extra_ms_p95": 0.906039960682392
+        }
+      },
+      "ordinary": {
+        "all": {
+          "targets": 182,
+          "suitable": 128,
+          "selected": 63,
+          "correct": 38,
+          "selected_another": 68,
+          "fallback": 17
+        },
+        "by_source": {
+          "mio": {
+            "targets": 108,
+            "suitable": 76,
+            "selected": 49,
+            "correct": 33,
+            "selected_another": 22,
+            "fallback": 17
+          },
+          "traffic": {
+            "targets": 74,
+            "suitable": 52,
+            "selected": 14,
+            "correct": 5,
+            "selected_another": 46,
+            "fallback": 0
+          }
+        },
+        "oracle_top2": {
+          "all": 50,
+          "by_source": {
+            "mio": 41,
+            "traffic": 9
+          }
+        },
+        "two_call_rule": {
+          "correct": 38,
+          "by_source": {
+            "mio": 33,
+            "traffic": 5
+          }
+        },
+        "second_call": {
+          "rule": "first prediction is neither automobile nor truck, and a second distinct vehicle exists",
+          "calls": 10,
+          "frames": 152,
+          "extra_ms_median": 0.32495002960786223,
+          "extra_ms_p95": 0.41710497462190677
+        }
+      }
+    },
+    "confidence_after_threshold": {
+      "formal": {
+        "all": {
+          "targets": 182,
+          "suitable": 128,
+          "selected": 63,
+          "correct": 12,
+          "selected_another": 68,
+          "fallback": 17
+        },
+        "by_source": {
+          "mio": {
+            "targets": 108,
+            "suitable": 76,
+            "selected": 49,
+            "correct": 12,
+            "selected_another": 22,
+            "fallback": 17
+          },
+          "traffic": {
+            "targets": 74,
+            "suitable": 52,
+            "selected": 14,
+            "correct": 0,
+            "selected_another": 46,
+            "fallback": 0
+          }
+        },
+        "oracle_top2": {
+          "all": 17,
+          "by_source": {
+            "mio": 17,
+            "traffic": 0
+          }
+        },
+        "two_call_rule": {
+          "correct": 14,
+          "by_source": {
+            "mio": 14,
+            "traffic": 0
+          }
+        },
+        "second_call": {
+          "rule": "first prediction is neither automobile nor truck, and a second distinct vehicle exists",
+          "calls": 90,
+          "frames": 152,
+          "extra_ms_median": 0.5484999273903668,
+          "extra_ms_p95": 1.1858499899972228
+        }
+      },
+      "ordinary": {
+        "all": {
+          "targets": 182,
+          "suitable": 128,
+          "selected": 63,
+          "correct": 38,
+          "selected_another": 68,
+          "fallback": 17
+        },
+        "by_source": {
+          "mio": {
+            "targets": 108,
+            "suitable": 76,
+            "selected": 49,
+            "correct": 33,
+            "selected_another": 22,
+            "fallback": 17
+          },
+          "traffic": {
+            "targets": 74,
+            "suitable": 52,
+            "selected": 14,
+            "correct": 5,
+            "selected_another": 46,
+            "fallback": 0
+          }
+        },
+        "oracle_top2": {
+          "all": 44,
+          "by_source": {
+            "mio": 38,
+            "traffic": 6
+          }
+        },
+        "two_call_rule": {
+          "correct": 40,
+          "by_source": {
+            "mio": 34,
+            "traffic": 6
+          }
+        },
+        "second_call": {
+          "rule": "first prediction is neither automobile nor truck, and a second distinct vehicle exists",
+          "calls": 12,
+          "frames": 152,
+          "extra_ms_median": 0.31999999191612005,
+          "extra_ms_p95": 0.49625994870439166
+        }
+      }
+    },
+    "area_after_threshold": {
+      "formal": {
+        "all": {
+          "targets": 182,
+          "suitable": 128,
+          "selected": 69,
+          "correct": 13,
+          "selected_another": 35,
+          "fallback": 17
+        },
+        "by_source": {
+          "mio": {
+            "targets": 108,
+            "suitable": 76,
+            "selected": 63,
+            "correct": 13,
+            "selected_another": 9,
+            "fallback": 17
+          },
+          "traffic": {
+            "targets": 74,
+            "suitable": 52,
+            "selected": 6,
+            "correct": 0,
+            "selected_another": 26,
+            "fallback": 0
+          }
+        },
+        "oracle_top2": {
+          "all": 13,
+          "by_source": {
+            "mio": 13,
+            "traffic": 0
+          }
+        },
+        "two_call_rule": {
+          "correct": 13,
+          "by_source": {
+            "mio": 13,
+            "traffic": 0
+          }
+        },
+        "second_call": {
+          "rule": "first prediction is neither automobile nor truck, and a second distinct vehicle exists",
+          "calls": 102,
+          "frames": 152,
+          "extra_ms_median": 0.5629000952467322,
+          "extra_ms_p95": 1.2701400206424294
+        }
+      },
+      "ordinary": {
+        "all": {
+          "targets": 182,
+          "suitable": 128,
+          "selected": 69,
+          "correct": 41,
+          "selected_another": 35,
+          "fallback": 17
+        },
+        "by_source": {
+          "mio": {
+            "targets": 108,
+            "suitable": 76,
+            "selected": 63,
+            "correct": 40,
+            "selected_another": 9,
+            "fallback": 17
+          },
+          "traffic": {
+            "targets": 74,
+            "suitable": 52,
+            "selected": 6,
+            "correct": 1,
+            "selected_another": 26,
+            "fallback": 0
+          }
+        },
+        "oracle_top2": {
+          "all": 44,
+          "by_source": {
+            "mio": 43,
+            "traffic": 1
+          }
+        },
+        "two_call_rule": {
+          "correct": 41,
+          "by_source": {
+            "mio": 40,
+            "traffic": 1
+          }
+        },
+        "second_call": {
+          "rule": "first prediction is neither automobile nor truck, and a second distinct vehicle exists",
+          "calls": 19,
+          "frames": 152,
+          "extra_ms_median": 0.3325999714434147,
+          "extra_ms_p95": 0.7864599581807848
+        }
+      }
+    },
+    "center_after_threshold": {
+      "formal": {
+        "all": {
+          "targets": 182,
+          "suitable": 128,
+          "selected": 75,
+          "correct": 13,
+          "selected_another": 49,
+          "fallback": 17
+        },
+        "by_source": {
+          "mio": {
+            "targets": 108,
+            "suitable": 76,
+            "selected": 54,
+            "correct": 13,
+            "selected_another": 10,
+            "fallback": 17
+          },
+          "traffic": {
+            "targets": 74,
+            "suitable": 52,
+            "selected": 21,
+            "correct": 0,
+            "selected_another": 39,
+            "fallback": 0
+          }
+        },
+        "oracle_top2": {
+          "all": 16,
+          "by_source": {
+            "mio": 16,
+            "traffic": 0
+          }
+        },
+        "two_call_rule": {
+          "correct": 14,
+          "by_source": {
+            "mio": 14,
+            "traffic": 0
+          }
+        },
+        "second_call": {
+          "rule": "first prediction is neither automobile nor truck, and a second distinct vehicle exists",
+          "calls": 98,
+          "frames": 152,
+          "extra_ms_median": 0.5506500019691885,
+          "extra_ms_p95": 0.8373000193387264
+        }
+      },
+      "ordinary": {
+        "all": {
+          "targets": 182,
+          "suitable": 128,
+          "selected": 75,
+          "correct": 44,
+          "selected_another": 49,
+          "fallback": 17
+        },
+        "by_source": {
+          "mio": {
+            "targets": 108,
+            "suitable": 76,
+            "selected": 54,
+            "correct": 38,
+            "selected_another": 10,
+            "fallback": 17
+          },
+          "traffic": {
+            "targets": 74,
+            "suitable": 52,
+            "selected": 21,
+            "correct": 6,
+            "selected_another": 39,
+            "fallback": 0
+          }
+        },
+        "oracle_top2": {
+          "all": 49,
+          "by_source": {
+            "mio": 39,
+            "traffic": 10
+          }
+        },
+        "two_call_rule": {
+          "correct": 45,
+          "by_source": {
+            "mio": 38,
+            "traffic": 7
+          }
+        },
+        "second_call": {
+          "rule": "first prediction is neither automobile nor truck, and a second distinct vehicle exists",
+          "calls": 16,
+          "frames": 152,
+          "extra_ms_median": 0.3287499421276152,
+          "extra_ms_p95": 0.5644499324262142
+        }
+      }
+    }
+  },
+  "lost_night_targets": [
+    "VT008_T01",
+    "VT011_T01",
+    "VT014_T02",
+    "VT017_T02",
+    "VT018_T01",
+    "VT019_T01",
+    "VT019_T02",
+    "VT021_T02",
+    "VT022_T01",
+    "VT025_T01",
+    "VT028_T01",
+    "VT028_T02",
+    "VT029_T01",
+    "VT029_T02",
+    "VT030_T01",
+    "VT032_T01",
+    "VT033_T01",
+    "VT036_T02",
+    "VT037_T01",
+    "VT038_T01",
+    "VT043_T01",
+    "VT044_T02"
+  ],
+  "sources": {
+    "candidates": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\03_开发复现\\道路检测类别修正_20261207\\epoch2\\evaluation\\candidates.csv",
+    "candidates_sha256": "1cf540bba860f0104407205a5cb9a8a3c8d4d648a683e7b3c925dfd8c07a0c77",
+    "formal_classifier_sha256": "442c23ab4becdb48a8fe67fa1dd6f38236621e5b6a9566e91544c2428916ef7c",
+    "ordinary_classifier_sha256": "0f13ae9e1f6e78cf05de83d9e87d39494b0eed1ce59dd13f2cf5280eb888475f"
+  }
+}

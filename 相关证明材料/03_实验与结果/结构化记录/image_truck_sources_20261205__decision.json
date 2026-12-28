@@ -1,0 +1,32 @@
+{
+  "adopted": false,
+  "default_changed": false,
+  "optional_changed": false,
+  "candidate": "selection_conservative/best_constrained",
+  "development_gate_passed": false,
+  "new_sources": {
+    "coco_train_truck": 1024,
+    "bdd100k": 1040,
+    "visdrone": 713,
+    "uavdt_safe": 75,
+    "dronevehicle_val_aux": 103
+  },
+  "development": {
+    "baseline": {"cifar": 2442, "cifar102": 976, "stl": 470, "coco": 171, "coco_new": 202, "bdd": 26, "visdrone": 35, "uavdt": 27},
+    "fixed_car_candidate": {"cifar": 2338, "cifar102": 910, "stl": 429, "coco": 163, "coco_new": 265, "bdd": 58, "visdrone": 75, "uavdt": 48},
+    "fixed_car_truck_gains": {"coco_new": 6, "bdd": 12, "visdrone": -1, "uavdt": 0}
+  },
+  "diagnostic_board": {
+    "historical_images": 23645,
+    "historical_baseline": 12863,
+    "historical_candidate": 12344,
+    "historical_delta": -519,
+    "new_holdout_images": 512,
+    "new_holdout_baseline": 198,
+    "new_holdout_candidate": 240,
+    "new_holdout_delta": 42,
+    "new_holdout_car_delta": 50,
+    "new_holdout_truck_delta": -8
+  },
+  "reason": "Expanded-source full-network training improves some vehicle development sets but regresses retained sources; the frozen diagnostic candidate's new-holdout gain comes from cars while trucks decrease."
+}

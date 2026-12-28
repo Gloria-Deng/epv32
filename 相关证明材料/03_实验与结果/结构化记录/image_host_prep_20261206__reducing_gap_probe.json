@@ -1,0 +1,50 @@
+[
+  {
+    "gap": 2.0,
+    "different_int8_bytes": 47,
+    "max_abs_int8": 1,
+    "equal": false
+  },
+  {
+    "gap": 2.5,
+    "different_int8_bytes": 43,
+    "max_abs_int8": 1,
+    "equal": false
+  },
+  {
+    "gap": 3.0,
+    "different_int8_bytes": 34,
+    "max_abs_int8": 1,
+    "equal": false
+  },
+  {
+    "gap": 4.0,
+    "different_int8_bytes": 35,
+    "max_abs_int8": 1,
+    "equal": false
+  },
+  {
+    "gap": 6.0,
+    "different_int8_bytes": 26,
+    "max_abs_int8": 1,
+    "equal": false
+  },
+  {
+    "gap": 8.0,
+    "different_int8_bytes": 23,
+    "max_abs_int8": 1,
+    "equal": false
+  },
+  {
+    "gap": 12.0,
+    "different_int8_bytes": 17,
+    "max_abs_int8": 1,
+    "equal": false
+  },
+  {
+    "gap": 20.0,
+    "different_int8_bytes": 22,
+    "max_abs_int8": 1,
+    "equal": false
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "hop_ms": 250,
+  "input_ms": 1000,
+  "noise_reduction": true,
+  "trigger": {
+    "weak_margin": 36,
+    "strong_margin": 52,
+    "confirm_windows": 2,
+    "rearm_windows": 1,
+    "holdoff_windows": 3
+  }
+}

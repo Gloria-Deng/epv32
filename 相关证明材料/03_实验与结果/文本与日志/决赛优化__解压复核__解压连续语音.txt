@@ -1,0 +1,4 @@
+Release release_30mhz: model=image, input_size=8, prefer_resident=True, reference_model=E:\codexproject\epv32dec12\u4\results\bench\cifar_mean_20261204
+EPV32 FCLK0=30.303 MHz
+Speech profile: official
+Speech replay: 9313 windows, 74 triggers, 111756 scores verified, keyword IDs 1 to 9313, core request IDs 1 to 9313

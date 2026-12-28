@@ -1,0 +1,243 @@
+{
+  "status": "CANDIDATE_READY_FOR_ROOT_PUBLICATION",
+  "all_passed": true,
+  "checks": {
+    "layout_current12": true,
+    "layout_current10": true,
+    "simulation_current12": true,
+    "simulation_current10": true,
+    "encoding_20_of_20": true,
+    "lint_no_errors": true,
+    "vivado_three_targets": true,
+    "timing_33ns": true,
+    "bitstream_scope_separated": true,
+    "board_no_errors": true,
+    "old_resident_sample_recorded": true,
+    "fixed_resident_matches_independent": true,
+    "formal_resident_scores_equal": true,
+    "conv2_gain_1728": true,
+    "whole_image_gain_1728": true,
+    "four_modes_present": true,
+    "normal_resident_image_entry": true,
+    "ten_by_ten_image": true,
+    "writable_image": true,
+    "writable_keyword": true,
+    "mirror_triggered": true,
+    "mirror_not_triggered": true,
+    "firmware_reload": true,
+    "image_image10_switch": true,
+    "image_keyword_switch": true,
+    "independent_board_scores": true,
+    "independent_board_conv2_17395": true,
+    "independent_board_formal_candidate_equal": true,
+    "independent_board_conv2_gain_1728": true,
+    "current10_independent_board_scores": true,
+    "current10_resident_board_scores": true,
+    "current10_resident_conv2_gain_576": true
+  },
+  "layout": {
+    "independent_current12_address": "0x800075EC",
+    "independent_current12_qualifying_reads": 576,
+    "resident_current12_image10_address": "0x80002F3C",
+    "resident_current12_image8_address": "0x8000384C",
+    "resident_current12_qualifying_reads_each": 576,
+    "independent_current10_address": "0x80006680",
+    "independent_current10_qualifying_reads": 0,
+    "resident_current10_image10_address": "0x80002BAC",
+    "resident_current10_image8_address": "0x800034BC",
+    "resident_current10_qualifying_reads_each": 576,
+    "resident_current12_sha256": "45484de946d7dd446bd3f30f1aac90055c8a1f969883f586cd9a13aed5831c18",
+    "resident_current10_sha256": "cc7913dca2ae60bda36c66dcf8a054e4ff1cb59c5d2ce743dbc4d558bbb02e14",
+    "old_resident_sha256": "59bdc5463267546f8aaacebcc7003153d0d993f921f1568a856ef25cfa808ba0"
+  },
+  "cycles": {
+    "independent_current12": {
+      "conv2_formal": 19123,
+      "conv2_candidate": 17395,
+      "whole_formal": 36504,
+      "whole_candidate": 34776,
+      "hits": 432,
+      "misses": 144
+    },
+    "resident_current12": {
+      "conv2_formal": 19135,
+      "conv2_candidate": 17407,
+      "whole_formal": 36514,
+      "whole_candidate": 34786,
+      "hits": 432,
+      "misses": 144
+    },
+    "resident_current10": {
+      "conv2_formal": 10577,
+      "conv2_candidate": 10001,
+      "whole_formal": 21879,
+      "whole_candidate": 21303,
+      "hits": 144,
+      "misses": 144
+    }
+  },
+  "board_runs": 48,
+  "board_errors": [],
+  "old_resident_observation": {
+    "scores": [
+      "23",
+      "53",
+      "-26",
+      "-53",
+      "-52",
+      "-71",
+      "-72",
+      "-56",
+      "33",
+      "37"
+    ],
+    "conv2": "19135",
+    "whole": "36514",
+    "matches_independent": true
+  },
+  "board_cycles": {
+    "resident_formal": {
+      "conv2": "19135",
+      "whole": "36514"
+    },
+    "resident_candidate": {
+      "conv2": "17407",
+      "whole": "34786"
+    },
+    "independent_formal": {
+      "conv2": "19123"
+    },
+    "independent_candidate": {
+      "conv2": "17395"
+    },
+    "current10_independent_formal": {
+      "conv2": "10594"
+    },
+    "current10_resident_formal": {
+      "conv2": "10577"
+    },
+    "current10_resident_candidate": {
+      "conv2": "10001"
+    }
+  },
+  "encoding": {
+    "instructions_seen": 20,
+    "instructions_total": 20,
+    "missing": [],
+    "coverage": "20/20",
+    "all_agree": true
+  },
+  "lint": {
+    "wbuf36": {
+      "returncode": 0,
+      "log": "results\\bench\\night_road_next10\\day14_resident_weight_buffer\\logs\\lint_candidate_wbuf36.txt"
+    },
+    "top": {
+      "returncode": 0,
+      "log": "results\\bench\\night_road_next10\\day14_resident_weight_buffer\\logs\\lint_candidate_top.txt"
+    }
+  },
+  "lint_production": {
+    "wbuf36": {
+      "returncode": 0,
+      "log": "results\\bench\\night_road_next10\\day14_resident_weight_buffer\\logs\\lint_production_wbuf36.txt"
+    },
+    "top": {
+      "returncode": 0,
+      "log": "results\\bench\\night_road_next10\\day14_resident_weight_buffer\\logs\\lint_production_top.txt"
+    }
+  },
+  "vivado": {
+    "status": "built",
+    "targets": {
+      "resident": {
+        "status": "built",
+        "target": "resident",
+        "ranges": [
+          {
+            "base": "0x80002F3C",
+            "end_exclusive": "0x8000383C",
+            "bytes": 2304
+          },
+          {
+            "base": "0x8000384C",
+            "end_exclusive": "0x8000414C",
+            "bytes": 2304
+          }
+        ],
+        "design": "shared",
+        "clock_period_ns": 33.0,
+        "wns_ns": 1.366,
+        "whs_ns": 0.027,
+        "max_frequency_mhz": 31.611557185306946,
+        "slice_luts": 14787,
+        "slice_registers": 5702,
+        "block_ram_tiles": 13,
+        "lut_as_distributed_ram": 260,
+        "resident_bytes": 23980,
+        "resident_sha256": "45484de946d7dd446bd3f30f1aac90055c8a1f969883f586cd9a13aed5831c18",
+        "bit_sha256": "dc018c22fc70651717891f252b38668ca230218ef7d2063ec2255dff9505236f",
+        "work": "E:\\codexproject\\day14_resident_weight_buffer\\vivado_resident"
+      },
+      "independent": {
+        "status": "built",
+        "target": "independent",
+        "ranges": [
+          {
+            "base": "0x800075EC",
+            "end_exclusive": "0x80007EEC",
+            "bytes": 2304
+          }
+        ],
+        "design": "shared",
+        "clock_period_ns": 33.0,
+        "wns_ns": 1.068,
+        "whs_ns": 0.021,
+        "max_frequency_mhz": 31.316547663785546,
+        "slice_luts": 14806,
+        "slice_registers": 5705,
+        "block_ram_tiles": 13,
+        "lut_as_distributed_ram": 260,
+        "resident_bytes": 23980,
+        "resident_sha256": "45484de946d7dd446bd3f30f1aac90055c8a1f969883f586cd9a13aed5831c18",
+        "bit_sha256": "33d843c18bd1123c9e46159df6122f71002f27bf907c88610a8484356c6d0f07",
+        "work": "E:\\codexproject\\day14_resident_weight_buffer\\vivado_independent"
+      },
+      "current10_resident": {
+        "status": "built",
+        "target": "current10_resident",
+        "ranges": [
+          {
+            "base": "0x80002BAC",
+            "end_exclusive": "0x800034AC",
+            "bytes": 2304
+          },
+          {
+            "base": "0x800034BC",
+            "end_exclusive": "0x80003DBC",
+            "bytes": 2304
+          }
+        ],
+        "design": "shared",
+        "clock_period_ns": 33.0,
+        "wns_ns": 1.627,
+        "whs_ns": 0.075,
+        "max_frequency_mhz": 31.874541803461575,
+        "slice_luts": 14801,
+        "slice_registers": 5702,
+        "block_ram_tiles": 13,
+        "lut_as_distributed_ram": 260,
+        "resident_bytes": 23068,
+        "resident_sha256": "cc7913dca2ae60bda36c66dcf8a054e4ff1cb59c5d2ce743dbc4d558bbb02e14",
+        "bit_sha256": "e33cc68e5a1f1025610161c8e2695903e020c1530aec77bdfb24095914fc6d1c",
+        "work": "E:\\codexproject\\day14_resident_weight_buffer\\vivado_current10_resident"
+      }
+    }
+  },
+  "decision": "Candidate passed; root may publish the three separate overlays listed below.",
+  "suggested_formal_directories": [
+    "03_实验与结果/results/pynq_z2/image_night12_wbuf36_resident_30mhz",
+    "03_实验与结果/results/pynq_z2/image_night12_wbuf36_independent_30mhz",
+    "03_实验与结果/results/pynq_z2/image10_wbuf36_resident_30mhz"
+  ]
+}

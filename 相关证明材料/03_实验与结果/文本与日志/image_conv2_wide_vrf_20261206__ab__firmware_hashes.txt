@@ -1,0 +1,4 @@
+current_10: firmware.bin bytes=31648 sha256=766d469174c2382c1e0d9aee1f0be31f95e676283d2e75a850f4f32fb20c962a
+four_rows_10: firmware.bin bytes=32532 sha256=8d7165d7d5aafd08c79d1e50ed1cb8b1b1e2e4d403a179f8fcef6f8d9b8ea08a
+base_12: firmware.bin bytes=36356 sha256=ab3b26bc3f0a29e98cfbb9a23f21f017bbcef335dd21dfc7ceadd451c257275c
+four_rows_12: firmware.bin bytes=36892 sha256=c7f55fa8ba59d70b864d4b1bc37875c4bf19e2b39ff6855ab3a32a84d41a3daf

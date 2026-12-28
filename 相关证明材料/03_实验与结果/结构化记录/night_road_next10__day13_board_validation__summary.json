@@ -1,0 +1,1036 @@
+{
+  "status": "pass",
+  "checks": {
+    "no_board_errors": true,
+    "formal_runs_present": true,
+    "candidate_at_least_10_runs": true,
+    "candidate_reset_reload_runs_present": true,
+    "candidate_firmware_switch_runs_present": true,
+    "candidate_second_reload_runs_present": true,
+    "formal_return_runs_present": true,
+    "all_score_vectors_equal": true,
+    "all_first_score_vectors_equal": true,
+    "all_inference_counts_one": true,
+    "all_mirror_cycles_zero": true,
+    "all_predictions_equal": true,
+    "all_clocks_equal": true,
+    "formal_runs_stable": true,
+    "candidate_runs_stable": true,
+    "conv1_unchanged": true,
+    "pool_fc_unchanged": true,
+    "cycle_delta_matches_day12": true,
+    "candidate_absolute_expected_or_formal_offset": true
+  },
+  "errors": [],
+  "comparison": {
+    "formal_matches_archived_cycles": true,
+    "comparison_basis": "this_run_formal_measurement",
+    "archived_formal": {
+      "conv2_cycles": 19123,
+      "cycles": 36504
+    },
+    "day12_candidate_simulation": {
+      "conv2_cycles": 17395,
+      "cycles": 34776
+    },
+    "formal_measured": {
+      "conv1_cycles": 13123,
+      "conv2_cycles": 19123,
+      "pool_fc_cycles": 3847,
+      "cycles": 36504
+    },
+    "candidate_measured": {
+      "conv1_cycles": 13123.0,
+      "conv2_cycles": 17395.0,
+      "pool_fc_cycles": 3847.0,
+      "cycles": 34776.0
+    },
+    "candidate_minus_formal": {
+      "conv1_cycles": 0.0,
+      "conv2_cycles": -1728.0,
+      "pool_fc_cycles": 0.0,
+      "cycles": -1728.0
+    },
+    "candidate_absolute_matches_17395_34776": {
+      "conv2_cycles": true,
+      "cycles": true
+    },
+    "formal_scores": [
+      23,
+      53,
+      -26,
+      -53,
+      -52,
+      -71,
+      -72,
+      -56,
+      33,
+      37
+    ],
+    "candidate_scores": [
+      23,
+      53,
+      -26,
+      -53,
+      -52,
+      -71,
+      -72,
+      -56,
+      33,
+      37
+    ],
+    "formal_first_scores": [
+      23,
+      53,
+      -26,
+      -53,
+      -52,
+      -71,
+      -72,
+      -56,
+      33,
+      37
+    ],
+    "candidate_first_scores": [
+      23,
+      53,
+      -26,
+      -53,
+      -52,
+      -71,
+      -72,
+      -56,
+      33,
+      37
+    ],
+    "score_differences": 0,
+    "clock_mhz": [
+      "30.30303"
+    ]
+  },
+  "phases": {
+    "formal_initial": {
+      "runs": 3,
+      "arm": "formal",
+      "clock_mhz": [
+        "30.30303"
+      ],
+      "predictions": [
+        "1"
+      ],
+      "score_vectors": [
+        [
+          23,
+          53,
+          -26,
+          -53,
+          -52,
+          -71,
+          -72,
+          -56,
+          33,
+          37
+        ],
+        [
+          23,
+          53,
+          -26,
+          -53,
+          -52,
+          -71,
+          -72,
+          -56,
+          33,
+          37
+        ],
+        [
+          23,
+          53,
+          -26,
+          -53,
+          -52,
+          -71,
+          -72,
+          -56,
+          33,
+          37
+        ]
+      ],
+      "scores": [
+        23,
+        53,
+        -26,
+        -53,
+        -52,
+        -71,
+        -72,
+        -56,
+        33,
+        37
+      ],
+      "first_scores": [
+        23,
+        53,
+        -26,
+        -53,
+        -52,
+        -71,
+        -72,
+        -56,
+        33,
+        37
+      ],
+      "inference_counts": [
+        "1"
+      ],
+      "mirror_cycles": [
+        "0"
+      ],
+      "conv1_cycles": {
+        "values": [
+          13123,
+          13123,
+          13123
+        ],
+        "min": 13123,
+        "max": 13123,
+        "median": 13123
+      },
+      "conv2_cycles": {
+        "values": [
+          19123,
+          19123,
+          19123
+        ],
+        "min": 19123,
+        "max": 19123,
+        "median": 19123
+      },
+      "pool_fc_cycles": {
+        "values": [
+          3847,
+          3847,
+          3847
+        ],
+        "min": 3847,
+        "max": 3847,
+        "median": 3847
+      },
+      "cycles": {
+        "values": [
+          36504,
+          36504,
+          36504
+        ],
+        "min": 36504,
+        "max": 36504,
+        "median": 36504
+      }
+    },
+    "candidate_initial": {
+      "runs": 12,
+      "arm": "candidate",
+      "clock_mhz": [
+        "30.30303"
+      ],
+      "predictions": [
+        "1"
+      ],
+      "score_vectors": [
+        [
+          23,
+          53,
+          -26,
+          -53,
+          -52,
+          -71,
+          -72,
+          -56,
+          33,
+          37
+        ],
+        [
+          23,
+          53,
+          -26,
+          -53,
+          -52,
+          -71,
+          -72,
+          -56,
+          33,
+          37
+        ],
+        [
+          23,
+          53,
+          -26,
+          -53,
+          -52,
+          -71,
+          -72,
+          -56,
+          33,
+          37
+        ],
+        [
+          23,
+          53,
+          -26,
+          -53,
+          -52,
+          -71,
+          -72,
+          -56,
+          33,
+          37
+        ],
+        [
+          23,
+          53,
+          -26,
+          -53,
+          -52,
+          -71,
+          -72,
+          -56,
+          33,
+          37
+        ],
+        [
+          23,
+          53,
+          -26,
+          -53,
+          -52,
+          -71,
+          -72,
+          -56,
+          33,
+          37
+        ],
+        [
+          23,
+          53,
+          -26,
+          -53,
+          -52,
+          -71,
+          -72,
+          -56,
+          33,
+          37
+        ],
+        [
+          23,
+          53,
+          -26,
+          -53,
+          -52,
+          -71,
+          -72,
+          -56,
+          33,
+          37
+        ],
+        [
+          23,
+          53,
+          -26,
+          -53,
+          -52,
+          -71,
+          -72,
+          -56,
+          33,
+          37
+        ],
+        [
+          23,
+          53,
+          -26,
+          -53,
+          -52,
+          -71,
+          -72,
+          -56,
+          33,
+          37
+        ],
+        [
+          23,
+          53,
+          -26,
+          -53,
+          -52,
+          -71,
+          -72,
+          -56,
+          33,
+          37
+        ],
+        [
+          23,
+          53,
+          -26,
+          -53,
+          -52,
+          -71,
+          -72,
+          -56,
+          33,
+          37
+        ]
+      ],
+      "scores": [
+        23,
+        53,
+        -26,
+        -53,
+        -52,
+        -71,
+        -72,
+        -56,
+        33,
+        37
+      ],
+      "first_scores": [
+        23,
+        53,
+        -26,
+        -53,
+        -52,
+        -71,
+        -72,
+        -56,
+        33,
+        37
+      ],
+      "inference_counts": [
+        "1"
+      ],
+      "mirror_cycles": [
+        "0"
+      ],
+      "conv1_cycles": {
+        "values": [
+          13123,
+          13123,
+          13123,
+          13123,
+          13123,
+          13123,
+          13123,
+          13123,
+          13123,
+          13123,
+          13123,
+          13123
+        ],
+        "min": 13123,
+        "max": 13123,
+        "median": 13123.0
+      },
+      "conv2_cycles": {
+        "values": [
+          17395,
+          17395,
+          17395,
+          17395,
+          17395,
+          17395,
+          17395,
+          17395,
+          17395,
+          17395,
+          17395,
+          17395
+        ],
+        "min": 17395,
+        "max": 17395,
+        "median": 17395.0
+      },
+      "pool_fc_cycles": {
+        "values": [
+          3847,
+          3847,
+          3847,
+          3847,
+          3847,
+          3847,
+          3847,
+          3847,
+          3847,
+          3847,
+          3847,
+          3847
+        ],
+        "min": 3847,
+        "max": 3847,
+        "median": 3847.0
+      },
+      "cycles": {
+        "values": [
+          34776,
+          34776,
+          34776,
+          34776,
+          34776,
+          34776,
+          34776,
+          34776,
+          34776,
+          34776,
+          34776,
+          34776
+        ],
+        "min": 34776,
+        "max": 34776,
+        "median": 34776.0
+      }
+    },
+    "candidate_after_bit_reload": {
+      "runs": 3,
+      "arm": "candidate",
+      "clock_mhz": [
+        "30.30303"
+      ],
+      "predictions": [
+        "1"
+      ],
+      "score_vectors": [
+        [
+          23,
+          53,
+          -26,
+          -53,
+          -52,
+          -71,
+          -72,
+          -56,
+          33,
+          37
+        ],
+        [
+          23,
+          53,
+          -26,
+          -53,
+          -52,
+          -71,
+          -72,
+          -56,
+          33,
+          37
+        ],
+        [
+          23,
+          53,
+          -26,
+          -53,
+          -52,
+          -71,
+          -72,
+          -56,
+          33,
+          37
+        ]
+      ],
+      "scores": [
+        23,
+        53,
+        -26,
+        -53,
+        -52,
+        -71,
+        -72,
+        -56,
+        33,
+        37
+      ],
+      "first_scores": [
+        23,
+        53,
+        -26,
+        -53,
+        -52,
+        -71,
+        -72,
+        -56,
+        33,
+        37
+      ],
+      "inference_counts": [
+        "1"
+      ],
+      "mirror_cycles": [
+        "0"
+      ],
+      "conv1_cycles": {
+        "values": [
+          13123,
+          13123,
+          13123
+        ],
+        "min": 13123,
+        "max": 13123,
+        "median": 13123
+      },
+      "conv2_cycles": {
+        "values": [
+          17395,
+          17395,
+          17395
+        ],
+        "min": 17395,
+        "max": 17395,
+        "median": 17395
+      },
+      "pool_fc_cycles": {
+        "values": [
+          3847,
+          3847,
+          3847
+        ],
+        "min": 3847,
+        "max": 3847,
+        "median": 3847
+      },
+      "cycles": {
+        "values": [
+          34776,
+          34776,
+          34776
+        ],
+        "min": 34776,
+        "max": 34776,
+        "median": 34776
+      }
+    },
+    "candidate_after_firmware_switch": {
+      "runs": 3,
+      "arm": "candidate",
+      "clock_mhz": [
+        "30.30303"
+      ],
+      "predictions": [
+        "1"
+      ],
+      "score_vectors": [
+        [
+          23,
+          53,
+          -26,
+          -53,
+          -52,
+          -71,
+          -72,
+          -56,
+          33,
+          37
+        ],
+        [
+          23,
+          53,
+          -26,
+          -53,
+          -52,
+          -71,
+          -72,
+          -56,
+          33,
+          37
+        ],
+        [
+          23,
+          53,
+          -26,
+          -53,
+          -52,
+          -71,
+          -72,
+          -56,
+          33,
+          37
+        ]
+      ],
+      "scores": [
+        23,
+        53,
+        -26,
+        -53,
+        -52,
+        -71,
+        -72,
+        -56,
+        33,
+        37
+      ],
+      "first_scores": [
+        23,
+        53,
+        -26,
+        -53,
+        -52,
+        -71,
+        -72,
+        -56,
+        33,
+        37
+      ],
+      "inference_counts": [
+        "1"
+      ],
+      "mirror_cycles": [
+        "0"
+      ],
+      "conv1_cycles": {
+        "values": [
+          13123,
+          13123,
+          13123
+        ],
+        "min": 13123,
+        "max": 13123,
+        "median": 13123
+      },
+      "conv2_cycles": {
+        "values": [
+          17395,
+          17395,
+          17395
+        ],
+        "min": 17395,
+        "max": 17395,
+        "median": 17395
+      },
+      "pool_fc_cycles": {
+        "values": [
+          3847,
+          3847,
+          3847
+        ],
+        "min": 3847,
+        "max": 3847,
+        "median": 3847
+      },
+      "cycles": {
+        "values": [
+          34776,
+          34776,
+          34776
+        ],
+        "min": 34776,
+        "max": 34776,
+        "median": 34776
+      }
+    },
+    "candidate_after_second_bit_reload": {
+      "runs": 3,
+      "arm": "candidate",
+      "clock_mhz": [
+        "30.30303"
+      ],
+      "predictions": [
+        "1"
+      ],
+      "score_vectors": [
+        [
+          23,
+          53,
+          -26,
+          -53,
+          -52,
+          -71,
+          -72,
+          -56,
+          33,
+          37
+        ],
+        [
+          23,
+          53,
+          -26,
+          -53,
+          -52,
+          -71,
+          -72,
+          -56,
+          33,
+          37
+        ],
+        [
+          23,
+          53,
+          -26,
+          -53,
+          -52,
+          -71,
+          -72,
+          -56,
+          33,
+          37
+        ]
+      ],
+      "scores": [
+        23,
+        53,
+        -26,
+        -53,
+        -52,
+        -71,
+        -72,
+        -56,
+        33,
+        37
+      ],
+      "first_scores": [
+        23,
+        53,
+        -26,
+        -53,
+        -52,
+        -71,
+        -72,
+        -56,
+        33,
+        37
+      ],
+      "inference_counts": [
+        "1"
+      ],
+      "mirror_cycles": [
+        "0"
+      ],
+      "conv1_cycles": {
+        "values": [
+          13123,
+          13123,
+          13123
+        ],
+        "min": 13123,
+        "max": 13123,
+        "median": 13123
+      },
+      "conv2_cycles": {
+        "values": [
+          17395,
+          17395,
+          17395
+        ],
+        "min": 17395,
+        "max": 17395,
+        "median": 17395
+      },
+      "pool_fc_cycles": {
+        "values": [
+          3847,
+          3847,
+          3847
+        ],
+        "min": 3847,
+        "max": 3847,
+        "median": 3847
+      },
+      "cycles": {
+        "values": [
+          34776,
+          34776,
+          34776
+        ],
+        "min": 34776,
+        "max": 34776,
+        "median": 34776
+      }
+    },
+    "formal_return": {
+      "runs": 1,
+      "arm": "formal",
+      "clock_mhz": [
+        "30.30303"
+      ],
+      "predictions": [
+        "1"
+      ],
+      "score_vectors": [
+        [
+          23,
+          53,
+          -26,
+          -53,
+          -52,
+          -71,
+          -72,
+          -56,
+          33,
+          37
+        ]
+      ],
+      "scores": [
+        23,
+        53,
+        -26,
+        -53,
+        -52,
+        -71,
+        -72,
+        -56,
+        33,
+        37
+      ],
+      "first_scores": [
+        23,
+        53,
+        -26,
+        -53,
+        -52,
+        -71,
+        -72,
+        -56,
+        33,
+        37
+      ],
+      "inference_counts": [
+        "1"
+      ],
+      "mirror_cycles": [
+        "0"
+      ],
+      "conv1_cycles": {
+        "values": [
+          13123
+        ],
+        "min": 13123,
+        "max": 13123,
+        "median": 13123
+      },
+      "conv2_cycles": {
+        "values": [
+          19123
+        ],
+        "min": 19123,
+        "max": 19123,
+        "median": 19123
+      },
+      "pool_fc_cycles": {
+        "values": [
+          3847
+        ],
+        "min": 3847,
+        "max": 3847,
+        "median": 3847
+      },
+      "cycles": {
+        "values": [
+          36504
+        ],
+        "min": 36504,
+        "max": 36504,
+        "median": 36504
+      }
+    },
+    "candidate_final_reload": {
+      "runs": 2,
+      "arm": "candidate",
+      "clock_mhz": [
+        "30.30303"
+      ],
+      "predictions": [
+        "1"
+      ],
+      "score_vectors": [
+        [
+          23,
+          53,
+          -26,
+          -53,
+          -52,
+          -71,
+          -72,
+          -56,
+          33,
+          37
+        ],
+        [
+          23,
+          53,
+          -26,
+          -53,
+          -52,
+          -71,
+          -72,
+          -56,
+          33,
+          37
+        ]
+      ],
+      "scores": [
+        23,
+        53,
+        -26,
+        -53,
+        -52,
+        -71,
+        -72,
+        -56,
+        33,
+        37
+      ],
+      "first_scores": [
+        23,
+        53,
+        -26,
+        -53,
+        -52,
+        -71,
+        -72,
+        -56,
+        33,
+        37
+      ],
+      "inference_counts": [
+        "1"
+      ],
+      "mirror_cycles": [
+        "0"
+      ],
+      "conv1_cycles": {
+        "values": [
+          13123,
+          13123
+        ],
+        "min": 13123,
+        "max": 13123,
+        "median": 13123.0
+      },
+      "conv2_cycles": {
+        "values": [
+          17395,
+          17395
+        ],
+        "min": 17395,
+        "max": 17395,
+        "median": 17395.0
+      },
+      "pool_fc_cycles": {
+        "values": [
+          3847,
+          3847
+        ],
+        "min": 3847,
+        "max": 3847,
+        "median": 3847.0
+      },
+      "cycles": {
+        "values": [
+          34776,
+          34776
+        ],
+        "min": 34776,
+        "max": 34776,
+        "median": 34776.0
+      }
+    }
+  },
+  "candidate_recommendation": "建议采纳进入正式集成；正式替换前保留原37,100B固件并复测复位与重复加载。"
+}

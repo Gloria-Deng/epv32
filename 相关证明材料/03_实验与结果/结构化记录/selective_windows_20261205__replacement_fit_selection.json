@@ -1,0 +1,19 @@
+{
+  "rank": [
+    -5,
+    -7,
+    0,
+    0,
+    2,
+    -7,
+    -166
+  ],
+  "settings": {
+    "gate": 44,
+    "coarse_margin": -4,
+    "tail_min": 2,
+    "tail_gain": 2,
+    "alternate_margin": 4,
+    "rank": 1
+  }
+}

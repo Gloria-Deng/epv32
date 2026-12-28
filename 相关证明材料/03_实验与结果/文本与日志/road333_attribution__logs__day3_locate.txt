@@ -1,0 +1,59 @@
+frame 1/241 source=mio candidates=27 found=1
+frame 20/241 source=mio candidates=23 found=0
+frame 40/241 source=mio candidates=39 found=1
+frame 60/241 source=mio candidates=5 found=0
+frame 80/241 source=mio candidates=36 found=0
+frame 100/241 source=mio candidates=0 found=0
+frame 120/241 source=traffic candidates=0 found=0
+frame 140/241 source=traffic candidates=0 found=0
+frame 160/241 source=traffic candidates=0 found=0
+frame 180/241 source=traffic candidates=4 found=0
+frame 200/241 source=traffic candidates=7 found=1
+frame 220/241 source=traffic candidates=8 found=1
+frame 240/241 source=traffic candidates=13 found=0
+{
+  "frames": 241,
+  "actual_forward_calls": 241,
+  "targets": 333,
+  "candidate_rows": 2269,
+  "frames_with_candidates": 122,
+  "frames_formal_crop": 63,
+  "frames_full_image": 178,
+  "old_rule_matched": {
+    "mio": 15,
+    "traffic": 5
+  },
+  "geometric_matched": {
+    "mio": 15,
+    "traffic": 5
+  },
+  "old_rule_states": {
+    "matched": 20,
+    "empty_frame": 169,
+    "below_crop_threshold": 86,
+    "misplaced_box": 58
+  },
+  "attribution": {
+    "selected": 20,
+    "no_suitable_candidate": 290,
+    "candidate_exists_but_full_image": 15,
+    "candidate_exists_but_other_box_selected": 8
+  },
+  "reorder_only_candidate_possible_targets": 6,
+  "reorder_only_candidate_possible_frames": 6,
+  "historical_differences": 0,
+  "old_rule_matches_expected": true,
+  "old_rule_matched_counts": {
+    "mio_1": 15,
+    "mio_0": 93,
+    "traffic_0": 220,
+    "traffic_1": 5
+  },
+  "geometric_matched_counts": {
+    "mio_1": 15,
+    "mio_0": 93,
+    "traffic_0": 220,
+    "traffic_1": 5
+  },
+  "model_sha256": "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d"
+}

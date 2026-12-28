@@ -1,0 +1,18 @@
+{
+  "frames": 152,
+  "targets": 182,
+  "view_counts": {
+    "manual_pixel_training": 182,
+    "detector_matched": 128,
+    "detector_auto": 78,
+    "perturbed_train_error": 182
+  },
+  "detector_sha256": "bb821407a85282d42be05e162c12d4142571068f423f42d8501d305dce9136f8",
+  "detector_candidates_sha256": "1cf540bba860f0104407205a5cb9a8a3c8d4d648a683e7b3c925dfd8c07a0c77",
+  "source_targets_sha256": "aa2a2e47b322a72ef0bfd0cd32c9b63c4babfba8574a7d3751405199308d85b3",
+  "manual_view": "direct_training_view: day-5/day-6 pixel_training_1p24 from original pixels.",
+  "detector_matched": "Offline association to the highest-IoU actual epoch-2 candidate with IoU >= 0.50. Then aerial_detail consumes only that candidate and its real confidence. Truth is not used by crop or classifier.",
+  "detector_auto": "Only epoch-2 formal single choice with selected=1. No manual-box-based fallback or replacement.",
+  "perturbed": "Offline simulation: one joint residual tuple sampled deterministically from measured TRAIN matched errors and applied to the manual box. Never used by automatic selection.",
+  "quantization": "Unchanged run_experiment.classify_frame: area_pixels to 12x12 then quantized_pixels."
+}

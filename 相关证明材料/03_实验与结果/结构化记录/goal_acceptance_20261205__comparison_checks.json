@@ -1,0 +1,22 @@
+{
+  "current_scores_and_decisions_vs_original": {
+    "rows": 21469,
+    "columns": 36,
+    "identical": true
+  },
+  "current_scores_and_decisions_vs_archived_kernel": {
+    "rows": 21469,
+    "columns": 36,
+    "identical": true
+  },
+  "mixed_scores_and_decisions_vs_archived_mixed": {
+    "rows": 21469,
+    "columns": 36,
+    "identical": true
+  },
+  "mixed_cycles_vs_archived_mixed": {
+    "rows": 21469,
+    "columns": 5,
+    "identical": true
+  }
+}

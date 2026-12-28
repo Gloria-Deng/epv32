@@ -1,0 +1,130 @@
+{
+  "conv2_tile": [
+    6,
+    3
+  ],
+  "selection": "wide-6x3",
+  "default_selection": "wide-four-rows",
+  "default_c_equals_baseline_normalized": true,
+  "default_c_sha256": "95e48f4778fc6003f52ec00da420ee3cf7561fd9bb72d43d2d38a0689c28e28b",
+  "baseline_c_raw_sha256": "aab6ea5be4a6101d0b90764b77a8581d2fcdb46b98b491696a28a3d0ff8af6ca",
+  "candidate_c_sha256": "ea028c5bc8b7f55135ca74d39d461619b5346b2d88fd3726a9406ed33a2b27f7",
+  "weights_header_unchanged": true,
+  "baseline_firmware_bytes": 33940,
+  "baseline_firmware_sha256": "1fdc5d1106381c1be6b711ecee0a5dd13dc41109d2fc9379adfc8d9bcf68ca2a",
+  "candidate_firmware_bytes": 33468,
+  "candidate_firmware_sha256": "cd03cbcd948eecda12bf5dc210d8721fad90debc432aa2c1db936c054f74a721",
+  "allocation": {
+    "spills": 0,
+    "reloads": 0,
+    "max_live": 20,
+    "spill_slots": 0,
+    "intervals": {
+      "m_2": [
+        0,
+        224
+      ],
+      "acc_3": [
+        1,
+        191
+      ],
+      "acc_4": [
+        2,
+        193
+      ],
+      "acc_5": [
+        3,
+        195
+      ],
+      "acc_6": [
+        4,
+        197
+      ],
+      "acc_7": [
+        5,
+        199
+      ],
+      "acc_8": [
+        6,
+        201
+      ],
+      "acc_9": [
+        7,
+        203
+      ],
+      "acc_10": [
+        8,
+        205
+      ],
+      "acc_11": [
+        9,
+        207
+      ],
+      "acc_12": [
+        10,
+        209
+      ],
+      "acc_13": [
+        11,
+        211
+      ],
+      "acc_14": [
+        12,
+        213
+      ],
+      "acc_15": [
+        13,
+        215
+      ],
+      "acc_16": [
+        14,
+        217
+      ],
+      "acc_17": [
+        15,
+        219
+      ],
+      "acc_18": [
+        16,
+        221
+      ],
+      "acc_19": [
+        17,
+        223
+      ],
+      "acc_20": [
+        18,
+        225
+      ],
+      "w_1": [
+        19,
+        189
+      ]
+    },
+    "fixed_assignments": {
+      "m_2": 19,
+      "acc_3": 0,
+      "acc_4": 1,
+      "acc_5": 2,
+      "acc_6": 3,
+      "acc_7": 4,
+      "acc_8": 5,
+      "acc_9": 6,
+      "acc_10": 7,
+      "acc_11": 8,
+      "acc_12": 9,
+      "acc_13": 10,
+      "acc_14": 11,
+      "acc_15": 12,
+      "acc_16": 13,
+      "acc_17": 14,
+      "acc_18": 15,
+      "acc_19": 16,
+      "acc_20": 17,
+      "w_1": 18
+    }
+  },
+  "static_conv2_weight_lvb_instructions": 9,
+  "static_conv2_multiplier_lvb_instructions": 1,
+  "baseline_src": "E:\\codexproject\\epv32_conv1_adopted_build10_v2_20261206\\image10\\src"
+}

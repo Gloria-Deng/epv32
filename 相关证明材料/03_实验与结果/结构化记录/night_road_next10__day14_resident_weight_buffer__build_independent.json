@@ -1,0 +1,24 @@
+{
+  "status": "built",
+  "target": "independent",
+  "ranges": [
+    {
+      "base": "0x800075EC",
+      "end_exclusive": "0x80007EEC",
+      "bytes": 2304
+    }
+  ],
+  "design": "shared",
+  "clock_period_ns": 33.0,
+  "wns_ns": 1.068,
+  "whs_ns": 0.021,
+  "max_frequency_mhz": 31.316547663785546,
+  "slice_luts": 14806,
+  "slice_registers": 5705,
+  "block_ram_tiles": 13,
+  "lut_as_distributed_ram": 260,
+  "resident_bytes": 23980,
+  "resident_sha256": "45484de946d7dd446bd3f30f1aac90055c8a1f969883f586cd9a13aed5831c18",
+  "bit_sha256": "33d843c18bd1123c9e46159df6122f71002f27bf907c88610a8484356c6d0f07",
+  "work": "E:\\codexproject\\day14_resident_weight_buffer\\vivado_independent"
+}

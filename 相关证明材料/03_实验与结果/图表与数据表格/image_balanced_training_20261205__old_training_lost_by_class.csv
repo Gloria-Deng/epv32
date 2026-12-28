@@ -1,0 +1,305 @@
+source,true,new_prediction,images,median_old_top_gap
+CIFAR-10,dog,cat,127,4
+CIFAR-10,truck,automobile,106,5.0
+CIFAR-10,ship,automobile,34,8.0
+CIFAR-10,frog,cat,31,3
+CIFAR-10,deer,bird,29,4
+CIFAR-10,ship,airplane,25,4
+CIFAR-10,ship,truck,24,4.5
+CIFAR-10,deer,cat,21,3
+CIFAR-10,bird,cat,20,3.0
+CIFAR-10,airplane,automobile,19,5
+CIFAR-10,bird,automobile,19,3
+CIFAR-10,cat,automobile,16,2.0
+CIFAR-10,horse,truck,15,6
+CIFAR-10,deer,dog,14,2.0
+CIFAR-10,deer,horse,14,1.0
+CIFAR-10,deer,automobile,13,7
+CIFAR-10,deer,frog,12,1.5
+CIFAR-10,frog,bird,11,4
+CIFAR-10,frog,truck,11,4
+CIFAR-10,bird,dog,10,2.5
+CIFAR-10,horse,automobile,9,6
+CIFAR-10,airplane,truck,9,4
+CIFAR-10,frog,automobile,9,10
+CIFAR-10,bird,airplane,8,3.5
+CIFAR-10,truck,airplane,7,4
+CIFAR-10,deer,truck,7,6
+CIFAR-10,horse,deer,7,3
+CIFAR-10,dog,automobile,7,5
+CIFAR-10,horse,cat,6,4.5
+CIFAR-10,dog,horse,6,2.0
+CIFAR-10,dog,bird,6,2.5
+CIFAR-10,horse,dog,5,3
+CIFAR-10,cat,frog,5,2
+CIFAR-10,dog,truck,5,4
+CIFAR-10,automobile,truck,5,2
+CIFAR-10,cat,truck,5,7
+CIFAR-10,ship,cat,4,4.0
+CIFAR-10,deer,airplane,4,4.0
+CIFAR-10,airplane,bird,4,2.0
+CIFAR-10,truck,dog,3,8
+CIFAR-10,horse,airplane,3,3
+CIFAR-10,deer,ship,3,0
+CIFAR-10,bird,horse,2,0.5
+CIFAR-10,dog,deer,2,2.0
+CIFAR-10,truck,ship,2,2.0
+CIFAR-10,automobile,airplane,2,4.5
+CIFAR-10,frog,dog,2,5.5
+CIFAR-10,bird,frog,2,3.5
+CIFAR-10,bird,truck,2,3.5
+CIFAR-10,horse,bird,2,5.0
+CIFAR-10,ship,dog,2,8.0
+CIFAR-10,airplane,ship,2,1.5
+CIFAR-10,dog,frog,2,2.0
+CIFAR-10,frog,airplane,1,2
+CIFAR-10,cat,dog,1,2
+CIFAR-10,bird,deer,1,1
+CIFAR-10,cat,airplane,1,2
+CIFAR-10,frog,deer,1,5
+CIFAR-10,cat,deer,1,0
+CIFAR-10,ship,frog,1,3
+CIFAR-10,airplane,cat,1,2
+CIFAR-10,automobile,frog,1,9
+CIFAR-10,cat,bird,1,4
+CIFAR-10.1,truck,automobile,26,5.0
+CIFAR-10.1,dog,cat,19,4
+CIFAR-10.1,bird,cat,8,1.5
+CIFAR-10.1,deer,dog,7,4
+CIFAR-10.1,deer,automobile,6,5.0
+CIFAR-10.1,ship,airplane,6,3.5
+CIFAR-10.1,ship,truck,6,5.0
+CIFAR-10.1,cat,automobile,5,3
+CIFAR-10.1,deer,cat,5,6
+CIFAR-10.1,frog,cat,5,4
+CIFAR-10.1,airplane,truck,4,7.5
+CIFAR-10.1,deer,bird,4,4.0
+CIFAR-10.1,horse,deer,4,3.5
+CIFAR-10.1,horse,cat,4,3.0
+CIFAR-10.1,horse,automobile,4,4.5
+CIFAR-10.1,ship,automobile,4,6.0
+CIFAR-10.1,airplane,automobile,3,9
+CIFAR-10.1,airplane,dog,3,4
+CIFAR-10.1,deer,frog,3,1
+CIFAR-10.1,frog,automobile,3,6
+CIFAR-10.1,frog,bird,3,4
+CIFAR-10.1,horse,dog,3,4
+CIFAR-10.1,horse,truck,3,4
+CIFAR-10.1,automobile,truck,2,1.0
+CIFAR-10.1,bird,dog,2,2.5
+CIFAR-10.1,bird,automobile,2,1.0
+CIFAR-10.1,cat,ship,2,2.5
+CIFAR-10.1,dog,automobile,2,1.5
+CIFAR-10.1,ship,cat,2,5.0
+CIFAR-10.1,truck,cat,2,12.5
+CIFAR-10.1,truck,deer,2,8.0
+CIFAR-10.1,airplane,bird,1,0
+CIFAR-10.1,airplane,cat,1,0
+CIFAR-10.1,airplane,ship,1,3
+CIFAR-10.1,bird,airplane,1,4
+CIFAR-10.1,cat,dog,1,1
+CIFAR-10.1,cat,horse,1,4
+CIFAR-10.1,cat,truck,1,10
+CIFAR-10.1,cat,airplane,1,3
+CIFAR-10.1,deer,ship,1,3
+CIFAR-10.1,deer,truck,1,2
+CIFAR-10.1,deer,airplane,1,1
+CIFAR-10.1,deer,horse,1,0
+CIFAR-10.1,dog,truck,1,7
+CIFAR-10.1,dog,frog,1,1
+CIFAR-10.1,frog,deer,1,2
+CIFAR-10.1,horse,airplane,1,1
+CIFAR-10.1,ship,dog,1,9
+CIFAR-10.1,truck,ship,1,5
+CIFAR-10.2,truck,automobile,21,5
+CIFAR-10.2,dog,cat,21,4
+CIFAR-10.2,ship,truck,10,5.0
+CIFAR-10.2,ship,automobile,10,6.5
+CIFAR-10.2,dog,horse,6,5.0
+CIFAR-10.2,ship,airplane,5,2
+CIFAR-10.2,bird,airplane,4,1.0
+CIFAR-10.2,airplane,ship,4,3.0
+CIFAR-10.2,deer,dog,4,3.5
+CIFAR-10.2,deer,horse,4,3.0
+CIFAR-10.2,deer,bird,4,2.5
+CIFAR-10.2,horse,deer,4,1.5
+CIFAR-10.2,bird,cat,3,0
+CIFAR-10.2,airplane,automobile,3,3
+CIFAR-10.2,deer,cat,3,3
+CIFAR-10.2,frog,automobile,3,5
+CIFAR-10.2,automobile,truck,3,0
+CIFAR-10.2,horse,truck,3,5
+CIFAR-10.2,horse,cat,3,2
+CIFAR-10.2,bird,automobile,2,3.0
+CIFAR-10.2,bird,ship,2,4.0
+CIFAR-10.2,truck,ship,2,5.5
+CIFAR-10.2,airplane,truck,2,2.5
+CIFAR-10.2,airplane,cat,2,1.0
+CIFAR-10.2,airplane,bird,2,3.0
+CIFAR-10.2,deer,airplane,2,2.5
+CIFAR-10.2,deer,frog,2,12.0
+CIFAR-10.2,frog,bird,2,2.5
+CIFAR-10.2,frog,cat,2,6.5
+CIFAR-10.2,frog,deer,2,2.5
+CIFAR-10.2,horse,airplane,2,5.0
+CIFAR-10.2,horse,bird,2,4.5
+CIFAR-10.2,dog,automobile,2,4.5
+CIFAR-10.2,ship,dog,1,3
+CIFAR-10.2,ship,frog,1,2
+CIFAR-10.2,ship,cat,1,3
+CIFAR-10.2,bird,frog,1,1
+CIFAR-10.2,bird,horse,1,3
+CIFAR-10.2,bird,deer,1,0
+CIFAR-10.2,bird,dog,1,8
+CIFAR-10.2,bird,truck,1,1
+CIFAR-10.2,truck,airplane,1,8
+CIFAR-10.2,airplane,frog,1,2
+CIFAR-10.2,deer,truck,1,14
+CIFAR-10.2,cat,airplane,1,4
+CIFAR-10.2,cat,frog,1,4
+CIFAR-10.2,cat,automobile,1,2
+CIFAR-10.2,cat,truck,1,4
+CIFAR-10.2,cat,dog,1,0
+CIFAR-10.2,frog,truck,1,0
+CIFAR-10.2,frog,airplane,1,3
+CIFAR-10.2,horse,dog,1,4
+CIFAR-10.2,dog,bird,1,3
+CIFAR-10.2,dog,truck,1,9
+STL-10,truck,automobile,92,4.0
+STL-10,dog,cat,87,3
+STL-10,ship,automobile,59,11
+STL-10,ship,truck,31,7
+STL-10,deer,bird,26,4.0
+STL-10,airplane,automobile,25,7
+STL-10,horse,automobile,24,8.0
+STL-10,bird,automobile,21,5
+STL-10,horse,truck,20,5.5
+STL-10,bird,cat,18,2.0
+STL-10,cat,automobile,16,4.5
+STL-10,bird,airplane,15,3
+STL-10,deer,cat,12,3.5
+STL-10,bird,dog,11,1
+STL-10,ship,airplane,11,5
+STL-10,deer,automobile,11,5
+STL-10,deer,horse,10,3.5
+STL-10,cat,truck,10,4.0
+STL-10,deer,dog,9,6
+STL-10,horse,deer,9,4
+STL-10,airplane,truck,9,10
+STL-10,horse,cat,7,2
+STL-10,cat,frog,7,2
+STL-10,dog,deer,7,3
+STL-10,deer,truck,6,7.0
+STL-10,dog,horse,6,1.5
+STL-10,horse,dog,5,4
+STL-10,airplane,ship,5,3
+STL-10,deer,frog,4,2.0
+STL-10,ship,cat,4,6.0
+STL-10,dog,automobile,4,2.5
+STL-10,dog,truck,3,3
+STL-10,deer,airplane,3,2
+STL-10,automobile,airplane,3,6
+STL-10,dog,bird,2,3.0
+STL-10,horse,airplane,2,7.5
+STL-10,bird,truck,2,3.5
+STL-10,bird,frog,2,1.5
+STL-10,airplane,dog,2,5.5
+STL-10,bird,horse,2,9.0
+STL-10,truck,cat,2,1.5
+STL-10,horse,bird,2,2.5
+STL-10,cat,dog,2,2.0
+STL-10,airplane,bird,2,7.0
+STL-10,deer,ship,2,5.5
+STL-10,truck,ship,1,4
+STL-10,cat,horse,1,0
+STL-10,truck,dog,1,1
+STL-10,cat,deer,1,1
+STL-10,dog,frog,1,2
+STL-10,airplane,deer,1,0
+STL-10,bird,deer,1,1
+COCO,dog,cat,7,5
+COCO,bird,airplane,3,4
+COCO,cat,automobile,3,7
+COCO,truck,automobile,3,3
+COCO,bird,cat,2,4.0
+COCO,airplane,automobile,1,16
+COCO,airplane,truck,1,7
+COCO,bird,automobile,1,3
+COCO,dog,horse,1,0
+COCO,dog,truck,1,1
+COCO,truck,dog,1,13
+Open Images test,truck,automobile,15,5
+Open Images test,dog,cat,7,4
+Open Images test,cat,automobile,5,4
+Open Images test,automobile,truck,2,0.5
+Open Images test,dog,automobile,2,5.0
+Open Images test,dog,horse,2,0.0
+Open Images test,cat,truck,1,5
+Open Images test,dog,truck,1,0
+Open Images test,dog,bird,1,7
+Open Images validation,dog,cat,14,3.0
+Open Images validation,truck,automobile,12,5.0
+Open Images validation,cat,automobile,4,6.0
+Open Images validation,automobile,airplane,1,7
+Open Images validation,cat,frog,1,0
+Open Images validation,dog,frog,1,2
+Open Images validation,dog,automobile,1,2
+Open Images validation,dog,horse,1,0
+Open Images validation,truck,airplane,1,5
+CINIC-10 ImageNet,dog,cat,13,3
+CINIC-10 ImageNet,truck,automobile,10,4.5
+CINIC-10 ImageNet,ship,automobile,8,5.0
+CINIC-10 ImageNet,deer,cat,5,4
+CINIC-10 ImageNet,airplane,automobile,4,2.0
+CINIC-10 ImageNet,bird,dog,4,1.0
+CINIC-10 ImageNet,bird,automobile,4,11.5
+CINIC-10 ImageNet,deer,bird,4,2.0
+CINIC-10 ImageNet,frog,cat,4,6.5
+CINIC-10 ImageNet,ship,airplane,4,3.5
+CINIC-10 ImageNet,horse,dog,3,2
+CINIC-10 ImageNet,ship,truck,3,3
+CINIC-10 ImageNet,airplane,truck,2,5.5
+CINIC-10 ImageNet,frog,automobile,2,5.5
+CINIC-10 ImageNet,horse,airplane,2,7.5
+CINIC-10 ImageNet,horse,automobile,2,9.5
+CINIC-10 ImageNet,airplane,ship,1,1
+CINIC-10 ImageNet,bird,cat,1,8
+CINIC-10 ImageNet,bird,airplane,1,1
+CINIC-10 ImageNet,bird,horse,1,0
+CINIC-10 ImageNet,cat,automobile,1,11
+CINIC-10 ImageNet,deer,frog,1,3
+CINIC-10 ImageNet,deer,automobile,1,5
+CINIC-10 ImageNet,deer,ship,1,6
+CINIC-10 ImageNet,deer,airplane,1,4
+CINIC-10 ImageNet,dog,horse,1,0
+CINIC-10 ImageNet,dog,bird,1,2
+CINIC-10 ImageNet,dog,truck,1,2
+CINIC-10 ImageNet,dog,airplane,1,8
+CINIC-10 ImageNet,frog,truck,1,6
+CINIC-10 ImageNet,horse,cat,1,4
+CINIC-10 ImageNet,horse,deer,1,1
+CINIC-10 ImageNet,horse,truck,1,4
+CINIC-10 ImageNet,truck,airplane,1,1
+NICO++ outdoor,truck,automobile,20,3.0
+NICO++ outdoor,cat,automobile,4,6.5
+NICO++ outdoor,cat,truck,1,6
+NICO++ outdoor,cat,frog,1,0
+NICO++ outdoor,cat,bird,1,0
+NICO++ outdoor,dog,airplane,1,7
+NICO++ outdoor,dog,bird,1,7
+NICO++ outdoor,truck,cat,1,2
+COCO full scenes,dog,cat,5,2
+COCO full scenes,truck,automobile,2,4.0
+COCO full scenes,cat,automobile,1,5
+Open Images full scenes,dog,cat,12,3.5
+Open Images full scenes,truck,automobile,7,3
+Open Images full scenes,dog,bird,2,2.0
+Open Images full scenes,dog,automobile,2,4.0
+Open Images full scenes,dog,horse,2,5.0
+Open Images full scenes,automobile,truck,1,2
+Open Images full scenes,dog,airplane,1,2
+Open Images full scenes,truck,dog,1,4
+KITTI road,automobile,airplane,1,1
+VisDrone validation,truck,automobile,1,4
+BDD100K previously tested,truck,automobile,8,6.0
+BDD100K new,truck,automobile,2,5.5

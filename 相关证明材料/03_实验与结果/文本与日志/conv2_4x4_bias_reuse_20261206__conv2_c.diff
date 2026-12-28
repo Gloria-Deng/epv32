@@ -1,0 +1,23 @@
+--- baseline
+
++++ candidate
+
+@@ -415,15 +415,16 @@
+
+ 
+ static void at_cifar10_int8_op_conv2(const int8_t *in, int8_t *out) {
+   int8_t at_patch[32] __attribute__((aligned(4)));
+     epv_cfg(VCFG_S(6) | VCFG_RND | VCFG_RB(0));
+     for (int oc = 0; oc < 16; oc += 4) {
++  epv_lvb(18, oc * 4, (uint32_t)(uintptr_t)at_cifar10_int8_b_conv2);
+   epv_lvb(17, oc * 4, (uint32_t)(uintptr_t)at_cifar10_int8_m_conv2);
+       const int8_t *weights = at_cifar10_int8_w_conv2 + (oc / 4) * 576;
+       for (int y = 0; y < 8; y += 4) for (int x = 0; x < 8; x += 4) {
+         const int8_t *tile = in + (y * 10 + x) * 16;
+-  epv_lvb(0, oc * 4, (uint32_t)(uintptr_t)at_cifar10_int8_b_conv2);
++  epv_vmax8(0, 18, 18);
+   epv_vmax8(1, 0, 0);
+   epv_vmax8(2, 0, 0);
+   epv_vmax8(3, 0, 0);
+   epv_vmax8(4, 0, 0);
+   epv_vmax8(5, 0, 0);

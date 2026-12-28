@@ -1,0 +1,46 @@
+formal: connected, clock=30.30303 MHz, image_size=8
+formal/formal_initial/1: conv1=13123 conv2=19123 pool_fc=3847 whole=36504 mirror=0 final_scores=[23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+formal/formal_initial/2: conv1=13123 conv2=19123 pool_fc=3847 whole=36504 mirror=0 final_scores=[23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+formal/formal_initial/3: conv1=13123 conv2=19123 pool_fc=3847 whole=36504 mirror=0 final_scores=[23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+candidate: connected, clock=30.30303 MHz, image_size=8
+candidate/candidate_initial/1: conv1=13123 conv2=17395 pool_fc=3847 whole=34776 mirror=0 final_scores=[23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+candidate/candidate_initial/2: conv1=13123 conv2=17395 pool_fc=3847 whole=34776 mirror=0 final_scores=[23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+candidate/candidate_initial/3: conv1=13123 conv2=17395 pool_fc=3847 whole=34776 mirror=0 final_scores=[23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+candidate/candidate_initial/4: conv1=13123 conv2=17395 pool_fc=3847 whole=34776 mirror=0 final_scores=[23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+candidate/candidate_initial/5: conv1=13123 conv2=17395 pool_fc=3847 whole=34776 mirror=0 final_scores=[23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+candidate/candidate_initial/6: conv1=13123 conv2=17395 pool_fc=3847 whole=34776 mirror=0 final_scores=[23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+candidate/candidate_initial/7: conv1=13123 conv2=17395 pool_fc=3847 whole=34776 mirror=0 final_scores=[23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+candidate/candidate_initial/8: conv1=13123 conv2=17395 pool_fc=3847 whole=34776 mirror=0 final_scores=[23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+candidate/candidate_initial/9: conv1=13123 conv2=17395 pool_fc=3847 whole=34776 mirror=0 final_scores=[23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+candidate/candidate_initial/10: conv1=13123 conv2=17395 pool_fc=3847 whole=34776 mirror=0 final_scores=[23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+candidate/candidate_initial/11: conv1=13123 conv2=17395 pool_fc=3847 whole=34776 mirror=0 final_scores=[23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+candidate/candidate_initial/12: conv1=13123 conv2=17395 pool_fc=3847 whole=34776 mirror=0 final_scores=[23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+candidate: connected, clock=30.30303 MHz, image_size=8
+candidate/candidate_after_bit_reload/1: conv1=13123 conv2=17395 pool_fc=3847 whole=34776 mirror=0 final_scores=[23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+candidate/candidate_after_bit_reload/2: conv1=13123 conv2=17395 pool_fc=3847 whole=34776 mirror=0 final_scores=[23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+candidate/candidate_after_bit_reload/3: conv1=13123 conv2=17395 pool_fc=3847 whole=34776 mirror=0 final_scores=[23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+candidate/candidate_after_firmware_switch/1: conv1=13123 conv2=17395 pool_fc=3847 whole=34776 mirror=0 final_scores=[23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+candidate/candidate_after_firmware_switch/2: conv1=13123 conv2=17395 pool_fc=3847 whole=34776 mirror=0 final_scores=[23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+candidate/candidate_after_firmware_switch/3: conv1=13123 conv2=17395 pool_fc=3847 whole=34776 mirror=0 final_scores=[23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+candidate: connected, clock=30.30303 MHz, image_size=8
+candidate/candidate_after_second_bit_reload/1: conv1=13123 conv2=17395 pool_fc=3847 whole=34776 mirror=0 final_scores=[23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+candidate/candidate_after_second_bit_reload/2: conv1=13123 conv2=17395 pool_fc=3847 whole=34776 mirror=0 final_scores=[23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+candidate/candidate_after_second_bit_reload/3: conv1=13123 conv2=17395 pool_fc=3847 whole=34776 mirror=0 final_scores=[23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+formal: connected, clock=30.30303 MHz, image_size=8
+formal/formal_return/1: conv1=13123 conv2=19123 pool_fc=3847 whole=36504 mirror=0 final_scores=[23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+candidate: connected, clock=30.30303 MHz, image_size=8
+candidate/candidate_final_reload/1: conv1=13123 conv2=17395 pool_fc=3847 whole=34776 mirror=0 final_scores=[23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+candidate/candidate_final_reload/2: conv1=13123 conv2=17395 pool_fc=3847 whole=34776 mirror=0 final_scores=[23, 53, -26, -53, -52, -71, -72, -56, 33, 37]
+{
+  "runs": 27,
+  "errors": [],
+  "phases": {
+    "formal_initial": 3,
+    "candidate_initial": 12,
+    "candidate_after_bit_reload": 3,
+    "candidate_after_firmware_switch": 3,
+    "candidate_after_second_bit_reload": 3,
+    "formal_return": 1,
+    "candidate_final_reload": 2
+  }
+}

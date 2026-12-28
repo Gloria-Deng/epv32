@@ -1,0 +1,10 @@
+
+E:\codexproject\day14_four_tier\current12\shared\resident.elf:     file format elf32-littleriscv
+
+
+Disassembly of section .text.init:
+
+Disassembly of section .text:
+
+800020f8 <epv32_image10_request>:
+800020f8:	db9ff06f          	j	80001eb0 <run_adaptive_image>

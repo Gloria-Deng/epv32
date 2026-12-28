@@ -1,0 +1,3 @@
+dataset,images,correct,mirror,mean_previous,mean_fused,mean_saved,minimum_saved,maximum_saved,previous_conv2,fused_conv2,minimum_conv2_saved,maximum_conv2_saved
+official10,10000,6140,5437,51609.6284,51239.1404,370.488,240,480,15645,15405,240,240
+field12,384,153,0,48682.458333,48282.458333,400.0,400,400,28125,27725,400,400

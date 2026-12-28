@@ -1,0 +1,3 @@
+EPV32 FCLK0=30.303 MHz
+Firmware image10: ARM 5.693 ms, computer 12.885 ms (switch and result)
+{"input": "DJI_20231031222339_0249_V.JPG", "model": "image10", "label": "automobile", "passes": 1, "cycles": 36512, "scores": [-22, -2, -26, -20, -28, -27, -55, -34, -19, -4], "elapsed_ms": 72.785}

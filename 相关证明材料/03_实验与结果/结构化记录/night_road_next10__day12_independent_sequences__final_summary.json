@@ -1,0 +1,17 @@
+{
+  "reviewed_images": 36,
+  "evaluation_manifest_images": 35,
+  "confirmed_no_vehicle_images": 23,
+  "has_vehicle_images": 0,
+  "pending_images": 1,
+  "official_positive_images": 12,
+  "official_positive_car_objects": 60,
+  "official_positive_truck_objects": 87,
+  "official_positive_other_vehicle_objects": 0,
+  "annotation_rows": 147,
+  "confirmed_new_independent_capture_sequences": 0,
+  "confirmed_new_independent_groups": 0,
+  "retained_review_group_images": 38,
+  "sequence_independence": "Not established. BDD UUID prefixes are filename groups, not verified official video/drive IDs.",
+  "fitting_allowed": false
+}

@@ -1,0 +1,24 @@
+EPV32 FCLK0=30.303 MHz
+Firmware image10: ARM 5.475 ms, computer 13.494 ms (switch and result)
+{"input": "deer_test26.png", "model": "image10", "label": "deer", "passes": 1, "cycles": 51546, "scores": [-46, -30, -25, 2, 8, -14, -1, -18, -52, -30], "elapsed_ms": 20.789}
+Firmware kws: ARM 0.123 ms, computer 5.644 ms (switch and result)
+{"input": "004ae714_nohash_0.wav", "model": "kws", "label": "yes", "passes": 1, "cycles": 39196, "scores": [-9, -8, 0, -4, -14, -17, -5, -8, -9, 2, -19, -3], "elapsed_ms": 9.564}
+Firmware image10: ARM 0.121 ms, computer 6.156 ms (switch and result)
+{"input": "deer_test26.png", "model": "image10", "label": "deer", "passes": 1, "cycles": 51546, "scores": [-46, -30, -25, 2, 8, -14, -1, -18, -52, -30], "elapsed_ms": 6.541}
+Speech profile: official
+{"windows": 25, "triggers": 1, "feature_device": "pynq_arm", "classification_device": "epv32", "trigger_device": "epv32", "program": "kws_events", "clock_mhz": 30.30303, "window_compute_ms": 265.9013819938991, "feature_compute_ms": 194.36542502080556, "board_elapsed_ms": 271.3301350013353, "feature_fft_frames": 646, "inference_cycles": 970350, "event_cycles": 45801, "model": "kws_events", "wav_uploads": 1, "wav_upload_bytes": 224044, "wav_upload_ms": 28.58609997201711, "ssh_execution_and_results_ms": 458.30659999046475, "reference_device": "computer", "reference_windows_compared": 25, "reference_scores_compared": 300, "reference_triggers_compared": 25, "reference_elapsed_ms": 19.278299994766712}
+Accuracy 54/120 (45.00%)
+Class       images  first  final  corrected  regressed  most common final error
+airplane       10      6      6          0          0  truck (3)
+automobile     10      6      6          0          0  airplane (1)
+bird           10      3      3          0          0  airplane (2)
+cat            20      8      8          0          0  dog (6)
+deer           10      2      2          0          0  cat (3)
+dog            20     11     11          0          0  cat (3)
+frog           10      5      5          0          0  bird (1)
+horse          10      5      5          0          0  deer (2)
+ship           10      3      3          0          0  airplane (2)
+truck          10      5      5          0          0  automobile (2)
+Firmware mean 51545.33 cycles (1.7010 ms), p95 51550 cycles
+1 pass(es): 120 images, 51546 median firmware cycles, 50.462 ms median reply, 95.776 ms p95
+120 requests at 30.303 MHz, elapsed 0.429 s (279.91 images/s), queue size 32

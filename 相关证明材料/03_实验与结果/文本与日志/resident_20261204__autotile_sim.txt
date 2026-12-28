@@ -1,0 +1,5 @@
+tools/autotile/run.py --input results/bench/cifar10_int8.json --out results/opt/autotile --sim --build-sim
+Simulator rebuilt from packaged RTL: True
+cifar: 24 built-in samples, 0 mismatches
+kws: 3 built-in samples, 0 mismatches
+Overall result: PASS

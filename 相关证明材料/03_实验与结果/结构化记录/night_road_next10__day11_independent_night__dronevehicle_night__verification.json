@@ -1,0 +1,212 @@
+{
+  "passed": true,
+  "checks_total": 41,
+  "checks_passed": 41,
+  "checks": [
+    {
+      "name": "exists_images.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "exists_annotations.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "exists_sequence_manifest.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "exists_sources.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "exists_candidate_review.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "exists_confirmed_no_vehicle.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "exists_summary.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "exists_README.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "images_51",
+      "passed": true,
+      "detail": "51"
+    },
+    {
+      "name": "candidates_25",
+      "passed": true,
+      "detail": "25"
+    },
+    {
+      "name": "context_26",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "candidate_no_vehicle_18",
+      "passed": true,
+      "detail": "{'confirmed_vehicle': 5, 'confirmed_no_vehicle': 18, 'pending': 2}"
+    },
+    {
+      "name": "candidate_vehicle_5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "candidate_pending_2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "confirmed_no_vehicle_csv_18",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "all_confirmed_rows",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "candidate_labels_all_empty",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "candidate_ir_all_viewed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unique_image_ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unique_image_hashes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "all_local_files_exist",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "all_image_hashes_match",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "all_image_bytes_match",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "all_label_hashes_match",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "all_reviewed_ir_files_exist",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "all_dimensions_840x712",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "annotations_835",
+      "passed": true,
+      "detail": "835"
+    },
+    {
+      "name": "annotation_image_ids_exist",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "annotation_counts_match_images",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "annotation_coordinates_numeric",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "annotation_classes_known",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "annotation_final_class_mapping",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "sequences_25",
+      "passed": true,
+      "detail": "25"
+    },
+    {
+      "name": "sequence_frames_sum_51",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "sequence_boxes_sum_835",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no_complete_no_vehicle_sequence",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "official_sequence_unknown",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "capture_date_unknown",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "camera_model_unknown",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "summary_matches",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "official_sources_present",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}

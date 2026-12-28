@@ -1,0 +1,93 @@
+[
+  {
+    "meeting": "IN1008",
+    "microphone": "Mix-Headset",
+    "positives": 197,
+    "negatives": 3161,
+    "near_words": 510
+  },
+  {
+    "meeting": "IN1008",
+    "microphone": "Array1-01",
+    "positives": 197,
+    "negatives": 3236,
+    "near_words": 510
+  },
+  {
+    "meeting": "EN2006a",
+    "microphone": "Mix-Headset",
+    "positives": 120,
+    "negatives": 3432,
+    "near_words": 916
+  },
+  {
+    "meeting": "EN2006a",
+    "microphone": "Array1-01",
+    "positives": 120,
+    "negatives": 3414,
+    "near_words": 916
+  },
+  {
+    "meeting": "IS1008d",
+    "microphone": "Mix-Headset",
+    "positives": 116,
+    "negatives": 2732,
+    "near_words": 158
+  },
+  {
+    "meeting": "IS1008d",
+    "microphone": "Array1-01",
+    "positives": 116,
+    "negatives": 2752,
+    "near_words": 158
+  },
+  {
+    "meeting": "TS3008d",
+    "microphone": "Mix-Headset",
+    "positives": 198,
+    "negatives": 3290,
+    "near_words": 666
+  },
+  {
+    "meeting": "TS3008d",
+    "microphone": "Array1-01",
+    "positives": 198,
+    "negatives": 3309,
+    "near_words": 666
+  },
+  {
+    "meeting": "TS3010d",
+    "microphone": "Mix-Headset",
+    "positives": 85,
+    "negatives": 3041,
+    "near_words": 263
+  },
+  {
+    "meeting": "TS3010d",
+    "microphone": "Array1-01",
+    "positives": 85,
+    "negatives": 2987,
+    "near_words": 263
+  },
+  {
+    "meeting": "ES2013d",
+    "microphone": "Mix-Headset",
+    "positives": 43,
+    "negatives": 2882,
+    "near_words": 275
+  },
+  {
+    "meeting": "ES2013d",
+    "microphone": "Array1-01",
+    "positives": 43,
+    "negatives": 2927,
+    "near_words": 275
+  },
+  {
+    "meeting": "IB4004",
+    "microphone": "Array1-01",
+    "positives": 35,
+    "negatives": 3163,
+    "near_words": 646
+  }
+]

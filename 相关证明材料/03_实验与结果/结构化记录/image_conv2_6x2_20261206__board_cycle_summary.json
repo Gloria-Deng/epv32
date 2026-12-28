@@ -1,0 +1,40 @@
+{
+  "conv1_cycles": {
+    "old_mean": 16305.0,
+    "new_mean": 16305.0,
+    "old_p95": 16305.0,
+    "new_p95": 16305.0,
+    "delta_mean": 0.0,
+    "all_rows_improved": false,
+    "all_rows_equal": true
+  },
+  "conv2_cycles": {
+    "old_mean": 21717.0,
+    "new_mean": 21585.0,
+    "old_p95": 21717.0,
+    "new_p95": 21585.0,
+    "delta_mean": -132.0,
+    "all_rows_improved": true,
+    "all_rows_equal": false
+  },
+  "pool_fc_cycles": {
+    "old_mean": 3820.0,
+    "new_mean": 3820.0,
+    "old_p95": 3820.0,
+    "new_p95": 3820.0,
+    "delta_mean": 0.0,
+    "all_rows_improved": false,
+    "all_rows_equal": true
+  },
+  "image_cycles": {
+    "old_mean": 42274.58,
+    "new_mean": 42142.58,
+    "old_p95": 42279.0,
+    "new_p95": 42147.0,
+    "delta_mean": -132.0,
+    "all_rows_improved": true,
+    "all_rows_equal": false
+  },
+  "mean_reduction_pct": 0.312,
+  "p95_reduction_pct": 0.312
+}

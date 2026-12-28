@@ -1,0 +1,299 @@
+{
+  "schema": "epv32.pipelined_road.v1",
+  "hardware_live": true,
+  "overlay": "image_night12_wbuf36_resident_30mhz",
+  "clock_mhz": 30.30303,
+  "buffer_slots": 2,
+  "frames": 33,
+  "parity": {
+    "frames_checked": 33,
+    "mismatches": [],
+    "bit_exact": true
+  },
+  "serial": {
+    "total_wall_ms": 770.365,
+    "mean_ms_per_frame": 23.344,
+    "median_prepare_ms": 17.61,
+    "median_board_ms": 5.488,
+    "throughput_fps": 42.837
+  },
+  "pipelined": {
+    "total_wall_ms": 631.102,
+    "mean_ms_per_frame": 19.124,
+    "median_prepare_ms": 18.664,
+    "median_board_ms": 4.145,
+    "throughput_fps": 52.29
+  },
+  "comparison": {
+    "wall_saved_ms": 139.263,
+    "wall_reduction_pct": 18.08,
+    "throughput_speedup": 1.2207,
+    "cycles_per_frame_sample0": 34351
+  },
+  "per_frame_parity": [
+    {
+      "image_id": "002b562f-e0ac84fe-0000087",
+      "sequence": "002b562f-e0ac84fe",
+      "pixels_sha256_head": "dfd5c538bbdc6ade",
+      "prediction": 3,
+      "road_status": "vehicle_unconfirmed",
+      "cycles": 34351
+    },
+    {
+      "image_id": "002b562f-e0ac84fe-0000090",
+      "sequence": "002b562f-e0ac84fe",
+      "pixels_sha256_head": "0237de4c1ea3ff5c",
+      "prediction": 3,
+      "road_status": "not_located",
+      "cycles": 34351
+    },
+    {
+      "image_id": "002b562f-e0ac84fe-0000197",
+      "sequence": "002b562f-e0ac84fe",
+      "pixels_sha256_head": "44a7e2cc139a02b9",
+      "prediction": 3,
+      "road_status": "not_located",
+      "cycles": 34351
+    },
+    {
+      "image_id": "002b562f-e0ac84fe-0000201",
+      "sequence": "002b562f-e0ac84fe",
+      "pixels_sha256_head": "fbeb56ffa01d675c",
+      "prediction": 3,
+      "road_status": "not_located",
+      "cycles": 34351
+    },
+    {
+      "image_id": "00313a01-b53a2998-0000031",
+      "sequence": "00313a01-b53a2998",
+      "pixels_sha256_head": "3192e6a44009be02",
+      "prediction": 2,
+      "road_status": "vehicle_unconfirmed",
+      "cycles": 34351
+    },
+    {
+      "image_id": "00313a01-b53a2998-0000032",
+      "sequence": "00313a01-b53a2998",
+      "pixels_sha256_head": "e180faeec8d77419",
+      "prediction": 2,
+      "road_status": "vehicle_unconfirmed",
+      "cycles": 34351
+    },
+    {
+      "image_id": "00313a01-b53a2998-0000104",
+      "sequence": "00313a01-b53a2998",
+      "pixels_sha256_head": "f869ebeccb951a87",
+      "prediction": 1,
+      "road_status": "not_located",
+      "cycles": 34351
+    },
+    {
+      "image_id": "00313a01-b53a2998-0000107",
+      "sequence": "00313a01-b53a2998",
+      "pixels_sha256_head": "3fa124cd6184a758",
+      "prediction": 1,
+      "road_status": "not_located",
+      "cycles": 34351
+    },
+    {
+      "image_id": "015b88d3-48cc2dc4-0000044",
+      "sequence": "015b88d3-48cc2dc4",
+      "pixels_sha256_head": "043f8c8dc6e2a9b6",
+      "prediction": 4,
+      "road_status": "not_located",
+      "cycles": 34351
+    },
+    {
+      "image_id": "015b88d3-48cc2dc4-0000050",
+      "sequence": "015b88d3-48cc2dc4",
+      "pixels_sha256_head": "b19b9039dd9f8f12",
+      "prediction": 3,
+      "road_status": "vehicle_unconfirmed",
+      "cycles": 34351
+    },
+    {
+      "image_id": "015b88d3-48cc2dc4-0000056",
+      "sequence": "015b88d3-48cc2dc4",
+      "pixels_sha256_head": "5f1a785752b5d488",
+      "prediction": 1,
+      "road_status": "car",
+      "cycles": 34351
+    },
+    {
+      "image_id": "015b88d3-48cc2dc4-0000110",
+      "sequence": "015b88d3-48cc2dc4",
+      "pixels_sha256_head": "15f449e0efe4619f",
+      "prediction": 1,
+      "road_status": "car",
+      "cycles": 34351
+    },
+    {
+      "image_id": "015b88d3-48cc2dc4-0000112",
+      "sequence": "015b88d3-48cc2dc4",
+      "pixels_sha256_head": "3bfaf9e4d476c159",
+      "prediction": 1,
+      "road_status": "car",
+      "cycles": 34351
+    },
+    {
+      "image_id": "015b88d3-48cc2dc4-0000118",
+      "sequence": "015b88d3-48cc2dc4",
+      "pixels_sha256_head": "03da2c3de1b8e4fe",
+      "prediction": 8,
+      "road_status": "not_located",
+      "cycles": 34351
+    },
+    {
+      "image_id": "0195c13b-01c07d6a-0000007",
+      "sequence": "0195c13b-01c07d6a",
+      "pixels_sha256_head": "d9a14c82584f824a",
+      "prediction": 1,
+      "road_status": "not_located",
+      "cycles": 34351
+    },
+    {
+      "image_id": "0195c13b-01c07d6a-0000009",
+      "sequence": "0195c13b-01c07d6a",
+      "pixels_sha256_head": "2bb27866d930cba3",
+      "prediction": 1,
+      "road_status": "not_located",
+      "cycles": 34351
+    },
+    {
+      "image_id": "0195c13b-01c07d6a-0000176",
+      "sequence": "0195c13b-01c07d6a",
+      "pixels_sha256_head": "4441ed62bd1419c3",
+      "prediction": 1,
+      "road_status": "car",
+      "cycles": 34351
+    },
+    {
+      "image_id": "0195c13b-01c07d6a-0000180",
+      "sequence": "0195c13b-01c07d6a",
+      "pixels_sha256_head": "b93c7ed6064a5439",
+      "prediction": 1,
+      "road_status": "car",
+      "cycles": 34351
+    },
+    {
+      "image_id": "02fd08c1-f0e81827-0000027",
+      "sequence": "02fd08c1-f0e81827",
+      "pixels_sha256_head": "668f35b4fed04f78",
+      "prediction": 4,
+      "road_status": "vehicle_unconfirmed",
+      "cycles": 34351
+    },
+    {
+      "image_id": "02fd08c1-f0e81827-0000031",
+      "sequence": "02fd08c1-f0e81827",
+      "pixels_sha256_head": "26dfda94dfb03cf2",
+      "prediction": 4,
+      "road_status": "vehicle_unconfirmed",
+      "cycles": 34351
+    },
+    {
+      "image_id": "02fd08c1-f0e81827-0000039",
+      "sequence": "02fd08c1-f0e81827",
+      "pixels_sha256_head": "d330348e6205963f",
+      "prediction": 4,
+      "road_status": "vehicle_unconfirmed",
+      "cycles": 34351
+    },
+    {
+      "image_id": "02fd08c1-f0e81827-0000126",
+      "sequence": "02fd08c1-f0e81827",
+      "pixels_sha256_head": "b1fe00c26e8467f0",
+      "prediction": 3,
+      "road_status": "not_located",
+      "cycles": 34351
+    },
+    {
+      "image_id": "026ebbcd-610bf3b0-0000069",
+      "sequence": "026ebbcd-610bf3b0",
+      "pixels_sha256_head": "0fe15ef5dba465c8",
+      "prediction": 7,
+      "road_status": "vehicle_unconfirmed",
+      "cycles": 34351
+    },
+    {
+      "image_id": "026ebbcd-610bf3b0-0000070",
+      "sequence": "026ebbcd-610bf3b0",
+      "pixels_sha256_head": "ea4530f13ad8977a",
+      "prediction": 3,
+      "road_status": "not_located",
+      "cycles": 34351
+    },
+    {
+      "image_id": "026ebbcd-610bf3b0-0000071",
+      "sequence": "026ebbcd-610bf3b0",
+      "pixels_sha256_head": "69c75ebf60f13c83",
+      "prediction": 3,
+      "road_status": "not_located",
+      "cycles": 34351
+    },
+    {
+      "image_id": "026ebbcd-610bf3b0-0000104",
+      "sequence": "026ebbcd-610bf3b0",
+      "pixels_sha256_head": "21b8a82e2b3cf4ec",
+      "prediction": 3,
+      "road_status": "not_located",
+      "cycles": 34351
+    },
+    {
+      "image_id": "cb25d8ec-e52ef234-0000069",
+      "sequence": "cb25d8ec-e52ef234",
+      "pixels_sha256_head": "0f0c949cfcbe8522",
+      "prediction": 1,
+      "road_status": "not_located",
+      "cycles": 34351
+    },
+    {
+      "image_id": "cb25d8ec-e52ef234-0000072",
+      "sequence": "cb25d8ec-e52ef234",
+      "pixels_sha256_head": "a32762578132feca",
+      "prediction": 3,
+      "road_status": "vehicle_unconfirmed",
+      "cycles": 34351
+    },
+    {
+      "image_id": "cb25d8ec-e52ef234-0000100",
+      "sequence": "cb25d8ec-e52ef234",
+      "pixels_sha256_head": "f921a4fd4536dd81",
+      "prediction": 3,
+      "road_status": "not_located",
+      "cycles": 34351
+    },
+    {
+      "image_id": "cb25d8ec-e52ef234-0000102",
+      "sequence": "cb25d8ec-e52ef234",
+      "pixels_sha256_head": "0b402aab9aaaa3ee",
+      "prediction": 3,
+      "road_status": "not_located",
+      "cycles": 34351
+    },
+    {
+      "image_id": "cb25d8ec-e52ef234-0000114",
+      "sequence": "cb25d8ec-e52ef234",
+      "pixels_sha256_head": "c7959e4e76005773",
+      "prediction": 1,
+      "road_status": "not_located",
+      "cycles": 34351
+    },
+    {
+      "image_id": "cb25d8ec-e52ef234-0000127",
+      "sequence": "cb25d8ec-e52ef234",
+      "pixels_sha256_head": "30ded9739a4b3743",
+      "prediction": 3,
+      "road_status": "not_located",
+      "cycles": 34351
+    },
+    {
+      "image_id": "cb25d8ec-e52ef234-0000198",
+      "sequence": "cb25d8ec-e52ef234",
+      "pixels_sha256_head": "9c0c3d51a351c1a0",
+      "prediction": 3,
+      "road_status": "vehicle_unconfirmed",
+      "cycles": 34351
+    }
+  ]
+}

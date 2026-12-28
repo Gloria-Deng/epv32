@@ -1,0 +1,56 @@
+{
+  "targets": 333,
+  "frames": 241,
+  "table1_old_rule": {
+    "not_selected": 313,
+    "selected_auto_wrong": 12,
+    "selected_auto_correct": 8
+  },
+  "table1_geometric": {
+    "not_selected": 313,
+    "selected_auto_wrong": 12,
+    "selected_auto_correct": 8
+  },
+  "table2_old_rule": {
+    "selected_manual_correct": 5,
+    "selected_manual_wrong": 15,
+    "not_selected_manual_correct": 23,
+    "not_selected_manual_wrong": 290
+  },
+  "table2_geometric": {
+    "selected_manual_correct": 5,
+    "selected_manual_wrong": 15,
+    "not_selected_manual_correct": 23,
+    "not_selected_manual_wrong": 290
+  },
+  "table3": {
+    "both_correct": 8,
+    "manual_only": 20,
+    "auto_only": 7,
+    "both_wrong": 298
+  },
+  "match_rule_differences": 0,
+  "attribution": {
+    "no_suitable_candidate": 290,
+    "candidate_exists_but_other_box_selected": 8,
+    "candidate_exists_but_full_image": 15,
+    "selected": 20
+  },
+  "reorder_only_candidate_possible_targets": 6,
+  "reorder_only_candidate_possible_frames": 6,
+  "single_box_limited_targets": 0,
+  "single_box_limited_frames": 0,
+  "multi_target_frames": 92,
+  "frames_formal_box_overlaps_multiple_targets": 0,
+  "frames_with_multiple_good_candidates": 0,
+  "structural_single_box_target_excess": 92,
+  "annotated_overlap_pairs_ge_050": 0,
+  "frames_with_annotated_overlap_pairs_ge_050": 0,
+  "unselected_manual_correct": 23,
+  "selected_manual_correct": 5,
+  "selected_auto_correct": 8,
+  "geometric_selected_manual_correct": 5,
+  "geometric_selected_auto_correct": 8,
+  "frame_any_old_selected_and_auto_correct": 8,
+  "frame_any_geometric_selected_and_auto_correct": 8
+}

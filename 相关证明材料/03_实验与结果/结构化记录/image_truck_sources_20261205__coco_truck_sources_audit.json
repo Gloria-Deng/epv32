@@ -1,0 +1,195 @@
+{
+  "candidate_filter_stats": {
+    "dominant_class_not_requested": 1958,
+    "excluded_image_id": 4418,
+    "images": 118287,
+    "rejected_crop_visibility": 2697,
+    "rejected_crowd_segmentation_or_size": 5284,
+    "rejected_crowding": 1104,
+    "rejected_subject_area": 1159
+  },
+  "class_stats": {
+    "dev/car": {
+      "download_failures": 0,
+      "duplicate_source_skipped": 42,
+      "selected": 256,
+      "shortfall": 0,
+      "target": 256
+    },
+    "dev/truck": {
+      "download_failures": 0,
+      "duplicate_source_skipped": 112,
+      "selected": 256,
+      "shortfall": 0,
+      "target": 256
+    },
+    "holdout/car": {
+      "download_failures": 0,
+      "duplicate_source_skipped": 69,
+      "selected": 256,
+      "shortfall": 0,
+      "target": 256
+    },
+    "holdout/truck": {
+      "download_failures": 0,
+      "duplicate_source_skipped": 250,
+      "selected": 256,
+      "shortfall": 0,
+      "target": 256
+    },
+    "train/car": {
+      "download_failures": 0,
+      "duplicate_source_skipped": 0,
+      "selected": 512,
+      "shortfall": 0,
+      "target": 512
+    },
+    "train/truck": {
+      "download_failures": 0,
+      "duplicate_source_skipped": 0,
+      "selected": 512,
+      "shortfall": 0,
+      "target": 512
+    }
+  },
+  "counts": {
+    "dev": {
+      "car": 256,
+      "truck": 256
+    },
+    "holdout": {
+      "car": 256,
+      "truck": 256
+    },
+    "train": {
+      "car": 512,
+      "truck": 512
+    }
+  },
+  "deduplication": {
+    "duplicate_source_skipped": 473,
+    "pixel_identical_duplicates_across_splits": 0,
+    "selected_duplicate_ids": 0,
+    "selected_duplicate_source_photo_ids": 0
+  },
+  "disjointness": {
+    "dev_vs_excluded_ids": 0,
+    "dev_vs_excluded_source_photo_ids": 0,
+    "dev_vs_holdout_ids": 0,
+    "dev_vs_holdout_source_photo_ids": 0,
+    "holdout_vs_excluded_ids": 0,
+    "holdout_vs_excluded_source_photo_ids": 0,
+    "train_vs_dev_ids": 0,
+    "train_vs_dev_source_photo_ids": 0,
+    "train_vs_excluded_ids": 0,
+    "train_vs_excluded_source_photo_ids": 0,
+    "train_vs_holdout_ids": 0,
+    "train_vs_holdout_source_photo_ids": 0
+  },
+  "download_failures": [],
+  "eligible_candidates": {
+    "car": 4301,
+    "truck": 1696
+  },
+  "exclusions": {
+    "cumulative_unique": {
+      "ids": 5108,
+      "source_photo_ids": 5108
+    },
+    "overlaps": {
+      "prior_4084_vs_round1_ids": 1341,
+      "prior_4084_vs_round1_source_photo_ids": 1341,
+      "prior_4084_vs_round2_ids": 0,
+      "prior_4084_vs_round2_source_photo_ids": 0,
+      "round1_vs_round2_ids": 0,
+      "round1_vs_round2_source_photo_ids": 0
+    },
+    "prior_4084": {
+      "ids": 4084,
+      "source_photo_ids": 4084
+    },
+    "round1": {
+      "ids": 1341,
+      "source_photo_ids": 1341
+    },
+    "round2": {
+      "ids": 1024,
+      "source_photo_ids": 1024
+    }
+  },
+  "inputs": {
+    "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\tools\\prepare_coco_truck_sources.py": "e511f4a0128ff11c42e0d20aa6078795fec4a27473abe44a57e4c48cd3da7eef",
+    "E:\\codexproject\\epv32_constrained_holdout_20261205\\coco_holdout.npz": "943e036b8e773fa391e0f4bb460c6ea6a2a4811f4830d701dffcba8cf01f8ac7",
+    "E:\\codexproject\\epv32_constrained_holdout_20261205\\coco_train_holdout.npz": "2363e1ffb7795767b320557a04d07bd7dbb47c4fbb9365816e7bdf6eddcb66bb",
+    "E:\\codexproject\\epv32_constrained_holdout_round2_20261205\\coco_train_holdout_round2.npz": "94b63d771ccdd12056339314357c274258446a96370cf0d52ddb495ca303704b",
+    "E:\\codexproject\\epv32_constrained_holdout_round2_20261205\\excluded_coco_image_ids.csv": "25d5add467d9a75aae4375ea29db8e1e9587071fa014efe14aa3154654b20a73",
+    "E:\\codexproject\\epv32_source_robustness_20261205\\instances_train2017.json": "610fce4944abdeb15354cc765333805529359d12d88f2f711393ca586901d01d"
+  },
+  "outputs": {
+    "coco_truck_dev.npz": {
+      "bytes": 1457943,
+      "sha256": "712c582ada5206b47e0d01a231562ec354d641246306b0b2dd6b3ed4a8ec8155"
+    },
+    "coco_truck_dev_manifest.csv": {
+      "bytes": 90381,
+      "sha256": "0b491b92862612fac0a3ae4f6a5b7432d440b17beeae6324398498279d897ba7"
+    },
+    "coco_truck_holdout.npz": {
+      "bytes": 1457727,
+      "sha256": "083faaf82f65597821774923e97034619d3a68e0da5aa67c849d8e063ec96554"
+    },
+    "coco_truck_holdout_manifest.csv": {
+      "bytes": 89913,
+      "sha256": "196276a70d9dde50f4eb0a5ae3e01794033eb08794c0241ce8e95f9fbaba719a"
+    },
+    "coco_truck_sources_manifest.csv": {
+      "bytes": 372628,
+      "sha256": "76860bbf92f413e1d69fb00f8b809d6d133bdc83e7714afca13bafdedfea2e56"
+    },
+    "coco_truck_train.npz": {
+      "bytes": 2908418,
+      "sha256": "40419eeb304823cf28c4389ae30a16f1234c279cd9f0d1d90710ab6cbead39a8"
+    },
+    "coco_truck_train_manifest.csv": {
+      "bytes": 180330,
+      "sha256": "897035ee940b9ede20f316e77f824086049952a7898c507899594eef1de4632f"
+    },
+    "excluded_coco_image_ids.csv": {
+      "bytes": 156527,
+      "sha256": "5d07adf90408c9777c392e8810fc3b182fcfd65192df1706a2aae786ddf396e0"
+    },
+    "excluded_coco_source_photo_ids.csv": {
+      "bytes": 121743,
+      "sha256": "8b1350d6dbcc081e952e6a25f03e405af3e34933b4d7344337651ec9af8ce1d2"
+    }
+  },
+  "saved_npz_csv_reload_verification": "PASS",
+  "seed": 20261208,
+  "shortfalls": {
+    "dev/car": 0,
+    "dev/truck": 0,
+    "holdout/car": 0,
+    "holdout/truck": 0,
+    "train/car": 0,
+    "train/truck": 0
+  },
+  "targets": {
+    "dev": {
+      "car": 256,
+      "truck": 256
+    },
+    "holdout": {
+      "car": 256,
+      "truck": 256
+    },
+    "train": {
+      "car": 512,
+      "truck": 512
+    }
+  },
+  "totals": {
+    "dev": 512,
+    "holdout": 512,
+    "train": 1024
+  }
+}

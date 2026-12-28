@@ -1,0 +1,844 @@
+frame 1/152 VM001 combos=4
+frame 2/152 VM002 combos=4
+frame 3/152 VM003 combos=4
+frame 4/152 VM004 combos=4
+frame 5/152 VM005 combos=4
+frame 6/152 VM006 combos=4
+frame 7/152 VM007 combos=4
+frame 8/152 VM008 combos=4
+frame 9/152 VM009 combos=4
+frame 10/152 VM010 combos=4
+frame 11/152 VM011 combos=4
+frame 12/152 VM012 combos=4
+frame 13/152 VM013 combos=4
+frame 14/152 VM014 combos=4
+frame 15/152 VM015 combos=4
+frame 16/152 VM016 combos=4
+frame 17/152 VM017 combos=4
+frame 18/152 VM018 combos=4
+frame 19/152 VM019 combos=4
+frame 20/152 VM020 combos=4
+frame 21/152 VM021 combos=4
+frame 22/152 VM022 combos=4
+frame 23/152 VM023 combos=4
+frame 24/152 VM024 combos=4
+frame 25/152 VM025 combos=4
+frame 26/152 VM026 combos=4
+frame 27/152 VM027 combos=4
+frame 28/152 VM028 combos=4
+frame 29/152 VM029 combos=4
+frame 30/152 VM030 combos=4
+frame 31/152 VM031 combos=4
+frame 32/152 VM032 combos=4
+frame 33/152 VM033 combos=4
+frame 34/152 VM034 combos=4
+frame 35/152 VM035 combos=4
+frame 36/152 VM036 combos=4
+frame 37/152 VM037 combos=4
+frame 38/152 VM038 combos=4
+frame 39/152 VM039 combos=4
+frame 40/152 VM040 combos=4
+frame 41/152 VM041 combos=4
+frame 42/152 VM042 combos=4
+frame 43/152 VM043 combos=4
+frame 44/152 VM044 combos=4
+frame 45/152 VM045 combos=4
+frame 46/152 VM046 combos=4
+frame 47/152 VM047 combos=4
+frame 48/152 VM048 combos=4
+frame 49/152 VM049 combos=4
+frame 50/152 VM050 combos=4
+frame 51/152 VM051 combos=4
+frame 52/152 VM052 combos=4
+frame 53/152 VM053 combos=4
+frame 54/152 VM054 combos=4
+frame 55/152 VM055 combos=4
+frame 56/152 VM056 combos=4
+frame 57/152 VM057 combos=4
+frame 58/152 VM058 combos=4
+frame 59/152 VM059 combos=4
+frame 60/152 VM060 combos=4
+frame 61/152 VM061 combos=4
+frame 62/152 VM062 combos=4
+frame 63/152 VM063 combos=4
+frame 64/152 VM064 combos=4
+frame 65/152 VM065 combos=4
+frame 66/152 VM066 combos=4
+frame 67/152 VM067 combos=4
+frame 68/152 VM068 combos=4
+frame 69/152 VM069 combos=4
+frame 70/152 VM070 combos=4
+frame 71/152 VM071 combos=4
+frame 72/152 VM072 combos=4
+frame 73/152 VM073 combos=4
+frame 74/152 VM074 combos=4
+frame 75/152 VM075 combos=4
+frame 76/152 VM076 combos=4
+frame 77/152 VM077 combos=4
+frame 78/152 VM078 combos=4
+frame 79/152 VM079 combos=4
+frame 80/152 VM080 combos=4
+frame 81/152 VM081 combos=4
+frame 82/152 VM082 combos=4
+frame 83/152 VM083 combos=4
+frame 84/152 VM084 combos=4
+frame 85/152 VM085 combos=4
+frame 86/152 VM086 combos=4
+frame 87/152 VM087 combos=4
+frame 88/152 VM088 combos=4
+frame 89/152 VM089 combos=4
+frame 90/152 VM090 combos=4
+frame 91/152 VM091 combos=4
+frame 92/152 VM092 combos=4
+frame 93/152 VM093 combos=4
+frame 94/152 VM094 combos=4
+frame 95/152 VM095 combos=4
+frame 96/152 VM096 combos=4
+frame 97/152 VM097 combos=4
+frame 98/152 VM098 combos=4
+frame 99/152 VM099 combos=4
+frame 100/152 VM100 combos=4
+frame 101/152 VM101 combos=4
+frame 102/152 VM102 combos=4
+frame 103/152 VM103 combos=4
+frame 104/152 VM104 combos=4
+frame 105/152 VM105 combos=4
+frame 106/152 VM106 combos=4
+frame 107/152 VM107 combos=4
+frame 108/152 VM108 combos=4
+frame 109/152 VT001 combos=4
+frame 110/152 VT002 combos=4
+frame 111/152 VT003 combos=4
+frame 112/152 VT004 combos=4
+frame 113/152 VT005 combos=4
+frame 114/152 VT006 combos=4
+frame 115/152 VT007 combos=4
+frame 116/152 VT008 combos=4
+frame 117/152 VT009 combos=4
+frame 118/152 VT010 combos=4
+frame 119/152 VT011 combos=4
+frame 120/152 VT012 combos=4
+frame 121/152 VT013 combos=4
+frame 122/152 VT014 combos=4
+frame 123/152 VT015 combos=4
+frame 124/152 VT016 combos=4
+frame 125/152 VT017 combos=4
+frame 126/152 VT018 combos=4
+frame 127/152 VT019 combos=4
+frame 128/152 VT020 combos=4
+frame 129/152 VT021 combos=4
+frame 130/152 VT022 combos=4
+frame 131/152 VT023 combos=4
+frame 132/152 VT024 combos=4
+frame 133/152 VT025 combos=4
+frame 134/152 VT026 combos=4
+frame 135/152 VT027 combos=4
+frame 136/152 VT028 combos=4
+frame 137/152 VT029 combos=4
+frame 138/152 VT030 combos=4
+frame 139/152 VT031 combos=4
+frame 140/152 VT032 combos=4
+frame 141/152 VT033 combos=4
+frame 142/152 VT034 combos=4
+frame 143/152 VT035 combos=4
+frame 144/152 VT036 combos=4
+frame 145/152 VT037 combos=4
+frame 146/152 VT038 combos=4
+frame 147/152 VT039 combos=4
+frame 148/152 VT040 combos=4
+frame 149/152 VT041 combos=4
+frame 150/152 VT042 combos=4
+frame 151/152 VT043 combos=4
+frame 152/152 VT044 combos=4
+{
+  "frames": 152,
+  "targets": 182,
+  "actual_yolox_forward_calls": 304,
+  "adoption_criteria": {
+    "night_correct_must_increase": true,
+    "mio_correct_must_not_decrease": true,
+    "retained_sources_must_not_decrease": true,
+    "false_trigger_must_not_increase": true,
+    "cold_p95_max_ratio": 1.25
+  },
+  "combos": {
+    "oldloc_oldcls": {
+      "overall": {
+        "targets": 182,
+        "with_suitable_candidate": 56,
+        "selected": 37,
+        "selected_and_correct": 10,
+        "selected_another": 30,
+        "returned_full_image": 80,
+        "known_box_correct": 29
+      },
+      "by_source": {
+        "mio": {
+          "targets": 108,
+          "with_suitable_candidate": 47,
+          "selected": 32,
+          "selected_and_correct": 10,
+          "selected_another": 14,
+          "returned_full_image": 36,
+          "known_box_correct": 29
+        },
+        "traffic": {
+          "targets": 74,
+          "with_suitable_candidate": 9,
+          "selected": 5,
+          "selected_and_correct": 0,
+          "selected_another": 16,
+          "returned_full_image": 44,
+          "known_box_correct": 0
+        }
+      },
+      "by_date": {
+        "unknown": {
+          "targets": 108,
+          "with_suitable_candidate": 47,
+          "selected": 32,
+          "selected_and_correct": 10,
+          "selected_another": 14,
+          "returned_full_image": 36,
+          "known_box_correct": 29
+        },
+        "2023-10-27": {
+          "targets": 15,
+          "with_suitable_candidate": 0,
+          "selected": 0,
+          "selected_and_correct": 0,
+          "selected_another": 0,
+          "returned_full_image": 15,
+          "known_box_correct": 0
+        },
+        "2023-11-01": {
+          "targets": 59,
+          "with_suitable_candidate": 9,
+          "selected": 5,
+          "selected_and_correct": 0,
+          "selected_another": 16,
+          "returned_full_image": 29,
+          "known_box_correct": 0
+        }
+      },
+      "by_class": {
+        "car": {
+          "targets": 98,
+          "with_suitable_candidate": 43,
+          "selected": 30,
+          "selected_and_correct": 8,
+          "selected_another": 12,
+          "returned_full_image": 42,
+          "known_box_correct": 20
+        },
+        "truck": {
+          "targets": 84,
+          "with_suitable_candidate": 13,
+          "selected": 7,
+          "selected_and_correct": 2,
+          "selected_another": 18,
+          "returned_full_image": 38,
+          "known_box_correct": 9
+        }
+      },
+      "frame_errors": {
+        "candidates": 2985,
+        "unmatched_candidates": 1706,
+        "locator_found_frames": 89,
+        "returned_full_image_frames": 63
+      },
+      "timing_ms": {
+        "image_load_ms": {
+          "median": 4.434000002220273,
+          "p95": 42.65496002044528
+        },
+        "yolox_forward_ms": {
+          "median": 11.987149948254228,
+          "p95": 20.900785003323108
+        },
+        "classifier_and_crop_ms": {
+          "median": 0.7467499817721546,
+          "p95": 0.8583049639128149
+        },
+        "repeated_total_ms": {
+          "median": 12.72475003497675,
+          "p95": 21.692370006348938
+        },
+        "cold_total_ms": {
+          "median": 17.12749997386709,
+          "p95": 64.52860499266535
+        }
+      }
+    },
+    "newloc_oldcls": {
+      "overall": {
+        "targets": 182,
+        "with_suitable_candidate": 97,
+        "selected": 40,
+        "selected_and_correct": 5,
+        "selected_another": 30,
+        "returned_full_image": 78,
+        "known_box_correct": 29
+      },
+      "by_source": {
+        "mio": {
+          "targets": 108,
+          "with_suitable_candidate": 53,
+          "selected": 33,
+          "selected_and_correct": 5,
+          "selected_another": 4,
+          "returned_full_image": 59,
+          "known_box_correct": 29
+        },
+        "traffic": {
+          "targets": 74,
+          "with_suitable_candidate": 44,
+          "selected": 7,
+          "selected_and_correct": 0,
+          "selected_another": 26,
+          "returned_full_image": 19,
+          "known_box_correct": 0
+        }
+      },
+      "by_date": {
+        "unknown": {
+          "targets": 108,
+          "with_suitable_candidate": 53,
+          "selected": 33,
+          "selected_and_correct": 5,
+          "selected_another": 4,
+          "returned_full_image": 59,
+          "known_box_correct": 29
+        },
+        "2023-10-27": {
+          "targets": 15,
+          "with_suitable_candidate": 5,
+          "selected": 0,
+          "selected_and_correct": 0,
+          "selected_another": 3,
+          "returned_full_image": 11,
+          "known_box_correct": 0
+        },
+        "2023-11-01": {
+          "targets": 59,
+          "with_suitable_candidate": 39,
+          "selected": 7,
+          "selected_and_correct": 0,
+          "selected_another": 23,
+          "returned_full_image": 8,
+          "known_box_correct": 0
+        }
+      },
+      "by_class": {
+        "car": {
+          "targets": 98,
+          "with_suitable_candidate": 53,
+          "selected": 17,
+          "selected_and_correct": 4,
+          "selected_another": 18,
+          "returned_full_image": 48,
+          "known_box_correct": 20
+        },
+        "truck": {
+          "targets": 84,
+          "with_suitable_candidate": 44,
+          "selected": 23,
+          "selected_and_correct": 1,
+          "selected_another": 12,
+          "returned_full_image": 30,
+          "known_box_correct": 9
+        }
+      },
+      "frame_errors": {
+        "candidates": 2608,
+        "unmatched_candidates": 1468,
+        "locator_found_frames": 80,
+        "returned_full_image_frames": 72
+      },
+      "timing_ms": {
+        "image_load_ms": {
+          "median": 4.434000002220273,
+          "p95": 42.65496002044528
+        },
+        "yolox_forward_ms": {
+          "median": 11.934000009205192,
+          "p95": 20.890579983824864
+        },
+        "classifier_and_crop_ms": {
+          "median": 0.6335999350994825,
+          "p95": 0.7760300359223038
+        },
+        "repeated_total_ms": {
+          "median": 12.571749975904822,
+          "p95": 21.728820039425045
+        },
+        "cold_total_ms": {
+          "median": 16.93760004127398,
+          "p95": 64.10148001741618
+        }
+      }
+    },
+    "oldloc_newcls": {
+      "overall": {
+        "targets": 182,
+        "with_suitable_candidate": 56,
+        "selected": 37,
+        "selected_and_correct": 30,
+        "selected_another": 30,
+        "returned_full_image": 80,
+        "known_box_correct": 89
+      },
+      "by_source": {
+        "mio": {
+          "targets": 108,
+          "with_suitable_candidate": 47,
+          "selected": 32,
+          "selected_and_correct": 26,
+          "selected_another": 14,
+          "returned_full_image": 36,
+          "known_box_correct": 62
+        },
+        "traffic": {
+          "targets": 74,
+          "with_suitable_candidate": 9,
+          "selected": 5,
+          "selected_and_correct": 4,
+          "selected_another": 16,
+          "returned_full_image": 44,
+          "known_box_correct": 27
+        }
+      },
+      "by_date": {
+        "unknown": {
+          "targets": 108,
+          "with_suitable_candidate": 47,
+          "selected": 32,
+          "selected_and_correct": 26,
+          "selected_another": 14,
+          "returned_full_image": 36,
+          "known_box_correct": 62
+        },
+        "2023-10-27": {
+          "targets": 15,
+          "with_suitable_candidate": 0,
+          "selected": 0,
+          "selected_and_correct": 0,
+          "selected_another": 0,
+          "returned_full_image": 15,
+          "known_box_correct": 4
+        },
+        "2023-11-01": {
+          "targets": 59,
+          "with_suitable_candidate": 9,
+          "selected": 5,
+          "selected_and_correct": 4,
+          "selected_another": 16,
+          "returned_full_image": 29,
+          "known_box_correct": 23
+        }
+      },
+      "by_class": {
+        "car": {
+          "targets": 98,
+          "with_suitable_candidate": 43,
+          "selected": 30,
+          "selected_and_correct": 27,
+          "selected_another": 12,
+          "returned_full_image": 42,
+          "known_box_correct": 59
+        },
+        "truck": {
+          "targets": 84,
+          "with_suitable_candidate": 13,
+          "selected": 7,
+          "selected_and_correct": 3,
+          "selected_another": 18,
+          "returned_full_image": 38,
+          "known_box_correct": 30
+        }
+      },
+      "frame_errors": {
+        "candidates": 2985,
+        "unmatched_candidates": 1706,
+        "locator_found_frames": 89,
+        "returned_full_image_frames": 63
+      },
+      "timing_ms": {
+        "image_load_ms": {
+          "median": 4.434000002220273,
+          "p95": 42.65496002044528
+        },
+        "yolox_forward_ms": {
+          "median": 11.987149948254228,
+          "p95": 20.900785003323108
+        },
+        "classifier_and_crop_ms": {
+          "median": 0.6232000305317342,
+          "p95": 0.6524699623696506
+        },
+        "repeated_total_ms": {
+          "median": 12.625949981156737,
+          "p95": 21.52538497466594
+        },
+        "cold_total_ms": {
+          "median": 17.02175004174933,
+          "p95": 64.2774949898012
+        }
+      }
+    },
+    "newloc_newcls": {
+      "overall": {
+        "targets": 182,
+        "with_suitable_candidate": 97,
+        "selected": 40,
+        "selected_and_correct": 20,
+        "selected_another": 30,
+        "returned_full_image": 78,
+        "known_box_correct": 89
+      },
+      "by_source": {
+        "mio": {
+          "targets": 108,
+          "with_suitable_candidate": 53,
+          "selected": 33,
+          "selected_and_correct": 16,
+          "selected_another": 4,
+          "returned_full_image": 59,
+          "known_box_correct": 62
+        },
+        "traffic": {
+          "targets": 74,
+          "with_suitable_candidate": 44,
+          "selected": 7,
+          "selected_and_correct": 4,
+          "selected_another": 26,
+          "returned_full_image": 19,
+          "known_box_correct": 27
+        }
+      },
+      "by_date": {
+        "unknown": {
+          "targets": 108,
+          "with_suitable_candidate": 53,
+          "selected": 33,
+          "selected_and_correct": 16,
+          "selected_another": 4,
+          "returned_full_image": 59,
+          "known_box_correct": 62
+        },
+        "2023-10-27": {
+          "targets": 15,
+          "with_suitable_candidate": 5,
+          "selected": 0,
+          "selected_and_correct": 0,
+          "selected_another": 3,
+          "returned_full_image": 11,
+          "known_box_correct": 4
+        },
+        "2023-11-01": {
+          "targets": 59,
+          "with_suitable_candidate": 39,
+          "selected": 7,
+          "selected_and_correct": 4,
+          "selected_another": 23,
+          "returned_full_image": 8,
+          "known_box_correct": 23
+        }
+      },
+      "by_class": {
+        "car": {
+          "targets": 98,
+          "with_suitable_candidate": 53,
+          "selected": 17,
+          "selected_and_correct": 13,
+          "selected_another": 18,
+          "returned_full_image": 48,
+          "known_box_correct": 59
+        },
+        "truck": {
+          "targets": 84,
+          "with_suitable_candidate": 44,
+          "selected": 23,
+          "selected_and_correct": 7,
+          "selected_another": 12,
+          "returned_full_image": 30,
+          "known_box_correct": 30
+        }
+      },
+      "frame_errors": {
+        "candidates": 2608,
+        "unmatched_candidates": 1468,
+        "locator_found_frames": 80,
+        "returned_full_image_frames": 72
+      },
+      "timing_ms": {
+        "image_load_ms": {
+          "median": 4.434000002220273,
+          "p95": 42.65496002044528
+        },
+        "yolox_forward_ms": {
+          "median": 11.934000009205192,
+          "p95": 20.890579983824864
+        },
+        "classifier_and_crop_ms": {
+          "median": 0.6073999684303999,
+          "p95": 0.6612300407141446
+        },
+        "repeated_total_ms": {
+          "median": 12.568449950776994,
+          "p95": 21.55217503895983
+        },
+        "cold_total_ms": {
+          "median": 16.892899991944432,
+          "p95": 63.93866498256102
+        }
+      }
+    }
+  },
+  "paired": {
+    "oldloc_oldcls__newloc_oldcls": {
+      "newly_suitable": 58,
+      "lost_suitable": 17,
+      "newly_selected": 24,
+      "lost_selected": 21,
+      "newly_correct": 4,
+      "lost_correct": 9,
+      "newly_correct_ids": [
+        "VM005_T01",
+        "VM059_T01",
+        "VM067_T01",
+        "VM105_T01"
+      ],
+      "lost_correct_ids": [
+        "VM004_T01",
+        "VM008_T01",
+        "VM043_T01",
+        "VM053_T01",
+        "VM085_T01",
+        "VM093_T01",
+        "VM099_T01",
+        "VM106_T01",
+        "VM107_T01"
+      ]
+    },
+    "oldloc_oldcls__oldloc_newcls": {
+      "newly_suitable": 0,
+      "lost_suitable": 0,
+      "newly_selected": 0,
+      "lost_selected": 0,
+      "newly_correct": 20,
+      "lost_correct": 0,
+      "newly_correct_ids": [
+        "VM010_T01",
+        "VM014_T01",
+        "VM020_T01",
+        "VM021_T01",
+        "VM052_T01",
+        "VM071_T01",
+        "VM072_T01",
+        "VM074_T01",
+        "VM075_T01",
+        "VM086_T01",
+        "VM088_T01",
+        "VM091_T01",
+        "VM095_T01",
+        "VM100_T01",
+        "VM103_T01",
+        "VM105_T01",
+        "VT012_T01",
+        "VT018_T01",
+        "VT021_T01",
+        "VT038_T01"
+      ],
+      "lost_correct_ids": []
+    },
+    "oldloc_newcls__newloc_newcls": {
+      "newly_suitable": 58,
+      "lost_suitable": 17,
+      "newly_selected": 24,
+      "lost_selected": 21,
+      "newly_correct": 11,
+      "lost_correct": 21,
+      "newly_correct_ids": [
+        "VM005_T01",
+        "VM026_T01",
+        "VM031_T01",
+        "VM035_T01",
+        "VM040_T01",
+        "VM059_T01",
+        "VM094_T01",
+        "VM097_T01",
+        "VT026_T01",
+        "VT036_T01",
+        "VT044_T01"
+      ],
+      "lost_correct_ids": [
+        "VM008_T01",
+        "VM010_T01",
+        "VM014_T01",
+        "VM043_T01",
+        "VM052_T01",
+        "VM053_T01",
+        "VM071_T01",
+        "VM072_T01",
+        "VM074_T01",
+        "VM075_T01",
+        "VM085_T01",
+        "VM088_T01",
+        "VM091_T01",
+        "VM093_T01",
+        "VM099_T01",
+        "VM103_T01",
+        "VM106_T01",
+        "VM107_T01",
+        "VT012_T01",
+        "VT018_T01",
+        "VT038_T01"
+      ]
+    },
+    "newloc_oldcls__newloc_newcls": {
+      "newly_suitable": 0,
+      "lost_suitable": 0,
+      "newly_selected": 0,
+      "lost_selected": 0,
+      "newly_correct": 16,
+      "lost_correct": 1,
+      "newly_correct_ids": [
+        "VM004_T01",
+        "VM020_T01",
+        "VM021_T01",
+        "VM026_T01",
+        "VM031_T01",
+        "VM035_T01",
+        "VM040_T01",
+        "VM086_T01",
+        "VM094_T01",
+        "VM095_T01",
+        "VM097_T01",
+        "VM100_T01",
+        "VT021_T01",
+        "VT026_T01",
+        "VT036_T01",
+        "VT044_T01"
+      ],
+      "lost_correct_ids": [
+        "VM067_T01"
+      ]
+    },
+    "oldloc_oldcls__newloc_newcls": {
+      "newly_suitable": 58,
+      "lost_suitable": 17,
+      "newly_selected": 24,
+      "lost_selected": 21,
+      "newly_correct": 18,
+      "lost_correct": 8,
+      "newly_correct_ids": [
+        "VM005_T01",
+        "VM020_T01",
+        "VM021_T01",
+        "VM026_T01",
+        "VM031_T01",
+        "VM035_T01",
+        "VM040_T01",
+        "VM059_T01",
+        "VM086_T01",
+        "VM094_T01",
+        "VM095_T01",
+        "VM097_T01",
+        "VM100_T01",
+        "VM105_T01",
+        "VT021_T01",
+        "VT026_T01",
+        "VT036_T01",
+        "VT044_T01"
+      ],
+      "lost_correct_ids": [
+        "VM008_T01",
+        "VM043_T01",
+        "VM053_T01",
+        "VM085_T01",
+        "VM093_T01",
+        "VM099_T01",
+        "VM106_T01",
+        "VM107_T01"
+      ]
+    }
+  },
+  "known_box": {
+    "newcls": {
+      "overall": {
+        "targets": 182,
+        "correct": 89
+      },
+      "by_source": {
+        "mio": {
+          "targets": 108,
+          "correct": 62
+        },
+        "traffic": {
+          "targets": 74,
+          "correct": 27
+        }
+      }
+    },
+    "oldcls": {
+      "overall": {
+        "targets": 182,
+        "correct": 29
+      },
+      "by_source": {
+        "mio": {
+          "targets": 108,
+          "correct": 29
+        },
+        "traffic": {
+          "targets": 74,
+          "correct": 0
+        }
+      }
+    }
+  },
+  "run": {
+    "elapsed_seconds": 43.61262720008381,
+    "old_locator_sha256": "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d",
+    "new_locator_sha256": "72f72db2b781bd0d1484205a4b64089a0ea2e701c895541e556175bae0582818",
+    "old_classifier_sha256": "442c23ab4becdb48a8fe67fa1dd6f38236621e5b6a9566e91544c2428916ef7c",
+    "new_classifier_sha256": "0f13ae9e1f6e78cf05de83d9e87d39494b0eed1ce59dd13f2cf5280eb888475f",
+    "script_sha256": "726bfc51c0d260cdbd0b3361e3ceb079453141f0c3b75fbdc2a0cfd317a2b06a",
+    "timing_scope": "Cold includes image read/decode, locator and classifier. Repeated excludes image read/decode. Both exclude model load and board round-trip."
+  },
+  "adoption": {
+    "oldloc_oldcls": {
+      "night_ok": false,
+      "mio_ok": true,
+      "retained_ok": true,
+      "false_trigger_ok": false,
+      "timing_ok": true,
+      "adopted": false
+    },
+    "newloc_oldcls": {
+      "night_ok": false,
+      "mio_ok": false,
+      "retained_ok": true,
+      "false_trigger_ok": false,
+      "timing_ok": true,
+      "adopted": false
+    },
+    "oldloc_newcls": {
+      "night_ok": true,
+      "mio_ok": true,
+      "retained_ok": false,
+      "false_trigger_ok": false,
+      "timing_ok": true,
+      "adopted": false
+    },
+    "newloc_newcls": {
+      "night_ok": true,
+      "mio_ok": true,
+      "retained_ok": false,
+      "false_trigger_ok": false,
+      "timing_ok": true,
+      "adopted": false
+    }
+  }
+}

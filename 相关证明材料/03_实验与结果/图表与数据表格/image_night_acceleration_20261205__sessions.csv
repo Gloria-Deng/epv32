@@ -1,0 +1,3 @@
+mode,initialization_ms,runtime,provider
+cpu,165.32,1.24.4,CPUExecutionProvider
+directml,572.925,1.24.4,DmlExecutionProvider

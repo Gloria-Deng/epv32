@@ -1,0 +1,39 @@
+{
+  "bias10_delta": [
+    -1,
+    4,
+    1,
+    -2,
+    -1,
+    -2,
+    0,
+    -3,
+    -3,
+    2
+  ],
+  "road_weights_shape": [
+    3,
+    128
+  ],
+  "road_bias": [
+    -195,
+    1140,
+    -945
+  ],
+  "road_parameter_bytes": 396,
+  "generic_mode": "formal_ten uses the unchanged archived INT8 scores",
+  "source_mass": {
+    "mio": 0.3,
+    "traffic": 0.3,
+    "other": 0.2,
+    "generic": 0.2
+  },
+  "C": 0.03,
+  "fit_samples": {
+    "mio": 2390,
+    "traffic": 1229,
+    "other": 3779,
+    "generic": 4000
+  },
+  "no_vehicle_confirmed_available": false
+}

@@ -1,0 +1,9 @@
+method,candidate,passes,cifar,cifar102,stl,coco,coco_new,bdd,visdrone,uavdt,coco_new_truck_gain,bdd_truck_gain,visdrone_truck_gain,uavdt_truck_gain
+selection_vehicle,epoch6,False,2250,877,412,164,276,100,115,65,-47,-3,1,0
+selection_formal,epoch3,False,2260,886,410,163,270,101,113,62,-44,1,0,0
+selection_conservative,epoch2,False,2343,914,436,159,264,58,77,48,1,12,-1,-1
+selection_basecal,epoch2,False,2329,917,436,159,269,59,77,49,3,11,-1,0
+selection_fixedcar,epoch2,False,2338,910,429,163,265,58,75,48,6,12,-1,0
+interpolate_conservative,0.2,False,2401,930,447,168,194,37,38,33,-7,8,0,0
+interpolate_basecal_fine,0.005,False,2449,968,471,173,202,27,36,28,0,0,0,0
+interpolate_micro,0.003,False,2437,973,471,172,202,27,35,28,0,0,0,0

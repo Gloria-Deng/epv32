@@ -1,0 +1,20 @@
+{
+  "conv2_tile": [
+    3,
+    4
+  ],
+  "tile_name": "four-rows",
+  "reuse_bias": true,
+  "selection": "wide-four-rows-bias-reuse",
+  "default_selection": "wide-four-rows",
+  "default_c_equals_baseline": true,
+  "default_c_sha256": "73bdab59f7dc49ca6b95a143fe8f1b7b6db634ca745d0eebd050be1a837abf0e",
+  "baseline_c_sha256": "3f763ee918effb8b9aa1a56cdc1b245e5de2bd010cf7cbd400180d8bc528bfc8",
+  "candidate_c_sha256": "891846605804fa58578976af608f1d7d476d89286cd157e01c37d89d41dcd4e7",
+  "weights_header_unchanged": true,
+  "baseline_firmware_bytes": 36892,
+  "baseline_firmware_sha256": "cc18bb6777320b9e669f6eb8499c66a8a26d63971e36212c3485d689c6c82a3b",
+  "candidate_firmware_bytes": 36888,
+  "candidate_firmware_sha256": "3698e865c37c3a8495862414bf4b043f170355e6e01dc03ea9b2d92cde54e265",
+  "baseline_src": "E:\\codexproject\\epv32_conv1_adopted_build12_v2_20261206\\image10\\src"
+}

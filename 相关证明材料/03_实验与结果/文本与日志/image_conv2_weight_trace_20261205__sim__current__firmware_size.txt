@@ -1,0 +1,2 @@
+   text	   data	    bss	    dec	    hex	filename
+  31648	      0	   9220	  40868	   9fa4	D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\results\bench\image_conv2_weight_trace_20261205\firmware\current_bundle\image10\src\firmware.elf

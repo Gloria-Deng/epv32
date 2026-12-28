@@ -1,0 +1,7 @@
+AB_MUTANT rc=1 打印的 FAIL 行数=1
+  MUTANT_OUT [fixture] size   11MB 明文被抓 / 11MB .gz 豁免
+  MUTANT_OUT [fixture] dirname 空 __pycache__ 被抓 / 其内部不计分母
+  MUTANT_OUT HYGIENE-SELFTEST-FAIL 分母应为 3 个文件（缓存目录内的已剪枝）, 实际 3
+AB_REAL rc=0末行=HYGIENE_SELFTEST_OK 8/8 (夹具名见 FIXTURE_NAMES; 分母由那条清单现算, 别处不许抄)
+REAL_REPORT two_fails lines=2 rc=1
+AB_DONE mutant_red=True real_green=True real_prints_both=True

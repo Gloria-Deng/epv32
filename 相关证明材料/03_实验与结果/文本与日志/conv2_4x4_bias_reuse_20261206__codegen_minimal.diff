@@ -1,0 +1,41 @@
+--- formal/codegen.py
++++ experiment/codegen.py
+@@ -264,7 +264,7 @@
+         declarations = ["  int8_t at_patch[32] __attribute__((aligned(4)));"]
+         if self.uses_temp:
+             declarations.append("  int8_t at_temp[32] __attribute__((aligned(4)));")
+-        if self.vrf_words in (18, 20):
++        if self.vrf_words in (18, 19, 20):
+             # Exact-fill opt-in conv2 tiles need no spill buffer declaration.
+             self.items[0:0] = declarations
+             return
+@@ -624,7 +624,7 @@
+         layer, item = self.layer, self.item
+         oh, ow = layer.spatial_out
+         bias = None
+-        if reuse_bias:
++        if reuse_bias and width * height != 16:
+             if width * height + 3 > VRF_WORDS:
+                 raise ValueError("wide bias reuse needs three pinned registers")
+             bias = self.vreg("bias", VRF_WORDS - 4)
+@@ -670,10 +670,16 @@
+                     and layer.kernel == (3, 3) and layer.stride == (1, 1)
+                     and not any(a or b for a, b in layer.pads)):
+                 if reuse_bias:
+-                    raise ValueError("conv2 4x4 needs all sixteen accumulators plus weight and multiplier")
+-                # Exact prospective eighteen-register layout; no allocator slack or
+-                # spill/reload is permitted for the requested 4x4 conv2 candidate.
+-                self.vrf_words = 18
++                    # Exact nineteen-register layout: sixteen accumulators, weight,
++                    # multiplier and one bias value shared by all spatial tiles.
++                    if width * height + 3 > 19:
++                        raise ValueError("conv2 4x4 bias reuse exceeds the nineteen-register layout")
++                    bias = self.vreg("bias", 18)
++                    self.vrf_words = 19
++                else:
++                    # Exact prospective eighteen-register layout; no allocator slack or
++                    # spill/reload is permitted for the requested 4x4 conv2 candidate.
++                    self.vrf_words = 18
+                 weight, multiplier = self.vreg("w", 16), self.vreg("m", 17)
+             else:
+                 raise ValueError("4x4 wide tile requires the project's compact CIFAR conv1 or conv2")

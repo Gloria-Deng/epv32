@@ -1,0 +1,4 @@
+comparison,source,images,original_correct,mixed_correct,corrected,regressed,before_cycles,after_cycles,before_conv2,after_conv2
+regular_mixed_pair,AFHQ,1000,582,588,42,36,49077.968,49077.942,28521,28521
+regular_mixed_pair,Oxford,600,331,331,24,24,49078.0967,49077.98,28521,28521
+regular_mixed_pair,all,1600,913,919,66,60,49078.0163,49077.9563,28521,28521

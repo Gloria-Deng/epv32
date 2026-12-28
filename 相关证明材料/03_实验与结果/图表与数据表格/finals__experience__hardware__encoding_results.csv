@@ -1,0 +1,4 @@
+configuration,comparable_programs,R,S,E,T,B,complete,instructions_seen,instructions_total,all_agree
+default,7,7,7,7,7,7,7,19,20,True
+production_vreq4_relu,1,1,1,1,1,1,1,19,20,True
+combined,8,8,8,8,8,8,8,20,20,True

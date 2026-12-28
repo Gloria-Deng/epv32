@@ -1,0 +1,6 @@
+cohort,photos,cpu_hits,gpu_hits,gpu_car,gpu_truck,improved,regressed,predictions_differ,framing_bytes_differ,chip_input_differ,scores_differ,cycles_differ
+bdd_held,292,166,166,101,65,0,0,0,38,4,4,0
+a2d2,329,106,106,24,82,0,0,0,43,6,5,0
+iruvd,107,67,67,44,23,0,0,0,22,4,4,0
+fresh_bdd,93,57,57,50,7,0,0,0,8,1,1,0
+mio_fixed,156,23,23,20,3,0,0,0,14,1,1,0

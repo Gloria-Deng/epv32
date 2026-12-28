@@ -1,0 +1,44 @@
+{
+  "baseline": {
+    "conv2_cycles": 19123,
+    "whole_image_cycles": 36504
+  },
+  "candidate": {
+    "conv2_cycles": 89054,
+    "whole_image_cycles": 106433
+  },
+  "delta": {
+    "conv2_cycles": 69931,
+    "whole_image_cycles": 69929
+  },
+  "firmware_bytes": {
+    "baseline": 37100,
+    "candidate": 39592,
+    "delta": 2492
+  },
+  "stack_frame_bytes": {
+    "baseline": 96,
+    "candidate": 496,
+    "delta": 400
+  },
+  "reads": {
+    "input_lw": {
+      "baseline": 2304,
+      "candidate": 1920
+    },
+    "weight_lvb": {
+      "baseline": 576,
+      "candidate": 288
+    },
+    "stack_lw": {
+      "baseline": 148,
+      "candidate": 7077
+    },
+    "stack_sw": {
+      "baseline": 108,
+      "candidate": 1410
+    }
+  },
+  "all_profile_checks_pass": true,
+  "decision": "reject: wrong and 4.66x slower in conv2; no formal generator fix because 8x4 is not reachable"
+}

@@ -1,0 +1,561 @@
+frame 1/152 VM001 candidates=7 raw=3549
+frame 2/152 VM002 candidates=0 raw=3549
+frame 3/152 VM003 candidates=0 raw=3549
+frame 4/152 VM004 candidates=34 raw=3549
+frame 5/152 VM005 candidates=38 raw=3549
+frame 6/152 VM006 candidates=31 raw=3549
+frame 7/152 VM007 candidates=9 raw=3549
+frame 8/152 VM008 candidates=10 raw=3549
+frame 9/152 VM009 candidates=57 raw=3549
+frame 10/152 VM010 candidates=29 raw=3549
+frame 11/152 VM011 candidates=3 raw=3549
+frame 12/152 VM012 candidates=0 raw=3549
+frame 13/152 VM013 candidates=1 raw=3549
+frame 14/152 VM014 candidates=39 raw=3549
+frame 15/152 VM015 candidates=0 raw=3549
+frame 16/152 VM016 candidates=20 raw=3549
+frame 17/152 VM017 candidates=6 raw=3549
+frame 18/152 VM018 candidates=8 raw=3549
+frame 19/152 VM019 candidates=14 raw=3549
+frame 20/152 VM020 candidates=25 raw=3549
+frame 21/152 VM021 candidates=60 raw=3549
+frame 22/152 VM022 candidates=44 raw=3549
+frame 23/152 VM023 candidates=94 raw=3549
+frame 24/152 VM024 candidates=42 raw=3549
+frame 25/152 VM025 candidates=0 raw=3549
+frame 26/152 VM026 candidates=32 raw=3549
+frame 27/152 VM027 candidates=154 raw=3549
+frame 28/152 VM028 candidates=22 raw=3549
+frame 29/152 VM029 candidates=8 raw=3549
+frame 30/152 VM030 candidates=25 raw=3549
+frame 31/152 VM031 candidates=129 raw=3549
+frame 32/152 VM032 candidates=31 raw=3549
+frame 33/152 VM033 candidates=65 raw=3549
+frame 34/152 VM034 candidates=15 raw=3549
+frame 35/152 VM035 candidates=32 raw=3549
+frame 36/152 VM036 candidates=5 raw=3549
+frame 37/152 VM037 candidates=15 raw=3549
+frame 38/152 VM038 candidates=0 raw=3549
+frame 39/152 VM039 candidates=16 raw=3549
+frame 40/152 VM040 candidates=25 raw=3549
+frame 41/152 VM041 candidates=43 raw=3549
+frame 42/152 VM042 candidates=16 raw=3549
+frame 43/152 VM043 candidates=17 raw=3549
+frame 44/152 VM044 candidates=13 raw=3549
+frame 45/152 VM045 candidates=25 raw=3549
+frame 46/152 VM046 candidates=63 raw=3549
+frame 47/152 VM047 candidates=13 raw=3549
+frame 48/152 VM048 candidates=9 raw=3549
+frame 49/152 VM049 candidates=0 raw=3549
+frame 50/152 VM050 candidates=40 raw=3549
+frame 51/152 VM051 candidates=3 raw=3549
+frame 52/152 VM052 candidates=13 raw=3549
+frame 53/152 VM053 candidates=41 raw=3549
+frame 54/152 VM054 candidates=12 raw=3549
+frame 55/152 VM055 candidates=7 raw=3549
+frame 56/152 VM056 candidates=140 raw=3549
+frame 57/152 VM057 candidates=0 raw=3549
+frame 58/152 VM058 candidates=43 raw=3549
+frame 59/152 VM059 candidates=52 raw=3549
+frame 60/152 VM060 candidates=31 raw=3549
+frame 61/152 VM061 candidates=16 raw=3549
+frame 62/152 VM062 candidates=5 raw=3549
+frame 63/152 VM063 candidates=14 raw=3549
+frame 64/152 VM064 candidates=0 raw=3549
+frame 65/152 VM065 candidates=17 raw=3549
+frame 66/152 VM066 candidates=15 raw=3549
+frame 67/152 VM067 candidates=31 raw=3549
+frame 68/152 VM068 candidates=50 raw=3549
+frame 69/152 VM069 candidates=0 raw=3549
+frame 70/152 VM070 candidates=0 raw=3549
+frame 71/152 VM071 candidates=19 raw=3549
+frame 72/152 VM072 candidates=22 raw=3549
+frame 73/152 VM073 candidates=0 raw=3549
+frame 74/152 VM074 candidates=10 raw=3549
+frame 75/152 VM075 candidates=13 raw=3549
+frame 76/152 VM076 candidates=0 raw=3549
+frame 77/152 VM077 candidates=47 raw=3549
+frame 78/152 VM078 candidates=0 raw=3549
+frame 79/152 VM079 candidates=1 raw=3549
+frame 80/152 VM080 candidates=10 raw=3549
+frame 81/152 VM081 candidates=8 raw=3549
+frame 82/152 VM082 candidates=28 raw=3549
+frame 83/152 VM083 candidates=21 raw=3549
+frame 84/152 VM084 candidates=40 raw=3549
+frame 85/152 VM085 candidates=10 raw=3549
+frame 86/152 VM086 candidates=5 raw=3549
+frame 87/152 VM087 candidates=5 raw=3549
+frame 88/152 VM088 candidates=22 raw=3549
+frame 89/152 VM089 candidates=15 raw=3549
+frame 90/152 VM090 candidates=26 raw=3549
+frame 91/152 VM091 candidates=25 raw=3549
+frame 92/152 VM092 candidates=18 raw=3549
+frame 93/152 VM093 candidates=65 raw=3549
+frame 94/152 VM094 candidates=0 raw=3549
+frame 95/152 VM095 candidates=30 raw=3549
+frame 96/152 VM096 candidates=0 raw=3549
+frame 97/152 VM097 candidates=10 raw=3549
+frame 98/152 VM098 candidates=23 raw=3549
+frame 99/152 VM099 candidates=8 raw=3549
+frame 100/152 VM100 candidates=14 raw=3549
+frame 101/152 VM101 candidates=3 raw=3549
+frame 102/152 VM102 candidates=21 raw=3549
+frame 103/152 VM103 candidates=45 raw=3549
+frame 104/152 VM104 candidates=11 raw=3549
+frame 105/152 VM105 candidates=16 raw=3549
+frame 106/152 VM106 candidates=48 raw=3549
+frame 107/152 VM107 candidates=76 raw=3549
+frame 108/152 VM108 candidates=16 raw=3549
+frame 109/152 VT001 candidates=0 raw=3549
+frame 110/152 VT002 candidates=0 raw=3549
+frame 111/152 VT003 candidates=0 raw=3549
+frame 112/152 VT004 candidates=0 raw=3549
+frame 113/152 VT005 candidates=0 raw=3549
+frame 114/152 VT006 candidates=0 raw=3549
+frame 115/152 VT007 candidates=0 raw=3549
+frame 116/152 VT008 candidates=0 raw=3549
+frame 117/152 VT009 candidates=0 raw=3549
+frame 118/152 VT010 candidates=0 raw=3549
+frame 119/152 VT011 candidates=0 raw=3549
+frame 120/152 VT012 candidates=16 raw=3549
+frame 121/152 VT013 candidates=1 raw=3549
+frame 122/152 VT014 candidates=16 raw=3549
+frame 123/152 VT015 candidates=30 raw=3549
+frame 124/152 VT016 candidates=6 raw=3549
+frame 125/152 VT017 candidates=25 raw=3549
+frame 126/152 VT018 candidates=19 raw=3549
+frame 127/152 VT019 candidates=15 raw=3549
+frame 128/152 VT020 candidates=17 raw=3549
+frame 129/152 VT021 candidates=21 raw=3549
+frame 130/152 VT022 candidates=4 raw=3549
+frame 131/152 VT023 candidates=6 raw=3549
+frame 132/152 VT024 candidates=8 raw=3549
+frame 133/152 VT025 candidates=0 raw=3549
+frame 134/152 VT026 candidates=0 raw=3549
+frame 135/152 VT027 candidates=11 raw=3549
+frame 136/152 VT028 candidates=5 raw=3549
+frame 137/152 VT029 candidates=2 raw=3549
+frame 138/152 VT030 candidates=23 raw=3549
+frame 139/152 VT031 candidates=19 raw=3549
+frame 140/152 VT032 candidates=20 raw=3549
+frame 141/152 VT033 candidates=7 raw=3549
+frame 142/152 VT034 candidates=0 raw=3549
+frame 143/152 VT035 candidates=1 raw=3549
+frame 144/152 VT036 candidates=9 raw=3549
+frame 145/152 VT037 candidates=1 raw=3549
+frame 146/152 VT038 candidates=31 raw=3549
+frame 147/152 VT039 candidates=25 raw=3549
+frame 148/152 VT040 candidates=0 raw=3549
+frame 149/152 VT041 candidates=7 raw=3549
+frame 150/152 VT042 candidates=19 raw=3549
+frame 151/152 VT043 candidates=16 raw=3549
+frame 152/152 VT044 candidates=0 raw=3549
+{
+  "frames": 152,
+  "targets": 182,
+  "actual_yolox_forward_calls": 152,
+  "coordinate_schemas": {
+    "legacy": "Values consumed by validate.py. TrafficNight values are central-square normalized but were used as pixels.",
+    "legacy_pixel": "Day-1 historical_* values: normalized values multiplied directly by JPEG width/height.",
+    "corrected": "Day-1 JSON-matched original-JPEG pixel boxes."
+  },
+  "legacy": {
+    "overall": {
+      "targets": 182,
+      "selected": 32,
+      "selected_and_correct": 10,
+      "with_suitable_candidate": 47
+    },
+    "by_source": {
+      "mio": {
+        "targets": 108,
+        "selected": 32,
+        "selected_and_correct": 10,
+        "with_suitable_candidate": 47
+      },
+      "traffic": {
+        "targets": 74,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 0
+      }
+    },
+    "by_first_loss": {
+      "vehicle_score_below_0.10": {
+        "targets": 35,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 0
+      },
+      "outside_search_area": {
+        "targets": 80,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 0
+      },
+      "selected_correct": {
+        "targets": 10,
+        "selected": 10,
+        "selected_and_correct": 10,
+        "with_suitable_candidate": 10
+      },
+      "formal_priority_selected_other": {
+        "targets": 6,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 6
+      },
+      "no_anchor_iou_050": {
+        "targets": 20,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 0
+      },
+      "candidate_below_crop_threshold": {
+        "targets": 8,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 8
+      },
+      "selected_classification_wrong": {
+        "targets": 22,
+        "selected": 22,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 22
+      },
+      "selection_owner_mismatch": {
+        "targets": 1,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 1
+      }
+    },
+    "by_brightness": {
+      "unknown": {
+        "targets": 108,
+        "selected": 32,
+        "selected_and_correct": 10,
+        "with_suitable_candidate": 47
+      },
+      "lt40": {
+        "targets": 36,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 0
+      },
+      "40_80": {
+        "targets": 24,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 0
+      },
+      "ge80": {
+        "targets": 14,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 0
+      }
+    },
+    "by_short_side": {
+      "ge16": {
+        "targets": 108,
+        "selected": 32,
+        "selected_and_correct": 10,
+        "with_suitable_candidate": 47
+      },
+      "lt4": {
+        "targets": 74,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 0
+      }
+    }
+  },
+  "legacy_pixel": {
+    "overall": {
+      "targets": 182,
+      "selected": 32,
+      "selected_and_correct": 10,
+      "with_suitable_candidate": 49
+    },
+    "by_source": {
+      "mio": {
+        "targets": 108,
+        "selected": 32,
+        "selected_and_correct": 10,
+        "with_suitable_candidate": 47
+      },
+      "traffic": {
+        "targets": 74,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 2
+      }
+    },
+    "by_first_loss": {
+      "vehicle_score_below_0.10": {
+        "targets": 80,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 0
+      },
+      "outside_search_area": {
+        "targets": 12,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 0
+      },
+      "selected_correct": {
+        "targets": 10,
+        "selected": 10,
+        "selected_and_correct": 10,
+        "with_suitable_candidate": 10
+      },
+      "formal_priority_selected_other": {
+        "targets": 6,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 6
+      },
+      "no_anchor_iou_050": {
+        "targets": 41,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 0
+      },
+      "candidate_below_crop_threshold": {
+        "targets": 10,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 10
+      },
+      "selected_classification_wrong": {
+        "targets": 22,
+        "selected": 22,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 22
+      },
+      "selection_owner_mismatch": {
+        "targets": 1,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 1
+      }
+    },
+    "by_brightness": {
+      "unknown": {
+        "targets": 108,
+        "selected": 32,
+        "selected_and_correct": 10,
+        "with_suitable_candidate": 47
+      },
+      "ge80": {
+        "targets": 41,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 2
+      },
+      "40_80": {
+        "targets": 25,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 0
+      },
+      "lt40": {
+        "targets": 8,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 0
+      }
+    },
+    "by_short_side": {
+      "ge16": {
+        "targets": 180,
+        "selected": 32,
+        "selected_and_correct": 10,
+        "with_suitable_candidate": 48
+      },
+      "8_16": {
+        "targets": 2,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 1
+      }
+    }
+  },
+  "corrected": {
+    "overall": {
+      "targets": 182,
+      "selected": 37,
+      "selected_and_correct": 10,
+      "with_suitable_candidate": 56
+    },
+    "by_source": {
+      "mio": {
+        "targets": 108,
+        "selected": 32,
+        "selected_and_correct": 10,
+        "with_suitable_candidate": 47
+      },
+      "traffic": {
+        "targets": 74,
+        "selected": 5,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 9
+      }
+    },
+    "by_first_loss": {
+      "vehicle_score_below_0.10": {
+        "targets": 90,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 0
+      },
+      "outside_search_area": {
+        "targets": 6,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 0
+      },
+      "selected_correct": {
+        "targets": 10,
+        "selected": 10,
+        "selected_and_correct": 10,
+        "with_suitable_candidate": 10
+      },
+      "formal_priority_selected_other": {
+        "targets": 7,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 7
+      },
+      "no_anchor_iou_050": {
+        "targets": 30,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 0
+      },
+      "candidate_below_crop_threshold": {
+        "targets": 11,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 11
+      },
+      "selected_classification_wrong": {
+        "targets": 27,
+        "selected": 27,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 27
+      },
+      "selection_owner_mismatch": {
+        "targets": 1,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 1
+      }
+    },
+    "by_brightness": {
+      "unknown": {
+        "targets": 108,
+        "selected": 32,
+        "selected_and_correct": 10,
+        "with_suitable_candidate": 47
+      },
+      "ge80": {
+        "targets": 45,
+        "selected": 3,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 6
+      },
+      "40_80": {
+        "targets": 26,
+        "selected": 1,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 2
+      },
+      "lt40": {
+        "targets": 3,
+        "selected": 1,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 1
+      }
+    },
+    "by_short_side": {
+      "ge16": {
+        "targets": 176,
+        "selected": 37,
+        "selected_and_correct": 10,
+        "with_suitable_candidate": 55
+      },
+      "8_16": {
+        "targets": 6,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 1
+      }
+    }
+  },
+  "night": {
+    "targets": 74,
+    "legacy": {
+      "targets": 74,
+      "selected": 0,
+      "selected_and_correct": 0,
+      "with_suitable_candidate": 0
+    },
+    "legacy_pixel": {
+      "targets": 74,
+      "selected": 0,
+      "selected_and_correct": 0,
+      "with_suitable_candidate": 2
+    },
+    "corrected": {
+      "targets": 74,
+      "selected": 5,
+      "selected_and_correct": 0,
+      "with_suitable_candidate": 9
+    },
+    "first_loss": {
+      "outside_search_area": 74
+    },
+    "legacy_pixel_first_loss": {
+      "vehicle_score_below_0.10": 45,
+      "no_anchor_iou_050": 21,
+      "candidate_below_crop_threshold": 2,
+      "outside_search_area": 6
+    },
+    "corrected_first_loss": {
+      "vehicle_score_below_0.10": 55,
+      "selected_classification_wrong": 5,
+      "candidate_below_crop_threshold": 3,
+      "no_anchor_iou_050": 10,
+      "formal_priority_selected_other": 1
+    },
+    "corrected_raw_vehicle_score_near_max": 0.6398560107104885,
+    "corrected_raw_vehicle_score_near_median": 0.004276938236537742,
+    "corrected_targets_raw_vehicle_score_ge_010": 9,
+    "corrected_targets_class_filter_blocks": 0,
+    "corrected_scaled_full_short_px_min": 13.634630053394355,
+    "corrected_scaled_full_short_px_median": 28.632723112128147,
+    "corrected_scaled_full_short_px_max": 61.231884057971016
+  },
+  "frame_errors": {
+    "legacy_unmatched_candidates": 1946,
+    "full_annotation_unmatched_candidates": 1706,
+    "frames_with_candidate_overlap": 115,
+    "no_vehicle_frames": 0,
+    "false_trigger_rate": null
+  },
+  "run": {
+    "completed_unix_time": 1796615672.0549312,
+    "elapsed_seconds": 49.21745340002235,
+    "yolox_sha256": "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d",
+    "classifier_sha256": "442c23ab4becdb48a8fe67fa1dd6f38236621e5b6a9566e91544c2428916ef7c",
+    "head_sha256": "34a1d15126f28038933597bda0d6f56a2700427c6bb1f87e8270552f34d1c38a",
+    "analyze_script_sha256": "843d02e0d812f0c4a75f139a00f4cc2e17d45c69a1e62c082701dd0de2565c73",
+    "historical_targets_sha256": "d589b096f5806964afa7ab1937efa0549ee4c2dce1b6905082b172d6da39bd3d",
+    "historical_frames_sha256": "38a5eb40f79510d46ea9b70a1cf8bc9dc006b4f462bb7a52608965e37bebf70e",
+    "day1_targets_sha256": "3571684b831597e578d39fc44a1d998e88ddf8964e259b459ba889e9fdc5f9e9",
+    "note": "Legacy fields reproduce validate.py exactly. Legacy_pixel fields use day-1 historical_*. Corrected fields use day-1 JSON-matched original-image boxes."
+  }
+}

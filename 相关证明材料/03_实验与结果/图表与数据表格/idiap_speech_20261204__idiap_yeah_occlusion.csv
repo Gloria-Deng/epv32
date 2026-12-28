@@ -1,0 +1,9 @@
+﻿recording,fire_ms,yeah_start_ms,yeah_end_ms,control_start_ms,control_end_ms,original_event_score,word_removed_event_score,control_removed_event_score,original_margin,word_removed_margin,control_removed_margin
+IS1001a.Mix-Headset,144500,143560,143880,143100,143420,75,-63,65,10,-15,10
+IS1001a.Mix-Headset,466000,465630,465880,465240,465490,77,6,37,5,-1,1
+IS1001a.Mix-Headset,665250,664870,665250,664350,664730,73,-26,33,8,-1,3
+IS1001a.Array1-01,665500,664870,665500,664100,664730,78,-51,39,8,-6,3
+IS1004c.Mix-Headset,777500,776840,777350,776190,776700,72,17,51,8,3,6
+IS1004c.Mix-Headset,814250,813710,814240,813040,813570,74,-30,43,6,-2,1
+IS1004c.Mix-Headset,2075750,2075160,2075410,2074770,2075020,62,-24,64,3,-6,3
+IS1004c.Array1-01,1913500,1912770,1913210,1912190,1912630,72,-31,46,6,-7,5

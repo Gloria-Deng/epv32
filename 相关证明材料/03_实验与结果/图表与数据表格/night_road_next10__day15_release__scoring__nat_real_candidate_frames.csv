@@ -1,0 +1,13 @@
+image_id,vehicle_status,truths,raw_detector_candidates,valid_detector_candidates,assignments,one_to_one,truths_with_multiple_qualifying_candidates,candidates_overlapping_multiple_truths,chosen_candidate_index,chosen_found
+nat2021_N01001_0000,vehicle,3,30,27,3,1,3,0,10,1
+nat2021_N01001_0002,vehicle,3,14,7,1,1,1,0,2,1
+nat2021_N01006_0000,vehicle,4,0,0,0,1,0,0,-1,0
+nat2021_N01006_0002,vehicle,4,0,0,0,1,0,0,-1,0
+nat2021_N01008_0000,vehicle,5,138,76,5,1,5,0,57,1
+nat2021_N01008_0002,vehicle,5,82,59,5,1,5,0,39,1
+nat2021_N04013_0000,no_vehicle,0,0,0,0,1,0,0,-1,0
+nat2021_N04013_0002,no_vehicle,0,0,0,0,1,0,0,-1,0
+nat2021_N04013_0004,no_vehicle,0,0,0,0,1,0,0,-1,0
+nat2021_N05005_0000,no_vehicle,0,22,11,0,1,0,0,11,1
+nat2021_N05005_0002,no_vehicle,0,1,0,0,1,0,0,0,0
+nat2021_N05005_0004,no_vehicle,0,8,0,0,1,0,0,0,0

@@ -1,0 +1,6 @@
+[
+  {
+    "type": "ValueError",
+    "error": "dict contains fields not in fieldnames: 'prepare_candidate_cache_hit'"
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "rank": [
+    0,
+    0,
+    0,
+    1,
+    13,
+    0,
+    -4395
+  ],
+  "settings": {
+    "coarse_score": 20,
+    "coarse_margin": 0,
+    "fine_margin": 7,
+    "fine_score": 80,
+    "tail_floor": 4,
+    "fine_support": 2,
+    "verify_weak": false,
+    "check_next": false
+  }
+}

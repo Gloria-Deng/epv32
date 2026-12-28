@@ -1,0 +1,13 @@
+﻿model,room,targets,hits,short_targets,short_hits,false_triggers,per_hour,windows
+reference,Idiap,49,1,6,1,7,3.226,31434
+reference,Edinburgh,16,0,3,0,1,1.134,12759
+reference,TNO,51,0,16,0,4,3.06,18989
+reference,all,116,1,25,1,12,2.753,63182
+phonetic_distant,Idiap,49,1,6,1,7,3.226,31434
+phonetic_distant,Edinburgh,16,0,3,0,1,1.134,12759
+phonetic_distant,TNO,51,0,16,0,4,3.06,18989
+phonetic_distant,all,116,1,25,1,12,2.753,63182
+seed_20261292,Idiap,49,2,6,1,7,3.226,31434
+seed_20261292,Edinburgh,16,0,3,0,0,0.0,12759
+seed_20261292,TNO,51,0,16,0,6,4.59,18989
+seed_20261292,all,116,2,25,1,13,2.983,63182

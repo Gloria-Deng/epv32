@@ -1,0 +1,3 @@
+EPV32 FCLK0=30.303 MHz
+Speech profile: official
+{"windows": 9313, "triggers": 74, "feature_device": "pynq_arm", "classification_device": "epv32", "trigger_device": "epv32", "program": "kws_events", "clock_mhz": 30.30303, "window_compute_ms": 95723.35040000826, "feature_compute_ms": 70347.94383301096, "board_elapsed_ms": 97696.42437099991, "feature_fft_frames": 232846, "inference_cycles": 361474782, "event_cycles": 17020692, "model": "kws_events", "wav_uploads": 1, "wav_upload_bytes": 74533858, "wav_upload_ms": 13839.958199998364, "ssh_execution_and_results_ms": 97883.52100003976, "reference_device": "computer", "reference_windows_compared": 9313, "reference_scores_compared": 111756, "reference_triggers_compared": 9313, "reference_elapsed_ms": 2538.930600043386}

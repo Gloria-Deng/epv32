@@ -1,0 +1,6 @@
+RESULTS 13123 89054 3847 994476160 2832492722 32941 8705 0 106433 4286644096 3866694 6881202 4289265620 4286644141 weight_words=1152 weight_events=288 active_cycles=81095 stall_cycles=50243 commit_cycles=30852
+CATEGORIES 288,1440,1728 8,40,48 1920,1632,3552 9216,0,9216 5232,23600,28832 14188,23531,37719
+ISSUES weight=288 bias=4 multiplier=4 weight_words=1152 bias_words=16 multiplier_words=16 vmac4s=9216 input_lw=1920 stack_lw=7077 output_sw=256 stack_sw=1410 other_loads=0 other_stores=0 all_loads=8997 all_stores=1666
+STACK 2147530240 2147532288 496
+D:\Desktop\???RISC-V???????????????-??��????\01_??????_?????\results\bench\night_road_next10\day8_conv2_input_reuse\profile_candidate\conv2_profile_bench.v:177: $finish called at 1213790000 (1ps)
+CHECKS {"cycle_conservation": true, "instruction_conservation": true, "stall_conservation": true, "cycle_csv_rows": true, "csv_reclassification_matches": true, "scalar_load_conservation": true, "scalar_store_conservation": true, "weight_lvb_words": true, "bias_lvb_words": true, "multiplier_lvb_words": true, "weight_event_csv_count": true, "input_event_csv_count": true, "weight_event_csv_addresses": true, "input_event_csv_addresses": true, "weight_event_csv_cycles": true, "weight_event_csv_stalls": true, "input_event_csv_cycles": true, "input_event_csv_stalls": true, "active_equals_issue_plus_stall": true}

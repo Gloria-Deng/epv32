@@ -1,0 +1,32 @@
+{
+  "weights": [
+    [
+      0,
+      -1,
+      0,
+      4
+    ],
+    [
+      -5,
+      0,
+      2,
+      0
+    ]
+  ],
+  "bias": [
+    28,
+    27
+  ],
+  "layout": "landmark",
+  "shift": 4,
+  "residual_centre": 1,
+  "residual_shift": 1,
+  "margin_range": [
+    -40,
+    20
+  ],
+  "correction_range": [
+    0,
+    22
+  ]
+}

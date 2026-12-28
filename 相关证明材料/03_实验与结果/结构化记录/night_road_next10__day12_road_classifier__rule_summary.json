@@ -1,0 +1,37 @@
+{
+  "chosen_thresholds": {
+    "confidence_threshold": 0.35,
+    "vehicle_margin_threshold": -60,
+    "background_total": 168,
+    "background_passed": 99,
+    "background_false_report_rate": 0.5892857142857143,
+    "foreground_total": 607,
+    "foreground_passed": 549,
+    "foreground_coverage": 0.9044481054365733
+  },
+  "feasible_rule_exists": true,
+  "selection_data": "training actual selected boxes only; final groups excluded",
+  "rule": "report only if chosen_confidence >= threshold and max(car,truck)-max(other eight) >= threshold; then use the named vehicle head",
+  "development_selected_boxes": 78,
+  "development_night_selected": 20,
+  "development_mio_selected": 58,
+  "best_rule_under_5pct_background_limit": {
+    "confidence_threshold": 0.8,
+    "vehicle_margin_threshold": -128,
+    "background_total": 168,
+    "background_passed": 5,
+    "background_false_report_rate": 0.02976190476190476,
+    "foreground_total": 607,
+    "foreground_passed": 127,
+    "foreground_coverage": 0.20922570016474465
+  },
+  "adoption_conditions_before_final": {
+    "train_background_rate_le_5pct_and_below_formal": false,
+    "train_foreground_coverage_ge_90pct": true,
+    "dev_night_correct_ge_2": true,
+    "dev_mio_correct_ge_34": false,
+    "dev_truck_correct_ge_10": false,
+    "dev_coverage_ge_49_or_compensated": false
+  },
+  "adopted": false
+}

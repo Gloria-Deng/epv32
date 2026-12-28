@@ -1,0 +1,10 @@
+$ E:\msys64\ucrt64\bin\verilator_bin.exe --lint-only -Wall -Wno-fatal --top-module epv32_wbuf36 D:\Desktop\全国RISC-V高水平创新及应用大赛-高校赛道\01_项目源库_整合版\rtl\epv32_wbuf36.v
+- V e r i l a t i o n   R e p o r t: Verilator 5.050 2026-07-01 rev vUNKNOWN-built20260702
+- Verilator: Built from 0.035 MB sources in 2 modules, into 0.035 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.011 s (elab=0.001, cvt=0.004, bld=0.000); cpu 0.000 s on 1 threads; allocated 15.301 MB
+%Warning-UNUSEDSIGNAL: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_wbuf36.v:29:15: Bits of signal are not used: 'fill_delta'[31:10,3:0]
+                                                                                                                     : ... note: In instance 'epv32_wbuf36'
+   29 |   wire [31:0] fill_delta = fill_address - group_base;
+      |               ^~~~~~~~~~
+                       ... For warning description see https://verilator.org/warn/UNUSEDSIGNAL?v=5.050
+                       ... Use "/* verilator lint_off UNUSEDSIGNAL */" and lint_on around source to disable this message.

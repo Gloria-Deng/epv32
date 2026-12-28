@@ -1,0 +1,3 @@
+mode,count,elapsed_ms_median,elapsed_ms_p95
+cpu,106,43.91,73.435
+directml,106,35.354,67.682

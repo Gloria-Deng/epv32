@@ -1,0 +1,19 @@
+Release image_night12_wbuf36_resident_30mhz: model=image10, input_size=12, prefer_resident=True, reference_model=D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\results\bench\image_cifar102_adaptation_20261205\vehicle_selected
+EPV32 FCLK0=30.303 MHz
+Firmware image10: ARM 5.710 ms, computer 21.209 ms (switch and result)
+{"input": "deer_test26.png", "model": "image10", "label": "deer", "passes": 1, "cycles": 34784, "scores": [-46, -30, -25, -1, 8, -14, -1, -18, -52, -30], "elapsed_ms": 60.152, "prepare_ms": 38.943, "board_request_ms": 21.209, "axi_upload_ms": 0.336917, "arm_wait_ms": 1.235347, "axi_read_ms": 0.129853}
+Accuracy 26/32 (81.25%)
+Class       images  first  final  corrected  regressed  most common final error
+airplane        4      3      3          0          0  bird (1)
+automobile      2      2      2          0          0  -
+bird            1      0      0          0          0  deer (1)
+cat             2      2      2          0          0  -
+deer            2      2      2          0          0  -
+dog             4      2      2          0          0  deer (1)
+frog            6      5      5          0          0  cat (1)
+horse           3      2      2          0          0  truck (1)
+ship            4      4      4          0          0  -
+truck           4      4      4          0          0  -
+Firmware mean 34783.25 cycles (1.1478 ms), p95 34788 cycles
+1 pass(es): 32 images, 34783 median firmware cycles, 44.534 ms median reply, 78.488 ms p95
+32 requests at 30.303 MHz, elapsed 0.113 s (283.72 images/s), queue size 32

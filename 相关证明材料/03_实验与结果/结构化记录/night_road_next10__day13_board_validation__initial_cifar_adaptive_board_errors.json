@@ -1,0 +1,32 @@
+[
+  {
+    "arm": "candidate",
+    "phase": "candidate_initial",
+    "error_type": "RuntimeError",
+    "error": "Expected an overlay that supports firmware switching"
+  },
+  {
+    "arm": "candidate",
+    "phase": "candidate_after_bit_reload",
+    "error_type": "RuntimeError",
+    "error": "Expected an overlay that supports firmware switching"
+  },
+  {
+    "arm": "candidate",
+    "phase": "candidate_after_firmware_switch",
+    "error_type": "RuntimeError",
+    "error": "firmware switch failed: {'error': 'Expected an overlay that supports firmware switching'}; {'error': 'Expected an overlay that supports firmware switching'}"
+  },
+  {
+    "arm": "candidate",
+    "phase": "candidate_after_second_bit_reload",
+    "error_type": "RuntimeError",
+    "error": "Expected an overlay that supports firmware switching"
+  },
+  {
+    "arm": "candidate",
+    "phase": "candidate_final_reload",
+    "error_type": "RuntimeError",
+    "error": "Expected an overlay that supports firmware switching"
+  }
+]

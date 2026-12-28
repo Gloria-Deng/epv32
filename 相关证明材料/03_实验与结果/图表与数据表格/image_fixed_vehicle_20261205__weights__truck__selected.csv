@@ -1,0 +1,3 @@
+start,training,mass,ridge,fraction,camera_balanced,Egensevej,Egensevej_car,Egensevej_truck,Hjorringvej,Hjorringvej_car,Hjorringvej_truck,bdd,bdd_car,bdd_truck,cifar,camera_gain
+small_ordinary,automatic_and_annotated,1.0,0.02,0.8,0.3064497180451128,9,4,5,11,9,2,131,63,68,925,0.18144971804511278
+road_ordinary,automatic_and_annotated,1.0,0.02,0.2,0.23255404135338348,11,8,3,6,3,3,129,64,65,906,0.08458646616541354

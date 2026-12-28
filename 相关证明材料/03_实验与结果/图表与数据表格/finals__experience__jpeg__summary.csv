@@ -1,0 +1,5 @@
+pair,source,first,count,slower,paired_prep,paired_total,fit_prep_ms_p50,fit_prep_ms_p95,fit_total_ms_p50,fit_total_ms_p95,direct_prep_ms_p50,direct_prep_ms_p95,direct_total_ms_p50,direct_total_ms_p95
+0,Open Images test,fit,512,254,-0.09525,-0.06240,14.35170,20.54741,19.73365,26.54900,14.34430,20.58168,19.78655,26.53538
+0,Open Images validation,fit,384,101,-1.74675,-1.80645,15.85275,22.34573,21.21345,28.98357,14.00170,19.77114,19.44885,25.70775
+1,Open Images test,direct,512,285,0.21295,0.22475,14.86015,21.46752,20.21390,27.06725,15.10990,21.78723,20.71170,27.41485
+1,Open Images validation,direct,384,144,-1.08515,-1.05255,15.68345,21.63753,21.13980,27.30691,14.64255,21.70034,20.20235,27.63443

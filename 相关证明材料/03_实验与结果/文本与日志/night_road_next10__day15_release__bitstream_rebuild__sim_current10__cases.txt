@@ -1,0 +1,5 @@
+image10_original 27 1 B:\sim_current10\image10_original.mem
+image10_zero 27 1 B:\sim_current10\image10_zero.mem
+keyword_zero 17 0 B:\sim_current10\keyword_zero.mem
+keyword_changed 17 0 B:\sim_current10\keyword_changed.mem
+image10_after_keyword 27 1 B:\sim_current10\image10_after_keyword.mem

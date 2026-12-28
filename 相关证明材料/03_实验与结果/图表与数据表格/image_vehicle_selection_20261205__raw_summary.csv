@@ -1,0 +1,3 @@
+mode,count,median_ms,p95_ms
+auto,60,33.15,77.752
+target_truck,60,34.037,75.332

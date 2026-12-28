@@ -1,0 +1,173 @@
+{
+  "task": "road333 exact pixel-box crop classification",
+  "targets": 333,
+  "frames": 241,
+  "source_counts": {
+    "mio": 108,
+    "traffic": 225
+  },
+  "class_counts": {
+    "truck": 146,
+    "automobile": 187
+  },
+  "daynight_counts": {
+    "unknown": 108,
+    "night": 225
+  },
+  "model": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\image_cifar102_adaptation_20261205\\vehicle_selected",
+  "model_cifar_int8_sha256": "442c23ab4becdb48a8fe67fa1dd6f38236621e5b6a9566e91544c2428916ef7c",
+  "model_head_sha256": "34a1d15126f28038933597bda0d6f56a2700427c6bb1f87e8270552f34d1c38a",
+  "road333_index_sha256": "582562d6e52f5ac0f49addaee1e6dffab4f3ad59070b9d3af4cd0a4fa7fd7157",
+  "day5_views_sha256": "d0010699e09dfa70a898355a032ca7505bf74a653f6942eddd7d59bd4497f274",
+  "variants": {
+    "exact_bbox": {
+      "correct": 15,
+      "total": 333,
+      "accuracy": 0.04504505,
+      "correct_by_source": {
+        "mio": 15
+      },
+      "correct_by_class": {
+        "truck": 6,
+        "automobile": 9
+      },
+      "correct_by_daynight": {
+        "unknown": 15
+      },
+      "car_as_truck": 11,
+      "truck_as_car": 18,
+      "other_eight": 289
+    },
+    "pixel_training_1p24": {
+      "correct": 27,
+      "total": 333,
+      "accuracy": 0.08108108,
+      "correct_by_source": {
+        "mio": 24,
+        "traffic": 3
+      },
+      "correct_by_class": {
+        "truck": 8,
+        "automobile": 19
+      },
+      "correct_by_daynight": {
+        "unknown": 24,
+        "night": 3
+      },
+      "car_as_truck": 7,
+      "truck_as_car": 10,
+      "other_eight": 289
+    },
+    "aerial_region": {
+      "correct": 28,
+      "total": 333,
+      "accuracy": 0.08408408,
+      "correct_by_source": {
+        "mio": 18,
+        "traffic": 10
+      },
+      "correct_by_class": {
+        "truck": 15,
+        "automobile": 13
+      },
+      "correct_by_daynight": {
+        "unknown": 18,
+        "night": 10
+      },
+      "car_as_truck": 5,
+      "truck_as_car": 13,
+      "other_eight": 287
+    }
+  },
+  "controls": {
+    "archived_correct": 13,
+    "training_marked_correct": 28,
+    "auto_correct_by_class_name": 15,
+    "auto_correct_and_selected": 9,
+    "auto_correct_not_selected": 6
+  },
+  "transitions": {
+    "exact_vs_aerial": {
+      "both_correct": 5,
+      "exact_only": 10,
+      "aerial_only": 23,
+      "both_wrong": 295
+    },
+    "exact_vs_pixel_training": {
+      "both_correct": 5,
+      "exact_only": 10,
+      "pixel_training_only": 22,
+      "both_wrong": 296
+    }
+  },
+  "comparisons": {
+    "exact_bbox_vs_aerial_region": {
+      "rgb_equal_targets": 0,
+      "int8_equal_targets": 0,
+      "score_equal_targets": 0,
+      "prediction_equal_targets": 107,
+      "max_abs_int8_difference": 232,
+      "max_abs_score_difference": 94
+    },
+    "exact_bbox_vs_pixel_training_1p24": {
+      "rgb_equal_targets": 0,
+      "int8_equal_targets": 0,
+      "score_equal_targets": 0,
+      "prediction_equal_targets": 123,
+      "max_abs_int8_difference": 231,
+      "max_abs_score_difference": 86
+    },
+    "pixel_training_1p24_vs_aerial_region": {
+      "rgb_equal_targets": 0,
+      "int8_equal_targets": 0,
+      "score_equal_targets": 0,
+      "prediction_equal_targets": 163,
+      "max_abs_int8_difference": 196,
+      "max_abs_score_difference": 70
+    }
+  },
+  "verification": {
+    "network_a0_equals_direct_area_pixels_all_variants": true,
+    "archived_int8_and_scores_match_reference": true,
+    "aerial_region_rgb_int8_and_scores_match_reference": true,
+    "combined_labels_match_index": true,
+    "manual_boxes_inside_original_images": true,
+    "review_targets": 20
+  },
+  "method": {
+    "exact_bbox": "PIL Lanczos resize directly from the original image using the floating-point manual pixel box; no context pixels.",
+    "pixel_training_1p24": "Same 1.24x rectangular crop, aspect-preserving interior size and 3px blended context as training, but crop geometry is anchored directly in original pixels.",
+    "aerial_region": "Existing training-marked comparison path; normalizes by original width/height before square framing.",
+    "quantization": "quantized_pixels(area_pixels(rgb.transpose(0,3,1,2),12)); checked byte-for-byte against network a0 first three channels."
+  },
+  "limitations": [
+    "MIO-TCD filenames carry no capture time, so its day/night group is unknown rather than assumed daytime.",
+    "exact_bbox stretches a non-square vehicle rectangle to 32x32; pixel_training_1p24 preserves the training interior aspect ratio and context.",
+    "This measures classification after the annotated vehicle is already located; it does not measure automatic localization or false positives on no-vehicle frames.",
+    "No PYNQ inference was run by the crop-generation task; root subsequently verified all 333 exact crops on the formal 5x3 firmware with zero score or prediction differences."
+  ],
+  "board_verification": {
+    "rows": 333,
+    "clock_mhz": 30.30303,
+    "score_differences": 0,
+    "prediction_differences": 0,
+    "mean_conv1_cycles": 13124.0,
+    "mean_image_cycles": 36604.066066,
+    "p95_image_cycles": 36608.0,
+    "firmware": "03_实验与结果/results/pynq_z2/image_night12_conv1_5x3_30mhz",
+    "rows_file": "board_exact_333.csv",
+    "summary_file": "board_exact_333.json"
+  },
+  "files": {
+    "predictions": "predictions.csv",
+    "groups": "group_counts.csv",
+    "confusion": "confusion_matrices.csv",
+    "geometry": "crop_geometry.csv",
+    "review_selection": "review_selection.csv",
+    "npz": {
+      "exact_bbox": "exact_bbox_views.npz",
+      "pixel_training_1p24": "pixel_training_1p24_views.npz",
+      "aerial_region": "aerial_region_views.npz"
+    }
+  }
+}

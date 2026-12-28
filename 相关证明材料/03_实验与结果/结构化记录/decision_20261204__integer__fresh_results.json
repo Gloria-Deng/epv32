@@ -1,0 +1,446 @@
+{
+  "devices": {
+    "current": {
+      "Mix-Headset": {
+        "targets": 15,
+        "hits": 0,
+        "false_triggers": 5,
+        "negative_seconds": 2396.535,
+        "false_per_hour": 7.510843780708398,
+        "p95_delay_ms": null
+      },
+      "Array1-01": {
+        "targets": 15,
+        "hits": 0,
+        "false_triggers": 2,
+        "negative_seconds": 2396.535,
+        "false_per_hour": 3.0043375122833593,
+        "p95_delay_ms": null
+      }
+    },
+    "linear": {
+      "Mix-Headset": {
+        "targets": 15,
+        "hits": 0,
+        "false_triggers": 0,
+        "negative_seconds": 2396.535,
+        "false_per_hour": 0.0,
+        "p95_delay_ms": null
+      },
+      "Array1-01": {
+        "targets": 15,
+        "hits": 0,
+        "false_triggers": 0,
+        "negative_seconds": 2396.535,
+        "false_per_hour": 0.0,
+        "p95_delay_ms": null
+      }
+    }
+  },
+  "recordings": [
+    {
+      "method": "current",
+      "meeting": "IN1007",
+      "microphone": "Mix-Headset",
+      "targets": 15,
+      "hits": 0,
+      "false_triggers": 5,
+      "negative_seconds": 2396.535,
+      "words": [
+        {
+          "speaker": "MIO077",
+          "start_ms": 433690,
+          "end_ms": 434060,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO106",
+          "start_ms": 495630,
+          "end_ms": 496040,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO098",
+          "start_ms": 1273210,
+          "end_ms": 1273370,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO106",
+          "start_ms": 1402720,
+          "end_ms": 1403090,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO106",
+          "start_ms": 1480910,
+          "end_ms": 1481430,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO106",
+          "start_ms": 1485690,
+          "end_ms": 1486070,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO077",
+          "start_ms": 1543520,
+          "end_ms": 1544690,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO097",
+          "start_ms": 1748810,
+          "end_ms": 1749170,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO106",
+          "start_ms": 1882030,
+          "end_ms": 1882460,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO106",
+          "start_ms": 1920810,
+          "end_ms": 1921380,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO077",
+          "start_ms": 1924590,
+          "end_ms": 1924920,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO106",
+          "start_ms": 1931170,
+          "end_ms": 1931900,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO106",
+          "start_ms": 1942730,
+          "end_ms": 1943160,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO106",
+          "start_ms": 2006620,
+          "end_ms": 2007100,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO106",
+          "start_ms": 2372690,
+          "end_ms": 2373680,
+          "trigger_ms": null
+        }
+      ]
+    },
+    {
+      "method": "linear",
+      "meeting": "IN1007",
+      "microphone": "Mix-Headset",
+      "targets": 15,
+      "hits": 0,
+      "false_triggers": 0,
+      "negative_seconds": 2396.535,
+      "words": [
+        {
+          "speaker": "MIO077",
+          "start_ms": 433690,
+          "end_ms": 434060,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO106",
+          "start_ms": 495630,
+          "end_ms": 496040,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO098",
+          "start_ms": 1273210,
+          "end_ms": 1273370,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO106",
+          "start_ms": 1402720,
+          "end_ms": 1403090,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO106",
+          "start_ms": 1480910,
+          "end_ms": 1481430,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO106",
+          "start_ms": 1485690,
+          "end_ms": 1486070,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO077",
+          "start_ms": 1543520,
+          "end_ms": 1544690,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO097",
+          "start_ms": 1748810,
+          "end_ms": 1749170,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO106",
+          "start_ms": 1882030,
+          "end_ms": 1882460,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO106",
+          "start_ms": 1920810,
+          "end_ms": 1921380,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO077",
+          "start_ms": 1924590,
+          "end_ms": 1924920,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO106",
+          "start_ms": 1931170,
+          "end_ms": 1931900,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO106",
+          "start_ms": 1942730,
+          "end_ms": 1943160,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO106",
+          "start_ms": 2006620,
+          "end_ms": 2007100,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO106",
+          "start_ms": 2372690,
+          "end_ms": 2373680,
+          "trigger_ms": null
+        }
+      ]
+    },
+    {
+      "method": "current",
+      "meeting": "IN1007",
+      "microphone": "Array1-01",
+      "targets": 15,
+      "hits": 0,
+      "false_triggers": 2,
+      "negative_seconds": 2396.535,
+      "words": [
+        {
+          "speaker": "MIO077",
+          "start_ms": 433690,
+          "end_ms": 434060,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO106",
+          "start_ms": 495630,
+          "end_ms": 496040,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO098",
+          "start_ms": 1273210,
+          "end_ms": 1273370,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO106",
+          "start_ms": 1402720,
+          "end_ms": 1403090,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO106",
+          "start_ms": 1480910,
+          "end_ms": 1481430,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO106",
+          "start_ms": 1485690,
+          "end_ms": 1486070,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO077",
+          "start_ms": 1543520,
+          "end_ms": 1544690,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO097",
+          "start_ms": 1748810,
+          "end_ms": 1749170,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO106",
+          "start_ms": 1882030,
+          "end_ms": 1882460,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO106",
+          "start_ms": 1920810,
+          "end_ms": 1921380,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO077",
+          "start_ms": 1924590,
+          "end_ms": 1924920,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO106",
+          "start_ms": 1931170,
+          "end_ms": 1931900,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO106",
+          "start_ms": 1942730,
+          "end_ms": 1943160,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO106",
+          "start_ms": 2006620,
+          "end_ms": 2007100,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO106",
+          "start_ms": 2372690,
+          "end_ms": 2373680,
+          "trigger_ms": null
+        }
+      ]
+    },
+    {
+      "method": "linear",
+      "meeting": "IN1007",
+      "microphone": "Array1-01",
+      "targets": 15,
+      "hits": 0,
+      "false_triggers": 0,
+      "negative_seconds": 2396.535,
+      "words": [
+        {
+          "speaker": "MIO077",
+          "start_ms": 433690,
+          "end_ms": 434060,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO106",
+          "start_ms": 495630,
+          "end_ms": 496040,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO098",
+          "start_ms": 1273210,
+          "end_ms": 1273370,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO106",
+          "start_ms": 1402720,
+          "end_ms": 1403090,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO106",
+          "start_ms": 1480910,
+          "end_ms": 1481430,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO106",
+          "start_ms": 1485690,
+          "end_ms": 1486070,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO077",
+          "start_ms": 1543520,
+          "end_ms": 1544690,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO097",
+          "start_ms": 1748810,
+          "end_ms": 1749170,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO106",
+          "start_ms": 1882030,
+          "end_ms": 1882460,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO106",
+          "start_ms": 1920810,
+          "end_ms": 1921380,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO077",
+          "start_ms": 1924590,
+          "end_ms": 1924920,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO106",
+          "start_ms": 1931170,
+          "end_ms": 1931900,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO106",
+          "start_ms": 1942730,
+          "end_ms": 1943160,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO106",
+          "start_ms": 2006620,
+          "end_ms": 2007100,
+          "trigger_ms": null
+        },
+        {
+          "speaker": "MIO106",
+          "start_ms": 2372690,
+          "end_ms": 2373680,
+          "trigger_ms": null
+        }
+      ]
+    }
+  ]
+}

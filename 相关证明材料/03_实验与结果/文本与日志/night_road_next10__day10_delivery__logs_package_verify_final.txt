@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "members": 5325,
+  "source_files_compared": 5323,
+  "source_differences": 0,
+  "firmware_equal": {
+    "current12": true,
+    "legacy12": true,
+    "current10": true,
+    "preceding5x3": true
+  }
+}

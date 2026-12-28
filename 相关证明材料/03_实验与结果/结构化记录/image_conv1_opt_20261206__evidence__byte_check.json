@@ -1,0 +1,12 @@
+{
+  "samples": 63,
+  "bytes_per_sample": 1024,
+  "compared_bytes": 64512,
+  "mismatches": 0,
+  "exit_code": 0,
+  "selections": {
+    "conv1": "wide_rgb-4x3-opt-in",
+    "conv2": "wide-four-rows"
+  },
+  "method": "naive Python logical convolution -> independent native byte-lane EPV instruction model"
+}

@@ -1,0 +1,21 @@
+{
+  "conv2_weight_bytes": 2304,
+  "layout_rule": "16-byte LVB addresses ending in C; dedicated read-only sections",
+  "images": {
+    "image8": {
+      "symbol": "epv32_image8_cifar10_int8_w_conv2",
+      "address": 2147497164,
+      "bytes": 2304,
+      "low_nibble": "c",
+      "qualifying_reads": 576
+    },
+    "image10": {
+      "symbol": "epv32_image10_cifar10_int8_w_conv2",
+      "address": 2147494844,
+      "bytes": 2304,
+      "low_nibble": "c",
+      "qualifying_reads": 576
+    }
+  },
+  "all_passed": true
+}

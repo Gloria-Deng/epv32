@@ -1,0 +1,22 @@
+EPV32 FCLK0=30.303 MHz, exact INT8 inputs=333
+32/333, differing scores=0
+64/333, differing scores=0
+96/333, differing scores=0
+128/333, differing scores=0
+160/333, differing scores=0
+192/333, differing scores=0
+224/333, differing scores=0
+256/333, differing scores=0
+288/333, differing scores=0
+320/333, differing scores=0
+333/333, differing scores=0
+{
+  "input": "results\\bench\\road333_attribution\\manual_views.npz",
+  "rows": 333,
+  "clock_mhz": 30.30303,
+  "score_differences": 0,
+  "prediction_differences": 0,
+  "mean_conv1_cycles": 16305.0,
+  "mean_image_cycles": 39784.723724,
+  "p95_image_cycles": 39791.0
+}

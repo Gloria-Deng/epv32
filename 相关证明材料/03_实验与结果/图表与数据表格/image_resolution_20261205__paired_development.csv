@@ -1,0 +1,5 @@
+start,epoch,cifar_10,cifar_12,stl_10,stl_12,coco_10,coco_12
+formal,epoch3,2382,2452,444,451,150,171
+formal,epoch6,2402,2471,456,450,160,173
+mixed,epoch3,2417,2447,457,482,161,169
+mixed,epoch6,2422,2459,468,504,158,169

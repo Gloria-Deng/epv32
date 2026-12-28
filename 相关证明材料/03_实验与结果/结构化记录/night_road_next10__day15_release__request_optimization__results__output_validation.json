@@ -1,0 +1,329 @@
+{
+  "fake_board_only": true,
+  "real_photos": [
+    "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\night_sequences_extra\\review_frames\\N01008\\00967_NAT2021_test_N01008_0_t00.0.jpg",
+    "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\night_sequences\\raw_frames\\day15_N04014_0000.jpg"
+  ],
+  "single_selected_box_items": 5,
+  "multi_selected_box_items": [
+    5,
+    5,
+    5
+  ],
+  "multi_confidences": [
+    0.8264443278312683,
+    0.7523879408836365,
+    0.7236599922180176
+  ],
+  "single_and_multi_boxes_may_differ": true,
+  "repeated_photo_locator_forwards": 1,
+  "repeated_photo_candidate_cache_hits": 1,
+  "repeated_photo_pixels_equal": true,
+  "unlocated_fallback_calls": 1,
+  "unlocated_reported_vehicle": false,
+  "image_keyword_image_object_replies": {
+    "sequential": 6,
+    "batch": 6
+  },
+  "image_keyword_image_classification_calls": {
+    "sequential": 6,
+    "batch": 6
+  },
+  "image_keyword_image_batches": {
+    "sequential": 0,
+    "batch": 2
+  },
+  "chinese_status_preserved": true,
+  "timing_checks": {
+    "multi_sequential/reply_counts": true,
+    "multi_sequential/board_call_counts": true,
+    "multi_sequential/single_pass": true,
+    "multi_sequential/chinese_status": true,
+    "multi_sequential/request_0_object_count": true,
+    "multi_sequential/request_0_object_order": true,
+    "multi_sequential/request_0_same_prepare_time": true,
+    "multi_sequential/request_0_road_prepare_time": true,
+    "multi_sequential/request_0_object_0_elapsed": true,
+    "multi_sequential/request_0_object_1_elapsed": true,
+    "multi_sequential/request_0_object_2_elapsed": true,
+    "multi_sequential/request_0_last_elapsed_not_after_whole": true,
+    "multi_sequential/request_0_whole_covers_prepare_and_submit": true,
+    "multi_sequential/all_objects_grouped": true,
+    "image_keyword_image_sequential/reply_counts": true,
+    "image_keyword_image_sequential/board_call_counts": true,
+    "image_keyword_image_sequential/single_pass": true,
+    "image_keyword_image_sequential/chinese_status": true,
+    "image_keyword_image_sequential/request_0_object_count": true,
+    "image_keyword_image_sequential/request_0_object_order": true,
+    "image_keyword_image_sequential/request_0_same_prepare_time": true,
+    "image_keyword_image_sequential/request_0_road_prepare_time": true,
+    "image_keyword_image_sequential/request_0_object_0_elapsed": true,
+    "image_keyword_image_sequential/request_0_object_1_elapsed": true,
+    "image_keyword_image_sequential/request_0_object_2_elapsed": true,
+    "image_keyword_image_sequential/request_0_last_elapsed_not_after_whole": true,
+    "image_keyword_image_sequential/request_0_whole_covers_prepare_and_submit": true,
+    "image_keyword_image_sequential/request_1_object_count": true,
+    "image_keyword_image_sequential/request_1_object_order": true,
+    "image_keyword_image_sequential/request_1_same_prepare_time": true,
+    "image_keyword_image_sequential/request_1_road_prepare_time": true,
+    "image_keyword_image_sequential/request_1_object_0_elapsed": true,
+    "image_keyword_image_sequential/request_1_object_1_elapsed": true,
+    "image_keyword_image_sequential/request_1_object_2_elapsed": true,
+    "image_keyword_image_sequential/request_1_last_elapsed_not_after_whole": true,
+    "image_keyword_image_sequential/request_1_whole_covers_prepare_and_submit": true,
+    "image_keyword_image_sequential/all_objects_grouped": true,
+    "multi_batch/reply_counts": true,
+    "multi_batch/board_call_counts": true,
+    "multi_batch/single_pass": true,
+    "multi_batch/chinese_status": true,
+    "multi_batch/request_0_object_count": true,
+    "multi_batch/request_0_object_order": true,
+    "multi_batch/request_0_same_prepare_time": true,
+    "multi_batch/request_0_road_prepare_time": true,
+    "multi_batch/request_0_object_0_elapsed": true,
+    "multi_batch/request_0_object_1_elapsed": true,
+    "multi_batch/request_0_object_2_elapsed": true,
+    "multi_batch/request_0_last_elapsed_not_after_whole": true,
+    "multi_batch/request_0_whole_covers_prepare_and_submit": true,
+    "multi_batch/all_objects_grouped": true,
+    "image_keyword_image_batch/reply_counts": true,
+    "image_keyword_image_batch/board_call_counts": true,
+    "image_keyword_image_batch/single_pass": true,
+    "image_keyword_image_batch/chinese_status": true,
+    "image_keyword_image_batch/request_0_object_count": true,
+    "image_keyword_image_batch/request_0_object_order": true,
+    "image_keyword_image_batch/request_0_same_prepare_time": true,
+    "image_keyword_image_batch/request_0_road_prepare_time": true,
+    "image_keyword_image_batch/request_0_object_0_elapsed": true,
+    "image_keyword_image_batch/request_0_object_1_elapsed": true,
+    "image_keyword_image_batch/request_0_object_2_elapsed": true,
+    "image_keyword_image_batch/request_0_last_elapsed_not_after_whole": true,
+    "image_keyword_image_batch/request_0_whole_covers_prepare_and_submit": true,
+    "image_keyword_image_batch/request_1_object_count": true,
+    "image_keyword_image_batch/request_1_object_order": true,
+    "image_keyword_image_batch/request_1_same_prepare_time": true,
+    "image_keyword_image_batch/request_1_road_prepare_time": true,
+    "image_keyword_image_batch/request_1_object_0_elapsed": true,
+    "image_keyword_image_batch/request_1_object_1_elapsed": true,
+    "image_keyword_image_batch/request_1_object_2_elapsed": true,
+    "image_keyword_image_batch/request_1_last_elapsed_not_after_whole": true,
+    "image_keyword_image_batch/request_1_whole_covers_prepare_and_submit": true,
+    "image_keyword_image_batch/all_objects_grouped": true,
+    "unlocated_one_fallback": true,
+    "chinese_unlocated": true,
+    "sequential_elapsed_cumulative": true,
+    "batch_elapsed_from_batch_start": true,
+    "batch_last_not_after_whole": true
+  },
+  "cases": {
+    "multi_sequential": {
+      "objects": 3,
+      "summaries": 1,
+      "keywords": 0,
+      "timings": [
+        {
+          "submit": "sequential",
+          "prepare_ms": 31.18,
+          "board_submit_ms": 5.479,
+          "whole_request_ms": 36.916,
+          "last_elapsed_ms": 36.653,
+          "objects": [
+            {
+              "object_index": 0,
+              "board_request_ms": 1.608,
+              "expected_elapsed_ms": 32.788,
+              "elapsed_ms": 32.787,
+              "matches": true
+            },
+            {
+              "object_index": 1,
+              "board_request_ms": 1.943,
+              "expected_elapsed_ms": 34.731,
+              "elapsed_ms": 34.73,
+              "matches": true
+            },
+            {
+              "object_index": 2,
+              "board_request_ms": 1.923,
+              "expected_elapsed_ms": 36.653999999999996,
+              "elapsed_ms": 36.653,
+              "matches": true
+            }
+          ]
+        }
+      ]
+    },
+    "image_keyword_image_sequential": {
+      "objects": 6,
+      "summaries": 2,
+      "keywords": 1,
+      "timings": [
+        {
+          "submit": "sequential",
+          "prepare_ms": 20.568,
+          "board_submit_ms": 5.054,
+          "whole_request_ms": 25.766,
+          "last_elapsed_ms": 25.614,
+          "objects": [
+            {
+              "object_index": 0,
+              "board_request_ms": 1.545,
+              "expected_elapsed_ms": 22.113,
+              "elapsed_ms": 22.113,
+              "matches": true
+            },
+            {
+              "object_index": 1,
+              "board_request_ms": 1.663,
+              "expected_elapsed_ms": 23.776000000000003,
+              "elapsed_ms": 23.775,
+              "matches": true
+            },
+            {
+              "object_index": 2,
+              "board_request_ms": 1.839,
+              "expected_elapsed_ms": 25.615000000000002,
+              "elapsed_ms": 25.614,
+              "matches": true
+            }
+          ]
+        },
+        {
+          "submit": "sequential",
+          "prepare_ms": 2.793,
+          "board_submit_ms": 5.022,
+          "whole_request_ms": 7.969,
+          "last_elapsed_ms": 7.81,
+          "objects": [
+            {
+              "object_index": 0,
+              "board_request_ms": 1.657,
+              "expected_elapsed_ms": 4.45,
+              "elapsed_ms": 4.451,
+              "matches": true
+            },
+            {
+              "object_index": 1,
+              "board_request_ms": 1.486,
+              "expected_elapsed_ms": 5.936,
+              "elapsed_ms": 5.937,
+              "matches": true
+            },
+            {
+              "object_index": 2,
+              "board_request_ms": 1.873,
+              "expected_elapsed_ms": 7.809,
+              "elapsed_ms": 7.81,
+              "matches": true
+            }
+          ]
+        }
+      ]
+    },
+    "multi_batch": {
+      "objects": 3,
+      "summaries": 1,
+      "keywords": 0,
+      "timings": [
+        {
+          "submit": "batch",
+          "prepare_ms": 21.167,
+          "board_submit_ms": 5.585,
+          "whole_request_ms": 26.97,
+          "last_elapsed_ms": 26.726,
+          "objects": [
+            {
+              "object_index": 0,
+              "board_request_ms": 2.141,
+              "expected_elapsed_ms": 23.308,
+              "elapsed_ms": 23.308,
+              "matches": true
+            },
+            {
+              "object_index": 1,
+              "board_request_ms": 3.908,
+              "expected_elapsed_ms": 25.075000000000003,
+              "elapsed_ms": 25.076,
+              "matches": true
+            },
+            {
+              "object_index": 2,
+              "board_request_ms": 5.558,
+              "expected_elapsed_ms": 26.725,
+              "elapsed_ms": 26.726,
+              "matches": true
+            }
+          ]
+        }
+      ]
+    },
+    "image_keyword_image_batch": {
+      "objects": 6,
+      "summaries": 2,
+      "keywords": 1,
+      "timings": [
+        {
+          "submit": "batch",
+          "prepare_ms": 19.868,
+          "board_submit_ms": 5.225,
+          "whole_request_ms": 25.216,
+          "last_elapsed_ms": 25.074,
+          "objects": [
+            {
+              "object_index": 0,
+              "board_request_ms": 1.573,
+              "expected_elapsed_ms": 21.441,
+              "elapsed_ms": 21.44,
+              "matches": true
+            },
+            {
+              "object_index": 1,
+              "board_request_ms": 3.558,
+              "expected_elapsed_ms": 23.426,
+              "elapsed_ms": 23.426,
+              "matches": true
+            },
+            {
+              "object_index": 2,
+              "board_request_ms": 5.206,
+              "expected_elapsed_ms": 25.073999999999998,
+              "elapsed_ms": 25.074,
+              "matches": true
+            }
+          ]
+        },
+        {
+          "submit": "batch",
+          "prepare_ms": 1.98,
+          "board_submit_ms": 5.082,
+          "whole_request_ms": 7.287,
+          "last_elapsed_ms": 7.036,
+          "objects": [
+            {
+              "object_index": 0,
+              "board_request_ms": 1.572,
+              "expected_elapsed_ms": 3.552,
+              "elapsed_ms": 3.552,
+              "matches": true
+            },
+            {
+              "object_index": 1,
+              "board_request_ms": 3.456,
+              "expected_elapsed_ms": 5.436,
+              "elapsed_ms": 5.437,
+              "matches": true
+            },
+            {
+              "object_index": 2,
+              "board_request_ms": 5.056,
+              "expected_elapsed_ms": 7.036,
+              "elapsed_ms": 7.036,
+              "matches": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "all_passed": true
+}

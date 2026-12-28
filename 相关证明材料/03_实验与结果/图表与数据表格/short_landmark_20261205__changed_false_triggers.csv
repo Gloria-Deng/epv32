@@ -1,0 +1,14 @@
+﻿model,meeting,change,trigger_ms,nearby_word,word_start_ms,word_end_ms
+control,IS1000b,removed,2242500,we,2242230,2242380
+control,IS1000c,removed,1211750,yep,1211110,1211460
+control,IS1000c,removed,2009750,that,2009250,2009640
+control,EN2001e,removed,652250,fine,651910,652090
+control,EN2001e,removed,758500,going,756860,758410
+control,EN2001e,removed,1695750,yeah,1695200,1695500
+control,EN2001e,removed,1871250,it's,1870840,1870930
+control,EN2001e,removed,2145500,yeah,2144880,2145140
+control,EN2001e,removed,2877250,mean,2876910,2877060
+control,EN2001e,removed,2969250,so,2968980,2969100
+control,EN2001e,removed,3831500,like,3831240,3831390
+control,ES2007c,removed,899750,yeah,899040,899450
+control,TS3003c,removed,654000,have,653660,653800

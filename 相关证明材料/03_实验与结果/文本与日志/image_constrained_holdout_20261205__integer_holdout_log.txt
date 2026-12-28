@@ -1,0 +1,3 @@
+coco_holdout {'candidate': 86, 'vehicle_selected': 81}
+coco_train_holdout {'candidate': 350, 'vehicle_selected': 341}
+open_images_holdout {'candidate': 240, 'vehicle_selected': 230}

@@ -1,0 +1,129 @@
+{
+ "first_pass_score_differences": 0,
+ "four_way_total": {
+  "both_correct": 10852,
+  "both_wrong": 8601,
+  "only_mixed": 1080,
+  "only_default": 936
+ },
+ "official_10000_four_way": {
+  "both_correct": 5706,
+  "both_wrong": 3400,
+  "only_mixed": 460,
+  "only_default": 434
+ },
+ "official_10000_default": 6140,
+ "official_10000_mixed": 6166,
+ "per_source": [
+  {
+   "source": "CIFAR-10",
+   "images": 10000,
+   "default_correct": 6140,
+   "mixed_correct": 6166,
+   "both_correct": 5706,
+   "both_wrong": 3400,
+   "only_mixed": 460,
+   "only_default": 434
+  },
+  {
+   "source": "CIFAR-10.1",
+   "images": 2000,
+   "default_correct": 966,
+   "mixed_correct": 976,
+   "both_correct": 872,
+   "only_mixed": 104,
+   "both_wrong": 930,
+   "only_default": 94
+  },
+  {
+   "source": "CIFAR-10.2",
+   "images": 2000,
+   "default_correct": 984,
+   "mixed_correct": 968,
+   "both_correct": 878,
+   "both_wrong": 926,
+   "only_default": 106,
+   "only_mixed": 90
+  },
+  {
+   "source": "STL-10",
+   "images": 7200,
+   "default_correct": 3609,
+   "mixed_correct": 3726,
+   "both_correct": 3316,
+   "both_wrong": 3181,
+   "only_default": 293,
+   "only_mixed": 410
+  },
+  {
+   "source": "COCO",
+   "images": 269,
+   "default_correct": 89,
+   "mixed_correct": 96,
+   "both_correct": 80,
+   "only_mixed": 16,
+   "both_wrong": 164,
+   "only_default": 9
+  }
+ ],
+ "oracle_held_upper_bound": {
+  "held_correct": 6497,
+  "gain_vs_default": 541
+ },
+ "selector": {
+  "rule": "Among firmware-eligible images: gap >= hi uses default mirror, lo <= gap < hi uses mixed mirror, gap < lo uses only the first pass.",
+  "signals": "top-two score gap on the first pass",
+  "dev_selected": {
+   "lo": 0,
+   "hi": 4,
+   "dev_correct": 5899,
+   "dev_two_pass": 6227,
+   "dev_budget": 6227
+  },
+  "held": {
+   "held_correct": 6024,
+   "default_held_correct": 5956,
+   "mixed_held_correct": 6034,
+   "held_two_pass": 6161,
+   "held_budget": 6161
+  },
+  "protected_dev_selected": {
+   "lo": 0,
+   "hi": 0,
+   "dev_correct": 5832,
+   "dev_two_pass": 6227,
+   "dev_budget": 6227
+  },
+  "protected_held_correct": 5956,
+  "protected_held_two_pass": 6161,
+  "cifar102_check": {
+   "default": 984,
+   "mixed": 968,
+   "selector_held_part": 490,
+   "protected_held_part": 497,
+   "default_held_part": 497,
+   "held_images": 1000,
+   "target": 984
+  },
+  "car_cat_dog_held": {
+   "automobile": {
+    "default_correct": 749,
+    "mixed_correct": 779,
+    "selector_correct": 766,
+    "total": 1159
+   },
+   "cat": {
+    "default_correct": 453,
+    "mixed_correct": 433,
+    "selector_correct": 444,
+    "total": 1097
+   },
+   "dog": {
+    "default_correct": 452,
+    "mixed_correct": 452,
+    "selector_correct": 458,
+    "total": 1108
+   }
+  }
+ }
+}

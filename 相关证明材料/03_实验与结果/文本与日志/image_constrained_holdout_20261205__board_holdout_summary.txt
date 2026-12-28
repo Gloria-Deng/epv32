@@ -1,0 +1,4 @@
+{'source': 'COCO validation', 'images': 317, 'baseline_correct': 81, 'candidate_correct': 86, 'corrected': 10, 'regressed': 5, 'baseline_cycles': 48282.842271293375, 'candidate_cycles': 48282.6214511041}
+{'source': 'COCO train', 'images': 1024, 'baseline_correct': 341, 'candidate_correct': 350, 'corrected': 29, 'regressed': 20, 'baseline_cycles': 48282.38671875, 'candidate_cycles': 48282.255859375}
+{'source': 'Open Images', 'images': 512, 'baseline_correct': 230, 'candidate_correct': 240, 'corrected': 18, 'regressed': 8, 'baseline_cycles': 48282.6171875, 'candidate_cycles': 48282.49609375}
+{'source': 'all', 'images': 1853, 'baseline_correct': 652, 'candidate_correct': 676, 'corrected': 57, 'regressed': 33, 'baseline_cycles': 48282.52833243389, 'candidate_cycles': 48282.38478143551}

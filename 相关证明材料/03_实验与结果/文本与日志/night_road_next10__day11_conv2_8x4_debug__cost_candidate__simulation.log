@@ -1,0 +1,6 @@
+$ vvp E:\codexproject\day11_conv2_8x4_debug\profile_candidate\conv2_profile.vvp +entry=80001c7c +end=80002ed4 +weights=80007fa8 +weights_end=800088a8 +activations=8000a0bc +activations_end=8000a70c +multipliers=800051ec +multipliers_end=8000522c +bias=800051ac +bias_end=800051ec +output=80009c28 +output_end=8000a038 +stack_start=8000b600 +stack_end=8000be00 +frame_bytes=496 +event_csv=active_cycles.csv
+RESULTS 13123 89054 3847 994476160 2832492722 32941 8705 0 106433 4286644096 3866694 6881202 4289265620 4286644141 weight_words=1152 weight_events=288 active_cycles=81095 stall_cycles=50243 commit_cycles=30852
+CATEGORIES 288,1440,1728 8,40,48 1920,1632,3552 9216,0,9216 5232,23600,28832 14188,23531,37719
+ISSUES weight=288 bias=4 multiplier=4 weight_words=1152 bias_words=16 multiplier_words=16 vmac4s=9216 input_lw=1920 stack_lw=7077 output_sw=256 stack_sw=1410 other_loads=0 other_stores=0 all_loads=8997 all_stores=1666
+STACK 2147530240 2147532288 496
+E:\codexproject\day11_conv2_8x4_debug\profile_candidate\conv2_profile_bench.v:177: $finish called at 1213790000 (1ps)

@@ -1,0 +1,130 @@
+{
+  "meeting": "ES2004b",
+  "microphone": "Mix-Headset",
+  "targets": 20,
+  "hits": 0,
+  "false_triggers": 2,
+  "negative_seconds": 2324.471,
+  "words": [
+    {
+      "speaker": "FEE016",
+      "start_ms": 1109580,
+      "end_ms": 1110060,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "FEE016",
+      "start_ms": 1125850,
+      "end_ms": 1126510,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "FEE016",
+      "start_ms": 1181760,
+      "end_ms": 1182090,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "FEE016",
+      "start_ms": 1232060,
+      "end_ms": 1232550,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "FEE016",
+      "start_ms": 1267350,
+      "end_ms": 1267810,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "FEE016",
+      "start_ms": 1370010,
+      "end_ms": 1370440,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "FEE016",
+      "start_ms": 1468200,
+      "end_ms": 1468770,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "FEE016",
+      "start_ms": 1512130,
+      "end_ms": 1512860,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "FEE016",
+      "start_ms": 1517260,
+      "end_ms": 1517820,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "FEE013",
+      "start_ms": 1623200,
+      "end_ms": 1623920,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "FEE016",
+      "start_ms": 1702490,
+      "end_ms": 1703170,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "FEE016",
+      "start_ms": 1802530,
+      "end_ms": 1803540,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "FEE016",
+      "start_ms": 1844680,
+      "end_ms": 1845180,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "FEE016",
+      "start_ms": 1855430,
+      "end_ms": 1855860,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "FEE013",
+      "start_ms": 1926100,
+      "end_ms": 1926660,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "FEE013",
+      "start_ms": 1939520,
+      "end_ms": 1940340,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "FEE013",
+      "start_ms": 2216860,
+      "end_ms": 2217390,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "FEE013",
+      "start_ms": 2259270,
+      "end_ms": 2260090,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "FEE013",
+      "start_ms": 2260090,
+      "end_ms": 2260840,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "FEE013",
+      "start_ms": 2324140,
+      "end_ms": 2324770,
+      "trigger_ms": null
+    }
+  ]
+}

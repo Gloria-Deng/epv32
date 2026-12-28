@@ -1,0 +1,13 @@
+metric,baseline,candidate,delta
+conv1_cycles,13123,13123,0
+conv2_cycles,19123,17395,-1728
+pool_fc_cycles,3847,3847,0
+whole_image_cycles,36504,34776,-1728
+conv2_active_cycles,18967,17239,-1728
+conv2_stall_cycles,4743,3015,-1728
+weight_lvb_instructions,576,576,0
+weight_memory_words,2304,576,-1728
+weight_hits,0,432,432
+weight_misses,576,144,-432
+weight_fills,0,144,144
+weight_group_changes,0,4,4

@@ -1,0 +1,6 @@
+EPV32 FCLK0=30.303 MHz
+Accuracy 6072/10000 (60.72%)
+Firmware mean 42616.91 cycles (1.4064 ms), p95 70434 cycles
+1 pass(es): 7755 images, 34565 median firmware cycles, 45.419 ms median reply, 82.827 ms p95
+2 pass(es): 2245 images, 70432 median firmware cycles, 45.243 ms median reply, 83.693 ms p95
+10000 requests at 30.303 MHz, elapsed 31.953 s (312.96 images/s), queue size 32

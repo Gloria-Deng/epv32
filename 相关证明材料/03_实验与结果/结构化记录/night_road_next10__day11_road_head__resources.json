@@ -1,0 +1,40 @@
+{
+  "generic": {
+    "RAM": 49152,
+    "Firmware image": 24096,
+    "Static memory including zero-initialized data and alignment": 31212,
+    "Host input area": 512,
+    "Available stack": 17428,
+    "firmware_bin_bytes": 24096
+  },
+  "road": {
+    "RAM": 49152,
+    "Firmware image": 24916,
+    "Static memory including zero-initialized data and alignment": 32044,
+    "Host input area": 512,
+    "Available stack": 16596,
+    "firmware_bin_bytes": 24916
+  },
+  "delta_road_minus_generic": {
+    "Firmware image": 820,
+    "Available stack": -832
+  },
+  "model_parameters": {
+    "weights": 384,
+    "bias": 3,
+    "weight_bytes": 384,
+    "bias_bytes": 12,
+    "bias10_optional_bytes": 10,
+    "total_candidate_model_bytes": 406
+  },
+  "calls": {
+    "generic_per_image": 1,
+    "road_per_selected_vehicle": 1,
+    "road_request_gpio": 32,
+    "generic_request_gpio_unchanged": 27,
+    "road_result_packed_bits": "24-27 of IMAGE_EXT_RESULT[0]; 10 means other/fallback",
+    "road_head_additional_convolution_passes": 0,
+    "road_head_additional_image_classifications": 0,
+    "no_vehicle": "locator returns a distinct no-vehicle state before classification; 0 classifier calls"
+  }
+}

@@ -1,0 +1,5 @@
+name,operators,samples,differences,ok
+cifar8_int8,"['CONV_2D', 'RELU', 'CONV_2D', 'RELU', 'MAX_POOL_2D', 'FULLY_CONNECTED']",4,0,True
+vehicle_selected_12x12_int8,"['CONV_2D', 'RELU', 'CONV_2D', 'RELU', 'MAX_POOL_2D', 'FULLY_CONNECTED']",2,0,True
+cifar8_hybrid_bitnet_vdot2t,"['CONV_2D', 'RELU', 'CONV_2D', 'RELU', 'bitnet_fc_vdot2t']",2,0,True
+kws_conv1d_int8,"['CONV_1D', 'RELU', 'MAX_POOL_2D', 'CONV_1D', 'RELU', 'FULLY_CONNECTED']",3,0,True

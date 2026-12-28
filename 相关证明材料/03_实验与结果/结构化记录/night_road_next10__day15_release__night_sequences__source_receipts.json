@@ -1,0 +1,83 @@
+[
+  {
+    "clip": "01255_NAT2021_test_N04042_0.mp4",
+    "sequence": "N04042",
+    "bytes": 1543144,
+    "sha256": "2e0165e2aaf7a0a10df645c27c892f4145f4914f0e0551b9f5fb645de07b0857",
+    "sha256_match": true,
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/a2faf5f4326baa2968a6e6992aa65166b1c59479/test/01255_NAT2021_test_N04042_0.mp4",
+    "mirror_revision": "a2faf5f4326baa2968a6e6992aa65166b1c59479"
+  },
+  {
+    "clip": "01170_NAT2021_test_N04014_0.mp4",
+    "sequence": "N04014",
+    "bytes": 1831410,
+    "sha256": "7868888d6c45d306ae218fcdb038e5b475e819103339447b1e651aae3b395f52",
+    "sha256_match": true,
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/a2faf5f4326baa2968a6e6992aa65166b1c59479/test/01170_NAT2021_test_N04014_0.mp4",
+    "mirror_revision": "a2faf5f4326baa2968a6e6992aa65166b1c59479"
+  },
+  {
+    "clip": "01298_NAT2021_test_N05007_3.mp4",
+    "sequence": "N05007",
+    "bytes": 2662575,
+    "sha256": "fdf48e37deadd89e82a3a571292118abdd6d3c5c66a8f63ac6b472b5496aa8aa",
+    "sha256_match": true,
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01298_NAT2021_test_N05007_3.mp4",
+    "mirror_revision": "a2faf5f4326baa2968a6e6992aa65166b1c59479"
+  },
+  {
+    "clip": "01257_NAT2021_test_N04043_0.mp4",
+    "sequence": "N04043",
+    "bytes": 4236421,
+    "sha256": "44632f785bb01b92f9fd6fefcc663d40aae77ec2da1519a3066364af36cc94c5",
+    "sha256_match": true,
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/a2faf5f4326baa2968a6e6992aa65166b1c59479/test/01257_NAT2021_test_N04043_0.mp4",
+    "mirror_revision": "a2faf5f4326baa2968a6e6992aa65166b1c59479"
+  },
+  {
+    "clip": "01063_NAT2021_test_N02044_0.mp4",
+    "sequence": "N02044",
+    "bytes": 5540568,
+    "sha256": "27e508aadd15b7249c7940c11854ae199d852c1d10108373b44fe426f3a9f1bc",
+    "sha256_match": true,
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01063_NAT2021_test_N02044_0.mp4",
+    "mirror_revision": "a2faf5f4326baa2968a6e6992aa65166b1c59479"
+  },
+  {
+    "clip": "01313_NAT2021_test_N08003_0.mp4",
+    "sequence": "N08003",
+    "bytes": 3394965,
+    "sha256": "a28d4609dc30ad499a29240bbe5bd9ae47cc3be92fe337012a9725dde2ba45b1",
+    "sha256_match": true,
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01313_NAT2021_test_N08003_0.mp4",
+    "mirror_revision": "a2faf5f4326baa2968a6e6992aa65166b1c59479"
+  },
+  {
+    "clip": "01354_NAT2021_test_N08019_0.mp4",
+    "sequence": "N08019",
+    "bytes": 4158653,
+    "sha256": "274779e7a3a9757a89d48ca6d872a652eee124f6f7b1548e60b600f7f2cd9943",
+    "sha256_match": true,
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01354_NAT2021_test_N08019_0.mp4",
+    "mirror_revision": "a2faf5f4326baa2968a6e6992aa65166b1c59479"
+  },
+  {
+    "clip": "01376_NAT2021_test_N09001_1.mp4",
+    "sequence": "N09001",
+    "bytes": 2680715,
+    "sha256": "f5543317b5bff3a951ed8c5e5cd44f3d077d758b913a52072e4d55a63df5f589",
+    "sha256_match": true,
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01376_NAT2021_test_N09001_1.mp4",
+    "mirror_revision": "a2faf5f4326baa2968a6e6992aa65166b1c59479"
+  },
+  {
+    "clip": "01080_NAT2021_test_N02054_1.mp4",
+    "sequence": "N02054",
+    "bytes": 1701058,
+    "sha256": "96a6772d2db2a130cee2a5a866a0afd45301681a840a18c65585df57e6a69c2c",
+    "sha256_match": true,
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01080_NAT2021_test_N02054_1.mp4",
+    "mirror_revision": "a2faf5f4326baa2968a6e6992aa65166b1c59479"
+  }
+]

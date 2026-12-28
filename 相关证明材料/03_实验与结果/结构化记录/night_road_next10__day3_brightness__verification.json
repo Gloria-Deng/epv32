@@ -1,0 +1,59 @@
+{
+  "status": "pass",
+  "checks": {
+    "frame_variant_rows": true,
+    "target_variant_rows": true,
+    "paired_rows": true,
+    "baseline_candidates_2985": true,
+    "gamma_candidates_2295": true,
+    "gamma_fixed_050": true,
+    "baseline_overall": true,
+    "baseline_mio": true,
+    "baseline_night": true,
+    "gamma_overall": true,
+    "gamma_night": true,
+    "baseline_matches_day2_targets": true,
+    "baseline_matches_day2_frames": true,
+    "classification_uses_original_pixels": true,
+    "night_new_suitable_2": true,
+    "night_lost_suitable_1": true,
+    "night_selected_unchanged": true,
+    "mio_lost_correct_4": true,
+    "mio_new_correct_3": true,
+    "baseline_errors_1706": true,
+    "gamma_errors_1281": true,
+    "no_false_trigger_rate": true
+  },
+  "failed_checks": [],
+  "baseline_target_differences": [],
+  "baseline_frame_differences": [],
+  "same_choice_frames_checked": 27,
+  "same_choice_score_differences": [],
+  "recomputed": {
+    "baseline": {
+      "suitable": 56,
+      "selected": 37,
+      "correct": 10
+    },
+    "gamma": {
+      "suitable": 49,
+      "selected": 34,
+      "correct": 9
+    },
+    "night": {
+      "baseline_suitable": 9,
+      "gamma_suitable": 10,
+      "baseline_selected": 5,
+      "gamma_selected": 5,
+      "correct": 0
+    },
+    "mio": {
+      "baseline_suitable": 47,
+      "gamma_suitable": 39,
+      "baseline_selected": 32,
+      "gamma_selected": 29,
+      "baseline_correct": 10,
+      "gamma_correct": 9
+    }
+  }
+}

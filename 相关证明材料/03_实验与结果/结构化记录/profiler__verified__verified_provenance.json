@@ -1,0 +1,42 @@
+{
+  "schema": "epv32-verified-telemetry-provenance-v1",
+  "synthetic": false,
+  "hardware_live": false,
+  "activity_valid": true,
+  "frames": 12,
+  "bytes": 840,
+  "binary": {
+    "path": "03_实验与结果/results/profiler/verified/verified_telemetry.bin",
+    "sha256": "1f4b6ea18a38f825c25945a0380ba687a65fc833497cc5a75905f94357612ed4"
+  },
+  "json": {
+    "path": "03_实验与结果/results/profiler/verified/verified_telemetry.json",
+    "sha256": "d84cdf3ae94d7a5bf5d32ca8f2c9900e2f89676e822521103cfe26e924522323"
+  },
+  "activity": {
+    "path": "03_实验与结果/results/profiler/verified/verified_vrf_activity.json",
+    "sha256": "c58b1b8ae6b653cb1f467ecfa888c5085c3a74794ea5dd0a4d92b7034cdb2809"
+  },
+  "archive_sources": [
+    {
+      "path": "03_实验与结果/results/bench/nn_bench.json",
+      "sha256": "dbb570b3004af73c6c6ac50a87ed90e74e6831e017a83c6744a66fc8e85c1c89"
+    },
+    {
+      "path": "03_实验与结果/results/opt/kernel/summary.json",
+      "sha256": "a76a98b01e6cc15d0bfc3077360b3bdc3a9c2c19706f1210befea2c0e42202fd"
+    },
+    {
+      "path": "03_实验与结果/results/sim/epv_profile.json",
+      "sha256": "1656ebed0c8383982601e4246a10de9d8e918631b316190eff5fe61bd174b5b8"
+    },
+    {
+      "path": "03_实验与结果/results/bench/night_road_next10/day12_conv2_weight_buffer/summary.json",
+      "sha256": "0e985e2450c9e8359290e5f2cb7b66ac47e324bdc932c51d5582c3b03b2fad9a"
+    },
+    {
+      "path": "03_实验与结果/results/bench/night_road_next10/day15_release/timing/results/summary.json",
+      "sha256": "9e3b5615885073308bc29a0fcde891c307c49d5d025543972873e25192caaa54"
+    }
+  ]
+}

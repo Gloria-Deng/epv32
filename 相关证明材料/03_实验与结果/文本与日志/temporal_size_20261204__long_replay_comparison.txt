@@ -1,0 +1,1 @@
+9,313 window times, 111,756 integer scores and all 9,313 trigger decisions matched.

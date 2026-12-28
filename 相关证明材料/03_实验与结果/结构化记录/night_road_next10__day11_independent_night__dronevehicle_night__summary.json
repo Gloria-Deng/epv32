@@ -1,0 +1,28 @@
+{
+  "candidate_counts": {
+    "confirmed_no_vehicle": 18,
+    "confirmed_vehicle": 5,
+    "pending": 2,
+    "total": 25
+  },
+  "sequence_context_counts": {
+    "confirmed_no_vehicle": 0,
+    "confirmed_vehicle": 22,
+    "pending": 4,
+    "total": 26
+  },
+  "images_total": 51,
+  "annotations_total": 835,
+  "annotation_class_counts": {
+    "car": 775,
+    "truck": 34,
+    "van": 12,
+    "feright_car": 9,
+    "bus": 5
+  },
+  "complete_no_vehicle_sequences": 0,
+  "sequences_with_vehicle_context": 21,
+  "official_sequence_name_known": 0,
+  "capture_date_known": 0,
+  "camera_model_known": 0
+}

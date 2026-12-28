@@ -1,0 +1,11 @@
+﻿group,source,view,date,camera,sequences,photos,has_vehicle,confirmed_no_vehicle,pending,explicit_car,explicit_truck,other_vehicle,split_use
+BDD100K Detection 2020 candidates,BDD100K val,dashcam,unknown,front_dashcam_model_unknown,16,17,0,17,0,0,0,0,train
+BDD100K Detection 2020 candidates,BDD100K val,dashcam,unknown,front_dashcam_model_unknown,16,17,0,17,0,0,0,0,dev
+BDD100K Detection 2020 candidates,BDD100K val,dashcam,unknown,front_dashcam_model_unknown,15,15,0,15,0,0,0,0,final_eval
+BDD100K Detection 2020 candidates,BDD100K val,dashcam,unknown,front_dashcam_model_unknown,5,5,0,0,5,0,0,0,excluded_pending
+BDD100K Detection 2020 candidates,BDD100K val,dashcam,unknown,front_dashcam_model_unknown,3,3,3,0,0,3,0,0,excluded_has_vehicle
+BDD100K Detection 2020 candidates,BDD100K val,dashcam,unknown,front_dashcam_model_unknown,1,1,0,0,0,0,0,0,excluded_not_night
+UAVDT unused local night frames,UAVDT benchmark M test,aerial_bird,unknown,uavdt_bird;uavdt_front;uavdt_side,4,5,5,0,0,46,1,3,final_eval
+DroneVehicle-Night empty-label candidates,DroneVehicle-Night V2,aerial,unknown,unknown,18,18,0,18,0,0,0,0,final_eval
+DroneVehicle-Night empty-label candidates,DroneVehicle-Night V2,aerial,unknown,unknown,5,5,5,0,0,0,0,0,excluded_has_vehicle
+DroneVehicle-Night empty-label candidates,DroneVehicle-Night V2,aerial,unknown,unknown,2,2,0,0,2,0,0,0,excluded_pending

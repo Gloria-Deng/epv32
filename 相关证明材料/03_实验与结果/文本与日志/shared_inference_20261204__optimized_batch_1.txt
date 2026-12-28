@@ -1,0 +1,4 @@
+Accuracy 581/1000 (58.10%)
+1 pass(es): 781 images, 27855 median firmware cycles, 3.218 ms median reply, 4.762 ms p95
+2 pass(es): 219 images, 56525 median firmware cycles, 4.238 ms median reply, 5.813 ms p95
+1000 requests at 30.303 MHz, elapsed 3.981 s (251.20 images/s), queue size 1

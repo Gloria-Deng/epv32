@@ -1,0 +1,28 @@
+{
+  "current": {
+    "input_reads": 2304,
+    "unique_input_words": 400,
+    "duplicate_reads": 1904,
+    "input_stalls": 1744,
+    "duplicate_read_stalls_upper_bound": 1422.75,
+    "frequency_histogram": {
+      "4": 256,
+      "8": 128,
+      "16": 16
+    }
+  },
+  "candidate_8x4_spill20": {
+    "input_reads": 1920,
+    "input_reads_saved": 384,
+    "weight_lvb": 288,
+    "weight_lvb_saved": 288,
+    "theoretical_cycle_upper_bound": 2496,
+    "note": "Upper bound before accumulator spill/reload, extra address calculation, and loop overhead. Physical VRF remains 20; 32 accumulators are allocated with spills."
+  },
+  "interpretation": [
+    "The same 400 input words are read 2,304 times; frequencies are 4, 8, or 16.",
+    "An 8x4 output tile covers the 8x8 output with two y tiles instead of four 4x4 tiles.",
+    "Each 8x4 tile needs a 10x6 input window, so input reads fall from 2,304 to 1,920 and weight LVB events from 576 to 288.",
+    "The candidate only makes sense if the allocator's spill cost stays below the 2,496-cycle upper bound."
+  ]
+}

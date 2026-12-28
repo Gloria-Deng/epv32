@@ -1,0 +1,23 @@
+FPGA payload: all 4045516 bytes from sync word identical
+Hardware description is identical except for generation time and two build paths.
+resident_30mhz: image.bin 28496 bytes, identical
+resident_30mhz: image10.bin 31396 bytes, identical
+resident_30mhz: kws.bin 21644 bytes, identical
+resident_30mhz: kws_events.bin 25789 bytes, identical
+resident_30mhz: resident.bin 21316 bytes, identical
+image_replay_30mhz: image.bin 28496 bytes, identical
+image_replay_30mhz: image10.bin 36356 bytes, identical
+image_replay_30mhz: kws.bin 21644 bytes, identical
+image_replay_30mhz: kws_events.bin 25789 bytes, identical
+image_replay_30mhz: resident.bin 26176 bytes, identical
+Timing (setup, hold, pulse width): 1.961        0.000                      0                12472        0.046        0.000                      0                12472       15.250        0.000                       0                  4350
+| Slice LUTs                 | 12859 |     0 |          0 |     53200 | 24.17 |
+| Slice Registers            |  4079 |     0 |          0 |    106400 |  3.83 |
+| Block RAM Tile    |   13 |     0 |          0 |       140 |  9.29 |
+| DSPs           |   20 |     0 |          0 |       220 |  9.09 |
+COMPLIANCE rv32ui: 42/42 PASS  all_pass=True  -> results\compliance\rv32ui.json
+COMPLIANCE rv32um: 8/8 PASS  all_pass=True  -> results\compliance\rv32um.json
+COMPLIANCE rv32mi: 16/16 PASS  all_pass=True  -> results\compliance\rv32mi.json
+self test: 386 assertions passed, 0 failed
+ENCODING_GATE_OK: 19 条 EPV 编码在 RTL 表 / 头文件机器码 / 黄金 ISS 三方一致
+29 passed in 9.60s

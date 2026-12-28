@@ -1,0 +1,26 @@
+{
+  "source": "actual frozen NAT2021 JPG files and the existing YOLOX locator",
+  "valid_candidate_rule": "confidence >= 0.20 and positive width/height, matching RoadPreparation",
+  "box_format": "xywh",
+  "frames": 12,
+  "candidate_rows": 180,
+  "all_one_to_one": true,
+  "multi_candidate_frames": 5,
+  "multi_candidate_image_ids": [
+    "nat2021_N01001_0000",
+    "nat2021_N01001_0002",
+    "nat2021_N01008_0000",
+    "nat2021_N01008_0002",
+    "nat2021_N05005_0000"
+  ],
+  "competing_truth_frames": 4,
+  "competing_truth_image_ids": [
+    "nat2021_N01001_0000",
+    "nat2021_N01001_0002",
+    "nat2021_N01008_0000",
+    "nat2021_N01008_0002"
+  ],
+  "overlapping_multi_truth_frames": 0,
+  "overlapping_multi_truth_image_ids": [],
+  "all_passed": true
+}

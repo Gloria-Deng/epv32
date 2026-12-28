@@ -1,0 +1,125 @@
+
+Merging object attributes
+
+
+There are no discarded input sections
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+RAM              0x80000000         0x0000be00         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+                0x00000200                        __host_feature_bytes = 0x200
+LOAD E:\Temp\ccupafCM.o
+LOAD E:\Temp\ccfs1Wuh.o
+LOAD E:\Temp\ccycsWm6.o
+LOAD E:\Temp\ccmKQdoB.o
+LOAD E:/msys64/ucrt64/bin/../lib/gcc/riscv64-unknown-elf/16.1.0/rv32im/ilp32\libgcc.a
+
+.text.init      0x80000000       0x4c
+ *(.text.init)
+ .text.init     0x80000000       0x4c E:\Temp\ccupafCM.o
+                0x80000000                _start
+
+.text           0x8000004c     0x42ec
+ *(.text .text.*)
+ .text          0x8000004c        0x0 E:\Temp\ccupafCM.o
+ .text          0x8000004c      0x2e0 E:\Temp\ccfs1Wuh.o
+                0x8000004c                epv_putc
+                0x8000006c                epv_puts
+                0x800000c4                epv_putu
+                0x80000168                epv_puti
+                0x80000198                epv_putx
+                0x800001e0                epv_putu64
+                0x800002ec                epv_exit
+                0x800002f8                _sbrk
+                0x80000300                _write
+                0x80000308                _read
+                0x80000310                _close
+                0x80000318                _lseek
+                0x80000320                _exit
+ .text          0x8000032c      0xf80 E:\Temp\ccycsWm6.o
+                0x8000057c                epv32_run_selftest
+ .text          0x800012ac     0x22a4 E:\Temp\ccmKQdoB.o
+ .text.startup  0x80003550      0xde8 E:\Temp\ccmKQdoB.o
+                0x80003550                main
+
+.rodata         0x80004338     0x4fc8
+ *(.rodata .rodata.*)
+ .rodata        0x80004338       0x11 E:\Temp\ccfs1Wuh.o
+ *fill*         0x80004349        0x3 
+ .rodata.str1.4
+                0x8000434c      0x168 E:\Temp\ccycsWm6.o
+                                 0x4a (size before relaxing)
+ .rodata.str1.4
+                0x800044b4        0x0 E:\Temp\ccmKQdoB.o
+                                0x120 (size before relaxing)
+ .rodata        0x800044b4     0x4e4c E:\Temp\ccmKQdoB.o
+
+.rela.dyn       0x80009300        0x0
+ .rela.text.init
+                0x80009300        0x0 E:\Temp\ccupafCM.o
+
+.data           0x80009300        0x0
+ *(.sdata .sdata.* .data .data.*)
+ .data          0x80009300        0x0 E:\Temp\ccupafCM.o
+ .data          0x80009300        0x0 E:\Temp\ccfs1Wuh.o
+ .data          0x80009300        0x0 E:\Temp\ccycsWm6.o
+ .data          0x80009300        0x0 E:\Temp\ccmKQdoB.o
+                0x80009300                        . = ALIGN (0x4)
+                0x80009300                        __bss_start = .
+
+.bss            0x80009300     0x20e4
+ *(.bss .bss.* COMMON)
+ .bss           0x80009300        0x0 E:\Temp\ccupafCM.o
+ .bss           0x80009300        0x0 E:\Temp\ccfs1Wuh.o
+ .bss           0x80009300       0x70 E:\Temp\ccycsWm6.o
+ .bss           0x80009370     0x2074 E:\Temp\ccmKQdoB.o
+                0x800093f0                pfa
+                0x80009480                l2a
+                0x80009914                l1a
+                0x80009f64                lga
+                0x80009f84                lge
+                0x80009fa4                lgr
+                0x80009fc4                lgm
+                0x80009ff0                l1r
+                0x8000a640                l2r
+                0x8000aa50                pfr
+                0x8000b3e4                        . = ALIGN (0x4)
+                0x8000b3e4                        __bss_end = .
+                0x8000b3e4                        _end = .
+                [!provide]                        PROVIDE (end = .)
+                0x8000be00                        __stack_top = (ORIGIN (RAM) + LENGTH (RAM))
+                [!provide]                        PROVIDE (stack_top = __stack_top)
+OUTPUT(firmware.elf elf32-littleriscv)
+
+.riscv.attributes
+                0x00000000       0x43
+ .riscv.attributes
+                0x00000000       0x41 E:\Temp\ccupafCM.o
+ .riscv.attributes
+                0x00000041       0x3f E:\Temp\ccfs1Wuh.o
+ .riscv.attributes
+                0x00000080       0x3f E:\Temp\ccycsWm6.o
+ .riscv.attributes
+                0x000000bf       0x43 E:\Temp\ccmKQdoB.o
+
+.comment        0x00000000       0x12
+ .comment       0x00000000       0x12 E:\Temp\ccfs1Wuh.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 E:\Temp\ccycsWm6.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 E:\Temp\ccmKQdoB.o
+                                 0x13 (size before relaxing)
+
+.note.GNU-stack
+                0x00000000        0x0
+ .note.GNU-stack
+                0x00000000        0x0 E:\Temp\ccfs1Wuh.o
+ .note.GNU-stack
+                0x00000000        0x0 E:\Temp\ccycsWm6.o
+ .note.GNU-stack
+                0x00000000        0x0 E:\Temp\ccmKQdoB.o

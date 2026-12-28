@@ -1,0 +1,7 @@
+# integer_holdout
+
+本目录属于基准实验 image_constrained_holdout_20261205，实验总说明见 该实验的 README（../README.md）。
+
+本目录含 10 个文件。
+
+文件：coco_holdout_candidate_scores.npy、coco_holdout_predictions.csv、coco_holdout_vehicle_selected_scores.npy、coco_train_holdout_candidate_scores.npy、coco_train_holdout_predictions.csv、coco_train_holdout_vehicle_selected_scores.npy、open_images_holdout_candidate_scores.npy、open_images_holdout_predictions.csv、open_images_holdout_vehicle_selected_scores.npy、summary.csv。

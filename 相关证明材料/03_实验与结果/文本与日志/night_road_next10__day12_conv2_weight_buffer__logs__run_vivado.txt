@@ -1,0 +1,41 @@
+finished baseline: E:\codexproject\day12_chip_work\day12_wbuf36_vivado_baseline
+finished candidate: E:\codexproject\day12_chip_work\day12_wbuf36_vivado_candidate
+{
+  "baseline": {
+    "slice_luts": 14211,
+    "slice_registers": 5626,
+    "lut_as_distributed_ram": 88,
+    "block_ram_tiles": 13,
+    "clock_period_ns": 33.0,
+    "clock_mhz": 30.303,
+    "wns_ns": 1.932,
+    "whs_ns": 0.098,
+    "max_frequency_mhz": 32.18745976567529,
+    "setup_slack_pct": 5.8545454545454545,
+    "tool_version": "Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026",
+    "device": "7z020-clg400"
+  },
+  "candidate": {
+    "slice_luts": 14699,
+    "slice_registers": 5696,
+    "lut_as_distributed_ram": 260,
+    "block_ram_tiles": 13,
+    "clock_period_ns": 33.0,
+    "clock_mhz": 30.303,
+    "wns_ns": 1.046,
+    "whs_ns": 0.027,
+    "max_frequency_mhz": 31.294986543155787,
+    "setup_slack_pct": 3.16969696969697,
+    "tool_version": "Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026",
+    "device": "7z020-clg400"
+  },
+  "delta_candidate_minus_baseline": {
+    "slice_luts": 488,
+    "slice_registers": 70,
+    "lut_as_distributed_ram": 172,
+    "block_ram_tiles": 0,
+    "wns_ns": -0.8859999999999999,
+    "whs_ns": -0.07100000000000001,
+    "max_frequency_mhz": -0.8924732225195058
+  }
+}

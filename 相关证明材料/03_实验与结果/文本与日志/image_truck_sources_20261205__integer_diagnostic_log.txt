@@ -1,0 +1,2 @@
+all_sources {'candidate': 12344, 'vehicle_selected': 12863}
+coco_truck_holdout {'candidate': 240, 'vehicle_selected': 198}

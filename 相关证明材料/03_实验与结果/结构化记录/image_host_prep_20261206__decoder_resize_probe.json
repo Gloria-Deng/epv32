@@ -1,0 +1,82 @@
+[
+  {
+    "decoder": "pillow",
+    "timing": {
+      "median_ms": 59.716699994169176,
+      "p95_ms": 62.62407996691763
+    },
+    "equal": true,
+    "different_rgb_bytes": 0,
+    "max_abs_rgb": 0
+  },
+  {
+    "resize": "opencv_lanczos4",
+    "timing": {
+      "median_ms": 23.962199920788407,
+      "p95_ms": 26.557679940015078
+    },
+    "equal": false,
+    "different_rgb_bytes": 2747,
+    "max_abs_rgb": 70
+  },
+  {
+    "resize": "opencv_area",
+    "timing": {
+      "median_ms": 42.22259996458888,
+      "p95_ms": 43.787050049286336
+    },
+    "equal": false,
+    "different_rgb_bytes": 1374,
+    "max_abs_rgb": 13
+  },
+  {
+    "resize": "opencv_linear",
+    "timing": {
+      "median_ms": 26.08650003094226,
+      "p95_ms": 31.188280007336285
+    },
+    "equal": false,
+    "different_rgb_bytes": 2743,
+    "max_abs_rgb": 71
+  },
+  {
+    "decoder": "opencv",
+    "timing": {
+      "median_ms": 33.11209997627884,
+      "p95_ms": 34.98920997371897
+    },
+    "equal": true,
+    "different_rgb_bytes": 0,
+    "max_abs_rgb": 0
+  },
+  {
+    "resize": "opencv_lanczos4",
+    "timing": {
+      "median_ms": 23.324400070123374,
+      "p95_ms": 28.60553995706141
+    },
+    "equal": false,
+    "different_rgb_bytes": 2747,
+    "max_abs_rgb": 70
+  },
+  {
+    "resize": "opencv_area",
+    "timing": {
+      "median_ms": 37.55270002875477,
+      "p95_ms": 43.95633996464312
+    },
+    "equal": false,
+    "different_rgb_bytes": 1374,
+    "max_abs_rgb": 13
+  },
+  {
+    "resize": "opencv_linear",
+    "timing": {
+      "median_ms": 17.730899970047176,
+      "p95_ms": 21.41216997988522
+    },
+    "equal": false,
+    "different_rgb_bytes": 2743,
+    "max_abs_rgb": 71
+  }
+]

@@ -1,0 +1,350 @@
+{
+  "status": "reviewed",
+  "reviewer": "night-reviewer",
+  "review_date": "2026-12-08",
+  "all_passed": true,
+  "independent_frozen": true,
+  "all_passed_definition": "20帧和50框均有明确决定；20张图像与9个片段哈希通过；37个接受/校正框边界合法；开发/独立/day14零交集。all_passed表示复核流程通过，不表示9个序列全部接受。",
+  "sequences": 9,
+  "sequences_passed": 8,
+  "sequences_rejected": 1,
+  "development_sequences": 4,
+  "independent_evaluation_candidate_sequences": 5,
+  "frozen_development_sequences": [
+    "N02044",
+    "N04014",
+    "N04042",
+    "N08003"
+  ],
+  "frozen_independent_sequences": [
+    "N02054",
+    "N04043",
+    "N08019",
+    "N09001"
+  ],
+  "rejected_sequences": [
+    "N05007"
+  ],
+  "frames": 20,
+  "frames_passed": 18,
+  "frames_rejected": 2,
+  "accepted_vehicle_frames": 10,
+  "accepted_no_vehicle_frames": 8,
+  "vehicle_frames": 10,
+  "no_vehicle_frames": 8,
+  "reviewed_vehicle_frames": 12,
+  "reviewed_no_vehicle_frames": 8,
+  "frame_count_note": "accepted_*仅计通过帧；reviewed_*含全部20帧，其中N05007两帧复核为有车但整序列rejected。",
+  "annotations": 50,
+  "accepted_annotations": 37,
+  "confirmed_annotations": 27,
+  "corrected_annotations": 10,
+  "rejected_annotations": 13,
+  "cars": 35,
+  "buses": 1,
+  "trucks": 1,
+  "uncertain": 30,
+  "uncertain_confirmed": 8,
+  "uncertain_corrected": 10,
+  "uncertain_rejected": 12,
+  "vehicle_sequences": 5,
+  "no_vehicle_sequences": 3,
+  "road_negative_sequences": 1,
+  "non_road_negative_sequences": 2,
+  "road_negative_target": 5,
+  "road_negative_gap": 4,
+  "road_negative_sequences_detail": [
+    {
+      "official_sequence_id": "N04042",
+      "split": "development",
+      "frames": 3,
+      "note": "唯一道路负序列；画面很暗，无车置信度中等，未降低标准。"
+    }
+  ],
+  "known_data_gap": "道路负序列目标5个，目前仅1个，缺口4个；未用有车图或步道图充数。",
+  "development_independent_overlap": [],
+  "day14_overlap": {
+    "development": [],
+    "independent": []
+  },
+  "hash_checks": {
+    "images": [
+      {
+        "image_id": "day15_N04042_0000",
+        "path": "01_项目源库_整合版/results/bench/night_road_next10/day15_release/night_sequences/raw_frames/day15_N04042_0000.jpg",
+        "expected_sha256": "63eedd0a981c8e83fd614d2c863b8f31d0f19f9d34d5d27c731ec6257780aa03",
+        "actual_sha256": "63eedd0a981c8e83fd614d2c863b8f31d0f19f9d34d5d27c731ec6257780aa03",
+        "width": 1280,
+        "height": 720,
+        "passed": true
+      },
+      {
+        "image_id": "day15_N04042_2000",
+        "path": "01_项目源库_整合版/results/bench/night_road_next10/day15_release/night_sequences/raw_frames/day15_N04042_2000.jpg",
+        "expected_sha256": "ab53e7137d55b92761faaa5aa02998b0cabe55cd3e5f1b9a7bc132daa9faf85d",
+        "actual_sha256": "ab53e7137d55b92761faaa5aa02998b0cabe55cd3e5f1b9a7bc132daa9faf85d",
+        "width": 1280,
+        "height": 720,
+        "passed": true
+      },
+      {
+        "image_id": "day15_N04042_4000",
+        "path": "01_项目源库_整合版/results/bench/night_road_next10/day15_release/night_sequences/raw_frames/day15_N04042_4000.jpg",
+        "expected_sha256": "f8dc6a80faa02b3ef9fd176f1b96747a6228e13e7e2e17da0749e576c6fbf006",
+        "actual_sha256": "f8dc6a80faa02b3ef9fd176f1b96747a6228e13e7e2e17da0749e576c6fbf006",
+        "width": 1280,
+        "height": 720,
+        "passed": true
+      },
+      {
+        "image_id": "day15_N04014_0000",
+        "path": "01_项目源库_整合版/results/bench/night_road_next10/day15_release/night_sequences/raw_frames/day15_N04014_0000.jpg",
+        "expected_sha256": "2d5c3a39ddc8ac237c82f58feae8056837cb5c1db944201f69cfcadb154738db",
+        "actual_sha256": "2d5c3a39ddc8ac237c82f58feae8056837cb5c1db944201f69cfcadb154738db",
+        "width": 1280,
+        "height": 720,
+        "passed": true
+      },
+      {
+        "image_id": "day15_N04014_2000",
+        "path": "01_项目源库_整合版/results/bench/night_road_next10/day15_release/night_sequences/raw_frames/day15_N04014_2000.jpg",
+        "expected_sha256": "d31d28cfde3e0be306808f4b2d9500189affb2c556e743424257ad1cbb890fe8",
+        "actual_sha256": "d31d28cfde3e0be306808f4b2d9500189affb2c556e743424257ad1cbb890fe8",
+        "width": 1280,
+        "height": 720,
+        "passed": true
+      },
+      {
+        "image_id": "day15_N04014_4000",
+        "path": "01_项目源库_整合版/results/bench/night_road_next10/day15_release/night_sequences/raw_frames/day15_N04014_4000.jpg",
+        "expected_sha256": "7c8ece824474c31cf00453ddd83ecf53be6fb08469533d7558ea5cea373eba43",
+        "actual_sha256": "7c8ece824474c31cf00453ddd83ecf53be6fb08469533d7558ea5cea373eba43",
+        "width": 1280,
+        "height": 720,
+        "passed": true
+      },
+      {
+        "image_id": "day15_N05007_0000",
+        "path": "01_项目源库_整合版/results/bench/night_road_next10/day15_release/night_sequences/raw_frames/day15_N05007_0000.jpg",
+        "expected_sha256": "c59a065cf438f043c2c64d02c41c2b4f658230cc69a3cce11e4d18e27841b532",
+        "actual_sha256": "c59a065cf438f043c2c64d02c41c2b4f658230cc69a3cce11e4d18e27841b532",
+        "width": 1280,
+        "height": 720,
+        "passed": true
+      },
+      {
+        "image_id": "day15_N05007_2000",
+        "path": "01_项目源库_整合版/results/bench/night_road_next10/day15_release/night_sequences/raw_frames/day15_N05007_2000.jpg",
+        "expected_sha256": "f9049e7086f7029a3951ae682c507067eb6e14719b41be2b872d0935b2639204",
+        "actual_sha256": "f9049e7086f7029a3951ae682c507067eb6e14719b41be2b872d0935b2639204",
+        "width": 1280,
+        "height": 720,
+        "passed": true
+      },
+      {
+        "image_id": "day15_N04043_0000",
+        "path": "01_项目源库_整合版/results/bench/night_road_next10/day15_release/night_sequences/raw_frames/day15_N04043_0000.jpg",
+        "expected_sha256": "1b239a074035c689bf3beac3cdde1a4f8177513bcc400e8eae10fba58644808c",
+        "actual_sha256": "1b239a074035c689bf3beac3cdde1a4f8177513bcc400e8eae10fba58644808c",
+        "width": 1280,
+        "height": 720,
+        "passed": true
+      },
+      {
+        "image_id": "day15_N04043_2000",
+        "path": "01_项目源库_整合版/results/bench/night_road_next10/day15_release/night_sequences/raw_frames/day15_N04043_2000.jpg",
+        "expected_sha256": "1403a45e2e2462fbd64333553c8b3b3e95505ff5498137f1816594b4abca695f",
+        "actual_sha256": "1403a45e2e2462fbd64333553c8b3b3e95505ff5498137f1816594b4abca695f",
+        "width": 1280,
+        "height": 720,
+        "passed": true
+      },
+      {
+        "image_id": "day15_N02044_0000",
+        "path": "01_项目源库_整合版/results/bench/night_road_next10/day15_release/night_sequences/raw_frames/day15_N02044_0000.jpg",
+        "expected_sha256": "8ca7bd4081297552c2b08bcd4c58dfe1e28674a71831613ed8831c4a3bbe4229",
+        "actual_sha256": "8ca7bd4081297552c2b08bcd4c58dfe1e28674a71831613ed8831c4a3bbe4229",
+        "width": 1280,
+        "height": 720,
+        "passed": true
+      },
+      {
+        "image_id": "day15_N02044_2000",
+        "path": "01_项目源库_整合版/results/bench/night_road_next10/day15_release/night_sequences/raw_frames/day15_N02044_2000.jpg",
+        "expected_sha256": "8b4f635e9759e1a93bde5f208b3e2af827b981b2973533870d227f5fa09b8d08",
+        "actual_sha256": "8b4f635e9759e1a93bde5f208b3e2af827b981b2973533870d227f5fa09b8d08",
+        "width": 1280,
+        "height": 720,
+        "passed": true
+      },
+      {
+        "image_id": "day15_N08003_0000",
+        "path": "01_项目源库_整合版/results/bench/night_road_next10/day15_release/night_sequences/raw_frames/day15_N08003_0000.jpg",
+        "expected_sha256": "37b2db17a91d0705d76d477511c42ba30efdcecc77e0699ea1c1e3068f02f3ce",
+        "actual_sha256": "37b2db17a91d0705d76d477511c42ba30efdcecc77e0699ea1c1e3068f02f3ce",
+        "width": 1280,
+        "height": 720,
+        "passed": true
+      },
+      {
+        "image_id": "day15_N08003_2000",
+        "path": "01_项目源库_整合版/results/bench/night_road_next10/day15_release/night_sequences/raw_frames/day15_N08003_2000.jpg",
+        "expected_sha256": "c0bdc37aa48e61a96040c7b4be9946d043776704f154ce69c259da1c9e67495d",
+        "actual_sha256": "c0bdc37aa48e61a96040c7b4be9946d043776704f154ce69c259da1c9e67495d",
+        "width": 1280,
+        "height": 720,
+        "passed": true
+      },
+      {
+        "image_id": "day15_N08019_0000",
+        "path": "01_项目源库_整合版/results/bench/night_road_next10/day15_release/night_sequences/raw_frames/day15_N08019_0000.jpg",
+        "expected_sha256": "907ea399582c3546966ee3d1ab6609262439b176a3dfe5d903397d2a6a264fd4",
+        "actual_sha256": "907ea399582c3546966ee3d1ab6609262439b176a3dfe5d903397d2a6a264fd4",
+        "width": 1280,
+        "height": 720,
+        "passed": true
+      },
+      {
+        "image_id": "day15_N08019_1000",
+        "path": "01_项目源库_整合版/results/bench/night_road_next10/day15_release/night_sequences/raw_frames/day15_N08019_1000.jpg",
+        "expected_sha256": "50f4dad8f872280402d65411a51bd0e25a74aac2c34c15995299bbdee4c391ed",
+        "actual_sha256": "50f4dad8f872280402d65411a51bd0e25a74aac2c34c15995299bbdee4c391ed",
+        "width": 1280,
+        "height": 720,
+        "passed": true
+      },
+      {
+        "image_id": "day15_N09001_1000",
+        "path": "01_项目源库_整合版/results/bench/night_road_next10/day15_release/night_sequences/raw_frames/day15_N09001_1000.jpg",
+        "expected_sha256": "a4d83701eb2c059df37f7a3685c9a8abbc22d6f629ca832285ceadfc6c768d0c",
+        "actual_sha256": "a4d83701eb2c059df37f7a3685c9a8abbc22d6f629ca832285ceadfc6c768d0c",
+        "width": 1280,
+        "height": 720,
+        "passed": true
+      },
+      {
+        "image_id": "day15_N09001_2000",
+        "path": "01_项目源库_整合版/results/bench/night_road_next10/day15_release/night_sequences/raw_frames/day15_N09001_2000.jpg",
+        "expected_sha256": "31f8fddf499525f96718850f4b6aefe34f786e4676c89bf31afda2f28b375109",
+        "actual_sha256": "31f8fddf499525f96718850f4b6aefe34f786e4676c89bf31afda2f28b375109",
+        "width": 1280,
+        "height": 720,
+        "passed": true
+      },
+      {
+        "image_id": "day15_N02054_1000",
+        "path": "01_项目源库_整合版/results/bench/night_road_next10/day15_release/night_sequences/raw_frames/day15_N02054_1000.jpg",
+        "expected_sha256": "57b95cb090a4822217656a2867b7c5353f5e7d6b1187b7aa68611f9d9cb805ce",
+        "actual_sha256": "57b95cb090a4822217656a2867b7c5353f5e7d6b1187b7aa68611f9d9cb805ce",
+        "width": 1280,
+        "height": 720,
+        "passed": true
+      },
+      {
+        "image_id": "day15_N02054_3000",
+        "path": "01_项目源库_整合版/results/bench/night_road_next10/day15_release/night_sequences/raw_frames/day15_N02054_3000.jpg",
+        "expected_sha256": "c14f5bf61886a8b69189dd08dca1ed5e84f11ff1ba986cf4f806872b53f0aee8",
+        "actual_sha256": "c14f5bf61886a8b69189dd08dca1ed5e84f11ff1ba986cf4f806872b53f0aee8",
+        "width": 1280,
+        "height": 720,
+        "passed": true
+      }
+    ],
+    "clips": [
+      {
+        "clip": "01255_NAT2021_test_N04042_0.mp4",
+        "path": "01_项目源库_整合版/results/bench/night_road_next10/day15_release/night_sequences/raw_videos/01255_NAT2021_test_N04042_0.mp4",
+        "expected_sha256": "2e0165e2aaf7a0a10df645c27c892f4145f4914f0e0551b9f5fb645de07b0857",
+        "actual_sha256": "2e0165e2aaf7a0a10df645c27c892f4145f4914f0e0551b9f5fb645de07b0857",
+        "bytes": 1543144,
+        "passed": true
+      },
+      {
+        "clip": "01170_NAT2021_test_N04014_0.mp4",
+        "path": "01_项目源库_整合版/results/bench/night_road_next10/day15_release/night_sequences/raw_videos/01170_NAT2021_test_N04014_0.mp4",
+        "expected_sha256": "7868888d6c45d306ae218fcdb038e5b475e819103339447b1e651aae3b395f52",
+        "actual_sha256": "7868888d6c45d306ae218fcdb038e5b475e819103339447b1e651aae3b395f52",
+        "bytes": 1831410,
+        "passed": true
+      },
+      {
+        "clip": "01298_NAT2021_test_N05007_3.mp4",
+        "path": "03_开发复现/第14天航拍样本_20261208/raw_videos/01298_NAT2021_test_N05007_3.mp4",
+        "expected_sha256": "fdf48e37deadd89e82a3a571292118abdd6d3c5c66a8f63ac6b472b5496aa8aa",
+        "actual_sha256": "fdf48e37deadd89e82a3a571292118abdd6d3c5c66a8f63ac6b472b5496aa8aa",
+        "bytes": 2662575,
+        "passed": true
+      },
+      {
+        "clip": "01257_NAT2021_test_N04043_0.mp4",
+        "path": "01_项目源库_整合版/results/bench/night_road_next10/day15_release/night_sequences/raw_videos/01257_NAT2021_test_N04043_0.mp4",
+        "expected_sha256": "44632f785bb01b92f9fd6fefcc663d40aae77ec2da1519a3066364af36cc94c5",
+        "actual_sha256": "44632f785bb01b92f9fd6fefcc663d40aae77ec2da1519a3066364af36cc94c5",
+        "bytes": 4236421,
+        "passed": true
+      },
+      {
+        "clip": "01063_NAT2021_test_N02044_0.mp4",
+        "path": "03_开发复现/第14天航拍样本_20261208/raw_videos/01063_NAT2021_test_N02044_0.mp4",
+        "expected_sha256": "27e508aadd15b7249c7940c11854ae199d852c1d10108373b44fe426f3a9f1bc",
+        "actual_sha256": "27e508aadd15b7249c7940c11854ae199d852c1d10108373b44fe426f3a9f1bc",
+        "bytes": 5540568,
+        "passed": true
+      },
+      {
+        "clip": "01313_NAT2021_test_N08003_0.mp4",
+        "path": "03_开发复现/第14天航拍样本_20261208/raw_videos/01313_NAT2021_test_N08003_0.mp4",
+        "expected_sha256": "a28d4609dc30ad499a29240bbe5bd9ae47cc3be92fe337012a9725dde2ba45b1",
+        "actual_sha256": "a28d4609dc30ad499a29240bbe5bd9ae47cc3be92fe337012a9725dde2ba45b1",
+        "bytes": 3394965,
+        "passed": true
+      },
+      {
+        "clip": "01354_NAT2021_test_N08019_0.mp4",
+        "path": "03_开发复现/第14天航拍样本_20261208/raw_videos/01354_NAT2021_test_N08019_0.mp4",
+        "expected_sha256": "274779e7a3a9757a89d48ca6d872a652eee124f6f7b1548e60b600f7f2cd9943",
+        "actual_sha256": "274779e7a3a9757a89d48ca6d872a652eee124f6f7b1548e60b600f7f2cd9943",
+        "bytes": 4158653,
+        "passed": true
+      },
+      {
+        "clip": "01376_NAT2021_test_N09001_1.mp4",
+        "path": "03_开发复现/第14天航拍样本_20261208/raw_videos/01376_NAT2021_test_N09001_1.mp4",
+        "expected_sha256": "f5543317b5bff3a951ed8c5e5cd44f3d077d758b913a52072e4d55a63df5f589",
+        "actual_sha256": "f5543317b5bff3a951ed8c5e5cd44f3d077d758b913a52072e4d55a63df5f589",
+        "bytes": 2680715,
+        "passed": true
+      },
+      {
+        "clip": "01080_NAT2021_test_N02054_1.mp4",
+        "path": "03_开发复现/第14天航拍样本_20261208/raw_videos/01080_NAT2021_test_N02054_1.mp4",
+        "expected_sha256": "96a6772d2db2a130cee2a5a866a0afd45301681a840a18c65585df57e6a69c2c",
+        "actual_sha256": "96a6772d2db2a130cee2a5a866a0afd45301681a840a18c65585df57e6a69c2c",
+        "bytes": 1701058,
+        "passed": true
+      }
+    ],
+    "all_passed": true
+  },
+  "boundary_checks": {
+    "accepted_annotations": 37,
+    "all_passed": true,
+    "failures": []
+  },
+  "sequence_leakage_check": {
+    "all_passed": true,
+    "development_independent": [],
+    "development_day14": [],
+    "independent_day14": []
+  },
+  "second_review_complete": true,
+  "first_round_files_modified": false,
+  "outputs": [
+    "second_review.csv",
+    "annotations_reviewed.csv",
+    "frames_reviewed.csv",
+    "selection_reviewed.json",
+    "review_with_second",
+    "review_summary.json"
+  ]
+}

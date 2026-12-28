@@ -1,0 +1,553 @@
+{
+  "schema": "epv32.tflite_bridge.v1",
+  "compiler_pipeline": "tflite-subgraph-v1 (TfLiteAffineQuantization) -> AutoTile IR -> Search + 20-VRF Zero-Spill RegAlloc -> GCC RV32IM_EPV -> Golden ISS",
+  "supported_operators": [
+    "CONV_2D",
+    "CONV_1D",
+    "DEPTHWISE_CONV_2D",
+    "MAX_POOL_2D",
+    "RELU",
+    "FULLY_CONNECTED",
+    "BITNET_TERNARY_FC"
+  ],
+  "subgraphs_compiled_and_verified": 4,
+  "total_samples_executed_on_iss": 11,
+  "total_spills": 0,
+  "total_mismatches": 0,
+  "all_passed": true,
+  "reports": [
+    {
+      "subgraph": "cifar8_int8",
+      "input_shape": [
+        8,
+        8,
+        16
+      ],
+      "output_shape": [
+        10
+      ],
+      "has_bitnet_ternary_head": false,
+      "operators": [
+        "CONV_2D",
+        "RELU",
+        "CONV_2D",
+        "RELU",
+        "MAX_POOL_2D",
+        "FULLY_CONNECTED"
+      ],
+      "tflm_schedules": [
+        {
+          "layer": "conv1",
+          "op_code": "CONV_2D",
+          "epv_insn": "EPV.VREQ4",
+          "vcfg_hex": "0x00030007",
+          "right_shift": 7,
+          "output_offset": 0
+        },
+        {
+          "layer": "conv2",
+          "op_code": "CONV_2D",
+          "epv_insn": "EPV.VREQ4",
+          "vcfg_hex": "0x00030006",
+          "right_shift": 6,
+          "output_offset": 0
+        },
+        {
+          "layer": "fc",
+          "op_code": "FULLY_CONNECTED",
+          "epv_insn": "EPV.VREQ4",
+          "vcfg_hex": "0x00030007",
+          "right_shift": 7,
+          "output_offset": 0
+        }
+      ],
+      "autotile_selected": {
+        "conv1": {
+          "spatial_tile": 1,
+          "oc_tile": 16,
+          "lane_pack": "vmac16",
+          "loop_order": "k_ic_oc",
+          "weight_reuse": false
+        },
+        "relu1": {
+          "spatial_tile": 1,
+          "oc_tile": 4,
+          "lane_pack": "nhwc16",
+          "loop_order": "k_ic_oc",
+          "weight_reuse": false
+        },
+        "conv2": {
+          "spatial_tile": 1,
+          "oc_tile": 16,
+          "lane_pack": "vmac16",
+          "loop_order": "k_ic_oc",
+          "weight_reuse": false
+        },
+        "relu2": {
+          "spatial_tile": 1,
+          "oc_tile": 4,
+          "lane_pack": "nhwc16",
+          "loop_order": "k_ic_oc",
+          "weight_reuse": false
+        },
+        "pool": {
+          "spatial_tile": 1,
+          "oc_tile": 4,
+          "lane_pack": "nhwc16",
+          "loop_order": "k_ic_oc",
+          "weight_reuse": false
+        },
+        "fc": {
+          "spatial_tile": 1,
+          "oc_tile": 8,
+          "lane_pack": "nhwc16",
+          "loop_order": "k_ic_oc",
+          "weight_reuse": false
+        }
+      },
+      "regalloc": {
+        "vrf_regs": 20,
+        "total_spills": 0,
+        "total_reloads": 0,
+        "max_live": 6
+      },
+      "binary_bytes": 12240,
+      "binary_sha256": "5c051401f783a6662fb73d7ed3b30b59f9ea94d46615cabdeca628a58555ce1c",
+      "iss_halt_reason": "commit",
+      "iss_exit_code": 0,
+      "samples_executed": 4,
+      "iss_cycles_total": 327468,
+      "iss_instret_total": 204764,
+      "epv_insns_retired": {
+        "CFG": 12,
+        "LVB": 31960,
+        "MVX": 7488,
+        "VMAC4": 29952,
+        "VREQ4": 844,
+        "SVB": 1056,
+        "VRELU8": 208,
+        "VMAX8": 60,
+        "VDOT8": 40
+      },
+      "iss_vs_reference_mismatches": 0,
+      "sample0_logits": [
+        -19,
+        -13,
+        -5,
+        17,
+        -9,
+        13,
+        -5,
+        -24,
+        -20,
+        -22
+      ],
+      "expected_sample0_logits": [
+        -19,
+        -13,
+        -5,
+        17,
+        -9,
+        13,
+        -5,
+        -24,
+        -20,
+        -22
+      ],
+      "passed": true
+    },
+    {
+      "subgraph": "vehicle_selected_12x12_int8",
+      "input_shape": [
+        12,
+        12,
+        16
+      ],
+      "output_shape": [
+        10
+      ],
+      "has_bitnet_ternary_head": false,
+      "operators": [
+        "CONV_2D",
+        "RELU",
+        "CONV_2D",
+        "RELU",
+        "MAX_POOL_2D",
+        "FULLY_CONNECTED"
+      ],
+      "tflm_schedules": [
+        {
+          "layer": "conv1",
+          "op_code": "CONV_2D",
+          "epv_insn": "EPV.VREQ4",
+          "vcfg_hex": "0x00030008",
+          "right_shift": 8,
+          "output_offset": 0
+        },
+        {
+          "layer": "conv2",
+          "op_code": "CONV_2D",
+          "epv_insn": "EPV.VREQ4",
+          "vcfg_hex": "0x00030006",
+          "right_shift": 6,
+          "output_offset": 0
+        },
+        {
+          "layer": "fc",
+          "op_code": "FULLY_CONNECTED",
+          "epv_insn": "EPV.VREQ4",
+          "vcfg_hex": "0x00030007",
+          "right_shift": 7,
+          "output_offset": 0
+        }
+      ],
+      "autotile_selected": {
+        "conv1": {
+          "spatial_tile": 1,
+          "oc_tile": 16,
+          "lane_pack": "vmac16",
+          "loop_order": "k_ic_oc",
+          "weight_reuse": false
+        },
+        "relu1": {
+          "spatial_tile": 1,
+          "oc_tile": 4,
+          "lane_pack": "nhwc16",
+          "loop_order": "k_ic_oc",
+          "weight_reuse": false
+        },
+        "conv2": {
+          "spatial_tile": 1,
+          "oc_tile": 16,
+          "lane_pack": "vmac16",
+          "loop_order": "k_ic_oc",
+          "weight_reuse": false
+        },
+        "relu2": {
+          "spatial_tile": 1,
+          "oc_tile": 4,
+          "lane_pack": "nhwc16",
+          "loop_order": "k_ic_oc",
+          "weight_reuse": false
+        },
+        "pool": {
+          "spatial_tile": 1,
+          "oc_tile": 4,
+          "lane_pack": "nhwc16",
+          "loop_order": "k_ic_oc",
+          "weight_reuse": false
+        },
+        "fc": {
+          "spatial_tile": 1,
+          "oc_tile": 8,
+          "lane_pack": "nhwc16",
+          "loop_order": "k_ic_oc",
+          "weight_reuse": false
+        }
+      },
+      "regalloc": {
+        "vrf_regs": 20,
+        "total_spills": 0,
+        "total_reloads": 0,
+        "max_live": 6
+      },
+      "binary_bytes": 13328,
+      "binary_sha256": "79447325278853c1d291059f330051df78df2bc5a03c78995444bc246f5e0449",
+      "iss_halt_reason": "commit",
+      "iss_exit_code": 0,
+      "samples_executed": 2,
+      "iss_cycles_total": 508240,
+      "iss_instret_total": 315652,
+      "epv_insns_retired": {
+        "CFG": 6,
+        "LVB": 50348,
+        "MVX": 11808,
+        "VMAC4": 47232,
+        "VREQ4": 1318,
+        "SVB": 1648,
+        "VRELU8": 328,
+        "VMAX8": 126,
+        "VDOT8": 20
+      },
+      "iss_vs_reference_mismatches": 0,
+      "sample0_logits": [
+        -11,
+        -24,
+        7,
+        -12,
+        17,
+        -6,
+        -8,
+        19,
+        -55,
+        -23
+      ],
+      "expected_sample0_logits": [
+        -11,
+        -24,
+        7,
+        -12,
+        17,
+        -6,
+        -8,
+        19,
+        -55,
+        -23
+      ],
+      "passed": true
+    },
+    {
+      "subgraph": "cifar8_hybrid_bitnet_vdot2t",
+      "input_shape": [
+        8,
+        8,
+        16
+      ],
+      "output_shape": [
+        12,
+        12,
+        12
+      ],
+      "has_bitnet_ternary_head": true,
+      "operators": [
+        "CONV_2D",
+        "RELU",
+        "CONV_2D",
+        "RELU",
+        "bitnet_fc_vdot2t"
+      ],
+      "tflm_schedules": [
+        {
+          "layer": "conv1",
+          "op_code": "CONV_2D",
+          "epv_insn": "EPV.VREQ4",
+          "vcfg_hex": "0x00030007",
+          "right_shift": 7,
+          "output_offset": 0
+        },
+        {
+          "layer": "conv2",
+          "op_code": "CONV_2D",
+          "epv_insn": "EPV.VREQ4",
+          "vcfg_hex": "0x00030006",
+          "right_shift": 6,
+          "output_offset": 0
+        },
+        {
+          "layer": "bitnet_fc_vdot2t",
+          "op_code": "BITNET_TERNARY_FC",
+          "epv_insn": "EPV.VDOT2T + EPV.VREQ4",
+          "vcfg_hex": "0x00030001",
+          "right_shift": 1,
+          "output_offset": 0
+        }
+      ],
+      "autotile_selected": {
+        "conv1": {
+          "spatial_tile": 1,
+          "oc_tile": 16,
+          "lane_pack": "vmac16",
+          "loop_order": "k_ic_oc",
+          "weight_reuse": false
+        },
+        "relu1": {
+          "spatial_tile": 1,
+          "oc_tile": 4,
+          "lane_pack": "nhwc16",
+          "loop_order": "k_ic_oc",
+          "weight_reuse": false
+        },
+        "conv2": {
+          "spatial_tile": 1,
+          "oc_tile": 16,
+          "lane_pack": "vmac16",
+          "loop_order": "k_ic_oc",
+          "weight_reuse": false
+        },
+        "relu2": {
+          "spatial_tile": 1,
+          "oc_tile": 4,
+          "lane_pack": "nhwc16",
+          "loop_order": "k_ic_oc",
+          "weight_reuse": false
+        }
+      },
+      "regalloc": {
+        "vrf_regs": 20,
+        "total_spills": 0,
+        "total_reloads": 0,
+        "max_live": 6
+      },
+      "binary_bytes": 10256,
+      "binary_sha256": "5f6f2a3993a3c8c3376d34de205644f69608da503ac5ed6aebdadf57b5aec2b9",
+      "iss_halt_reason": "commit",
+      "iss_exit_code": 0,
+      "samples_executed": 2,
+      "iss_cycles_total": 170649,
+      "iss_instret_total": 107353,
+      "epv_insns_retired": {
+        "CFG": 6,
+        "LVB": 15956,
+        "MVX": 3744,
+        "VMAC4": 14976,
+        "VREQ4": 422,
+        "SVB": 526,
+        "VRELU8": 104,
+        "VDOT2T": 24
+      },
+      "iss_vs_reference_mismatches": 0,
+      "sample0_logits": [
+        -15,
+        -10,
+        -10,
+        8,
+        -15,
+        14,
+        -31,
+        -30,
+        -17,
+        -25,
+        -128,
+        -128
+      ],
+      "expected_sample0_logits": [
+        -15,
+        -10,
+        -10,
+        8,
+        -15,
+        14,
+        -31,
+        -30,
+        -17,
+        -25,
+        -128,
+        -128
+      ],
+      "passed": true
+    },
+    {
+      "subgraph": "kws_conv1d_int8",
+      "input_shape": [
+        13,
+        3
+      ],
+      "output_shape": [
+        3
+      ],
+      "has_bitnet_ternary_head": false,
+      "operators": [
+        "CONV_1D",
+        "RELU",
+        "MAX_POOL_2D",
+        "CONV_1D",
+        "RELU",
+        "FULLY_CONNECTED"
+      ],
+      "tflm_schedules": [
+        {
+          "layer": "conv1d_1",
+          "op_code": "CONV_1D",
+          "epv_insn": "EPV.VREQ4",
+          "vcfg_hex": "0x0003fe04",
+          "right_shift": 4,
+          "output_offset": -2
+        },
+        {
+          "layer": "conv1d_2",
+          "op_code": "CONV_1D",
+          "epv_insn": "EPV.VREQ4",
+          "vcfg_hex": "0x00030103",
+          "right_shift": 3,
+          "output_offset": 1
+        },
+        {
+          "layer": "fc",
+          "op_code": "FULLY_CONNECTED",
+          "epv_insn": "EPV.VREQ4",
+          "vcfg_hex": "0x0003ff04",
+          "right_shift": 4,
+          "output_offset": -1
+        }
+      ],
+      "autotile_selected": {
+        "conv1d_1": {
+          "spatial_tile": 8,
+          "oc_tile": 8,
+          "lane_pack": "nhwc16",
+          "loop_order": "k_ic_oc",
+          "weight_reuse": true
+        },
+        "relu1": {
+          "spatial_tile": 1,
+          "oc_tile": 4,
+          "lane_pack": "nhwc16",
+          "loop_order": "k_ic_oc",
+          "weight_reuse": false
+        },
+        "pool1": {
+          "spatial_tile": 1,
+          "oc_tile": 4,
+          "lane_pack": "nhwc16",
+          "loop_order": "k_ic_oc",
+          "weight_reuse": false
+        },
+        "conv1d_2": {
+          "spatial_tile": 4,
+          "oc_tile": 8,
+          "lane_pack": "nhwc16",
+          "loop_order": "k_ic_oc",
+          "weight_reuse": true
+        },
+        "relu2": {
+          "spatial_tile": 1,
+          "oc_tile": 4,
+          "lane_pack": "nhwc16",
+          "loop_order": "k_ic_oc",
+          "weight_reuse": false
+        },
+        "fc": {
+          "spatial_tile": 1,
+          "oc_tile": 4,
+          "lane_pack": "nhwc16",
+          "loop_order": "k_ic_oc",
+          "weight_reuse": false
+        }
+      },
+      "regalloc": {
+        "vrf_regs": 20,
+        "total_spills": 0,
+        "total_reloads": 0,
+        "max_live": 3
+      },
+      "binary_bytes": 4389,
+      "binary_sha256": "63dfac6deda855c4a7b7a654e1b932ce6bfb2731e0c54db3c153d25eabc38d09",
+      "iss_halt_reason": "commit",
+      "iss_exit_code": 0,
+      "samples_executed": 3,
+      "iss_cycles_total": 37728,
+      "iss_instret_total": 29856,
+      "epv_insns_retired": {
+        "CFG": 9,
+        "LVB": 1221,
+        "VDOT8": 783,
+        "VREQ4": 105,
+        "SVB": 174,
+        "VRELU8": 51,
+        "VMAX8": 18
+      },
+      "iss_vs_reference_mismatches": 0,
+      "sample0_logits": [
+        -1,
+        -1,
+        -1
+      ],
+      "expected_sample0_logits": [
+        -1,
+        -1,
+        -1
+      ],
+      "passed": true
+    }
+  ]
+}

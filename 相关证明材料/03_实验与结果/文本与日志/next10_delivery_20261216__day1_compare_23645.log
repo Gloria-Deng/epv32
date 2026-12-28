@@ -1,0 +1,111 @@
+{
+  "reference_file": "E:\\codexproject\\epv32_20vrf_next10\\day1_reference\\image12.csv",
+  "candidate_file": "E:\\codexproject\\epv32_20vrf_next10\\day1_original_23645.csv",
+  "rows": 23645,
+  "identical_columns": 38,
+  "mismatch_count": 0,
+  "first_mismatches": [],
+  "reference": {
+    "rows": 23645,
+    "reference_conv1_cycles": {
+      "mean": 16305.0,
+      "p95": 16305.0,
+      "min": 16305,
+      "max": 16305
+    },
+    "reference_conv2_cycles": {
+      "mean": 19227.0,
+      "p95": 19227.0,
+      "min": 19227,
+      "max": 19227
+    },
+    "reference_pool_fc_cycles": {
+      "mean": 3820.0,
+      "p95": 3820.0,
+      "min": 3820,
+      "max": 3820
+    },
+    "reference_image_cycles": {
+      "mean": 39784.579277,
+      "p95": 39789.0,
+      "min": 39771,
+      "max": 39791
+    },
+    "reference_correct": 12863,
+    "reference_mirror_rows": 0
+  },
+  "candidate": {
+    "rows": 23645,
+    "candidate_conv1_cycles": {
+      "mean": 16305.0,
+      "p95": 16305.0,
+      "min": 16305,
+      "max": 16305
+    },
+    "candidate_conv2_cycles": {
+      "mean": 19227.0,
+      "p95": 19227.0,
+      "min": 19227,
+      "max": 19227
+    },
+    "candidate_pool_fc_cycles": {
+      "mean": 3820.0,
+      "p95": 3820.0,
+      "min": 3820,
+      "max": 3820
+    },
+    "candidate_image_cycles": {
+      "mean": 39784.579277,
+      "p95": 39789.0,
+      "min": 39771,
+      "max": 39791
+    },
+    "candidate_correct": 12863,
+    "candidate_mirror_rows": 0
+  },
+  "cycle_changes": {
+    "conv1_cycles": {
+      "mean_delta": 0.0,
+      "mean_percent": 0.0,
+      "p95_delta": 0.0,
+      "rows_improved": 0,
+      "rows_equal": 23645,
+      "rows_regressed": 0,
+      "max_row_regression": 0
+    },
+    "conv2_cycles": {
+      "mean_delta": 0.0,
+      "mean_percent": 0.0,
+      "p95_delta": 0.0,
+      "rows_improved": 0,
+      "rows_equal": 23645,
+      "rows_regressed": 0,
+      "max_row_regression": 0
+    },
+    "pool_fc_cycles": {
+      "mean_delta": 0.0,
+      "mean_percent": 0.0,
+      "p95_delta": 0.0,
+      "rows_improved": 0,
+      "rows_equal": 23645,
+      "rows_regressed": 0,
+      "max_row_regression": 0
+    },
+    "image_cycles": {
+      "mean_delta": 0.0,
+      "mean_percent": 0.0,
+      "p95_delta": 0.0,
+      "rows_improved": 0,
+      "rows_equal": 23645,
+      "rows_regressed": 0,
+      "max_row_regression": 0
+    }
+  },
+  "first_regression_rows": {
+    "conv1_cycles": [],
+    "conv2_cycles": [],
+    "pool_fc_cycles": [],
+    "image_cycles": []
+  },
+  "all_38_identical": true
+}

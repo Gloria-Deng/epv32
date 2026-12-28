@@ -1,0 +1,15 @@
+{
+  "audio_seconds": 1225.0,
+  "negative_seconds": 1033.0,
+  "windows": 4897,
+  "hop_ms": 250,
+  "target_clips": 64,
+  "target_hits": 36,
+  "negative_triggers": 5,
+  "negative_triggers_per_hour": 17.424975798644724,
+  "mixed_unmatched_triggers": 0,
+  "median_detection_from_clip_start_ms": 1000.0,
+  "median_epv_cycles": 38819.0,
+  "median_host_window_ms": 12.776,
+  "p95_host_window_ms": 13.809599999999998
+}

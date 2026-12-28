@@ -1,0 +1,14 @@
+GenericBrowser E:/codexproject/epv32dec12/u4/.venv/Scripts/python.exe ['E:/codexproject/epv32dec12/openurl.py', '%s']
+
+startup http://127.0.0.1:8768/ python [(33356, 'E:\\codexproject\\epv32dec12\\u4\\.venv\\Scripts\\python.exe'), (4860, 'C:\\Users\\lenovo\\AppData\\Local\\Programs\\Python\\Python311\\python.exe')]
+connected 本机 INT8 False None
+builtin00 3 False None None
+upload00 3 False None None
+down 0 False None None
+return00 3 False None None
+road0 2 False None None
+repeat0 2 False None None
+road3 3 False None None
+repeat3 3 False None None
+truth3 3 False None None
+stopped owned server 40184

@@ -1,0 +1,307 @@
+baseline RESULTS 13125 21715 3846 3420861719 3367549388 9505 4097 0 39058 3473431 4291559398 4290379724 4291362744 2424865 weight_words=2304 weight_events=576 active_cycles=21583 stall_cycles=6295 commit_cycles=15288
+candidate RESULTS 13125 92399 3846 994476160 2832492722 32941 8705 0 109740 4286644096 3866694 6881202 4289265620 4286644141 weight_words=1152 weight_events=288 active_cycles=83928 stall_cycles=51671 commit_cycles=32257
+[
+  {
+    "name": "conv1_output",
+    "shape": [
+      10,
+      10,
+      16
+    ],
+    "compared": 1600,
+    "different": 0,
+    "equal": true
+  },
+  {
+    "name": "conv2_accumulator",
+    "shape": [
+      4,
+      8,
+      8,
+      4
+    ],
+    "compared": 512,
+    "different": 32,
+    "equal": false,
+    "first": {
+      "flat_index": 64,
+      "position": [
+        0,
+        2,
+        0
+      ],
+      "channel": 0,
+      "baseline": -1341,
+      "candidate": -1647585910,
+      "delta": -1647584569
+    },
+    "first_10": [
+      {
+        "flat_index": 64,
+        "baseline": -1341,
+        "candidate": -1647585910
+      },
+      {
+        "flat_index": 65,
+        "baseline": -946,
+        "candidate": 83871820
+      },
+      {
+        "flat_index": 66,
+        "baseline": -244,
+        "candidate": -481391298
+      },
+      {
+        "flat_index": 67,
+        "baseline": -2653,
+        "candidate": 522379185
+      },
+      {
+        "flat_index": 124,
+        "baseline": 865,
+        "candidate": 32430095
+      },
+      {
+        "flat_index": 125,
+        "baseline": -473,
+        "candidate": 220135106
+      },
+      {
+        "flat_index": 126,
+        "baseline": -3377,
+        "candidate": -199166915
+      },
+      {
+        "flat_index": 127,
+        "baseline": -3811,
+        "candidate": -231801129
+      },
+      {
+        "flat_index": 192,
+        "baseline": -733,
+        "candidate": 1142560884
+      },
+      {
+        "flat_index": 193,
+        "baseline": 5562,
+        "candidate": -388225943
+      }
+    ]
+  },
+  {
+    "name": "conv2_requant_relu",
+    "shape": [
+      8,
+      8,
+      16
+    ],
+    "compared": 1024,
+    "different": 314,
+    "equal": false,
+    "first": {
+      "flat_index": 257,
+      "position": [
+        2,
+        0
+      ],
+      "channel": 1,
+      "baseline": 0,
+      "candidate": 127,
+      "delta": 127
+    },
+    "first_10": [
+      {
+        "flat_index": 257,
+        "baseline": 0,
+        "candidate": 127
+      },
+      {
+        "flat_index": 259,
+        "baseline": 0,
+        "candidate": 127
+      },
+      {
+        "flat_index": 260,
+        "baseline": 0,
+        "candidate": 127
+      },
+      {
+        "flat_index": 261,
+        "baseline": 32,
+        "candidate": 0
+      },
+      {
+        "flat_index": 262,
+        "baseline": 0,
+        "candidate": 127
+      },
+      {
+        "flat_index": 264,
+        "baseline": 0,
+        "candidate": 127
+      },
+      {
+        "flat_index": 265,
+        "baseline": 0,
+        "candidate": 127
+      },
+      {
+        "flat_index": 266,
+        "baseline": 0,
+        "candidate": 127
+      },
+      {
+        "flat_index": 267,
+        "baseline": 8,
+        "candidate": 0
+      },
+      {
+        "flat_index": 268,
+        "baseline": 56,
+        "candidate": 0
+      }
+    ]
+  },
+  {
+    "name": "pool",
+    "shape": [
+      128
+    ],
+    "compared": 128,
+    "different": 95,
+    "equal": false,
+    "first": {
+      "flat_index": 1,
+      "position": [
+        0
+      ],
+      "channel": 1,
+      "baseline": 24,
+      "candidate": 127,
+      "delta": 103
+    },
+    "first_10": [
+      {
+        "flat_index": 1,
+        "baseline": 24,
+        "candidate": 127
+      },
+      {
+        "flat_index": 3,
+        "baseline": 17,
+        "candidate": 127
+      },
+      {
+        "flat_index": 4,
+        "baseline": 44,
+        "candidate": 127
+      },
+      {
+        "flat_index": 5,
+        "baseline": 32,
+        "candidate": 25
+      },
+      {
+        "flat_index": 6,
+        "baseline": 45,
+        "candidate": 127
+      },
+      {
+        "flat_index": 8,
+        "baseline": 0,
+        "candidate": 127
+      },
+      {
+        "flat_index": 9,
+        "baseline": 38,
+        "candidate": 127
+      },
+      {
+        "flat_index": 10,
+        "baseline": 29,
+        "candidate": 127
+      },
+      {
+        "flat_index": 16,
+        "baseline": 53,
+        "candidate": 127
+      },
+      {
+        "flat_index": 17,
+        "baseline": 15,
+        "candidate": 127
+      }
+    ]
+  },
+  {
+    "name": "scores",
+    "shape": [
+      10
+    ],
+    "compared": 10,
+    "different": 10,
+    "equal": false,
+    "first": {
+      "flat_index": 0,
+      "position": [
+        0
+      ],
+      "channel": 0,
+      "baseline": 23,
+      "candidate": -128,
+      "delta": -151
+    },
+    "first_10": [
+      {
+        "flat_index": 0,
+        "baseline": 23,
+        "candidate": -128
+      },
+      {
+        "flat_index": 1,
+        "baseline": 53,
+        "candidate": -128
+      },
+      {
+        "flat_index": 2,
+        "baseline": -26,
+        "candidate": 70
+      },
+      {
+        "flat_index": 3,
+        "baseline": -53,
+        "candidate": 59
+      },
+      {
+        "flat_index": 4,
+        "baseline": -52,
+        "candidate": -78
+      },
+      {
+        "flat_index": 5,
+        "baseline": -71,
+        "candidate": 104
+      },
+      {
+        "flat_index": 6,
+        "baseline": -72,
+        "candidate": -44
+      },
+      {
+        "flat_index": 7,
+        "baseline": -56,
+        "candidate": -88
+      },
+      {
+        "flat_index": 8,
+        "baseline": 33,
+        "candidate": -83
+      },
+      {
+        "flat_index": 9,
+        "baseline": 37,
+        "candidate": -128
+      }
+    ]
+  }
+]

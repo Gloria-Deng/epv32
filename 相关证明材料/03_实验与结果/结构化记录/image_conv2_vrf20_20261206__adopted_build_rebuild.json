@@ -1,0 +1,65 @@
+{
+  "rows": [
+    {
+      "overlay": "image10_vrf20_6x3_30mhz",
+      "file": "image10.bin",
+      "equal": true,
+      "sha256": "cd03cbcd948eecda12bf5dc210d8721fad90debc432aa2c1db936c054f74a721"
+    },
+    {
+      "overlay": "image10_vrf20_6x3_30mhz",
+      "file": "image.bin",
+      "equal": true,
+      "sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42"
+    },
+    {
+      "overlay": "image10_vrf20_6x3_30mhz",
+      "file": "kws.bin",
+      "equal": true,
+      "sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a"
+    },
+    {
+      "overlay": "image10_vrf20_6x3_30mhz",
+      "file": "kws_events.bin",
+      "equal": true,
+      "sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf"
+    },
+    {
+      "overlay": "image10_vrf20_6x3_30mhz",
+      "file": "resident.bin",
+      "equal": true,
+      "sha256": "68ea6bcd66907f77bc910a0747a3bf16502aae726d2d31da026a18b05197c5e8"
+    },
+    {
+      "overlay": "image_night12_vrf20_compat_30mhz",
+      "file": "image10.bin",
+      "equal": true,
+      "sha256": "b877f7f67428fbaa126c26894f890eee8070d43882b63fbd8012c2bde4f3caa1"
+    },
+    {
+      "overlay": "image_night12_vrf20_compat_30mhz",
+      "file": "image.bin",
+      "equal": true,
+      "sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42"
+    },
+    {
+      "overlay": "image_night12_vrf20_compat_30mhz",
+      "file": "kws.bin",
+      "equal": true,
+      "sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a"
+    },
+    {
+      "overlay": "image_night12_vrf20_compat_30mhz",
+      "file": "kws_events.bin",
+      "equal": true,
+      "sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf"
+    },
+    {
+      "overlay": "image_night12_vrf20_compat_30mhz",
+      "file": "resident.bin",
+      "equal": true,
+      "sha256": "7013fe1deeb13118ea168be29ee5a005023194de6ec00ffb034e84fcb01792ca"
+    }
+  ],
+  "all_equal": true
+}

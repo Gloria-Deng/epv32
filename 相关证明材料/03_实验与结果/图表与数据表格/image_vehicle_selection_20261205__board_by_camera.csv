@@ -1,0 +1,1343 @@
+source,group,target,mode,label,samples,centered,classified,centered_and_classified,confirmed,confirmed_and_centered,new_correct,new_error,classified_as_truck,mean_cycles,conv2_cycles
+DroneVehicle RGB,all,all,auto,1,72,40,36,27,0,0,0,0,34,48936.25,28381
+DroneVehicle RGB,all,all,auto,9,144,34,64,17,0,0,0,0,64,48937.125,28381
+DroneVehicle RGB,all,all,automatic_alternative,1,72,40,37,27,0,0,1,1,34,48936.1944,28381
+DroneVehicle RGB,all,all,automatic_alternative,9,144,39,66,20,0,0,4,1,66,48936.8194,28381
+DroneVehicle RGB,all,all,requested,1,72,36,38,25,38,25,1,3,32,48936.4444,28381
+DroneVehicle RGB,all,all,requested,9,144,52,76,27,41,26,12,2,76,48935.875,28381
+DroneVehicle RGB,all,designated,auto,9,72,9,29,5,0,0,0,0,29,48937.6389,28381
+DroneVehicle RGB,all,designated,automatic_alternative,9,72,11,31,7,0,0,3,1,31,48937.1111,28381
+DroneVehicle RGB,all,designated,requested,9,72,24,38,13,20,12,8,0,38,48935.75,28381
+DroneVehicle RGB,all,primary,auto,1,72,40,36,27,0,0,0,0,34,48936.25,28381
+DroneVehicle RGB,all,primary,auto,9,72,25,35,12,0,0,0,0,35,48936.6111,28381
+DroneVehicle RGB,all,primary,automatic_alternative,1,72,40,37,27,0,0,1,1,34,48936.1944,28381
+DroneVehicle RGB,all,primary,automatic_alternative,9,72,28,35,13,0,0,1,0,35,48936.5278,28381
+DroneVehicle RGB,all,primary,requested,1,72,36,38,25,38,25,1,3,32,48936.4444,28381
+DroneVehicle RGB,all,primary,requested,9,72,28,38,14,21,14,4,2,38,48936,28381
+DroneVehicle RGB,frames_00000,all,auto,1,1,0,0,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_00000,all,automatic_alternative,1,1,0,0,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_00000,all,requested,1,1,0,0,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_00000,primary,auto,1,1,0,0,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_00000,primary,automatic_alternative,1,1,0,0,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_00000,primary,requested,1,1,0,0,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_00100,all,auto,1,1,1,1,1,0,0,0,0,0,48935,28381
+DroneVehicle RGB,frames_00100,all,automatic_alternative,1,1,1,1,1,0,0,0,0,0,48935,28381
+DroneVehicle RGB,frames_00100,all,requested,1,1,0,0,0,0,0,0,1,1,48933,28381
+DroneVehicle RGB,frames_00100,primary,auto,1,1,1,1,1,0,0,0,0,0,48935,28381
+DroneVehicle RGB,frames_00100,primary,automatic_alternative,1,1,1,1,1,0,0,0,0,0,48935,28381
+DroneVehicle RGB,frames_00100,primary,requested,1,1,0,0,0,0,0,0,1,1,48933,28381
+DroneVehicle RGB,frames_00200,all,auto,9,1,1,0,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_00200,all,automatic_alternative,9,1,1,0,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_00200,all,requested,9,1,1,0,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_00200,primary,auto,9,1,1,0,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_00200,primary,automatic_alternative,9,1,1,0,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_00200,primary,requested,9,1,1,0,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_00300,all,auto,9,3,0,0,0,0,0,0,0,0,48938.3333,28381
+DroneVehicle RGB,frames_00300,all,automatic_alternative,9,3,0,0,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_00300,all,requested,9,3,0,0,0,0,0,0,0,0,48938.3333,28381
+DroneVehicle RGB,frames_00300,designated,auto,9,2,0,0,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_00300,designated,automatic_alternative,9,2,0,0,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_00300,designated,requested,9,2,0,0,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_00300,primary,auto,9,1,0,0,0,0,0,0,0,0,48937,28381
+DroneVehicle RGB,frames_00300,primary,automatic_alternative,9,1,0,0,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_00300,primary,requested,9,1,0,0,0,0,0,0,0,0,48937,28381
+DroneVehicle RGB,frames_00400,all,auto,1,1,1,1,1,0,0,0,0,0,48937,28381
+DroneVehicle RGB,frames_00400,all,automatic_alternative,1,1,1,1,1,0,0,0,0,0,48937,28381
+DroneVehicle RGB,frames_00400,all,requested,1,1,1,1,1,1,1,0,0,0,48937,28381
+DroneVehicle RGB,frames_00400,primary,auto,1,1,1,1,1,0,0,0,0,0,48937,28381
+DroneVehicle RGB,frames_00400,primary,automatic_alternative,1,1,1,1,1,0,0,0,0,0,48937,28381
+DroneVehicle RGB,frames_00400,primary,requested,1,1,1,1,1,1,1,0,0,0,48937,28381
+DroneVehicle RGB,frames_00600,all,auto,9,2,0,0,0,0,0,0,0,0,48940,28381
+DroneVehicle RGB,frames_00600,all,automatic_alternative,9,2,0,0,0,0,0,0,0,0,48940,28381
+DroneVehicle RGB,frames_00600,all,requested,9,2,0,0,0,0,0,0,0,0,48940,28381
+DroneVehicle RGB,frames_00600,primary,auto,9,2,0,0,0,0,0,0,0,0,48940,28381
+DroneVehicle RGB,frames_00600,primary,automatic_alternative,9,2,0,0,0,0,0,0,0,0,48940,28381
+DroneVehicle RGB,frames_00600,primary,requested,9,2,0,0,0,0,0,0,0,0,48940,28381
+DroneVehicle RGB,frames_00700,all,auto,1,1,0,0,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_00700,all,automatic_alternative,1,1,0,0,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_00700,all,requested,1,1,0,0,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_00700,primary,auto,1,1,0,0,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_00700,primary,automatic_alternative,1,1,0,0,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_00700,primary,requested,1,1,0,0,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_00800,all,auto,1,2,1,2,1,0,0,0,0,0,48938,28381
+DroneVehicle RGB,frames_00800,all,automatic_alternative,1,2,1,2,1,0,0,0,0,0,48938,28381
+DroneVehicle RGB,frames_00800,all,requested,1,2,1,2,1,2,1,0,0,0,48938,28381
+DroneVehicle RGB,frames_00800,primary,auto,1,2,1,2,1,0,0,0,0,0,48938,28381
+DroneVehicle RGB,frames_00800,primary,automatic_alternative,1,2,1,2,1,0,0,0,0,0,48938,28381
+DroneVehicle RGB,frames_00800,primary,requested,1,2,1,2,1,2,1,0,0,0,48938,28381
+DroneVehicle RGB,frames_00900,all,auto,1,1,0,0,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_00900,all,automatic_alternative,1,1,0,0,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_00900,all,requested,1,1,0,0,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_00900,primary,auto,1,1,0,0,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_00900,primary,automatic_alternative,1,1,0,0,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_00900,primary,requested,1,1,0,0,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_01000,all,auto,1,1,0,0,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_01000,all,automatic_alternative,1,1,0,0,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_01000,all,requested,1,1,0,1,0,1,0,0,0,0,48937,28381
+DroneVehicle RGB,frames_01000,primary,auto,1,1,0,0,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_01000,primary,automatic_alternative,1,1,0,0,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_01000,primary,requested,1,1,0,1,0,1,0,0,0,0,48937,28381
+DroneVehicle RGB,frames_01200,all,auto,9,2,0,1,0,0,0,0,0,1,48936,28381
+DroneVehicle RGB,frames_01200,all,automatic_alternative,9,2,0,1,0,0,0,0,0,1,48936,28381
+DroneVehicle RGB,frames_01200,all,requested,9,2,0,1,0,1,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_01200,designated,auto,9,2,0,1,0,0,0,0,0,1,48936,28381
+DroneVehicle RGB,frames_01200,designated,automatic_alternative,9,2,0,1,0,0,0,0,0,1,48936,28381
+DroneVehicle RGB,frames_01200,designated,requested,9,2,0,1,0,1,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_01400,all,auto,9,2,1,0,0,0,0,0,0,0,48938,28381
+DroneVehicle RGB,frames_01400,all,automatic_alternative,9,2,1,0,0,0,0,0,0,0,48938,28381
+DroneVehicle RGB,frames_01400,all,requested,9,2,0,1,0,1,0,0,0,1,48934,28381
+DroneVehicle RGB,frames_01400,designated,auto,9,1,0,0,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_01400,designated,automatic_alternative,9,1,0,0,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_01400,designated,requested,9,1,0,0,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_01400,primary,auto,9,1,1,0,0,0,0,0,0,0,48937,28381
+DroneVehicle RGB,frames_01400,primary,automatic_alternative,9,1,1,0,0,0,0,0,0,0,48937,28381
+DroneVehicle RGB,frames_01400,primary,requested,9,1,0,1,0,1,0,0,0,1,48929,28381
+DroneVehicle RGB,frames_01500,all,auto,1,2,2,2,2,0,0,0,0,0,48940,28381
+DroneVehicle RGB,frames_01500,all,automatic_alternative,1,2,2,2,2,0,0,0,0,0,48940,28381
+DroneVehicle RGB,frames_01500,all,requested,1,2,2,2,2,2,2,0,0,0,48940,28381
+DroneVehicle RGB,frames_01500,primary,auto,1,2,2,2,2,0,0,0,0,0,48940,28381
+DroneVehicle RGB,frames_01500,primary,automatic_alternative,1,2,2,2,2,0,0,0,0,0,48940,28381
+DroneVehicle RGB,frames_01500,primary,requested,1,2,2,2,2,2,2,0,0,0,48940,28381
+DroneVehicle RGB,frames_01600,all,auto,1,1,1,1,1,0,0,0,0,0,48937,28381
+DroneVehicle RGB,frames_01600,all,auto,9,2,0,2,0,0,0,0,0,2,48933,28381
+DroneVehicle RGB,frames_01600,all,automatic_alternative,1,1,1,1,1,0,0,0,0,0,48937,28381
+DroneVehicle RGB,frames_01600,all,automatic_alternative,9,2,0,2,0,0,0,0,0,2,48933,28381
+DroneVehicle RGB,frames_01600,all,requested,1,1,1,1,1,1,1,0,0,0,48937,28381
+DroneVehicle RGB,frames_01600,all,requested,9,2,0,2,0,1,0,0,0,2,48932,28381
+DroneVehicle RGB,frames_01600,designated,auto,9,1,0,1,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_01600,designated,automatic_alternative,9,1,0,1,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_01600,designated,requested,9,1,0,1,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_01600,primary,auto,1,1,1,1,1,0,0,0,0,0,48937,28381
+DroneVehicle RGB,frames_01600,primary,auto,9,1,0,1,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_01600,primary,automatic_alternative,1,1,1,1,1,0,0,0,0,0,48937,28381
+DroneVehicle RGB,frames_01600,primary,automatic_alternative,9,1,0,1,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_01600,primary,requested,1,1,1,1,1,1,1,0,0,0,48937,28381
+DroneVehicle RGB,frames_01600,primary,requested,9,1,0,1,0,1,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_01700,all,auto,9,3,1,1,1,0,0,0,0,1,48940.3333,28381
+DroneVehicle RGB,frames_01700,all,automatic_alternative,9,3,1,1,1,0,0,0,0,1,48940.3333,28381
+DroneVehicle RGB,frames_01700,all,requested,9,3,2,2,1,2,1,0,0,2,48938.3333,28381
+DroneVehicle RGB,frames_01700,primary,auto,9,3,1,1,1,0,0,0,0,1,48940.3333,28381
+DroneVehicle RGB,frames_01700,primary,automatic_alternative,9,3,1,1,1,0,0,0,0,1,48940.3333,28381
+DroneVehicle RGB,frames_01700,primary,requested,9,3,2,2,1,2,1,0,0,2,48938.3333,28381
+DroneVehicle RGB,frames_01800,all,auto,9,3,2,2,2,0,0,0,0,2,48937,28381
+DroneVehicle RGB,frames_01800,all,automatic_alternative,9,3,2,2,2,0,0,0,0,2,48937,28381
+DroneVehicle RGB,frames_01800,all,requested,9,3,2,2,2,2,2,0,0,2,48937,28381
+DroneVehicle RGB,frames_01800,primary,auto,9,3,2,2,2,0,0,0,0,2,48937,28381
+DroneVehicle RGB,frames_01800,primary,automatic_alternative,9,3,2,2,2,0,0,0,0,2,48937,28381
+DroneVehicle RGB,frames_01800,primary,requested,9,3,2,2,2,2,2,0,0,2,48937,28381
+DroneVehicle RGB,frames_01900,all,auto,1,2,2,2,2,0,0,0,0,0,48938,28381
+DroneVehicle RGB,frames_01900,all,auto,9,5,4,1,1,0,0,0,0,1,48940.6,28381
+DroneVehicle RGB,frames_01900,all,automatic_alternative,1,2,1,1,1,0,0,0,1,1,48937,28381
+DroneVehicle RGB,frames_01900,all,automatic_alternative,9,5,3,1,0,0,0,0,1,1,48939.8,28381
+DroneVehicle RGB,frames_01900,all,requested,1,2,2,2,2,2,2,0,0,0,48938,28381
+DroneVehicle RGB,frames_01900,all,requested,9,5,3,1,1,1,1,0,0,1,48938.6,28381
+DroneVehicle RGB,frames_01900,designated,auto,9,4,3,1,1,0,0,0,0,1,48940,28381
+DroneVehicle RGB,frames_01900,designated,automatic_alternative,9,4,2,1,0,0,0,0,1,1,48939,28381
+DroneVehicle RGB,frames_01900,designated,requested,9,4,3,1,1,1,1,0,0,1,48938,28381
+DroneVehicle RGB,frames_01900,primary,auto,1,2,2,2,2,0,0,0,0,0,48938,28381
+DroneVehicle RGB,frames_01900,primary,auto,9,1,1,0,0,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_01900,primary,automatic_alternative,1,2,1,1,1,0,0,0,1,1,48937,28381
+DroneVehicle RGB,frames_01900,primary,automatic_alternative,9,1,1,0,0,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_01900,primary,requested,1,2,2,2,2,2,2,0,0,0,48938,28381
+DroneVehicle RGB,frames_01900,primary,requested,9,1,0,0,0,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_02000,all,auto,1,3,1,1,0,0,0,0,0,2,48935.6667,28381
+DroneVehicle RGB,frames_02000,all,automatic_alternative,1,3,1,1,0,0,0,0,0,2,48935.6667,28381
+DroneVehicle RGB,frames_02000,all,requested,1,3,1,2,0,2,0,0,0,1,48937,28381
+DroneVehicle RGB,frames_02000,primary,auto,1,3,1,1,0,0,0,0,0,2,48935.6667,28381
+DroneVehicle RGB,frames_02000,primary,automatic_alternative,1,3,1,1,0,0,0,0,0,2,48935.6667,28381
+DroneVehicle RGB,frames_02000,primary,requested,1,3,1,2,0,2,0,0,0,1,48937,28381
+DroneVehicle RGB,frames_02100,all,auto,1,1,1,1,1,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_02100,all,auto,9,2,2,0,0,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_02100,all,automatic_alternative,1,1,1,1,1,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_02100,all,automatic_alternative,9,2,2,0,0,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_02100,all,requested,1,1,1,1,1,1,1,0,0,0,48939,28381
+DroneVehicle RGB,frames_02100,all,requested,9,2,2,0,0,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_02100,primary,auto,1,1,1,1,1,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_02100,primary,auto,9,2,2,0,0,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_02100,primary,automatic_alternative,1,1,1,1,1,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_02100,primary,automatic_alternative,9,2,2,0,0,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_02100,primary,requested,1,1,1,1,1,1,1,0,0,0,48939,28381
+DroneVehicle RGB,frames_02100,primary,requested,9,2,2,0,0,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_02200,all,auto,9,6,2,1,1,0,0,0,0,1,48939,28381
+DroneVehicle RGB,frames_02200,all,automatic_alternative,9,6,3,1,1,0,0,0,0,1,48937.3333,28381
+DroneVehicle RGB,frames_02200,all,requested,9,6,4,3,3,3,3,3,1,3,48935.6667,28381
+DroneVehicle RGB,frames_02200,designated,auto,9,1,0,0,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_02200,designated,automatic_alternative,9,1,0,0,0,0,0,0,0,0,48937,28381
+DroneVehicle RGB,frames_02200,designated,requested,9,1,1,1,1,1,1,1,0,1,48931,28381
+DroneVehicle RGB,frames_02200,primary,auto,9,5,2,1,1,0,0,0,0,1,48939,28381
+DroneVehicle RGB,frames_02200,primary,automatic_alternative,9,5,3,1,1,0,0,0,0,1,48937.4,28381
+DroneVehicle RGB,frames_02200,primary,requested,9,5,3,2,2,2,2,2,1,2,48936.6,28381
+DroneVehicle RGB,frames_02300,all,auto,1,1,1,0,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_02300,all,auto,9,2,0,0,0,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_02300,all,automatic_alternative,1,1,1,0,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_02300,all,automatic_alternative,9,2,0,0,0,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_02300,all,requested,1,1,1,0,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_02300,all,requested,9,2,0,0,0,0,0,0,0,0,48938,28381
+DroneVehicle RGB,frames_02300,designated,auto,9,1,0,0,0,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_02300,designated,automatic_alternative,9,1,0,0,0,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_02300,designated,requested,9,1,0,0,0,0,0,0,0,0,48937,28381
+DroneVehicle RGB,frames_02300,primary,auto,1,1,1,0,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_02300,primary,auto,9,1,0,0,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_02300,primary,automatic_alternative,1,1,1,0,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_02300,primary,automatic_alternative,9,1,0,0,0,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_02300,primary,requested,1,1,1,0,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_02300,primary,requested,9,1,0,0,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_02500,all,auto,1,1,0,0,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_02500,all,auto,9,1,1,1,1,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_02500,all,automatic_alternative,1,1,0,0,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_02500,all,automatic_alternative,9,1,1,1,1,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_02500,all,requested,1,1,0,0,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_02500,all,requested,9,1,1,1,1,1,1,0,0,1,48933,28381
+DroneVehicle RGB,frames_02500,designated,auto,9,1,1,1,1,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_02500,designated,automatic_alternative,9,1,1,1,1,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_02500,designated,requested,9,1,1,1,1,1,1,0,0,1,48933,28381
+DroneVehicle RGB,frames_02500,primary,auto,1,1,0,0,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_02500,primary,automatic_alternative,1,1,0,0,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_02500,primary,requested,1,1,0,0,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_02700,all,auto,1,1,1,1,1,0,0,0,0,0,48935,28381
+DroneVehicle RGB,frames_02700,all,automatic_alternative,1,1,1,1,1,0,0,0,0,0,48935,28381
+DroneVehicle RGB,frames_02700,all,requested,1,1,0,1,0,1,0,0,1,0,48939,28381
+DroneVehicle RGB,frames_02700,primary,auto,1,1,1,1,1,0,0,0,0,0,48935,28381
+DroneVehicle RGB,frames_02700,primary,automatic_alternative,1,1,1,1,1,0,0,0,0,0,48935,28381
+DroneVehicle RGB,frames_02700,primary,requested,1,1,0,1,0,1,0,0,1,0,48939,28381
+DroneVehicle RGB,frames_02800,all,auto,1,2,0,1,0,0,0,0,0,1,48937,28381
+DroneVehicle RGB,frames_02800,all,automatic_alternative,1,2,0,1,0,0,0,0,0,1,48937,28381
+DroneVehicle RGB,frames_02800,all,requested,1,2,0,1,0,1,0,0,0,1,48937,28381
+DroneVehicle RGB,frames_02800,primary,auto,1,2,0,1,0,0,0,0,0,1,48937,28381
+DroneVehicle RGB,frames_02800,primary,automatic_alternative,1,2,0,1,0,0,0,0,0,1,48937,28381
+DroneVehicle RGB,frames_02800,primary,requested,1,2,0,1,0,1,0,0,0,1,48937,28381
+DroneVehicle RGB,frames_03000,all,auto,1,1,1,1,1,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_03000,all,auto,9,1,0,0,0,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_03000,all,automatic_alternative,1,1,1,1,1,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_03000,all,automatic_alternative,9,1,0,0,0,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_03000,all,requested,1,1,1,1,1,1,1,0,0,0,48943,28381
+DroneVehicle RGB,frames_03000,all,requested,9,1,1,1,1,1,1,1,0,1,48935,28381
+DroneVehicle RGB,frames_03000,designated,auto,9,1,0,0,0,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_03000,designated,automatic_alternative,9,1,0,0,0,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_03000,designated,requested,9,1,1,1,1,1,1,1,0,1,48935,28381
+DroneVehicle RGB,frames_03000,primary,auto,1,1,1,1,1,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_03000,primary,automatic_alternative,1,1,1,1,1,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_03000,primary,requested,1,1,1,1,1,1,1,0,0,0,48943,28381
+DroneVehicle RGB,frames_03100,all,auto,1,1,1,1,1,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_03100,all,auto,9,1,0,0,0,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_03100,all,automatic_alternative,1,1,1,1,1,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_03100,all,automatic_alternative,9,1,0,0,0,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_03100,all,requested,1,1,1,1,1,1,1,0,0,0,48941,28381
+DroneVehicle RGB,frames_03100,all,requested,9,1,1,0,0,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_03100,designated,auto,9,1,0,0,0,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_03100,designated,automatic_alternative,9,1,0,0,0,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_03100,designated,requested,9,1,1,0,0,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_03100,primary,auto,1,1,1,1,1,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_03100,primary,automatic_alternative,1,1,1,1,1,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_03100,primary,requested,1,1,1,1,1,1,1,0,0,0,48941,28381
+DroneVehicle RGB,frames_03200,all,auto,1,1,0,1,0,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_03200,all,auto,9,2,1,0,0,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_03200,all,automatic_alternative,1,1,0,1,0,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_03200,all,automatic_alternative,9,2,1,0,0,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_03200,all,requested,1,1,0,1,0,1,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_03200,all,requested,9,2,1,0,0,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_03200,designated,auto,9,1,0,0,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_03200,designated,automatic_alternative,9,1,0,0,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_03200,designated,requested,9,1,0,0,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_03200,primary,auto,1,1,0,1,0,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_03200,primary,auto,9,1,1,0,0,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_03200,primary,automatic_alternative,1,1,0,1,0,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_03200,primary,automatic_alternative,9,1,1,0,0,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_03200,primary,requested,1,1,0,1,0,1,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_03200,primary,requested,9,1,1,0,0,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_03300,all,auto,1,1,1,1,1,0,0,0,0,0,48937,28381
+DroneVehicle RGB,frames_03300,all,automatic_alternative,1,1,1,1,1,0,0,0,0,0,48937,28381
+DroneVehicle RGB,frames_03300,all,requested,1,1,1,1,1,1,1,0,0,0,48937,28381
+DroneVehicle RGB,frames_03300,primary,auto,1,1,1,1,1,0,0,0,0,0,48937,28381
+DroneVehicle RGB,frames_03300,primary,automatic_alternative,1,1,1,1,1,0,0,0,0,0,48937,28381
+DroneVehicle RGB,frames_03300,primary,requested,1,1,1,1,1,1,1,0,0,0,48937,28381
+DroneVehicle RGB,frames_03500,all,auto,1,1,1,1,1,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_03500,all,automatic_alternative,1,1,1,1,1,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_03500,all,requested,1,1,1,1,1,1,1,0,0,0,48943,28381
+DroneVehicle RGB,frames_03500,primary,auto,1,1,1,1,1,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_03500,primary,automatic_alternative,1,1,1,1,1,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_03500,primary,requested,1,1,1,1,1,1,1,0,0,0,48943,28381
+DroneVehicle RGB,frames_03600,all,auto,1,2,0,0,0,0,0,0,0,2,48933,28381
+DroneVehicle RGB,frames_03600,all,automatic_alternative,1,2,0,0,0,0,0,0,0,2,48933,28381
+DroneVehicle RGB,frames_03600,all,requested,1,2,0,0,0,0,0,0,0,2,48933,28381
+DroneVehicle RGB,frames_03600,primary,auto,1,2,0,0,0,0,0,0,0,2,48933,28381
+DroneVehicle RGB,frames_03600,primary,automatic_alternative,1,2,0,0,0,0,0,0,0,2,48933,28381
+DroneVehicle RGB,frames_03600,primary,requested,1,2,0,0,0,0,0,0,0,2,48933,28381
+DroneVehicle RGB,frames_03800,all,auto,1,1,1,0,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_03800,all,automatic_alternative,1,1,1,0,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_03800,all,requested,1,1,1,0,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_03800,primary,auto,1,1,1,0,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_03800,primary,automatic_alternative,1,1,1,0,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_03800,primary,requested,1,1,1,0,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_04000,all,auto,1,1,1,1,1,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_04000,all,auto,9,1,0,0,0,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_04000,all,automatic_alternative,1,1,1,1,1,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_04000,all,automatic_alternative,9,1,0,0,0,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_04000,all,requested,1,1,1,1,1,1,1,0,0,0,48939,28381
+DroneVehicle RGB,frames_04000,all,requested,9,1,0,0,0,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_04000,designated,auto,9,1,0,0,0,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_04000,designated,automatic_alternative,9,1,0,0,0,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_04000,designated,requested,9,1,0,0,0,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_04000,primary,auto,1,1,1,1,1,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_04000,primary,automatic_alternative,1,1,1,1,1,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_04000,primary,requested,1,1,1,1,1,1,1,0,0,0,48939,28381
+DroneVehicle RGB,frames_04100,all,auto,1,1,1,0,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_04100,all,auto,9,3,1,2,1,0,0,0,0,2,48933,28381
+DroneVehicle RGB,frames_04100,all,automatic_alternative,1,1,1,0,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_04100,all,automatic_alternative,9,3,1,2,1,0,0,0,0,2,48933,28381
+DroneVehicle RGB,frames_04100,all,requested,1,1,1,0,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_04100,all,requested,9,3,2,2,2,2,2,1,0,2,48933,28381
+DroneVehicle RGB,frames_04100,primary,auto,1,1,1,0,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_04100,primary,auto,9,3,1,2,1,0,0,0,0,2,48933,28381
+DroneVehicle RGB,frames_04100,primary,automatic_alternative,1,1,1,0,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_04100,primary,automatic_alternative,9,3,1,2,1,0,0,0,0,2,48933,28381
+DroneVehicle RGB,frames_04100,primary,requested,1,1,1,0,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_04100,primary,requested,9,3,2,2,2,2,2,1,0,2,48933,28381
+DroneVehicle RGB,frames_04200,all,auto,1,1,1,0,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_04200,all,auto,9,3,2,2,1,0,0,0,0,2,48936.3333,28381
+DroneVehicle RGB,frames_04200,all,automatic_alternative,1,1,1,0,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_04200,all,automatic_alternative,9,3,2,2,1,0,0,0,0,2,48936.3333,28381
+DroneVehicle RGB,frames_04200,all,requested,1,1,0,0,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_04200,all,requested,9,3,3,2,2,2,2,1,0,2,48935,28381
+DroneVehicle RGB,frames_04200,designated,auto,9,2,1,2,1,0,0,0,0,2,48934,28381
+DroneVehicle RGB,frames_04200,designated,automatic_alternative,9,2,1,2,1,0,0,0,0,2,48934,28381
+DroneVehicle RGB,frames_04200,designated,requested,9,2,2,2,2,2,2,1,0,2,48932,28381
+DroneVehicle RGB,frames_04200,primary,auto,1,1,1,0,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_04200,primary,auto,9,1,1,0,0,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_04200,primary,automatic_alternative,1,1,1,0,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_04200,primary,automatic_alternative,9,1,1,0,0,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_04200,primary,requested,1,1,0,0,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_04200,primary,requested,9,1,1,0,0,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_04300,all,auto,1,2,2,1,1,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_04300,all,auto,9,2,1,2,1,0,0,0,0,2,48933,28381
+DroneVehicle RGB,frames_04300,all,automatic_alternative,1,2,1,2,1,0,0,0,0,0,48936,28381
+DroneVehicle RGB,frames_04300,all,automatic_alternative,9,2,1,2,1,0,0,0,0,2,48933,28381
+DroneVehicle RGB,frames_04300,all,requested,1,2,2,1,1,1,1,0,0,1,48935,28381
+DroneVehicle RGB,frames_04300,all,requested,9,2,1,2,1,0,0,0,0,2,48933,28381
+DroneVehicle RGB,frames_04300,designated,auto,9,2,1,2,1,0,0,0,0,2,48933,28381
+DroneVehicle RGB,frames_04300,designated,automatic_alternative,9,2,1,2,1,0,0,0,0,2,48933,28381
+DroneVehicle RGB,frames_04300,designated,requested,9,2,1,2,1,0,0,0,0,2,48933,28381
+DroneVehicle RGB,frames_04300,primary,auto,1,2,2,1,1,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_04300,primary,automatic_alternative,1,2,1,2,1,0,0,0,0,0,48936,28381
+DroneVehicle RGB,frames_04300,primary,requested,1,2,2,1,1,1,1,0,0,1,48935,28381
+DroneVehicle RGB,frames_04400,all,auto,1,1,1,1,1,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_04400,all,automatic_alternative,1,1,1,1,1,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_04400,all,requested,1,1,1,1,1,1,1,0,0,0,48941,28381
+DroneVehicle RGB,frames_04400,primary,auto,1,1,1,1,1,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_04400,primary,automatic_alternative,1,1,1,1,1,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_04400,primary,requested,1,1,1,1,1,1,1,0,0,0,48941,28381
+DroneVehicle RGB,frames_04500,all,auto,1,2,2,0,0,0,0,0,0,2,48933,28381
+DroneVehicle RGB,frames_04500,all,auto,9,3,1,0,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_04500,all,automatic_alternative,1,2,2,0,0,0,0,0,0,2,48933,28381
+DroneVehicle RGB,frames_04500,all,automatic_alternative,9,3,1,0,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_04500,all,requested,1,2,2,1,1,1,1,1,0,1,48938,28381
+DroneVehicle RGB,frames_04500,all,requested,9,3,2,0,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_04500,designated,auto,9,2,0,0,0,0,0,0,0,0,48942,28381
+DroneVehicle RGB,frames_04500,designated,automatic_alternative,9,2,0,0,0,0,0,0,0,0,48942,28381
+DroneVehicle RGB,frames_04500,designated,requested,9,2,1,0,0,0,0,0,0,0,48942,28381
+DroneVehicle RGB,frames_04500,primary,auto,1,2,2,0,0,0,0,0,0,2,48933,28381
+DroneVehicle RGB,frames_04500,primary,auto,9,1,1,0,0,0,0,0,0,0,48933,28381
+DroneVehicle RGB,frames_04500,primary,automatic_alternative,1,2,2,0,0,0,0,0,0,2,48933,28381
+DroneVehicle RGB,frames_04500,primary,automatic_alternative,9,1,1,0,0,0,0,0,0,0,48933,28381
+DroneVehicle RGB,frames_04500,primary,requested,1,2,2,1,1,1,1,1,0,1,48938,28381
+DroneVehicle RGB,frames_04500,primary,requested,9,1,1,0,0,0,0,0,0,0,48933,28381
+DroneVehicle RGB,frames_04600,all,auto,9,3,1,1,1,0,0,0,0,1,48937.6667,28381
+DroneVehicle RGB,frames_04600,all,automatic_alternative,9,3,1,1,1,0,0,0,0,1,48937,28381
+DroneVehicle RGB,frames_04600,all,requested,9,3,2,0,0,0,0,0,1,0,48937.6667,28381
+DroneVehicle RGB,frames_04600,designated,auto,9,1,0,0,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_04600,designated,automatic_alternative,9,1,0,0,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_04600,designated,requested,9,1,0,0,0,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_04600,primary,auto,9,2,1,1,1,0,0,0,0,1,48937,28381
+DroneVehicle RGB,frames_04600,primary,automatic_alternative,9,2,1,1,1,0,0,0,0,1,48936,28381
+DroneVehicle RGB,frames_04600,primary,requested,9,2,2,0,0,0,0,0,1,0,48935,28381
+DroneVehicle RGB,frames_04700,all,auto,1,2,2,2,2,0,0,0,0,0,48942,28381
+DroneVehicle RGB,frames_04700,all,auto,9,3,1,0,0,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_04700,all,automatic_alternative,1,2,2,2,2,0,0,0,0,0,48942,28381
+DroneVehicle RGB,frames_04700,all,automatic_alternative,9,3,1,0,0,0,0,0,0,0,48941.6667,28381
+DroneVehicle RGB,frames_04700,all,requested,1,2,2,2,2,2,2,0,0,0,48942,28381
+DroneVehicle RGB,frames_04700,all,requested,9,3,1,0,0,0,0,0,0,0,48941.6667,28381
+DroneVehicle RGB,frames_04700,designated,auto,9,1,0,0,0,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_04700,designated,automatic_alternative,9,1,0,0,0,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_04700,designated,requested,9,1,0,0,0,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_04700,primary,auto,1,2,2,2,2,0,0,0,0,0,48942,28381
+DroneVehicle RGB,frames_04700,primary,auto,9,2,1,0,0,0,0,0,0,0,48940,28381
+DroneVehicle RGB,frames_04700,primary,automatic_alternative,1,2,2,2,2,0,0,0,0,0,48942,28381
+DroneVehicle RGB,frames_04700,primary,automatic_alternative,9,2,1,0,0,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_04700,primary,requested,1,2,2,2,2,2,2,0,0,0,48942,28381
+DroneVehicle RGB,frames_04700,primary,requested,9,2,1,0,0,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_04800,all,auto,1,1,1,0,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_04800,all,auto,9,3,0,2,0,0,0,0,0,2,48935,28381
+DroneVehicle RGB,frames_04800,all,automatic_alternative,1,1,1,0,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_04800,all,automatic_alternative,9,3,2,2,2,0,0,2,0,2,48933,28381
+DroneVehicle RGB,frames_04800,all,requested,1,1,1,0,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_04800,all,requested,9,3,0,1,0,1,0,0,0,1,48932.3333,28381
+DroneVehicle RGB,frames_04800,designated,auto,9,2,0,1,0,0,0,0,0,1,48937,28381
+DroneVehicle RGB,frames_04800,designated,automatic_alternative,9,2,1,1,1,0,0,1,0,1,48935,28381
+DroneVehicle RGB,frames_04800,designated,requested,9,2,0,0,0,0,0,0,0,0,48933,28381
+DroneVehicle RGB,frames_04800,primary,auto,1,1,1,0,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_04800,primary,auto,9,1,0,1,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_04800,primary,automatic_alternative,1,1,1,0,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_04800,primary,automatic_alternative,9,1,1,1,1,0,0,1,0,1,48929,28381
+DroneVehicle RGB,frames_04800,primary,requested,1,1,1,0,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_04800,primary,requested,9,1,0,1,0,1,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_04900,all,auto,9,1,1,1,1,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_04900,all,automatic_alternative,9,1,1,1,1,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_04900,all,requested,9,1,1,1,1,1,1,0,0,1,48933,28381
+DroneVehicle RGB,frames_04900,primary,auto,9,1,1,1,1,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_04900,primary,automatic_alternative,9,1,1,1,1,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_04900,primary,requested,9,1,1,1,1,1,1,0,0,1,48933,28381
+DroneVehicle RGB,frames_05000,all,auto,1,2,1,1,1,0,0,0,0,1,48934,28381
+DroneVehicle RGB,frames_05000,all,auto,9,2,0,1,0,0,0,0,0,1,48937,28381
+DroneVehicle RGB,frames_05000,all,automatic_alternative,1,2,1,1,1,0,0,0,0,1,48934,28381
+DroneVehicle RGB,frames_05000,all,automatic_alternative,9,2,0,1,0,0,0,0,0,1,48937,28381
+DroneVehicle RGB,frames_05000,all,requested,1,2,1,1,1,1,1,0,0,1,48934,28381
+DroneVehicle RGB,frames_05000,all,requested,9,2,1,1,0,0,0,0,0,1,48936,28381
+DroneVehicle RGB,frames_05000,designated,auto,9,1,0,0,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_05000,designated,automatic_alternative,9,1,0,0,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_05000,designated,requested,9,1,1,0,0,0,0,0,0,0,48937,28381
+DroneVehicle RGB,frames_05000,primary,auto,1,2,1,1,1,0,0,0,0,1,48934,28381
+DroneVehicle RGB,frames_05000,primary,auto,9,1,0,1,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_05000,primary,automatic_alternative,1,2,1,1,1,0,0,0,0,1,48934,28381
+DroneVehicle RGB,frames_05000,primary,automatic_alternative,9,1,0,1,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_05000,primary,requested,1,2,1,1,1,1,1,0,0,1,48934,28381
+DroneVehicle RGB,frames_05000,primary,requested,9,1,0,1,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_05100,all,auto,1,1,1,0,0,0,0,0,0,1,48937,28381
+DroneVehicle RGB,frames_05100,all,auto,9,3,0,1,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_05100,all,automatic_alternative,1,1,1,0,0,0,0,0,0,1,48937,28381
+DroneVehicle RGB,frames_05100,all,automatic_alternative,9,3,0,1,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_05100,all,requested,1,1,1,0,0,0,0,0,0,1,48937,28381
+DroneVehicle RGB,frames_05100,all,requested,9,3,2,3,2,2,2,2,0,3,48931.6667,28381
+DroneVehicle RGB,frames_05100,designated,auto,9,2,0,1,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_05100,designated,automatic_alternative,9,2,0,1,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_05100,designated,requested,9,2,1,2,1,1,1,1,0,2,48932,28381
+DroneVehicle RGB,frames_05100,primary,auto,1,1,1,0,0,0,0,0,0,1,48937,28381
+DroneVehicle RGB,frames_05100,primary,auto,9,1,0,0,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_05100,primary,automatic_alternative,1,1,1,0,0,0,0,0,0,1,48937,28381
+DroneVehicle RGB,frames_05100,primary,automatic_alternative,9,1,0,0,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_05100,primary,requested,1,1,1,0,0,0,0,0,0,1,48937,28381
+DroneVehicle RGB,frames_05100,primary,requested,9,1,1,1,1,1,1,1,0,1,48931,28381
+DroneVehicle RGB,frames_05200,all,auto,9,4,0,2,0,0,0,0,0,2,48937,28381
+DroneVehicle RGB,frames_05200,all,automatic_alternative,9,4,0,2,0,0,0,0,0,2,48937,28381
+DroneVehicle RGB,frames_05200,all,requested,9,4,0,2,0,1,0,0,0,2,48938.5,28381
+DroneVehicle RGB,frames_05200,designated,auto,9,3,0,1,0,0,0,0,0,1,48938.3333,28381
+DroneVehicle RGB,frames_05200,designated,automatic_alternative,9,3,0,1,0,0,0,0,0,1,48938.3333,28381
+DroneVehicle RGB,frames_05200,designated,requested,9,3,0,1,0,1,0,0,0,1,48940.3333,28381
+DroneVehicle RGB,frames_05200,primary,auto,9,1,0,1,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_05200,primary,automatic_alternative,9,1,0,1,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_05200,primary,requested,9,1,0,1,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_05300,all,auto,1,1,0,1,0,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_05300,all,auto,9,1,0,1,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_05300,all,automatic_alternative,1,1,1,0,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_05300,all,automatic_alternative,9,1,0,1,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_05300,all,requested,1,1,0,1,0,1,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_05300,all,requested,9,1,0,1,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_05300,primary,auto,1,1,0,1,0,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_05300,primary,auto,9,1,0,1,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_05300,primary,automatic_alternative,1,1,1,0,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_05300,primary,automatic_alternative,9,1,0,1,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_05300,primary,requested,1,1,0,1,0,1,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_05300,primary,requested,9,1,0,1,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_05400,all,auto,9,3,1,2,1,0,0,0,0,2,48937,28381
+DroneVehicle RGB,frames_05400,all,automatic_alternative,9,3,1,2,1,0,0,0,0,2,48935.6667,28381
+DroneVehicle RGB,frames_05400,all,requested,9,3,1,3,1,2,1,0,0,3,48933.6667,28381
+DroneVehicle RGB,frames_05400,designated,auto,9,1,0,0,0,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_05400,designated,automatic_alternative,9,1,0,0,0,0,0,0,0,0,48937,28381
+DroneVehicle RGB,frames_05400,designated,requested,9,1,0,1,0,1,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_05400,primary,auto,9,2,1,2,1,0,0,0,0,2,48935,28381
+DroneVehicle RGB,frames_05400,primary,automatic_alternative,9,2,1,2,1,0,0,0,0,2,48935,28381
+DroneVehicle RGB,frames_05400,primary,requested,9,2,1,2,1,1,1,0,0,2,48935,28381
+DroneVehicle RGB,frames_05500,all,auto,9,1,0,0,0,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_05500,all,automatic_alternative,9,1,0,0,0,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_05500,all,requested,9,1,1,1,1,1,1,1,0,1,48931,28381
+DroneVehicle RGB,frames_05500,designated,auto,9,1,0,0,0,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_05500,designated,automatic_alternative,9,1,0,0,0,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_05500,designated,requested,9,1,1,1,1,1,1,1,0,1,48931,28381
+DroneVehicle RGB,frames_05600,all,auto,1,2,0,0,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_05600,all,auto,9,2,1,1,0,0,0,0,0,1,48937,28381
+DroneVehicle RGB,frames_05600,all,automatic_alternative,1,2,1,1,1,0,0,1,0,1,48936,28381
+DroneVehicle RGB,frames_05600,all,automatic_alternative,9,2,1,1,0,0,0,0,0,1,48937,28381
+DroneVehicle RGB,frames_05600,all,requested,1,2,0,0,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_05600,all,requested,9,2,1,1,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_05600,designated,auto,9,2,1,1,0,0,0,0,0,1,48937,28381
+DroneVehicle RGB,frames_05600,designated,automatic_alternative,9,2,1,1,0,0,0,0,0,1,48937,28381
+DroneVehicle RGB,frames_05600,designated,requested,9,2,1,1,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_05600,primary,auto,1,2,0,0,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_05600,primary,automatic_alternative,1,2,1,1,1,0,0,1,0,1,48936,28381
+DroneVehicle RGB,frames_05600,primary,requested,1,2,0,0,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_05700,all,auto,1,1,1,1,1,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_05700,all,auto,9,3,1,1,0,0,0,0,0,1,48940.3333,28381
+DroneVehicle RGB,frames_05700,all,automatic_alternative,1,1,1,1,1,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_05700,all,automatic_alternative,9,3,1,1,0,0,0,0,0,1,48940.3333,28381
+DroneVehicle RGB,frames_05700,all,requested,1,1,1,1,1,1,1,0,0,0,48943,28381
+DroneVehicle RGB,frames_05700,all,requested,9,3,0,1,0,1,0,0,0,1,48939.6667,28381
+DroneVehicle RGB,frames_05700,designated,auto,9,1,0,1,0,0,0,0,0,1,48937,28381
+DroneVehicle RGB,frames_05700,designated,automatic_alternative,9,1,0,1,0,0,0,0,0,1,48937,28381
+DroneVehicle RGB,frames_05700,designated,requested,9,1,0,1,0,1,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_05700,primary,auto,1,1,1,1,1,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_05700,primary,auto,9,2,1,0,0,0,0,0,0,0,48942,28381
+DroneVehicle RGB,frames_05700,primary,automatic_alternative,1,1,1,1,1,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_05700,primary,automatic_alternative,9,2,1,0,0,0,0,0,0,0,48942,28381
+DroneVehicle RGB,frames_05700,primary,requested,1,1,1,1,1,1,1,0,0,0,48943,28381
+DroneVehicle RGB,frames_05700,primary,requested,9,2,0,0,0,0,0,0,0,0,48942,28381
+DroneVehicle RGB,frames_05800,all,auto,1,1,0,0,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_05800,all,auto,9,2,1,2,1,0,0,0,0,2,48935,28381
+DroneVehicle RGB,frames_05800,all,automatic_alternative,1,1,0,0,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_05800,all,automatic_alternative,9,2,1,2,1,0,0,0,0,2,48935,28381
+DroneVehicle RGB,frames_05800,all,requested,1,1,0,0,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_05800,all,requested,9,2,1,2,1,2,1,0,0,2,48935,28381
+DroneVehicle RGB,frames_05800,designated,auto,9,1,0,1,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_05800,designated,automatic_alternative,9,1,0,1,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_05800,designated,requested,9,1,0,1,0,1,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_05800,primary,auto,1,1,0,0,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_05800,primary,auto,9,1,1,1,1,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_05800,primary,automatic_alternative,1,1,0,0,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_05800,primary,automatic_alternative,9,1,1,1,1,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_05800,primary,requested,1,1,0,0,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_05800,primary,requested,9,1,1,1,1,1,1,0,0,1,48935,28381
+DroneVehicle RGB,frames_05900,all,auto,9,3,1,1,0,0,0,0,0,1,48936.3333,28381
+DroneVehicle RGB,frames_05900,all,automatic_alternative,9,3,1,1,0,0,0,0,0,1,48936.3333,28381
+DroneVehicle RGB,frames_05900,all,requested,9,3,1,1,0,0,0,0,0,1,48936.3333,28381
+DroneVehicle RGB,frames_05900,designated,auto,9,1,1,0,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_05900,designated,automatic_alternative,9,1,1,0,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_05900,designated,requested,9,1,1,0,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_05900,primary,auto,9,2,0,1,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_05900,primary,automatic_alternative,9,2,0,1,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_05900,primary,requested,9,2,0,1,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_06000,all,auto,9,1,0,1,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_06000,all,automatic_alternative,9,1,0,1,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_06000,all,requested,9,1,0,1,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_06000,primary,auto,9,1,0,1,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_06000,primary,automatic_alternative,9,1,0,1,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_06000,primary,requested,9,1,0,1,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_06100,all,auto,9,1,0,1,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_06100,all,automatic_alternative,9,1,0,1,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_06100,all,requested,9,1,0,1,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_06100,designated,auto,9,1,0,1,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_06100,designated,automatic_alternative,9,1,0,1,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_06100,designated,requested,9,1,0,1,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_06200,all,auto,9,3,0,3,0,0,0,0,0,3,48933,28381
+DroneVehicle RGB,frames_06200,all,automatic_alternative,9,3,0,3,0,0,0,0,0,3,48933,28381
+DroneVehicle RGB,frames_06200,all,requested,9,3,0,3,0,1,0,0,0,3,48933,28381
+DroneVehicle RGB,frames_06200,designated,auto,9,1,0,1,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_06200,designated,automatic_alternative,9,1,0,1,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_06200,designated,requested,9,1,0,1,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_06200,primary,auto,9,2,0,2,0,0,0,0,0,2,48933,28381
+DroneVehicle RGB,frames_06200,primary,automatic_alternative,9,2,0,2,0,0,0,0,0,2,48933,28381
+DroneVehicle RGB,frames_06200,primary,requested,9,2,0,2,0,1,0,0,0,2,48933,28381
+DroneVehicle RGB,frames_06300,all,auto,9,1,0,0,0,0,0,0,0,0,48931,28381
+DroneVehicle RGB,frames_06300,all,automatic_alternative,9,1,0,0,0,0,0,0,0,0,48931,28381
+DroneVehicle RGB,frames_06300,all,requested,9,1,0,0,0,0,0,0,0,0,48931,28381
+DroneVehicle RGB,frames_06300,designated,auto,9,1,0,0,0,0,0,0,0,0,48931,28381
+DroneVehicle RGB,frames_06300,designated,automatic_alternative,9,1,0,0,0,0,0,0,0,0,48931,28381
+DroneVehicle RGB,frames_06300,designated,requested,9,1,0,0,0,0,0,0,0,0,48931,28381
+DroneVehicle RGB,frames_06400,all,auto,1,1,0,0,0,0,0,0,0,1,48929,28381
+DroneVehicle RGB,frames_06400,all,automatic_alternative,1,1,0,0,0,0,0,0,0,1,48929,28381
+DroneVehicle RGB,frames_06400,all,requested,1,1,0,0,0,0,0,0,0,1,48929,28381
+DroneVehicle RGB,frames_06400,primary,auto,1,1,0,0,0,0,0,0,0,1,48929,28381
+DroneVehicle RGB,frames_06400,primary,automatic_alternative,1,1,0,0,0,0,0,0,0,1,48929,28381
+DroneVehicle RGB,frames_06400,primary,requested,1,1,0,0,0,0,0,0,0,1,48929,28381
+DroneVehicle RGB,frames_06500,all,auto,1,1,1,0,0,0,0,0,0,1,48937,28381
+DroneVehicle RGB,frames_06500,all,auto,9,3,0,1,0,0,0,0,0,1,48937.6667,28381
+DroneVehicle RGB,frames_06500,all,automatic_alternative,1,1,1,0,0,0,0,0,0,1,48937,28381
+DroneVehicle RGB,frames_06500,all,automatic_alternative,9,3,0,1,0,0,0,0,0,1,48937.6667,28381
+DroneVehicle RGB,frames_06500,all,requested,1,1,1,0,0,0,0,0,0,1,48937,28381
+DroneVehicle RGB,frames_06500,all,requested,9,3,0,0,0,0,0,0,0,0,48939.6667,28381
+DroneVehicle RGB,frames_06500,designated,auto,9,2,0,1,0,0,0,0,0,1,48938,28381
+DroneVehicle RGB,frames_06500,designated,automatic_alternative,9,2,0,1,0,0,0,0,0,1,48938,28381
+DroneVehicle RGB,frames_06500,designated,requested,9,2,0,0,0,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_06500,primary,auto,1,1,1,0,0,0,0,0,0,1,48937,28381
+DroneVehicle RGB,frames_06500,primary,auto,9,1,0,0,0,0,0,0,0,0,48937,28381
+DroneVehicle RGB,frames_06500,primary,automatic_alternative,1,1,1,0,0,0,0,0,0,1,48937,28381
+DroneVehicle RGB,frames_06500,primary,automatic_alternative,9,1,0,0,0,0,0,0,0,0,48937,28381
+DroneVehicle RGB,frames_06500,primary,requested,1,1,1,0,0,0,0,0,0,1,48937,28381
+DroneVehicle RGB,frames_06500,primary,requested,9,1,0,0,0,0,0,0,0,0,48937,28381
+DroneVehicle RGB,frames_06600,all,auto,1,1,0,0,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_06600,all,auto,9,3,0,1,0,0,0,0,0,1,48939.6667,28381
+DroneVehicle RGB,frames_06600,all,automatic_alternative,1,1,0,0,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_06600,all,automatic_alternative,9,3,0,1,0,0,0,0,0,1,48939.6667,28381
+DroneVehicle RGB,frames_06600,all,requested,1,1,0,0,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_06600,all,requested,9,3,1,2,1,1,1,1,0,2,48937.6667,28381
+DroneVehicle RGB,frames_06600,designated,auto,9,2,0,1,0,0,0,0,0,1,48938,28381
+DroneVehicle RGB,frames_06600,designated,automatic_alternative,9,2,0,1,0,0,0,0,0,1,48938,28381
+DroneVehicle RGB,frames_06600,designated,requested,9,2,1,2,1,1,1,1,0,2,48935,28381
+DroneVehicle RGB,frames_06600,primary,auto,1,1,0,0,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_06600,primary,auto,9,1,0,0,0,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_06600,primary,automatic_alternative,1,1,0,0,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_06600,primary,automatic_alternative,9,1,0,0,0,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_06600,primary,requested,1,1,0,0,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_06600,primary,requested,9,1,0,0,0,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_06700,all,auto,9,2,1,0,0,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_06700,all,automatic_alternative,9,2,1,0,0,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_06700,all,requested,9,2,1,0,0,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_06700,designated,auto,9,1,0,0,0,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_06700,designated,automatic_alternative,9,1,0,0,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_06700,designated,requested,9,1,0,0,0,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_06700,primary,auto,9,1,1,0,0,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_06700,primary,automatic_alternative,9,1,1,0,0,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_06700,primary,requested,9,1,1,0,0,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_06800,all,auto,1,1,0,1,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_06800,all,auto,9,1,0,0,0,0,0,0,0,0,48931,28381
+DroneVehicle RGB,frames_06800,all,automatic_alternative,1,1,0,1,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_06800,all,automatic_alternative,9,1,0,0,0,0,0,0,0,0,48931,28381
+DroneVehicle RGB,frames_06800,all,requested,1,1,0,1,0,1,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_06800,all,requested,9,1,0,0,0,0,0,0,0,0,48931,28381
+DroneVehicle RGB,frames_06800,primary,auto,1,1,0,1,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_06800,primary,auto,9,1,0,0,0,0,0,0,0,0,48931,28381
+DroneVehicle RGB,frames_06800,primary,automatic_alternative,1,1,0,1,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_06800,primary,automatic_alternative,9,1,0,0,0,0,0,0,0,0,48931,28381
+DroneVehicle RGB,frames_06800,primary,requested,1,1,0,1,0,1,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_06800,primary,requested,9,1,0,0,0,0,0,0,0,0,48931,28381
+DroneVehicle RGB,frames_06900,all,auto,9,3,0,2,0,0,0,0,0,2,48936.3333,28381
+DroneVehicle RGB,frames_06900,all,automatic_alternative,9,3,0,2,0,0,0,0,0,2,48936.3333,28381
+DroneVehicle RGB,frames_06900,all,requested,9,3,0,2,0,0,0,0,0,2,48935.6667,28381
+DroneVehicle RGB,frames_06900,designated,auto,9,3,0,2,0,0,0,0,0,2,48936.3333,28381
+DroneVehicle RGB,frames_06900,designated,automatic_alternative,9,3,0,2,0,0,0,0,0,2,48936.3333,28381
+DroneVehicle RGB,frames_06900,designated,requested,9,3,0,2,0,0,0,0,0,2,48935.6667,28381
+DroneVehicle RGB,frames_07000,all,auto,1,1,0,0,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_07000,all,auto,9,2,0,2,0,0,0,0,0,2,48932,28381
+DroneVehicle RGB,frames_07000,all,automatic_alternative,1,1,0,0,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_07000,all,automatic_alternative,9,2,0,2,0,0,0,0,0,2,48932,28381
+DroneVehicle RGB,frames_07000,all,requested,1,1,0,0,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_07000,all,requested,9,2,0,2,0,0,0,0,0,2,48932,28381
+DroneVehicle RGB,frames_07000,designated,auto,9,2,0,2,0,0,0,0,0,2,48932,28381
+DroneVehicle RGB,frames_07000,designated,automatic_alternative,9,2,0,2,0,0,0,0,0,2,48932,28381
+DroneVehicle RGB,frames_07000,designated,requested,9,2,0,2,0,0,0,0,0,2,48932,28381
+DroneVehicle RGB,frames_07000,primary,auto,1,1,0,0,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_07000,primary,automatic_alternative,1,1,0,0,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_07000,primary,requested,1,1,0,0,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_07100,all,auto,9,2,0,1,0,0,0,0,0,1,48941,28381
+DroneVehicle RGB,frames_07100,all,automatic_alternative,9,2,0,1,0,0,0,0,0,1,48941,28381
+DroneVehicle RGB,frames_07100,all,requested,9,2,0,1,0,0,0,0,0,1,48940,28381
+DroneVehicle RGB,frames_07100,designated,auto,9,1,0,0,0,0,0,0,0,0,48945,28381
+DroneVehicle RGB,frames_07100,designated,automatic_alternative,9,1,0,0,0,0,0,0,0,0,48945,28381
+DroneVehicle RGB,frames_07100,designated,requested,9,1,0,0,0,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_07100,primary,auto,9,1,0,1,0,0,0,0,0,1,48937,28381
+DroneVehicle RGB,frames_07100,primary,automatic_alternative,9,1,0,1,0,0,0,0,0,1,48937,28381
+DroneVehicle RGB,frames_07100,primary,requested,9,1,0,1,0,0,0,0,0,1,48937,28381
+DroneVehicle RGB,frames_07200,all,auto,1,1,0,0,0,0,0,0,0,1,48929,28381
+DroneVehicle RGB,frames_07200,all,auto,9,2,0,1,0,0,0,0,0,1,48934,28381
+DroneVehicle RGB,frames_07200,all,automatic_alternative,1,1,0,0,0,0,0,0,0,1,48929,28381
+DroneVehicle RGB,frames_07200,all,automatic_alternative,9,2,1,1,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_07200,all,requested,1,1,0,0,0,0,0,0,0,1,48929,28381
+DroneVehicle RGB,frames_07200,all,requested,9,2,1,1,0,0,0,0,0,1,48932,28381
+DroneVehicle RGB,frames_07200,primary,auto,1,1,0,0,0,0,0,0,0,1,48929,28381
+DroneVehicle RGB,frames_07200,primary,auto,9,2,0,1,0,0,0,0,0,1,48934,28381
+DroneVehicle RGB,frames_07200,primary,automatic_alternative,1,1,0,0,0,0,0,0,0,1,48929,28381
+DroneVehicle RGB,frames_07200,primary,automatic_alternative,9,2,1,1,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_07200,primary,requested,1,1,0,0,0,0,0,0,0,1,48929,28381
+DroneVehicle RGB,frames_07200,primary,requested,9,2,1,1,0,0,0,0,0,1,48932,28381
+DroneVehicle RGB,frames_07300,all,auto,1,1,0,0,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_07300,all,auto,9,3,1,3,1,0,0,0,0,3,48933,28381
+DroneVehicle RGB,frames_07300,all,automatic_alternative,1,1,0,0,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_07300,all,automatic_alternative,9,3,1,3,1,0,0,0,0,3,48933,28381
+DroneVehicle RGB,frames_07300,all,requested,1,1,0,0,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_07300,all,requested,9,3,1,3,1,2,1,0,0,3,48933,28381
+DroneVehicle RGB,frames_07300,primary,auto,1,1,0,0,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_07300,primary,auto,9,3,1,3,1,0,0,0,0,3,48933,28381
+DroneVehicle RGB,frames_07300,primary,automatic_alternative,1,1,0,0,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_07300,primary,automatic_alternative,9,3,1,3,1,0,0,0,0,3,48933,28381
+DroneVehicle RGB,frames_07300,primary,requested,1,1,0,0,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_07300,primary,requested,9,3,1,3,1,2,1,0,0,3,48933,28381
+DroneVehicle RGB,frames_07400,all,auto,1,1,0,1,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_07400,all,auto,9,1,0,0,0,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_07400,all,automatic_alternative,1,1,0,1,0,0,0,0,0,0,48931,28381
+DroneVehicle RGB,frames_07400,all,automatic_alternative,9,1,0,0,0,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_07400,all,requested,1,1,0,1,0,1,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_07400,all,requested,9,1,1,0,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_07400,designated,auto,9,1,0,0,0,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_07400,designated,automatic_alternative,9,1,0,0,0,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_07400,designated,requested,9,1,1,0,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_07400,primary,auto,1,1,0,1,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_07400,primary,automatic_alternative,1,1,0,1,0,0,0,0,0,0,48931,28381
+DroneVehicle RGB,frames_07400,primary,requested,1,1,0,1,0,1,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_07500,all,auto,9,2,0,1,0,0,0,0,0,1,48938,28381
+DroneVehicle RGB,frames_07500,all,automatic_alternative,9,2,0,1,0,0,0,0,0,1,48938,28381
+DroneVehicle RGB,frames_07500,all,requested,9,2,1,1,0,0,0,0,0,1,48936,28381
+DroneVehicle RGB,frames_07500,designated,auto,9,1,0,0,0,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_07500,designated,automatic_alternative,9,1,0,0,0,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_07500,designated,requested,9,1,1,0,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_07500,primary,auto,9,1,0,1,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_07500,primary,automatic_alternative,9,1,0,1,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_07500,primary,requested,9,1,0,1,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_07600,all,auto,9,1,0,0,0,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_07600,all,automatic_alternative,9,1,0,0,0,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_07600,all,requested,9,1,0,1,0,1,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_07600,designated,auto,9,1,0,0,0,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_07600,designated,automatic_alternative,9,1,0,0,0,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_07600,designated,requested,9,1,0,1,0,1,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_07700,all,auto,1,1,0,1,0,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_07700,all,auto,9,3,0,3,0,0,0,0,0,3,48933,28381
+DroneVehicle RGB,frames_07700,all,automatic_alternative,1,1,0,1,0,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_07700,all,automatic_alternative,9,3,0,3,0,0,0,0,0,3,48933,28381
+DroneVehicle RGB,frames_07700,all,requested,1,1,0,1,0,1,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_07700,all,requested,9,3,0,3,0,0,0,0,0,3,48933,28381
+DroneVehicle RGB,frames_07700,designated,auto,9,1,0,1,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_07700,designated,automatic_alternative,9,1,0,1,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_07700,designated,requested,9,1,0,1,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_07700,primary,auto,1,1,0,1,0,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_07700,primary,auto,9,2,0,2,0,0,0,0,0,2,48933,28381
+DroneVehicle RGB,frames_07700,primary,automatic_alternative,1,1,0,1,0,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_07700,primary,automatic_alternative,9,2,0,2,0,0,0,0,0,2,48933,28381
+DroneVehicle RGB,frames_07700,primary,requested,1,1,0,1,0,1,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_07700,primary,requested,9,2,0,2,0,0,0,0,0,2,48933,28381
+DroneVehicle RGB,frames_07800,all,auto,1,2,1,1,1,0,0,0,0,1,48937,28381
+DroneVehicle RGB,frames_07800,all,auto,9,1,0,0,0,0,0,0,0,0,48937,28381
+DroneVehicle RGB,frames_07800,all,automatic_alternative,1,2,1,2,1,0,0,0,0,0,48940,28381
+DroneVehicle RGB,frames_07800,all,automatic_alternative,9,1,0,0,0,0,0,0,0,0,48937,28381
+DroneVehicle RGB,frames_07800,all,requested,1,2,1,1,1,1,1,0,0,1,48937,28381
+DroneVehicle RGB,frames_07800,all,requested,9,1,0,0,0,0,0,0,0,0,48937,28381
+DroneVehicle RGB,frames_07800,designated,auto,9,1,0,0,0,0,0,0,0,0,48937,28381
+DroneVehicle RGB,frames_07800,designated,automatic_alternative,9,1,0,0,0,0,0,0,0,0,48937,28381
+DroneVehicle RGB,frames_07800,designated,requested,9,1,0,0,0,0,0,0,0,0,48937,28381
+DroneVehicle RGB,frames_07800,primary,auto,1,2,1,1,1,0,0,0,0,1,48937,28381
+DroneVehicle RGB,frames_07800,primary,automatic_alternative,1,2,1,2,1,0,0,0,0,0,48940,28381
+DroneVehicle RGB,frames_07800,primary,requested,1,2,1,1,1,1,1,0,0,1,48937,28381
+DroneVehicle RGB,frames_07900,all,auto,1,1,1,1,1,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_07900,all,auto,9,1,0,1,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_07900,all,automatic_alternative,1,1,1,1,1,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_07900,all,automatic_alternative,9,1,0,1,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_07900,all,requested,1,1,0,1,0,1,0,0,1,0,48933,28381
+DroneVehicle RGB,frames_07900,all,requested,9,1,0,1,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_07900,designated,auto,9,1,0,1,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_07900,designated,automatic_alternative,9,1,0,1,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_07900,designated,requested,9,1,0,1,0,0,0,0,0,1,48931,28381
+DroneVehicle RGB,frames_07900,primary,auto,1,1,1,1,1,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_07900,primary,automatic_alternative,1,1,1,1,1,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_07900,primary,requested,1,1,0,1,0,1,0,0,1,0,48933,28381
+DroneVehicle RGB,frames_08000,all,auto,9,4,0,1,0,0,0,0,0,1,48938,28381
+DroneVehicle RGB,frames_08000,all,automatic_alternative,9,4,0,1,0,0,0,0,0,1,48938,28381
+DroneVehicle RGB,frames_08000,all,requested,9,4,1,2,0,2,0,0,0,2,48934.5,28381
+DroneVehicle RGB,frames_08000,designated,auto,9,2,0,0,0,0,0,0,0,0,48940,28381
+DroneVehicle RGB,frames_08000,designated,automatic_alternative,9,2,0,0,0,0,0,0,0,0,48940,28381
+DroneVehicle RGB,frames_08000,designated,requested,9,2,1,1,0,1,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_08000,primary,auto,9,2,0,1,0,0,0,0,0,1,48936,28381
+DroneVehicle RGB,frames_08000,primary,automatic_alternative,9,2,0,1,0,0,0,0,0,1,48936,28381
+DroneVehicle RGB,frames_08000,primary,requested,9,2,0,1,0,1,0,0,0,1,48936,28381
+DroneVehicle RGB,frames_08100,all,auto,1,2,1,1,1,0,0,0,0,1,48936,28381
+DroneVehicle RGB,frames_08100,all,automatic_alternative,1,2,1,1,1,0,0,0,0,1,48936,28381
+DroneVehicle RGB,frames_08100,all,requested,1,2,1,1,1,1,1,0,0,1,48936,28381
+DroneVehicle RGB,frames_08100,primary,auto,1,2,1,1,1,0,0,0,0,1,48936,28381
+DroneVehicle RGB,frames_08100,primary,automatic_alternative,1,2,1,1,1,0,0,0,0,1,48936,28381
+DroneVehicle RGB,frames_08100,primary,requested,1,2,1,1,1,1,1,0,0,1,48936,28381
+DroneVehicle RGB,frames_08200,all,auto,1,1,1,1,1,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_08200,all,auto,9,2,0,1,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_08200,all,automatic_alternative,1,1,1,1,1,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_08200,all,automatic_alternative,9,2,0,1,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_08200,all,requested,1,1,1,1,1,1,1,0,0,0,48943,28381
+DroneVehicle RGB,frames_08200,all,requested,9,2,0,1,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_08200,primary,auto,1,1,1,1,1,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_08200,primary,auto,9,2,0,1,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_08200,primary,automatic_alternative,1,1,1,1,1,0,0,0,0,0,48943,28381
+DroneVehicle RGB,frames_08200,primary,automatic_alternative,9,2,0,1,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_08200,primary,requested,1,1,1,1,1,1,1,0,0,0,48943,28381
+DroneVehicle RGB,frames_08200,primary,requested,9,2,0,1,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_08300,all,auto,1,2,1,0,0,0,0,0,0,2,48932,28381
+DroneVehicle RGB,frames_08300,all,auto,9,2,0,1,0,0,0,0,0,1,48937,28381
+DroneVehicle RGB,frames_08300,all,automatic_alternative,1,2,1,0,0,0,0,0,0,2,48932,28381
+DroneVehicle RGB,frames_08300,all,automatic_alternative,9,2,0,1,0,0,0,0,0,1,48937,28381
+DroneVehicle RGB,frames_08300,all,requested,1,2,1,0,0,0,0,0,0,2,48932,28381
+DroneVehicle RGB,frames_08300,all,requested,9,2,1,2,1,1,1,1,0,2,48931,28381
+DroneVehicle RGB,frames_08300,designated,auto,9,2,0,1,0,0,0,0,0,1,48937,28381
+DroneVehicle RGB,frames_08300,designated,automatic_alternative,9,2,0,1,0,0,0,0,0,1,48937,28381
+DroneVehicle RGB,frames_08300,designated,requested,9,2,1,2,1,1,1,1,0,2,48931,28381
+DroneVehicle RGB,frames_08300,primary,auto,1,2,1,0,0,0,0,0,0,2,48932,28381
+DroneVehicle RGB,frames_08300,primary,automatic_alternative,1,2,1,0,0,0,0,0,0,2,48932,28381
+DroneVehicle RGB,frames_08300,primary,requested,1,2,1,0,0,0,0,0,0,2,48932,28381
+DroneVehicle RGB,frames_08400,all,auto,9,2,0,1,0,0,0,0,0,1,48936,28381
+DroneVehicle RGB,frames_08400,all,automatic_alternative,9,2,0,1,0,0,0,0,0,1,48936,28381
+DroneVehicle RGB,frames_08400,all,requested,9,2,0,1,0,0,0,0,0,1,48936,28381
+DroneVehicle RGB,frames_08400,designated,auto,9,1,0,1,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_08400,designated,automatic_alternative,9,1,0,1,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_08400,designated,requested,9,1,0,1,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_08400,primary,auto,9,1,0,0,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_08400,primary,automatic_alternative,9,1,0,0,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_08400,primary,requested,9,1,0,0,0,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_08500,all,auto,1,1,1,1,1,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_08500,all,auto,9,3,0,2,0,0,0,0,0,2,48933.6667,28381
+DroneVehicle RGB,frames_08500,all,automatic_alternative,1,1,1,1,1,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_08500,all,automatic_alternative,9,3,0,2,0,0,0,0,0,2,48933.6667,28381
+DroneVehicle RGB,frames_08500,all,requested,1,1,1,1,1,1,1,0,0,0,48939,28381
+DroneVehicle RGB,frames_08500,all,requested,9,3,0,2,0,0,0,0,0,2,48933.6667,28381
+DroneVehicle RGB,frames_08500,designated,auto,9,1,0,0,0,0,0,0,0,0,48937,28381
+DroneVehicle RGB,frames_08500,designated,automatic_alternative,9,1,0,0,0,0,0,0,0,0,48937,28381
+DroneVehicle RGB,frames_08500,designated,requested,9,1,0,0,0,0,0,0,0,0,48937,28381
+DroneVehicle RGB,frames_08500,primary,auto,1,1,1,1,1,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_08500,primary,auto,9,2,0,2,0,0,0,0,0,2,48932,28381
+DroneVehicle RGB,frames_08500,primary,automatic_alternative,1,1,1,1,1,0,0,0,0,0,48939,28381
+DroneVehicle RGB,frames_08500,primary,automatic_alternative,9,2,0,2,0,0,0,0,0,2,48932,28381
+DroneVehicle RGB,frames_08500,primary,requested,1,1,1,1,1,1,1,0,0,0,48939,28381
+DroneVehicle RGB,frames_08500,primary,requested,9,2,0,2,0,0,0,0,0,2,48932,28381
+DroneVehicle RGB,frames_08600,all,auto,1,1,1,0,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_08600,all,auto,9,2,1,1,1,0,0,0,0,1,48940,28381
+DroneVehicle RGB,frames_08600,all,automatic_alternative,1,1,1,0,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_08600,all,automatic_alternative,9,2,1,1,1,0,0,0,0,1,48940,28381
+DroneVehicle RGB,frames_08600,all,requested,1,1,1,0,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_08600,all,requested,9,2,2,1,1,1,1,0,0,1,48937,28381
+DroneVehicle RGB,frames_08600,designated,auto,9,2,1,1,1,0,0,0,0,1,48940,28381
+DroneVehicle RGB,frames_08600,designated,automatic_alternative,9,2,1,1,1,0,0,0,0,1,48940,28381
+DroneVehicle RGB,frames_08600,designated,requested,9,2,2,1,1,1,1,0,0,1,48937,28381
+DroneVehicle RGB,frames_08600,primary,auto,1,1,1,0,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_08600,primary,automatic_alternative,1,1,1,0,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_08600,primary,requested,1,1,1,0,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_08700,all,auto,1,1,0,1,0,0,0,0,0,0,48937,28381
+DroneVehicle RGB,frames_08700,all,auto,9,3,1,2,1,0,0,0,0,2,48935.6667,28381
+DroneVehicle RGB,frames_08700,all,automatic_alternative,1,1,0,1,0,0,0,0,0,0,48937,28381
+DroneVehicle RGB,frames_08700,all,automatic_alternative,9,3,2,3,2,0,0,1,0,3,48933,28381
+DroneVehicle RGB,frames_08700,all,requested,1,1,0,1,0,1,0,0,0,0,48937,28381
+DroneVehicle RGB,frames_08700,all,requested,9,3,2,3,2,2,2,1,0,3,48933,28381
+DroneVehicle RGB,frames_08700,designated,auto,9,2,0,1,0,0,0,0,0,1,48936,28381
+DroneVehicle RGB,frames_08700,designated,automatic_alternative,9,2,1,2,1,0,0,1,0,2,48932,28381
+DroneVehicle RGB,frames_08700,designated,requested,9,2,1,2,1,1,1,1,0,2,48932,28381
+DroneVehicle RGB,frames_08700,primary,auto,1,1,0,1,0,0,0,0,0,0,48937,28381
+DroneVehicle RGB,frames_08700,primary,auto,9,1,1,1,1,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_08700,primary,automatic_alternative,1,1,0,1,0,0,0,0,0,0,48937,28381
+DroneVehicle RGB,frames_08700,primary,automatic_alternative,9,1,1,1,1,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_08700,primary,requested,1,1,0,1,0,1,0,0,0,0,48937,28381
+DroneVehicle RGB,frames_08700,primary,requested,9,1,1,1,1,1,1,0,0,1,48935,28381
+DroneVehicle RGB,frames_08800,all,auto,1,2,1,1,1,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_08800,all,auto,9,3,0,1,0,0,0,0,0,1,48937.6667,28381
+DroneVehicle RGB,frames_08800,all,automatic_alternative,1,2,1,1,1,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_08800,all,automatic_alternative,9,3,1,2,1,0,0,1,0,2,48934.3333,28381
+DroneVehicle RGB,frames_08800,all,requested,1,2,1,1,1,1,1,0,0,1,48935,28381
+DroneVehicle RGB,frames_08800,all,requested,9,3,0,2,0,1,0,0,0,2,48935,28381
+DroneVehicle RGB,frames_08800,designated,auto,9,1,0,0,0,0,0,0,0,0,48941,28381
+DroneVehicle RGB,frames_08800,designated,automatic_alternative,9,1,1,1,1,0,0,1,0,1,48931,28381
+DroneVehicle RGB,frames_08800,designated,requested,9,1,0,1,0,1,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_08800,primary,auto,1,2,1,1,1,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_08800,primary,auto,9,2,0,1,0,0,0,0,0,1,48936,28381
+DroneVehicle RGB,frames_08800,primary,automatic_alternative,1,2,1,1,1,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_08800,primary,automatic_alternative,9,2,0,1,0,0,0,0,0,1,48936,28381
+DroneVehicle RGB,frames_08800,primary,requested,1,2,1,1,1,1,1,0,0,1,48935,28381
+DroneVehicle RGB,frames_08800,primary,requested,9,2,0,1,0,0,0,0,0,1,48936,28381
+DroneVehicle RGB,frames_08900,all,auto,1,1,0,0,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_08900,all,auto,9,3,2,2,1,0,0,0,0,2,48936.3333,28381
+DroneVehicle RGB,frames_08900,all,automatic_alternative,1,1,0,0,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_08900,all,automatic_alternative,9,3,2,2,1,0,0,0,0,2,48936.3333,28381
+DroneVehicle RGB,frames_08900,all,requested,1,1,0,0,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_08900,all,requested,9,3,2,2,1,1,1,0,0,2,48936.3333,28381
+DroneVehicle RGB,frames_08900,designated,auto,9,1,0,1,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_08900,designated,automatic_alternative,9,1,0,1,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_08900,designated,requested,9,1,0,1,0,0,0,0,0,1,48933,28381
+DroneVehicle RGB,frames_08900,primary,auto,1,1,0,0,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_08900,primary,auto,9,2,2,1,1,0,0,0,0,1,48938,28381
+DroneVehicle RGB,frames_08900,primary,automatic_alternative,1,1,0,0,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_08900,primary,automatic_alternative,9,2,2,1,1,0,0,0,0,1,48938,28381
+DroneVehicle RGB,frames_08900,primary,requested,1,1,0,0,0,0,0,0,0,1,48935,28381
+DroneVehicle RGB,frames_08900,primary,requested,9,2,2,1,1,1,1,0,0,1,48938,28381
+Iraq UAV,DJI_0006,all,auto,1,5,5,2,2,0,0,0,0,0,48938.2,28381
+Iraq UAV,DJI_0006,all,automatic_alternative,1,5,5,2,2,0,0,0,0,0,48938.2,28381
+Iraq UAV,DJI_0006,all,requested,1,5,5,2,2,2,2,0,0,0,48938.2,28381
+Iraq UAV,DJI_0006,primary,auto,1,5,5,2,2,0,0,0,0,0,48938.2,28381
+Iraq UAV,DJI_0006,primary,automatic_alternative,1,5,5,2,2,0,0,0,0,0,48938.2,28381
+Iraq UAV,DJI_0006,primary,requested,1,5,5,2,2,2,2,0,0,0,48938.2,28381
+Iraq UAV,DJI_0007,all,auto,1,3,3,0,0,0,0,0,0,3,48931,28381
+Iraq UAV,DJI_0007,all,auto,9,2,1,2,1,0,0,0,0,2,48932,28381
+Iraq UAV,DJI_0007,all,automatic_alternative,1,3,3,0,0,0,0,0,0,3,48931,28381
+Iraq UAV,DJI_0007,all,automatic_alternative,9,2,1,2,1,0,0,0,0,2,48932,28381
+Iraq UAV,DJI_0007,all,requested,1,3,3,0,0,0,0,0,0,3,48931,28381
+Iraq UAV,DJI_0007,all,requested,9,2,2,2,2,2,2,1,0,2,48930,28381
+Iraq UAV,DJI_0007,designated,auto,9,1,0,1,0,0,0,0,0,1,48933,28381
+Iraq UAV,DJI_0007,designated,automatic_alternative,9,1,0,1,0,0,0,0,0,1,48933,28381
+Iraq UAV,DJI_0007,designated,requested,9,1,1,1,1,1,1,1,0,1,48929,28381
+Iraq UAV,DJI_0007,primary,auto,1,3,3,0,0,0,0,0,0,3,48931,28381
+Iraq UAV,DJI_0007,primary,auto,9,1,1,1,1,0,0,0,0,1,48931,28381
+Iraq UAV,DJI_0007,primary,automatic_alternative,1,3,3,0,0,0,0,0,0,3,48931,28381
+Iraq UAV,DJI_0007,primary,automatic_alternative,9,1,1,1,1,0,0,0,0,1,48931,28381
+Iraq UAV,DJI_0007,primary,requested,1,3,3,0,0,0,0,0,0,3,48931,28381
+Iraq UAV,DJI_0007,primary,requested,9,1,1,1,1,1,1,0,0,1,48931,28381
+Iraq UAV,DJI_0008,all,auto,1,2,2,0,0,0,0,0,0,2,48930,28381
+Iraq UAV,DJI_0008,all,auto,9,2,2,2,2,0,0,0,0,2,48931,28381
+Iraq UAV,DJI_0008,all,automatic_alternative,1,2,2,0,0,0,0,0,0,2,48930,28381
+Iraq UAV,DJI_0008,all,automatic_alternative,9,2,2,2,2,0,0,0,0,2,48931,28381
+Iraq UAV,DJI_0008,all,requested,1,2,2,0,0,0,0,0,0,2,48930,28381
+Iraq UAV,DJI_0008,all,requested,9,2,2,2,2,2,2,0,0,2,48930,28381
+Iraq UAV,DJI_0008,designated,auto,9,2,2,2,2,0,0,0,0,2,48931,28381
+Iraq UAV,DJI_0008,designated,automatic_alternative,9,2,2,2,2,0,0,0,0,2,48931,28381
+Iraq UAV,DJI_0008,designated,requested,9,2,2,2,2,2,2,0,0,2,48930,28381
+Iraq UAV,DJI_0008,primary,auto,1,2,2,0,0,0,0,0,0,2,48930,28381
+Iraq UAV,DJI_0008,primary,automatic_alternative,1,2,2,0,0,0,0,0,0,2,48930,28381
+Iraq UAV,DJI_0008,primary,requested,1,2,2,0,0,0,0,0,0,2,48930,28381
+Iraq UAV,DJI_0013,all,auto,1,2,0,0,0,0,0,0,0,2,48931,28381
+Iraq UAV,DJI_0013,all,auto,9,1,0,1,0,0,0,0,0,1,48931,28381
+Iraq UAV,DJI_0013,all,automatic_alternative,1,2,0,0,0,0,0,0,0,2,48931,28381
+Iraq UAV,DJI_0013,all,automatic_alternative,9,1,0,1,0,0,0,0,0,1,48931,28381
+Iraq UAV,DJI_0013,all,requested,1,2,0,0,0,0,0,0,0,2,48932,28381
+Iraq UAV,DJI_0013,all,requested,9,1,0,1,0,0,0,0,0,1,48931,28381
+Iraq UAV,DJI_0013,designated,auto,9,1,0,1,0,0,0,0,0,1,48931,28381
+Iraq UAV,DJI_0013,designated,automatic_alternative,9,1,0,1,0,0,0,0,0,1,48931,28381
+Iraq UAV,DJI_0013,designated,requested,9,1,0,1,0,0,0,0,0,1,48931,28381
+Iraq UAV,DJI_0013,primary,auto,1,2,0,0,0,0,0,0,0,2,48931,28381
+Iraq UAV,DJI_0013,primary,automatic_alternative,1,2,0,0,0,0,0,0,0,2,48931,28381
+Iraq UAV,DJI_0013,primary,requested,1,2,0,0,0,0,0,0,0,2,48932,28381
+Iraq UAV,DJI_0014,all,auto,1,7,4,3,1,0,0,0,0,0,48939,28381
+Iraq UAV,DJI_0014,all,automatic_alternative,1,7,4,2,1,0,0,0,0,1,48938.4286,28381
+Iraq UAV,DJI_0014,all,requested,1,7,4,3,1,3,1,0,0,0,48939,28381
+Iraq UAV,DJI_0014,primary,auto,1,7,4,3,1,0,0,0,0,0,48939,28381
+Iraq UAV,DJI_0014,primary,automatic_alternative,1,7,4,2,1,0,0,0,0,1,48938.4286,28381
+Iraq UAV,DJI_0014,primary,requested,1,7,4,3,1,3,1,0,0,0,48939,28381
+Iraq UAV,DJI_0015,all,auto,1,3,3,0,0,0,0,0,0,3,48931.6667,28381
+Iraq UAV,DJI_0015,all,auto,9,1,1,1,1,0,0,0,0,1,48931,28381
+Iraq UAV,DJI_0015,all,automatic_alternative,1,3,3,0,0,0,0,0,0,3,48931.6667,28381
+Iraq UAV,DJI_0015,all,automatic_alternative,9,1,1,1,1,0,0,0,0,1,48931,28381
+Iraq UAV,DJI_0015,all,requested,1,3,1,1,0,1,0,0,0,2,48933.6667,28381
+Iraq UAV,DJI_0015,all,requested,9,1,1,1,1,1,1,0,0,1,48933,28381
+Iraq UAV,DJI_0015,primary,auto,1,3,3,0,0,0,0,0,0,3,48931.6667,28381
+Iraq UAV,DJI_0015,primary,auto,9,1,1,1,1,0,0,0,0,1,48931,28381
+Iraq UAV,DJI_0015,primary,automatic_alternative,1,3,3,0,0,0,0,0,0,3,48931.6667,28381
+Iraq UAV,DJI_0015,primary,automatic_alternative,9,1,1,1,1,0,0,0,0,1,48931,28381
+Iraq UAV,DJI_0015,primary,requested,1,3,1,1,0,1,0,0,0,2,48933.6667,28381
+Iraq UAV,DJI_0015,primary,requested,9,1,1,1,1,1,1,0,0,1,48933,28381
+Iraq UAV,DJI_0016,all,auto,1,4,3,3,2,0,0,0,0,0,48939.5,28381
+Iraq UAV,DJI_0016,all,automatic_alternative,1,4,3,3,2,0,0,0,0,0,48939.5,28381
+Iraq UAV,DJI_0016,all,requested,1,4,2,3,2,3,2,0,0,0,48939.5,28381
+Iraq UAV,DJI_0016,primary,auto,1,4,3,3,2,0,0,0,0,0,48939.5,28381
+Iraq UAV,DJI_0016,primary,automatic_alternative,1,4,3,3,2,0,0,0,0,0,48939.5,28381
+Iraq UAV,DJI_0016,primary,requested,1,4,2,3,2,3,2,0,0,0,48939.5,28381
+Iraq UAV,DJI_0017,all,auto,1,4,4,4,4,0,0,0,0,0,48939.5,28381
+Iraq UAV,DJI_0017,all,auto,9,1,1,0,0,0,0,0,0,0,48939,28381
+Iraq UAV,DJI_0017,all,automatic_alternative,1,4,4,4,4,0,0,0,0,0,48939.5,28381
+Iraq UAV,DJI_0017,all,automatic_alternative,9,1,1,0,0,0,0,0,0,0,48939,28381
+Iraq UAV,DJI_0017,all,requested,1,4,4,4,4,4,4,0,0,0,48939.5,28381
+Iraq UAV,DJI_0017,all,requested,9,1,0,0,0,0,0,0,0,0,48939,28381
+Iraq UAV,DJI_0017,designated,auto,9,1,1,0,0,0,0,0,0,0,48939,28381
+Iraq UAV,DJI_0017,designated,automatic_alternative,9,1,1,0,0,0,0,0,0,0,48939,28381
+Iraq UAV,DJI_0017,designated,requested,9,1,0,0,0,0,0,0,0,0,48939,28381
+Iraq UAV,DJI_0017,primary,auto,1,4,4,4,4,0,0,0,0,0,48939.5,28381
+Iraq UAV,DJI_0017,primary,automatic_alternative,1,4,4,4,4,0,0,0,0,0,48939.5,28381
+Iraq UAV,DJI_0017,primary,requested,1,4,4,4,4,4,4,0,0,0,48939.5,28381
+Iraq UAV,all,all,auto,1,42,35,18,15,0,0,0,0,11,48936.8571,28381
+Iraq UAV,all,all,auto,9,9,7,7,5,0,0,0,0,7,48932.7778,28381
+Iraq UAV,all,all,automatic_alternative,1,42,35,17,15,0,0,0,0,12,48936.7619,28381
+Iraq UAV,all,all,automatic_alternative,9,9,7,7,5,0,0,0,0,7,48932.7778,28381
+Iraq UAV,all,all,requested,1,42,32,19,15,19,15,0,0,10,48937.0476,28381
+Iraq UAV,all,all,requested,9,9,6,7,6,5,5,1,0,7,48932.3333,28381
+Iraq UAV,all,designated,auto,9,6,4,5,3,0,0,0,0,5,48932.6667,28381
+Iraq UAV,all,designated,automatic_alternative,9,6,4,5,3,0,0,0,0,5,48932.6667,28381
+Iraq UAV,all,designated,requested,9,6,4,5,4,3,3,1,0,5,48931.6667,28381
+Iraq UAV,all,primary,auto,1,42,35,18,15,0,0,0,0,11,48936.8571,28381
+Iraq UAV,all,primary,auto,9,3,3,2,2,0,0,0,0,2,48933,28381
+Iraq UAV,all,primary,automatic_alternative,1,42,35,17,15,0,0,0,0,12,48936.7619,28381
+Iraq UAV,all,primary,automatic_alternative,9,3,3,2,2,0,0,0,0,2,48933,28381
+Iraq UAV,all,primary,requested,1,42,32,19,15,19,15,0,0,10,48937.0476,28381
+Iraq UAV,all,primary,requested,9,3,2,2,2,2,2,0,0,2,48933.6667,28381
+Iraq UAV,video_2022-10-07_11-44-22,all,auto,1,7,6,3,3,0,0,0,0,0,48939,28381
+Iraq UAV,video_2022-10-07_11-44-22,all,auto,9,1,1,0,0,0,0,0,0,0,48937,28381
+Iraq UAV,video_2022-10-07_11-44-22,all,automatic_alternative,1,7,6,3,3,0,0,0,0,0,48939,28381
+Iraq UAV,video_2022-10-07_11-44-22,all,automatic_alternative,9,1,1,0,0,0,0,0,0,0,48937,28381
+Iraq UAV,video_2022-10-07_11-44-22,all,requested,1,7,6,3,3,3,3,0,0,0,48939,28381
+Iraq UAV,video_2022-10-07_11-44-22,all,requested,9,1,0,0,0,0,0,0,0,0,48937,28381
+Iraq UAV,video_2022-10-07_11-44-22,primary,auto,1,7,6,3,3,0,0,0,0,0,48939,28381
+Iraq UAV,video_2022-10-07_11-44-22,primary,auto,9,1,1,0,0,0,0,0,0,0,48937,28381
+Iraq UAV,video_2022-10-07_11-44-22,primary,automatic_alternative,1,7,6,3,3,0,0,0,0,0,48939,28381
+Iraq UAV,video_2022-10-07_11-44-22,primary,automatic_alternative,9,1,1,0,0,0,0,0,0,0,48937,28381
+Iraq UAV,video_2022-10-07_11-44-22,primary,requested,1,7,6,3,3,3,3,0,0,0,48939,28381
+Iraq UAV,video_2022-10-07_11-44-22,primary,requested,9,1,0,0,0,0,0,0,0,0,48937,28381
+Iraq UAV,video_2022-10-07_11-44-33,all,auto,1,5,5,3,3,0,0,0,0,1,48937,28381
+Iraq UAV,video_2022-10-07_11-44-33,all,auto,9,1,1,1,1,0,0,0,0,1,48931,28381
+Iraq UAV,video_2022-10-07_11-44-33,all,automatic_alternative,1,5,5,3,3,0,0,0,0,1,48937,28381
+Iraq UAV,video_2022-10-07_11-44-33,all,automatic_alternative,9,1,1,1,1,0,0,0,0,1,48931,28381
+Iraq UAV,video_2022-10-07_11-44-33,all,requested,1,5,5,3,3,3,3,0,0,1,48937,28381
+Iraq UAV,video_2022-10-07_11-44-33,all,requested,9,1,1,1,1,0,0,0,0,1,48931,28381
+Iraq UAV,video_2022-10-07_11-44-33,designated,auto,9,1,1,1,1,0,0,0,0,1,48931,28381
+Iraq UAV,video_2022-10-07_11-44-33,designated,automatic_alternative,9,1,1,1,1,0,0,0,0,1,48931,28381
+Iraq UAV,video_2022-10-07_11-44-33,designated,requested,9,1,1,1,1,0,0,0,0,1,48931,28381
+Iraq UAV,video_2022-10-07_11-44-33,primary,auto,1,5,5,3,3,0,0,0,0,1,48937,28381
+Iraq UAV,video_2022-10-07_11-44-33,primary,automatic_alternative,1,5,5,3,3,0,0,0,0,1,48937,28381
+Iraq UAV,video_2022-10-07_11-44-33,primary,requested,1,5,5,3,3,3,3,0,0,1,48937,28381
+TrafficNight,20231028,all,auto,1,50,37,29,25,0,0,0,0,19,48935.96,28381
+TrafficNight,20231028,all,auto,9,30,3,12,3,0,0,0,0,12,48935.8667,28381
+TrafficNight,20231028,all,automatic_alternative,1,50,35,26,23,0,0,1,3,21,48935.64,28381
+TrafficNight,20231028,all,automatic_alternative,9,30,3,14,3,0,0,0,0,14,48935.3333,28381
+TrafficNight,20231028,all,requested,1,50,37,34,27,34,27,5,3,15,48936.28,28381
+TrafficNight,20231028,all,requested,9,30,13,25,12,20,12,9,0,25,48933.6667,28381
+TrafficNight,20231028,designated,auto,1,39,26,23,19,0,0,0,0,14,48936.4359,28381
+TrafficNight,20231028,designated,auto,9,28,1,10,1,0,0,0,0,10,48936.1429,28381
+TrafficNight,20231028,designated,automatic_alternative,1,39,24,20,17,0,0,1,3,16,48936.0256,28381
+TrafficNight,20231028,designated,automatic_alternative,9,28,1,12,1,0,0,0,0,12,48935.5714,28381
+TrafficNight,20231028,designated,requested,1,39,26,28,21,28,21,5,3,10,48936.8462,28381
+TrafficNight,20231028,designated,requested,9,28,11,23,10,18,10,9,0,23,48933.7857,28381
+TrafficNight,20231028,primary,auto,1,11,11,6,6,0,0,0,0,5,48934.2727,28381
+TrafficNight,20231028,primary,auto,9,2,2,2,2,0,0,0,0,2,48932,28381
+TrafficNight,20231028,primary,automatic_alternative,1,11,11,6,6,0,0,0,0,5,48934.2727,28381
+TrafficNight,20231028,primary,automatic_alternative,9,2,2,2,2,0,0,0,0,2,48932,28381
+TrafficNight,20231028,primary,requested,1,11,11,6,6,6,6,0,0,5,48934.2727,28381
+TrafficNight,20231028,primary,requested,9,2,2,2,2,2,2,0,0,2,48932,28381
+TrafficNight,20231031,all,auto,1,45,15,15,8,0,0,0,0,23,48935.5333,28381
+TrafficNight,20231031,all,auto,9,25,7,15,4,0,0,0,0,15,48935.08,28381
+TrafficNight,20231031,all,automatic_alternative,1,45,12,16,7,0,0,0,1,24,48935.5333,28381
+TrafficNight,20231031,all,automatic_alternative,9,25,6,15,4,0,0,1,1,15,48935,28381
+TrafficNight,20231031,all,requested,1,45,24,15,13,15,13,6,1,23,48935.4444,28381
+TrafficNight,20231031,all,requested,9,25,11,17,8,14,8,4,0,17,48934.36,28381
+TrafficNight,20231031,designated,auto,1,36,9,11,4,0,0,0,0,20,48935.2222,28381
+TrafficNight,20231031,designated,auto,9,21,4,13,3,0,0,0,0,13,48934.9048,28381
+TrafficNight,20231031,designated,automatic_alternative,1,36,6,12,3,0,0,0,1,21,48935.2222,28381
+TrafficNight,20231031,designated,automatic_alternative,9,21,2,13,2,0,0,0,1,13,48934.8095,28381
+TrafficNight,20231031,designated,requested,1,36,18,11,9,11,9,6,1,20,48935.1111,28381
+TrafficNight,20231031,designated,requested,9,21,7,15,6,12,6,3,0,15,48934.0476,28381
+TrafficNight,20231031,primary,auto,1,9,6,4,4,0,0,0,0,3,48936.7778,28381
+TrafficNight,20231031,primary,auto,9,4,3,2,1,0,0,0,0,2,48936,28381
+TrafficNight,20231031,primary,automatic_alternative,1,9,6,4,4,0,0,0,0,3,48936.7778,28381
+TrafficNight,20231031,primary,automatic_alternative,9,4,4,2,2,0,0,1,0,2,48936,28381
+TrafficNight,20231031,primary,requested,1,9,6,4,4,4,4,0,0,3,48936.7778,28381
+TrafficNight,20231031,primary,requested,9,4,4,2,2,2,2,1,0,2,48936,28381
+TrafficNight,20231102,all,auto,1,38,13,19,3,0,0,0,0,19,48934,28381
+TrafficNight,20231102,all,auto,9,37,9,19,1,0,0,0,0,19,48933.973,28381
+TrafficNight,20231102,all,automatic_alternative,1,38,16,14,4,0,0,1,0,23,48933.3684,28381
+TrafficNight,20231102,all,automatic_alternative,9,37,2,22,0,0,0,0,1,22,48933.3784,28381
+TrafficNight,20231102,all,requested,1,38,7,10,1,7,1,0,2,28,48933.2105,28381
+TrafficNight,20231102,all,requested,9,37,4,20,0,12,0,0,1,20,48934.0811,28381
+TrafficNight,20231102,designated,auto,1,38,13,19,3,0,0,0,0,19,48934,28381
+TrafficNight,20231102,designated,auto,9,37,9,19,1,0,0,0,0,19,48933.973,28381
+TrafficNight,20231102,designated,automatic_alternative,1,38,16,14,4,0,0,1,0,23,48933.3684,28381
+TrafficNight,20231102,designated,automatic_alternative,9,37,2,22,0,0,0,0,1,22,48933.3784,28381
+TrafficNight,20231102,designated,requested,1,38,7,10,1,7,1,0,2,28,48933.2105,28381
+TrafficNight,20231102,designated,requested,9,37,4,20,0,12,0,0,1,20,48934.0811,28381
+TrafficNight,all,all,auto,1,133,65,63,36,0,0,0,0,61,48935.2556,28381
+TrafficNight,all,all,auto,9,92,19,46,8,0,0,0,0,46,48934.8913,28381
+TrafficNight,all,all,automatic_alternative,1,133,63,56,34,0,0,2,4,68,48934.9549,28381
+TrafficNight,all,all,automatic_alternative,9,92,11,51,7,0,0,1,2,51,48934.4565,28381
+TrafficNight,all,all,requested,1,133,68,59,41,56,41,11,6,66,48935.1203,28381
+TrafficNight,all,all,requested,9,92,28,62,20,46,20,13,1,62,48934.0217,28381
+TrafficNight,all,designated,auto,1,113,48,53,26,0,0,0,0,53,48935.2301,28381
+TrafficNight,all,designated,auto,9,86,14,42,5,0,0,0,0,42,48934.907,28381
+TrafficNight,all,designated,automatic_alternative,1,113,46,46,24,0,0,2,4,60,48934.8761,28381
+TrafficNight,all,designated,automatic_alternative,9,86,5,47,3,0,0,0,2,47,48934.4419,28381
+TrafficNight,all,designated,requested,1,113,51,49,31,46,31,11,6,58,48935.0708,28381
+TrafficNight,all,designated,requested,9,86,22,58,16,42,16,12,1,58,48933.9767,28381
+TrafficNight,all,primary,auto,1,20,17,10,10,0,0,0,0,8,48935.4,28381
+TrafficNight,all,primary,auto,9,6,5,4,3,0,0,0,0,4,48934.6667,28381
+TrafficNight,all,primary,automatic_alternative,1,20,17,10,10,0,0,0,0,8,48935.4,28381
+TrafficNight,all,primary,automatic_alternative,9,6,6,4,4,0,0,1,0,4,48934.6667,28381
+TrafficNight,all,primary,requested,1,20,17,10,10,10,10,0,0,8,48935.4,28381
+TrafficNight,all,primary,requested,9,6,6,4,4,4,4,1,0,4,48934.6667,28381
+UAV-OBB fresh,DJI_20250526183651_0034_D-M4v,all,auto,1,2,1,1,1,0,0,0,0,1,48939,28381
+UAV-OBB fresh,DJI_20250526183651_0034_D-M4v,all,automatic_alternative,1,2,1,1,1,0,0,0,0,1,48939,28381
+UAV-OBB fresh,DJI_20250526183651_0034_D-M4v,all,requested,1,2,1,1,1,1,1,0,0,1,48938,28381
+UAV-OBB fresh,DJI_20250526183651_0034_D-M4v,all,requested_no_truck,1,2,1,1,1,0,0,0,0,1,48939,28381
+UAV-OBB fresh,DJI_20250526183651_0034_D-M4v,designated,auto,1,1,0,0,0,0,0,0,0,1,48937,28381
+UAV-OBB fresh,DJI_20250526183651_0034_D-M4v,designated,automatic_alternative,1,1,0,0,0,0,0,0,0,1,48937,28381
+UAV-OBB fresh,DJI_20250526183651_0034_D-M4v,designated,requested,1,1,0,0,0,0,0,0,0,1,48935,28381
+UAV-OBB fresh,DJI_20250526183651_0034_D-M4v,designated,requested_no_truck,1,1,0,0,0,0,0,0,0,1,48937,28381
+UAV-OBB fresh,DJI_20250526183651_0034_D-M4v,primary,auto,1,1,1,1,1,0,0,0,0,0,48941,28381
+UAV-OBB fresh,DJI_20250526183651_0034_D-M4v,primary,automatic_alternative,1,1,1,1,1,0,0,0,0,0,48941,28381
+UAV-OBB fresh,DJI_20250526183651_0034_D-M4v,primary,requested,1,1,1,1,1,1,1,0,0,0,48941,28381
+UAV-OBB fresh,DJI_20250526183651_0034_D-M4v,primary,requested_no_truck,1,1,1,1,1,0,0,0,0,0,48941,28381
+UAV-OBB fresh,VID20251219083918,all,auto,1,3,3,3,3,0,0,0,0,0,48938.3333,28381
+UAV-OBB fresh,VID20251219083918,all,automatic_alternative,1,3,2,2,2,0,0,0,1,1,48937,28381
+UAV-OBB fresh,VID20251219083918,all,requested,1,3,3,3,3,3,3,0,0,0,48938.3333,28381
+UAV-OBB fresh,VID20251219083918,all,requested_no_truck,1,3,0,2,0,1,0,0,3,1,48941,28381
+UAV-OBB fresh,VID20251219083918,designated,auto,1,1,1,1,1,0,0,0,0,0,48937,28381
+UAV-OBB fresh,VID20251219083918,designated,automatic_alternative,1,1,1,1,1,0,0,0,0,0,48937,28381
+UAV-OBB fresh,VID20251219083918,designated,requested,1,1,1,1,1,1,1,0,0,0,48937,28381
+UAV-OBB fresh,VID20251219083918,designated,requested_no_truck,1,1,0,1,0,0,0,0,1,0,48943,28381
+UAV-OBB fresh,VID20251219083918,primary,auto,1,2,2,2,2,0,0,0,0,0,48939,28381
+UAV-OBB fresh,VID20251219083918,primary,automatic_alternative,1,2,1,1,1,0,0,0,1,1,48937,28381
+UAV-OBB fresh,VID20251219083918,primary,requested,1,2,2,2,2,2,2,0,0,0,48939,28381
+UAV-OBB fresh,VID20251219083918,primary,requested_no_truck,1,2,0,1,0,1,0,0,2,1,48940,28381
+UAV-OBB fresh,VID20251225083557,all,auto,1,3,0,2,0,0,0,0,0,1,48939,28381
+UAV-OBB fresh,VID20251225083557,all,automatic_alternative,1,3,0,1,0,0,0,0,0,2,48937.6667,28381
+UAV-OBB fresh,VID20251225083557,all,requested,1,3,0,2,0,0,0,0,0,1,48939,28381
+UAV-OBB fresh,VID20251225083557,all,requested_no_truck,1,3,0,2,0,0,0,0,0,1,48939,28381
+UAV-OBB fresh,VID20251225083557,designated,auto,1,3,0,2,0,0,0,0,0,1,48939,28381
+UAV-OBB fresh,VID20251225083557,designated,automatic_alternative,1,3,0,1,0,0,0,0,0,2,48937.6667,28381
+UAV-OBB fresh,VID20251225083557,designated,requested,1,3,0,2,0,0,0,0,0,1,48939,28381
+UAV-OBB fresh,VID20251225083557,designated,requested_no_truck,1,3,0,2,0,0,0,0,0,1,48939,28381
+UAV-OBB fresh,VID20251228123433,all,auto,1,1,0,1,0,0,0,0,0,0,48939,28381
+UAV-OBB fresh,VID20251228123433,all,automatic_alternative,1,1,0,1,0,0,0,0,0,0,48939,28381
+UAV-OBB fresh,VID20251228123433,all,requested,1,1,0,1,0,1,0,0,0,0,48939,28381
+UAV-OBB fresh,VID20251228123433,all,requested_no_truck,1,1,0,1,0,0,0,0,0,0,48939,28381
+UAV-OBB fresh,VID20251228123433,primary,auto,1,1,0,1,0,0,0,0,0,0,48939,28381
+UAV-OBB fresh,VID20251228123433,primary,automatic_alternative,1,1,0,1,0,0,0,0,0,0,48939,28381
+UAV-OBB fresh,VID20251228123433,primary,requested,1,1,0,1,0,1,0,0,0,0,48939,28381
+UAV-OBB fresh,VID20251228123433,primary,requested_no_truck,1,1,0,1,0,0,0,0,0,0,48939,28381
+UAV-OBB fresh,VID20251228132432,all,auto,1,1,1,1,1,0,0,0,0,0,48941,28381
+UAV-OBB fresh,VID20251228132432,all,automatic_alternative,1,1,1,1,1,0,0,0,0,0,48941,28381
+UAV-OBB fresh,VID20251228132432,all,requested,1,1,0,0,0,0,0,0,1,0,48941,28381
+UAV-OBB fresh,VID20251228132432,all,requested_no_truck,1,1,1,1,1,0,0,0,0,0,48941,28381
+UAV-OBB fresh,VID20251228132432,primary,auto,1,1,1,1,1,0,0,0,0,0,48941,28381
+UAV-OBB fresh,VID20251228132432,primary,automatic_alternative,1,1,1,1,1,0,0,0,0,0,48941,28381
+UAV-OBB fresh,VID20251228132432,primary,requested,1,1,0,0,0,0,0,0,1,0,48941,28381
+UAV-OBB fresh,VID20251228132432,primary,requested_no_truck,1,1,1,1,1,0,0,0,0,0,48941,28381
+UAV-OBB fresh,VID20251229082620,all,auto,1,2,2,2,2,0,0,0,0,0,48939,28381
+UAV-OBB fresh,VID20251229082620,all,automatic_alternative,1,2,2,2,2,0,0,0,0,0,48939,28381
+UAV-OBB fresh,VID20251229082620,all,requested,1,2,2,2,2,2,2,0,0,0,48939,28381
+UAV-OBB fresh,VID20251229082620,all,requested_no_truck,1,2,1,2,1,0,0,0,1,0,48939,28381
+UAV-OBB fresh,VID20251229082620,designated,auto,1,1,1,1,1,0,0,0,0,0,48939,28381
+UAV-OBB fresh,VID20251229082620,designated,automatic_alternative,1,1,1,1,1,0,0,0,0,0,48939,28381
+UAV-OBB fresh,VID20251229082620,designated,requested,1,1,1,1,1,1,1,0,0,0,48939,28381
+UAV-OBB fresh,VID20251229082620,designated,requested_no_truck,1,1,1,1,1,0,0,0,0,0,48939,28381
+UAV-OBB fresh,VID20251229082620,primary,auto,1,1,1,1,1,0,0,0,0,0,48939,28381
+UAV-OBB fresh,VID20251229082620,primary,automatic_alternative,1,1,1,1,1,0,0,0,0,0,48939,28381
+UAV-OBB fresh,VID20251229082620,primary,requested,1,1,1,1,1,1,1,0,0,0,48939,28381
+UAV-OBB fresh,VID20251229082620,primary,requested_no_truck,1,1,0,1,0,0,0,0,1,0,48939,28381
+UAV-OBB fresh,VID20251230173058,all,auto,1,1,1,1,1,0,0,0,0,0,48943,28381
+UAV-OBB fresh,VID20251230173058,all,automatic_alternative,1,1,1,1,1,0,0,0,0,0,48943,28381
+UAV-OBB fresh,VID20251230173058,all,requested,1,1,1,1,1,1,1,0,0,0,48943,28381
+UAV-OBB fresh,VID20251230173058,all,requested_no_truck,1,1,1,1,1,0,0,0,0,0,48943,28381
+UAV-OBB fresh,VID20251230173058,primary,auto,1,1,1,1,1,0,0,0,0,0,48943,28381
+UAV-OBB fresh,VID20251230173058,primary,automatic_alternative,1,1,1,1,1,0,0,0,0,0,48943,28381
+UAV-OBB fresh,VID20251230173058,primary,requested,1,1,1,1,1,1,1,0,0,0,48943,28381
+UAV-OBB fresh,VID20251230173058,primary,requested_no_truck,1,1,1,1,1,0,0,0,0,0,48943,28381
+UAV-OBB fresh,VID20251230173105,all,auto,1,1,1,1,1,0,0,0,0,0,48943,28381
+UAV-OBB fresh,VID20251230173105,all,automatic_alternative,1,1,1,1,1,0,0,0,0,0,48943,28381
+UAV-OBB fresh,VID20251230173105,all,requested,1,1,1,1,1,1,1,0,0,0,48943,28381
+UAV-OBB fresh,VID20251230173105,all,requested_no_truck,1,1,0,1,0,0,0,0,1,0,48939,28381
+UAV-OBB fresh,VID20251230173105,primary,auto,1,1,1,1,1,0,0,0,0,0,48943,28381
+UAV-OBB fresh,VID20251230173105,primary,automatic_alternative,1,1,1,1,1,0,0,0,0,0,48943,28381
+UAV-OBB fresh,VID20251230173105,primary,requested,1,1,1,1,1,1,1,0,0,0,48943,28381
+UAV-OBB fresh,VID20251230173105,primary,requested_no_truck,1,1,0,1,0,0,0,0,1,0,48939,28381
+UAV-OBB fresh,VID20251230173143,all,auto,1,1,1,1,1,0,0,0,0,0,48943,28381
+UAV-OBB fresh,VID20251230173143,all,automatic_alternative,1,1,1,1,1,0,0,0,0,0,48943,28381
+UAV-OBB fresh,VID20251230173143,all,requested,1,1,1,1,1,1,1,0,0,0,48943,28381
+UAV-OBB fresh,VID20251230173143,all,requested_no_truck,1,1,0,0,0,1,0,0,1,1,48937,28381
+UAV-OBB fresh,VID20251230173143,primary,auto,1,1,1,1,1,0,0,0,0,0,48943,28381
+UAV-OBB fresh,VID20251230173143,primary,automatic_alternative,1,1,1,1,1,0,0,0,0,0,48943,28381
+UAV-OBB fresh,VID20251230173143,primary,requested,1,1,1,1,1,1,1,0,0,0,48943,28381
+UAV-OBB fresh,VID20251230173143,primary,requested_no_truck,1,1,0,0,0,1,0,0,1,1,48937,28381
+UAV-OBB fresh,VID20260303081830,all,auto,1,2,1,2,1,0,0,0,0,0,48941,28381
+UAV-OBB fresh,VID20260303081830,all,automatic_alternative,1,2,1,2,1,0,0,0,0,0,48941,28381
+UAV-OBB fresh,VID20260303081830,all,requested,1,2,1,2,1,2,1,0,0,0,48940,28381
+UAV-OBB fresh,VID20260303081830,all,requested_no_truck,1,2,1,2,1,0,0,0,0,0,48941,28381
+UAV-OBB fresh,VID20260303081830,designated,auto,1,1,1,1,1,0,0,0,0,0,48943,28381
+UAV-OBB fresh,VID20260303081830,designated,automatic_alternative,1,1,1,1,1,0,0,0,0,0,48943,28381
+UAV-OBB fresh,VID20260303081830,designated,requested,1,1,1,1,1,1,1,0,0,0,48943,28381
+UAV-OBB fresh,VID20260303081830,designated,requested_no_truck,1,1,1,1,1,0,0,0,0,0,48943,28381
+UAV-OBB fresh,VID20260303081830,primary,auto,1,1,0,1,0,0,0,0,0,0,48939,28381
+UAV-OBB fresh,VID20260303081830,primary,automatic_alternative,1,1,0,1,0,0,0,0,0,0,48939,28381
+UAV-OBB fresh,VID20260303081830,primary,requested,1,1,0,1,0,1,0,0,0,0,48937,28381
+UAV-OBB fresh,VID20260303081830,primary,requested_no_truck,1,1,0,1,0,0,0,0,0,0,48939,28381
+UAV-OBB fresh,VID20260306170602,all,auto,1,2,1,1,1,0,0,0,0,1,48940,28381
+UAV-OBB fresh,VID20260306170602,all,auto,9,2,1,1,1,0,0,0,0,1,48940,28381
+UAV-OBB fresh,VID20260306170602,all,automatic_alternative,1,2,1,1,1,0,0,0,0,1,48940,28381
+UAV-OBB fresh,VID20260306170602,all,automatic_alternative,9,2,1,1,1,0,0,0,0,1,48940,28381
+UAV-OBB fresh,VID20260306170602,all,requested,1,2,2,2,2,2,2,1,0,0,48943,28381
+UAV-OBB fresh,VID20260306170602,all,requested,9,2,1,1,1,1,1,0,0,1,48940,28381
+UAV-OBB fresh,VID20260306170602,designated,auto,1,1,0,0,0,0,0,0,0,1,48937,28381
+UAV-OBB fresh,VID20260306170602,designated,auto,9,1,0,0,0,0,0,0,0,0,48943,28381
+UAV-OBB fresh,VID20260306170602,designated,automatic_alternative,1,1,0,0,0,0,0,0,0,1,48937,28381
+UAV-OBB fresh,VID20260306170602,designated,automatic_alternative,9,1,0,0,0,0,0,0,0,0,48943,28381
+UAV-OBB fresh,VID20260306170602,designated,requested,1,1,1,1,1,1,1,1,0,0,48943,28381
+UAV-OBB fresh,VID20260306170602,designated,requested,9,1,0,0,0,0,0,0,0,0,48943,28381
+UAV-OBB fresh,VID20260306170602,primary,auto,1,1,1,1,1,0,0,0,0,0,48943,28381
+UAV-OBB fresh,VID20260306170602,primary,auto,9,1,1,1,1,0,0,0,0,1,48937,28381
+UAV-OBB fresh,VID20260306170602,primary,automatic_alternative,1,1,1,1,1,0,0,0,0,0,48943,28381
+UAV-OBB fresh,VID20260306170602,primary,automatic_alternative,9,1,1,1,1,0,0,0,0,1,48937,28381
+UAV-OBB fresh,VID20260306170602,primary,requested,1,1,1,1,1,1,1,0,0,0,48943,28381
+UAV-OBB fresh,VID20260306170602,primary,requested,9,1,1,1,1,1,1,0,0,1,48937,28381
+UAV-OBB fresh,all,all,auto,1,31,22,24,20,0,0,0,0,7,48939.9677,28381
+UAV-OBB fresh,all,all,auto,9,7,2,4,2,0,0,0,0,4,48938.1429,28381
+UAV-OBB fresh,all,all,automatic_alternative,1,31,21,22,19,0,0,0,1,9,48939.7097,28381
+UAV-OBB fresh,all,all,automatic_alternative,9,7,2,4,2,0,0,0,0,4,48938.1429,28381
+UAV-OBB fresh,all,all,requested,1,31,22,24,20,22,20,1,1,6,48940.0323,28381
+UAV-OBB fresh,all,all,requested,9,7,4,4,3,4,3,1,0,4,48938.7143,28381
+UAV-OBB fresh,all,all,requested_no_truck,1,29,8,18,8,9,0,0,11,11,48939.2069,28381
+UAV-OBB fresh,all,designated,auto,1,8,3,5,3,0,0,0,0,3,48938.75,28381
+UAV-OBB fresh,all,designated,auto,9,5,0,2,0,0,0,0,0,2,48939,28381
+UAV-OBB fresh,all,designated,automatic_alternative,1,8,3,4,3,0,0,0,0,4,48938.25,28381
+UAV-OBB fresh,all,designated,automatic_alternative,9,5,0,2,0,0,0,0,0,2,48939,28381
+UAV-OBB fresh,all,designated,requested,1,8,4,6,4,4,4,1,0,2,48939.25,28381
+UAV-OBB fresh,all,designated,requested,9,5,2,2,1,2,1,1,0,2,48939.8,28381
+UAV-OBB fresh,all,designated,requested_no_truck,1,7,2,5,2,0,0,0,1,2,48939.8571,28381
+UAV-OBB fresh,all,primary,auto,1,23,19,19,17,0,0,0,0,4,48940.3913,28381
+UAV-OBB fresh,all,primary,auto,9,2,2,2,2,0,0,0,0,2,48936,28381
+UAV-OBB fresh,all,primary,automatic_alternative,1,23,18,18,16,0,0,0,1,5,48940.2174,28381
+UAV-OBB fresh,all,primary,automatic_alternative,9,2,2,2,2,0,0,0,0,2,48936,28381
+UAV-OBB fresh,all,primary,requested,1,23,18,18,16,18,16,0,1,4,48940.3043,28381
+UAV-OBB fresh,all,primary,requested,9,2,2,2,2,2,2,0,0,2,48936,28381
+UAV-OBB fresh,all,primary,requested_no_truck,1,22,6,13,6,9,0,0,10,9,48939,28381
+UAV-OBB fresh,frame,all,auto,1,12,10,8,8,0,0,0,0,4,48940,28381
+UAV-OBB fresh,frame,all,auto,9,5,1,3,1,0,0,0,0,3,48937.4,28381
+UAV-OBB fresh,frame,all,automatic_alternative,1,12,10,8,8,0,0,0,0,4,48940,28381
+UAV-OBB fresh,frame,all,automatic_alternative,9,5,1,3,1,0,0,0,0,3,48937.4,28381
+UAV-OBB fresh,frame,all,requested,1,12,10,8,8,8,8,0,0,4,48940,28381
+UAV-OBB fresh,frame,all,requested,9,5,3,3,2,3,2,1,0,3,48938.2,28381
+UAV-OBB fresh,frame,all,requested_no_truck,1,12,3,5,3,7,0,0,5,7,48938.3333,28381
+UAV-OBB fresh,frame,designated,auto,9,4,0,2,0,0,0,0,0,2,48938,28381
+UAV-OBB fresh,frame,designated,automatic_alternative,9,4,0,2,0,0,0,0,0,2,48938,28381
+UAV-OBB fresh,frame,designated,requested,9,4,2,2,1,2,1,1,0,2,48939,28381
+UAV-OBB fresh,frame,primary,auto,1,12,10,8,8,0,0,0,0,4,48940,28381
+UAV-OBB fresh,frame,primary,auto,9,1,1,1,1,0,0,0,0,1,48935,28381
+UAV-OBB fresh,frame,primary,automatic_alternative,1,12,10,8,8,0,0,0,0,4,48940,28381
+UAV-OBB fresh,frame,primary,automatic_alternative,9,1,1,1,1,0,0,0,0,1,48935,28381
+UAV-OBB fresh,frame,primary,requested,1,12,10,8,8,8,8,0,0,4,48940,28381
+UAV-OBB fresh,frame,primary,requested,9,1,1,1,1,1,1,0,0,1,48935,28381
+UAV-OBB fresh,frame,primary,requested_no_truck,1,12,3,5,3,7,0,0,5,7,48938.3333,28381
+UAVDT,M0203,all,auto,1,18,15,10,8,0,0,0,0,8,48936.2222,28381
+UAVDT,M0203,all,auto,9,1,0,0,0,0,0,0,0,0,48943,28381
+UAVDT,M0203,all,automatic_alternative,1,18,15,10,8,0,0,0,0,8,48936.2222,28381
+UAVDT,M0203,all,automatic_alternative,9,1,0,0,0,0,0,0,0,0,48943,28381
+UAVDT,M0203,all,requested,1,18,14,13,9,13,9,1,0,5,48937.6667,28381
+UAVDT,M0203,all,requested,9,1,1,1,1,1,1,1,0,1,48935,28381
+UAVDT,M0203,designated,auto,1,18,15,10,8,0,0,0,0,8,48936.2222,28381
+UAVDT,M0203,designated,auto,9,1,0,0,0,0,0,0,0,0,48943,28381
+UAVDT,M0203,designated,automatic_alternative,1,18,15,10,8,0,0,0,0,8,48936.2222,28381
+UAVDT,M0203,designated,automatic_alternative,9,1,0,0,0,0,0,0,0,0,48943,28381
+UAVDT,M0203,designated,requested,1,18,14,13,9,13,9,1,0,5,48937.6667,28381
+UAVDT,M0203,designated,requested,9,1,1,1,1,1,1,1,0,1,48935,28381
+UAVDT,M0205,all,auto,1,18,12,15,11,0,0,0,0,2,48941.1111,28381
+UAVDT,M0205,all,auto,9,1,0,0,0,0,0,0,0,0,48943,28381
+UAVDT,M0205,all,automatic_alternative,1,18,12,15,11,0,0,0,0,2,48941,28381
+UAVDT,M0205,all,automatic_alternative,9,1,0,0,0,0,0,0,0,0,48943,28381
+UAVDT,M0205,all,requested,1,18,11,14,10,14,10,0,1,3,48941.5556,28381
+UAVDT,M0205,all,requested,9,1,0,0,0,0,0,0,0,0,48943,28381
+UAVDT,M0205,designated,auto,1,18,12,15,11,0,0,0,0,2,48941.1111,28381
+UAVDT,M0205,designated,auto,9,1,0,0,0,0,0,0,0,0,48943,28381
+UAVDT,M0205,designated,automatic_alternative,1,18,12,15,11,0,0,0,0,2,48941,28381
+UAVDT,M0205,designated,automatic_alternative,9,1,0,0,0,0,0,0,0,0,48943,28381
+UAVDT,M0205,designated,requested,1,18,11,14,10,14,10,0,1,3,48941.5556,28381
+UAVDT,M0205,designated,requested,9,1,0,0,0,0,0,0,0,0,48943,28381
+UAVDT,M1001,all,auto,1,18,14,12,10,0,0,0,0,4,48938.5556,28381
+UAVDT,M1001,all,auto,9,1,0,0,0,0,0,0,0,0,48943,28381
+UAVDT,M1001,all,automatic_alternative,1,18,16,13,12,0,0,2,0,3,48938.6667,28381
+UAVDT,M1001,all,automatic_alternative,9,1,0,0,0,0,0,0,0,0,48943,28381
+UAVDT,M1001,all,requested,1,18,13,13,10,13,10,0,0,3,48939.2222,28381
+UAVDT,M1001,all,requested,9,1,1,0,0,0,0,0,0,0,48937,28381
+UAVDT,M1001,designated,auto,1,18,14,12,10,0,0,0,0,4,48938.5556,28381
+UAVDT,M1001,designated,auto,9,1,0,0,0,0,0,0,0,0,48943,28381
+UAVDT,M1001,designated,automatic_alternative,1,18,16,13,12,0,0,2,0,3,48938.6667,28381
+UAVDT,M1001,designated,automatic_alternative,9,1,0,0,0,0,0,0,0,0,48943,28381
+UAVDT,M1001,designated,requested,1,18,13,13,10,13,10,0,0,3,48939.2222,28381
+UAVDT,M1001,designated,requested,9,1,1,0,0,0,0,0,0,0,48937,28381
+UAVDT,M1007,all,auto,1,18,9,4,2,0,0,0,0,3,48938.1111,28381
+UAVDT,M1007,all,automatic_alternative,1,18,9,2,1,0,0,0,1,3,48937.5556,28381
+UAVDT,M1007,all,requested,1,18,8,5,2,5,2,0,0,2,48938.3333,28381
+UAVDT,M1007,designated,auto,1,18,9,4,2,0,0,0,0,3,48938.1111,28381
+UAVDT,M1007,designated,automatic_alternative,1,18,9,2,1,0,0,0,1,3,48937.5556,28381
+UAVDT,M1007,designated,requested,1,18,8,5,2,5,2,0,0,2,48938.3333,28381
+UAVDT,M1101,all,auto,1,18,10,13,7,0,0,0,0,4,48939.5556,28381
+UAVDT,M1101,all,automatic_alternative,1,18,10,13,7,0,0,0,0,4,48939.5556,28381
+UAVDT,M1101,all,requested,1,18,10,13,7,13,7,0,0,4,48939.5556,28381
+UAVDT,M1101,designated,auto,1,18,10,13,7,0,0,0,0,4,48939.5556,28381
+UAVDT,M1101,designated,automatic_alternative,1,18,10,13,7,0,0,0,0,4,48939.5556,28381
+UAVDT,M1101,designated,requested,1,18,10,13,7,13,7,0,0,4,48939.5556,28381
+UAVDT,all,all,auto,1,90,60,54,38,0,0,0,0,21,48938.7111,28381
+UAVDT,all,all,auto,9,3,0,0,0,0,0,0,0,0,48943,28381
+UAVDT,all,all,automatic_alternative,1,90,62,53,39,0,0,2,1,20,48938.6,28381
+UAVDT,all,all,automatic_alternative,9,3,0,0,0,0,0,0,0,0,48943,28381
+UAVDT,all,all,requested,1,90,56,58,38,58,38,1,1,17,48939.2667,28381
+UAVDT,all,all,requested,9,3,2,1,1,1,1,1,0,1,48938.3333,28381
+UAVDT,all,designated,auto,1,90,60,54,38,0,0,0,0,21,48938.7111,28381
+UAVDT,all,designated,auto,9,3,0,0,0,0,0,0,0,0,48943,28381
+UAVDT,all,designated,automatic_alternative,1,90,62,53,39,0,0,2,1,20,48938.6,28381
+UAVDT,all,designated,automatic_alternative,9,3,0,0,0,0,0,0,0,0,48943,28381
+UAVDT,all,designated,requested,1,90,56,58,38,58,38,1,1,17,48939.2667,28381
+UAVDT,all,designated,requested,9,3,2,1,1,1,1,1,0,1,48938.3333,28381
+VisDrone MOT fresh,all,all,auto,1,65,34,32,27,0,0,0,0,33,48938.8154,28381
+VisDrone MOT fresh,all,all,auto,9,6,0,2,0,0,0,0,0,2,48940,28381
+VisDrone MOT fresh,all,all,automatic_alternative,1,65,34,32,27,0,0,0,0,33,48938.8769,28381
+VisDrone MOT fresh,all,all,automatic_alternative,9,6,1,4,1,0,0,1,0,4,48937.6667,28381
+VisDrone MOT fresh,all,all,requested,1,65,32,44,28,44,28,3,2,21,48940.2,28381
+VisDrone MOT fresh,all,all,requested,9,6,1,4,1,3,1,1,0,4,48937.3333,28381
+VisDrone MOT fresh,all,all,requested_no_truck,1,40,9,12,4,3,0,0,3,28,48937.75,28381
+VisDrone MOT fresh,all,designated,auto,1,31,7,6,3,0,0,0,0,25,48936.6774,28381
+VisDrone MOT fresh,all,designated,auto,9,5,0,1,0,0,0,0,0,1,48941,28381
+VisDrone MOT fresh,all,designated,automatic_alternative,1,31,7,6,3,0,0,0,0,25,48936.7419,28381
+VisDrone MOT fresh,all,designated,automatic_alternative,9,5,1,3,1,0,0,1,0,3,48938.2,28381
+VisDrone MOT fresh,all,designated,requested,1,31,7,18,6,18,6,3,0,13,48939.6452,28381
+VisDrone MOT fresh,all,designated,requested,9,5,1,4,1,3,1,1,0,4,48936.2,28381
+VisDrone MOT fresh,all,designated,requested_no_truck,1,25,3,5,1,2,0,0,0,20,48937,28381
+VisDrone MOT fresh,all,primary,auto,1,34,27,26,24,0,0,0,0,8,48940.7647,28381
+VisDrone MOT fresh,all,primary,auto,9,1,0,1,0,0,0,0,0,1,48935,28381
+VisDrone MOT fresh,all,primary,automatic_alternative,1,34,27,26,24,0,0,0,0,8,48940.8235,28381
+VisDrone MOT fresh,all,primary,automatic_alternative,9,1,0,1,0,0,0,0,0,1,48935,28381
+VisDrone MOT fresh,all,primary,requested,1,34,25,26,22,26,22,0,2,8,48940.7059,28381
+VisDrone MOT fresh,all,primary,requested,9,1,0,0,0,0,0,0,0,0,48943,28381
+VisDrone MOT fresh,all,primary,requested_no_truck,1,15,6,7,3,1,0,0,3,8,48939,28381
+VisDrone MOT fresh,uav0000138_00000_v,all,auto,1,26,9,5,4,0,0,0,0,21,48937.2308,28381
+VisDrone MOT fresh,uav0000138_00000_v,all,automatic_alternative,1,26,9,5,4,0,0,0,0,21,48937.3077,28381
+VisDrone MOT fresh,uav0000138_00000_v,all,requested,1,26,9,18,7,18,7,3,0,8,48940.6923,28381
+VisDrone MOT fresh,uav0000138_00000_v,all,requested_no_truck,1,26,7,7,4,3,0,0,0,19,48937.8462,28381
+VisDrone MOT fresh,uav0000138_00000_v,designated,auto,1,19,5,1,1,0,0,0,0,18,48936.1579,28381
+VisDrone MOT fresh,uav0000138_00000_v,designated,automatic_alternative,1,19,5,1,1,0,0,0,0,18,48936.1579,28381
+VisDrone MOT fresh,uav0000138_00000_v,designated,requested,1,19,5,14,4,14,4,3,0,5,48940.8947,28381
+VisDrone MOT fresh,uav0000138_00000_v,designated,requested_no_truck,1,19,3,3,1,2,0,0,0,16,48937.1053,28381
+VisDrone MOT fresh,uav0000138_00000_v,primary,auto,1,7,4,4,3,0,0,0,0,3,48940.1429,28381
+VisDrone MOT fresh,uav0000138_00000_v,primary,automatic_alternative,1,7,4,4,3,0,0,0,0,3,48940.4286,28381
+VisDrone MOT fresh,uav0000138_00000_v,primary,requested,1,7,4,4,3,4,3,0,0,3,48940.1429,28381
+VisDrone MOT fresh,uav0000138_00000_v,primary,requested_no_truck,1,7,4,4,3,1,0,0,0,3,48939.8571,28381
+VisDrone MOT fresh,uav0000268_05773_v,all,auto,1,13,3,2,1,0,0,0,0,11,48936.5385,28381
+VisDrone MOT fresh,uav0000268_05773_v,all,auto,9,1,0,1,0,0,0,0,0,1,48935,28381
+VisDrone MOT fresh,uav0000268_05773_v,all,automatic_alternative,1,13,3,2,1,0,0,0,0,11,48936.6923,28381
+VisDrone MOT fresh,uav0000268_05773_v,all,automatic_alternative,9,1,0,1,0,0,0,0,0,1,48935,28381
+VisDrone MOT fresh,uav0000268_05773_v,all,requested,1,13,3,1,1,1,1,0,0,12,48936.5385,28381
+VisDrone MOT fresh,uav0000268_05773_v,all,requested,9,1,0,0,0,0,0,0,0,0,48943,28381
+VisDrone MOT fresh,uav0000268_05773_v,all,requested_no_truck,1,11,2,3,0,0,0,0,1,8,48937.1818,28381
+VisDrone MOT fresh,uav0000268_05773_v,designated,auto,1,8,0,1,0,0,0,0,0,7,48935.75,28381
+VisDrone MOT fresh,uav0000268_05773_v,designated,automatic_alternative,1,8,0,1,0,0,0,0,0,7,48936,28381
+VisDrone MOT fresh,uav0000268_05773_v,designated,requested,1,8,0,0,0,0,0,0,0,8,48935.75,28381
+VisDrone MOT fresh,uav0000268_05773_v,designated,requested_no_truck,1,6,0,2,0,0,0,0,0,4,48936.6667,28381
+VisDrone MOT fresh,uav0000268_05773_v,primary,auto,1,5,3,1,1,0,0,0,0,4,48937.8,28381
+VisDrone MOT fresh,uav0000268_05773_v,primary,auto,9,1,0,1,0,0,0,0,0,1,48935,28381
+VisDrone MOT fresh,uav0000268_05773_v,primary,automatic_alternative,1,5,3,1,1,0,0,0,0,4,48937.8,28381
+VisDrone MOT fresh,uav0000268_05773_v,primary,automatic_alternative,9,1,0,1,0,0,0,0,0,1,48935,28381
+VisDrone MOT fresh,uav0000268_05773_v,primary,requested,1,5,3,1,1,1,1,0,0,4,48937.8,28381
+VisDrone MOT fresh,uav0000268_05773_v,primary,requested,9,1,0,0,0,0,0,0,0,0,48943,28381
+VisDrone MOT fresh,uav0000268_05773_v,primary,requested_no_truck,1,5,2,1,0,0,0,0,1,4,48937.8,28381
+VisDrone MOT fresh,uav0000278_00001_v,all,auto,1,26,22,25,22,0,0,0,0,1,48941.5385,28381
+VisDrone MOT fresh,uav0000278_00001_v,all,auto,9,5,0,1,0,0,0,0,0,1,48941,28381
+VisDrone MOT fresh,uav0000278_00001_v,all,automatic_alternative,1,26,22,25,22,0,0,0,0,1,48941.5385,28381
+VisDrone MOT fresh,uav0000278_00001_v,all,automatic_alternative,9,5,1,3,1,0,0,1,0,3,48938.2,28381
+VisDrone MOT fresh,uav0000278_00001_v,all,requested,1,26,20,25,20,25,20,0,2,1,48941.5385,28381
+VisDrone MOT fresh,uav0000278_00001_v,all,requested,9,5,1,4,1,3,1,1,0,4,48936.2,28381
+VisDrone MOT fresh,uav0000278_00001_v,all,requested_no_truck,1,3,0,2,0,0,0,0,2,1,48939,28381
+VisDrone MOT fresh,uav0000278_00001_v,designated,auto,1,4,2,4,2,0,0,0,0,0,48941,28381
+VisDrone MOT fresh,uav0000278_00001_v,designated,auto,9,5,0,1,0,0,0,0,0,1,48941,28381
+VisDrone MOT fresh,uav0000278_00001_v,designated,automatic_alternative,1,4,2,4,2,0,0,0,0,0,48941,28381
+VisDrone MOT fresh,uav0000278_00001_v,designated,automatic_alternative,9,5,1,3,1,0,0,1,0,3,48938.2,28381
+VisDrone MOT fresh,uav0000278_00001_v,designated,requested,1,4,2,4,2,4,2,0,0,0,48941.5,28381
+VisDrone MOT fresh,uav0000278_00001_v,designated,requested,9,5,1,4,1,3,1,1,0,4,48936.2,28381
+VisDrone MOT fresh,uav0000278_00001_v,primary,auto,1,22,20,21,20,0,0,0,0,1,48941.6364,28381
+VisDrone MOT fresh,uav0000278_00001_v,primary,automatic_alternative,1,22,20,21,20,0,0,0,0,1,48941.6364,28381
+VisDrone MOT fresh,uav0000278_00001_v,primary,requested,1,22,18,21,18,21,18,0,2,1,48941.5455,28381
+VisDrone MOT fresh,uav0000278_00001_v,primary,requested_no_truck,1,3,0,2,0,0,0,0,2,1,48939,28381
+VisDrone daylight,all,all,auto,1,29,12,7,3,0,0,0,0,22,48937.8966,28381
+VisDrone daylight,all,all,auto,9,10,7,9,6,0,0,0,0,9,48935.6,28381
+VisDrone daylight,all,all,automatic_alternative,1,29,11,6,2,0,0,0,1,23,48937.4138,28381
+VisDrone daylight,all,all,automatic_alternative,9,10,7,9,6,0,0,0,0,9,48935.4,28381
+VisDrone daylight,all,all,requested,1,29,12,9,3,9,3,0,0,20,48938.5172,28381
+VisDrone daylight,all,all,requested,9,10,7,9,6,9,6,0,0,9,48935.6,28381
+VisDrone daylight,all,designated,auto,1,19,4,4,1,0,0,0,0,15,48937.7368,28381
+VisDrone daylight,all,designated,auto,9,6,3,6,3,0,0,0,0,6,48935,28381
+VisDrone daylight,all,designated,automatic_alternative,1,19,3,3,0,0,0,0,1,16,48937,28381
+VisDrone daylight,all,designated,automatic_alternative,9,6,3,6,3,0,0,0,0,6,48934.6667,28381
+VisDrone daylight,all,designated,requested,1,19,4,6,1,6,1,0,0,13,48938.6842,28381
+VisDrone daylight,all,designated,requested,9,6,3,6,3,6,3,0,0,6,48935,28381
+VisDrone daylight,all,primary,auto,1,10,8,3,2,0,0,0,0,7,48938.2,28381
+VisDrone daylight,all,primary,auto,9,4,4,3,3,0,0,0,0,3,48936.5,28381
+VisDrone daylight,all,primary,automatic_alternative,1,10,8,3,2,0,0,0,0,7,48938.2,28381
+VisDrone daylight,all,primary,automatic_alternative,9,4,4,3,3,0,0,0,0,3,48936.5,28381
+VisDrone daylight,all,primary,requested,1,10,8,3,2,3,2,0,0,7,48938.2,28381
+VisDrone daylight,all,primary,requested,9,4,4,3,3,3,3,0,0,3,48936.5,28381
+VisDrone daylight,uav0000355_00001_v,all,auto,1,18,5,6,2,0,0,0,0,12,48938.5556,28381
+VisDrone daylight,uav0000355_00001_v,all,auto,9,5,2,5,2,0,0,0,0,5,48935,28381
+VisDrone daylight,uav0000355_00001_v,all,automatic_alternative,1,18,4,5,1,0,0,0,1,13,48937.7778,28381
+VisDrone daylight,uav0000355_00001_v,all,automatic_alternative,9,5,2,5,2,0,0,0,0,5,48934.6,28381
+VisDrone daylight,uav0000355_00001_v,all,requested,1,18,5,8,2,8,2,0,0,10,48939.5556,28381
+VisDrone daylight,uav0000355_00001_v,all,requested,9,5,2,5,2,5,2,0,0,5,48935,28381
+VisDrone daylight,uav0000355_00001_v,designated,auto,1,14,2,4,1,0,0,0,0,10,48938.1429,28381
+VisDrone daylight,uav0000355_00001_v,designated,auto,9,5,2,5,2,0,0,0,0,5,48935,28381
+VisDrone daylight,uav0000355_00001_v,designated,automatic_alternative,1,14,1,3,0,0,0,0,1,11,48937.1429,28381
+VisDrone daylight,uav0000355_00001_v,designated,automatic_alternative,9,5,2,5,2,0,0,0,0,5,48934.6,28381
+VisDrone daylight,uav0000355_00001_v,designated,requested,1,14,2,6,1,6,1,0,0,8,48939.4286,28381
+VisDrone daylight,uav0000355_00001_v,designated,requested,9,5,2,5,2,5,2,0,0,5,48935,28381
+VisDrone daylight,uav0000355_00001_v,primary,auto,1,4,3,2,1,0,0,0,0,2,48940,28381
+VisDrone daylight,uav0000355_00001_v,primary,automatic_alternative,1,4,3,2,1,0,0,0,0,2,48940,28381
+VisDrone daylight,uav0000355_00001_v,primary,requested,1,4,3,2,1,2,1,0,0,2,48940,28381
+VisDrone daylight,uav0000370_00001_v,all,auto,1,11,7,1,1,0,0,0,0,10,48936.8182,28381
+VisDrone daylight,uav0000370_00001_v,all,auto,9,5,5,4,4,0,0,0,0,4,48936.2,28381
+VisDrone daylight,uav0000370_00001_v,all,automatic_alternative,1,11,7,1,1,0,0,0,0,10,48936.8182,28381
+VisDrone daylight,uav0000370_00001_v,all,automatic_alternative,9,5,5,4,4,0,0,0,0,4,48936.2,28381
+VisDrone daylight,uav0000370_00001_v,all,requested,1,11,7,1,1,1,1,0,0,10,48936.8182,28381
+VisDrone daylight,uav0000370_00001_v,all,requested,9,5,5,4,4,4,4,0,0,4,48936.2,28381
+VisDrone daylight,uav0000370_00001_v,designated,auto,1,5,2,0,0,0,0,0,0,5,48936.6,28381
+VisDrone daylight,uav0000370_00001_v,designated,auto,9,1,1,1,1,0,0,0,0,1,48935,28381
+VisDrone daylight,uav0000370_00001_v,designated,automatic_alternative,1,5,2,0,0,0,0,0,0,5,48936.6,28381
+VisDrone daylight,uav0000370_00001_v,designated,automatic_alternative,9,1,1,1,1,0,0,0,0,1,48935,28381
+VisDrone daylight,uav0000370_00001_v,designated,requested,1,5,2,0,0,0,0,0,0,5,48936.6,28381
+VisDrone daylight,uav0000370_00001_v,designated,requested,9,1,1,1,1,1,1,0,0,1,48935,28381
+VisDrone daylight,uav0000370_00001_v,primary,auto,1,6,5,1,1,0,0,0,0,5,48937,28381
+VisDrone daylight,uav0000370_00001_v,primary,auto,9,4,4,3,3,0,0,0,0,3,48936.5,28381
+VisDrone daylight,uav0000370_00001_v,primary,automatic_alternative,1,6,5,1,1,0,0,0,0,5,48937,28381
+VisDrone daylight,uav0000370_00001_v,primary,automatic_alternative,9,4,4,3,3,0,0,0,0,3,48936.5,28381
+VisDrone daylight,uav0000370_00001_v,primary,requested,1,6,5,1,1,1,1,0,0,5,48937,28381
+VisDrone daylight,uav0000370_00001_v,primary,requested,9,4,4,3,3,3,3,0,0,3,48936.5,28381

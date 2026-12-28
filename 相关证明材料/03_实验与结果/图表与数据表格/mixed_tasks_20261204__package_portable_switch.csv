@@ -1,0 +1,13 @@
+previous,model,input,arm_switch_ms,computer_switch_ms,first_request_ms,switch_and_result_ms,core_cycles,prediction
+kws,image,deer_test26.png,16.206,20.055,6.581,26.636,27850,4
+image,image10,deer_test26.png,17.479,20.925,6.308,27.233,60022,4
+image10,kws,004ae714_nohash_0.wav,12.282,16.177,5.528,21.705,38814,0
+kws,image10,deer_test26.png,17.502,20.955,6.832,27.788,60022,4
+image10,image,deer_test26.png,16.196,19.311,5.794,25.104,27850,4
+image,kws,00b01445_nohash_1.wav,12.151,15.547,5.352,20.898,38814,0
+kws,image,deer_test26.png,16.293,20.166,5.241,25.407,27850,4
+image,image10,deer_test26.png,17.424,20.649,6.846,27.495,60022,4
+image10,kws,004ae714_nohash_0.wav,12.179,15.098,5.367,20.465,38814,0
+kws,image10,deer_test26.png,17.418,20.479,6.103,26.581,60022,4
+image10,image,deer_test26.png,16.154,19.340,4.970,24.309,27850,4
+image,kws,0132a06d_nohash_2.wav,12.203,15.494,5.804,21.298,38814,1

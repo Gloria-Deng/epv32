@@ -1,0 +1,44 @@
+{
+  "conv1_cycles": {
+    "old_mean": 14322.0,
+    "new_mean": 8748.0,
+    "old_p95": 14322.0,
+    "new_p95": 8748.0,
+    "delta_mean": -5574.0
+  },
+  "conv2_cycles": {
+    "old_mean": 11863.0,
+    "new_mean": 11863.0,
+    "old_p95": 11863.0,
+    "new_p95": 11863.0,
+    "delta_mean": 0.0
+  },
+  "pool_fc_cycles": {
+    "old_mean": 2609.0,
+    "new_mean": 2609.0,
+    "old_p95": 2609.0,
+    "new_p95": 2609.0,
+    "delta_mean": 0.0
+  },
+  "image_cycles": {
+    "old_mean": 46844.19,
+    "new_mean": 38053.9,
+    "old_p95": 59762.0,
+    "new_p95": 48614.0,
+    "delta_mean": -8790.3
+  },
+  "passes_1": {
+    "rows": 9081,
+    "old_mean": 29228.1,
+    "new_mean": 23654.1,
+    "reduction_pct": 19.07
+  },
+  "passes_2": {
+    "rows": 12388,
+    "old_mean": 59757.64,
+    "new_mean": 48609.64,
+    "reduction_pct": 18.66
+  },
+  "overall_reduction_pct": 18.76,
+  "p95_reduction_pct": 18.65
+}

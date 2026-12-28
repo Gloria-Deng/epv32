@@ -1,0 +1,10 @@
+mode,input,label,cycles,scores
+context,c9197398-2fea0795.jpg,truck,50172,-16 18 -42 -21 -42 -31 -22 -48 4 31
+context,20180807145028_camera_frontcenter_000028147.png,truck,50174,-13 3 -41 -28 -28 -33 -50 -29 -21 12
+context,3826.jpg,truck,50174,10 10 -38 -35 -28 -46 -60 -23 -9 13
+tight,c9197398-2fea0795.jpg,truck,50172,-14 11 -23 -14 -48 -28 -23 -65 -2 28
+tight,20180807145028_camera_frontcenter_000028147.png,automobile,50180,-8 3 -30 -22 -18 -36 -41 -35 -22 1
+tight,3826.jpg,truck,50174,10 10 -38 -35 -28 -46 -60 -23 -9 13
+standard,deer_test26.png,deer,33712,-44 -47 -13 1 19 -10 -1 2 -56 -29
+standard,004ae714_nohash_0.wav,yes,39196,-9 -8 0 -4 -14 -17 -5 -8 -9 2 -19 -3
+standard,deer_test26.png,deer,33712,-44 -47 -13 1 19 -10 -1 2 -56 -29

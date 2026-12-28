@@ -1,0 +1,2 @@
+三方表条目: RTL=20  ISS=20  编译产物中 custom 字=20 (去重 20)
+ENCODING_GATE_OK: 20 条 EPV 编码在 RTL 表 / 头文件机器码 / 黄金 ISS 三方一致

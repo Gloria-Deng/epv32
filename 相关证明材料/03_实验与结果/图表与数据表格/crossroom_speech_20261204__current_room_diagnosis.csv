@@ -1,0 +1,5 @@
+room,targets,hits,yes_top1,yes_top1_missed,weak_trigger_score_reached
+Edinburgh,36,0,19,19,3
+Idiap,36,2,9,7,3
+TNO,42,0,17,17,1
+ICSI Berkeley,23,1,5,4,1

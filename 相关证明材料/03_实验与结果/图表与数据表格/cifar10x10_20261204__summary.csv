@@ -1,0 +1,3 @@
+model,epoch,float_correct,int8_correct
+init1_joint,36,2436,2440
+init2_joint,36,2414,2409

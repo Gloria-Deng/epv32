@@ -1,0 +1,179 @@
+{
+  "photo": "E:\\codexproject\\epv32_night_vehicle_20261205\\traffic\\photos\\DJI_20231031220350_0017_V.JPG",
+  "photo_bytes": 608470,
+  "implementation": "baseline",
+  "iterations": 31,
+  "warmup": 3,
+  "int8_shape": [
+    12,
+    12,
+    3
+  ],
+  "int8_sha256": "658eefc392c56d31678f405620ae192693ade0043158cab7d1888a4a3bc232a3",
+  "baseline_equal": true,
+  "timing": {
+    "n": 31,
+    "median_ms": 57.809800026007,
+    "p95_ms": 64.6835999796167,
+    "min_ms": 54.850000073201954,
+    "max_ms": 73.00940004643053,
+    "samples_ms": [
+      55.74990005698055,
+      60.975999920628965,
+      58.0389000242576,
+      54.850000073201954,
+      56.477900012396276,
+      62.54839990288019,
+      61.31429993547499,
+      55.72290008421987,
+      55.92610000167042,
+      57.757999980822206,
+      61.42699997872114,
+      60.62100001145154,
+      55.97350001335144,
+      64.10630000755191,
+      60.73509994894266,
+      73.00940004643053,
+      65.2608999516815,
+      59.33429999276996,
+      55.86259998381138,
+      58.04460006766021,
+      56.66290002409369,
+      57.809800026007,
+      58.610000065527856,
+      56.70700001064688,
+      55.91589992400259,
+      56.8912000162527,
+      57.01390001922846,
+      57.46400007046759,
+      58.424800052307546,
+      58.48769994918257,
+      56.04650010354817
+    ]
+  },
+  "detail_stage_median_ms": {
+    "open_file_ms": 0.27050008065998554,
+    "image_open_ms": 0.12780004180967808,
+    "jpeg_decode_ms": 27.983500040136278,
+    "aerial_region_total_ms": 27.981100021861494,
+    "transpose_view_ms": 0.001900014467537403,
+    "area_pixels_ms": 0.04700000863522291,
+    "quantize_and_hwc_ms": 0.015900004655122757,
+    "total_ms": 57.047000038437545
+  },
+  "resize_stage_median_ms": {
+    "ordinary_lanczos_32_ms": 26.665500015951693,
+    "detail_lanczos_patch_ms": 0.19789999350905418,
+    "blend_context_ms": 0.09240000508725643
+  },
+  "detail_stage_samples": [
+    {
+      "open_file_ms": 0.26890006847679615,
+      "image_open_ms": 0.1066999975591898,
+      "jpeg_decode_ms": 27.647699927911162,
+      "aerial_region_total_ms": 31.15069994237274,
+      "transpose_view_ms": 0.00200001522898674,
+      "area_pixels_ms": 0.047900015488266945,
+      "quantize_and_hwc_ms": 0.01650000922381878,
+      "total_ms": 59.27109997719526
+    },
+    {
+      "open_file_ms": 0.27730001602321863,
+      "image_open_ms": 0.1398000167682767,
+      "jpeg_decode_ms": 27.881799964234233,
+      "aerial_region_total_ms": 26.9992999965325,
+      "transpose_view_ms": 0.00200001522898674,
+      "area_pixels_ms": 0.046600005589425564,
+      "quantize_and_hwc_ms": 0.016000005416572094,
+      "total_ms": 55.40459998883307
+    },
+    {
+      "open_file_ms": 0.27900002896785736,
+      "image_open_ms": 0.11250004172325134,
+      "jpeg_decode_ms": 27.7932999888435,
+      "aerial_region_total_ms": 28.76809996087104,
+      "transpose_view_ms": 0.001800013706088066,
+      "area_pixels_ms": 0.04700000863522291,
+      "quantize_and_hwc_ms": 0.015600002370774746,
+      "total_ms": 57.047000038437545
+    },
+    {
+      "open_file_ms": 0.3093000268563628,
+      "image_open_ms": 0.1447000540792942,
+      "jpeg_decode_ms": 29.42779997829348,
+      "aerial_region_total_ms": 27.079399907961488,
+      "transpose_view_ms": 0.001800013706088066,
+      "area_pixels_ms": 0.04650000482797623,
+      "quantize_and_hwc_ms": 0.015300000086426735,
+      "total_ms": 57.06499994266778
+    },
+    {
+      "open_file_ms": 0.24810002651065588,
+      "image_open_ms": 0.12780004180967808,
+      "jpeg_decode_ms": 28.257799916900694,
+      "aerial_region_total_ms": 27.981100021861494,
+      "transpose_view_ms": 0.001900014467537403,
+      "area_pixels_ms": 0.04710000939667225,
+      "quantize_and_hwc_ms": 0.015900004655122757,
+      "total_ms": 56.71420006547123
+    },
+    {
+      "open_file_ms": 0.2128999913111329,
+      "image_open_ms": 0.1327999634668231,
+      "jpeg_decode_ms": 27.983500040136278,
+      "aerial_region_total_ms": 29.381300089880824,
+      "transpose_view_ms": 0.001999898813664913,
+      "area_pixels_ms": 0.05880009848624468,
+      "quantize_and_hwc_ms": 0.016200006939470768,
+      "total_ms": 57.82649992033839
+    },
+    {
+      "open_file_ms": 0.27050008065998554,
+      "image_open_ms": 0.12520002201199532,
+      "jpeg_decode_ms": 28.581400052644312,
+      "aerial_region_total_ms": 27.710799942724407,
+      "transpose_view_ms": 0.001900014467537403,
+      "area_pixels_ms": 0.04579999949783087,
+      "quantize_and_hwc_ms": 0.014999997802078724,
+      "total_ms": 56.78650003392249
+    }
+  ],
+  "resize_stage_samples": [
+    {
+      "ordinary_lanczos_32_ms": 28.271100018173456,
+      "detail_lanczos_patch_ms": 0.34879997838288546,
+      "blend_context_ms": 0.15930004883557558
+    },
+    {
+      "ordinary_lanczos_32_ms": 30.031600035727024,
+      "detail_lanczos_patch_ms": 0.18620002083480358,
+      "blend_context_ms": 0.08509994950145483
+    },
+    {
+      "ordinary_lanczos_32_ms": 26.597099960781634,
+      "detail_lanczos_patch_ms": 0.19080005586147308,
+      "blend_context_ms": 0.10149995796382427
+    },
+    {
+      "ordinary_lanczos_32_ms": 26.761099928990006,
+      "detail_lanczos_patch_ms": 0.19789999350905418,
+      "blend_context_ms": 0.09560002945363522
+    },
+    {
+      "ordinary_lanczos_32_ms": 25.81270004156977,
+      "detail_lanczos_patch_ms": 0.20110001787543297,
+      "blend_context_ms": 0.08819997310638428
+    },
+    {
+      "ordinary_lanczos_32_ms": 26.665500015951693,
+      "detail_lanczos_patch_ms": 0.20430004224181175,
+      "blend_context_ms": 0.09240000508725643
+    },
+    {
+      "ordinary_lanczos_32_ms": 25.719900033436716,
+      "detail_lanczos_patch_ms": 0.12779992539435625,
+      "blend_context_ms": 0.05280005279928446
+    }
+  ],
+  "cprofile": "         461 function calls in 0.054 seconds\n\n   Ordered by: cumulative time\n   List reduced from 121 to 35 due to restriction <35>\n\n   ncalls  tottime  percall  cumtime  percall filename:lineno(function)\n        1    0.000    0.000    0.054    0.054 profile_host_prep.py:42(prepare)\n        1    0.000    0.000    0.053    0.053 aerial_crop.py:36(aerial_region)\n        1    0.000    0.000    0.053    0.053 aerial_crop.py:28(aerial_detail)\n        1    0.000    0.000    0.053    0.053 subject_detail.py:31(detail)\n        2    0.000    0.000    0.052    0.026 vehicle_locator.py:67(frame)\n        2    0.000    0.000    0.052    0.026 Image.py:2328(resize)\n        2    0.027    0.013    0.027    0.013 {method 'resize' of 'ImagingCore' objects}\n        2    0.000    0.000    0.026    0.013 ImageFile.py:291(load)\n       10    0.025    0.003    0.025    0.003 {method 'decode' of 'ImagingDecoder' objects}\n        1    0.001    0.001    0.001    0.001 Image.py:3581(open)\n       47    0.000    0.000    0.000    0.000 {method 'read' of '_io.BufferedReader' objects}\n       10    0.000    0.000    0.000    0.000 JpegImagePlugin.py:411(load_read)\n        1    0.000    0.000    0.000    0.000 Image.py:3656(_open_core)\n        2    0.000    0.000    0.000    0.000 {built-in method numpy.asarray}\n        2    0.000    0.000    0.000    0.000 Image.py:811(__array_interface__)\n        1    0.000    0.000    0.000    0.000 JpegImagePlugin.py:854(jpeg_factory)\n        1    0.000    0.000    0.000    0.000 ImageFile.py:117(__init__)\n        1    0.000    0.000    0.000    0.000 subject_detail.py:8(crop_extent)\n        1    0.000    0.000    0.000    0.000 JpegImagePlugin.py:347(_open)\n        2    0.000    0.000    0.000    0.000 Image.py:849(tobytes)\n        1    0.000    0.000    0.000    0.000 vehicle_locator.py:85(blend_context)\n        3    0.000    0.000    0.000    0.000 fromnumeric.py:2207(clip)\n        3    0.000    0.000    0.000    0.000 fromnumeric.py:48(_wrapfunc)\n        3    0.000    0.000    0.000    0.000 fromnumeric.py:38(_wrapit)\n        3    0.000    0.000    0.000    0.000 {method 'clip' of 'numpy.ndarray' objects}\n        1    0.000    0.000    0.000    0.000 cifar_pixels_before.py:16(area_pixels)\n        3    0.000    0.000    0.000    0.000 _methods.py:96(_clip)\n        2    0.000    0.000    0.000    0.000 Image.py:678(_new)\n        5    0.000    0.000    0.000    0.000 Image.py:969(load)\n        1    0.000    0.000    0.000    0.000 ImageFile.py:435(load_prepare)\n        2    0.000    0.000    0.000    0.000 Image.py:529(_getencoder)\n        2    0.000    0.000    0.000    0.000 JpegImagePlugin.py:239(DQT)\n        1    0.000    0.000    0.000    0.000 vehicle_locator.py:18(decoded_rgb)\n        1    0.000    0.000    0.000    0.000 {built-in method PIL._imaging.new}\n       25    0.000    0.000    0.000    0.000 {built-in method builtins.isinstance}\n\n\n"
+}

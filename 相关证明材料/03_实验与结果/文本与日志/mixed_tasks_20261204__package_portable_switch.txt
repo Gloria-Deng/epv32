@@ -1,0 +1,2 @@
+FPGA clock 30.30303 MHz, native word writer False
+12 switches and predictions verified

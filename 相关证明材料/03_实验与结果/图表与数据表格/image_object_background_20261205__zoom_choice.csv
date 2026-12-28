@@ -1,0 +1,2 @@
+method,zoom,confidence,radius,images,second_localizations,changed_views,before,after,before_car,after_car,before_truck,after_truck,balanced_change
+center,0.5,0.36,0.22,140,0,34,106,103,98,93,8,10,0.046666666666666634

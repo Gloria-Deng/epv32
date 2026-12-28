@@ -1,0 +1,16 @@
+stage1_whole182: targets=2 frames=2
+  00010534.jpg: variants=2 candidates=5 selected=-
+  00015299.jpg: variants=2 candidates=0 selected=-
+stage2_partial_outside111: targets=2 frames=2
+  00001729.jpg: variants=3 candidates=0 selected=-
+  00002218.jpg: variants=3 candidates=67 selected=-
+{
+  "actual_yolox_forward_calls": 14,
+  "classifier_forward_calls": 10,
+  "frame_variant_rows": 10,
+  "elapsed_seconds": 66.2724400999723,
+  "baseline_historical_matches": 4,
+  "baseline_historical_checks": 4,
+  "classification_historical_matches": 4,
+  "classification_historical_checks": 4
+}

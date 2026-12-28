@@ -1,0 +1,23 @@
+{
+  "target": "image_night12_wbuf36_resident_30mhz",
+  "weight_buffer_target": "resident",
+  "prefer_resident": true,
+  "input_size": 12,
+  "reference_model": "03_实验与结果/results/bench/image_cifar102_adaptation_20261205/vehicle_selected",
+  "image_model": "image10",
+  "ranges": [
+    {
+      "base": "0x80002F3C",
+      "end_exclusive": "0x8000383C",
+      "bytes": 2304
+    },
+    {
+      "base": "0x8000384C",
+      "end_exclusive": "0x8000414C",
+      "bytes": 2304
+    }
+  ],
+  "bit_sha256": "dc018c22fc70651717891f252b38668ca230218ef7d2063ec2255dff9505236f",
+  "resident_sha256": "45484de946d7dd446bd3f30f1aac90055c8a1f969883f586cd9a13aed5831c18",
+  "source_summary": "03_实验与结果/results/bench/night_road_next10/day14_resident_weight_buffer/summary.json"
+}

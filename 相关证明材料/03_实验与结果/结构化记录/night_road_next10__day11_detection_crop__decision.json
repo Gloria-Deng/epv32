@@ -1,0 +1,26 @@
+{
+  "decision": "不采用训练误差扰动候选，不修改正式模型、检测器、取景参数或固件",
+  "adopt_perturbed_candidate": false,
+  "change_crop_parameters": false,
+  "formal_model_changed": false,
+  "reasons": [
+    "在128个共同开发目标上，扰动候选正确框73个、真实检测框71个；普通微调为70个和71个。扰动训练没有改善真实检测框成绩。",
+    "正式自动单选78个目标上，普通微调43个、扰动候选44个，只增加1个。",
+    "扰动候选在八个保留来源上全部低于正式模型。",
+    "训练集4632个汽车/卡车目标只有1463个存在IoU≥0.50候选，检测覆盖和单选仍是更大瓶颈。"
+  ],
+  "confirmed_loss": {
+    "scope": "128个同时具有正确框和真实匹配检测框的开发目标",
+    "formal_manual_correct": 22,
+    "formal_detector_correct": 16,
+    "formal_newly_correct": 3,
+    "formal_lost_correct": 9,
+    "ordinary_manual_correct": 70,
+    "ordinary_detector_correct": 71,
+    "perturbed_manual_correct": 73,
+    "perturbed_detector_correct": 71
+  },
+  "next_priority": "检查检测覆盖、候选阈值和单车选择；不把人工框成绩或汽车卡车二选一当作自动十类成绩。",
+  "verification": "verification.json",
+  "details": "README.md"
+}

@@ -1,0 +1,43 @@
+{
+  "other_counts": {
+    "train": 3779,
+    "dev": 808,
+    "holdout": 1428
+  },
+  "reused_inputs": {
+    "explicit_mio_train.npz": {
+      "path": "E:\\codexproject\\epv32_day11_vehicle_definitions\\explicit_mio_train.npz",
+      "sha256": "d56a0df4d195f93c57e2db442b24f456cb1b77df50df7723147e441b9fbe4f35"
+    },
+    "explicit_traffic_train.npz": {
+      "path": "E:\\codexproject\\epv32_day11_vehicle_definitions\\explicit_traffic_train.npz",
+      "sha256": "74851a3783892eec730a21b975b75a87c97530283f35817740da32d2839dbd9c"
+    },
+    "explicit_mio_dev.npz": {
+      "path": "E:\\codexproject\\epv32_day11_vehicle_definitions\\explicit_mio_dev.npz",
+      "sha256": "4ad1ffb4341acd6c80f12ede679bc4a552ffe1703149e53f5b8935aea81a94c7"
+    },
+    "explicit_traffic_dev.npz": {
+      "path": "E:\\codexproject\\epv32_day11_vehicle_definitions\\explicit_traffic_dev.npz",
+      "sha256": "a9f5075291a33dfccfd8c8482a3da7bf55ac6a9ae220c4f7062d99667244c7ec"
+    },
+    "broad_mio_train.npz": {
+      "path": "E:\\codexproject\\epv32_day11_vehicle_definitions\\broad_mio_train.npz",
+      "sha256": "fd3978e18156df74c96d3eb266b1a2d6c95bd805b6279ae1da709715d72d64ed"
+    },
+    "broad_traffic_train.npz": {
+      "path": "E:\\codexproject\\epv32_day11_vehicle_definitions\\broad_traffic_train.npz",
+      "sha256": "3c732d11d04401cd6f08e4a6fa51985532bf94cdf317b91b35b8b6b972b080b1"
+    },
+    "broad_mio_dev.npz": {
+      "path": "E:\\codexproject\\epv32_day11_vehicle_definitions\\broad_mio_dev.npz",
+      "sha256": "3ed0059bf4d58949e176f8dd2ecb9ee6612bbe960a01da775b780353f66af538"
+    },
+    "broad_traffic_dev.npz": {
+      "path": "E:\\codexproject\\epv32_day11_vehicle_definitions\\broad_traffic_dev.npz",
+      "sha256": "0e3e74b7cf8b2941f106ff33f991e1104bf2b76bb175ba798a2363235079a116"
+    }
+  },
+  "holdout_source": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day5_crop_aspect\\corrected_pixel_training_1p24_views.npz",
+  "no_vehicle_confirmed_available": false
+}

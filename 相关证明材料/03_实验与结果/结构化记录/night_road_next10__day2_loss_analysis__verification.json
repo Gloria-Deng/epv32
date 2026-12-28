@@ -1,0 +1,43 @@
+{
+  "status": "pass",
+  "checks": {
+    "frame_count": true,
+    "target_count": true,
+    "candidate_count": true,
+    "unique_target_ids": true,
+    "target_ids_match_archive": true,
+    "legacy_selected_32": true,
+    "legacy_selected_and_correct_10": true,
+    "legacy_suitable_47": true,
+    "legacy_night_outside_74": true,
+    "legacy_night_suitable_0": true,
+    "corrected_night_suitable_9": true,
+    "corrected_night_selected_5": true,
+    "corrected_night_correct_0": true,
+    "archived_target_values_match": true,
+    "archived_frame_values_match": true,
+    "three_coordinate_schemas_exact": true,
+    "stage_labels_valid": true,
+    "stage_sums_182": true,
+    "raw_anchor_count_3549": true,
+    "corrected_selected_owner_valid": true,
+    "best_confidence_field_difference_19": true
+  },
+  "failed_checks": [],
+  "archived_target_differences": [],
+  "archived_frame_differences": [],
+  "coordinate_differences": [],
+  "recomputed": {
+    "frames": 152,
+    "targets": 182,
+    "candidates": 2985,
+    "legacy_selected": 32,
+    "legacy_selected_and_correct": 10,
+    "legacy_suitable": 47,
+    "corrected_night_suitable": 9,
+    "corrected_night_selected": 5,
+    "corrected_night_selected_and_correct": 0,
+    "mio_best_confidence_field_difference": 19,
+    "frames_with_overlapping_candidates": 115
+  }
+}

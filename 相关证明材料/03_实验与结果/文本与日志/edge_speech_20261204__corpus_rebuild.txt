@@ -1,0 +1,4 @@
+read_speech_negative.wav 237791574 bytes reproduced exactly
+read_speech_yes.wav 6094606 bytes reproduced exactly
+recordings.csv reproduced exactly
+readers.csv reproduced exactly

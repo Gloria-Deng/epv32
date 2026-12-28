@@ -1,0 +1,91 @@
+{
+  "repeated_image": {
+    "old/request_1": {
+      "samples": 24,
+      "median": 17.66539999516681,
+      "p95": 20.787565008504316,
+      "min": 16.07700006570667,
+      "max": 24.012999958358705,
+      "locator_forwards": 24,
+      "candidate_cache_hits": 0
+    },
+    "old/request_2": {
+      "samples": 24,
+      "median": 12.079900014214218,
+      "p95": 13.17068999633193,
+      "min": 9.971100022085011,
+      "max": 13.378300005570054,
+      "locator_forwards": 24,
+      "candidate_cache_hits": 0
+    },
+    "new/request_1": {
+      "samples": 24,
+      "median": 17.455400025937706,
+      "p95": 20.578050025505945,
+      "min": 16.0339999711141,
+      "max": 22.0519999274984,
+      "locator_forwards": 24,
+      "candidate_cache_hits": 0
+    },
+    "new/request_2": {
+      "samples": 24,
+      "median": 4.407300031743944,
+      "p95": 5.224084935616702,
+      "min": 3.952000057324767,
+      "max": 5.89519995264709,
+      "locator_forwards": 0,
+      "candidate_cache_hits": 24
+    },
+    "paired_second_request_new_minus_old_ms": {
+      "samples": 24,
+      "median": -7.751149998512119,
+      "p95": -6.27138497075066,
+      "improved_pairs": 24
+    }
+  },
+  "multi_object": {
+    "old_sequential": {
+      "samples": 36,
+      "median": 18.68900004774332,
+      "p95": 28.960875002667308,
+      "min": 15.06789994891733,
+      "max": 34.04860000591725
+    },
+    "new_sequential": {
+      "samples": 36,
+      "median": 18.517349963076413,
+      "p95": 29.046125040622428,
+      "min": 10.413200012408197,
+      "max": 63.51060001179576
+    },
+    "new_batch": {
+      "samples": 36,
+      "median": 15.417149988934398,
+      "p95": 24.299024982610717,
+      "min": 10.194299975410104,
+      "max": 26.951099978759885
+    },
+    "paired_batch_minus_old_sequential_ms": {
+      "samples": 36,
+      "median": -5.080750037450343,
+      "p95": 0.22625003475695848,
+      "improved_pairs": 31
+    }
+  },
+  "different_images": {
+    "old": {
+      "samples": 24,
+      "median": 17.595899989828467,
+      "p95": 22.52391997608356,
+      "min": 14.667300041764975,
+      "max": 23.030600044876337
+    },
+    "new": {
+      "samples": 24,
+      "median": 18.2645499589853,
+      "p95": 21.76804504706524,
+      "min": 12.887299992144108,
+      "max": 24.2434999672696
+    }
+  }
+}

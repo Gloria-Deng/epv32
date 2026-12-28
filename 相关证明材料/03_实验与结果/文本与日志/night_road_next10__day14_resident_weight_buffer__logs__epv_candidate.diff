@@ -1,0 +1,105 @@
+diff --git a/rtl/epv32_epv.v b/results/bench/night_road_next10/day14_resident_weight_buffer/rtl/epv32_epv.v
+index 7f68641..9e00abc 100644
+--- a/rtl/epv32_epv.v
++++ b/results/bench/night_road_next10/day14_resident_weight_buffer/rtl/epv32_epv.v
+@@ -76,7 +76,15 @@ module epv32_epv #(
+   parameter DOT_LANES = 16,
+   parameter REQ_LANES = 4,
+   parameter MUL_IMPL  = "dsp",
+-  parameter EPV_TMAC_ENABLE = 1
++  parameter EPV_TMAC_ENABLE = 1,
++  parameter [31:0] WBUF0_BASE = 32'd0,
++  parameter [31:0] WBUF0_END = 32'd0,
++  parameter [31:0] WBUF1_BASE = 32'd0,
++  parameter [31:0] WBUF1_END = 32'd0,
++  parameter [31:0] WBUF2_BASE = 32'd0,
++  parameter [31:0] WBUF2_END = 32'd0,
++  parameter [31:0] WBUF3_BASE = 32'd0,
++  parameter [31:0] WBUF3_END = 32'd0
+ )(
+   input  wire         clk,
+   input  wire         rst_n,
+@@ -210,6 +218,7 @@ module epv32_epv #(
+    * 立即数。改用 R 型的原因: 本机 GAS 对 ".insn i" 的 simm12 操作数会填进
+    * 别的东西 (实测 epv_lvb(0,0,bs) 编出 0x0004800b, imm=72 而不是 0),
+    * 而 ".insn r" 的六个字段逐位核对正确。 */
++  reg          mrun;
+   wire [4:0]   mv_n    = i_rs2f;
+   wire [127:0] svb_src = vrf[mv_n];
+   wire         mem_start_raw = i_valid && is_mem && !o_illegal && !mrun;
+@@ -463,7 +472,6 @@ module epv32_epv #(
+ 
+   reg  [1:0]   wc;
+   reg  [127:0] macc;
+-  reg          mrun;
+   /* 立即数必须按 I 型语义符号扩展: 零扩展会让负偏移 (如 lw 的 -10) 算成
+    * rs1+4086, 静默读到别处去。 */
+   /* 基址同样需要快照: LVB/SVB 的 4 次总线访问跨多拍, 而这期间 rs1 的前递源
+@@ -494,14 +502,46 @@ module epv32_epv #(
+     end
+     assign word_av  = granted_d && mrun;
+     assign macc_nxt = macc | ({96'b0, i_mem_rdata} << {wc_d, 5'b0});
+-    assign mem_fin  = word_av && (wc_d == 2'd3);
++    assign mem_fin  = (word_av && (wc_d == 2'd3)) || wbuf_hit;
+   end else begin : G_MEMLAG0
+     assign word_av  = granted;
+     assign macc_nxt = macc | ({96'b0, i_mem_rdata} << {wc, 5'b0});
+-    assign mem_fin  = granted && (wc == 2'd3);
++    assign mem_fin  = (granted && (wc == 2'd3)) || wbuf_hit;
+   end endgenerate
+ 
+-  assign o_mem_req   = mem_ph;
++`ifdef EPV_WBUF36_ENABLE
++  // Research-only transparent LVB buffer.  The first request cycle is after
++  // the core's normal address/PMP precheck, so a hit cannot bypass a fault.
++  wire [127:0] wbuf_data;
++  wire         wbuf_hit;
++  wire         wbuf_group_change;
++  wire [31:0]  wbuf_hits, wbuf_misses, wbuf_fills;
++  wire [31:0]  wbuf_group_changes, wbuf_invalidations;
++  wire         wbuf_in_range = ((base >= WBUF0_BASE) && (base < WBUF0_END)) ||
++                               ((base >= WBUF1_BASE) && (base < WBUF1_END)) ||
++                               ((base >= WBUF2_BASE) && (base < WBUF2_END)) ||
++                               ((base >= WBUF3_BASE) && (base < WBUF3_END));
++  wire         wbuf_request = c0_lvb && mem_ph && !mrun && wbuf_in_range && (base[3:0] == 4'hc);
++  wire         wbuf_fill = c0_lvb && mem_fin && !wbuf_hit && wbuf_in_range && (base[3:0] == 4'hc);
++  epv32_wbuf36 u_wbuf36 (
++    .clk(clk), .rst_n(rst_n), .enable(1'b1),
++    .request(wbuf_request), .address(base),
++    // Any vector store may reload model data.  Invalidating all 36 entries is
++    // conservative and keeps ordinary SVB semantics unchanged.
++    .invalidate(c0_svb && mem_start_raw),
++    .fill(wbuf_fill), .fill_address(base), .fill_data(macc_nxt),
++    .hit(wbuf_hit), .data(wbuf_data), .group_change(wbuf_group_change),
++    .hits(wbuf_hits), .misses(wbuf_misses), .fills(wbuf_fills),
++    .group_changes(wbuf_group_changes), .invalidations(wbuf_invalidations));
++`else
++  wire         wbuf_hit = 1'b0;
++  wire [127:0] wbuf_data = 128'b0;
++  wire         wbuf_group_change = 1'b0;
++  wire [31:0]  wbuf_hits = 0, wbuf_misses = 0, wbuf_fills = 0;
++  wire [31:0]  wbuf_group_changes = 0, wbuf_invalidations = 0;
++`endif
++
++  assign o_mem_req   = mem_ph && !wbuf_hit;
+   /* wc 是「第几个字」(0..3), 地址偏移要乘 4: 之前写成 base + wc,
+    * 于是四次访问落在 base..base+3 同一个字内 (且 1/2/3 是非对齐地址),
+    * 而 RAM 按 addr[..:2] 索引 -> 四次都读到同一个字。
+@@ -512,7 +552,7 @@ module epv32_epv #(
+ 
+   // ------------------------------------------------------------ 结果选择
+   wire [127:0] res_vec =
+-      c0_lvb   ? macc_nxt
++      c0_lvb   ? (wbuf_hit ? wbuf_data : macc_nxt)
+     : c0_mvx   ? r_mvx
+     : c1_mac4  ? r_mac4
+     : c1_dot2t ? dot2t
+@@ -626,7 +666,7 @@ module epv32_epv #(
+       end
+       /* LVB 完成拍直接写专用拼接链路, 不穿过 12 路 res_vec 结果选择器。
+        * 其它向量指令仍共用 res_vec; 两条路径的写使能都由 o_vrf_wr 决定。 */
+-      if (o_vrf_wr && c0_lvb)     vrf[mv_n] <= macc_nxt;
++      if (o_vrf_wr && c0_lvb)     vrf[mv_n] <= wbuf_hit ? wbuf_data : macc_nxt;
+       else if (o_vrf_wr)          vrf[(c0_lvb ? mv_n : vd_n)] <= res_vec;
+       if (o_vcfg_wr)              o_vcfg    <= i_gpr1 & 32'h0003_FFFF;
+     end

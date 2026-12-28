@@ -1,0 +1,2 @@
+RESULTS 8747 11887 2600 233171436 3722707948 58384 769 0 23647 4293525484 917477 262124 4292739044 4293132304 weight_words=1728 weight_events=432 weight_lvb_issues=432 bias_lvb_issues=12 multiplier_lvb_issues=4 scalar_reads=1528 word_reads=1528
+RESULTS 8747 10594 2600 233171436 3722707948 58384 769 0 22354 4293525484 917477 262124 4292739044 4293132304 weight_words=1152 weight_events=288 weight_lvb_issues=288 bias_lvb_issues=8 multiplier_lvb_issues=4 scalar_reads=1373 word_reads=1373

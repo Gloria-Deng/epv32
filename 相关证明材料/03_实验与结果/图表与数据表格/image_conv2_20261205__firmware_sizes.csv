@@ -1,0 +1,4 @@
+version,image.bin,image10.bin,resident.bin,kws.bin,kws_events.bin,static_bytes,stack_bytes
+original,28496,31396,21316,21644,25789,27412,21228
+kernel,28496,31288,21196,21644,25789,27292,21348
+mixed,28496,36228,26048,21644,25789,32140,16500

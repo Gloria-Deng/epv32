@@ -1,0 +1,8 @@
+﻿candidate_kind,review_status,scene,images,has_vehicle_images,confirmed_no_vehicle_images,pending_images,car_objects,truck_objects,other_vehicle_objects,independence_status
+no_vehicle_candidate,confirmed_no_vehicle,city street,8,0,8,0,0,0,0,image_unreferenced_only
+no_vehicle_candidate,confirmed_no_vehicle,highway,7,0,7,0,0,0,0,image_unreferenced_only
+no_vehicle_candidate,confirmed_no_vehicle,residential,8,0,8,0,0,0,0,image_unreferenced_only
+no_vehicle_candidate,pending,highway,1,0,0,1,0,0,0,image_unreferenced_only
+vehicle_positive,official_annotations,city street,4,4,0,0,2,51,0,image_unreferenced_only
+vehicle_positive,official_annotations,highway,4,4,0,0,26,24,0,image_unreferenced_only
+vehicle_positive,official_annotations,residential,4,4,0,0,32,12,0,image_unreferenced_only

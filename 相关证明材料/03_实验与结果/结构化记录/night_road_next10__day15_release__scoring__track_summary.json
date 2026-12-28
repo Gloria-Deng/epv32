@@ -1,0 +1,126 @@
+{
+  "all_passed": true,
+  "tracks": 520,
+  "groups": [
+    {
+      "dataset": "nat",
+      "config": "normal_aerial",
+      "source": "NAT2021",
+      "tracks": 24,
+      "selected_tracks": 4,
+      "correct_tracks": 4,
+      "car_tracks": 19,
+      "car_correct_tracks": 4,
+      "truck_tracks": 5,
+      "truck_correct_tracks": 0
+    },
+    {
+      "dataset": "nat",
+      "config": "production_night",
+      "source": "NAT2021",
+      "tracks": 24,
+      "selected_tracks": 4,
+      "correct_tracks": 4,
+      "car_tracks": 19,
+      "car_correct_tracks": 4,
+      "truck_tracks": 5,
+      "truck_correct_tracks": 0
+    },
+    {
+      "dataset": "road",
+      "config": "newloc_newcls",
+      "source": "BDD100K MOT 2020",
+      "tracks": 92,
+      "selected_tracks": 5,
+      "correct_tracks": 4,
+      "car_tracks": 67,
+      "car_correct_tracks": 2,
+      "truck_tracks": 22,
+      "truck_correct_tracks": 2
+    },
+    {
+      "dataset": "road",
+      "config": "newloc_newcls",
+      "source": "VisDrone2019 MOT",
+      "tracks": 26,
+      "selected_tracks": 2,
+      "correct_tracks": 1,
+      "car_tracks": 19,
+      "car_correct_tracks": 1,
+      "truck_tracks": 1,
+      "truck_correct_tracks": 0
+    },
+    {
+      "dataset": "road",
+      "config": "newloc_oldcls",
+      "source": "BDD100K MOT 2020",
+      "tracks": 92,
+      "selected_tracks": 5,
+      "correct_tracks": 2,
+      "car_tracks": 67,
+      "car_correct_tracks": 2,
+      "truck_tracks": 22,
+      "truck_correct_tracks": 0
+    },
+    {
+      "dataset": "road",
+      "config": "newloc_oldcls",
+      "source": "VisDrone2019 MOT",
+      "tracks": 26,
+      "selected_tracks": 2,
+      "correct_tracks": 1,
+      "car_tracks": 19,
+      "car_correct_tracks": 1,
+      "truck_tracks": 1,
+      "truck_correct_tracks": 0
+    },
+    {
+      "dataset": "road",
+      "config": "oldloc_newcls",
+      "source": "BDD100K MOT 2020",
+      "tracks": 92,
+      "selected_tracks": 4,
+      "correct_tracks": 2,
+      "car_tracks": 67,
+      "car_correct_tracks": 2,
+      "truck_tracks": 22,
+      "truck_correct_tracks": 0
+    },
+    {
+      "dataset": "road",
+      "config": "oldloc_newcls",
+      "source": "VisDrone2019 MOT",
+      "tracks": 26,
+      "selected_tracks": 2,
+      "correct_tracks": 2,
+      "car_tracks": 19,
+      "car_correct_tracks": 2,
+      "truck_tracks": 1,
+      "truck_correct_tracks": 0
+    },
+    {
+      "dataset": "road",
+      "config": "oldloc_oldcls",
+      "source": "BDD100K MOT 2020",
+      "tracks": 92,
+      "selected_tracks": 4,
+      "correct_tracks": 2,
+      "car_tracks": 67,
+      "car_correct_tracks": 2,
+      "truck_tracks": 22,
+      "truck_correct_tracks": 0
+    },
+    {
+      "dataset": "road",
+      "config": "oldloc_oldcls",
+      "source": "VisDrone2019 MOT",
+      "tracks": 26,
+      "selected_tracks": 2,
+      "correct_tracks": 1,
+      "car_tracks": 19,
+      "car_correct_tracks": 1,
+      "truck_tracks": 1,
+      "truck_correct_tracks": 0
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+view,first,last
+ordinary,0,400
+center_zoom,400,800
+detail_crop,800,1200
+label_crop,1200,1600

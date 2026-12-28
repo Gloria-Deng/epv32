@@ -1,0 +1,11 @@
+PACKAGE_GATE_OK required=273 entries=7593 archive=端侧神经网络加速芯片_决赛优化版_20261212.zip
+{
+  "archive_filename": "端侧神经网络加速芯片_决赛优化版_20261212.zip",
+  "archive_bytes": 460303232,
+  "archive_sha256": "3db42482ec6657d67901a00750b609638a5cca068ad0613517bea55985975cfa",
+  "members": 7593,
+  "zip_crc_test": "PASS",
+  "created_at_utc": "2026-12-12T06:57:41.691766+00:00",
+  "input_manifest": "results/bench/night_road_next10/day15_release/package_inputs.json",
+  "receipt_location": "external; written after archive close"
+}

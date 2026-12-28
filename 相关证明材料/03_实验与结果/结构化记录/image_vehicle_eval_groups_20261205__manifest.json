@@ -1,0 +1,76 @@
+{
+  "groups": 2171,
+  "inputs": [
+    {
+      "path": "E:\\codexproject\\epv32_diverse_truck_sources_20261205\\mio_splits.csv",
+      "sha256": "6b075d1acee238f25a940cd302e87edc1783d47a36b6590b3ef6b2cb8b32a707"
+    },
+    {
+      "path": "E:\\codexproject\\epv32_fixed_vehicle_20261205\\mio\\training.csv",
+      "sha256": "315d60ef0b06e27f0e2954a87ac674f4bdee9c9621a76b301e30e7f8bc8d738e"
+    },
+    {
+      "path": "E:\\codexproject\\epv32_night_vehicle_20261205\\views\\training\\order.csv",
+      "sha256": "60caa875dcc982bba41f446f8ccb517de11e5d3fa1dbebc62edeb0ef9d06c418"
+    },
+    {
+      "path": "E:\\codexproject\\epv32_night_vehicle_20261205\\views\\development\\order.csv",
+      "sha256": "c37af7b96a1f9d3d07f737968339e5768ad5a2411b993cd98521e0c9a33f53e4"
+    },
+    {
+      "path": "E:\\codexproject\\epv32_night_vehicle_20261205\\views\\held\\order.csv",
+      "sha256": "9fd5080fab35fe17db863fd26eedc408021689da41021d6b1ccf5b2fef21fa40"
+    },
+    {
+      "path": "E:\\codexproject\\epv32_fixed_vehicle_20261205\\aau\\evaluation.csv",
+      "sha256": "de042558c76f032f8e6a6a34a64869f90430e0dc9b66859e652170c6bd166d1a"
+    },
+    {
+      "path": "E:\\codexproject\\epv32_fixed_vehicle_20261205\\tallinn\\evaluation.csv",
+      "sha256": "3e76d5341f7989f9e65a635d8aec6bfa35cb7482759026d59eee3bb094ff9173"
+    },
+    {
+      "path": "E:\\codexproject\\epv32_vehicle_locator_20261205\\sets\\development.csv",
+      "sha256": "c36a58b8ca51a614cbe68c6aa87e29d34746d5287b3cba54a326f24eb3c30320"
+    },
+    {
+      "path": "E:\\codexproject\\epv32_vehicle_locator_20261205\\sets\\bdd_held.csv",
+      "sha256": "9194edb83978eaffcdd0f0cac67d85542b2291d5b74fa7e65b7327ffa2fbffaf"
+    },
+    {
+      "path": "E:\\codexproject\\epv32_vehicle_locator_20261205\\sets\\a2d2.csv",
+      "sha256": "de5e9f30249306863b430c48877d7fbeaee94c2115ac93591ed211a91a8e827b"
+    },
+    {
+      "path": "E:\\codexproject\\epv32_vehicle_locator_20261205\\sets\\iruvd.csv",
+      "sha256": "ce6e9761a180f70e2777184657691c632ca90f564d6ea74affc4a8fa87fb2023"
+    },
+    {
+      "path": "E:\\codexproject\\epv32_vehicle_latency_20261205\\sets\\fresh_bdd.csv",
+      "sha256": "eed25e47a69479724dc3d567138477d6988506506f35a610abebaec65662f5dd"
+    },
+    {
+      "path": "E:\\codexproject\\epv32_vehicle_locator_20261205\\yolox_context_eval\\board_per_photo.csv",
+      "sha256": "a4629f38ef73007c588c973e93c86249b01bd3cd63892113ef68ece44679f1cf"
+    }
+  ],
+  "locator": {
+    "by_source": {
+      "a2d2": {
+        "cropped": 313,
+        "fallback": 16,
+        "low_overlap_candidates": 26
+      },
+      "bdd_held": {
+        "cropped": 235,
+        "fallback": 57,
+        "low_overlap_candidates": 31
+      }
+    },
+    "note": "Low-overlap detections are review candidates, not verified empty/non-vehicle labels.",
+    "rows": 621,
+    "verified_empty_boxes": 0,
+    "verified_nonvehicle_boxes": 0
+  },
+  "rows": 2825
+}

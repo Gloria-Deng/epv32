@@ -1,0 +1,9 @@
+file,bytes,identical
+image.bin,28496,1
+image10.bin,35704,1
+kws.bin,21644,1
+kws_events.bin,25789,1
+resident.bin,22576,1
+cifar_input.txt,6,1
+cifar_input10.txt,7,1
+resident_memory.txt,183,1

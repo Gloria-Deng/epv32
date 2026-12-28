@@ -1,0 +1,7 @@
+source,images,replays,default_correct,default_mean_cycles,default_conv2_cycles,previous_correct,previous_mean_cycles,previous_conv2_cycles,selected_correct,selected_mean_cycles,selected_conv2_cycles,matched_correct,matched_mean_cycles,matched_conv2_cycles,selected_corrected_vs_default,selected_regressed_vs_default,selected_corrected_vs_previous,selected_regressed_vs_previous,matched_corrected_vs_default,matched_regressed_vs_default,matched_corrected_vs_previous,matched_regressed_vs_previous
+CIFAR-10,10000,5437,6140,52812.1707,16385,6166,52663.5244,16406,6235,52666.6685,16406,6214,52663.4992,16406,515,420,189,120,503,429,171,123
+CIFAR-10.1,2000,1259,966,55819.7035,16385,976,55658.577,16406,976,55661.1005,16406,983,55658.536,16406,111,101,34,34,113,96,36,29
+CIFAR-10.2,2000,1254,984,55732.125,16385,968,55571.315,16406,961,55573.88,16406,971,55571.314,16406,91,114,28,35,96,109,34,31
+STL-10,7200,4242,3609,54406.2786,16385,3726,54251.1517,16406,3747,54253.9731,16406,3731,54251.1519,16406,429,291,123,102,426,304,115,110
+COCO,269,196,89,59295.0818,16385,96,59120.2342,16406,99,59122.0892,16406,99,59120.3086,16406,20,10,8,5,20,10,8,5
+Open Images,512,340,215,57031.8906,16385,222,56865.918,16406,226,56868.1758,16406,229,56865.875,16406,30,19,11,7,31,17,15,8

@@ -1,0 +1,3 @@
+EPV32 FCLK0=30.303 MHz
+Firmware image10: ARM 8.054 ms, computer 15.676 ms (switch and result)
+{"input": "deer_test26.png", "model": "image10", "label": "deer", "passes": 1, "cycles": 23645, "scores": [-44, -47, -13, 1, 19, -10, -1, 2, -56, -29], "elapsed_ms": 31.774}

@@ -1,0 +1,20 @@
+NATIVE_AB samples=45 conv1_bytes=72000 conv2_bytes=46080 mismatches=0
+{
+  "samples": 45,
+  "conv1_bytes": 72000,
+  "final_scores": 450,
+  "mismatch_groups": 0,
+  "first_differences": {
+    "candidate_conv1_vs_naive": null,
+    "formal_conv1_vs_naive": null,
+    "candidate_conv1_vs_formal": null,
+    "candidate_conv2_vs_naive": null,
+    "formal_conv2_vs_naive": null,
+    "candidate_conv2_vs_formal": null
+  },
+  "first_score_differences": {
+    "candidate_scores_vs_naive": null,
+    "formal_scores_vs_naive": null,
+    "candidate_scores_vs_formal": null
+  }
+}

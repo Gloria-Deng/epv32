@@ -1,0 +1,26 @@
+$ python -B results/bench/conv1_12_vrf20_next/day4_ab_profile.py --formal E:/codexproject/epv32_20vrf_next10/original12 --candidate E:/codexproject/epv32_20vrf_next10/day4_5x2 --out results/bench/conv1_12_vrf20_next/day4_ab
+original12 RESULTS 16304 19231 3847 3420861719 3367549388 9505 4097 0 39793 3473431 4291559398 4290379724 4291362744 2424865 weight_words=2880 weight_events=720 active_cycles=15639 stall_cycles=5539 commit_cycles=10100
+original12 CATEGORIES prepack=1312,0,1312 weight=720,3599,4319 parm=84,420,504 scalar=1920,1519,3439 vmac=3600,0,3600 writeback=1200,0,1200 other=1264,1,1265
+original12 ISSUES lvb=804 svb=0 weight=720 bias=80 multiplier=4 vmac4s=3600 input_lw=432 packed_lw=1488 output_sw=400 stack_sw=192 all_scalar_loads=1920 all_scalar_stores=592 other_loads=0
+day4_5x2 RESULTS 13543 19231 3847 3420861719 3367549388 9505 4097 0 37032 3473431 4291559398 4290379724 4291362744 2424865 weight_words=1440 weight_events=360 active_cycles=12806 stall_cycles=3367 commit_cycles=9439
+day4_5x2 CATEGORIES prepack=1312,0,1312 weight=360,1799,2159 parm=44,220,264 scalar=1716,1347,3063 vmac=3600,0,3600 writeback=1200,0,1200 other=1207,1,1208
+day4_5x2 ISSUES lvb=404 svb=0 weight=360 bias=40 multiplier=4 vmac4s=3600 input_lw=432 packed_lw=1284 output_sw=400 stack_sw=200 all_scalar_loads=1716 all_scalar_stores=600 other_loads=0
+{
+  "all_ten_final_scores_equal": true,
+  "mirror_decision_equal": true,
+  "deltas": {
+    "conv1_cycles": -2761,
+    "conv2_cycles": 0,
+    "whole_image_cycles": -2761,
+    "weight_lvb_issues": -360,
+    "scalar_input_loads": -204,
+    "host_input_byte_loads": 0,
+    "packed_rgb_stack_loads": -204,
+    "scalar_output_stores": 0,
+    "stack_stores": 8,
+    "image_firmware_bytes": 52,
+    "resident_firmware_bytes": 52,
+    "available_stack_bytes": -56
+  }
+}
+COUNTER_CONSERVATION True

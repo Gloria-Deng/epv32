@@ -1,0 +1,365 @@
+$ E:\msys64\ucrt64\bin\verilator_bin.exe --lint-only -Wall -Wno-fatal --top-module epv32_pynq_top -DEPV_WBUF36_ENABLE -DEPV_ENABLE_VREQ4_RELU -ID:\Desktop\全国RISC-V高水平创新及应用大赛-高校赛道\01_项目源库_整合版\rtl D:\Desktop\全国RISC-V高水平创新及应用大赛-高校赛道\01_项目源库_整合版\rtl\epv32_core.v D:\Desktop\全国RISC-V高水平创新及应用大赛-高校赛道\01_项目源库_整合版\rtl\epv32_alu.v D:\Desktop\全国RISC-V高水平创新及应用大赛-高校赛道\01_项目源库_整合版\rtl\epv32_rf.v D:\Desktop\全国RISC-V高水平创新及应用大赛-高校赛道\01_项目源库_整合版\rtl\epv32_csr.v D:\Desktop\全国RISC-V高水平创新及应用大赛-高校赛道\01_项目源库_整合版\rtl\epv32_muldiv.v D:\Desktop\全国RISC-V高水平创新及应用大赛-高校赛道\01_项目源库_整合版\rtl\epv32_epv.v D:\Desktop\全国RISC-V高水平创新及应用大赛-高校赛道\01_项目源库_整合版\rtl\epv32_soc.v D:\Desktop\全国RISC-V高水平创新及应用大赛-高校赛道\01_项目源库_整合版\rtl\board\epv32_pynq_top.v D:\Desktop\全国RISC-V高水平创新及应用大赛-高校赛道\01_项目源库_整合版\rtl\epv32_wbuf36.v
+- V e r i l a t i o n   R e p o r t: Verilator 5.050 2026-07-01 rev vUNKNOWN-built20260702
+- Verilator: Built from 1.306 MB sources in 17 modules, into 1.621 MB in 5 C++ files needing 0.000 MB
+- Verilator: Walltime 0.194 s (elab=0.025, cvt=0.115, bld=0.000); cpu 0.000 s on 1 threads; allocated 33.867 MB
+%Warning-DECLFILENAME: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_epv.v:33:8: Filename 'epv32_epv' does not match MODULE name: 'epv32_tmac'
+   33 | module epv32_tmac (
+      |        ^~~~~~~~~~
+                       ... For warning description see https://verilator.org/warn/DECLFILENAME?v=5.050
+                       ... Use "/* verilator lint_off DECLFILENAME */" and lint_on around source to disable this message.
+%Warning-DECLFILENAME: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_soc.v:13:8: Filename 'epv32_soc' does not match MODULE name: 'epv32_uart'
+   13 | module epv32_uart #(
+      |        ^~~~~~~~~~
+%Warning-PINMISSING: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\board\epv32_pynq_top.v:40:64: Instance has missing pin: 'o_tr_valid'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:71:22: ... Location of port declaration
+   71 |   output wire        o_tr_valid,
+      |                      ^~~~~~~~~~
+                     ... For warning description see https://verilator.org/warn/PINMISSING?v=5.050
+                     ... Use "/* verilator lint_off PINMISSING */" and lint_on around source to disable this message.
+%Warning-PINMISSING: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\board\epv32_pynq_top.v:40:64: Instance has missing pin: 'o_tr_pc'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:72:22: ... Location of port declaration
+   72 |   output wire [31:0] o_tr_pc,
+      |                      ^~~~~~~
+%Warning-PINMISSING: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\board\epv32_pynq_top.v:40:64: Instance has missing pin: 'o_tr_rd'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:73:22: ... Location of port declaration
+   73 |   output wire [4:0]  o_tr_rd,
+      |                      ^~~~~~~
+%Warning-PINMISSING: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\board\epv32_pynq_top.v:40:64: Instance has missing pin: 'o_tr_wdata'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:74:22: ... Location of port declaration
+   74 |   output wire [31:0] o_tr_wdata,
+      |                      ^~~~~~~~~~
+%Warning-PINMISSING: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\board\epv32_pynq_top.v:40:64: Instance has missing pin: 'o_tr_regwr'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:75:22: ... Location of port declaration
+   75 |   output wire        o_tr_regwr,
+      |                      ^~~~~~~~~~
+%Warning-PINMISSING: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\board\epv32_pynq_top.v:40:64: Instance has missing pin: 'o_tr_memwr'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:76:22: ... Location of port declaration
+   76 |   output wire        o_tr_memwr,
+      |                      ^~~~~~~~~~
+%Warning-PINMISSING: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\board\epv32_pynq_top.v:40:64: Instance has missing pin: 'o_tr_addr'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:77:22: ... Location of port declaration
+   77 |   output wire [31:0] o_tr_addr,
+      |                      ^~~~~~~~~
+%Warning-PINMISSING: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\board\epv32_pynq_top.v:40:64: Instance has missing pin: 'o_tr_mdata'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:78:22: ... Location of port declaration
+   78 |   output wire [31:0] o_tr_mdata,
+      |                      ^~~~~~~~~~
+%Warning-PINMISSING: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\board\epv32_pynq_top.v:40:64: Instance has missing pin: 'o_tr_mbe'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:79:22: ... Location of port declaration
+   79 |   output wire [3:0]  o_tr_mbe,
+      |                      ^~~~~~~~
+%Warning-PINMISSING: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\board\epv32_pynq_top.v:40:64: Instance has missing pin: 'o_mcycle'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:80:22: ... Location of port declaration
+   80 |   output wire [31:0] o_mcycle,
+      |                      ^~~~~~~~
+%Warning-PINMISSING: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\board\epv32_pynq_top.v:40:64: Instance has missing pin: 'o_minstret'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:81:22: ... Location of port declaration
+   81 |   output wire [31:0] o_minstret,
+      |                      ^~~~~~~~~~
+%Warning-PINMISSING: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\board\epv32_pynq_top.v:40:64: Instance has missing pin: 'o_mie'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:82:22: ... Location of port declaration
+   82 |   output wire        o_mie,
+      |                      ^~~~~
+%Warning-PINMISSING: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\board\epv32_pynq_top.v:40:64: Instance has missing pin: 'o_dbg_mepc'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:84:22: ... Location of port declaration
+   84 |   output reg  [31:0] o_dbg_mepc,
+      |                      ^~~~~~~~~~
+%Warning-PINMISSING: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\board\epv32_pynq_top.v:40:64: Instance has missing pin: 'o_dbg_mtval'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:85:22: ... Location of port declaration
+   85 |   output reg  [31:0] o_dbg_mtval,
+      |                      ^~~~~~~~~~~
+%Warning-PINMISSING: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\board\epv32_pynq_top.v:40:64: Instance has missing pin: 'o_dbg_mcause'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:86:22: ... Location of port declaration
+   86 |   output reg  [31:0] o_dbg_mcause,
+      |                      ^~~~~~~~~~~~
+%Warning-PINMISSING: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\board\epv32_pynq_top.v:40:64: Instance has missing pin: 'o_dbg_last_inst'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:87:22: ... Location of port declaration
+   87 |   output reg  [31:0] o_dbg_last_inst,
+      |                      ^~~~~~~~~~~~~~~
+%Warning-PINMISSING: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\board\epv32_pynq_top.v:40:64: Instance has missing pin: 'o_dbg_trap_cnt'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:88:22: ... Location of port declaration
+   88 |   output reg  [31:0] o_dbg_trap_cnt,
+      |                      ^~~~~~~~~~~~~~
+%Warning-PINMISSING: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\board\epv32_pynq_top.v:40:64: Instance has missing pin: 'o_epv_vd'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:97:23: ... Location of port declaration
+   97 |   output wire [4:0]   o_epv_vd,
+      |                       ^~~~~~~~
+%Warning-PINMISSING: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\board\epv32_pynq_top.v:40:64: Instance has missing pin: 'o_epv_vres'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:98:23: ... Location of port declaration
+   98 |   output wire [127:0] o_epv_vres,
+      |                       ^~~~~~~~~~
+%Warning-PINMISSING: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\board\epv32_pynq_top.v:40:64: Instance has missing pin: 'o_epv_vcfg'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:99:23: ... Location of port declaration
+   99 |   output wire [31:0]  o_epv_vcfg,
+      |                       ^~~~~~~~~~
+%Warning-PINMISSING: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\board\epv32_pynq_top.v:40:64: Instance has missing pin: 'o_epv_vcfg_wr'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:100:23: ... Location of port declaration
+  100 |   output wire         o_epv_vcfg_wr,
+      |                       ^~~~~~~~~~~~~
+%Warning-PINMISSING: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\board\epv32_pynq_top.v:40:64: Instance has missing pin: 'o_epv_baddr'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:101:23: ... Location of port declaration
+  101 |   output wire [31:0]  o_epv_baddr,
+      |                       ^~~~~~~~~~~
+%Warning-PINMISSING: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\board\epv32_pynq_top.v:40:64: Instance has missing pin: 'o_epv_bwdata'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:102:23: ... Location of port declaration
+  102 |   output wire [31:0]  o_epv_bwdata,
+      |                       ^~~~~~~~~~~~
+%Warning-PINMISSING: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\board\epv32_pynq_top.v:40:64: Instance has missing pin: 'o_epv_bwe'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:103:23: ... Location of port declaration
+  103 |   output wire         o_epv_bwe,
+      |                       ^~~~~~~~~
+%Warning-PINMISSING: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\board\epv32_pynq_top.v:40:64: Instance has missing pin: 'o_epv_vwr'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:104:23: ... Location of port declaration
+  104 |   output wire         o_epv_vwr,
+      |                       ^~~~~~~~~
+%Warning-PINMISSING: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\board\epv32_pynq_top.v:40:64: Instance has missing pin: 'o_epv_done'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:105:23: ... Location of port declaration
+  105 |   output wire         o_epv_done,
+      |                       ^~~~~~~~~~
+%Warning-PINMISSING: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\board\epv32_pynq_top.v:40:64: Instance has missing pin: 'o_epv_pc'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:106:23: ... Location of port declaration
+  106 |   output wire [31:0]  o_epv_pc,
+      |                       ^~~~~~~~
+%Warning-PINMISSING: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\board\epv32_pynq_top.v:40:64: Instance has missing pin: 'o_trap_target'
+   40 |                .WBUF3_BASE(WBUF3_BASE), .WBUF3_END(WBUF3_END)) u_core (
+      |                                                                ^~~~~~
+                     D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:107:23: ... Location of port declaration
+  107 |   output wire [31:0]  o_trap_target
+      |                       ^~~~~~~~~~~~~
+%Warning-DECLFILENAME: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\board\epv32_pynq_top.v:222:8: Filename 'epv32_pynq_top' does not match MODULE name: 'epv32_pynq_bram'
+  222 | module epv32_pynq_bram #(
+      |        ^~~~~~~~~~~~~~~
+%Warning-WIDTHEXPAND: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_epv.v:404:36: Operator SUB expects 32 bits on the RHS, but RHS's VARREF 'dot_base' generates 5 bits.
+                                                                                                                  : ... note: In instance 'epv32_pynq_top.u_core.G_EPV.u_epv'
+  404 |             $signed({{14{prod18[(li-dot_base)*18 + 17]}},
+      |                                    ^
+                      ... For warning description see https://verilator.org/warn/WIDTHEXPAND?v=5.050
+                      ... Use "/* verilator lint_off WIDTHEXPAND */" and lint_on around source to disable this message.
+%Warning-WIDTHEXPAND: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_epv.v:405:32: Operator SUB expects 32 bits on the RHS, but RHS's VARREF 'dot_base' generates 5 bits.
+                                                                                                                  : ... note: In instance 'epv32_pynq_top.u_core.G_EPV.u_epv'
+  405 |                      prod18[(li-dot_base)*18 +: 18]});
+      |                                ^
+%Warning-WIDTHEXPAND: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_epv.v:401:48: Operator ADD expects 32 bits on the LHS, but LHS's VARREF 'dot_base' generates 5 bits.
+                                                                                                                  : ... note: In instance 'epv32_pynq_top.u_core.G_EPV.u_epv'
+  401 |         if ((li >= dot_base) && (li < dot_base + DOT_LANES) &&
+      |                                                ^
+%Warning-WIDTHEXPAND: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_csr.v:349:49: Operator ASSIGNDLY expects 3 bits on the Assign RHS, but Assign RHS's VARREF 'XS_DIRTY' generates 2 bits.
+                                                                                                                  : ... note: In instance 'epv32_pynq_top.u_core.u_csr'
+  349 |       if (i_vrf_wr || i_vcfg_wr) mstatus[15:13] <= XS_DIRTY;
+      |                                                 ^~
+%Warning-UNUSEDSIGNAL: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\board\epv32_pynq_top.v:20:22: Bits of signal are not used: 'host_control'[29:24]
+                                                                                                                             : ... note: In instance 'epv32_pynq_top'
+   20 |   input  wire [31:0] host_control,
+      |                      ^~~~~~~~~~~~
+                       ... For warning description see https://verilator.org/warn/UNUSEDSIGNAL?v=5.050
+                       ... Use "/* verilator lint_off UNUSEDSIGNAL */" and lint_on around source to disable this message.
+%Warning-UNUSEDSIGNAL: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\board\epv32_pynq_top.v:31:15: Bits of signal are not used: 'i_addr'[31:16,1:0]
+                                                                                                                             : ... note: In instance 'epv32_pynq_top'
+   31 |   wire [31:0] i_addr, d_addr, d_wdata, d_rdata, i_rdata;
+      |               ^~~~~~
+%Warning-UNUSEDSIGNAL: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\board\epv32_pynq_top.v:98:15: Bits of signal are not used: 'exit_value'[31:8]
+                                                                                                                             : ... note: In instance 'epv32_pynq_top'
+   98 |   wire [31:0] exit_value;
+      |               ^~~~~~~~~~
+%Warning-UNUSEDSIGNAL: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:216:14: Signal is not used: 'idex_is_ldst'
+                                                                                                                    : ... note: In instance 'epv32_pynq_top.u_core'
+  216 |   reg        idex_is_ldst, idex_is_md, idex_is_epv, idex_is_csr, idex_is_jmp;
+      |              ^~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:259:15: Signal is not used: 'ex_stall'
+                                                                                                                    : ... note: In instance 'epv32_pynq_top.u_core'
+  259 |   wire        ex_stall;
+      |               ^~~~~~~~
+%Warning-UNUSEDSIGNAL: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:281:15: Signal is not used: 'csr_dbg_mtval'
+                                                                                                                    : ... note: In instance 'epv32_pynq_top.u_core'
+  281 |   wire [31:0] csr_dbg_mtval;
+      |               ^~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:283:15: Signal is not used: 'csr_mepc_w'
+                                                                                                                    : ... note: In instance 'epv32_pynq_top.u_core'
+  283 |   wire [31:0] csr_mepc_w;
+      |               ^~~~~~~~~~
+%Warning-UNUSEDSIGNAL: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:809:15: Signal is not used: 'csr_mtvec_mux'
+                                                                                                                    : ... note: In instance 'epv32_pynq_top.u_core'
+  809 |   wire [31:0] csr_mtvec_mux;
+      |               ^~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_core.v:959:15: Bits of signal are not used: 'm_shift64'[63:32]
+                                                                                                                    : ... note: In instance 'epv32_pynq_top.u_core'
+  959 |   wire [63:0] m_shift64 = m_win >> m_sh;
+      |               ^~~~~~~~~
+%Warning-UNUSEDSIGNAL: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_alu.v:18:15: Bits of signal are not used: 'sra33'[32]
+                                                                                                                  : ... note: In instance 'epv32_pynq_top.u_core.u_alu'
+   18 |   wire [32:0] sra33 = $signed({a[31], a}) >>> shamt;
+      |               ^~~~~
+%Warning-UNUSEDSIGNAL: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_alu.v:19:15: Bits of signal are not used: 'srl33'[32]
+                                                                                                                  : ... note: In instance 'epv32_pynq_top.u_core.u_alu'
+   19 |   wire [32:0] srl33 = {1'b0, a} >> shamt;
+      |               ^~~~~
+%Warning-UNUSEDPARAM: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_csr.v:114:66: Parameter is not used: 'A_NAP'
+                                                                                                                  : ... note: In instance 'epv32_pynq_top.u_core.u_csr'
+  114 |   localparam [1:0]  A_OFF = 2'b00, A_TOR = 2'b01, A_NA4 = 2'b10, A_NAP = 2'b11;
+      |                                                                  ^~~~~
+                      ... For warning description see https://verilator.org/warn/UNUSEDPARAM?v=5.050
+                      ... Use "/* verilator lint_off UNUSEDPARAM */" and lint_on around source to disable this message.
+%Warning-UNUSEDSIGNAL: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_csr.v:122:19: Bits of function variable are not used: 'a'[1:0]
+                                                                                                                   : ... note: In instance 'epv32_pynq_top.u_core.u_csr'
+  122 |     input [31:0]  a;
+      |                   ^
+%Warning-UNUSEDSIGNAL: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_csr.v:123:19: Bits of function variable are not used: 'm'[31:30]
+                                                                                                                   : ... note: In instance 'epv32_pynq_top.u_core.u_csr'
+  123 |     reg   [31:0]  m;
+      |                   ^
+%Warning-UNUSEDPARAM: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_csr.v:182:20: Parameter is not used: 'XS_OFF'
+                                                                                                                  : ... note: In instance 'epv32_pynq_top.u_core.u_csr'
+  182 |   localparam [1:0] XS_OFF = 2'b00, XS_INITIAL = 2'b01,
+      |                    ^~~~~~
+%Warning-UNUSEDPARAM: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_csr.v:182:36: Parameter is not used: 'XS_INITIAL'
+                                                                                                                  : ... note: In instance 'epv32_pynq_top.u_core.u_csr'
+  182 |   localparam [1:0] XS_OFF = 2'b00, XS_INITIAL = 2'b01,
+      |                                    ^~~~~~~~~~
+%Warning-UNUSEDPARAM: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_csr.v:183:20: Parameter is not used: 'XS_CLEAN'
+                                                                                                                  : ... note: In instance 'epv32_pynq_top.u_core.u_csr'
+  183 |                    XS_CLEAN = 2'b10, XS_DIRTY = 2'b11;
+      |                    ^~~~~~~~
+%Warning-UNUSEDSIGNAL: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_csr.v:199:18: Bits of function variable are not used: 'v'[31:12,10:8,6:4,2:0]
+                                                                                                                   : ... note: In instance 'epv32_pynq_top.u_core.u_csr'
+  199 |     input [31:0] v;
+      |                  ^
+%Warning-UNUSEDSIGNAL: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_muldiv.v:106:15: Signal is not used: 'dvnd_abs'
+                                                                                                                      : ... note: In instance 'epv32_pynq_top.u_core.u_md'
+  106 |   reg  [31:0] dvnd_abs;     
+      |               ^~~~~~~~
+%Warning-UNUSEDSIGNAL: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_muldiv.v:115:15: Bits of signal are not used: 'rem'[32]
+                                                                                                                      : ... note: In instance 'epv32_pynq_top.u_core.u_md'
+  115 |   reg  [32:0] rem;
+      |               ^~~
+%Warning-UNUSEDSIGNAL: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_epv.v:101:23: Signal is not used: 'i_imm'
+                                                                                                                   : ... note: In instance 'epv32_pynq_top.u_core.G_EPV.u_epv'
+  101 |   input  wire [11:0]  i_imm,
+      |                       ^~~~~
+%Warning-UNUSEDSIGNAL: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_epv.v:291:14: Signal is not used: 'calc_done'
+                                                                                                                   : ... note: In instance 'epv32_pynq_top.u_core.G_EPV.u_epv'
+  291 |   wire       calc_done  = active && calc_op && calc_last;
+      |              ^~~~~~~~~
+%Warning-UNUSEDSIGNAL: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_epv.v:428:19: Bits of signal are not used: 'rsh9'[32]
+                                                                                                                   : ... note: In instance 'epv32_pynq_top.u_core.G_EPV.u_epv'
+  428 |       wire [32:0] rsh9 = $signed(sum9) >>> v_s;
+      |                   ^~~~
+%Warning-UNUSEDSIGNAL: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_epv.v:443:26: Bits of signal are not used: 'prd'[29:0]
+                                                                                                                   : ... note: In instance 'epv32_pynq_top.u_core.G_EPV.u_epv'
+  443 |       wire signed [63:0] prd;
+      |                          ^~~
+%Warning-UNUSEDSIGNAL: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_epv.v:517:16: Signal is not used: 'wbuf_group_change'
+                                                                                                                   : ... note: In instance 'epv32_pynq_top.u_core.G_EPV.u_epv'
+  517 |   wire         wbuf_group_change;
+      |                ^~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_epv.v:518:16: Signal is not used: 'wbuf_hits'
+                                                                                                                   : ... note: In instance 'epv32_pynq_top.u_core.G_EPV.u_epv'
+  518 |   wire [31:0]  wbuf_hits, wbuf_misses, wbuf_fills;
+      |                ^~~~~~~~~
+%Warning-UNUSEDSIGNAL: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_epv.v:518:27: Signal is not used: 'wbuf_misses'
+                                                                                                                   : ... note: In instance 'epv32_pynq_top.u_core.G_EPV.u_epv'
+  518 |   wire [31:0]  wbuf_hits, wbuf_misses, wbuf_fills;
+      |                           ^~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_epv.v:518:40: Signal is not used: 'wbuf_fills'
+                                                                                                                   : ... note: In instance 'epv32_pynq_top.u_core.G_EPV.u_epv'
+  518 |   wire [31:0]  wbuf_hits, wbuf_misses, wbuf_fills;
+      |                                        ^~~~~~~~~~
+%Warning-UNUSEDSIGNAL: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_epv.v:519:16: Signal is not used: 'wbuf_group_changes'
+                                                                                                                   : ... note: In instance 'epv32_pynq_top.u_core.G_EPV.u_epv'
+  519 |   wire [31:0]  wbuf_group_changes, wbuf_invalidations;
+      |                ^~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_epv.v:519:36: Signal is not used: 'wbuf_invalidations'
+                                                                                                                   : ... note: In instance 'epv32_pynq_top.u_core.G_EPV.u_epv'
+  519 |   wire [31:0]  wbuf_group_changes, wbuf_invalidations;
+      |                                    ^~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_wbuf36.v:29:15: Bits of signal are not used: 'fill_delta'[31:10,3:0]
+                                                                                                                     : ... note: In instance 'epv32_pynq_top.u_core.G_EPV.u_epv.u_wbuf36'
+   29 |   wire [31:0] fill_delta = fill_address - group_base;
+      |               ^~~~~~~~~~
+%Warning-UNSIGNED: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_epv.v:520:39: Comparison is constant due to unsigned arithmetic
+                                                                                                               : ... note: In instance 'epv32_pynq_top.u_core.G_EPV.u_epv'
+  520 |   wire         wbuf_in_range = ((base >= WBUF0_BASE) && (base < WBUF0_END)) ||
+      |                                       ^~
+                   ... For warning description see https://verilator.org/warn/UNSIGNED?v=5.050
+                   ... Use "/* verilator lint_off UNSIGNED */" and lint_on around source to disable this message.
+%Warning-UNSIGNED: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_epv.v:520:63: Comparison is constant due to unsigned arithmetic
+                                                                                                               : ... note: In instance 'epv32_pynq_top.u_core.G_EPV.u_epv'
+  520 |   wire         wbuf_in_range = ((base >= WBUF0_BASE) && (base < WBUF0_END)) ||
+      |                                                               ^
+%Warning-UNSIGNED: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_epv.v:521:39: Comparison is constant due to unsigned arithmetic
+                                                                                                               : ... note: In instance 'epv32_pynq_top.u_core.G_EPV.u_epv'
+  521 |                                ((base >= WBUF1_BASE) && (base < WBUF1_END)) ||
+      |                                       ^~
+%Warning-UNSIGNED: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_epv.v:521:63: Comparison is constant due to unsigned arithmetic
+                                                                                                               : ... note: In instance 'epv32_pynq_top.u_core.G_EPV.u_epv'
+  521 |                                ((base >= WBUF1_BASE) && (base < WBUF1_END)) ||
+      |                                                               ^
+%Warning-UNSIGNED: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_epv.v:522:39: Comparison is constant due to unsigned arithmetic
+                                                                                                               : ... note: In instance 'epv32_pynq_top.u_core.G_EPV.u_epv'
+  522 |                                ((base >= WBUF2_BASE) && (base < WBUF2_END)) ||
+      |                                       ^~
+%Warning-UNSIGNED: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_epv.v:522:63: Comparison is constant due to unsigned arithmetic
+                                                                                                               : ... note: In instance 'epv32_pynq_top.u_core.G_EPV.u_epv'
+  522 |                                ((base >= WBUF2_BASE) && (base < WBUF2_END)) ||
+      |                                                               ^
+%Warning-UNSIGNED: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_epv.v:523:39: Comparison is constant due to unsigned arithmetic
+                                                                                                               : ... note: In instance 'epv32_pynq_top.u_core.G_EPV.u_epv'
+  523 |                                ((base >= WBUF3_BASE) && (base < WBUF3_END));
+      |                                       ^~
+%Warning-UNSIGNED: D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\rtl\epv32_epv.v:523:63: Comparison is constant due to unsigned arithmetic
+                                                                                                               : ... note: In instance 'epv32_pynq_top.u_core.G_EPV.u_epv'
+  523 |                                ((base >= WBUF3_BASE) && (base < WBUF3_END));
+      |                                                               ^

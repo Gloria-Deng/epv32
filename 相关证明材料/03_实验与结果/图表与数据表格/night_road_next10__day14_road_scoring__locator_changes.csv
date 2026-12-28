@@ -1,0 +1,26 @@
+comparison,source,image_id,official_sequence_id,change_type,old_owner,new_owner,old_reported_vehicle,new_reported_vehicle,old_correct_box,new_correct_box,old_evaluation_class,new_evaluation_class
+oldloc_oldcls->newloc_oldcls,BDD100K MOT 2020,day13_002,006bb043-fe4bbaf6,lost_qualified_image,00008610,,0,0,0,0,truck,
+oldloc_oldcls->newloc_oldcls,BDD100K MOT 2020,day13_003,006bb043-fe4bbaf6,gained_qualified_image,,00008637,0,0,0,0,,truck
+oldloc_oldcls->newloc_oldcls,BDD100K MOT 2020,day13_007,0096bcca-369281bd,image_report_lost,00023770,00023770,1,0,0,0,car,car
+oldloc_oldcls->newloc_oldcls,BDD100K MOT 2020,day13_011,0135988f-9fcccf88,image_report_lost,,,1,0,0,0,,
+oldloc_oldcls->newloc_oldcls,BDD100K MOT 2020,day13_019,02bb67ae-8c3d61f8,gained_correct_box,00063295,00063295,1,1,0,1,car,car
+oldloc_oldcls->newloc_oldcls,BDD100K MOT 2020,day13_020,02da8a10-630b1157,gained_qualified_image,,00047781,0,0,0,0,,truck
+oldloc_oldcls->newloc_oldcls,BDD100K MOT 2020,day13_026,b1c81faa-3df17267,image_report_lost,,,1,0,0,0,,
+oldloc_oldcls->newloc_oldcls,VisDrone2019 MOT,day13_032,uav0000071_03240_v,gained_correct_box,45,45,1,1,0,1,car,car
+oldloc_oldcls->newloc_oldcls,VisDrone2019 MOT,day13_035,uav0000072_05448_v,image_report_gained,,,0,1,0,0,,
+oldloc_oldcls->newloc_oldcls,VisDrone2019 MOT,day13_038,uav0000072_06432_v,image_report_lost,,,1,0,0,0,,
+oldloc_newcls->newloc_newcls,BDD100K MOT 2020,day13_002,006bb043-fe4bbaf6,lost_qualified_image,00008610,,1,0,0,0,truck,
+oldloc_newcls->newloc_newcls,BDD100K MOT 2020,day13_002,006bb043-fe4bbaf6,image_report_lost,00008610,,1,0,0,0,truck,
+oldloc_newcls->newloc_newcls,BDD100K MOT 2020,day13_003,006bb043-fe4bbaf6,gained_qualified_image,,00008637,0,1,0,1,,truck
+oldloc_newcls->newloc_newcls,BDD100K MOT 2020,day13_003,006bb043-fe4bbaf6,gained_correct_box,,00008637,0,1,0,1,,truck
+oldloc_newcls->newloc_newcls,BDD100K MOT 2020,day13_003,006bb043-fe4bbaf6,image_report_gained,,00008637,0,1,0,1,,truck
+oldloc_newcls->newloc_newcls,BDD100K MOT 2020,day13_020,02da8a10-630b1157,gained_qualified_image,,00047781,0,1,0,1,,truck
+oldloc_newcls->newloc_newcls,BDD100K MOT 2020,day13_020,02da8a10-630b1157,gained_correct_box,,00047781,0,1,0,1,,truck
+oldloc_newcls->newloc_newcls,BDD100K MOT 2020,day13_020,02da8a10-630b1157,image_report_gained,,00047781,0,1,0,1,,truck
+oldloc_newcls->newloc_newcls,BDD100K MOT 2020,day13_025,b1c81faa-3df17267,image_report_gained,,,0,1,0,0,,
+oldloc_newcls->newloc_newcls,BDD100K MOT 2020,day13_026,b1c81faa-3df17267,image_report_lost,,,1,0,0,0,,
+oldloc_newcls->newloc_newcls,BDD100K MOT 2020,day13_028,b255cd6c-0bdf0ac7,image_report_lost,,,1,0,0,0,,
+oldloc_newcls->newloc_newcls,VisDrone2019 MOT,day13_032,uav0000071_03240_v,gained_correct_box,45,45,1,1,0,1,car,car
+oldloc_newcls->newloc_newcls,VisDrone2019 MOT,day13_034,uav0000072_04488_v,lost_correct_box,12,12,1,0,1,0,car,car
+oldloc_newcls->newloc_newcls,VisDrone2019 MOT,day13_034,uav0000072_04488_v,image_report_lost,12,12,1,0,1,0,car,car
+oldloc_newcls->newloc_newcls,VisDrone2019 MOT,day13_035,uav0000072_05448_v,image_report_gained,,,0,1,0,0,,

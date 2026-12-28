@@ -1,0 +1,8 @@
+mode,selected,class1_n,class1,class9_n,class9,centers,matched,host_median
+automatic,74,44,15,30,4,5,4,62.432
+automatic_local,74,44,12,30,0,5,4,62.738
+automatic_tone,74,44,12,30,0,5,4,62.983
+locator_gamma,74,44,12,30,4,5,4,79.156
+marked,74,44,15,30,11,74,26,28.732
+marked_local,74,44,12,30,12,74,24,28.848
+marked_tone,74,44,12,30,10,74,22,28.858

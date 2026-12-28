@@ -1,0 +1,10 @@
+{
+  "cifar10": true,
+  "cifar101": true,
+  "cifar102": true,
+  "stl10": true,
+  "coco": true,
+  "open_images_test": true,
+  "open_images_validation": true,
+  "cinic10_imagenet": true
+}

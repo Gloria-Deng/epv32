@@ -1,0 +1,72 @@
+{
+  "schema": "epv32.dse.summary.v1",
+  "run_id": "2026-11-28T13-30-15Z_7c29b3686570",
+  "pairing": {
+    "source_sha256": {
+      "01_设计源码/rtl/epv32_defs.vh": "09a433f19e5a233a082873177d6ddcbc57d6f4131509318da3c48eae72635bb3",
+      "01_设计源码/rtl/epv32_core.v": "0b85b7b8b45a35602f18850787e97408420c6e343d0df08515d60710944fbcb2",
+      "01_设计源码/rtl/epv32_epv.v": "7c29b368657037e062168c5ef4028680754b43fb50768018c598d749f5944d14",
+      "01_设计源码/rtl/epv32_muldiv.v": "85c414139faa7edf6984314210e5c0987079d87b9733837e01882486aad6d44a",
+      "01_设计源码/rtl/epv32_csr.v": "0fb7f17946382d1ce239dae49ab2e4679335c541b14c3df9bb6709463fe250be",
+      "01_设计源码/rtl/epv32_soc.v": "322381b3ccdf9f94a7131821984ea76faa1186bd11e4e1bc9e906835e410d47f",
+      "01_设计源码/rtl/epv32_alu.v": "a5ddcc35bbd676b02fd1cb0efbc0afcd2513fbcdee5d3517cdaa8636d96a89ae",
+      "01_设计源码/rtl/epv32_rf.v": "ab5b9e94b0167f3a6ec5f56733e0dfb9c73cde16007d11409a29c8d5e46fe989",
+      "01_设计源码/rtl/epv32_ram.v": "9f200d0d3f01ae1ab5eb692a28857131ed30f984a157a8481af1253830f0f64f",
+      "02_验证与工具/flow/build_sim.sh": "dc25863dced1723fcd78d15450fad9fec79c5303f9a79ae54147f88fd21e5176",
+      "02_验证与工具/tb/epv32_trace_top.v": "408abfe73b82f97d3d4e77e0920f4fad106ee32dd6aee5153f70843cbf97e91c",
+      "02_验证与工具/tb/sim_main.cpp": "74bbcf5b2258cbdf4ea80db72f65cf463e5f477a61bf69b62c40d55e3a75449b",
+      "01_设计源码/sw/bench/epv_selftest.c": "9ad9d9a3f124aeae7e54c11e941e298fc969cd43cca124891ef2b0571fb15ee4",
+      "01_设计源码/sw/bench/epv_profile.c": "7119cf3d64e10ea2ab11138072e719cca25a49e6440e6f92efb5440d93b1397f",
+      "01_设计源码/sw/bench/nn_bench.c": "a7f78417b9e850fd3e923dfef329d339de0a1f2774336b674b5e3bf8628525d4",
+      "01_设计源码/sw/bench/nn_cifar.c": "4d622a2c5d054803e37b5716eeaec65bf785177a78a0851124de90eb3104a2e2",
+      "01_设计源码/sw/bench/cifar_int8.h": "99a3e881af988b52a308ae9cfb8e8907c360aebcccbbca523eadee433ca998a3",
+      "01_设计源码/sw/bench/cifar_ref_bytes.h": "ce87a9a0bf727161d853ef6865b5e58eb59cd92e8bfe43a7d6718f12ee89861d",
+      "01_设计源码/sw/lib/platform.c": "b7b8893c71ca98cffe80fa25530d36933182c7b451a0a15e7dc49ab9d6ee5972",
+      "01_设计源码/sw/inc/epv32_hw.h": "7e806663256d3f96c9aeffd900091f328d9b1acc0001b9ed42747bb7f8f04091",
+      "02_验证与工具/tools/dse_pareto.py": "8d9ea1f61cf44568dbf4a1510b224ac050510603721ae01cdcff0e18dff691fd",
+      "02_验证与工具/tools/run_dse.py": "54b38cacbceae049ead76fab19e04946cb43a1514ee43af3e66e27433074d262"
+    },
+    "toolchain": {
+      "verilator": "Verilator 5.050 2026-07-01 rev vUNKNOWN-built20260702",
+      "riscv_gcc": "riscv64-unknown-elf-gcc.exe (GCC) 16.1.0"
+    },
+    "model_sha256": "ce87a9a0bf727161d853ef6865b5e58eb59cd92e8bfe43a7d6718f12ee89861d",
+    "quantization_sha256": "99a3e881af988b52a308ae9cfb8e8907c360aebcccbbca523eadee433ca998a3",
+    "memory_assumption": "sync_ram_48k"
+  },
+  "arms_total": 3,
+  "energy_note": "未测能耗保持 null，不得用周期或频率推算能耗",
+  "archived_cycle_results": [
+    {
+      "name": "A16",
+      "params": {
+        "dot_lanes": 16,
+        "req_lanes": 4,
+        "mul_impl": "dsp"
+      },
+      "cycles": 2581968,
+      "instret": 1434528,
+      "macs": 2879232,
+      "cpi": 1.7998728501639563,
+      "cycles_per_mac": 0.8967558015470792,
+      "energy_mj_per_inference": null,
+      "energy_status": "not_measured"
+    },
+    {
+      "name": "S4",
+      "params": {
+        "dot_lanes": 4,
+        "req_lanes": 1,
+        "mul_impl": "dsp"
+      },
+      "cycles": 3137016,
+      "instret": 1434528,
+      "macs": 2879232,
+      "cpi": 2.186793147293047,
+      "cycles_per_mac": 1.0895322085889572,
+      "energy_mj_per_inference": null,
+      "energy_status": "not_measured"
+    }
+  ],
+  "scope": "保留历史汇总中的仿真周期。三种配置的逐项仿真见 dse_input.json。"
+}

@@ -1,0 +1,14 @@
+row 30.30303 True {'image': 8, 'image10': 12}
+{'sample': 31, 'label': None, 'clock_mhz': 30.30303, 'scores': [-7, -12, -17, 10, -15, 8, -21, -36, 1, -28], 'prediction': 3, 'autotile_cycles': 27417, 'autotile_layers': [11357, 14062, 1998], 'axi_upload_ms': 0.204935, 'arm_wait_ms': 2.148904, 'axi_read_ms': 0.161385, 'image_id': 1, 'core_request_id': 1, 'inference_count': 2, 'margin': 2, 'mirror_cycles': 27417, 'image_cycles': 56423, 'final_scores': [-20, -35, -22, 15, -37, 12, -44, -70, -5, -57], 'hardware_live': True}
+row 2048
+row 4096
+row 6144
+row 8192
+row 10000
+fixed 30.30303 True {'image': 8, 'image10': 12}
+{'sample': 31, 'label': None, 'clock_mhz': 30.30303, 'scores': [-7, -12, -17, 10, -15, 8, -21, -36, 1, -28], 'prediction': 3, 'autotile_cycles': 18282, 'autotile_layers': [11355, 4925, 2002], 'axi_upload_ms': 0.206332, 'arm_wait_ms': 1.534425, 'axi_read_ms': 0.16336, 'image_id': 1, 'core_request_id': 1, 'inference_count': 2, 'margin': 2, 'mirror_cycles': 18282, 'image_cycles': 38187, 'final_scores': [-20, -35, -22, 15, -37, 12, -44, -70, -5, -57], 'hardware_live': True}
+fixed 2048
+fixed 4096
+fixed 6144
+fixed 8192
+fixed 10000

@@ -1,0 +1,4 @@
+Accuracy 562/1000 (56.20%) -> 581/1000 (58.10%), 42 corrected, 23 regressed
+Second inference 219/1000 (21.90%), margin <= 2
+Elapsed 2.785 s (359.01 images/s), including input and output in board mode
+1219 board calls at 30.303 MHz, FPGA compute 33,449,360 cycles (1.103829 s), requests and replies 2.651 s (overlay setup excluded)

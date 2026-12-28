@@ -1,0 +1,902 @@
+[
+  {
+    "rooms": {
+      "Edinburgh": -1,
+      "Idiap": 0,
+      "TNO": 0
+    },
+    "command": [
+      [
+        -3,
+        -1,
+        0,
+        0
+      ],
+      [
+        -5,
+        -2,
+        -1,
+        0
+      ],
+      [
+        -9,
+        -3,
+        -2,
+        0
+      ]
+    ],
+    "room_false_delta": {
+      "Edinburgh": -4,
+      "Idiap": -5,
+      "TNO": -2
+    },
+    "idiap_far_delta": 0,
+    "idiap_short_delta": 0,
+    "epoch": 1,
+    "mix": 0.125,
+    "rank": [
+      -29,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      11
+    ]
+  },
+  {
+    "rooms": {
+      "Edinburgh": 2,
+      "Idiap": 0,
+      "TNO": 0
+    },
+    "command": [
+      [
+        -6,
+        -3,
+        1,
+        1
+      ],
+      [
+        -7,
+        -4,
+        -2,
+        0
+      ],
+      [
+        -4,
+        -2,
+        -1,
+        0
+      ]
+    ],
+    "room_false_delta": {
+      "Edinburgh": 6,
+      "Idiap": 6,
+      "TNO": 1
+    },
+    "idiap_far_delta": 0,
+    "idiap_short_delta": 0,
+    "epoch": 1,
+    "mix": 0.25,
+    "rank": [
+      -42,
+      -13,
+      0,
+      0,
+      1,
+      2,
+      -13
+    ]
+  },
+  {
+    "rooms": {
+      "Edinburgh": 4,
+      "Idiap": 1,
+      "TNO": 0
+    },
+    "command": [
+      [
+        -1,
+        0,
+        -1,
+        0
+      ],
+      [
+        -6,
+        -3,
+        2,
+        0
+      ],
+      [
+        -2,
+        -1,
+        -1,
+        0
+      ]
+    ],
+    "room_false_delta": {
+      "Edinburgh": 18,
+      "Idiap": 13,
+      "TNO": 4
+    },
+    "idiap_far_delta": 0,
+    "idiap_short_delta": 0,
+    "epoch": 1,
+    "mix": 0.4,
+    "rank": [
+      -21,
+      -35,
+      0,
+      0,
+      2,
+      5,
+      -35
+    ]
+  },
+  {
+    "rooms": {
+      "Edinburgh": 7,
+      "Idiap": 2,
+      "TNO": 1
+    },
+    "command": [
+      [
+        7,
+        2,
+        1,
+        1
+      ],
+      [
+        -4,
+        -1,
+        3,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        2
+      ]
+    ],
+    "room_false_delta": {
+      "Edinburgh": 53,
+      "Idiap": 22,
+      "TNO": 9
+    },
+    "idiap_far_delta": 0,
+    "idiap_short_delta": 0,
+    "epoch": 1,
+    "mix": 0.6,
+    "rank": [
+      -36,
+      -84,
+      0,
+      0,
+      3,
+      10,
+      -84
+    ]
+  },
+  {
+    "rooms": {
+      "Edinburgh": 10,
+      "Idiap": 2,
+      "TNO": 1
+    },
+    "command": [
+      [
+        6,
+        3,
+        3,
+        0
+      ],
+      [
+        -5,
+        -1,
+        4,
+        0
+      ],
+      [
+        2,
+        3,
+        3,
+        3
+      ]
+    ],
+    "room_false_delta": {
+      "Edinburgh": 110,
+      "Idiap": 67,
+      "TNO": 34
+    },
+    "idiap_far_delta": 1,
+    "idiap_short_delta": 0,
+    "epoch": 1,
+    "mix": 1.0,
+    "rank": [
+      -42,
+      -211,
+      1,
+      0,
+      3,
+      13,
+      -211
+    ]
+  },
+  {
+    "rooms": {
+      "Edinburgh": 1,
+      "Idiap": 0,
+      "TNO": 0
+    },
+    "command": [
+      [
+        1,
+        2,
+        2,
+        0
+      ],
+      [
+        -6,
+        -2,
+        0,
+        0
+      ],
+      [
+        -5,
+        -1,
+        -2,
+        0
+      ]
+    ],
+    "room_false_delta": {
+      "Edinburgh": -3,
+      "Idiap": 3,
+      "TNO": -3
+    },
+    "idiap_far_delta": 0,
+    "idiap_short_delta": 0,
+    "epoch": 2,
+    "mix": 0.125,
+    "rank": [
+      -21,
+      -3,
+      0,
+      0,
+      1,
+      1,
+      3
+    ]
+  },
+  {
+    "rooms": {
+      "Edinburgh": 3,
+      "Idiap": 0,
+      "TNO": -1
+    },
+    "command": [
+      [
+        5,
+        2,
+        0,
+        1
+      ],
+      [
+        -7,
+        -4,
+        1,
+        1
+      ],
+      [
+        -3,
+        -2,
+        -1,
+        1
+      ]
+    ],
+    "room_false_delta": {
+      "Edinburgh": 19,
+      "Idiap": 13,
+      "TNO": 1
+    },
+    "idiap_far_delta": 0,
+    "idiap_short_delta": 0,
+    "epoch": 2,
+    "mix": 0.25,
+    "rank": [
+      -39,
+      -33,
+      0,
+      0,
+      1,
+      2,
+      -33
+    ]
+  },
+  {
+    "rooms": {
+      "Edinburgh": 4,
+      "Idiap": 0,
+      "TNO": 1
+    },
+    "command": [
+      [
+        0,
+        0,
+        -2,
+        2
+      ],
+      [
+        -7,
+        -2,
+        3,
+        1
+      ],
+      [
+        -1,
+        -2,
+        -2,
+        0
+      ]
+    ],
+    "room_false_delta": {
+      "Edinburgh": 35,
+      "Idiap": 19,
+      "TNO": 8
+    },
+    "idiap_far_delta": 0,
+    "idiap_short_delta": 0,
+    "epoch": 2,
+    "mix": 0.4,
+    "rank": [
+      -37,
+      -62,
+      0,
+      0,
+      2,
+      5,
+      -62
+    ]
+  },
+  {
+    "rooms": {
+      "Edinburgh": 7,
+      "Idiap": 1,
+      "TNO": 0
+    },
+    "command": [
+      [
+        -2,
+        2,
+        -1,
+        1
+      ],
+      [
+        -10,
+        -5,
+        4,
+        1
+      ],
+      [
+        -4,
+        -1,
+        1,
+        1
+      ]
+    ],
+    "room_false_delta": {
+      "Edinburgh": 48,
+      "Idiap": 28,
+      "TNO": 10
+    },
+    "idiap_far_delta": 0,
+    "idiap_short_delta": 0,
+    "epoch": 2,
+    "mix": 0.6,
+    "rank": [
+      -53,
+      -86,
+      0,
+      0,
+      2,
+      8,
+      -86
+    ]
+  },
+  {
+    "rooms": {
+      "Edinburgh": 10,
+      "Idiap": 3,
+      "TNO": 2
+    },
+    "command": [
+      [
+        -8,
+        -2,
+        2,
+        3
+      ],
+      [
+        -15,
+        -12,
+        13,
+        1
+      ],
+      [
+        -5,
+        0,
+        2,
+        3
+      ]
+    ],
+    "room_false_delta": {
+      "Edinburgh": 127,
+      "Idiap": 96,
+      "TNO": 38
+    },
+    "idiap_far_delta": 0,
+    "idiap_short_delta": 0,
+    "epoch": 2,
+    "mix": 1.0,
+    "rank": [
+      -125,
+      -261,
+      0,
+      0,
+      3,
+      15,
+      -261
+    ]
+  },
+  {
+    "rooms": {
+      "Edinburgh": 3,
+      "Idiap": 0,
+      "TNO": -1
+    },
+    "command": [
+      [
+        5,
+        4,
+        -1,
+        1
+      ],
+      [
+        -8,
+        -2,
+        -1,
+        0
+      ],
+      [
+        -3,
+        -2,
+        -1,
+        1
+      ]
+    ],
+    "room_false_delta": {
+      "Edinburgh": 11,
+      "Idiap": 7,
+      "TNO": 0
+    },
+    "idiap_far_delta": 0,
+    "idiap_short_delta": 0,
+    "epoch": 4,
+    "mix": 0.125,
+    "rank": [
+      -29,
+      -18,
+      0,
+      0,
+      1,
+      2,
+      -18
+    ]
+  },
+  {
+    "rooms": {
+      "Edinburgh": 6,
+      "Idiap": 1,
+      "TNO": 0
+    },
+    "command": [
+      [
+        -5,
+        0,
+        -2,
+        2
+      ],
+      [
+        -17,
+        -7,
+        1,
+        0
+      ],
+      [
+        -6,
+        -1,
+        1,
+        1
+      ]
+    ],
+    "room_false_delta": {
+      "Edinburgh": 38,
+      "Idiap": 19,
+      "TNO": 8
+    },
+    "idiap_far_delta": 0,
+    "idiap_short_delta": 0,
+    "epoch": 4,
+    "mix": 0.25,
+    "rank": [
+      -63,
+      -65,
+      0,
+      0,
+      2,
+      7,
+      -65
+    ]
+  },
+  {
+    "rooms": {
+      "Edinburgh": 7,
+      "Idiap": 2,
+      "TNO": -1
+    },
+    "command": [
+      [
+        -13,
+        -3,
+        -2,
+        3
+      ],
+      [
+        -19,
+        -8,
+        5,
+        1
+      ],
+      [
+        -6,
+        2,
+        1,
+        1
+      ]
+    ],
+    "room_false_delta": {
+      "Edinburgh": 69,
+      "Idiap": 45,
+      "TNO": 15
+    },
+    "idiap_far_delta": 0,
+    "idiap_short_delta": 0,
+    "epoch": 4,
+    "mix": 0.4,
+    "rank": [
+      -97,
+      -129,
+      0,
+      0,
+      2,
+      8,
+      -129
+    ]
+  },
+  {
+    "rooms": {
+      "Edinburgh": 7,
+      "Idiap": 3,
+      "TNO": 2
+    },
+    "command": [
+      [
+        -12,
+        0,
+        1,
+        2
+      ],
+      [
+        -16,
+        -7,
+        11,
+        0
+      ],
+      [
+        -9,
+        -1,
+        2,
+        3
+      ]
+    ],
+    "room_false_delta": {
+      "Edinburgh": 151,
+      "Idiap": 97,
+      "TNO": 48
+    },
+    "idiap_far_delta": 0,
+    "idiap_short_delta": 0,
+    "epoch": 4,
+    "mix": 0.6,
+    "rank": [
+      -106,
+      -296,
+      0,
+      0,
+      3,
+      12,
+      -296
+    ]
+  },
+  {
+    "rooms": {
+      "Edinburgh": 19,
+      "Idiap": 8,
+      "TNO": 7
+    },
+    "command": [
+      [
+        -5,
+        0,
+        26,
+        3
+      ],
+      [
+        -18,
+        -12,
+        36,
+        1
+      ],
+      [
+        -7,
+        -3,
+        26,
+        4
+      ]
+    ],
+    "room_false_delta": {
+      "Edinburgh": 579,
+      "Idiap": 393,
+      "TNO": 277
+    },
+    "idiap_far_delta": 3,
+    "idiap_short_delta": 0,
+    "epoch": 4,
+    "mix": 1.0,
+    "rank": [
+      -276,
+      -1249,
+      3,
+      0,
+      3,
+      34,
+      -1249
+    ]
+  },
+  {
+    "rooms": {
+      "Edinburgh": 6,
+      "Idiap": 1,
+      "TNO": -1
+    },
+    "command": [
+      [
+        2,
+        3,
+        -2,
+        2
+      ],
+      [
+        -5,
+        -1,
+        2,
+        1
+      ],
+      [
+        1,
+        0,
+        -1,
+        1
+      ]
+    ],
+    "room_false_delta": {
+      "Edinburgh": 33,
+      "Idiap": 20,
+      "TNO": 9
+    },
+    "idiap_far_delta": 0,
+    "idiap_short_delta": 0,
+    "epoch": 5,
+    "mix": 0.125,
+    "rank": [
+      -31,
+      -62,
+      0,
+      0,
+      2,
+      6,
+      -62
+    ]
+  },
+  {
+    "rooms": {
+      "Edinburgh": 3,
+      "Idiap": 1,
+      "TNO": 0
+    },
+    "command": [
+      [
+        -13,
+        -3,
+        -2,
+        0
+      ],
+      [
+        -23,
+        -10,
+        -1,
+        0
+      ],
+      [
+        -9,
+        0,
+        0,
+        2
+      ]
+    ],
+    "room_false_delta": {
+      "Edinburgh": 32,
+      "Idiap": 16,
+      "TNO": 9
+    },
+    "idiap_far_delta": 0,
+    "idiap_short_delta": 0,
+    "epoch": 5,
+    "mix": 0.25,
+    "rank": [
+      -81,
+      -57,
+      0,
+      0,
+      2,
+      4,
+      -57
+    ]
+  },
+  {
+    "rooms": {
+      "Edinburgh": 2,
+      "Idiap": 2,
+      "TNO": -1
+    },
+    "command": [
+      [
+        -17,
+        -2,
+        0,
+        0
+      ],
+      [
+        -25,
+        -11,
+        6,
+        0
+      ],
+      [
+        -13,
+        -3,
+        1,
+        2
+      ]
+    ],
+    "room_false_delta": {
+      "Edinburgh": 104,
+      "Idiap": 63,
+      "TNO": 30
+    },
+    "idiap_far_delta": 1,
+    "idiap_short_delta": 0,
+    "epoch": 5,
+    "mix": 0.4,
+    "rank": [
+      -111,
+      -197,
+      1,
+      0,
+      2,
+      3,
+      -197
+    ]
+  },
+  {
+    "rooms": {
+      "Edinburgh": 7,
+      "Idiap": 2,
+      "TNO": 2
+    },
+    "command": [
+      [
+        -10,
+        2,
+        9,
+        2
+      ],
+      [
+        -26,
+        -14,
+        14,
+        0
+      ],
+      [
+        -16,
+        -4,
+        8,
+        3
+      ]
+    ],
+    "room_false_delta": {
+      "Edinburgh": 239,
+      "Idiap": 157,
+      "TNO": 91
+    },
+    "idiap_far_delta": 0,
+    "idiap_short_delta": 0,
+    "epoch": 5,
+    "mix": 0.6,
+    "rank": [
+      -175,
+      -487,
+      0,
+      0,
+      3,
+      11,
+      -487
+    ]
+  },
+  {
+    "rooms": {
+      "Edinburgh": 18,
+      "Idiap": 7,
+      "TNO": 4
+    },
+    "command": [
+      [
+        -12,
+        0,
+        20,
+        3
+      ],
+      [
+        -26,
+        -12,
+        23,
+        0
+      ],
+      [
+        -12,
+        -4,
+        14,
+        4
+      ]
+    ],
+    "room_false_delta": {
+      "Edinburgh": 669,
+      "Idiap": 408,
+      "TNO": 282
+    },
+    "idiap_far_delta": 0,
+    "idiap_short_delta": 0,
+    "epoch": 5,
+    "mix": 1.0,
+    "rank": [
+      -231,
+      -1359,
+      0,
+      0,
+      3,
+      29,
+      -1359
+    ]
+  }
+]

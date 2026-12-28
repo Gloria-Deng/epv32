@@ -1,0 +1,6 @@
+failure_stage,targets,percent,raw_selected_another,raw_with_suitable_candidate,raw_selected
+no_suitable_candidate,22,0.2972972972972973,15,0,0
+selected_another_vehicle,28,0.3783783783783784,28,28,0
+suitable_but_not_selected,4,0.05405405405405406,0,4,0
+selected_vehicle_class_wrong,18,0.24324324324324326,0,18,18
+correct,2,0.02702702702702703,0,2,2

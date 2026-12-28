@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "archive": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\02_正式提交\\端侧神经网络加速芯片_决赛优化版_20261212.zip",
+  "archive_bytes": 460303232,
+  "archive_sha256": "3db42482ec6657d67901a00750b609638a5cca068ad0613517bea55985975cfa",
+  "members": 7593,
+  "zip_crc_test": "PASS",
+  "source_files_compared": 7591,
+  "source_differences": [],
+  "unpack_differences": [],
+  "forbidden_members": [],
+  "required_missing": [],
+  "input_manifest_files": 7590,
+  "input_manifest_mismatches": [],
+  "receipt": {
+    "archive_filename": {
+      "expected": "端侧神经网络加速芯片_决赛优化版_20261212.zip",
+      "recorded": "端侧神经网络加速芯片_决赛优化版_20261212.zip",
+      "match": true
+    },
+    "archive_bytes": {
+      "expected": 460303232,
+      "recorded": 460303232,
+      "match": true
+    },
+    "archive_sha256": {
+      "expected": "3db42482ec6657d67901a00750b609638a5cca068ad0613517bea55985975cfa",
+      "recorded": "3db42482ec6657d67901a00750b609638a5cca068ad0613517bea55985975cfa",
+      "match": true
+    },
+    "members": {
+      "expected": 7593,
+      "recorded": 7593,
+      "match": true
+    }
+  },
+  "result_summaries": {
+    "results/bench/night_road_next10/day15_release/verification.json": true,
+    "results/bench/night_road_next10/day15_release/entry_validation/board_validation_summary.json": true,
+    "results/bench/night_road_next10/day15_release/scoring/validation_summary.json": true,
+    "results/bench/night_road_next10/day15_release/joint_measurement/results/summary.json": true,
+    "results/bench/night_road_next10/day15_release/joint_measurement/normal_entry_validation.json": true,
+    "results/bench/night_road_next10/day15_release/bitstream_rebuild/board_validation/summary.json": true,
+    "results/bench/night_road_next10/day15_release/timing/results/summary.json": true,
+    "results/bench/night_road_next10/day15_release/bitstream_rebuild/verification.json": true,
+    "results/bench/night_road_next10/day15_release/night_sequences/review_summary.json": true,
+    "results/bench/night_road_next10/day15_release/night_sequences_extra/summary.json": true,
+    "results/bench/night_road_next10/day15_release/night_frozen_evaluation/summary.json": true,
+    "results/bench/night_road_next10/day15_release/request_optimization/results/summary.json": true,
+    "results/bench/night_road_next10/day15_release/request_optimization/results/output_validation.json": true,
+    "results/bench/night_road_next10/day15_release/request_optimization/results/board_output_validation.json": true
+  },
+  "failures": []
+}

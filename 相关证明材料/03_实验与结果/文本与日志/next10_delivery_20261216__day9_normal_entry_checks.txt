@@ -1,0 +1,21 @@
+EPV32 FCLK0=30.303 MHz
+Firmware image10: ARM 5.568 ms, computer 13.032 ms (switch and result)
+{"input": "DJI_20231031222339_0249_V.JPG", "model": "image10", "label": "automobile", "passes": 1, "cycles": 39787, "scores": [-28, -8, -24, -9, -25, -18, -51, -30, -29, -13], "elapsed_ms": 66.401}
+EPV32 FCLK0=30.303 MHz
+Firmware image10: ARM 5.645 ms, computer 13.071 ms (switch and result)
+{"input": "DJI_20231028204833_0040_V.JPG", "model": "image10", "label": "truck", "passes": 1, "cycles": 39781, "scores": [-22, -7, -23, -34, -24, -40, -63, -10, -35, 2], "elapsed_ms": 68.023}
+EPV32 FCLK0=30.303 MHz
+Firmware image10: ARM 5.677 ms, computer 13.571 ms (switch and result)
+{"input": "DJI_20231028205057_0112_V.JPG", "model": "image10", "label": "bird", "passes": 1, "cycles": 39787, "scores": [-31, -29, -12, -14, -29, -20, -23, -23, -46, -33], "elapsed_ms": 62.913}
+EPV32 FCLK0=30.303 MHz
+Firmware image10: ARM 5.652 ms, computer 13.021 ms (switch and result)
+{"input": "DJI_20231028204833_0040_V.JPG", "model": "image10", "label": "horse", "passes": 1, "cycles": 39783, "scores": [-37, -27, -16, -9, -13, -14, -31, -6, -62, -17], "elapsed_ms": 63.704}
+EPV32 FCLK0=30.303 MHz
+Firmware image10: ARM 5.573 ms, computer 13.310 ms (switch and result)
+{"input": "DJI_20231031222315_0237_V.JPG", "model": "image10", "label": "cat", "passes": 1, "cycles": 39783, "scores": [-25, -21, -21, -3, -20, -16, -51, -26, -19, -21], "elapsed_ms": 61.771}
+EPV32 FCLK0=30.303 MHz
+Firmware image10: ARM 5.642 ms, computer 12.801 ms (switch and result)
+{"input": "DJI_20231028204721_0004_V.JPG", "model": "image10", "label": "bird", "passes": 1, "cycles": 39785, "scores": [-37, -41, -8, -14, -11, -14, -27, -12, -57, -38], "elapsed_ms": 61.393}
+EPV32 FCLK0=30.303 MHz
+Firmware image10: ARM 5.605 ms, computer 12.903 ms (switch and result)
+{"input": "DJI_20231031222339_0249_V.JPG", "model": "image10", "label": "automobile", "passes": 1, "cycles": 39785, "scores": [-22, -2, -26, -20, -28, -27, -55, -34, -19, -4], "elapsed_ms": 65.488}

@@ -1,0 +1,5 @@
+resident 30.30303
+{'fpga': 'resident', 'program': 'resident', 'source': '00.png', 'size': 12, 'clock_mhz': 30.30303, 'written': 28480, 'scalar': None, 'epv': None, 'conv1': 13124, 'conv2': 17407, 'pool_fc': 3820, 'sum3': 34351, 'whole': 34784, 'board_request_ms': 15.4583, 'scores': [-21, -23, -24, 11, -25, -3, -30, -45, 7, -32]}
+{'fpga': 'resident', 'program': 'image10', 'source': '00.png', 'size': 12, 'clock_mhz': 30.30303, 'written': 37100, 'scalar': 4795513, 'epv': 482603, 'conv1': 13124, 'conv2': 19123, 'pool_fc': 3847, 'sum3': 36094, 'whole': None, 'board_request_ms': 490.3014, 'scores': [-21, -23, -24, 11, -25, -3, -30, -45, 7, -32]}
+independent 30.30303
+{'fpga': 'independent', 'program': 'image10', 'source': '00.png', 'size': 12, 'clock_mhz': 30.30303, 'written': 37100, 'scalar': 4795513, 'epv': 482603, 'conv1': 13124, 'conv2': 17395, 'pool_fc': 3847, 'sum3': 34366, 'whole': None, 'board_request_ms': 494.1497, 'scores': [-21, -23, -24, 11, -25, -3, -30, -45, 7, -32]}

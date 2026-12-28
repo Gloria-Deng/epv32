@@ -1,0 +1,7 @@
+$ vvp D:\Desktop\全国RISC-V高水平创新及应用大赛-高校赛道\01_项目源库_整合版\results\bench\night_road_next10\day11_conv2_weight_buffer\sim\weight_buffer_candidate.vvp +entry=80001c7c +end=80002518 +weights=800075ec +weights_end=80007eec +activations=80009704 +activations_end=80009d54 +multipliers=80004830 +multipliers_end=80004870 +bias=800047f0 +bias_end=80004830 +output=80009270 +output_end=80009680 +stack_start=8000b600 +stack_end=8000be00 +frame_bytes=96 +event_csv=active_cycles.csv +outcome_csv=weight_lvb_outcomes.csv
+RESULTS 13123 17395 3847 3420861719 3367549388 9505 4097 0 34776 3473431 4291559398 4290379724 4291362744 2424865 weight_words=576 weight_events=144 active_cycles=17239 stall_cycles=3015 commit_cycles=14224
+CATEGORIES 576,1152,1728 8,40,48 2304,1744,4048 9216,0,9216 512,0,512 1608,79,1687
+ISSUES weight=576 bias=4 multiplier=4 weight_words=576 bias_words=16 multiplier_words=16 vmac4s=9216 input_lw=2304 stack_lw=148 output_sw=256 stack_sw=108 other_loads=0 other_stores=0 all_loads=2452 all_stores=364
+STACK 2147530240 2147532288 96
+WBUF hits=432 misses=144 fills=144 group_changes=4 invalidations=14
+D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\results\bench\night_road_next10\day11_conv2_weight_buffer\sim\weight_buffer_bench.v:193: $finish called at 497360000 (1ps)

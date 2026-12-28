@@ -1,0 +1,37 @@
+combo,method,source,evaluation_class,targets,correct_boxes,tracks,correct_tracks
+oldloc_oldcls,正式定位＋正式分类,BDD100K MOT 2020,car,76,2,67,2
+oldloc_oldcls,正式定位＋正式分类,BDD100K MOT 2020,truck,26,0,22,0
+oldloc_oldcls,正式定位＋正式分类,BDD100K MOT 2020,other_vehicle,3,0,3,0
+oldloc_oldcls,正式定位＋正式分类,VisDrone2019 MOT,car,38,1,19,1
+oldloc_oldcls,正式定位＋正式分类,VisDrone2019 MOT,truck,2,0,1,0
+oldloc_oldcls,正式定位＋正式分类,VisDrone2019 MOT,other_vehicle,11,0,6,0
+newloc_oldcls,修正定位＋正式分类,BDD100K MOT 2020,car,76,3,67,2
+newloc_oldcls,修正定位＋正式分类,BDD100K MOT 2020,truck,26,0,22,0
+newloc_oldcls,修正定位＋正式分类,BDD100K MOT 2020,other_vehicle,3,0,3,0
+newloc_oldcls,修正定位＋正式分类,VisDrone2019 MOT,car,38,2,19,1
+newloc_oldcls,修正定位＋正式分类,VisDrone2019 MOT,truck,2,0,1,0
+newloc_oldcls,修正定位＋正式分类,VisDrone2019 MOT,other_vehicle,11,0,6,0
+oldloc_newcls,正式定位＋道路分类,BDD100K MOT 2020,car,76,3,67,2
+oldloc_newcls,正式定位＋道路分类,BDD100K MOT 2020,truck,26,0,22,0
+oldloc_newcls,正式定位＋道路分类,BDD100K MOT 2020,other_vehicle,3,0,3,0
+oldloc_newcls,正式定位＋道路分类,VisDrone2019 MOT,car,38,2,19,2
+oldloc_newcls,正式定位＋道路分类,VisDrone2019 MOT,truck,2,0,1,0
+oldloc_newcls,正式定位＋道路分类,VisDrone2019 MOT,other_vehicle,11,0,6,0
+newloc_newcls,修正定位＋道路分类,BDD100K MOT 2020,car,76,3,67,2
+newloc_newcls,修正定位＋道路分类,BDD100K MOT 2020,truck,26,2,22,2
+newloc_newcls,修正定位＋道路分类,BDD100K MOT 2020,other_vehicle,3,0,3,0
+newloc_newcls,修正定位＋道路分类,VisDrone2019 MOT,car,38,2,19,1
+newloc_newcls,修正定位＋道路分类,VisDrone2019 MOT,truck,2,0,1,0
+newloc_newcls,修正定位＋道路分类,VisDrone2019 MOT,other_vehicle,11,0,6,0
+oldloc_integer,正式定位＋整数规则,BDD100K MOT 2020,car,76,3,67,3
+oldloc_integer,正式定位＋整数规则,BDD100K MOT 2020,truck,26,0,22,0
+oldloc_integer,正式定位＋整数规则,BDD100K MOT 2020,other_vehicle,3,0,3,0
+oldloc_integer,正式定位＋整数规则,VisDrone2019 MOT,car,38,2,19,1
+oldloc_integer,正式定位＋整数规则,VisDrone2019 MOT,truck,2,0,1,0
+oldloc_integer,正式定位＋整数规则,VisDrone2019 MOT,other_vehicle,11,0,6,0
+newloc_integer,修正定位＋整数规则,BDD100K MOT 2020,car,76,3,67,2
+newloc_integer,修正定位＋整数规则,BDD100K MOT 2020,truck,26,0,22,0
+newloc_integer,修正定位＋整数规则,BDD100K MOT 2020,other_vehicle,3,0,3,0
+newloc_integer,修正定位＋整数规则,VisDrone2019 MOT,car,38,4,19,2
+newloc_integer,修正定位＋整数规则,VisDrone2019 MOT,truck,2,0,1,0
+newloc_integer,修正定位＋整数规则,VisDrone2019 MOT,other_vehicle,11,0,6,0

@@ -1,0 +1,40 @@
+{
+  "seed": 20261207,
+  "epochs": 3,
+  "batch_size": 8,
+  "learning_rate": 0.0001,
+  "threads": 6,
+  "train_images": 948,
+  "train_mio": 851,
+  "train_traffic": 97,
+  "traffic_oversample": 2,
+  "frozen": "CSPDarknet backbone",
+  "trainable_parameters": 447871,
+  "baseline": {
+    "mio": {
+      "objects": 224,
+      "recalled": 113,
+      "car_objects": 138,
+      "car_recalled": 79,
+      "truck_objects": 86,
+      "truck_recalled": 34,
+      "recall": 0.5044642857142857,
+      "car_recall": 0.572463768115942,
+      "truck_recall": 0.3953488372093023
+    },
+    "traffic": {
+      "objects": 551,
+      "recalled": 40,
+      "car_objects": 292,
+      "car_recalled": 35,
+      "truck_objects": 259,
+      "truck_recalled": 5,
+      "recall": 0.07259528130671507,
+      "car_recall": 0.11986301369863013,
+      "truck_recall": 0.019305019305019305
+    }
+  },
+  "best_epoch": 0,
+  "best_score": null,
+  "elapsed_seconds": 242.54321569995955
+}

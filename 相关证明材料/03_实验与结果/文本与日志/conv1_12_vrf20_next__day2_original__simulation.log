@@ -1,0 +1,5 @@
+$ vvp D:\Desktop\全国RISC-V高水平创新及应用大赛-高校赛道\01_项目源库_整合版\results\bench\conv1_12_vrf20_next\day2_original\day2_profile.vvp +entry=80002514 +end=80002928 +weights=8000457c +weights_end=800047bc +activations=8000b600 +activations_end=8000be00 +multipliers=800044fc +multipliers_end=8000453c +bias=8000453c +bias_end=8000457c +input_start=8000bc00 +input_end=8000be00 +prepack_end=80002584
+RESULTS 16304 19231 3847 3420861719 3367549388 9505 4097 0 39793 3473431 4291559398 4290379724 4291362744 2424865 weight_words=2880 weight_events=720 active_cycles=15639 stall_cycles=5539 commit_cycles=10100
+CATEGORIES prepack=1744,288,2032 weight=720,3599,4319 parm=84,420,504 scalar=1488,1231,2719 vmac=3600,0,3600 writeback=836,0,836 other=1628,1,1629
+ISSUES lvb=804 svb=0 weight=720 bias=80 multiplier=4 vmac4s=3600 input_lw=1488 packed_lw=0 output_sw=192 stack_sw=0 all_scalar_loads=1488 all_scalar_stores=592
+D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\results\bench\conv1_12_vrf20_next\day2_original\day2_bench12.v:174: $finish called at 547410000 (1ps)

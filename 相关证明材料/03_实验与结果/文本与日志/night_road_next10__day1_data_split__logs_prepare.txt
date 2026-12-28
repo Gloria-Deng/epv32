@@ -1,0 +1,271 @@
+{
+  "purpose": "Day-1 photo/sequence manifest. Existing train/dev/holdout roles are preserved; historical sets are references, not new final data.",
+  "inputs": {
+    "mio_splits": "D:\\Desktop\\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\\01_��ĿԴ��_���ϰ�\\results\\bench\\image_truck_diverse_20261205\\mio_splits.csv",
+    "mio_splits_sha256": "6b075d1acee238f25a940cd302e87edc1783d47a36b6590b3ef6b2cb8b32a707",
+    "traffic_splits": "D:\\Desktop\\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\\01_��ĿԴ��_���ϰ�\\results\\bench\\image_truck_diverse_20261205\\traffic_splits.csv",
+    "traffic_splits_sha256": "4a9118a78674c4d51f803e86d9a273a70d78d8a0aefda1feb4a96400afe74121",
+    "traffic_photos_csv": "E:\\codexproject\\epv32_night_vehicle_20261205\\traffic\\photos.csv",
+    "traffic_photos_csv_sha256": "def59c65fdd5ef88eb9b4ddc7ec9922922564bb5228c1b29394f742290e45695",
+    "mio_tar": "G:\\�ҵ��ƶ�Ӳ��\\CIE��У\\01_��������\\����ͼ��ԭʼ��\\epv32_vehicle_resolution_router_20261205\\mio-official.tar",
+    "mio_tar_sha256": "0801d0ee34e7fb211945cd5ef836551efadac3a1ec876b126608ec5fbe7fab64",
+    "road333_index": "D:\\Desktop\\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\\01_��ĿԴ��_���ϰ�\\results\\bench\\road333_attribution\\road333_index.csv",
+    "road333_index_sha256": "582562d6e52f5ac0f49addaee1e6dffab4f3ad59070b9d3af4cd0a4fa7fd7157",
+    "independent_targets": "D:\\Desktop\\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\\01_��ĿԴ��_���ϰ�\\results\\bench\\road_followup_independent_20261206\\targets.csv",
+    "independent_targets_sha256": "d589b096f5806964afa7ab1937efa0549ee4c2dce1b6905082b172d6da39bd3d",
+    "independent_frames": "D:\\Desktop\\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\\01_��ĿԴ��_���ϰ�\\results\\bench\\road_followup_independent_20261206\\frames.csv",
+    "independent_frames_sha256": "38a5eb40f79510d46ea9b70a1cf8bc9dc006b4f462bb7a52608965e37bebf70e"
+  },
+  "totals": {
+    "photos": 1354,
+    "registered_targets": 1517,
+    "annotations": 8856,
+    "confirmed_no_vehicle_photos": 0
+  },
+  "sources": {
+    "mio": {
+      "photos": 1080,
+      "registered_targets": 1080,
+      "car": 540,
+      "truck": 540,
+      "annotations": 3726,
+      "all_car_objects": 2309,
+      "all_truck_objects": 688,
+      "other_vehicle_objects": 729,
+      "outside_image_objects": 0,
+      "complete_annotation_photos": 1080,
+      "incomplete_annotation_photos": 0,
+      "confirmed_no_vehicle_photos": 0,
+      "cameras": [
+        "unknown"
+      ],
+      "verified_cameras": 0,
+      "dates": [
+        "unknown"
+      ],
+      "verified_dates": 0,
+      "sequences": 0,
+      "archive_train_photos": 110000,
+      "archive_gt_photos": 110000,
+      "selected_photos": 1080,
+      "unselected_archive_photos": 108920
+    },
+    "traffic": {
+      "photos": 274,
+      "registered_targets": 437,
+      "car": 272,
+      "truck": 165,
+      "annotations": 5130,
+      "all_car_objects": 3125,
+      "all_truck_objects": 329,
+      "other_vehicle_objects": 1676,
+      "outside_image_objects": 38,
+      "complete_annotation_photos": 274,
+      "incomplete_annotation_photos": 0,
+      "confirmed_no_vehicle_photos": 0,
+      "cameras": [
+        "unknown"
+      ],
+      "verified_cameras": 0,
+      "dates": [
+        "2023-10-26",
+        "2023-10-27",
+        "2023-10-28",
+        "2023-10-29",
+        "2023-10-31",
+        "2023-11-01",
+        "2023-11-02"
+      ],
+      "verified_dates": 7,
+      "sequences": 274
+    }
+  },
+  "traffic_coordinate_correction": {
+    "targets": 437,
+    "json_canvas_differs_from_jpeg": 8,
+    "legacy_convention": "photos.csv square-normalized values multiplied directly by JPEG width/height",
+    "correct_convention": "invert central-square normalization on the JSON canvas, then scale to JPEG pixels",
+    "exact_json_matches": 437,
+    "annotations_outside_image": 38
+  },
+  "history": [
+    {
+      "history_set": "road333",
+      "targets": 333,
+      "car": 187,
+      "truck": 146,
+      "photos": 241,
+      "sources": "mio|traffic",
+      "dates": "2023-10-28|2023-10-31|2023-11-02|unknown"
+    },
+    {
+      "history_set": "independent182",
+      "targets": 182,
+      "car": 98,
+      "truck": 84,
+      "photos": 152,
+      "sources": "mio|traffic",
+      "dates": "2023-10-27|2023-11-01|unknown"
+    }
+  ],
+  "history_photo_overlap": 0,
+  "duplicate_content_groups": [
+    {
+      "image_sha256": "1c403480fda4d41b90622f9c13e6d2c01432eb9158940dfabf67c1b9e223b2d3",
+      "count": 2,
+      "crosses_split": 1,
+      "splits": "dev|train",
+      "keeper_frame_id": "MIO_dev_00057043",
+      "excluded_frame_ids": [
+        "MIO_train_00097095"
+      ]
+    },
+    {
+      "image_sha256": "745769dddf0f3d85cc2c0334b8dfae38ceff865eec35a5c535226889b769dd4c",
+      "count": 2,
+      "crosses_split": 1,
+      "splits": "dev|train",
+      "keeper_frame_id": "MIO_dev_00059441",
+      "excluded_frame_ids": [
+        "MIO_train_00108630"
+      ]
+    },
+    {
+      "image_sha256": "0d3bac144684526fdb485f4ff0e81d600229be64b6178ef6aa9de18e7b2e2485",
+      "count": 2,
+      "crosses_split": 1,
+      "splits": "holdout|train",
+      "keeper_frame_id": "MIO_holdout_00028481",
+      "excluded_frame_ids": [
+        "MIO_train_00006290"
+      ]
+    },
+    {
+      "image_sha256": "c63c252a219e69aac1bf9a65154ddea8fe4c49c8a105122a8856ec0fa96e23bd",
+      "count": 2,
+      "crosses_split": 1,
+      "splits": "holdout|train",
+      "keeper_frame_id": "MIO_holdout_00055154",
+      "excluded_frame_ids": [
+        "MIO_train_00055043"
+      ]
+    },
+    {
+      "image_sha256": "27851e7e0cb421f4d2c6b37f5edc88fbb64ab64351f3ae85ea033d3008d3567d",
+      "count": 2,
+      "crosses_split": 1,
+      "splits": "holdout|train",
+      "keeper_frame_id": "MIO_holdout_00108904",
+      "excluded_frame_ids": [
+        "MIO_train_00071553"
+      ]
+    },
+    {
+      "image_sha256": "e80227a846edd36b05e45f841014a2245cd9f9b0ce935ee018853663ae2aeef6",
+      "count": 2,
+      "crosses_split": 0,
+      "splits": "train",
+      "keeper_frame_id": "MIO_train_00012759",
+      "excluded_frame_ids": [
+        "MIO_train_00037222"
+      ]
+    },
+    {
+      "image_sha256": "668a8c9ae069839c29ef881cbc32e3ebf4eb9d069f55ac9b903d83ecadd01ae5",
+      "count": 2,
+      "crosses_split": 0,
+      "splits": "train",
+      "keeper_frame_id": "MIO_train_00015003",
+      "excluded_frame_ids": [
+        "MIO_train_00089751"
+      ]
+    },
+    {
+      "image_sha256": "3b1ede1565c93a46284fd1330611804ccc0f75f3be89a2aac71e03347acbafd6",
+      "count": 2,
+      "crosses_split": 0,
+      "splits": "train",
+      "keeper_frame_id": "MIO_train_00029880",
+      "excluded_frame_ids": [
+        "MIO_train_00069268"
+      ]
+    },
+    {
+      "image_sha256": "6c41e1e0da8e4ad715d88da3528facaa41949c3c32270781ede6bbb972696159",
+      "count": 2,
+      "crosses_split": 0,
+      "splits": "train",
+      "keeper_frame_id": "MIO_train_00037023",
+      "excluded_frame_ids": [
+        "MIO_train_00097457"
+      ]
+    },
+    {
+      "image_sha256": "7c20855ec3b6b90cc8a9cc8e659b5b118292ee0815ac4336e32225e4b0b19c70",
+      "count": 2,
+      "crosses_split": 0,
+      "splits": "train",
+      "keeper_frame_id": "MIO_train_00039894",
+      "excluded_frame_ids": [
+        "MIO_train_00109370"
+      ]
+    },
+    {
+      "image_sha256": "d51c9f185991f062ecf3d73e9686a760fd2243027a5e68cce0d92b5440eafb34",
+      "count": 2,
+      "crosses_split": 0,
+      "splits": "train",
+      "keeper_frame_id": "MIO_train_00044921",
+      "excluded_frame_ids": [
+        "MIO_train_00109364"
+      ]
+    },
+    {
+      "image_sha256": "2065c106026380ba8aef8cc4a9ebd9a3c2ce6269c80e49792f75947228953bc9",
+      "count": 2,
+      "crosses_split": 0,
+      "splits": "train",
+      "keeper_frame_id": "MIO_train_00060694",
+      "excluded_frame_ids": [
+        "MIO_train_00076797"
+      ]
+    },
+    {
+      "image_sha256": "402c436b18e6ddb38897e48e4988587bc54a87f582a694eb80978a4b9761ff01",
+      "count": 2,
+      "crosses_split": 0,
+      "splits": "train",
+      "keeper_frame_id": "MIO_train_00065652",
+      "excluded_frame_ids": [
+        "MIO_train_00075238"
+      ]
+    }
+  ],
+  "duplicate_content_cross_split_groups": 5,
+  "recommended_training_exclusions": 13,
+  "recommended_training_photos": 947,
+  "sequence_checks": {
+    "mio_photo_partition": {
+      "train": 864,
+      "dev": 108,
+      "holdout": 108
+    },
+    "traffic_sequences": 274,
+    "traffic_sequences_crossing_split": [],
+    "traffic_dates_crossing_split": []
+  },
+  "final_evaluation": {
+    "unused_night_groups": 0,
+    "unused_photos_same_training_date": 1,
+    "reason": "All seven local TrafficNight dates already occur in training, development, or the historical 333-target holdout. The one additional local photo is from the 2023-10-29 training date and is not an independent final group.",
+    "labels_separated": false,
+    "no_vehicle_confirmation_available": false
+  },
+  "limitations": [
+    "MIO filenames and the local tar do not provide reliable camera, date, or video-sequence metadata; only photo identity is verified.",
+    "TrafficNight JSON provides all annotated vehicle polygons; the 437 registered targets are selected object boxes and are not the complete object count.",
+    "TrafficNight has three coordinate schemas: validate.py consumed central-square normalized values as pixels; historical_* is the later pixelized convention; left/top/width/height is the corrected JPEG box. Exact old reproduction must use the independent targets.csv values.",
+    "No current photo is manually confirmed as a no-vehicle night frame. Missing annotations are not treated as negatives.",
+    "The existing 333-target holdout and 182-target development set remain historical references and are not new final evaluation data."
+  ]
+}

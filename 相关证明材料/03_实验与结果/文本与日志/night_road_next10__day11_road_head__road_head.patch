@@ -1,0 +1,104 @@
+--- formal/board_demo.c
++++ road/board_demo.c
+@@ -35,7 +35,7 @@
+ #endif
+ 
+ #ifdef EPV32_PYNQ_LIVE_IMAGE
+-enum { IMAGE_COMPARE = 30, IMAGE_CLASSIFY = 31 };
++enum { IMAGE_COMPARE = 30, IMAGE_CLASSIFY = 31, IMAGE_CLASSIFY_ROAD = 32 };
+ #define HOST_RGB ((const int8_t *)(EPV_RAM_BASE + 48u * 1024u - 512u))
+ #endif
+ 
+@@ -653,6 +653,34 @@
+ }
+ #endif
+ 
++#ifdef EPV32_ROAD_HEAD
++#include "road_head.h"
++static int road_mode;
++static int road_shift8(int value)
++{
++  return value >= 0 ? value / 8 : -(((-value) + 7) / 8);
++}
++static int road_classify(const int8_t *pooled, int16_t *scores)
++{
++  int32_t vote[3];
++  for (int c = 0; c < 3; ++c) vote[c] = road_b[c];
++  for (int i = 0; i < CIF_QUAD_FEATURES; ++i)
++    for (int c = 0; c < 3; ++c) vote[c] += (int32_t)pooled[i] * road_w[c * CIF_QUAD_FEATURES + i];
++  if (vote[2] > vote[0] && vote[2] > vote[1]) return 10;
++  int car_value = scores[1] + road_shift8(vote[0]);
++  int truck_value = scores[9] + road_shift8(vote[1]);
++  if (car_value > 127) car_value = 127;
++  if (car_value < -128) car_value = -128;
++  if (truck_value > 127) truck_value = 127;
++  if (truck_value < -128) truck_value = -128;
++  scores[1] = (int16_t)car_value;
++  scores[9] = (int16_t)truck_value;
++  int best = 0;
++  for (int c = 1; c < CIF_NCLS; ++c) if (scores[c] > scores[best]) best = c;
++  return best;
++}
++#endif
++
+ static inline void classify_epv(const int8_t *pooled, int8_t *scores)
+ {
+   fc_epv(pooled, scores);
+@@ -918,6 +946,9 @@
+ 
+ static void run_adaptive_image(int mirror_margin)
+ {
++#ifdef EPV32_ROAD_HEAD
++  road_mode = *EPV_SYSC_GPIO == IMAGE_CLASSIFY_ROAD;
++#endif
+   const uint64_t start = epv_rd_cycle();
+   uint32_t layers[3], mirror_cycles = 0;
+   int16_t scores[CIF_NCLS];
+@@ -973,7 +1004,12 @@
+   }
+   IMAGE_EXT_RESULT[0] = (uint32_t)(1 + mirror) | ((uint32_t)margin << 8) | (prediction << 16);
+ #else
++#ifdef EPV32_ROAD_HEAD
++  const int road = road_mode ? road_classify(pfa, scores) : 0;
++  IMAGE_EXT_RESULT[0] = (uint32_t)(1 + mirror) | ((uint32_t)margin << 8) | ((uint32_t)road << 24);
++#else
+   IMAGE_EXT_RESULT[0] = (uint32_t)(1 + mirror) | ((uint32_t)margin << 8);
++#endif
+ #endif
+   IMAGE_EXT_RESULT[1] = mirror_cycles;
+   for (int i = 0; i < CIF_NCLS; i += 2)
+@@ -1111,6 +1147,13 @@
+   const uint32_t sample = *EPV_SYSC_GPIO;
+   const int builtin = sample < CIF_NSIM;
+ #ifdef EPV32_PYNQ_LIVE_IMAGE
++#ifdef EPV32_ROAD_HEAD
++  if (sample == IMAGE_CLASSIFY_ROAD) {
++    road_mode = 1;
++    run_adaptive_image(-1);
++    return 0;
++  }
++#endif
+   if (sample == IMAGE_CLASSIFY
+ #ifdef EPV32_PYNQ_ADAPTIVE_IMAGE
+       || sample == IMAGE_CLASSIFY_BALANCED
+--- formal/resident_inference.c
++++ road/resident_inference.c
+@@ -8,7 +8,7 @@
+ #endif
+ 
+ enum { IMAGE_FAST = 31, IMAGE_BALANCED = 29, IMAGE_ACCURATE = 27,
+-       IMAGE_ACCURATE_BALANCED = 26, KEYWORD = 17 };
++       IMAGE_ACCURATE_BALANCED = 26, IMAGE_ROAD = 32, KEYWORD = 17 };
+ 
+ const char epv32_resident_protocol[] = "EPV32_RESIDENT_V1";
+ 
+@@ -36,6 +36,9 @@
+       case IMAGE_ACCURATE_BALANCED:
+         epv32_image10_request(adaptive ? EPV32_IMAGE10_BALANCED_MARGIN : -1);
+         break;
++      case IMAGE_ROAD:
++        epv32_image10_request(-1);
++        break;
+       case KEYWORD:
+         epv32_keyword_request();
+         break;

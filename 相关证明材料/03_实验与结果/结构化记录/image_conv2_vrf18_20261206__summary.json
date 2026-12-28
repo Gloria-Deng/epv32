@@ -1,0 +1,53 @@
+{
+  "task": "optional conv2 4x4 eighteen-register candidate",
+  "autotile_regression": "37 passed in 9.38s",
+  "byte_check": {
+    "samples": 63,
+    "compared_bytes": 64512,
+    "mismatches": 0
+  },
+  "baseline": {
+    "firmware_bytes": 36892,
+    "conv2_cycles": 21723,
+    "whole_image_cycles": 42285,
+    "weight_lvb": 864,
+    "weight_words": 3456,
+    "bias_lvb": 24,
+    "multiplier_lvb": 4,
+    "scalar_reads": 2768
+  },
+  "candidate": {
+    "tile": [4, 4],
+    "tiles": 4,
+    "registers": {
+      "accumulators": "v0..v15",
+      "weight": "v16",
+      "multiplier": "v17"
+    },
+    "spills": 0,
+    "reloads": 0,
+    "spill_slots": 0,
+    "max_live": 18,
+    "firmware_bytes": 36216,
+    "conv2_cycles": 19231,
+    "whole_image_cycles": 39793,
+    "weight_lvb": 576,
+    "weight_words": 2304,
+    "bias_lvb": 16,
+    "multiplier_lvb": 4,
+    "scalar_reads": 2464,
+    "firmware_sha256": "b877f7f67428fbaa126c26894f890eee8070d43882b63fbd8012c2bde4f3caa1"
+  },
+  "delta": {
+    "conv2_cycles": -2492,
+    "whole_image_cycles": -2492,
+    "weight_lvb": -288,
+    "firmware_bytes": -676
+  },
+  "scores_and_mirror_equal": true,
+  "default_four_rows_source_sha256": "73bdab59f7dc49ca6b95a143fe8f1b7b6db634ca745d0eebd050be1a837abf0e",
+  "legacy_four_cols_source_sha256": "87beca44f0f4d2be1121965cc4d674c28f96a3562e2ffc927f56170e17150563",
+  "legacy_conv1_four_by_three_source_sha256": "95e48f4778fc6003f52ec00da420ee3cf7561fd9bb72d43d2d38a0689c28e28b",
+  "rtl_compat": "formal 18-register RTL, only mrun declaration moved for Icarus",
+  "scope": "02_验证与工具/tools/autotile plus new 03_实验与结果/results/bench/image_conv2_vrf18_20261206 only"
+}

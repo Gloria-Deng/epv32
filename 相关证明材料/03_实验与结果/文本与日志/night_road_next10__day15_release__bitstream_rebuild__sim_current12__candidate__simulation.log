@@ -1,0 +1,403 @@
+$ I:\sim_current12\candidate\obj\Vepv32_pynq_top.exe image10_original 27 1 I:\sim_current12\image10_original.mem
+image10_original,13124,17407,3820,23,53,-26,-53,-52,-71,-72,-56,33,37,4097,0,34786,23,53,-26,-53,-52,-71,-72,-56,33,37
+TRACE 80002f3c in_range=1
+TRACE 80002f7c in_range=1
+TRACE 80002fbc in_range=1
+TRACE 80002ffc in_range=1
+TRACE 8000303c in_range=1
+TRACE 8000307c in_range=1
+TRACE 800030bc in_range=1
+TRACE 800030fc in_range=1
+TRACE 8000313c in_range=1
+TRACE 80002f4c in_range=1
+TRACE 80002f8c in_range=1
+TRACE 80002fcc in_range=1
+TRACE 8000300c in_range=1
+TRACE 8000304c in_range=1
+TRACE 8000308c in_range=1
+TRACE 800030cc in_range=1
+TRACE 8000310c in_range=1
+TRACE 8000314c in_range=1
+TRACE 80002f5c in_range=1
+TRACE 80002f9c in_range=1
+TRACE 80002fdc in_range=1
+TRACE 8000301c in_range=1
+TRACE 8000305c in_range=1
+TRACE 8000309c in_range=1
+STATE image10_original ranges=80002f3c-8000383c,8000384c-8000414c,0-0 pc=800000dc extra8=250021 WBUF hits=432 misses=144 fills=144 groups=4
+
+$ I:\sim_current12\candidate\obj\Vepv32_pynq_top.exe image10_zero 27 1 I:\sim_current12\image10_zero.mem
+image10_zero,13124,17407,3820,3,-74,6,-8,8,-25,-8,-47,-3,-69,514,34351,71543,6,-148,12,-16,16,-50,-16,-94,-6,-138
+TRACE 80002f3c in_range=1
+TRACE 80002f7c in_range=1
+TRACE 80002fbc in_range=1
+TRACE 80002ffc in_range=1
+TRACE 8000303c in_range=1
+TRACE 8000307c in_range=1
+TRACE 800030bc in_range=1
+TRACE 800030fc in_range=1
+TRACE 8000313c in_range=1
+TRACE 80002f4c in_range=1
+TRACE 80002f8c in_range=1
+TRACE 80002fcc in_range=1
+TRACE 8000300c in_range=1
+TRACE 8000304c in_range=1
+TRACE 8000308c in_range=1
+TRACE 800030cc in_range=1
+TRACE 8000310c in_range=1
+TRACE 8000314c in_range=1
+TRACE 80002f5c in_range=1
+TRACE 80002f9c in_range=1
+TRACE 80002fdc in_range=1
+TRACE 8000301c in_range=1
+TRACE 8000305c in_range=1
+TRACE 8000309c in_range=1
+STATE image10_zero ranges=80002f3c-8000383c,8000384c-8000414c,0-0 pc=800000dc extra8=ff76fffa WBUF hits=864 misses=288 fills=288 groups=8
+
+$ I:\sim_current12\candidate\obj\Vepv32_pynq_top.exe image10_changed 27 1 I:\sim_current12\image10_changed.mem
+image10_changed,13124,17407,3820,15,-64,6,-16,-1,-27,-17,-43,12,-52,770,34351,71543,28,-128,10,-32,-2,-52,-33,-85,22,-103
+TRACE 80002f3c in_range=1
+TRACE 80002f7c in_range=1
+TRACE 80002fbc in_range=1
+TRACE 80002ffc in_range=1
+TRACE 8000303c in_range=1
+TRACE 8000307c in_range=1
+TRACE 800030bc in_range=1
+TRACE 800030fc in_range=1
+TRACE 8000313c in_range=1
+TRACE 80002f4c in_range=1
+TRACE 80002f8c in_range=1
+TRACE 80002fcc in_range=1
+TRACE 8000300c in_range=1
+TRACE 8000304c in_range=1
+TRACE 8000308c in_range=1
+TRACE 800030cc in_range=1
+TRACE 8000310c in_range=1
+TRACE 8000314c in_range=1
+TRACE 80002f5c in_range=1
+TRACE 80002f9c in_range=1
+TRACE 80002fdc in_range=1
+TRACE 8000301c in_range=1
+TRACE 8000305c in_range=1
+TRACE 8000309c in_range=1
+STATE image10_changed ranges=80002f3c-8000383c,8000384c-8000414c,0-0 pc=800000dc extra8=ff990016 WBUF hits=864 misses=288 fills=288 groups=8
+
+$ I:\sim_current12\candidate\obj\Vepv32_pynq_top.exe image10_original_again 27 1 I:\sim_current12\image10_original_again.mem
+image10_original_again,13124,17407,3820,23,53,-26,-53,-52,-71,-72,-56,33,37,4097,0,34786,23,53,-26,-53,-52,-71,-72,-56,33,37
+TRACE 80002f3c in_range=1
+TRACE 80002f7c in_range=1
+TRACE 80002fbc in_range=1
+TRACE 80002ffc in_range=1
+TRACE 8000303c in_range=1
+TRACE 8000307c in_range=1
+TRACE 800030bc in_range=1
+TRACE 800030fc in_range=1
+TRACE 8000313c in_range=1
+TRACE 80002f4c in_range=1
+TRACE 80002f8c in_range=1
+TRACE 80002fcc in_range=1
+TRACE 8000300c in_range=1
+TRACE 8000304c in_range=1
+TRACE 8000308c in_range=1
+TRACE 800030cc in_range=1
+TRACE 8000310c in_range=1
+TRACE 8000314c in_range=1
+TRACE 80002f5c in_range=1
+TRACE 80002f9c in_range=1
+TRACE 80002fdc in_range=1
+TRACE 8000301c in_range=1
+TRACE 8000305c in_range=1
+TRACE 8000309c in_range=1
+STATE image10_original_again ranges=80002f3c-8000383c,8000384c-8000414c,0-0 pc=800000dc extra8=250021 WBUF hits=432 misses=144 fills=144 groups=4
+
+$ I:\sim_current12\candidate\obj\Vepv32_pynq_top.exe image10_no_mirror 27 0 I:\sim_current12\image10_no_mirror.mem
+image10_no_mirror,13124,17407,3820,23,53,-26,-53,-52,-71,-72,-56,33,37,4097,0,34786,23,53,-26,-53,-52,-71,-72,-56,33,37
+TRACE 80002f3c in_range=1
+TRACE 80002f7c in_range=1
+TRACE 80002fbc in_range=1
+TRACE 80002ffc in_range=1
+TRACE 8000303c in_range=1
+TRACE 8000307c in_range=1
+TRACE 800030bc in_range=1
+TRACE 800030fc in_range=1
+TRACE 8000313c in_range=1
+TRACE 80002f4c in_range=1
+TRACE 80002f8c in_range=1
+TRACE 80002fcc in_range=1
+TRACE 8000300c in_range=1
+TRACE 8000304c in_range=1
+TRACE 8000308c in_range=1
+TRACE 800030cc in_range=1
+TRACE 8000310c in_range=1
+TRACE 8000314c in_range=1
+TRACE 80002f5c in_range=1
+TRACE 80002f9c in_range=1
+TRACE 80002fdc in_range=1
+TRACE 8000301c in_range=1
+TRACE 8000305c in_range=1
+TRACE 8000309c in_range=1
+STATE image10_no_mirror ranges=80002f3c-8000383c,8000384c-8000414c,0-0 pc=800000dc extra8=250021 WBUF hits=432 misses=144 fills=144 groups=4
+
+$ I:\sim_current12\candidate\obj\Vepv32_pynq_top.exe image10_balanced 26 1 I:\sim_current12\image10_balanced.mem
+image10_balanced,13124,17407,3820,23,53,-26,-53,-52,-71,-72,-56,33,37,4097,0,34786,23,53,-26,-53,-52,-71,-72,-56,33,37
+TRACE 80002f3c in_range=1
+TRACE 80002f7c in_range=1
+TRACE 80002fbc in_range=1
+TRACE 80002ffc in_range=1
+TRACE 8000303c in_range=1
+TRACE 8000307c in_range=1
+TRACE 800030bc in_range=1
+TRACE 800030fc in_range=1
+TRACE 8000313c in_range=1
+TRACE 80002f4c in_range=1
+TRACE 80002f8c in_range=1
+TRACE 80002fcc in_range=1
+TRACE 8000300c in_range=1
+TRACE 8000304c in_range=1
+TRACE 8000308c in_range=1
+TRACE 800030cc in_range=1
+TRACE 8000310c in_range=1
+TRACE 8000314c in_range=1
+TRACE 80002f5c in_range=1
+TRACE 80002f9c in_range=1
+TRACE 80002fdc in_range=1
+TRACE 8000301c in_range=1
+TRACE 8000305c in_range=1
+TRACE 8000309c in_range=1
+STATE image10_balanced ranges=80002f3c-8000383c,8000384c-8000414c,0-0 pc=800000dc extra8=250021 WBUF hits=432 misses=144 fills=144 groups=4
+
+$ I:\sim_current12\candidate\obj\Vepv32_pynq_top.exe image8_fast 31 1 I:\sim_current12\image8_fast.mem
+image8_fast,11357,14062,1998,39,32,-38,-30,-33,-64,-64,-51,70,11,7937,0,27838,39,32,-38,-30,-33,-64,-64,-51,70,11
+TRACE 8000384c in_range=1
+TRACE 80003a8c in_range=1
+TRACE 8000388c in_range=1
+TRACE 80003acc in_range=1
+TRACE 800038cc in_range=1
+TRACE 80003b0c in_range=1
+TRACE 8000385c in_range=1
+TRACE 80003a9c in_range=1
+TRACE 8000389c in_range=1
+TRACE 80003adc in_range=1
+TRACE 800038dc in_range=1
+TRACE 80003b1c in_range=1
+TRACE 8000386c in_range=1
+TRACE 80003aac in_range=1
+TRACE 800038ac in_range=1
+TRACE 80003aec in_range=1
+TRACE 800038ec in_range=1
+TRACE 80003b2c in_range=1
+TRACE 8000387c in_range=1
+TRACE 80003abc in_range=1
+TRACE 800038bc in_range=1
+TRACE 80003afc in_range=1
+TRACE 800038fc in_range=1
+TRACE 80003b3c in_range=1
+STATE image8_fast ranges=80002f3c-8000383c,8000384c-8000414c,0-0 pc=800000a0 extra8=b0046 WBUF hits=0 misses=1152 fills=1152 groups=1144
+
+$ I:\sim_current12\candidate\obj\Vepv32_pynq_top.exe image8_balanced 29 1 I:\sim_current12\image8_balanced.mem
+image8_balanced,11357,14062,1998,39,32,-38,-30,-33,-64,-64,-51,70,11,7937,0,27838,39,32,-38,-30,-33,-64,-64,-51,70,11
+TRACE 8000384c in_range=1
+TRACE 80003a8c in_range=1
+TRACE 8000388c in_range=1
+TRACE 80003acc in_range=1
+TRACE 800038cc in_range=1
+TRACE 80003b0c in_range=1
+TRACE 8000385c in_range=1
+TRACE 80003a9c in_range=1
+TRACE 8000389c in_range=1
+TRACE 80003adc in_range=1
+TRACE 800038dc in_range=1
+TRACE 80003b1c in_range=1
+TRACE 8000386c in_range=1
+TRACE 80003aac in_range=1
+TRACE 800038ac in_range=1
+TRACE 80003aec in_range=1
+TRACE 800038ec in_range=1
+TRACE 80003b2c in_range=1
+TRACE 8000387c in_range=1
+TRACE 80003abc in_range=1
+TRACE 800038bc in_range=1
+TRACE 80003afc in_range=1
+TRACE 800038fc in_range=1
+TRACE 80003b3c in_range=1
+STATE image8_balanced ranges=80002f3c-8000383c,8000384c-8000414c,0-0 pc=800000dc extra8=b0046 WBUF hits=0 misses=1152 fills=1152 groups=1144
+
+$ I:\sim_current12\candidate\obj\Vepv32_pynq_top.exe keyword_zero 17 0 I:\sim_current12\keyword_zero.mem
+keyword_zero,39196,4210817023,4194303740,-7,-3,13,-6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+STATE keyword_zero ranges=80002f3c-8000383c,8000384c-8000414c,0-0 pc=800000dc extra8=0 WBUF hits=0 misses=0 fills=0 groups=0
+
+$ I:\sim_current12\candidate\obj\Vepv32_pynq_top.exe keyword_changed 17 0 I:\sim_current12\keyword_changed.mem
+keyword_changed,39196,4076794361,4143247879,-11,5,16,-9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+STATE keyword_changed ranges=80002f3c-8000383c,8000384c-8000414c,0-0 pc=800000dc extra8=0 WBUF hits=0 misses=0 fills=0 groups=0
+
+$ I:\sim_current12\candidate\obj\Vepv32_pynq_top.exe keyword_zero_again 17 0 I:\sim_current12\keyword_zero_again.mem
+keyword_zero_again,39196,4210817023,4194303740,-7,-3,13,-6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+STATE keyword_zero_again ranges=80002f3c-8000383c,8000384c-8000414c,0-0 pc=800000dc extra8=0 WBUF hits=0 misses=0 fills=0 groups=0
+
+$ I:\sim_current12\candidate\obj\Vepv32_pynq_top.exe image10_after_keyword 27 1 I:\sim_current12\image10_after_keyword.mem
+image10_after_keyword,13124,17407,3820,23,53,-26,-53,-52,-71,-72,-56,33,37,4097,0,34786,23,53,-26,-53,-52,-71,-72,-56,33,37
+TRACE 80002f3c in_range=1
+TRACE 80002f7c in_range=1
+TRACE 80002fbc in_range=1
+TRACE 80002ffc in_range=1
+TRACE 8000303c in_range=1
+TRACE 8000307c in_range=1
+TRACE 800030bc in_range=1
+TRACE 800030fc in_range=1
+TRACE 8000313c in_range=1
+TRACE 80002f4c in_range=1
+TRACE 80002f8c in_range=1
+TRACE 80002fcc in_range=1
+TRACE 8000300c in_range=1
+TRACE 8000304c in_range=1
+TRACE 8000308c in_range=1
+TRACE 800030cc in_range=1
+TRACE 8000310c in_range=1
+TRACE 8000314c in_range=1
+TRACE 80002f5c in_range=1
+TRACE 80002f9c in_range=1
+TRACE 80002fdc in_range=1
+TRACE 8000301c in_range=1
+TRACE 8000305c in_range=1
+TRACE 8000309c in_range=1
+STATE image10_after_keyword ranges=80002f3c-8000383c,8000384c-8000414c,0-0 pc=800000dc extra8=250021 WBUF hits=432 misses=144 fills=144 groups=4
+
+$ I:\sim_current12\candidate\obj\Vepv32_pynq_top.exe image10_offset_-12 27 1 I:\sim_current12\image10_offset_-12.mem
+image10_offset_-12,13124,17407,3820,24,55,-35,-63,-105,-40,-125,-60,-35,54,258,34351,71545,51,78,-62,-118,-199,-73,-253,-120,-69,82
+TRACE 80002f3c in_range=1
+TRACE 80002f7c in_range=1
+TRACE 80002fbc in_range=1
+TRACE 80002ffc in_range=1
+TRACE 8000303c in_range=1
+TRACE 8000307c in_range=1
+TRACE 800030bc in_range=1
+TRACE 800030fc in_range=1
+TRACE 8000313c in_range=1
+TRACE 80002f4c in_range=1
+TRACE 80002f8c in_range=1
+TRACE 80002fcc in_range=1
+TRACE 8000300c in_range=1
+TRACE 8000304c in_range=1
+TRACE 8000308c in_range=1
+TRACE 800030cc in_range=1
+TRACE 8000310c in_range=1
+TRACE 8000314c in_range=1
+TRACE 80002f5c in_range=1
+TRACE 80002f9c in_range=1
+TRACE 80002fdc in_range=1
+TRACE 8000301c in_range=1
+TRACE 8000305c in_range=1
+TRACE 8000309c in_range=1
+STATE image10_offset_-12 ranges=80002f3c-8000383c,8000384c-8000414c,0-0 pc=800000dc extra8=52ffbb WBUF hits=864 misses=288 fills=288 groups=8
+
+$ I:\sim_current12\candidate\obj\Vepv32_pynq_top.exe image10_offset_-6 27 1 I:\sim_current12\image10_offset_-6.mem
+image10_offset_-6,13124,17407,3820,23,61,-38,-66,-103,-41,-128,-59,-38,58,770,34351,71545,50,85,-63,-122,-198,-73,-256,-120,-71,88
+TRACE 80002f3c in_range=1
+TRACE 80002f7c in_range=1
+TRACE 80002fbc in_range=1
+TRACE 80002ffc in_range=1
+TRACE 8000303c in_range=1
+TRACE 8000307c in_range=1
+TRACE 800030bc in_range=1
+TRACE 800030fc in_range=1
+TRACE 8000313c in_range=1
+TRACE 80002f4c in_range=1
+TRACE 80002f8c in_range=1
+TRACE 80002fcc in_range=1
+TRACE 8000300c in_range=1
+TRACE 8000304c in_range=1
+TRACE 8000308c in_range=1
+TRACE 800030cc in_range=1
+TRACE 8000310c in_range=1
+TRACE 8000314c in_range=1
+TRACE 80002f5c in_range=1
+TRACE 80002f9c in_range=1
+TRACE 80002fdc in_range=1
+TRACE 8000301c in_range=1
+TRACE 8000305c in_range=1
+TRACE 8000309c in_range=1
+STATE image10_offset_-6 ranges=80002f3c-8000383c,8000384c-8000414c,0-0 pc=800000dc extra8=58ffb9 WBUF hits=864 misses=288 fills=288 groups=8
+
+$ I:\sim_current12\candidate\obj\Vepv32_pynq_top.exe image10_offset_6 27 1 I:\sim_current12\image10_offset_6.mem
+image10_offset_6,13124,17407,3820,23,62,-40,-65,-103,-41,-128,-60,-37,60,514,34351,71545,51,83,-63,-120,-196,-70,-256,-122,-68,86
+TRACE 80002f3c in_range=1
+TRACE 80002f7c in_range=1
+TRACE 80002fbc in_range=1
+TRACE 80002ffc in_range=1
+TRACE 8000303c in_range=1
+TRACE 8000307c in_range=1
+TRACE 800030bc in_range=1
+TRACE 800030fc in_range=1
+TRACE 8000313c in_range=1
+TRACE 80002f4c in_range=1
+TRACE 80002f8c in_range=1
+TRACE 80002fcc in_range=1
+TRACE 8000300c in_range=1
+TRACE 8000304c in_range=1
+TRACE 8000308c in_range=1
+TRACE 800030cc in_range=1
+TRACE 8000310c in_range=1
+TRACE 8000314c in_range=1
+TRACE 80002f5c in_range=1
+TRACE 80002f9c in_range=1
+TRACE 80002fdc in_range=1
+TRACE 8000301c in_range=1
+TRACE 8000305c in_range=1
+TRACE 8000309c in_range=1
+STATE image10_offset_6 ranges=80002f3c-8000383c,8000384c-8000414c,0-0 pc=800000dc extra8=56ffbc WBUF hits=864 misses=288 fills=288 groups=8
+
+$ I:\sim_current12\candidate\obj\Vepv32_pynq_top.exe image10_offset_12 27 1 I:\sim_current12\image10_offset_12.mem
+image10_offset_12,13124,17407,3820,23,62,-40,-65,-103,-40,-128,-59,-35,61,258,34351,71545,52,84,-65,-118,-197,-69,-255,-125,-62,88
+TRACE 80002f3c in_range=1
+TRACE 80002f7c in_range=1
+TRACE 80002fbc in_range=1
+TRACE 80002ffc in_range=1
+TRACE 8000303c in_range=1
+TRACE 8000307c in_range=1
+TRACE 800030bc in_range=1
+TRACE 800030fc in_range=1
+TRACE 8000313c in_range=1
+TRACE 80002f4c in_range=1
+TRACE 80002f8c in_range=1
+TRACE 80002fcc in_range=1
+TRACE 8000300c in_range=1
+TRACE 8000304c in_range=1
+TRACE 8000308c in_range=1
+TRACE 800030cc in_range=1
+TRACE 8000310c in_range=1
+TRACE 8000314c in_range=1
+TRACE 80002f5c in_range=1
+TRACE 80002f9c in_range=1
+TRACE 80002fdc in_range=1
+TRACE 8000301c in_range=1
+TRACE 8000305c in_range=1
+TRACE 8000309c in_range=1
+STATE image10_offset_12 ranges=80002f3c-8000383c,8000384c-8000414c,0-0 pc=800000dc extra8=58ffc2 WBUF hits=864 misses=288 fills=288 groups=8
+
+$ I:\sim_current12\candidate\obj\Vepv32_pynq_top.exe image10_offset_24 27 1 I:\sim_current12\image10_offset_24.mem
+image10_offset_24,13124,17407,3820,22,60,-41,-64,-101,-38,-126,-56,-29,61,258,34351,71539,54,82,-64,-116,-194,-66,-252,-125,-50,87
+TRACE 80002f3c in_range=1
+TRACE 80002f7c in_range=1
+TRACE 80002fbc in_range=1
+TRACE 80002ffc in_range=1
+TRACE 8000303c in_range=1
+TRACE 8000307c in_range=1
+TRACE 800030bc in_range=1
+TRACE 800030fc in_range=1
+TRACE 8000313c in_range=1
+TRACE 80002f4c in_range=1
+TRACE 80002f8c in_range=1
+TRACE 80002fcc in_range=1
+TRACE 8000300c in_range=1
+TRACE 8000304c in_range=1
+TRACE 8000308c in_range=1
+TRACE 800030cc in_range=1
+TRACE 8000310c in_range=1
+TRACE 8000314c in_range=1
+TRACE 80002f5c in_range=1
+TRACE 80002f9c in_range=1
+TRACE 80002fdc in_range=1
+TRACE 8000301c in_range=1
+TRACE 8000305c in_range=1
+TRACE 8000309c in_range=1
+STATE image10_offset_24 ranges=80002f3c-8000383c,8000384c-8000414c,0-0 pc=800000dc extra8=57ffce WBUF hits=864 misses=288 fills=288 groups=8

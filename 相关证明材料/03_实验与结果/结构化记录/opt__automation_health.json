@@ -1,0 +1,33 @@
+{
+  "schema": "epv32.automation_health.v1",
+  "generated_utc": "2026-12-11T09:39:42.303981+00:00",
+  "verdict": "PASS",
+  "n_pass": 2,
+  "n_total": 2,
+  "checks": [
+    {
+      "name": "manual_claims",
+      "command": [
+        "C:\\Users\\lenovo\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "02_验证与工具/tools/check_manual_claims.py",
+        "--selftest"
+      ],
+      "rc": 0,
+      "verdict_line": "MANUAL_CLAIMS_SELFTEST_OK",
+      "ok": true,
+      "output": "MANUAL_CLAIMS_SELFTEST_OK 8/8"
+    },
+    {
+      "name": "video_limits",
+      "command": [
+        "C:\\Users\\lenovo\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "02_验证与工具/tools/check_video_limits.py",
+        "--selftest"
+      ],
+      "rc": 0,
+      "verdict_line": "VIDEO_LIMITS_SELFTEST_OK",
+      "ok": true,
+      "output": "VIDEO_LIMITS_SELFTEST_OK 5/5"
+    }
+  ]
+}

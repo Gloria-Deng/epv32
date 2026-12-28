@@ -1,0 +1,2 @@
+board_accuracy_smooth_candidate_all.csv 23645 True 0
+board_accuracy_smooth_candidate_holdout.csv 333 True 0

@@ -1,0 +1,121 @@
+{
+  "method": "Icarus whole formal 20-VRF firmware; each active cycle assigned once to the current EX instruction; stalls separated",
+  "input": "D:\\Desktop\\\u5168\u56fdRISC-V\u9ad8\u6c34\u5e73\u521b\u65b0\u53ca\u5e94\u7528\u5927\u8d5b-\u9ad8\u6821\u8d5b\u9053\\01_\u9879\u76ee\u6e90\u5e93_\u6574\u5408\u7248\\results\\bench\\image_resolution_20261205\\image12.mem",
+  "input_sha256": "a780b433bbc7f19e3f787888528b7d55593d8cb3129c80ed10dea1791544b38a",
+  "conv1_symbol": "at_cifar10_int8_op_conv1.constprop.0",
+  "addresses": {
+    "at_cifar10_int8_op_conv1.constprop.0": [
+      2147493140,
+      2147494184
+    ],
+    "at_cifar10_int8_w_conv1": [
+      2147501436,
+      2147502012
+    ],
+    "l1a": [
+      2147521420,
+      2147523036
+    ],
+    "at_cifar10_int8_m_conv1": [
+      2147501308,
+      2147501372
+    ],
+    "at_cifar10_int8_b_conv1": [
+      2147501372,
+      2147501436
+    ],
+    "__stack_top": [
+      2147532288,
+      2147532288
+    ]
+  },
+  "firmware_bytes": 36216,
+  "firmware_sha256": "0825d77e809ddf8a28ff8f36acbeec96675ff651044cbc633c7c3dba20999b24",
+  "rtl_defs_sha256": "c9f35d358d50a4d1eeb1a8b7421afc210e414d33d373a903402cdbd15662868d",
+  "rtl_epv_sha256": "8e5de0e0f54753cf66ec3ec4ba23bb12fe6ed797610794825a090b1600f520af",
+  "results": {
+    "conv1_cycles": 16304,
+    "conv2_cycles": 19231,
+    "pool_fc_cycles": 3847,
+    "first_score0": 3420861719,
+    "first_score1": 3367549388,
+    "first_score2": 9505,
+    "mirror_decision": 4097,
+    "mirror_cycles": 0,
+    "whole_image_cycles": 39793,
+    "final_score0": 3473431,
+    "final_score1": 4291559398,
+    "final_score2": 4290379724,
+    "final_score3": 4291362744,
+    "final_score4": 2424865
+  },
+  "counters": {
+    "weight_words": 2880,
+    "weight_events": 720,
+    "active_cycles": 15639,
+    "stall_cycles": 5539,
+    "commit_cycles": 10100
+  },
+  "categories": {
+    "rgb_prepack": {
+      "instructions": 1744,
+      "stall_cycles": 288,
+      "cycles": 2032,
+      "issue_cycles": 1744
+    },
+    "weight_lvb": {
+      "instructions": 720,
+      "stall_cycles": 3599,
+      "cycles": 4319,
+      "issue_cycles": 720
+    },
+    "bias_multiplier_lvb": {
+      "instructions": 84,
+      "stall_cycles": 420,
+      "cycles": 504,
+      "issue_cycles": 84
+    },
+    "scalar_input": {
+      "instructions": 1488,
+      "stall_cycles": 1231,
+      "cycles": 2719,
+      "issue_cycles": 1488
+    },
+    "vmac4s": {
+      "instructions": 3600,
+      "stall_cycles": 0,
+      "cycles": 3600,
+      "issue_cycles": 3600
+    },
+    "writeback": {
+      "instructions": 836,
+      "stall_cycles": 0,
+      "cycles": 836,
+      "issue_cycles": 836
+    },
+    "other": {
+      "instructions": 1628,
+      "stall_cycles": 1,
+      "cycles": 1629,
+      "issue_cycles": 1628
+    }
+  },
+  "issues": {
+    "lvb": 804,
+    "svb": 0,
+    "weight": 720,
+    "bias": 80,
+    "multiplier": 4,
+    "vmac4s": 3600,
+    "input_lw": 1488,
+    "packed_lw": 0,
+    "output_sw": 192,
+    "stack_sw": 0,
+    "all_scalar_loads": 1488,
+    "all_scalar_stores": 592
+  },
+  "cycle_conservation": true,
+  "instruction_conservation": true,
+  "stall_conservation": true,
+  "counter_positions": "conv1_cycles is firmware epv_rd_cycle around the call; active_cycles is idex_valid inside the conv1 ELF range; stall_cycles is ex_stall in that range"
+}

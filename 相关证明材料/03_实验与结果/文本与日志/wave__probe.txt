@@ -1,0 +1,35 @@
+vars_total 542 deltalines 447164 interest 12
+   -&             TOP.epv32_soc.u_core.G_EPV.u_epv.active w=1
+   E!             TOP.epv32_soc.u_core.G_EPV.u_epv.c0_lvb w=1
+   F!             TOP.epv32_soc.u_core.G_EPV.u_epv.c0_svb w=1
+   v              TOP.epv32_soc.u_core.G_EPV.u_epv.i_valid w=1
+   l%             TOP.epv32_soc.u_core.G_EPV.u_epv.mem_ph w=1
+   M$             TOP.epv32_soc.u_core.G_EPV.u_epv.o_busy w=1
+   j%             TOP.epv32_soc.u_core.G_EPV.u_epv.o_done w=1
+   k%             TOP.epv32_soc.u_core.G_EPV.u_epv.o_illegal w=1
+   6              TOP.epv32_soc.u_core.idex_is_epv w=1
+   G              TOP.epv32_soc.u_core.idex_opcode w=7
+   0              TOP.epv32_soc.u_core.idex_valid w=1
+   5%             TOP.epv32_soc.u_core.o_dmem_en w=1
+--- distinct values observed per signal ---
+   TOP.epv32_soc.u_core.G_EPV.u_epv.active        ['0', '1']
+   TOP.epv32_soc.u_core.G_EPV.u_epv.c0_lvb        ['0', '1']
+   TOP.epv32_soc.u_core.G_EPV.u_epv.c0_svb        ['0', '1']
+   TOP.epv32_soc.u_core.G_EPV.u_epv.i_valid       ['0', '1']
+   TOP.epv32_soc.u_core.G_EPV.u_epv.mem_ph        ['0', '1']
+   TOP.epv32_soc.u_core.G_EPV.u_epv.o_busy        ['0', '1']
+   TOP.epv32_soc.u_core.G_EPV.u_epv.o_done        ['0', '1']
+   TOP.epv32_soc.u_core.G_EPV.u_epv.o_illegal     ['0']
+   TOP.epv32_soc.u_core.idex_is_epv               ['0', '1']
+   TOP.epv32_soc.u_core.idex_opcode               ['b0000000', 'b0000011', 'b0001011', 'b0010011', 'b0010111', 'b0100011', 'b0110011', 'b0110111']
+   TOP.epv32_soc.u_core.idex_valid                ['0', '1']
+   TOP.epv32_soc.u_core.o_dmem_en                 ['0', '1']
+--- last 6 samples ---
+  t=6956 {"idex_valid": "1", "idex_is_epv": "0", "idex_opcode": "b0110111", "i_valid": "0", "c0_lvb": "0", "c0_svb": "0", "o_busy": "0", "o_dmem_en": "0", "o_done": "0", "o_illegal": "0", "mem_ph": "0", "active": "0"}
+  t=6957 {"idex_valid": "1", "idex_is_epv": "0", "idex_opcode": "b0110111", "i_valid": "0", "c0_lvb": "0", "c0_svb": "0", "o_busy": "0", "o_dmem_en": "0", "o_done": "0", "o_illegal": "0", "mem_ph": "0", "active": "0"}
+  t=6958 {"idex_valid": "1", "idex_is_epv": "0", "idex_opcode": "b0100011", "i_valid": "0", "c0_lvb": "0", "c0_svb": "0", "o_busy": "0", "o_dmem_en": "0", "o_done": "0", "o_illegal": "0", "mem_ph": "0", "active": "0"}
+  t=6959 {"idex_valid": "1", "idex_is_epv": "0", "idex_opcode": "b0100011", "i_valid": "0", "c0_lvb": "0", "c0_svb": "0", "o_busy": "0", "o_dmem_en": "0", "o_done": "0", "o_illegal": "0", "mem_ph": "0", "active": "0"}
+  t=6960 {"idex_valid": "1", "idex_is_epv": "0", "idex_opcode": "b1101111", "i_valid": "0", "c0_lvb": "0", "c0_svb": "0", "o_busy": "0", "o_dmem_en": "1", "o_done": "0", "o_illegal": "0", "mem_ph": "0", "active": "0"}
+  t=6961 {"idex_valid": "1", "idex_is_epv": "0", "idex_opcode": "b1101111", "i_valid": "0", "c0_lvb": "0", "c0_svb": "0", "o_busy": "0", "o_dmem_en": "1", "o_done": "0", "o_illegal": "0", "mem_ph": "0", "active": "0"}
+--- source ---
+   results/wave/bisect.vcd.gz gz=1

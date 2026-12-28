@@ -1,0 +1,6 @@
+原图 241 张，目标 333 个。
+训练取景 34/333，其中夜间 10/225。
+29/29 项通过。
+exact_bbox RGB、INT8、十分数和预测逐项一致 True
+pixel_training_1p24 RGB、INT8、十分数和预测逐项一致 True
+aerial_region RGB、INT8、十分数和预测逐项一致 True

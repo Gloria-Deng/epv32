@@ -1,0 +1,758 @@
+frame 1/5 M0203_000001
+frame 2/5 M0205_000362
+frame 3/5 M0205_000453
+frame 4/5 M1001_000001
+frame 5/5 M1101_000001
+{
+  "dataset": "uavdt",
+  "frames": 5,
+  "targets": 50,
+  "initialization_seconds": 3.413441599928774,
+  "combos": {
+    "oldloc_oldcls": {
+      "frame_metrics": {
+        "frames": 5,
+        "locator_found": 3,
+        "legacy_reported_vehicle": 2,
+        "reported_vehicle": 2,
+        "no_box_reported_vehicle": 0,
+        "not_located": 2,
+        "vehicle_unconfirmed": 1,
+        "car": 1,
+        "truck": 1
+      },
+      "target_metrics": {
+        "targets": 50,
+        "with_suitable_candidate": 13,
+        "selected": 2,
+        "selected_and_correct": 1,
+        "selected_another": 23,
+        "returned_full_image": 12
+      },
+      "by_group": {
+        "source": {
+          "uavdt": {
+            "targets": 50,
+            "with_suitable_candidate": 13,
+            "selected": 2,
+            "selected_and_correct": 1,
+            "selected_another": 23,
+            "returned_full_image": 12
+          }
+        },
+        "group": {
+          "M0203": {
+            "targets": 3,
+            "with_suitable_candidate": 0,
+            "selected": 0,
+            "selected_and_correct": 0,
+            "selected_another": 0,
+            "returned_full_image": 3
+          },
+          "M0205": {
+            "targets": 16,
+            "with_suitable_candidate": 3,
+            "selected": 1,
+            "selected_and_correct": 1,
+            "selected_another": 6,
+            "returned_full_image": 9
+          },
+          "M1001": {
+            "targets": 13,
+            "with_suitable_candidate": 1,
+            "selected": 0,
+            "selected_and_correct": 0,
+            "selected_another": 0,
+            "returned_full_image": 0
+          },
+          "M1101": {
+            "targets": 18,
+            "with_suitable_candidate": 9,
+            "selected": 1,
+            "selected_and_correct": 0,
+            "selected_another": 17,
+            "returned_full_image": 0
+          }
+        }
+      },
+      "timing_ms": {
+        "first/all": {
+          "samples": 5,
+          "input_ready_ms": {
+            "median": 16.729299910366535,
+            "p95": 17.6941400161013
+          },
+          "local_total_ms": {
+            "median": 17.077500000596046,
+            "p95": 18.126860028132796
+          },
+          "classifier_ms": {
+            "median": 0.4241999704390764,
+            "p95": 0.5240800557658076
+          },
+          "locate_ms": {
+            "median": 8.538000052794814,
+            "p95": 10.548259993083775
+          },
+          "crop_ms": {
+            "median": 0.36209996324032545,
+            "p95": 0.4773200023919344
+          },
+          "quantize_ms": {
+            "median": 0.05689996760338545,
+            "p95": 0.11055995710194111
+          }
+        },
+        "first/uavdt": {
+          "samples": 5,
+          "input_ready_ms": {
+            "median": 16.729299910366535,
+            "p95": 17.6941400161013
+          },
+          "local_total_ms": {
+            "median": 17.077500000596046,
+            "p95": 18.126860028132796
+          },
+          "classifier_ms": {
+            "median": 0.4241999704390764,
+            "p95": 0.5240800557658076
+          },
+          "locate_ms": {
+            "median": 8.538000052794814,
+            "p95": 10.548259993083775
+          },
+          "crop_ms": {
+            "median": 0.36209996324032545,
+            "p95": 0.4773200023919344
+          },
+          "quantize_ms": {
+            "median": 0.05689996760338545,
+            "p95": 0.11055995710194111
+          }
+        },
+        "duplicate/all": {
+          "samples": 5,
+          "input_ready_ms": {
+            "median": 9.196499944664538,
+            "p95": 9.833320020698011
+          },
+          "local_total_ms": {
+            "median": 9.552699979394674,
+            "p95": 10.296579985879362
+          },
+          "classifier_ms": {
+            "median": 0.5051000043749809,
+            "p95": 0.7871800102293491
+          },
+          "locate_ms": {
+            "median": 8.526300080120564,
+            "p95": 9.173039998859167
+          },
+          "crop_ms": {
+            "median": 0.34449994564056396,
+            "p95": 0.495939957909286
+          },
+          "quantize_ms": {
+            "median": 0.059999991208314896,
+            "p95": 0.07988002616912127
+          }
+        },
+        "duplicate/uavdt": {
+          "samples": 5,
+          "input_ready_ms": {
+            "median": 9.196499944664538,
+            "p95": 9.833320020698011
+          },
+          "local_total_ms": {
+            "median": 9.552699979394674,
+            "p95": 10.296579985879362
+          },
+          "classifier_ms": {
+            "median": 0.5051000043749809,
+            "p95": 0.7871800102293491
+          },
+          "locate_ms": {
+            "median": 8.526300080120564,
+            "p95": 9.173039998859167
+          },
+          "crop_ms": {
+            "median": 0.34449994564056396,
+            "p95": 0.495939957909286
+          },
+          "quantize_ms": {
+            "median": 0.059999991208314896,
+            "p95": 0.07988002616912127
+          }
+        }
+      },
+      "annotated_frame_metrics": {
+        "frames": 5,
+        "legacy_reported_vehicle": 2,
+        "reported_vehicle": 2,
+        "missed_annotated_frames": 3,
+        "unlocated_annotated_frames": 2
+      }
+    },
+    "newloc_oldcls": {
+      "frame_metrics": {
+        "frames": 5,
+        "locator_found": 3,
+        "legacy_reported_vehicle": 3,
+        "reported_vehicle": 3,
+        "no_box_reported_vehicle": 0,
+        "not_located": 2,
+        "vehicle_unconfirmed": 0,
+        "car": 2,
+        "truck": 1
+      },
+      "target_metrics": {
+        "targets": 50,
+        "with_suitable_candidate": 24,
+        "selected": 3,
+        "selected_and_correct": 2,
+        "selected_another": 35,
+        "returned_full_image": 12
+      },
+      "by_group": {
+        "source": {
+          "uavdt": {
+            "targets": 50,
+            "with_suitable_candidate": 24,
+            "selected": 3,
+            "selected_and_correct": 2,
+            "selected_another": 35,
+            "returned_full_image": 12
+          }
+        },
+        "group": {
+          "M0203": {
+            "targets": 3,
+            "with_suitable_candidate": 0,
+            "selected": 0,
+            "selected_and_correct": 0,
+            "selected_another": 0,
+            "returned_full_image": 3
+          },
+          "M0205": {
+            "targets": 16,
+            "with_suitable_candidate": 6,
+            "selected": 1,
+            "selected_and_correct": 1,
+            "selected_another": 6,
+            "returned_full_image": 9
+          },
+          "M1001": {
+            "targets": 13,
+            "with_suitable_candidate": 6,
+            "selected": 1,
+            "selected_and_correct": 0,
+            "selected_another": 12,
+            "returned_full_image": 0
+          },
+          "M1101": {
+            "targets": 18,
+            "with_suitable_candidate": 12,
+            "selected": 1,
+            "selected_and_correct": 1,
+            "selected_another": 17,
+            "returned_full_image": 0
+          }
+        }
+      },
+      "timing_ms": {
+        "first/all": {
+          "samples": 5,
+          "input_ready_ms": {
+            "median": 15.44129999820143,
+            "p95": 20.690139988437295
+          },
+          "local_total_ms": {
+            "median": 15.885200002230704,
+            "p95": 25.43662004172802
+          },
+          "classifier_ms": {
+            "median": 0.5134000675752759,
+            "p95": 4.746480053290724
+          },
+          "locate_ms": {
+            "median": 8.35609994828701,
+            "p95": 9.428340010344982
+          },
+          "crop_ms": {
+            "median": 0.49999996554106474,
+            "p95": 0.5962199065834284
+          },
+          "quantize_ms": {
+            "median": 0.06870005745440722,
+            "p95": 0.09757995139807463
+          }
+        },
+        "first/uavdt": {
+          "samples": 5,
+          "input_ready_ms": {
+            "median": 15.44129999820143,
+            "p95": 20.690139988437295
+          },
+          "local_total_ms": {
+            "median": 15.885200002230704,
+            "p95": 25.43662004172802
+          },
+          "classifier_ms": {
+            "median": 0.5134000675752759,
+            "p95": 4.746480053290724
+          },
+          "locate_ms": {
+            "median": 8.35609994828701,
+            "p95": 9.428340010344982
+          },
+          "crop_ms": {
+            "median": 0.49999996554106474,
+            "p95": 0.5962199065834284
+          },
+          "quantize_ms": {
+            "median": 0.06870005745440722,
+            "p95": 0.09757995139807463
+          }
+        },
+        "duplicate/all": {
+          "samples": 5,
+          "input_ready_ms": {
+            "median": 9.359799907542765,
+            "p95": 9.713999996893108
+          },
+          "local_total_ms": {
+            "median": 9.794599958695471,
+            "p95": 10.128699988126755
+          },
+          "classifier_ms": {
+            "median": 0.4216000670567155,
+            "p95": 0.4337400430813432
+          },
+          "locate_ms": {
+            "median": 8.88229999691248,
+            "p95": 8.971559954807162
+          },
+          "crop_ms": {
+            "median": 0.4331000382080674,
+            "p95": 0.5338400369510055
+          },
+          "quantize_ms": {
+            "median": 0.05089992191642523,
+            "p95": 0.05404003895819187
+          }
+        },
+        "duplicate/uavdt": {
+          "samples": 5,
+          "input_ready_ms": {
+            "median": 9.359799907542765,
+            "p95": 9.713999996893108
+          },
+          "local_total_ms": {
+            "median": 9.794599958695471,
+            "p95": 10.128699988126755
+          },
+          "classifier_ms": {
+            "median": 0.4216000670567155,
+            "p95": 0.4337400430813432
+          },
+          "locate_ms": {
+            "median": 8.88229999691248,
+            "p95": 8.971559954807162
+          },
+          "crop_ms": {
+            "median": 0.4331000382080674,
+            "p95": 0.5338400369510055
+          },
+          "quantize_ms": {
+            "median": 0.05089992191642523,
+            "p95": 0.05404003895819187
+          }
+        }
+      },
+      "annotated_frame_metrics": {
+        "frames": 5,
+        "legacy_reported_vehicle": 3,
+        "reported_vehicle": 3,
+        "missed_annotated_frames": 2,
+        "unlocated_annotated_frames": 2
+      }
+    },
+    "oldloc_newcls": {
+      "frame_metrics": {
+        "frames": 5,
+        "locator_found": 3,
+        "legacy_reported_vehicle": 3,
+        "reported_vehicle": 3,
+        "no_box_reported_vehicle": 0,
+        "not_located": 2,
+        "vehicle_unconfirmed": 0,
+        "car": 2,
+        "truck": 1
+      },
+      "target_metrics": {
+        "targets": 50,
+        "with_suitable_candidate": 13,
+        "selected": 2,
+        "selected_and_correct": 2,
+        "selected_another": 23,
+        "returned_full_image": 12
+      },
+      "by_group": {
+        "source": {
+          "uavdt": {
+            "targets": 50,
+            "with_suitable_candidate": 13,
+            "selected": 2,
+            "selected_and_correct": 2,
+            "selected_another": 23,
+            "returned_full_image": 12
+          }
+        },
+        "group": {
+          "M0203": {
+            "targets": 3,
+            "with_suitable_candidate": 0,
+            "selected": 0,
+            "selected_and_correct": 0,
+            "selected_another": 0,
+            "returned_full_image": 3
+          },
+          "M0205": {
+            "targets": 16,
+            "with_suitable_candidate": 3,
+            "selected": 1,
+            "selected_and_correct": 1,
+            "selected_another": 6,
+            "returned_full_image": 9
+          },
+          "M1001": {
+            "targets": 13,
+            "with_suitable_candidate": 1,
+            "selected": 0,
+            "selected_and_correct": 0,
+            "selected_another": 0,
+            "returned_full_image": 0
+          },
+          "M1101": {
+            "targets": 18,
+            "with_suitable_candidate": 9,
+            "selected": 1,
+            "selected_and_correct": 1,
+            "selected_another": 17,
+            "returned_full_image": 0
+          }
+        }
+      },
+      "timing_ms": {
+        "first/all": {
+          "samples": 5,
+          "input_ready_ms": {
+            "median": 15.731499996036291,
+            "p95": 17.9215399781242
+          },
+          "local_total_ms": {
+            "median": 16.29790000151843,
+            "p95": 18.940839916467667
+          },
+          "classifier_ms": {
+            "median": 0.8758999174460769,
+            "p95": 1.4724200125783682
+          },
+          "locate_ms": {
+            "median": 8.430999936535954,
+            "p95": 9.530899999663234
+          },
+          "crop_ms": {
+            "median": 0.3424000460654497,
+            "p95": 0.568740046583116
+          },
+          "quantize_ms": {
+            "median": 0.08579995483160019,
+            "p95": 0.09893996175378561
+          }
+        },
+        "first/uavdt": {
+          "samples": 5,
+          "input_ready_ms": {
+            "median": 15.731499996036291,
+            "p95": 17.9215399781242
+          },
+          "local_total_ms": {
+            "median": 16.29790000151843,
+            "p95": 18.940839916467667
+          },
+          "classifier_ms": {
+            "median": 0.8758999174460769,
+            "p95": 1.4724200125783682
+          },
+          "locate_ms": {
+            "median": 8.430999936535954,
+            "p95": 9.530899999663234
+          },
+          "crop_ms": {
+            "median": 0.3424000460654497,
+            "p95": 0.568740046583116
+          },
+          "quantize_ms": {
+            "median": 0.08579995483160019,
+            "p95": 0.09893996175378561
+          }
+        },
+        "duplicate/all": {
+          "samples": 5,
+          "input_ready_ms": {
+            "median": 9.06599999871105,
+            "p95": 10.083720088005066
+          },
+          "local_total_ms": {
+            "median": 9.652100037783384,
+            "p95": 10.902020009234548
+          },
+          "classifier_ms": {
+            "median": 0.6006999174132943,
+            "p95": 1.5272399410605428
+          },
+          "locate_ms": {
+            "median": 8.426600019447505,
+            "p95": 9.831020003184676
+          },
+          "crop_ms": {
+            "median": 0.34520006738603115,
+            "p95": 0.37055995780974627
+          },
+          "quantize_ms": {
+            "median": 0.050600036047399044,
+            "p95": 0.11587997432798146
+          }
+        },
+        "duplicate/uavdt": {
+          "samples": 5,
+          "input_ready_ms": {
+            "median": 9.06599999871105,
+            "p95": 10.083720088005066
+          },
+          "local_total_ms": {
+            "median": 9.652100037783384,
+            "p95": 10.902020009234548
+          },
+          "classifier_ms": {
+            "median": 0.6006999174132943,
+            "p95": 1.5272399410605428
+          },
+          "locate_ms": {
+            "median": 8.426600019447505,
+            "p95": 9.831020003184676
+          },
+          "crop_ms": {
+            "median": 0.34520006738603115,
+            "p95": 0.37055995780974627
+          },
+          "quantize_ms": {
+            "median": 0.050600036047399044,
+            "p95": 0.11587997432798146
+          }
+        }
+      },
+      "annotated_frame_metrics": {
+        "frames": 5,
+        "legacy_reported_vehicle": 3,
+        "reported_vehicle": 3,
+        "missed_annotated_frames": 2,
+        "unlocated_annotated_frames": 2
+      }
+    },
+    "newloc_newcls": {
+      "frame_metrics": {
+        "frames": 5,
+        "locator_found": 3,
+        "legacy_reported_vehicle": 3,
+        "reported_vehicle": 3,
+        "no_box_reported_vehicle": 0,
+        "not_located": 2,
+        "vehicle_unconfirmed": 0,
+        "car": 2,
+        "truck": 1
+      },
+      "target_metrics": {
+        "targets": 50,
+        "with_suitable_candidate": 24,
+        "selected": 3,
+        "selected_and_correct": 2,
+        "selected_another": 35,
+        "returned_full_image": 12
+      },
+      "by_group": {
+        "source": {
+          "uavdt": {
+            "targets": 50,
+            "with_suitable_candidate": 24,
+            "selected": 3,
+            "selected_and_correct": 2,
+            "selected_another": 35,
+            "returned_full_image": 12
+          }
+        },
+        "group": {
+          "M0203": {
+            "targets": 3,
+            "with_suitable_candidate": 0,
+            "selected": 0,
+            "selected_and_correct": 0,
+            "selected_another": 0,
+            "returned_full_image": 3
+          },
+          "M0205": {
+            "targets": 16,
+            "with_suitable_candidate": 6,
+            "selected": 1,
+            "selected_and_correct": 1,
+            "selected_another": 6,
+            "returned_full_image": 9
+          },
+          "M1001": {
+            "targets": 13,
+            "with_suitable_candidate": 6,
+            "selected": 1,
+            "selected_and_correct": 0,
+            "selected_another": 12,
+            "returned_full_image": 0
+          },
+          "M1101": {
+            "targets": 18,
+            "with_suitable_candidate": 12,
+            "selected": 1,
+            "selected_and_correct": 1,
+            "selected_another": 17,
+            "returned_full_image": 0
+          }
+        }
+      },
+      "timing_ms": {
+        "first/all": {
+          "samples": 5,
+          "input_ready_ms": {
+            "median": 16.0919000627473,
+            "p95": 16.264419979415834
+          },
+          "local_total_ms": {
+            "median": 16.671800054609776,
+            "p95": 17.181099951267242
+          },
+          "classifier_ms": {
+            "median": 0.5843000253662467,
+            "p95": 1.005419995635748
+          },
+          "locate_ms": {
+            "median": 8.659499930217862,
+            "p95": 9.246960002928972
+          },
+          "crop_ms": {
+            "median": 0.3963999915868044,
+            "p95": 0.5161400185897946
+          },
+          "quantize_ms": {
+            "median": 0.04980002995580435,
+            "p95": 0.09655996691435575
+          }
+        },
+        "first/uavdt": {
+          "samples": 5,
+          "input_ready_ms": {
+            "median": 16.0919000627473,
+            "p95": 16.264419979415834
+          },
+          "local_total_ms": {
+            "median": 16.671800054609776,
+            "p95": 17.181099951267242
+          },
+          "classifier_ms": {
+            "median": 0.5843000253662467,
+            "p95": 1.005419995635748
+          },
+          "locate_ms": {
+            "median": 8.659499930217862,
+            "p95": 9.246960002928972
+          },
+          "crop_ms": {
+            "median": 0.3963999915868044,
+            "p95": 0.5161400185897946
+          },
+          "quantize_ms": {
+            "median": 0.04980002995580435,
+            "p95": 0.09655996691435575
+          }
+        },
+        "duplicate/all": {
+          "samples": 5,
+          "input_ready_ms": {
+            "median": 8.724399958737195,
+            "p95": 9.381059953011572
+          },
+          "local_total_ms": {
+            "median": 9.518099948763847,
+            "p95": 10.118699935264885
+          },
+          "classifier_ms": {
+            "median": 0.6356999510899186,
+            "p95": 0.8168600033968687
+          },
+          "locate_ms": {
+            "median": 8.157899952493608,
+            "p95": 8.440000051632524
+          },
+          "crop_ms": {
+            "median": 0.372899929061532,
+            "p95": 0.9966600220650433
+          },
+          "quantize_ms": {
+            "median": 0.045599997974932194,
+            "p95": 0.09826000314205884
+          }
+        },
+        "duplicate/uavdt": {
+          "samples": 5,
+          "input_ready_ms": {
+            "median": 8.724399958737195,
+            "p95": 9.381059953011572
+          },
+          "local_total_ms": {
+            "median": 9.518099948763847,
+            "p95": 10.118699935264885
+          },
+          "classifier_ms": {
+            "median": 0.6356999510899186,
+            "p95": 0.8168600033968687
+          },
+          "locate_ms": {
+            "median": 8.157899952493608,
+            "p95": 8.440000051632524
+          },
+          "crop_ms": {
+            "median": 0.372899929061532,
+            "p95": 0.9966600220650433
+          },
+          "quantize_ms": {
+            "median": 0.045599997974932194,
+            "p95": 0.09826000314205884
+          }
+        }
+      },
+      "annotated_frame_metrics": {
+        "frames": 5,
+        "legacy_reported_vehicle": 3,
+        "reported_vehicle": 3,
+        "missed_annotated_frames": 2,
+        "unlocated_annotated_frames": 2
+      }
+    }
+  },
+  "score_columns": "formal ten-class base scores; road_small prediction is separate",
+  "timing_scope": "Actual RoadPreparation.prepare plus local integer classifier. First and duplicate are separate calls; no stage is subtracted. Model initialization excluded.",
+  "models": {
+    "old_locator_sha256": "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d",
+    "new_locator_sha256": "bb821407a85282d42be05e162c12d4142571068f423f42d8501d305dce9136f8",
+    "old_classifier_sha256": "442c23ab4becdb48a8fe67fa1dd6f38236621e5b6a9566e91544c2428916ef7c",
+    "new_classifier": "road_small",
+    "new_classifier_sha256": "956098dd8c9d64896a5e66fb870bcbb858dcee82290314f0b39c516ac282859e"
+  }
+}

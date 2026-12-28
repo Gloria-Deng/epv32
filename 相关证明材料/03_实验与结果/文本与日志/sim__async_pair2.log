@@ -1,0 +1,4 @@
+VERDICT=PASS code=0 cycles=4680 retired=3355 uart='EPV-SELFTEST begin\r\nEPV-SELFTEST fails=0\r\n'
+RESULT=results\sim\epv_selftest_memsync0.json
+COMPLIANCE rv32ui: 5/5 PASS  all_pass=True  -> results\compliance\rv32ui_memsync0.json
+ADONE

@@ -1,0 +1,15 @@
+speech MHz 30.30303
+single 4890 3668
+speaker counts 256 250 overlap 0
+Prepared validation replay: 1000 negative clips, 192 targets, 1447.91 s
+validation {'split': 'validation', 'strong': 72, 'windows': 5788, 'targets': 192, 'hits': 65, 'misses': 127, 'clean': 35, 'mixed': 30, 'false': 3, 'extra': 0, 'negative_seconds': 1088.558, 'p50_ms': 408.0, 'p95_ms': 946.5999999999999} challenger {'split': 'validation', 'strong': 64, 'windows': 5788, 'targets': 192, 'hits': 73, 'misses': 119, 'clean': 39, 'mixed': 34, 'false': 3, 'extra': 0, 'negative_seconds': 1088.558, 'p50_ms': 351.0, 'p95_ms': 918.7999999999998}
+Prepared test replay: 1800 negative clips, 192 targets, 2329.18 s
+different from recorded board windows 0
+     split  strong  windows  targets  hits  misses  clean  mixed  false  extra  negative_seconds  p50_ms  p95_ms
+validation      72     5788      192    65     127     35     30      3      0          1088.558   408.0  946.60
+validation      64     5788      192    73     119     39     34      3      0          1088.558   351.0  918.80
+validation      68     5788      192    70     122     37     33      3      0          1088.558   400.5  921.35
+validation      76     5788      192    63     129     35     28      2      0          1088.558   410.0 1066.20
+validation      80     5788      192    62     130     34     28      2      0          1088.558   393.5  949.90
+      test      72     9313      192    68     124     40     28      6      0          1968.694   393.0  879.30
+      test      64     9313      192    75     117     44     31     11      1          1968.694   404.0  917.30

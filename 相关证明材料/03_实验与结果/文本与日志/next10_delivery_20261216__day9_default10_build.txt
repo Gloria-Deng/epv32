@@ -1,0 +1,40 @@
+AutoTile: conv1=vmac16+ReLU, conv2=vmac16+ReLU
+Convolution: conv1=wide_rgb-4x4-opt-in, conv2=wide-6x3
+platform.c: In function '_exit':
+platform.c:72:42: warning: 'noreturn' function does return
+   72 | void   _exit(int code) { epv_exit(code); }
+      |                                          ^
+E:/msys64/ucrt64/bin/../lib/gcc/riscv64-unknown-elf/16.1.0/../../../../riscv64-unknown-elf/bin/ld.exe: warning: firmware.elf has a LOAD segment with RWX permissions
+Firmware loaded into BRAM image: 33152 bytes
+KWS_EXPORT_OK top1_small=11/16 weights=1760
+platform.c: In function '_exit':
+platform.c:72:42: warning: 'noreturn' function does return
+   72 | void   _exit(int code) { epv_exit(code); }
+      |                                          ^
+E:/msys64/ucrt64/bin/../lib/gcc/riscv64-unknown-elf/16.1.0/../../../../riscv64-unknown-elf/bin/ld.exe: warning: firmware.elf has a LOAD segment with RWX permissions
+Firmware loaded into BRAM image: 21644 bytes
+AutoTile: conv1=vmac16+ReLU, conv2=vmac16+ReLU
+Convolution: conv1=sliding, conv2=sliding
+platform.c: In function '_exit':
+platform.c:72:42: warning: 'noreturn' function does return
+   72 | void   _exit(int code) { epv_exit(code); }
+      |                                          ^
+E:/msys64/ucrt64/bin/../lib/gcc/riscv64-unknown-elf/16.1.0/../../../../riscv64-unknown-elf/bin/ld.exe: warning: firmware.elf has a LOAD segment with RWX permissions
+Firmware loaded into BRAM image: 28496 bytes
+KWS_EXPORT_OK top1_small=6/16 weights=1760
+platform.c: In function '_exit':
+platform.c:72:42: warning: 'noreturn' function does return
+   72 | void   _exit(int code) { epv_exit(code); }
+      |                                          ^
+E:/msys64/ucrt64/bin/../lib/gcc/riscv64-unknown-elf/16.1.0/../../../../riscv64-unknown-elf/bin/ld.exe: warning: firmware.elf has a LOAD segment with RWX permissions
+Firmware loaded into BRAM image: 25789 bytes
+E:\codexproject\epv32_20vrf_next10\day9_default10\shared\src\platform.c: In function '_exit':
+E:\codexproject\epv32_20vrf_next10\day9_default10\shared\src\platform.c:72:42: warning: 'noreturn' function does return
+   72 | void   _exit(int code) { epv_exit(code); }
+      |                                          ^
+E:/msys64/ucrt64/bin/../lib/gcc/riscv64-unknown-elf/16.1.0/../../../../riscv64-unknown-elf/bin/ld.exe: warning: E:\codexproject\epv32_20vrf_next10\day9_default10\shared\resident.elf has a LOAD segment with RWX permissions
+RAM: 49,152 bytes
+Firmware image: 23,036 bytes
+Static memory including zero-initialized data and alignment: 29,132 bytes
+Host input area: 512 bytes
+Available stack: 19,508 bytes

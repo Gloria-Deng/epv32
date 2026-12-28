@@ -1,0 +1,25 @@
+{
+  "correlations": {
+    "aerial_region": {
+      "correct_vs_downsample_mae": 0.2605106476629533,
+      "correct_vs_short_side_12": 0.18588079593509696,
+      "correct_vs_car_truck_margin": 0.18148929656021948
+    },
+    "aspect_preserve_exact": {
+      "correct_vs_downsample_mae": 0.16882112700780466,
+      "correct_vs_short_side_12": -0.06153531970353983,
+      "correct_vs_car_truck_margin": 0.10700752156308962
+    },
+    "exact_bbox": {
+      "correct_vs_downsample_mae": 0.246522652884471,
+      "correct_vs_short_side_12": -0.11888673910224906,
+      "correct_vs_car_truck_margin": 0.11217657139748109
+    },
+    "pixel_training_1p24": {
+      "correct_vs_downsample_mae": 0.2649541990213601,
+      "correct_vs_short_side_12": 0.029998574412445474,
+      "correct_vs_car_truck_margin": 0.1148204692732276
+    }
+  },
+  "note": "Correlations are descriptive on 333 targets and do not establish causation. Crop semantics and context change together with geometry."
+}

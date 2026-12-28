@@ -1,0 +1,962 @@
+dataset,model,source,group,photo,frame,track,label,mode,center,coverage,target_supported,previous_prediction,candidate_prediction
+previous,night_truck_jittered,TrafficNight,20231028,DJI_20231028204721_0004_V.JPG,,,1,auto,1,0.944533,,9,1
+previous,night_truck_jittered,TrafficNight,20231028,DJI_20231028204721_0004_V.JPG,,,9,auto,0,0.0,,9,1
+previous,night_truck_jittered,TrafficNight,20231028,DJI_20231028204945_0076_V.JPG,,,1,auto,1,0.981108,,9,1
+previous,night_truck_jittered,TrafficNight,20231028,DJI_20231028205033_0100_V.JPG,,,1,auto,0,0.0,,9,1
+previous,night_truck_jittered,TrafficNight,20231028,DJI_20231028205121_0124_V.JPG,,,1,auto,1,0.767262,,9,1
+previous,night_truck_jittered,TrafficNight,20231028,DJI_20231028205121_0124_V.JPG,,,9,auto,0,0.0,,9,1
+previous,night_truck_jittered,TrafficNight,20231028,DJI_20231028210727_0025_V.JPG,,,1,auto,1,0.847564,,9,1
+previous,night_truck_jittered,TrafficNight,20231028,DJI_20231028210727_0025_V.JPG,,,9,auto,0,0.0,,9,1
+previous,night_truck_jittered,TrafficNight,20231028,DJI_20231028210751_0037_V.JPG,,,1,auto,1,0.659536,,9,1
+previous,night_truck_jittered,TrafficNight,20231028,DJI_20231028210751_0037_V.JPG,,,9,auto,0,0.0,,9,1
+previous,night_truck_jittered,TrafficNight,20231028,DJI_20231028210927_0085_V.JPG,,,1,auto,1,0.907294,,9,1
+previous,night_truck_jittered,TrafficNight,20231028,DJI_20231028212114_0410_V.JPG,,,1,auto,0,0.0,,9,1
+previous,night_truck_jittered,TrafficNight,20231031,DJI_20231031220414_0029_V.JPG,,,1,auto,0,0.0,,3,5
+previous,night_truck_jittered,TrafficNight,20231031,DJI_20231031220532_0068_V.JPG,,,1,auto,0,0.0,,9,1
+previous,night_truck_jittered,TrafficNight,20231031,DJI_20231031220734_0129_V.JPG,,,1,auto,1,0.998711,,9,1
+previous,night_truck_jittered,TrafficNight,20231031,DJI_20231031220734_0129_V.JPG,,,9,auto,0,0.0,,9,1
+previous,night_truck_jittered,TrafficNight,20231031,DJI_20231031222125_0182_V.JPG,,,1,auto,1,0.911894,,9,1
+previous,night_truck_jittered,TrafficNight,20231031,DJI_20231031222641_0287_V.JPG,,,1,auto,1,0.769671,,3,5
+previous,night_truck_jittered,TrafficNight,20231031,DJI_20231031222921_0356_V.JPG,,,1,auto,0,0.0,,7,3
+previous,night_truck_jittered,TrafficNight,20231031,DJI_20231031222921_0356_V.JPG,,,9,auto,0,0.0,,7,3
+previous,night_truck_jittered,TrafficNight,20231031,DJI_20231031223019_0385_V.JPG,,,1,auto,0,0.0,,4,3
+previous,night_truck_jittered,TrafficNight,20231102,DJI_20231102195316_0183_V.JPG,,,1,auto,0,0.0,,1,9
+previous,night_truck_jittered,TrafficNight,20231102,DJI_20231102195316_0183_V.JPG,,,9,auto,1,0.941647,,1,9
+previous,night_truck_jittered,TrafficNight,20231102,DJI_20231102195344_0197_V.JPG,,,1,auto,0,0.0,,1,9
+previous,night_truck_jittered,TrafficNight,20231102,DJI_20231102195344_0197_V.JPG,,,9,auto,1,0.941748,,1,9
+previous,night_truck_jittered,TrafficNight,20231102,DJI_20231102195530_0250_V.JPG,,,1,auto,0,0.0,,1,9
+previous,night_truck_jittered,TrafficNight,20231102,DJI_20231102195530_0250_V.JPG,,,9,auto,1,0.84788,,1,9
+previous,night_truck_jittered,TrafficNight,20231102,DJI_20231102195941_0364_V.JPG,,,1,auto,1,0.776305,,9,1
+previous,night_truck_jittered,TrafficNight,20231102,DJI_20231102195941_0364_V.JPG,,,9,auto,0,0.0,,9,1
+previous,night_truck_jittered,TrafficNight,20231102,DJI_20231102200053_0400_V.JPG,,,1,auto,0,0.0,,9,5
+previous,night_truck_jittered,TrafficNight,20231102,DJI_20231102200053_0400_V.JPG,,,9,auto,0,0.0,,9,5
+previous,night_truck_jittered,TrafficNight,20231102,DJI_20231102200221_0444_V.JPG,,,1,auto,0,0.0,,9,1
+previous,night_truck_jittered,TrafficNight,20231102,DJI_20231102200221_0444_V.JPG,,,9,auto,0,0.0,,9,1
+previous,night_truck_jittered,UAVDT,M0205,M0205_000010.jpg,,9,1,auto,1,0.908094,,1,0
+previous,night_truck_jittered,UAVDT,M0205,M0205_000010.jpg,,12,1,auto,0,0.0,,1,0
+previous,night_truck_jittered,UAVDT,M0205,M0205_000646.jpg,,5,1,auto,1,0.850735,,1,9
+previous,night_truck_jittered,UAVDT,M0205,M0205_000646.jpg,,26,1,auto,0,0.0,,1,9
+previous,night_truck_jittered,UAVDT,M0205,M0205_000006.jpg,,10,1,auto,0,0.0,,1,0
+previous,night_truck_jittered,UAVDT,M1001,M1001_001427.jpg,,28,1,auto,1,0.672389,,1,9
+previous,night_truck_jittered,UAVDT,M1007,M1007_000659.jpg,,13,1,auto,1,0.575557,,9,3
+previous,night_truck_jittered,UAVDT,M1007,M1007_000444.jpg,,40,1,auto,0,0.0,,9,1
+previous,night_truck_jittered,UAVDT,M1101,M1101_000132.jpg,,38,1,auto,1,0.8641,,4,1
+previous,night_truck_jittered,UAVDT,M1101,M1101_000656.jpg,,18,1,auto,0,0.0,,9,1
+previous,night_truck_jittered,Iraq UAV,DJI_0006,DJI_0006-15_jpg.rf.dab7e149a80f52ea2e67578b9a586811.jpg,,,1,auto,1,0.385242,,3,5
+previous,night_truck_jittered,Iraq UAV,DJI_0014,DJI_0014-09_jpg.rf.4a9ff8604828fec948a133615b7be045.jpg,,,1,auto,1,0.441033,,4,5
+previous,night_truck_jittered,Iraq UAV,DJI_0014,DJI_0014-39_jpg.rf.416682520ac85782e3ae4362424e7f2c.jpg,,,1,auto,1,0.225274,,3,5
+previous,night_truck_jittered,Iraq UAV,video_2022-10-07_11-44-22,video_2022-10-07_11-44-22-047_jpg.rf.8ee1d8da673df7a78cb6e7c9a1063362.jpg,,,9,auto,1,0.365594,,4,5
+previous,night_truck_jittered,VisDrone daylight,uav0000370_00001_v,uav0000370_00001_v_0000133.jpg,,3,9,auto,1,0.724301,,1,9
+previous,night_truck_jittered,DroneVehicle RGB,frames_06400,06492.jpg,,,1,auto,0,0.0,,9,1
+previous,night_truck_jittered,DroneVehicle RGB,frames_00000,00061.jpg,,,1,auto,0,0.0,,9,1
+previous,night_truck_jittered,DroneVehicle RGB,frames_08600,08675.jpg,,,1,auto,1,0.757841,,9,1
+previous,night_truck_jittered,DroneVehicle RGB,frames_07800,07852.jpg,,,1,auto,0,0.0,,9,1
+previous,night_truck_jittered,DroneVehicle RGB,frames_02700,02769.jpg,,,1,auto,1,0.994519,,1,9
+previous,night_truck_jittered,DroneVehicle RGB,frames_07700,07705.jpg,,,9,auto,0,0.0,,9,1
+previous,night_truck_jittered,DroneVehicle RGB,frames_05200,05263.jpg,,,9,auto,0,0.0,,9,1
+previous,night_truck_jittered,DroneVehicle RGB,frames_04100,04150.jpg,,,9,auto,0,0.0,,9,5
+previous,night_truck_jittered,DroneVehicle RGB,frames_02100,02179.jpg,,,9,auto,1,0.463714,,3,5
+previous,night_truck_jittered,DroneVehicle RGB,frames_06200,06202.jpg,,,9,auto,0,0.0,,9,1
+previous,night_truck_jittered,DroneVehicle RGB,frames_04500,04563.jpg,,,9,auto,1,0.957404,,4,9
+previous,night_truck_jittered,DroneVehicle RGB,frames_01200,01200.jpg,,,9,auto,0,0.0,,2,9
+previous,night_truck_jittered,DroneVehicle RGB,frames_05900,05938.jpg,,,9,auto,1,0.909788,,3,5
+previous,night_truck_jittered,DroneVehicle RGB,frames_08900,08946.jpg,,,9,auto,0,0.0,,9,1
+previous,night_truck_jittered,DroneVehicle RGB,frames_05200,05271.jpg,,,9,auto,0,0.0,,1,9
+previous,night_truck_jittered,DroneVehicle RGB,frames_06600,06671.jpg,,,9,auto,0,0.0,,9,1
+previous,night_truck_jittered,DroneVehicle RGB,frames_04300,04343.jpg,,,9,auto,0,0.0,,9,1
+previous,night_truck_jittered,DroneVehicle RGB,frames_02500,02597.jpg,,,9,auto,1,0.844136,,9,1
+previous,night_truck_jittered,DroneVehicle RGB,frames_07100,07149.jpg,,,9,auto,0,0.0,,1,0
+previous,night_truck_jittered,DroneVehicle RGB,frames_08700,08746.jpg,,,9,auto,0,0.0,,9,1
+previous,night_truck_jittered,DroneVehicle RGB,frames_07000,07015.jpg,,,9,auto,0,0.0,,9,1
+previous,night_truck_jittered,VisDrone MOT fresh,uav0000268_05773_v,uav0000268_05773_v_0000084.jpg,,5,1,auto,0,0.0,,1,9
+previous,night_truck_jittered,VisDrone MOT fresh,uav0000278_00001_v,uav0000278_00001_v_0000890.jpg,,76,1,auto,1,0.813451,,1,9
+previous,night_truck_jittered,TrafficNight,20231028,DJI_20231028204721_0004_V.JPG,,,9,requested,0,0.0,0,9,1
+previous,night_truck_jittered,TrafficNight,20231028,DJI_20231028204945_0076_V.JPG,,,1,requested,1,0.981108,1,9,1
+previous,night_truck_jittered,TrafficNight,20231028,DJI_20231028205033_0100_V.JPG,,,1,requested,0,0.0,1,9,1
+previous,night_truck_jittered,TrafficNight,20231028,DJI_20231028205121_0124_V.JPG,,,1,requested,1,0.767262,1,9,1
+previous,night_truck_jittered,TrafficNight,20231028,DJI_20231028205121_0124_V.JPG,,,9,requested,0,0.0,0,9,1
+previous,night_truck_jittered,TrafficNight,20231028,DJI_20231028210727_0025_V.JPG,,,1,requested,1,0.847564,1,9,1
+previous,night_truck_jittered,TrafficNight,20231028,DJI_20231028210727_0025_V.JPG,,,9,requested,1,0.996036,1,9,1
+previous,night_truck_jittered,TrafficNight,20231028,DJI_20231028210815_0049_V.JPG,,,9,requested,1,0.83115,1,9,1
+previous,night_truck_jittered,TrafficNight,20231028,DJI_20231028210927_0085_V.JPG,,,1,requested,1,0.907294,1,9,1
+previous,night_truck_jittered,TrafficNight,20231028,DJI_20231028211415_0229_V.JPG,,,9,requested,1,0.580888,1,9,1
+previous,night_truck_jittered,TrafficNight,20231028,DJI_20231028211749_0318_V.JPG,,,9,requested,0,0.0,1,9,6
+previous,night_truck_jittered,TrafficNight,20231028,DJI_20231028212114_0410_V.JPG,,,1,requested,0,0.0,1,9,1
+previous,night_truck_jittered,TrafficNight,20231031,DJI_20231031220532_0068_V.JPG,,,1,requested,0,0.0,1,9,1
+previous,night_truck_jittered,TrafficNight,20231031,DJI_20231031220734_0129_V.JPG,,,1,requested,1,0.998711,1,9,1
+previous,night_truck_jittered,TrafficNight,20231031,DJI_20231031220758_0141_V.JPG,,,1,requested,1,0.778668,1,9,1
+previous,night_truck_jittered,TrafficNight,20231031,DJI_20231031222125_0182_V.JPG,,,1,requested,1,0.911894,1,9,1
+previous,night_truck_jittered,TrafficNight,20231031,DJI_20231031222641_0287_V.JPG,,,1,requested,1,0.769671,1,3,5
+previous,night_truck_jittered,TrafficNight,20231031,DJI_20231031222921_0356_V.JPG,,,1,requested,0,0.0,0,7,3
+previous,night_truck_jittered,TrafficNight,20231031,DJI_20231031222921_0356_V.JPG,,,9,requested,0,0.0,1,7,3
+previous,night_truck_jittered,TrafficNight,20231031,DJI_20231031223019_0385_V.JPG,,,1,requested,0,0.0,0,4,3
+previous,night_truck_jittered,TrafficNight,20231102,DJI_20231102195941_0364_V.JPG,,,1,requested,1,0.776305,1,9,1
+previous,night_truck_jittered,TrafficNight,20231102,DJI_20231102195941_0364_V.JPG,,,9,requested,0,0.0,1,9,1
+previous,night_truck_jittered,TrafficNight,20231102,DJI_20231102200029_0388_V.JPG,,,1,requested,0,0.0,1,9,1
+previous,night_truck_jittered,TrafficNight,20231102,DJI_20231102200053_0400_V.JPG,,,9,requested,0,0.0,1,3,5
+previous,night_truck_jittered,TrafficNight,20231102,DJI_20231102200221_0444_V.JPG,,,1,requested,0,0.0,0,9,1
+previous,night_truck_jittered,TrafficNight,20231102,DJI_20231102200221_0444_V.JPG,,,9,requested,0,0.0,0,9,1
+previous,night_truck_jittered,UAVDT,M0205,M0205_000010.jpg,,9,1,requested,1,0.908094,1,1,0
+previous,night_truck_jittered,UAVDT,M0205,M0205_000010.jpg,,12,1,requested,0,0.0,1,1,0
+previous,night_truck_jittered,UAVDT,M0205,M0205_000006.jpg,,10,1,requested,0,0.0,1,1,0
+previous,night_truck_jittered,UAVDT,M1001,M1001_001427.jpg,,28,1,requested,1,0.672389,1,1,9
+previous,night_truck_jittered,UAVDT,M1001,M1001_001330.jpg,,22,1,requested,1,0.694615,1,5,9
+previous,night_truck_jittered,UAVDT,M1001,M1001_001330.jpg,,23,1,requested,0,0.0,1,5,9
+previous,night_truck_jittered,UAVDT,M1007,M1007_000444.jpg,,40,1,requested,0,0.0,1,9,1
+previous,night_truck_jittered,UAVDT,M1101,M1101_000132.jpg,,38,1,requested,1,0.8641,1,4,1
+previous,night_truck_jittered,UAVDT,M1101,M1101_000656.jpg,,18,1,requested,0,0.0,1,9,1
+previous,night_truck_jittered,Iraq UAV,DJI_0006,DJI_0006-15_jpg.rf.dab7e149a80f52ea2e67578b9a586811.jpg,,,1,requested,1,0.385242,1,3,5
+previous,night_truck_jittered,Iraq UAV,DJI_0014,DJI_0014-09_jpg.rf.4a9ff8604828fec948a133615b7be045.jpg,,,1,requested,1,0.441033,1,4,5
+previous,night_truck_jittered,Iraq UAV,DJI_0014,DJI_0014-39_jpg.rf.416682520ac85782e3ae4362424e7f2c.jpg,,,1,requested,1,0.225274,1,3,5
+previous,night_truck_jittered,Iraq UAV,DJI_0015,DJI_0015-14_jpg.rf.c10b14d117a72856a4e014d83a91d226.jpg,,,1,requested,0,0.0,1,9,1
+previous,night_truck_jittered,VisDrone daylight,uav0000370_00001_v,uav0000370_00001_v_0000133.jpg,,3,9,requested,1,0.724301,1,1,9
+previous,night_truck_jittered,DroneVehicle RGB,frames_06400,06492.jpg,,,1,requested,0,0.0,0,9,1
+previous,night_truck_jittered,DroneVehicle RGB,frames_00000,00061.jpg,,,1,requested,0,0.0,1,9,1
+previous,night_truck_jittered,DroneVehicle RGB,frames_08600,08675.jpg,,,1,requested,1,0.757841,1,9,1
+previous,night_truck_jittered,DroneVehicle RGB,frames_07800,07852.jpg,,,1,requested,0,0.0,1,9,1
+previous,night_truck_jittered,DroneVehicle RGB,frames_07700,07705.jpg,,,9,requested,0,0.0,0,9,1
+previous,night_truck_jittered,DroneVehicle RGB,frames_05200,05263.jpg,,,9,requested,0,0.0,0,9,1
+previous,night_truck_jittered,DroneVehicle RGB,frames_02100,02179.jpg,,,9,requested,1,0.463714,1,3,5
+previous,night_truck_jittered,DroneVehicle RGB,frames_02200,02252.jpg,,,9,requested,1,0.348568,1,1,9
+previous,night_truck_jittered,DroneVehicle RGB,frames_04600,04602.jpg,,,9,requested,1,0.554524,1,7,9
+previous,night_truck_jittered,DroneVehicle RGB,frames_04500,04563.jpg,,,9,requested,1,0.957404,1,4,9
+previous,night_truck_jittered,DroneVehicle RGB,frames_08800,08882.jpg,,,9,requested,0,0.0,1,9,1
+previous,night_truck_jittered,DroneVehicle RGB,frames_01200,01200.jpg,,,9,requested,0,0.0,1,2,9
+previous,night_truck_jittered,DroneVehicle RGB,frames_05900,05938.jpg,,,9,requested,1,0.909788,1,3,5
+previous,night_truck_jittered,DroneVehicle RGB,frames_08900,08946.jpg,,,9,requested,0,0.0,0,9,1
+previous,night_truck_jittered,DroneVehicle RGB,frames_06600,06671.jpg,,,9,requested,0,0.0,0,9,1
+previous,night_truck_jittered,DroneVehicle RGB,frames_04800,04899.jpg,,,9,requested,0,0.0,1,7,9
+previous,night_truck_jittered,DroneVehicle RGB,frames_04300,04343.jpg,,,9,requested,0,0.0,0,9,1
+previous,night_truck_jittered,DroneVehicle RGB,frames_02500,02597.jpg,,,9,requested,1,0.844136,1,9,1
+previous,night_truck_jittered,DroneVehicle RGB,frames_08700,08746.jpg,,,9,requested,0,0.0,0,9,1
+previous,night_truck_jittered,DroneVehicle RGB,frames_08700,08757.jpg,,,9,requested,1,0.314939,1,9,1
+previous,night_truck_jittered,DroneVehicle RGB,frames_06600,06635.jpg,,,9,requested,1,0.70662,1,9,1
+previous,night_truck_jittered,DroneVehicle RGB,frames_07000,07015.jpg,,,9,requested,0,0.0,0,9,1
+previous,night_truck_jittered,VisDrone MOT fresh,uav0000138_00000_v,uav0000138_00000_v_0000103.jpg,,76,1,requested,0,0.0,1,9,1
+previous,night_truck_jittered,VisDrone MOT fresh,uav0000138_00000_v,uav0000138_00000_v_0000005.jpg,,48,1,requested,0,0.0,1,1,9
+previous,night_truck_jittered,VisDrone MOT fresh,uav0000138_00000_v,uav0000138_00000_v_0000181.jpg,,100,1,requested,1,0.916329,1,1,9
+previous,night_truck_jittered,VisDrone MOT fresh,uav0000278_00001_v,uav0000278_00001_v_0000890.jpg,,76,1,requested,1,0.813451,1,1,9
+previous,night_truck_jittered,VisDrone MOT fresh,uav0000268_05773_v,uav0000268_05773_v_0000084.jpg,,5,1,requested_no_truck,0,0.0,0,1,9
+previous,night_truck_jittered,UAV-OBB fresh,VID20251229082620,VID20251229082620_frame_008_jpg.rf.f085090b733079d9a255e8564b44d7ab.jpg,,,1,requested_no_truck,0,0.0,1,1,9
+previous,night_truck_jittered,UAV-OBB fresh,frame,frame_000047_jpg.rf.319ec6d9fb8d29ec26fe8d612a7b88f8.jpg,,,1,requested_no_truck,0,0.0,1,1,9
+previous,night_truck_localized,TrafficNight,20231028,DJI_20231028204721_0004_V.JPG,,,1,auto,1,0.944533,,9,1
+previous,night_truck_localized,TrafficNight,20231028,DJI_20231028204721_0004_V.JPG,,,9,auto,0,0.0,,9,1
+previous,night_truck_localized,TrafficNight,20231028,DJI_20231028204945_0076_V.JPG,,,1,auto,1,0.981108,,9,1
+previous,night_truck_localized,TrafficNight,20231028,DJI_20231028205033_0100_V.JPG,,,1,auto,0,0.0,,9,1
+previous,night_truck_localized,TrafficNight,20231028,DJI_20231028205121_0124_V.JPG,,,1,auto,1,0.767262,,9,1
+previous,night_truck_localized,TrafficNight,20231028,DJI_20231028205121_0124_V.JPG,,,9,auto,0,0.0,,9,1
+previous,night_truck_localized,TrafficNight,20231028,DJI_20231028210727_0025_V.JPG,,,1,auto,1,0.847564,,9,1
+previous,night_truck_localized,TrafficNight,20231028,DJI_20231028210727_0025_V.JPG,,,9,auto,0,0.0,,9,1
+previous,night_truck_localized,TrafficNight,20231028,DJI_20231028210751_0037_V.JPG,,,1,auto,1,0.659536,,9,1
+previous,night_truck_localized,TrafficNight,20231028,DJI_20231028210751_0037_V.JPG,,,9,auto,0,0.0,,9,1
+previous,night_truck_localized,TrafficNight,20231028,DJI_20231028210927_0085_V.JPG,,,1,auto,1,0.907294,,9,1
+previous,night_truck_localized,TrafficNight,20231028,DJI_20231028211503_0253_V.JPG,,,1,auto,0,0.0,,9,1
+previous,night_truck_localized,TrafficNight,20231028,DJI_20231028211503_0253_V.JPG,,,9,auto,0,0.0,,9,1
+previous,night_truck_localized,TrafficNight,20231028,DJI_20231028212114_0410_V.JPG,,,1,auto,0,0.0,,9,1
+previous,night_truck_localized,TrafficNight,20231028,DJI_20231028212142_0424_V.JPG,,,1,auto,0,0.0,,4,1
+previous,night_truck_localized,TrafficNight,20231028,DJI_20231028212142_0424_V.JPG,,,9,auto,0,0.0,,4,1
+previous,night_truck_localized,TrafficNight,20231031,DJI_20231031220414_0029_V.JPG,,,1,auto,0,0.0,,3,5
+previous,night_truck_localized,TrafficNight,20231031,DJI_20231031220532_0068_V.JPG,,,1,auto,0,0.0,,9,1
+previous,night_truck_localized,TrafficNight,20231031,DJI_20231031220734_0129_V.JPG,,,1,auto,1,0.998711,,9,1
+previous,night_truck_localized,TrafficNight,20231031,DJI_20231031220734_0129_V.JPG,,,9,auto,0,0.0,,9,1
+previous,night_truck_localized,TrafficNight,20231031,DJI_20231031222125_0182_V.JPG,,,1,auto,1,0.911894,,9,1
+previous,night_truck_localized,TrafficNight,20231031,DJI_20231031222225_0212_V.JPG,,,1,auto,0,0.0,,3,9
+previous,night_truck_localized,TrafficNight,20231031,DJI_20231031222641_0287_V.JPG,,,1,auto,1,0.769671,,3,5
+previous,night_truck_localized,TrafficNight,20231031,DJI_20231031222709_0301_V.JPG,,,1,auto,0,0.0,,9,4
+previous,night_truck_localized,TrafficNight,20231031,DJI_20231031222921_0356_V.JPG,,,1,auto,0,0.0,,7,3
+previous,night_truck_localized,TrafficNight,20231031,DJI_20231031222921_0356_V.JPG,,,9,auto,0,0.0,,7,3
+previous,night_truck_localized,TrafficNight,20231031,DJI_20231031223019_0385_V.JPG,,,1,auto,0,0.0,,4,3
+previous,night_truck_localized,TrafficNight,20231102,DJI_20231102195316_0183_V.JPG,,,1,auto,0,0.0,,1,9
+previous,night_truck_localized,TrafficNight,20231102,DJI_20231102195316_0183_V.JPG,,,9,auto,1,0.941647,,1,9
+previous,night_truck_localized,TrafficNight,20231102,DJI_20231102195344_0197_V.JPG,,,1,auto,0,0.0,,1,9
+previous,night_truck_localized,TrafficNight,20231102,DJI_20231102195344_0197_V.JPG,,,9,auto,1,0.941748,,1,9
+previous,night_truck_localized,TrafficNight,20231102,DJI_20231102195530_0250_V.JPG,,,1,auto,0,0.0,,1,9
+previous,night_truck_localized,TrafficNight,20231102,DJI_20231102195530_0250_V.JPG,,,9,auto,1,0.84788,,1,9
+previous,night_truck_localized,TrafficNight,20231102,DJI_20231102195941_0364_V.JPG,,,1,auto,1,0.776305,,9,1
+previous,night_truck_localized,TrafficNight,20231102,DJI_20231102195941_0364_V.JPG,,,9,auto,0,0.0,,9,1
+previous,night_truck_localized,TrafficNight,20231102,DJI_20231102200029_0388_V.JPG,,,1,auto,1,0.764965,,9,1
+previous,night_truck_localized,TrafficNight,20231102,DJI_20231102200029_0388_V.JPG,,,9,auto,0,0.0,,9,1
+previous,night_truck_localized,TrafficNight,20231102,DJI_20231102200143_0425_V.JPG,,,1,auto,0,0.125545,,9,1
+previous,night_truck_localized,TrafficNight,20231102,DJI_20231102200143_0425_V.JPG,,,9,auto,0,0.0,,9,1
+previous,night_truck_localized,TrafficNight,20231102,DJI_20231102200221_0444_V.JPG,,,1,auto,0,0.0,,9,1
+previous,night_truck_localized,TrafficNight,20231102,DJI_20231102200221_0444_V.JPG,,,9,auto,0,0.0,,9,1
+previous,night_truck_localized,UAVDT,M0203,M0203_000716.jpg,,24,1,auto,1,0.134602,,9,1
+previous,night_truck_localized,UAVDT,M0203,M0203_000749.jpg,,25,1,auto,1,0.485685,,9,1
+previous,night_truck_localized,UAVDT,M0205,M0205_000010.jpg,,9,1,auto,1,0.908094,,1,0
+previous,night_truck_localized,UAVDT,M0205,M0205_000010.jpg,,12,1,auto,0,0.0,,1,0
+previous,night_truck_localized,UAVDT,M0205,M0205_000646.jpg,,5,1,auto,1,0.850735,,1,9
+previous,night_truck_localized,UAVDT,M0205,M0205_000646.jpg,,26,1,auto,0,0.0,,1,9
+previous,night_truck_localized,UAVDT,M0205,M0205_000006.jpg,,10,1,auto,0,0.0,,1,0
+previous,night_truck_localized,UAVDT,M1001,M1001_001427.jpg,,28,1,auto,1,0.672389,,1,9
+previous,night_truck_localized,UAVDT,M1001,M1001_000665.jpg,,101,1,auto,1,0.764241,,9,5
+previous,night_truck_localized,UAVDT,M1007,M1007_000111.jpg,,24,1,auto,1,0.81443,,4,5
+previous,night_truck_localized,UAVDT,M1007,M1007_000659.jpg,,13,1,auto,1,0.575557,,9,3
+previous,night_truck_localized,UAVDT,M1007,M1007_000444.jpg,,40,1,auto,0,0.0,,9,1
+previous,night_truck_localized,UAVDT,M1101,M1101_000132.jpg,,38,1,auto,1,0.8641,,4,1
+previous,night_truck_localized,UAVDT,M1101,M1101_000656.jpg,,18,1,auto,0,0.0,,9,1
+previous,night_truck_localized,Iraq UAV,DJI_0006,DJI_0006-15_jpg.rf.dab7e149a80f52ea2e67578b9a586811.jpg,,,1,auto,1,0.385242,,3,5
+previous,night_truck_localized,Iraq UAV,DJI_0013,DJI_0013-08_jpg.rf.71700c25585cf31a18491af52ec742ad.jpg,,,1,auto,0,0.0,,9,1
+previous,night_truck_localized,Iraq UAV,DJI_0014,DJI_0014-01_jpg.rf.b36761b4754ec05e11a3bc10b364e78f.jpg,,,1,auto,0,0.0,,3,1
+previous,night_truck_localized,Iraq UAV,DJI_0014,DJI_0014-09_jpg.rf.4a9ff8604828fec948a133615b7be045.jpg,,,1,auto,1,0.441033,,4,5
+previous,night_truck_localized,Iraq UAV,DJI_0014,DJI_0014-39_jpg.rf.416682520ac85782e3ae4362424e7f2c.jpg,,,1,auto,1,0.225274,,3,5
+previous,night_truck_localized,Iraq UAV,video_2022-10-07_11-44-22,video_2022-10-07_11-44-22-040_jpg.rf.0381c2a8b92fd91faf7ac377dbea092b.jpg,,,1,auto,1,0.46035,,7,1
+previous,night_truck_localized,Iraq UAV,video_2022-10-07_11-44-22,video_2022-10-07_11-44-22-047_jpg.rf.8ee1d8da673df7a78cb6e7c9a1063362.jpg,,,9,auto,1,0.365594,,4,5
+previous,night_truck_localized,Iraq UAV,DJI_0007,DJI_0007-29_jpg.rf.8d071a8a15657baffe80e60199980c63.jpg,,,9,auto,0,0.0,,9,1
+previous,night_truck_localized,Iraq UAV,DJI_0013,DJI_0013-28_jpg.rf.28f105446e6abcb360ffc3e40e9932ec.jpg,,,9,auto,0,0.0,,9,1
+previous,night_truck_localized,VisDrone daylight,uav0000355_00001_v,uav0000355_00001_v_0000422.jpg,,65,1,auto,0,0.0,,1,9
+previous,night_truck_localized,VisDrone daylight,uav0000370_00001_v,uav0000370_00001_v_0000133.jpg,,3,9,auto,1,0.724301,,1,9
+previous,night_truck_localized,DroneVehicle RGB,frames_06400,06492.jpg,,,1,auto,0,0.0,,9,1
+previous,night_truck_localized,DroneVehicle RGB,frames_00000,00061.jpg,,,1,auto,0,0.0,,9,1
+previous,night_truck_localized,DroneVehicle RGB,frames_02100,02131.jpg,,,1,auto,1,0.855915,,1,5
+previous,night_truck_localized,DroneVehicle RGB,frames_05600,05681.jpg,,,1,auto,0,0.057998,,5,1
+previous,night_truck_localized,DroneVehicle RGB,frames_08600,08675.jpg,,,1,auto,1,0.757841,,9,1
+previous,night_truck_localized,DroneVehicle RGB,frames_07800,07852.jpg,,,1,auto,0,0.0,,9,1
+previous,night_truck_localized,DroneVehicle RGB,frames_07300,07384.jpg,,,1,auto,0,0.0,,9,1
+previous,night_truck_localized,DroneVehicle RGB,frames_07000,07098.jpg,,,1,auto,0,0.0,,9,1
+previous,night_truck_localized,DroneVehicle RGB,frames_05600,05634.jpg,,,1,auto,0,0.0,,9,1
+previous,night_truck_localized,DroneVehicle RGB,frames_02700,02769.jpg,,,1,auto,1,0.994519,,1,9
+previous,night_truck_localized,DroneVehicle RGB,frames_08500,08552.jpg,,,9,auto,0,0.0,,9,1
+previous,night_truck_localized,DroneVehicle RGB,frames_06200,06243.jpg,,,9,auto,0,0.0,,9,1
+previous,night_truck_localized,DroneVehicle RGB,frames_01400,01485.jpg,,,9,auto,1,0.739671,,3,5
+previous,night_truck_localized,DroneVehicle RGB,frames_07700,07705.jpg,,,9,auto,0,0.0,,9,1
+previous,night_truck_localized,DroneVehicle RGB,frames_05200,05263.jpg,,,9,auto,0,0.0,,9,1
+previous,night_truck_localized,DroneVehicle RGB,frames_04100,04150.jpg,,,9,auto,0,0.0,,9,5
+previous,night_truck_localized,DroneVehicle RGB,frames_02100,02179.jpg,,,9,auto,1,0.463714,,3,5
+previous,night_truck_localized,DroneVehicle RGB,frames_06200,06202.jpg,,,9,auto,0,0.0,,9,1
+previous,night_truck_localized,DroneVehicle RGB,frames_04500,04563.jpg,,,9,auto,1,0.957404,,4,9
+previous,night_truck_localized,DroneVehicle RGB,frames_01200,01200.jpg,,,9,auto,0,0.0,,2,9
+previous,night_truck_localized,DroneVehicle RGB,frames_06200,06222.jpg,,,9,auto,0,0.0,,9,1
+previous,night_truck_localized,DroneVehicle RGB,frames_05900,05938.jpg,,,9,auto,1,0.909788,,3,5
+previous,night_truck_localized,DroneVehicle RGB,frames_08900,08946.jpg,,,9,auto,0,0.0,,9,1
+previous,night_truck_localized,DroneVehicle RGB,frames_05200,05271.jpg,,,9,auto,0,0.0,,1,9
+previous,night_truck_localized,DroneVehicle RGB,frames_06600,06671.jpg,,,9,auto,0,0.0,,9,1
+previous,night_truck_localized,DroneVehicle RGB,frames_05400,05446.jpg,,,9,auto,0,0.0,,1,9
+previous,night_truck_localized,DroneVehicle RGB,frames_04300,04343.jpg,,,9,auto,0,0.0,,9,1
+previous,night_truck_localized,DroneVehicle RGB,frames_02500,02597.jpg,,,9,auto,1,0.844136,,9,1
+previous,night_truck_localized,DroneVehicle RGB,frames_04500,04513.jpg,,,9,auto,0,0.0,,1,9
+previous,night_truck_localized,DroneVehicle RGB,frames_07100,07149.jpg,,,9,auto,0,0.0,,1,0
+previous,night_truck_localized,DroneVehicle RGB,frames_07000,07055.jpg,,,9,auto,0,0.0,,9,1
+previous,night_truck_localized,DroneVehicle RGB,frames_08000,08071.jpg,,,9,auto,0,0.0,,1,9
+previous,night_truck_localized,DroneVehicle RGB,frames_08700,08746.jpg,,,9,auto,0,0.0,,9,1
+previous,night_truck_localized,DroneVehicle RGB,frames_01600,01665.jpg,,,9,auto,0,0.0,,9,1
+previous,night_truck_localized,DroneVehicle RGB,frames_07000,07015.jpg,,,9,auto,0,0.0,,9,1
+previous,night_truck_localized,VisDrone MOT fresh,uav0000268_05773_v,uav0000268_05773_v_0000084.jpg,,5,1,auto,0,0.0,,1,9
+previous,night_truck_localized,VisDrone MOT fresh,uav0000138_00000_v,uav0000138_00000_v_0000149.jpg,,86,1,auto,1,0.948495,,1,9
+previous,night_truck_localized,VisDrone MOT fresh,uav0000278_00001_v,uav0000278_00001_v_0000890.jpg,,76,1,auto,1,0.813451,,1,9
+previous,night_truck_localized,UAV-OBB fresh,DJI_20250526183651_0034_D-M4v,DJI_20250526183651_0034_D-M4v_frame_015_jpg.rf.0a69de173357b12927726391306e6759.jpg,,,1,auto,1,0.997649,,1,9
+previous,night_truck_localized,UAV-OBB fresh,frame,frame_000072_jpg.rf.6ce343175a5a852897e1fa7c2d9f7437.jpg,,,9,auto,0,0.0,,9,1
+previous,night_truck_localized,TrafficNight,20231028,DJI_20231028204721_0004_V.JPG,,,9,requested,0,0.0,0,9,1
+previous,night_truck_localized,TrafficNight,20231028,DJI_20231028204945_0076_V.JPG,,,1,requested,1,0.981108,1,9,1
+previous,night_truck_localized,TrafficNight,20231028,DJI_20231028205033_0100_V.JPG,,,1,requested,0,0.0,1,9,1
+previous,night_truck_localized,TrafficNight,20231028,DJI_20231028205121_0124_V.JPG,,,1,requested,1,0.767262,1,9,1
+previous,night_truck_localized,TrafficNight,20231028,DJI_20231028205121_0124_V.JPG,,,9,requested,0,0.0,0,9,1
+previous,night_truck_localized,TrafficNight,20231028,DJI_20231028210727_0025_V.JPG,,,1,requested,1,0.847564,1,9,1
+previous,night_truck_localized,TrafficNight,20231028,DJI_20231028210727_0025_V.JPG,,,9,requested,1,0.996036,1,9,1
+previous,night_truck_localized,TrafficNight,20231028,DJI_20231028210751_0037_V.JPG,,,9,requested,0,0.0,1,9,1
+previous,night_truck_localized,TrafficNight,20231028,DJI_20231028210815_0049_V.JPG,,,9,requested,1,0.83115,1,9,1
+previous,night_truck_localized,TrafficNight,20231028,DJI_20231028210927_0085_V.JPG,,,1,requested,1,0.907294,1,9,1
+previous,night_truck_localized,TrafficNight,20231028,DJI_20231028211415_0229_V.JPG,,,9,requested,1,0.580888,1,9,1
+previous,night_truck_localized,TrafficNight,20231028,DJI_20231028211749_0318_V.JPG,,,9,requested,0,0.0,1,9,6
+previous,night_truck_localized,TrafficNight,20231028,DJI_20231028212114_0410_V.JPG,,,1,requested,0,0.0,1,9,1
+previous,night_truck_localized,TrafficNight,20231031,DJI_20231031220532_0068_V.JPG,,,1,requested,0,0.0,1,9,1
+previous,night_truck_localized,TrafficNight,20231031,DJI_20231031220734_0129_V.JPG,,,1,requested,1,0.998711,1,9,1
+previous,night_truck_localized,TrafficNight,20231031,DJI_20231031220758_0141_V.JPG,,,1,requested,1,0.778668,1,9,1
+previous,night_truck_localized,TrafficNight,20231031,DJI_20231031222125_0182_V.JPG,,,1,requested,1,0.911894,1,9,1
+previous,night_truck_localized,TrafficNight,20231031,DJI_20231031222315_0237_V.JPG,,,1,requested,0,0.0,1,9,1
+previous,night_truck_localized,TrafficNight,20231031,DJI_20231031222409_0264_V.JPG,,,1,requested,0,0.0,1,5,1
+previous,night_truck_localized,TrafficNight,20231031,DJI_20231031222641_0287_V.JPG,,,1,requested,1,0.769671,1,3,5
+previous,night_truck_localized,TrafficNight,20231031,DJI_20231031222709_0301_V.JPG,,,1,requested,0,0.0,1,9,4
+previous,night_truck_localized,TrafficNight,20231031,DJI_20231031222921_0356_V.JPG,,,1,requested,0,0.0,0,7,3
+previous,night_truck_localized,TrafficNight,20231031,DJI_20231031222921_0356_V.JPG,,,9,requested,0,0.0,1,7,3
+previous,night_truck_localized,TrafficNight,20231031,DJI_20231031223019_0385_V.JPG,,,1,requested,0,0.0,0,4,3
+previous,night_truck_localized,TrafficNight,20231102,DJI_20231102194819_0035_V.JPG,,,1,requested,0,0.0,1,9,6
+previous,night_truck_localized,TrafficNight,20231102,DJI_20231102195941_0364_V.JPG,,,1,requested,1,0.776305,1,9,1
+previous,night_truck_localized,TrafficNight,20231102,DJI_20231102195941_0364_V.JPG,,,9,requested,0,0.0,1,9,1
+previous,night_truck_localized,TrafficNight,20231102,DJI_20231102200005_0376_V.JPG,,,1,requested,0,0.0,1,9,1
+previous,night_truck_localized,TrafficNight,20231102,DJI_20231102200029_0388_V.JPG,,,1,requested,0,0.0,1,9,1
+previous,night_truck_localized,TrafficNight,20231102,DJI_20231102200029_0388_V.JPG,,,9,requested,0,0.0,1,9,1
+previous,night_truck_localized,TrafficNight,20231102,DJI_20231102200053_0400_V.JPG,,,9,requested,0,0.0,1,3,9
+previous,night_truck_localized,TrafficNight,20231102,DJI_20231102200117_0412_V.JPG,,,1,requested,0,0.0,1,9,1
+previous,night_truck_localized,TrafficNight,20231102,DJI_20231102200143_0425_V.JPG,,,1,requested,0,0.125545,1,9,1
+previous,night_truck_localized,TrafficNight,20231102,DJI_20231102200221_0444_V.JPG,,,1,requested,0,0.0,0,9,1
+previous,night_truck_localized,TrafficNight,20231102,DJI_20231102200221_0444_V.JPG,,,9,requested,0,0.0,0,9,1
+previous,night_truck_localized,TrafficNight,20231102,DJI_20231102200245_0456_V.JPG,,,1,requested,0,0.0,1,9,1
+previous,night_truck_localized,UAVDT,M0203,M0203_000716.jpg,,24,1,requested,1,0.134602,1,9,1
+previous,night_truck_localized,UAVDT,M0203,M0203_000749.jpg,,25,1,requested,1,0.485685,1,9,1
+previous,night_truck_localized,UAVDT,M0205,M0205_000010.jpg,,9,1,requested,1,0.908094,1,1,0
+previous,night_truck_localized,UAVDT,M0205,M0205_000010.jpg,,12,1,requested,0,0.0,1,1,0
+previous,night_truck_localized,UAVDT,M0205,M0205_000006.jpg,,10,1,requested,0,0.0,1,1,0
+previous,night_truck_localized,UAVDT,M1001,M1001_001427.jpg,,28,1,requested,1,0.672389,1,1,9
+previous,night_truck_localized,UAVDT,M1001,M1001_000665.jpg,,101,1,requested,1,0.764241,1,9,5
+previous,night_truck_localized,UAVDT,M1001,M1001_001330.jpg,,22,1,requested,1,0.694615,1,5,9
+previous,night_truck_localized,UAVDT,M1001,M1001_001330.jpg,,23,1,requested,0,0.0,1,5,9
+previous,night_truck_localized,UAVDT,M1007,M1007_000111.jpg,,24,1,requested,1,0.81443,1,4,5
+previous,night_truck_localized,UAVDT,M1007,M1007_000444.jpg,,40,1,requested,0,0.0,1,9,1
+previous,night_truck_localized,UAVDT,M1101,M1101_000132.jpg,,38,1,requested,1,0.8641,1,4,1
+previous,night_truck_localized,UAVDT,M1101,M1101_000656.jpg,,18,1,requested,0,0.0,1,9,1
+previous,night_truck_localized,Iraq UAV,DJI_0006,DJI_0006-15_jpg.rf.dab7e149a80f52ea2e67578b9a586811.jpg,,,1,requested,1,0.385242,1,3,5
+previous,night_truck_localized,Iraq UAV,DJI_0013,DJI_0013-08_jpg.rf.71700c25585cf31a18491af52ec742ad.jpg,,,1,requested,0,0.0,1,9,1
+previous,night_truck_localized,Iraq UAV,DJI_0014,DJI_0014-01_jpg.rf.b36761b4754ec05e11a3bc10b364e78f.jpg,,,1,requested,0,0.0,1,3,1
+previous,night_truck_localized,Iraq UAV,DJI_0014,DJI_0014-09_jpg.rf.4a9ff8604828fec948a133615b7be045.jpg,,,1,requested,1,0.441033,1,4,5
+previous,night_truck_localized,Iraq UAV,DJI_0014,DJI_0014-39_jpg.rf.416682520ac85782e3ae4362424e7f2c.jpg,,,1,requested,1,0.225274,1,3,5
+previous,night_truck_localized,Iraq UAV,DJI_0015,DJI_0015-14_jpg.rf.c10b14d117a72856a4e014d83a91d226.jpg,,,1,requested,0,0.0,1,9,1
+previous,night_truck_localized,Iraq UAV,DJI_0016,DJI_0016-18_jpg.rf.27f738058d46427189ed7672a7d9796a.jpg,,,1,requested,0,0.0,1,3,5
+previous,night_truck_localized,Iraq UAV,video_2022-10-07_11-44-22,video_2022-10-07_11-44-22-040_jpg.rf.0381c2a8b92fd91faf7ac377dbea092b.jpg,,,1,requested,1,0.46035,1,7,1
+previous,night_truck_localized,Iraq UAV,DJI_0013,DJI_0013-28_jpg.rf.28f105446e6abcb360ffc3e40e9932ec.jpg,,,9,requested,0,0.0,0,9,1
+previous,night_truck_localized,VisDrone daylight,uav0000355_00001_v,uav0000355_00001_v_0000422.jpg,,65,1,requested,0,0.0,1,1,9
+previous,night_truck_localized,VisDrone daylight,uav0000370_00001_v,uav0000370_00001_v_0000133.jpg,,3,9,requested,1,0.724301,1,1,9
+previous,night_truck_localized,DroneVehicle RGB,frames_06400,06492.jpg,,,1,requested,0,0.0,0,9,1
+previous,night_truck_localized,DroneVehicle RGB,frames_00000,00061.jpg,,,1,requested,0,0.0,1,9,1
+previous,night_truck_localized,DroneVehicle RGB,frames_02100,02131.jpg,,,1,requested,1,0.855915,1,1,5
+previous,night_truck_localized,DroneVehicle RGB,frames_05600,05681.jpg,,,1,requested,0,0.057998,1,5,1
+previous,night_truck_localized,DroneVehicle RGB,frames_08600,08675.jpg,,,1,requested,1,0.757841,1,9,1
+previous,night_truck_localized,DroneVehicle RGB,frames_07800,07852.jpg,,,1,requested,0,0.0,1,9,1
+previous,night_truck_localized,DroneVehicle RGB,frames_07300,07384.jpg,,,1,requested,0,0.0,1,9,1
+previous,night_truck_localized,DroneVehicle RGB,frames_07000,07098.jpg,,,1,requested,0,0.0,0,9,1
+previous,night_truck_localized,DroneVehicle RGB,frames_05600,05634.jpg,,,1,requested,0,0.0,1,9,1
+previous,night_truck_localized,DroneVehicle RGB,frames_08500,08552.jpg,,,9,requested,0,0.0,0,9,1
+previous,night_truck_localized,DroneVehicle RGB,frames_06200,06243.jpg,,,9,requested,0,0.0,0,9,1
+previous,night_truck_localized,DroneVehicle RGB,frames_05700,05723.jpg,,,9,requested,0,0.0,1,1,8
+previous,night_truck_localized,DroneVehicle RGB,frames_02200,02212.jpg,,,9,requested,0,0.0,1,1,9
+previous,night_truck_localized,DroneVehicle RGB,frames_07700,07705.jpg,,,9,requested,0,0.0,0,9,1
+previous,night_truck_localized,DroneVehicle RGB,frames_05200,05263.jpg,,,9,requested,0,0.0,0,9,1
+previous,night_truck_localized,DroneVehicle RGB,frames_04100,04150.jpg,,,9,requested,0,0.0,1,5,9
+previous,night_truck_localized,DroneVehicle RGB,frames_02100,02179.jpg,,,9,requested,1,0.463714,1,3,5
+previous,night_truck_localized,DroneVehicle RGB,frames_02200,02252.jpg,,,9,requested,1,0.348568,1,1,9
+previous,night_truck_localized,DroneVehicle RGB,frames_02100,02155.jpg,,,9,requested,1,0.566273,1,1,9
+previous,night_truck_localized,DroneVehicle RGB,frames_04900,04983.jpg,,,9,requested,1,0.838051,1,9,2
+previous,night_truck_localized,DroneVehicle RGB,frames_04600,04602.jpg,,,9,requested,1,0.554524,1,7,9
+previous,night_truck_localized,DroneVehicle RGB,frames_04500,04563.jpg,,,9,requested,1,0.957404,1,4,9
+previous,night_truck_localized,DroneVehicle RGB,frames_08800,08882.jpg,,,9,requested,0,0.0,1,9,1
+previous,night_truck_localized,DroneVehicle RGB,frames_06200,06222.jpg,,,9,requested,0,0.0,0,9,1
+previous,night_truck_localized,DroneVehicle RGB,frames_05900,05938.jpg,,,9,requested,1,0.909788,1,3,5
+previous,night_truck_localized,DroneVehicle RGB,frames_08900,08946.jpg,,,9,requested,0,0.0,0,9,1
+previous,night_truck_localized,DroneVehicle RGB,frames_06600,06671.jpg,,,9,requested,0,0.0,0,9,1
+previous,night_truck_localized,DroneVehicle RGB,frames_04800,04899.jpg,,,9,requested,0,0.0,1,7,9
+previous,night_truck_localized,DroneVehicle RGB,frames_04300,04343.jpg,,,9,requested,0,0.0,0,9,1
+previous,night_truck_localized,DroneVehicle RGB,frames_02500,02597.jpg,,,9,requested,1,0.844136,1,9,1
+previous,night_truck_localized,DroneVehicle RGB,frames_07000,07055.jpg,,,9,requested,0,0.0,0,9,1
+previous,night_truck_localized,DroneVehicle RGB,frames_08700,08746.jpg,,,9,requested,0,0.0,0,9,1
+previous,night_truck_localized,DroneVehicle RGB,frames_01600,01665.jpg,,,9,requested,0,0.0,0,9,1
+previous,night_truck_localized,DroneVehicle RGB,frames_06600,06635.jpg,,,9,requested,1,0.70662,1,9,1
+previous,night_truck_localized,DroneVehicle RGB,frames_07000,07015.jpg,,,9,requested,0,0.0,0,9,1
+previous,night_truck_localized,VisDrone MOT fresh,uav0000268_05773_v,uav0000268_05773_v_0000312.jpg,,21,9,requested,0,0.0,1,1,9
+previous,night_truck_localized,VisDrone MOT fresh,uav0000138_00000_v,uav0000138_00000_v_0000149.jpg,,86,1,requested,1,0.948495,1,1,9
+previous,night_truck_localized,VisDrone MOT fresh,uav0000138_00000_v,uav0000138_00000_v_0000003.jpg,,81,1,requested,0,0.0,1,1,9
+previous,night_truck_localized,VisDrone MOT fresh,uav0000138_00000_v,uav0000138_00000_v_0000103.jpg,,76,1,requested,0,0.0,1,9,1
+previous,night_truck_localized,VisDrone MOT fresh,uav0000138_00000_v,uav0000138_00000_v_0000005.jpg,,48,1,requested,0,0.0,1,1,9
+previous,night_truck_localized,VisDrone MOT fresh,uav0000138_00000_v,uav0000138_00000_v_0000181.jpg,,100,1,requested,1,0.916329,1,1,9
+previous,night_truck_localized,VisDrone MOT fresh,uav0000278_00001_v,uav0000278_00001_v_0000833.jpg,,216,1,requested,0,0.0,1,1,9
+previous,night_truck_localized,VisDrone MOT fresh,uav0000278_00001_v,uav0000278_00001_v_0000890.jpg,,76,1,requested,1,0.813451,1,1,9
+previous,night_truck_localized,UAV-OBB fresh,DJI_20250526183651_0034_D-M4v,DJI_20250526183651_0034_D-M4v_frame_015_jpg.rf.0a69de173357b12927726391306e6759.jpg,,,1,requested,1,0.997649,1,1,9
+previous,night_truck_localized,VisDrone MOT fresh,uav0000268_05773_v,uav0000268_05773_v_0000084.jpg,,5,1,requested_no_truck,0,0.0,0,1,9
+previous,night_truck_localized,VisDrone MOT fresh,uav0000138_00000_v,uav0000138_00000_v_0000149.jpg,,86,1,requested_no_truck,1,0.948495,0,1,9
+previous,night_truck_localized,VisDrone MOT fresh,uav0000278_00001_v,uav0000278_00001_v_0000868.jpg,,219,1,requested_no_truck,0,0.0,1,1,9
+previous,night_truck_localized,UAV-OBB fresh,DJI_20250526183651_0034_D-M4v,DJI_20250526183651_0034_D-M4v_frame_015_jpg.rf.0a69de173357b12927726391306e6759.jpg,,,1,requested_no_truck,1,0.997649,0,1,9
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231028,DJI_20231028204721_0004_V.JPG,,,1,auto,1,0.944533,,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231028,DJI_20231028204721_0004_V.JPG,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231028,DJI_20231028204945_0076_V.JPG,,,1,auto,1,0.981108,,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231028,DJI_20231028205033_0100_V.JPG,,,1,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231028,DJI_20231028205121_0124_V.JPG,,,1,auto,1,0.767262,,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231028,DJI_20231028205121_0124_V.JPG,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231028,DJI_20231028210727_0025_V.JPG,,,1,auto,1,0.847564,,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231028,DJI_20231028210727_0025_V.JPG,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231028,DJI_20231028210751_0037_V.JPG,,,1,auto,1,0.659536,,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231028,DJI_20231028210751_0037_V.JPG,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231028,DJI_20231028210927_0085_V.JPG,,,1,auto,1,0.907294,,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231028,DJI_20231028211956_0371_V.JPG,,,1,auto,1,0.826226,,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231028,DJI_20231028211956_0371_V.JPG,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231028,DJI_20231028212114_0410_V.JPG,,,1,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231028,DJI_20231028212142_0424_V.JPG,,,1,auto,0,0.0,,4,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231028,DJI_20231028212142_0424_V.JPG,,,9,auto,0,0.0,,4,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231031,DJI_20231031220532_0068_V.JPG,,,1,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231031,DJI_20231031220734_0129_V.JPG,,,1,auto,1,0.998711,,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231031,DJI_20231031220734_0129_V.JPG,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231031,DJI_20231031222125_0182_V.JPG,,,1,auto,1,0.911894,,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231031,DJI_20231031222709_0301_V.JPG,,,1,auto,0,0.0,,9,4
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231031,DJI_20231031222921_0356_V.JPG,,,1,auto,0,0.0,,7,3
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231031,DJI_20231031222921_0356_V.JPG,,,9,auto,0,0.0,,7,3
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231031,DJI_20231031223019_0385_V.JPG,,,1,auto,0,0.0,,4,3
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231102,DJI_20231102195941_0364_V.JPG,,,1,auto,1,0.776305,,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231102,DJI_20231102195941_0364_V.JPG,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231102,DJI_20231102200029_0388_V.JPG,,,1,auto,1,0.764965,,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231102,DJI_20231102200029_0388_V.JPG,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231102,DJI_20231102200053_0400_V.JPG,,,1,auto,0,0.0,,9,3
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231102,DJI_20231102200053_0400_V.JPG,,,9,auto,0,0.0,,9,3
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231102,DJI_20231102200143_0425_V.JPG,,,1,auto,0,0.125545,,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231102,DJI_20231102200143_0425_V.JPG,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231102,DJI_20231102200221_0444_V.JPG,,,1,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231102,DJI_20231102200221_0444_V.JPG,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,UAVDT,M0203,M0203_000716.jpg,,24,1,auto,1,0.134602,,9,1
+previous,small_ordinary_plain_extra_side_jittered,UAVDT,M0203,M0203_000749.jpg,,25,1,auto,1,0.485685,,9,1
+previous,small_ordinary_plain_extra_side_jittered,UAVDT,M0205,M0205_000010.jpg,,9,1,auto,1,0.908094,,1,0
+previous,small_ordinary_plain_extra_side_jittered,UAVDT,M0205,M0205_000010.jpg,,12,1,auto,0,0.0,,1,0
+previous,small_ordinary_plain_extra_side_jittered,UAVDT,M0205,M0205_000006.jpg,,10,1,auto,0,0.0,,1,0
+previous,small_ordinary_plain_extra_side_jittered,UAVDT,M1001,M1001_000665.jpg,,101,1,auto,1,0.764241,,9,1
+previous,small_ordinary_plain_extra_side_jittered,UAVDT,M1001,M1001_001330.jpg,,22,1,auto,1,0.708445,,5,3
+previous,small_ordinary_plain_extra_side_jittered,UAVDT,M1001,M1001_001330.jpg,,23,1,auto,0,0.0,,5,3
+previous,small_ordinary_plain_extra_side_jittered,UAVDT,M1007,M1007_000407.jpg,,8,1,auto,1,0.668566,,1,3
+previous,small_ordinary_plain_extra_side_jittered,UAVDT,M1007,M1007_000659.jpg,,13,1,auto,1,0.575557,,9,1
+previous,small_ordinary_plain_extra_side_jittered,UAVDT,M1007,M1007_000444.jpg,,40,1,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,UAVDT,M1101,M1101_000132.jpg,,38,1,auto,1,0.8641,,4,1
+previous,small_ordinary_plain_extra_side_jittered,UAVDT,M1101,M1101_000656.jpg,,18,1,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,Iraq UAV,DJI_0006,DJI_0006-01_jpg.rf.a10373b9ed04c5ba5db4fd6122f67f96.jpg,,,1,auto,1,0.540529,,5,3
+previous,small_ordinary_plain_extra_side_jittered,Iraq UAV,DJI_0006,DJI_0006-31_jpg.rf.9c25572e7c7f035c2270e4288a9fec4f.jpg,,,1,auto,1,0.40572,,5,3
+previous,small_ordinary_plain_extra_side_jittered,Iraq UAV,DJI_0007,DJI_0007-22_jpg.rf.4fa84ccde800e9975e828a5f3dcd297a.jpg,,,1,auto,1,0.579844,,9,1
+previous,small_ordinary_plain_extra_side_jittered,Iraq UAV,DJI_0007,DJI_0007-52_jpg.rf.b9f06d27d889514d8ba1e7e3b4863a30.jpg,,,1,auto,1,0.488491,,9,1
+previous,small_ordinary_plain_extra_side_jittered,Iraq UAV,DJI_0008,DJI_0008-33_jpg.rf.08c546d9f4bbee77cc000d7469654e3e.jpg,,,1,auto,1,0.364786,,9,1
+previous,small_ordinary_plain_extra_side_jittered,Iraq UAV,DJI_0013,DJI_0013-08_jpg.rf.71700c25585cf31a18491af52ec742ad.jpg,,,1,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,Iraq UAV,DJI_0013,DJI_0013-18_jpg.rf.1f25f3f520f3322b28dbde5156c79e81.jpg,,,1,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,Iraq UAV,video_2022-10-07_11-44-22,video_2022-10-07_11-44-22-047_jpg.rf.8ee1d8da673df7a78cb6e7c9a1063362.jpg,,,9,auto,1,0.365594,,4,5
+previous,small_ordinary_plain_extra_side_jittered,Iraq UAV,DJI_0007,DJI_0007-29_jpg.rf.8d071a8a15657baffe80e60199980c63.jpg,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,Iraq UAV,DJI_0013,DJI_0013-28_jpg.rf.28f105446e6abcb360ffc3e40e9932ec.jpg,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,VisDrone daylight,uav0000355_00001_v,uav0000355_00001_v_0000044.jpg,,2,9,auto,1,0.718202,,9,1
+previous,small_ordinary_plain_extra_side_jittered,VisDrone daylight,uav0000370_00001_v,uav0000370_00001_v_0000133.jpg,,3,9,auto,1,0.724301,,1,9
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_06400,06492.jpg,,,1,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_00000,00061.jpg,,,1,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_02100,02131.jpg,,,1,auto,1,0.855915,,1,3
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_04300,04333.jpg,,,1,auto,1,0.864209,,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_02500,02578.jpg,,,1,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_05600,05681.jpg,,,1,auto,0,0.057998,,5,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_08600,08675.jpg,,,1,auto,1,0.757841,,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_05800,05868.jpg,,,1,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_08300,08337.jpg,,,1,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_07800,07852.jpg,,,1,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_07300,07384.jpg,,,1,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_07000,07098.jpg,,,1,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_01500,01555.jpg,,,1,auto,1,0.937773,,1,9
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_08100,08169.jpg,,,1,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_05600,05634.jpg,,,1,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_02700,02769.jpg,,,1,auto,1,0.994519,,1,9
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_08500,08552.jpg,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_06200,06243.jpg,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_07700,07705.jpg,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_05200,05263.jpg,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_06200,06202.jpg,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_04500,04563.jpg,,,9,auto,1,0.957404,,4,9
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_00200,00200.jpg,,,9,auto,1,0.935675,,5,3
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_08800,08882.jpg,,,9,auto,0,0.0,,1,3
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_01200,01200.jpg,,,9,auto,0,0.0,,2,9
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_08900,08946.jpg,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_08300,08323.jpg,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_05200,05271.jpg,,,9,auto,0,0.0,,1,9
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_06600,06671.jpg,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_04300,04343.jpg,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_02500,02597.jpg,,,9,auto,1,0.844136,,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_01200,01279.jpg,,,9,auto,0,0.0,,9,3
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_04200,04238.jpg,,,9,auto,1,0.977917,,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_05800,05887.jpg,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_07100,07149.jpg,,,9,auto,0,0.0,,1,0
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_05600,05665.jpg,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_07000,07055.jpg,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_08000,08071.jpg,,,9,auto,0,0.0,,1,9
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_06900,06937.jpg,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_07900,07937.jpg,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_08700,08746.jpg,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_06900,06923.jpg,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_01600,01665.jpg,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_05100,05106.jpg,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_07000,07015.jpg,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,VisDrone MOT fresh,uav0000268_05773_v,uav0000268_05773_v_0000084.jpg,,5,1,auto,0,0.0,,1,9
+previous,small_ordinary_plain_extra_side_jittered,VisDrone MOT fresh,uav0000138_00000_v,uav0000138_00000_v_0000149.jpg,,86,1,auto,1,0.948495,,1,9
+previous,small_ordinary_plain_extra_side_jittered,VisDrone MOT fresh,uav0000278_00001_v,uav0000278_00001_v_0000890.jpg,,76,1,auto,1,0.813451,,1,9
+previous,small_ordinary_plain_extra_side_jittered,UAV-OBB fresh,frame,frame_000072_jpg.rf.6ce343175a5a852897e1fa7c2d9f7437.jpg,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231028,DJI_20231028204721_0004_V.JPG,,,9,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231028,DJI_20231028204833_0040_V.JPG,,,9,requested,0,0.0,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231028,DJI_20231028204945_0076_V.JPG,,,1,requested,1,0.981108,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231028,DJI_20231028205033_0100_V.JPG,,,1,requested,0,0.0,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231028,DJI_20231028205121_0124_V.JPG,,,1,requested,1,0.767262,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231028,DJI_20231028205121_0124_V.JPG,,,9,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231028,DJI_20231028210727_0025_V.JPG,,,1,requested,1,0.847564,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231028,DJI_20231028210727_0025_V.JPG,,,9,requested,1,0.996036,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231028,DJI_20231028210815_0049_V.JPG,,,9,requested,1,0.83115,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231028,DJI_20231028210927_0085_V.JPG,,,1,requested,1,0.907294,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231028,DJI_20231028211415_0229_V.JPG,,,9,requested,1,0.580888,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231028,DJI_20231028211749_0318_V.JPG,,,9,requested,0,0.0,1,9,6
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231028,DJI_20231028211956_0371_V.JPG,,,1,requested,1,0.826226,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231028,DJI_20231028211956_0371_V.JPG,,,9,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231028,DJI_20231028212114_0410_V.JPG,,,1,requested,0,0.0,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231028,DJI_20231028212250_0458_V.JPG,,,9,requested,1,0.921839,1,9,7
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231031,DJI_20231031220532_0068_V.JPG,,,1,requested,0,0.0,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231031,DJI_20231031220638_0101_V.JPG,,,9,requested,1,0.928023,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231031,DJI_20231031220734_0129_V.JPG,,,1,requested,1,0.998711,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231031,DJI_20231031220758_0141_V.JPG,,,1,requested,1,0.778668,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231031,DJI_20231031222125_0182_V.JPG,,,1,requested,1,0.911894,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231031,DJI_20231031222409_0264_V.JPG,,,1,requested,0,0.0,1,5,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231031,DJI_20231031222709_0301_V.JPG,,,1,requested,0,0.0,1,9,4
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231031,DJI_20231031222921_0356_V.JPG,,,1,requested,0,0.0,0,7,3
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231031,DJI_20231031222921_0356_V.JPG,,,9,requested,0,0.0,1,7,3
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231031,DJI_20231031223019_0385_V.JPG,,,1,requested,0,0.0,0,4,3
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231102,DJI_20231102194716_0003_V.JPG,,,1,requested,0,0.0,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231102,DJI_20231102194908_0059_V.JPG,,,1,requested,0,0.0,1,9,3
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231102,DJI_20231102195530_0250_V.JPG,,,1,requested,0,0.0,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231102,DJI_20231102195941_0364_V.JPG,,,1,requested,1,0.776305,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231102,DJI_20231102195941_0364_V.JPG,,,9,requested,0,0.0,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231102,DJI_20231102200005_0376_V.JPG,,,1,requested,0,0.0,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231102,DJI_20231102200029_0388_V.JPG,,,1,requested,0,0.0,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231102,DJI_20231102200029_0388_V.JPG,,,9,requested,0,0.0,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231102,DJI_20231102200117_0412_V.JPG,,,1,requested,0,0.0,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231102,DJI_20231102200143_0425_V.JPG,,,1,requested,0,0.125545,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231102,DJI_20231102200221_0444_V.JPG,,,1,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231102,DJI_20231102200221_0444_V.JPG,,,9,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_jittered,TrafficNight,20231102,DJI_20231102200245_0456_V.JPG,,,1,requested,0,0.0,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,UAVDT,M0203,M0203_000716.jpg,,24,1,requested,1,0.134602,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,UAVDT,M0203,M0203_000749.jpg,,25,1,requested,1,0.485685,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,UAVDT,M0205,M0205_000010.jpg,,9,1,requested,1,0.908094,1,1,0
+previous,small_ordinary_plain_extra_side_jittered,UAVDT,M0205,M0205_000010.jpg,,12,1,requested,0,0.0,1,1,0
+previous,small_ordinary_plain_extra_side_jittered,UAVDT,M0205,M0205_000006.jpg,,10,1,requested,0,0.0,1,1,0
+previous,small_ordinary_plain_extra_side_jittered,UAVDT,M1001,M1001_000665.jpg,,101,1,requested,1,0.764241,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,UAVDT,M1001,M1001_001330.jpg,,22,1,requested,1,0.694615,1,5,3
+previous,small_ordinary_plain_extra_side_jittered,UAVDT,M1001,M1001_001330.jpg,,23,1,requested,0,0.0,1,5,3
+previous,small_ordinary_plain_extra_side_jittered,UAVDT,M1007,M1007_000407.jpg,,8,1,requested,1,0.668566,1,1,3
+previous,small_ordinary_plain_extra_side_jittered,UAVDT,M1007,M1007_000444.jpg,,40,1,requested,0,0.0,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,UAVDT,M1101,M1101_000132.jpg,,38,1,requested,1,0.8641,1,4,1
+previous,small_ordinary_plain_extra_side_jittered,UAVDT,M1101,M1101_000656.jpg,,18,1,requested,0,0.0,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,Iraq UAV,DJI_0006,DJI_0006-01_jpg.rf.a10373b9ed04c5ba5db4fd6122f67f96.jpg,,,1,requested,1,0.540529,1,5,3
+previous,small_ordinary_plain_extra_side_jittered,Iraq UAV,DJI_0006,DJI_0006-31_jpg.rf.9c25572e7c7f035c2270e4288a9fec4f.jpg,,,1,requested,1,0.40572,1,5,3
+previous,small_ordinary_plain_extra_side_jittered,Iraq UAV,DJI_0007,DJI_0007-22_jpg.rf.4fa84ccde800e9975e828a5f3dcd297a.jpg,,,1,requested,1,0.579844,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,Iraq UAV,DJI_0007,DJI_0007-52_jpg.rf.b9f06d27d889514d8ba1e7e3b4863a30.jpg,,,1,requested,1,0.488491,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,Iraq UAV,DJI_0008,DJI_0008-33_jpg.rf.08c546d9f4bbee77cc000d7469654e3e.jpg,,,1,requested,1,0.364786,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,Iraq UAV,DJI_0013,DJI_0013-08_jpg.rf.71700c25585cf31a18491af52ec742ad.jpg,,,1,requested,0,0.0,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,Iraq UAV,DJI_0013,DJI_0013-18_jpg.rf.1f25f3f520f3322b28dbde5156c79e81.jpg,,,1,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_jittered,Iraq UAV,DJI_0015,DJI_0015-14_jpg.rf.c10b14d117a72856a4e014d83a91d226.jpg,,,1,requested,0,0.0,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,Iraq UAV,DJI_0013,DJI_0013-28_jpg.rf.28f105446e6abcb360ffc3e40e9932ec.jpg,,,9,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_jittered,VisDrone daylight,uav0000355_00001_v,uav0000355_00001_v_0000044.jpg,,2,9,requested,1,0.718202,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,VisDrone daylight,uav0000370_00001_v,uav0000370_00001_v_0000133.jpg,,3,9,requested,1,0.724301,1,1,9
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_06400,06492.jpg,,,1,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_00000,00061.jpg,,,1,requested,0,0.0,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_02100,02131.jpg,,,1,requested,1,0.855915,1,1,3
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_04300,04333.jpg,,,1,requested,1,0.864209,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_02500,02578.jpg,,,1,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_05600,05681.jpg,,,1,requested,0,0.057998,1,5,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_08600,08675.jpg,,,1,requested,1,0.757841,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_05800,05868.jpg,,,1,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_08300,08337.jpg,,,1,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_07800,07852.jpg,,,1,requested,0,0.0,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_07300,07384.jpg,,,1,requested,0,0.0,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_07000,07098.jpg,,,1,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_01500,01555.jpg,,,1,requested,1,0.937773,1,1,9
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_08100,08169.jpg,,,1,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_05600,05634.jpg,,,1,requested,0,0.0,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_08500,08552.jpg,,,9,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_06200,06243.jpg,,,9,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_05700,05723.jpg,,,9,requested,0,0.0,1,1,8
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_07700,07705.jpg,,,9,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_05200,05263.jpg,,,9,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_04100,04150.jpg,,,9,requested,0,0.0,1,5,9
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_02200,02252.jpg,,,9,requested,1,0.348568,1,1,9
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_04600,04602.jpg,,,9,requested,1,0.554524,1,7,9
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_04500,04563.jpg,,,9,requested,1,0.957404,1,4,9
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_00200,00200.jpg,,,9,requested,1,0.959774,1,5,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_08800,08882.jpg,,,9,requested,0,0.0,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_01200,01200.jpg,,,9,requested,0,0.0,1,2,9
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_08900,08946.jpg,,,9,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_08000,08024.jpg,,,9,requested,1,0.753637,1,2,9
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_08300,08323.jpg,,,9,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_06600,06671.jpg,,,9,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_04800,04899.jpg,,,9,requested,0,0.0,1,7,9
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_04300,04343.jpg,,,9,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_02500,02597.jpg,,,9,requested,1,0.844136,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_04200,04238.jpg,,,9,requested,1,0.977917,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_05800,05887.jpg,,,9,requested,0,0.0,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_05600,05665.jpg,,,9,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_07000,07055.jpg,,,9,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_06900,06937.jpg,,,9,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_07900,07937.jpg,,,9,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_08700,08746.jpg,,,9,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_06900,06923.jpg,,,9,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_01600,01665.jpg,,,9,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_05100,05106.jpg,,,9,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_jittered,DroneVehicle RGB,frames_07000,07015.jpg,,,9,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_jittered,VisDrone MOT fresh,uav0000268_05773_v,uav0000268_05773_v_0000312.jpg,,21,9,requested,0,0.0,1,1,9
+previous,small_ordinary_plain_extra_side_jittered,VisDrone MOT fresh,uav0000138_00000_v,uav0000138_00000_v_0000149.jpg,,86,1,requested,1,0.948495,1,1,9
+previous,small_ordinary_plain_extra_side_jittered,VisDrone MOT fresh,uav0000138_00000_v,uav0000138_00000_v_0000003.jpg,,81,1,requested,0,0.0,1,1,9
+previous,small_ordinary_plain_extra_side_jittered,VisDrone MOT fresh,uav0000138_00000_v,uav0000138_00000_v_0000005.jpg,,48,1,requested,0,0.0,1,1,9
+previous,small_ordinary_plain_extra_side_jittered,VisDrone MOT fresh,uav0000138_00000_v,uav0000138_00000_v_0000181.jpg,,100,1,requested,1,0.916329,1,1,9
+previous,small_ordinary_plain_extra_side_jittered,VisDrone MOT fresh,uav0000278_00001_v,uav0000278_00001_v_0000890.jpg,,76,1,requested,1,0.813451,1,1,9
+previous,small_ordinary_plain_extra_side_jittered,UAV-OBB fresh,frame,frame_000072_jpg.rf.6ce343175a5a852897e1fa7c2d9f7437.jpg,,,9,requested,0,0.0,1,9,1
+previous,small_ordinary_plain_extra_side_jittered,VisDrone MOT fresh,uav0000268_05773_v,uav0000268_05773_v_0000749.jpg,,45,1,requested_no_truck,0,0.0,1,1,9
+previous,small_ordinary_plain_extra_side_jittered,VisDrone MOT fresh,uav0000268_05773_v,uav0000268_05773_v_0000084.jpg,,5,1,requested_no_truck,0,0.0,0,1,9
+previous,small_ordinary_plain_extra_side_jittered,VisDrone MOT fresh,uav0000138_00000_v,uav0000138_00000_v_0000149.jpg,,86,1,requested_no_truck,1,0.948495,0,1,9
+previous,small_ordinary_plain_extra_side_jittered,VisDrone MOT fresh,uav0000138_00000_v,uav0000138_00000_v_0000113.jpg,,84,1,requested_no_truck,0,0.0,1,1,9
+previous,small_ordinary_plain_extra_side_jittered,UAV-OBB fresh,frame,frame_000047_jpg.rf.319ec6d9fb8d29ec26fe8d612a7b88f8.jpg,,,1,requested_no_truck,0,0.0,1,1,9
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231028,DJI_20231028204721_0004_V.JPG,,,1,auto,1,0.944533,,9,1
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231028,DJI_20231028204721_0004_V.JPG,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231028,DJI_20231028205033_0100_V.JPG,,,1,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231028,DJI_20231028205121_0124_V.JPG,,,1,auto,1,0.767262,,9,1
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231028,DJI_20231028205121_0124_V.JPG,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231028,DJI_20231028210727_0025_V.JPG,,,1,auto,1,0.847564,,9,1
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231028,DJI_20231028210727_0025_V.JPG,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231028,DJI_20231028210751_0037_V.JPG,,,1,auto,1,0.659536,,9,1
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231028,DJI_20231028210751_0037_V.JPG,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231028,DJI_20231028210927_0085_V.JPG,,,1,auto,1,0.907294,,9,1
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231028,DJI_20231028211503_0253_V.JPG,,,1,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231028,DJI_20231028211503_0253_V.JPG,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231031,DJI_20231031220532_0068_V.JPG,,,1,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231031,DJI_20231031220734_0129_V.JPG,,,1,auto,1,0.998711,,9,1
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231031,DJI_20231031220734_0129_V.JPG,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231031,DJI_20231031222125_0182_V.JPG,,,1,auto,1,0.911894,,9,1
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231031,DJI_20231031222709_0301_V.JPG,,,1,auto,0,0.0,,9,4
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231031,DJI_20231031222739_0316_V.JPG,,,1,auto,0,0.0,,9,4
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231031,DJI_20231031222857_0355_V.JPG,,,1,auto,0,0.0,,9,4
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231031,DJI_20231031223019_0385_V.JPG,,,1,auto,0,0.0,,4,3
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231102,DJI_20231102195941_0364_V.JPG,,,1,auto,1,0.776305,,9,1
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231102,DJI_20231102195941_0364_V.JPG,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231102,DJI_20231102200029_0388_V.JPG,,,1,auto,1,0.764965,,9,1
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231102,DJI_20231102200029_0388_V.JPG,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231102,DJI_20231102200053_0400_V.JPG,,,1,auto,0,0.0,,9,3
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231102,DJI_20231102200053_0400_V.JPG,,,9,auto,0,0.0,,9,3
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231102,DJI_20231102200117_0412_V.JPG,,,1,auto,0,0.0,,1,3
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231102,DJI_20231102200117_0412_V.JPG,,,9,auto,0,0.0,,1,3
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231102,DJI_20231102200143_0425_V.JPG,,,1,auto,0,0.125545,,9,1
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231102,DJI_20231102200143_0425_V.JPG,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231102,DJI_20231102200221_0444_V.JPG,,,1,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231102,DJI_20231102200221_0444_V.JPG,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,UAVDT,M0203,M0203_000716.jpg,,24,1,auto,1,0.134602,,9,1
+previous,small_ordinary_plain_extra_side_localized,UAVDT,M0203,M0203_000749.jpg,,25,1,auto,1,0.485685,,9,1
+previous,small_ordinary_plain_extra_side_localized,UAVDT,M0205,M0205_000010.jpg,,9,1,auto,1,0.908094,,1,0
+previous,small_ordinary_plain_extra_side_localized,UAVDT,M0205,M0205_000010.jpg,,12,1,auto,0,0.0,,1,0
+previous,small_ordinary_plain_extra_side_localized,UAVDT,M0205,M0205_000302.jpg,,6,1,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,UAVDT,M0205,M0205_000006.jpg,,10,1,auto,0,0.0,,1,0
+previous,small_ordinary_plain_extra_side_localized,UAVDT,M1001,M1001_001281.jpg,,21,1,auto,1,0.722374,,9,1
+previous,small_ordinary_plain_extra_side_localized,UAVDT,M1001,M1001_000665.jpg,,101,1,auto,1,0.764241,,9,1
+previous,small_ordinary_plain_extra_side_localized,UAVDT,M1001,M1001_001330.jpg,,22,1,auto,1,0.708445,,5,3
+previous,small_ordinary_plain_extra_side_localized,UAVDT,M1001,M1001_001330.jpg,,23,1,auto,0,0.0,,5,3
+previous,small_ordinary_plain_extra_side_localized,UAVDT,M1001,M1001_001404.jpg,,26,1,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,UAVDT,M1007,M1007_000337.jpg,,38,1,auto,0,0.0,,1,3
+previous,small_ordinary_plain_extra_side_localized,UAVDT,M1007,M1007_000407.jpg,,8,1,auto,1,0.668566,,1,3
+previous,small_ordinary_plain_extra_side_localized,UAVDT,M1007,M1007_000659.jpg,,13,1,auto,1,0.575557,,9,3
+previous,small_ordinary_plain_extra_side_localized,UAVDT,M1007,M1007_000444.jpg,,40,1,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,UAVDT,M1007,M1007_000173.jpg,,28,1,auto,0,0.0,,1,3
+previous,small_ordinary_plain_extra_side_localized,UAVDT,M1101,M1101_000132.jpg,,38,1,auto,1,0.8641,,4,1
+previous,small_ordinary_plain_extra_side_localized,UAVDT,M1101,M1101_000656.jpg,,18,1,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,Iraq UAV,DJI_0006,DJI_0006-01_jpg.rf.a10373b9ed04c5ba5db4fd6122f67f96.jpg,,,1,auto,1,0.540529,,5,3
+previous,small_ordinary_plain_extra_side_localized,Iraq UAV,DJI_0006,DJI_0006-31_jpg.rf.9c25572e7c7f035c2270e4288a9fec4f.jpg,,,1,auto,1,0.40572,,5,3
+previous,small_ordinary_plain_extra_side_localized,Iraq UAV,DJI_0007,DJI_0007-22_jpg.rf.4fa84ccde800e9975e828a5f3dcd297a.jpg,,,1,auto,1,0.579844,,9,1
+previous,small_ordinary_plain_extra_side_localized,Iraq UAV,DJI_0007,DJI_0007-52_jpg.rf.b9f06d27d889514d8ba1e7e3b4863a30.jpg,,,1,auto,1,0.488491,,9,1
+previous,small_ordinary_plain_extra_side_localized,Iraq UAV,DJI_0008,DJI_0008-33_jpg.rf.08c546d9f4bbee77cc000d7469654e3e.jpg,,,1,auto,1,0.364786,,9,1
+previous,small_ordinary_plain_extra_side_localized,Iraq UAV,video_2022-10-07_11-44-22,video_2022-10-07_11-44-22-047_jpg.rf.8ee1d8da673df7a78cb6e7c9a1063362.jpg,,,9,auto,1,0.365594,,4,5
+previous,small_ordinary_plain_extra_side_localized,Iraq UAV,DJI_0007,DJI_0007-29_jpg.rf.8d071a8a15657baffe80e60199980c63.jpg,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,Iraq UAV,DJI_0013,DJI_0013-28_jpg.rf.28f105446e6abcb360ffc3e40e9932ec.jpg,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,Iraq UAV,video_2022-10-07_11-44-33,video_2022-10-07_11-44-33-026_jpg.rf.2f177f97fd0c157a0b296809d2814a71.jpg,,,9,auto,1,0.510867,,9,5
+previous,small_ordinary_plain_extra_side_localized,VisDrone daylight,uav0000355_00001_v,uav0000355_00001_v_0000044.jpg,,2,9,auto,1,0.718202,,9,1
+previous,small_ordinary_plain_extra_side_localized,VisDrone daylight,uav0000355_00001_v,uav0000355_00001_v_0000442.jpg,,64,1,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,VisDrone daylight,uav0000355_00001_v,uav0000355_00001_v_0000215.jpg,,57,1,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,VisDrone daylight,uav0000355_00001_v,uav0000355_00001_v_0000215.jpg,,17,1,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_06400,06492.jpg,,,1,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_06600,06690.jpg,,,1,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_00000,00061.jpg,,,1,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_02100,02131.jpg,,,1,auto,1,0.855915,,1,3
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_04300,04333.jpg,,,1,auto,1,0.864209,,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_02500,02578.jpg,,,1,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_05600,05681.jpg,,,1,auto,0,0.057998,,5,3
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_08600,08675.jpg,,,1,auto,1,0.757841,,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_05800,05868.jpg,,,1,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_00900,00939.jpg,,,1,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_02300,02336.jpg,,,1,auto,1,1.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_07800,07852.jpg,,,1,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_07300,07384.jpg,,,1,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_07000,07098.jpg,,,1,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_05300,05380.jpg,,,1,auto,0,0.0,,1,6
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_08100,08169.jpg,,,1,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_05600,05634.jpg,,,1,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_02700,02769.jpg,,,1,auto,1,0.994519,,1,9
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_08500,08552.jpg,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_07700,07705.jpg,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_05200,05263.jpg,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_01700,01783.jpg,,,9,auto,1,0.903912,,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_06200,06202.jpg,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_05700,05755.jpg,,,9,auto,0,0.0,,1,0
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_04500,04563.jpg,,,9,auto,1,0.957404,,4,9
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_00200,00200.jpg,,,9,auto,1,0.935675,,5,3
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_01200,01200.jpg,,,9,auto,0,0.0,,2,9
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_08900,08946.jpg,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_05200,05271.jpg,,,9,auto,0,0.0,,1,9
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_06600,06671.jpg,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_04300,04343.jpg,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_02500,02597.jpg,,,9,auto,1,0.844136,,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_01200,01279.jpg,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_07100,07149.jpg,,,9,auto,0,0.0,,1,0
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_08700,08746.jpg,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_06900,06923.jpg,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_01600,01665.jpg,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_07700,07744.jpg,,,9,auto,0,0.0,,9,4
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_07000,07015.jpg,,,9,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,VisDrone MOT fresh,uav0000268_05773_v,uav0000268_05773_v_0000084.jpg,,5,1,auto,0,0.0,,1,9
+previous,small_ordinary_plain_extra_side_localized,UAV-OBB fresh,DJI_20250526183651_0034_D-M4v,DJI_20250526183651_0034_D-M4v_frame_005_jpg.rf.ffb15c89f359b01510391cd15d78e3aa.jpg,,,1,auto,0,0.0,,9,1
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231028,DJI_20231028204721_0004_V.JPG,,,9,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231028,DJI_20231028205033_0100_V.JPG,,,1,requested,0,0.0,1,9,1
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231028,DJI_20231028205121_0124_V.JPG,,,1,requested,1,0.767262,1,9,1
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231028,DJI_20231028205121_0124_V.JPG,,,9,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231028,DJI_20231028210727_0025_V.JPG,,,1,requested,1,0.847564,1,9,1
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231028,DJI_20231028210815_0049_V.JPG,,,9,requested,1,0.83115,1,9,1
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231028,DJI_20231028210927_0085_V.JPG,,,1,requested,1,0.907294,1,9,1
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231028,DJI_20231028211415_0229_V.JPG,,,9,requested,1,0.580888,1,9,1
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231028,DJI_20231028211503_0253_V.JPG,,,1,requested,0,0.0,1,1,2
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231028,DJI_20231028211749_0318_V.JPG,,,9,requested,0,0.0,1,9,6
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231028,DJI_20231028212250_0458_V.JPG,,,9,requested,1,0.921839,1,9,7
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231031,DJI_20231031220532_0068_V.JPG,,,1,requested,0,0.0,1,9,1
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231031,DJI_20231031220638_0101_V.JPG,,,9,requested,1,0.928023,1,9,1
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231031,DJI_20231031220734_0129_V.JPG,,,1,requested,1,0.998711,1,9,1
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231031,DJI_20231031220758_0141_V.JPG,,,1,requested,1,0.778668,1,9,1
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231031,DJI_20231031222125_0182_V.JPG,,,1,requested,1,0.911894,1,9,1
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231031,DJI_20231031222709_0301_V.JPG,,,1,requested,0,0.0,1,9,4
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231031,DJI_20231031222739_0316_V.JPG,,,1,requested,0,0.0,0,9,4
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231031,DJI_20231031222857_0355_V.JPG,,,1,requested,0,0.0,0,9,4
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231031,DJI_20231031223019_0385_V.JPG,,,1,requested,0,0.0,0,4,3
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231102,DJI_20231102194819_0035_V.JPG,,,1,requested,0,0.0,1,9,6
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231102,DJI_20231102194908_0059_V.JPG,,,1,requested,0,0.0,1,9,3
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231102,DJI_20231102195530_0250_V.JPG,,,1,requested,0,0.0,1,9,1
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231102,DJI_20231102195632_0281_V.JPG,,,9,requested,0,0.0,1,9,6
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231102,DJI_20231102195941_0364_V.JPG,,,1,requested,1,0.776305,1,9,1
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231102,DJI_20231102200029_0388_V.JPG,,,1,requested,0,0.0,1,9,1
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231102,DJI_20231102200029_0388_V.JPG,,,9,requested,0,0.0,1,9,1
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231102,DJI_20231102200143_0425_V.JPG,,,1,requested,0,0.125545,1,9,1
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231102,DJI_20231102200221_0444_V.JPG,,,1,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231102,DJI_20231102200221_0444_V.JPG,,,9,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_localized,TrafficNight,20231102,DJI_20231102200245_0456_V.JPG,,,1,requested,0,0.0,1,9,1
+previous,small_ordinary_plain_extra_side_localized,UAVDT,M0203,M0203_000716.jpg,,24,1,requested,1,0.134602,1,9,1
+previous,small_ordinary_plain_extra_side_localized,UAVDT,M0203,M0203_000749.jpg,,25,1,requested,1,0.485685,1,9,1
+previous,small_ordinary_plain_extra_side_localized,UAVDT,M0205,M0205_000010.jpg,,9,1,requested,1,0.908094,1,1,0
+previous,small_ordinary_plain_extra_side_localized,UAVDT,M0205,M0205_000010.jpg,,12,1,requested,0,0.0,1,1,0
+previous,small_ordinary_plain_extra_side_localized,UAVDT,M0205,M0205_000302.jpg,,6,1,requested,0,0.0,1,9,1
+previous,small_ordinary_plain_extra_side_localized,UAVDT,M0205,M0205_000006.jpg,,10,1,requested,0,0.0,1,1,0
+previous,small_ordinary_plain_extra_side_localized,UAVDT,M1001,M1001_001281.jpg,,21,1,requested,1,0.722374,1,9,1
+previous,small_ordinary_plain_extra_side_localized,UAVDT,M1001,M1001_000665.jpg,,101,1,requested,1,0.764241,1,9,1
+previous,small_ordinary_plain_extra_side_localized,UAVDT,M1001,M1001_001330.jpg,,22,1,requested,1,0.694615,1,5,3
+previous,small_ordinary_plain_extra_side_localized,UAVDT,M1001,M1001_001330.jpg,,23,1,requested,0,0.0,1,5,3
+previous,small_ordinary_plain_extra_side_localized,UAVDT,M1001,M1001_001404.jpg,,26,1,requested,0,0.0,1,9,1
+previous,small_ordinary_plain_extra_side_localized,UAVDT,M1007,M1007_000337.jpg,,38,1,requested,0,0.0,1,1,3
+previous,small_ordinary_plain_extra_side_localized,UAVDT,M1007,M1007_000407.jpg,,8,1,requested,1,0.668566,1,1,3
+previous,small_ordinary_plain_extra_side_localized,UAVDT,M1007,M1007_000444.jpg,,40,1,requested,0,0.0,1,9,1
+previous,small_ordinary_plain_extra_side_localized,UAVDT,M1007,M1007_000173.jpg,,28,1,requested,0,0.0,1,1,3
+previous,small_ordinary_plain_extra_side_localized,UAVDT,M1101,M1101_000132.jpg,,38,1,requested,1,0.8641,1,4,1
+previous,small_ordinary_plain_extra_side_localized,UAVDT,M1101,M1101_000656.jpg,,18,1,requested,0,0.0,1,9,1
+previous,small_ordinary_plain_extra_side_localized,Iraq UAV,DJI_0006,DJI_0006-01_jpg.rf.a10373b9ed04c5ba5db4fd6122f67f96.jpg,,,1,requested,1,0.540529,1,5,3
+previous,small_ordinary_plain_extra_side_localized,Iraq UAV,DJI_0006,DJI_0006-31_jpg.rf.9c25572e7c7f035c2270e4288a9fec4f.jpg,,,1,requested,1,0.40572,1,5,3
+previous,small_ordinary_plain_extra_side_localized,Iraq UAV,DJI_0007,DJI_0007-22_jpg.rf.4fa84ccde800e9975e828a5f3dcd297a.jpg,,,1,requested,1,0.579844,1,9,1
+previous,small_ordinary_plain_extra_side_localized,Iraq UAV,DJI_0007,DJI_0007-52_jpg.rf.b9f06d27d889514d8ba1e7e3b4863a30.jpg,,,1,requested,1,0.488491,1,9,1
+previous,small_ordinary_plain_extra_side_localized,Iraq UAV,DJI_0008,DJI_0008-33_jpg.rf.08c546d9f4bbee77cc000d7469654e3e.jpg,,,1,requested,1,0.364786,1,9,1
+previous,small_ordinary_plain_extra_side_localized,Iraq UAV,DJI_0015,DJI_0015-14_jpg.rf.c10b14d117a72856a4e014d83a91d226.jpg,,,1,requested,0,0.0,1,9,1
+previous,small_ordinary_plain_extra_side_localized,Iraq UAV,DJI_0013,DJI_0013-28_jpg.rf.28f105446e6abcb360ffc3e40e9932ec.jpg,,,9,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_localized,Iraq UAV,video_2022-10-07_11-44-33,video_2022-10-07_11-44-33-026_jpg.rf.2f177f97fd0c157a0b296809d2814a71.jpg,,,9,requested,1,0.510867,0,9,5
+previous,small_ordinary_plain_extra_side_localized,VisDrone daylight,uav0000355_00001_v,uav0000355_00001_v_0000044.jpg,,2,9,requested,1,0.718202,1,9,1
+previous,small_ordinary_plain_extra_side_localized,VisDrone daylight,uav0000355_00001_v,uav0000355_00001_v_0000442.jpg,,64,1,requested,0,0.0,1,9,1
+previous,small_ordinary_plain_extra_side_localized,VisDrone daylight,uav0000355_00001_v,uav0000355_00001_v_0000215.jpg,,57,1,requested,0,0.0,1,9,1
+previous,small_ordinary_plain_extra_side_localized,VisDrone daylight,uav0000355_00001_v,uav0000355_00001_v_0000215.jpg,,17,1,requested,0,0.0,1,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_06400,06492.jpg,,,1,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_06600,06690.jpg,,,1,requested,0,0.0,1,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_00000,00061.jpg,,,1,requested,0,0.0,1,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_02100,02131.jpg,,,1,requested,1,0.855915,1,1,3
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_04300,04333.jpg,,,1,requested,1,0.864209,1,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_02500,02578.jpg,,,1,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_05600,05681.jpg,,,1,requested,0,0.057998,1,5,3
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_08600,08675.jpg,,,1,requested,1,0.757841,1,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_05800,05868.jpg,,,1,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_00900,00939.jpg,,,1,requested,0,0.0,1,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_02300,02336.jpg,,,1,requested,1,1.0,1,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_07800,07852.jpg,,,1,requested,0,0.0,1,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_07300,07384.jpg,,,1,requested,0,0.0,1,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_07000,07098.jpg,,,1,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_05300,05380.jpg,,,1,requested,0,0.0,1,1,6
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_08100,08169.jpg,,,1,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_05600,05634.jpg,,,1,requested,0,0.0,1,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_08500,08552.jpg,,,9,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_05700,05723.jpg,,,9,requested,0,0.0,1,1,8
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_07700,07705.jpg,,,9,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_05200,05263.jpg,,,9,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_04100,04150.jpg,,,9,requested,0,0.0,1,5,9
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_01700,01783.jpg,,,9,requested,1,0.903912,1,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_05700,05755.jpg,,,9,requested,0,0.0,0,1,0
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_04600,04602.jpg,,,9,requested,1,0.554524,1,7,9
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_04500,04563.jpg,,,9,requested,1,0.957404,1,4,9
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_00200,00200.jpg,,,9,requested,1,0.959774,1,5,3
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_08800,08882.jpg,,,9,requested,0,0.0,1,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_01200,01200.jpg,,,9,requested,0,0.0,1,2,9
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_08900,08946.jpg,,,9,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_08000,08024.jpg,,,9,requested,1,0.753637,1,2,9
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_06600,06671.jpg,,,9,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_04800,04899.jpg,,,9,requested,0,0.0,1,7,9
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_04300,04343.jpg,,,9,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_02500,02597.jpg,,,9,requested,1,0.844136,1,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_08700,08746.jpg,,,9,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_06900,06923.jpg,,,9,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_01600,01665.jpg,,,9,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_06600,06635.jpg,,,9,requested,1,0.70662,1,9,1
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_07700,07744.jpg,,,9,requested,0,0.0,0,9,4
+previous,small_ordinary_plain_extra_side_localized,DroneVehicle RGB,frames_07000,07015.jpg,,,9,requested,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_localized,VisDrone MOT fresh,uav0000138_00000_v,uav0000138_00000_v_0000016.jpg,,49,1,requested,0,0.0,1,9,1
+previous,small_ordinary_plain_extra_side_localized,VisDrone MOT fresh,uav0000138_00000_v,uav0000138_00000_v_0000195.jpg,,124,1,requested,0,0.0,1,9,1
+previous,small_ordinary_plain_extra_side_localized,UAV-OBB fresh,DJI_20250526183651_0034_D-M4v,DJI_20250526183651_0034_D-M4v_frame_005_jpg.rf.ffb15c89f359b01510391cd15d78e3aa.jpg,,,1,requested,0,0.0,1,9,1
+previous,small_ordinary_plain_extra_side_localized,VisDrone MOT fresh,uav0000268_05773_v,uav0000268_05773_v_0000749.jpg,,45,1,requested_no_truck,0,0.0,1,1,9
+previous,small_ordinary_plain_extra_side_localized,VisDrone MOT fresh,uav0000268_05773_v,uav0000268_05773_v_0000084.jpg,,5,1,requested_no_truck,0,0.0,0,1,9
+previous,small_ordinary_plain_extra_side_localized,VisDrone MOT fresh,uav0000138_00000_v,uav0000138_00000_v_0000113.jpg,,84,1,requested_no_truck,0,0.0,1,1,9
+previous,small_ordinary_plain_extra_side_localized,UAV-OBB fresh,DJI_20250526183651_0034_D-M4v,DJI_20250526183651_0034_D-M4v_frame_005_jpg.rf.ffb15c89f359b01510391cd15d78e3aa.jpg,,,1,requested_no_truck,0,0.0,0,9,1
+previous,small_ordinary_plain_extra_side_localized,UAV-OBB fresh,frame,frame_003241_jpg.rf.2be9c47b04184c49e5c59164322ce3ad.jpg,,,1,requested_no_truck,0,0.0,1,9,1
+independent,night_truck_jittered,UAVDT reserve,M0901,M0901_000001.jpg,1,1,1,auto,1,0.490674,,9,5
+independent,night_truck_jittered,UAVDT reserve,M0901,M0901_000856.jpg,856,7,1,auto,1,0.834952,,1,5
+independent,night_truck_jittered,UAVDT reserve,M0902,M0902_000039.jpg,39,10,1,auto,1,0.498762,,3,6
+independent,night_truck_jittered,UAVDT reserve,M0902,M0902_000172.jpg,172,1,1,auto,1,0.709325,,6,9
+independent,night_truck_jittered,UAVDT reserve,M0902,M0902_000324.jpg,324,3,1,auto,1,0.429412,,3,1
+independent,night_truck_jittered,UAVDT reserve,M0901,M0901_000001.jpg,1,1,1,requested,1,0.490674,1,9,5
+independent,night_truck_jittered,UAVDT reserve,M0901,M0901_001236.jpg,1236,18,1,requested,0,0.0,1,1,5
+independent,night_truck_jittered,UAVDT reserve,M0901,M0901_001806.jpg,1806,15,1,requested,0,0.0,1,3,1
+independent,night_truck_jittered,UAVDT reserve,M0902,M0902_000039.jpg,39,10,1,requested,1,0.498762,1,3,6
+independent,night_truck_jittered,UAVDT reserve,M0902,M0902_000172.jpg,172,1,1,requested,1,0.709325,1,6,9
+independent,night_truck_jittered,UAVDT reserve,M0902,M0902_000324.jpg,324,3,1,requested,1,0.429412,1,3,1
+independent,night_truck_jittered,UAVDT reserve,M1102,M1102_000669.jpg,669,60,1,requested,0,0.0,1,9,1
+independent,night_truck_jittered,VisDrone MOT reserve,uav0000119_02301_v,uav0000119_02301_v_0000109.jpg,109,47,1,requested,1,0.727545,1,9,1
+independent,night_truck_jittered,UAVDT reserve,M0901,M0901_000001.jpg,1,1,1,requested_no_truck,1,0.490674,0,9,5
+independent,night_truck_jittered,UAVDT reserve,M0901,M0901_000856.jpg,856,7,1,requested_no_truck,1,0.834952,0,1,5
+independent,night_truck_jittered,UAVDT reserve,M0901,M0901_001616.jpg,1616,16,1,requested_no_truck,0,0.0,1,9,1
+independent,night_truck_jittered,UAVDT reserve,M0902,M0902_000039.jpg,39,10,1,requested_no_truck,1,0.498762,0,3,6
+independent,night_truck_jittered,UAVDT reserve,M0902,M0902_000172.jpg,172,1,1,requested_no_truck,1,0.709325,0,6,9
+independent,night_truck_jittered,UAVDT reserve,M0902,M0902_000324.jpg,324,3,1,requested_no_truck,1,0.429412,0,3,1
+independent,night_truck_localized,UAVDT reserve,M0901,M0901_000001.jpg,1,1,1,auto,1,0.490674,,9,5
+independent,night_truck_localized,UAVDT reserve,M0901,M0901_000856.jpg,856,7,1,auto,1,0.834952,,1,5
+independent,night_truck_localized,UAVDT reserve,M0901,M0901_001141.jpg,1141,18,1,auto,1,0.747224,,9,1
+independent,night_truck_localized,UAVDT reserve,M0901,M0901_001426.jpg,1426,18,1,auto,1,0.730915,,1,3
+independent,night_truck_localized,UAVDT reserve,M0902,M0902_000039.jpg,39,10,1,auto,1,0.498762,,3,6
+independent,night_truck_localized,UAVDT reserve,M0902,M0902_000115.jpg,115,5,1,auto,0,0.0,,5,6
+independent,night_truck_localized,UAVDT reserve,M0902,M0902_000172.jpg,172,1,1,auto,1,0.709325,,6,1
+independent,night_truck_localized,UAVDT reserve,M0902,M0902_000210.jpg,210,3,1,auto,0,0.0,,5,1
+independent,night_truck_localized,UAVDT reserve,M0902,M0902_000324.jpg,324,3,1,auto,1,0.429412,,3,1
+independent,night_truck_localized,UAVDT reserve,M0901,M0901_000001.jpg,1,1,1,requested,1,0.490674,1,9,5
+independent,night_truck_localized,UAVDT reserve,M0901,M0901_001141.jpg,1141,18,1,requested,1,0.747224,1,9,1
+independent,night_truck_localized,UAVDT reserve,M0901,M0901_001426.jpg,1426,18,1,requested,1,0.730915,1,1,3
+independent,night_truck_localized,UAVDT reserve,M0901,M0901_001806.jpg,1806,15,1,requested,0,0.0,1,3,1
+independent,night_truck_localized,UAVDT reserve,M0902,M0902_000039.jpg,39,10,1,requested,1,0.498762,1,3,6
+independent,night_truck_localized,UAVDT reserve,M0902,M0902_000115.jpg,115,5,1,requested,0,0.0,1,5,6
+independent,night_truck_localized,UAVDT reserve,M0902,M0902_000172.jpg,172,1,1,requested,1,0.709325,1,6,1
+independent,night_truck_localized,UAVDT reserve,M0902,M0902_000324.jpg,324,3,1,requested,1,0.429412,1,3,1
+independent,night_truck_localized,VisDrone MOT reserve,uav0000119_02301_v,uav0000119_02301_v_0000109.jpg,109,47,1,requested,1,0.727545,1,9,1
+independent,night_truck_localized,UAVDT reserve,M0901,M0901_000001.jpg,1,1,1,requested_no_truck,1,0.490674,0,9,5
+independent,night_truck_localized,UAVDT reserve,M0901,M0901_000856.jpg,856,7,1,requested_no_truck,1,0.834952,0,1,5
+independent,night_truck_localized,UAVDT reserve,M0901,M0901_001141.jpg,1141,18,1,requested_no_truck,1,0.747224,0,9,1
+independent,night_truck_localized,UAVDT reserve,M0901,M0901_001426.jpg,1426,18,1,requested_no_truck,1,0.730915,0,1,3
+independent,night_truck_localized,UAVDT reserve,M0901,M0901_001616.jpg,1616,16,1,requested_no_truck,0,0.0,1,9,1
+independent,night_truck_localized,UAVDT reserve,M0902,M0902_000039.jpg,39,10,1,requested_no_truck,1,0.498762,0,3,6
+independent,night_truck_localized,UAVDT reserve,M0902,M0902_000115.jpg,115,5,1,requested_no_truck,0,0.0,0,5,6
+independent,night_truck_localized,UAVDT reserve,M0902,M0902_000172.jpg,172,1,1,requested_no_truck,1,0.709325,0,6,1
+independent,night_truck_localized,UAVDT reserve,M0902,M0902_000210.jpg,210,3,1,requested_no_truck,0,0.0,0,5,1
+independent,night_truck_localized,UAVDT reserve,M0902,M0902_000324.jpg,324,3,1,requested_no_truck,1,0.429412,0,3,1
+independent,small_ordinary_plain_extra_side_jittered,UAVDT reserve,M0901,M0901_000001.jpg,1,1,1,auto,1,0.490674,,9,5
+independent,small_ordinary_plain_extra_side_jittered,UAVDT reserve,M0901,M0901_000856.jpg,856,7,1,auto,1,0.834952,,1,3
+independent,small_ordinary_plain_extra_side_jittered,UAVDT reserve,M0901,M0901_001141.jpg,1141,18,1,auto,1,0.747224,,9,1
+independent,small_ordinary_plain_extra_side_jittered,UAVDT reserve,M0901,M0901_001426.jpg,1426,18,1,auto,1,0.730915,,1,3
+independent,small_ordinary_plain_extra_side_jittered,UAVDT reserve,M0902,M0902_000058.jpg,58,5,1,auto,0,0.0,,6,3
+independent,small_ordinary_plain_extra_side_jittered,UAVDT reserve,M0902,M0902_000172.jpg,172,1,1,auto,1,0.709325,,6,1
+independent,small_ordinary_plain_extra_side_jittered,UAVDT reserve,M0902,M0902_000210.jpg,210,3,1,auto,0,0.0,,5,3
+independent,small_ordinary_plain_extra_side_jittered,UAVDT reserve,M0902,M0902_000229.jpg,229,3,1,auto,1,0.466872,,1,3
+independent,small_ordinary_plain_extra_side_jittered,UAVDT reserve,M1102,M1102_000095.jpg,95,51,1,auto,1,0.966318,,5,1
+independent,small_ordinary_plain_extra_side_jittered,VisDrone MOT reserve,uav0000119_02301_v,uav0000119_02301_v_0000037.jpg,37,40,1,auto,1,0.790065,,1,9
+independent,small_ordinary_plain_extra_side_jittered,UAVDT reserve,M0901,M0901_000001.jpg,1,1,1,requested,1,0.490674,1,9,5
+independent,small_ordinary_plain_extra_side_jittered,UAVDT reserve,M0901,M0901_001141.jpg,1141,18,1,requested,1,0.747224,1,9,1
+independent,small_ordinary_plain_extra_side_jittered,UAVDT reserve,M0901,M0901_001236.jpg,1236,18,1,requested,0,0.0,1,1,5
+independent,small_ordinary_plain_extra_side_jittered,UAVDT reserve,M0901,M0901_001426.jpg,1426,18,1,requested,1,0.730915,1,1,3
+independent,small_ordinary_plain_extra_side_jittered,UAVDT reserve,M0901,M0901_001806.jpg,1806,15,1,requested,0,0.0,1,3,1
+independent,small_ordinary_plain_extra_side_jittered,UAVDT reserve,M0902,M0902_000058.jpg,58,5,1,requested,0,0.0,1,6,3
+independent,small_ordinary_plain_extra_side_jittered,UAVDT reserve,M0902,M0902_000172.jpg,172,1,1,requested,1,0.709325,1,6,1
+independent,small_ordinary_plain_extra_side_jittered,UAVDT reserve,M0902,M0902_000229.jpg,229,3,1,requested,1,0.466872,1,1,3
+independent,small_ordinary_plain_extra_side_jittered,UAVDT reserve,M1102,M1102_000095.jpg,95,51,1,requested,1,0.966318,1,5,1
+independent,small_ordinary_plain_extra_side_jittered,UAVDT reserve,M1102,M1102_000377.jpg,377,54,1,requested,0,0.0,1,9,1
+independent,small_ordinary_plain_extra_side_jittered,VisDrone MOT reserve,uav0000119_02301_v,uav0000119_02301_v_0000037.jpg,37,40,1,requested,1,0.790065,1,1,9
+independent,small_ordinary_plain_extra_side_jittered,VisDrone MOT reserve,uav0000119_02301_v,uav0000119_02301_v_0000109.jpg,109,47,1,requested,1,0.727545,1,9,1
+independent,small_ordinary_plain_extra_side_jittered,UAVDT reserve,M0901,M0901_000001.jpg,1,1,1,requested_no_truck,1,0.490674,0,9,5
+independent,small_ordinary_plain_extra_side_jittered,UAVDT reserve,M0901,M0901_000856.jpg,856,7,1,requested_no_truck,1,0.834952,0,1,3
+independent,small_ordinary_plain_extra_side_jittered,UAVDT reserve,M0901,M0901_001141.jpg,1141,18,1,requested_no_truck,1,0.747224,0,9,1
+independent,small_ordinary_plain_extra_side_jittered,UAVDT reserve,M0901,M0901_001426.jpg,1426,18,1,requested_no_truck,1,0.730915,0,1,3
+independent,small_ordinary_plain_extra_side_jittered,UAVDT reserve,M0901,M0901_001616.jpg,1616,16,1,requested_no_truck,0,0.0,1,9,1
+independent,small_ordinary_plain_extra_side_jittered,UAVDT reserve,M0902,M0902_000058.jpg,58,5,1,requested_no_truck,0,0.0,0,6,3
+independent,small_ordinary_plain_extra_side_jittered,UAVDT reserve,M0902,M0902_000172.jpg,172,1,1,requested_no_truck,1,0.709325,0,6,1
+independent,small_ordinary_plain_extra_side_jittered,UAVDT reserve,M0902,M0902_000210.jpg,210,3,1,requested_no_truck,0,0.0,0,5,3
+independent,small_ordinary_plain_extra_side_jittered,UAVDT reserve,M0902,M0902_000229.jpg,229,3,1,requested_no_truck,1,0.466872,0,1,3
+independent,small_ordinary_plain_extra_side_jittered,UAVDT reserve,M1102,M1102_000095.jpg,95,51,1,requested_no_truck,1,0.966318,0,5,1
+independent,small_ordinary_plain_extra_side_jittered,VisDrone MOT reserve,uav0000119_02301_v,uav0000119_02301_v_0000037.jpg,37,40,1,requested_no_truck,1,0.790065,0,1,9
+independent,small_ordinary_plain_extra_side_localized,UAVDT reserve,M0901,M0901_000001.jpg,1,1,1,auto,1,0.490674,,9,5
+independent,small_ordinary_plain_extra_side_localized,UAVDT reserve,M0901,M0901_000666.jpg,666,18,1,auto,0,0.0,,9,1
+independent,small_ordinary_plain_extra_side_localized,UAVDT reserve,M0901,M0901_000856.jpg,856,7,1,auto,1,0.834952,,1,3
+independent,small_ordinary_plain_extra_side_localized,UAVDT reserve,M0901,M0901_001141.jpg,1141,18,1,auto,1,0.747224,,9,1
+independent,small_ordinary_plain_extra_side_localized,UAVDT reserve,M0901,M0901_001426.jpg,1426,18,1,auto,1,0.730915,,1,3
+independent,small_ordinary_plain_extra_side_localized,UAVDT reserve,M0902,M0902_000039.jpg,39,10,1,auto,1,0.498762,,3,6
+independent,small_ordinary_plain_extra_side_localized,UAVDT reserve,M0902,M0902_000058.jpg,58,5,1,auto,0,0.0,,6,3
+independent,small_ordinary_plain_extra_side_localized,UAVDT reserve,M0902,M0902_000210.jpg,210,3,1,auto,0,0.0,,5,3
+independent,small_ordinary_plain_extra_side_localized,UAVDT reserve,M0902,M0902_000229.jpg,229,3,1,auto,1,0.466872,,1,3
+independent,small_ordinary_plain_extra_side_localized,UAVDT reserve,M0902,M0902_000248.jpg,248,3,1,auto,0,0.0,,1,3
+independent,small_ordinary_plain_extra_side_localized,UAVDT reserve,M0902,M0902_000267.jpg,267,3,1,auto,0,0.0,,1,3
+independent,small_ordinary_plain_extra_side_localized,UAVDT reserve,M1102,M1102_000095.jpg,95,51,1,auto,1,0.966318,,5,1
+independent,small_ordinary_plain_extra_side_localized,UAVDT reserve,M1102,M1102_000236.jpg,236,55,1,auto,1,0.901383,,9,1
+independent,small_ordinary_plain_extra_side_localized,UAVDT reserve,M1102,M1102_000622.jpg,622,60,1,auto,0,0.0,,9,1
+independent,small_ordinary_plain_extra_side_localized,UAVDT reserve,M0901,M0901_000001.jpg,1,1,1,requested,1,0.490674,1,9,5
+independent,small_ordinary_plain_extra_side_localized,UAVDT reserve,M0901,M0901_000666.jpg,666,18,1,requested,0,0.0,1,9,1
+independent,small_ordinary_plain_extra_side_localized,UAVDT reserve,M0901,M0901_001141.jpg,1141,18,1,requested,1,0.747224,1,9,1
+independent,small_ordinary_plain_extra_side_localized,UAVDT reserve,M0901,M0901_001236.jpg,1236,18,1,requested,0,0.0,1,1,5
+independent,small_ordinary_plain_extra_side_localized,UAVDT reserve,M0901,M0901_001426.jpg,1426,18,1,requested,1,0.730915,1,1,3
+independent,small_ordinary_plain_extra_side_localized,UAVDT reserve,M0902,M0902_000039.jpg,39,10,1,requested,1,0.498762,1,3,6
+independent,small_ordinary_plain_extra_side_localized,UAVDT reserve,M0902,M0902_000058.jpg,58,5,1,requested,0,0.0,1,6,3
+independent,small_ordinary_plain_extra_side_localized,UAVDT reserve,M0902,M0902_000229.jpg,229,3,1,requested,1,0.466872,1,1,3
+independent,small_ordinary_plain_extra_side_localized,UAVDT reserve,M0902,M0902_000267.jpg,267,3,1,requested,0,0.0,1,1,3
+independent,small_ordinary_plain_extra_side_localized,UAVDT reserve,M1102,M1102_000095.jpg,95,51,1,requested,1,0.966318,1,5,1
+independent,small_ordinary_plain_extra_side_localized,UAVDT reserve,M1102,M1102_000236.jpg,236,55,1,requested,1,0.901383,1,9,1
+independent,small_ordinary_plain_extra_side_localized,UAVDT reserve,M1102,M1102_000377.jpg,377,54,1,requested,0,0.0,1,9,1
+independent,small_ordinary_plain_extra_side_localized,UAVDT reserve,M1102,M1102_000622.jpg,622,60,1,requested,0,0.0,1,9,1
+independent,small_ordinary_plain_extra_side_localized,UAVDT reserve,M1102,M1102_000669.jpg,669,60,1,requested,0,0.0,1,9,1
+independent,small_ordinary_plain_extra_side_localized,VisDrone MOT reserve,uav0000119_02301_v,uav0000119_02301_v_0000109.jpg,109,47,1,requested,1,0.727545,1,9,1
+independent,small_ordinary_plain_extra_side_localized,UAVDT reserve,M0901,M0901_000001.jpg,1,1,1,requested_no_truck,1,0.490674,0,9,5
+independent,small_ordinary_plain_extra_side_localized,UAVDT reserve,M0901,M0901_000666.jpg,666,18,1,requested_no_truck,0,0.0,0,9,1
+independent,small_ordinary_plain_extra_side_localized,UAVDT reserve,M0901,M0901_000856.jpg,856,7,1,requested_no_truck,1,0.834952,0,1,3
+independent,small_ordinary_plain_extra_side_localized,UAVDT reserve,M0901,M0901_001141.jpg,1141,18,1,requested_no_truck,1,0.747224,0,9,1
+independent,small_ordinary_plain_extra_side_localized,UAVDT reserve,M0901,M0901_001426.jpg,1426,18,1,requested_no_truck,1,0.730915,0,1,3
+independent,small_ordinary_plain_extra_side_localized,UAVDT reserve,M0901,M0901_001616.jpg,1616,16,1,requested_no_truck,0,0.0,1,9,1
+independent,small_ordinary_plain_extra_side_localized,UAVDT reserve,M0902,M0902_000039.jpg,39,10,1,requested_no_truck,1,0.498762,0,3,6
+independent,small_ordinary_plain_extra_side_localized,UAVDT reserve,M0902,M0902_000058.jpg,58,5,1,requested_no_truck,0,0.0,0,6,3
+independent,small_ordinary_plain_extra_side_localized,UAVDT reserve,M0902,M0902_000210.jpg,210,3,1,requested_no_truck,0,0.0,0,5,3
+independent,small_ordinary_plain_extra_side_localized,UAVDT reserve,M0902,M0902_000229.jpg,229,3,1,requested_no_truck,1,0.466872,0,1,3
+independent,small_ordinary_plain_extra_side_localized,UAVDT reserve,M0902,M0902_000248.jpg,248,3,1,requested_no_truck,0,0.0,0,1,3
+independent,small_ordinary_plain_extra_side_localized,UAVDT reserve,M1102,M1102_000095.jpg,95,51,1,requested_no_truck,1,0.966318,0,5,1
+independent,small_ordinary_plain_extra_side_localized,UAVDT reserve,M1102,M1102_000236.jpg,236,55,1,requested_no_truck,1,0.901383,0,9,1
+independent,small_ordinary_plain_extra_side_localized,UAVDT reserve,M1102,M1102_000622.jpg,622,60,1,requested_no_truck,0,0.0,0,9,1
+independent_truck,night_truck_jittered,UAVDT reserve,M1003,M1003_000053.jpg,53,17,1,auto,0,0.0,,1,4
+independent_truck,night_truck_jittered,UAVDT reserve,M1003,M1003_001280.jpg,1280,36,1,auto,1,0.94333,,1,9
+independent_truck,night_truck_jittered,VisDrone MOT reserve,uav0000117_02622_v,uav0000117_02622_v_0000219.jpg,219,25,9,auto,0,0.0,,9,1
+independent_truck,night_truck_jittered,UAVDT reserve,M1003,M1003_000053.jpg,53,17,1,requested,0,0.0,1,1,4
+independent_truck,night_truck_jittered,UAVDT reserve,M1003,M1003_000700.jpg,700,33,1,requested,0,0.0,1,1,9
+independent_truck,night_truck_jittered,UAVDT reserve,M1003,M1003_001280.jpg,1280,36,1,requested,1,0.94333,1,1,9
+independent_truck,night_truck_jittered,UAVDT reserve,M1003,M1003_000584.jpg,584,32,1,requested_no_truck,0,0.0,1,9,6
+independent_truck,night_truck_jittered,UAVDT reserve,M1003,M1003_001280.jpg,1280,36,1,requested_no_truck,1,0.94333,0,1,9
+independent_truck,night_truck_localized,UAVDT reserve,M1003,M1003_000053.jpg,53,17,1,auto,0,0.0,,1,4
+independent_truck,night_truck_localized,UAVDT reserve,M1003,M1003_000410.jpg,410,38,1,auto,1,0.80749,,1,9
+independent_truck,night_truck_localized,UAVDT reserve,M1003,M1003_000874.jpg,874,33,1,auto,1,0.83728,,9,1
+independent_truck,night_truck_localized,UAVDT reserve,M1003,M1003_001280.jpg,1280,36,1,auto,1,0.94333,,1,9
+independent_truck,night_truck_localized,VisDrone MOT reserve,uav0000117_02622_v,uav0000117_02622_v_0000219.jpg,219,25,9,auto,0,0.0,,9,1
+independent_truck,night_truck_localized,UAVDT reserve,M1003,M1003_000046.jpg,46,16,1,requested,0,0.0,1,4,1
+independent_truck,night_truck_localized,UAVDT reserve,M1003,M1003_000053.jpg,53,17,1,requested,0,0.0,1,1,4
+independent_truck,night_truck_localized,UAVDT reserve,M1003,M1003_000410.jpg,410,38,1,requested,1,0.80749,1,1,9
+independent_truck,night_truck_localized,UAVDT reserve,M1003,M1003_000700.jpg,700,33,1,requested,0,0.0,1,1,9
+independent_truck,night_truck_localized,UAVDT reserve,M1003,M1003_001280.jpg,1280,36,1,requested,1,0.94333,1,1,9
+independent_truck,night_truck_localized,UAVDT reserve,M1003,M1003_000410.jpg,410,38,1,requested_no_truck,1,0.80749,0,1,9
+independent_truck,night_truck_localized,UAVDT reserve,M1003,M1003_000584.jpg,584,32,1,requested_no_truck,0,0.0,1,9,6
+independent_truck,night_truck_localized,UAVDT reserve,M1003,M1003_000874.jpg,874,33,1,requested_no_truck,1,0.83728,0,9,1
+independent_truck,night_truck_localized,UAVDT reserve,M1003,M1003_001280.jpg,1280,36,1,requested_no_truck,1,0.94333,0,1,9
+independent_truck,small_ordinary_plain_extra_side_jittered,UAVDT reserve,M1003,M1003_000053.jpg,53,17,1,auto,0,0.0,,1,4
+independent_truck,small_ordinary_plain_extra_side_jittered,UAVDT reserve,M1003,M1003_000874.jpg,874,33,1,auto,1,0.83728,,9,1
+independent_truck,small_ordinary_plain_extra_side_jittered,UAVDT reserve,M1003,M1003_001106.jpg,1106,9,1,auto,1,0.865723,,9,1
+independent_truck,small_ordinary_plain_extra_side_jittered,VisDrone MOT reserve,uav0000117_02622_v,uav0000117_02622_v_0000219.jpg,219,25,9,auto,0,0.0,,9,1
+independent_truck,small_ordinary_plain_extra_side_jittered,UAVDT reserve,M1003,M1003_000053.jpg,53,17,1,requested,0,0.0,1,1,4
+independent_truck,small_ordinary_plain_extra_side_jittered,UAVDT reserve,M1003,M1003_001106.jpg,1106,9,1,requested,1,0.865723,1,9,1
+independent_truck,small_ordinary_plain_extra_side_jittered,UAVDT reserve,M1003,M1003_000584.jpg,584,32,1,requested_no_truck,0,0.0,1,9,6
+independent_truck,small_ordinary_plain_extra_side_jittered,UAVDT reserve,M1003,M1003_000874.jpg,874,33,1,requested_no_truck,1,0.83728,0,9,1
+independent_truck,small_ordinary_plain_extra_side_jittered,UAVDT reserve,M1003,M1003_001106.jpg,1106,9,1,requested_no_truck,1,0.865723,0,9,1
+independent_truck,small_ordinary_plain_extra_side_localized,UAVDT reserve,M1003,M1003_000190.jpg,190,24,1,auto,0,0.0,,9,1
+independent_truck,small_ordinary_plain_extra_side_localized,UAVDT reserve,M1003,M1003_000188.jpg,188,25,9,auto,1,0.856184,,9,1
+independent_truck,small_ordinary_plain_extra_side_localized,UAVDT reserve,M1003,M1003_000642.jpg,642,33,1,auto,0,0.0,,9,6
+independent_truck,small_ordinary_plain_extra_side_localized,UAVDT reserve,M1003,M1003_001106.jpg,1106,9,1,auto,1,0.865723,,9,1
+independent_truck,small_ordinary_plain_extra_side_localized,UAVDT reserve,M1003,M1003_000046.jpg,46,16,1,requested,0,0.0,1,4,1
+independent_truck,small_ordinary_plain_extra_side_localized,UAVDT reserve,M1003,M1003_000188.jpg,188,25,9,requested,1,0.856184,1,9,1
+independent_truck,small_ordinary_plain_extra_side_localized,UAVDT reserve,M1003,M1003_000001.jpg,1,6,1,requested,0,0.0,1,9,1
+independent_truck,small_ordinary_plain_extra_side_localized,UAVDT reserve,M1003,M1003_000642.jpg,642,33,1,requested,0,0.0,1,9,6
+independent_truck,small_ordinary_plain_extra_side_localized,UAVDT reserve,M1003,M1003_000700.jpg,700,33,1,requested,0,0.0,1,1,6
+independent_truck,small_ordinary_plain_extra_side_localized,UAVDT reserve,M1003,M1003_001106.jpg,1106,9,1,requested,1,0.865723,1,9,1
+independent_truck,small_ordinary_plain_extra_side_localized,UAVDT reserve,M1003,M1003_000584.jpg,584,32,1,requested_no_truck,0,0.0,1,9,6
+independent_truck,small_ordinary_plain_extra_side_localized,UAVDT reserve,M1003,M1003_001106.jpg,1106,9,1,requested_no_truck,1,0.865723,0,9,1
+independent_truck,small_ordinary_plain_extra_side_localized,VisDrone MOT reserve,uav0000117_02622_v,uav0000117_02622_v_0000121.jpg,121,106,1,requested_no_truck,0,0.0,1,1,9

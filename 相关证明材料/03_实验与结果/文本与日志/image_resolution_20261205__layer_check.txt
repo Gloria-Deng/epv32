@@ -1,0 +1,8 @@
+24 built-in 12x12 images matched at 30.30303 MHz
+scalar_cycles: 4,794,212.0 median cycles
+epv_cycles: 482,637.0 median cycles
+autotile_cycles: 51,098.0 median cycles
+conv1_cycles: 16,305.0 median cycles
+conv2_cycles: 30,912.0 median cycles
+pool_fc_cycles: 3,881.0 median cycles
+Single-pass scalar / AutoTile: 93.824x median, 93.668x to 93.923x

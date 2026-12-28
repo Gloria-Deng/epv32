@@ -1,0 +1,10 @@
+method,candidate,passes,truck_gain,cifar,cifar102,stl,coco,cifar102_truck,cifar102_cat,cifar102_dog,stl_cat,stl_dog,coco_cat,coco_dog,coco_truck
+selection_full,mixed12_epoch6,False,-15,2450,933,477,176,108,87,109,33,36,39,15,28
+selection_rows,e2_r1_l0.025_p0_v0_a1,False,-12,2385,945,451,180,111,105,109,31,25,41,16,31
+selection_rows_cat_targeted,e2_r1_l0.025_p0_v0_a1,False,-12,2388,944,453,178,111,104,108,32,25,41,16,29
+selection_rows_cat_weighted,original,False,0,2442,976,470,171,123,69,105,23,26,29,13,36
+selection_bias_cat_base,best_bias_search,False,7,2419,977,470,175,130,74,118,27,34,31,18,36
+selection_bias_cat_targeted,best_bias_search,False,7,2421,976,470,172,130,67,110,24,31,29,14,37
+selection_bias_cat_freezecar,best_bias_search,False,0,2429,977,476,174,123,74,118,27,34,31,17,34
+selection_grid_cat,"[0.0, 0, 0, 0, 0]",False,0,2442,976,470,171,123,69,105,23,26,29,13,36
+selection_interpolate_cat,alpha0,False,0,2442,976,470,171,123,69,105,23,26,29,13,36

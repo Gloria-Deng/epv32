@@ -1,0 +1,7 @@
+version,images,conv1_cycles,conv2_cycles,pool_fc_cycles,image_cycles
+current12_oi,512,30777,56159,12381,99730.6875
+pilot_row,512,19608,56159,3859,80042.6875
+pilot_two-rows,512,19606,31170,3859,55068.6875
+pilot_three-rows,512,19606,30949,3859,54847.6875
+pilot_rowtiled,512,16305,30949,3859,51546.6875
+pilot_unrolled,512,16305,31281,3863,51882.6875

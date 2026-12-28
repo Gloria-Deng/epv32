@@ -1,0 +1,40 @@
+profile,room,meeting,microphone,targets,hits,false_triggers,negative_seconds,windows,verified_class_scores
+current,Edinburgh,ES2008d,Mix-Headset,10,0,2,2615.301,10500,126000
+current,Edinburgh,ES2008d,Array1-01,10,0,1,2615.301,10500,126000
+current,Edinburgh,ES2015d,Mix-Headset,8,0,6,1922.532,7723,92676
+current,Edinburgh,ES2015d,Array1-01,8,0,4,1922.532,7723,92676
+current,Idiap,IN1016,Mix-Headset,11,0,22,3593.714,14414,172968
+current,Idiap,IN1016,Array1-01,11,0,7,3593.714,14414,172968
+current,Idiap,IS1007d,Mix-Headset,7,1,8,2020.383,8113,97356
+current,Idiap,IS1007d,Array2-02,7,1,1,2020.383,8113,97356
+current,TNO,TS3005d,Mix-Headset,12,0,4,2658.608,10685,128220
+current,TNO,TS3005d,Array1-01,12,0,1,2658.608,10685,128220
+current,TNO,TS3006d,Mix-Headset,9,0,1,2961.261,11883,142596
+current,TNO,TS3006d,Array1-01,9,0,1,2961.261,11883,142596
+current,ICSI Berkeley,Bed009,Mix-Headset,23,1,11,3207.918,12895,154740
+older,Edinburgh,ES2008d,Mix-Headset,10,0,1,2615.301,10500,126000
+older,Edinburgh,ES2008d,Array1-01,10,0,0,2615.301,10500,126000
+older,Edinburgh,ES2015d,Mix-Headset,8,3,8,1922.532,7723,92676
+older,Edinburgh,ES2015d,Array1-01,8,0,0,1922.532,7723,92676
+older,Idiap,IN1016,Mix-Headset,11,0,11,3593.714,14414,172968
+older,Idiap,IN1016,Array1-01,11,0,5,3593.714,14414,172968
+older,Idiap,IS1007d,Mix-Headset,7,1,8,2020.383,8113,97356
+older,Idiap,IS1007d,Array2-02,7,1,0,2020.383,8113,97356
+older,TNO,TS3005d,Mix-Headset,12,0,6,2658.608,10685,128220
+older,TNO,TS3005d,Array1-01,12,0,1,2658.608,10685,128220
+older,TNO,TS3006d,Mix-Headset,9,0,2,2961.261,11883,142596
+older,TNO,TS3006d,Array1-01,9,0,0,2961.261,11883,142596
+older,ICSI Berkeley,Bed009,Mix-Headset,23,0,5,3207.918,12895,154740
+pooled,Edinburgh,ES2008d,Mix-Headset,10,0,2,2615.301,10500,126000
+pooled,Edinburgh,ES2008d,Array1-01,10,0,0,2615.301,10500,126000
+pooled,Edinburgh,ES2015d,Mix-Headset,8,0,4,1922.532,7723,92676
+pooled,Edinburgh,ES2015d,Array1-01,8,0,1,1922.532,7723,92676
+pooled,Idiap,IN1016,Mix-Headset,11,0,17,3593.714,14414,172968
+pooled,Idiap,IN1016,Array1-01,11,0,6,3593.714,14414,172968
+pooled,Idiap,IS1007d,Mix-Headset,7,1,7,2020.383,8113,97356
+pooled,Idiap,IS1007d,Array2-02,7,1,0,2020.383,8113,97356
+pooled,TNO,TS3005d,Mix-Headset,12,0,4,2658.608,10685,128220
+pooled,TNO,TS3005d,Array1-01,12,0,1,2658.608,10685,128220
+pooled,TNO,TS3006d,Mix-Headset,9,0,1,2961.261,11883,142596
+pooled,TNO,TS3006d,Array1-01,9,0,1,2961.261,11883,142596
+pooled,ICSI Berkeley,Bed009,Mix-Headset,23,0,11,3207.918,12895,154740

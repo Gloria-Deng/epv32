@@ -1,0 +1,3 @@
+candidate,numerator,cifar,cifar_1,cifar_3,cifar_5,cifar_9,stl,stl_1,stl_3,stl_5,stl_9,coco,coco_1,coco_3,coco_5,coco_9
+formal,65536,2494,296,187,185,282,447,80,23,21,40,149,12,29,9,25
+previous_mixed,34921,2536,300,196,195,282,463,83,23,24,45,148,12,30,8,22

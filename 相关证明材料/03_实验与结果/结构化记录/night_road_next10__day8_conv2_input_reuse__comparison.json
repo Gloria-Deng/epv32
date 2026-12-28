@@ -1,0 +1,367 @@
+{
+  "baseline": {
+    "firmware_cycles": 19123,
+    "active_cycles": 18967,
+    "whole_image_cycles": 36504,
+    "firmware_bytes": 37100,
+    "stack_frame_bytes": 96
+  },
+  "candidate": {
+    "firmware_cycles": 89054,
+    "active_cycles": 81095,
+    "whole_image_cycles": 106433,
+    "firmware_bytes": 39592,
+    "stack_frame_bytes": 496
+  },
+  "delta": {
+    "firmware_cycles": 69931,
+    "active_cycles": 62128,
+    "whole_image_cycles": 69929,
+    "firmware_bytes": 2492,
+    "stack_frame_bytes": 400
+  },
+  "predicted": {
+    "input_reads": 1920,
+    "input_reads_saved": 384,
+    "weight_lvb": 288,
+    "weight_lvb_saved": 288,
+    "theoretical_cycle_upper_bound": 2496,
+    "note": "Upper bound before accumulator spill/reload, extra address calculation, and loop overhead. Physical VRF remains 20; 32 accumulators are allocated with spills."
+  },
+  "allocation": {
+    "spills": 158,
+    "reloads": 158,
+    "max_live": 19,
+    "spill_slots": 16,
+    "intervals": {
+      "bias_1": [
+        0,
+        2
+      ],
+      "m_3": [
+        1,
+        393
+      ],
+      "acc_4": [
+        2,
+        332
+      ],
+      "acc_5": [
+        3,
+        334
+      ],
+      "acc_6": [
+        4,
+        336
+      ],
+      "acc_7": [
+        5,
+        338
+      ],
+      "acc_8": [
+        6,
+        340
+      ],
+      "acc_9": [
+        7,
+        342
+      ],
+      "acc_10": [
+        8,
+        344
+      ],
+      "acc_11": [
+        9,
+        346
+      ],
+      "acc_12": [
+        10,
+        348
+      ],
+      "acc_13": [
+        11,
+        350
+      ],
+      "acc_14": [
+        12,
+        352
+      ],
+      "acc_15": [
+        13,
+        354
+      ],
+      "acc_16": [
+        14,
+        356
+      ],
+      "acc_17": [
+        15,
+        358
+      ],
+      "acc_18": [
+        16,
+        360
+      ],
+      "acc_19": [
+        17,
+        362
+      ],
+      "acc_20": [
+        18,
+        364
+      ],
+      "acc_21": [
+        19,
+        366
+      ],
+      "acc_22": [
+        20,
+        368
+      ],
+      "acc_23": [
+        21,
+        370
+      ],
+      "acc_24": [
+        22,
+        372
+      ],
+      "acc_25": [
+        23,
+        374
+      ],
+      "acc_26": [
+        24,
+        376
+      ],
+      "acc_27": [
+        25,
+        378
+      ],
+      "acc_28": [
+        26,
+        380
+      ],
+      "acc_29": [
+        27,
+        382
+      ],
+      "acc_30": [
+        28,
+        384
+      ],
+      "acc_31": [
+        29,
+        386
+      ],
+      "acc_32": [
+        30,
+        388
+      ],
+      "acc_33": [
+        31,
+        390
+      ],
+      "acc_34": [
+        32,
+        392
+      ],
+      "acc_35": [
+        33,
+        394
+      ],
+      "w_2": [
+        34,
+        330
+      ]
+    },
+    "fixed_assignments": {
+      "bias_1": 18,
+      "m_3": 17,
+      "acc_4": 18,
+      "acc_5": 0,
+      "acc_6": 1,
+      "acc_7": 2,
+      "acc_8": 3,
+      "acc_9": 4,
+      "acc_10": 5,
+      "acc_11": 6,
+      "acc_12": 7,
+      "acc_13": 8,
+      "acc_14": 9,
+      "acc_15": 10,
+      "acc_16": 11,
+      "acc_17": 12,
+      "acc_18": 13,
+      "acc_19": 14,
+      "acc_20": 15,
+      "acc_21": 16,
+      "acc_22": 16,
+      "acc_23": 16,
+      "acc_24": 16,
+      "acc_25": 16,
+      "acc_26": 16,
+      "acc_27": 16,
+      "acc_28": 16,
+      "acc_29": 16,
+      "acc_30": 16,
+      "acc_31": 16,
+      "acc_32": 16,
+      "acc_33": 16,
+      "acc_34": 16,
+      "acc_35": 16,
+      "w_2": 16
+    }
+  },
+  "categories": [
+    {
+      "category": "weight_lvb",
+      "baseline_cycles": 3456,
+      "candidate_cycles": 1728,
+      "delta": -1728,
+      "baseline_stalls": 2880,
+      "candidate_stalls": 1440,
+      "delta_stalls": -1440
+    },
+    {
+      "category": "bias_multiplier_lvb",
+      "baseline_cycles": 48,
+      "candidate_cycles": 48,
+      "delta": 0,
+      "baseline_stalls": 40,
+      "candidate_stalls": 40,
+      "delta_stalls": 0
+    },
+    {
+      "category": "scalar_input_l1a",
+      "baseline_cycles": 4048,
+      "candidate_cycles": 3552,
+      "delta": -496,
+      "baseline_stalls": 1744,
+      "candidate_stalls": 1632,
+      "delta_stalls": -112
+    },
+    {
+      "category": "vmac4s",
+      "baseline_cycles": 9216,
+      "candidate_cycles": 9216,
+      "delta": 0,
+      "baseline_stalls": 0,
+      "candidate_stalls": 0,
+      "delta_stalls": 0
+    },
+    {
+      "category": "requant_relu_writeback",
+      "baseline_cycles": 512,
+      "candidate_cycles": 28832,
+      "delta": 28320,
+      "baseline_stalls": 0,
+      "candidate_stalls": 23600,
+      "delta_stalls": 23600
+    },
+    {
+      "category": "other",
+      "baseline_cycles": 1687,
+      "candidate_cycles": 37719,
+      "delta": 36032,
+      "baseline_stalls": 79,
+      "candidate_stalls": 23531,
+      "delta_stalls": 23452
+    }
+  ],
+  "issues": {
+    "baseline": {
+      "weight": 576,
+      "bias": 4,
+      "multiplier": 4,
+      "weight_words": 2304,
+      "bias_words": 16,
+      "multiplier_words": 16,
+      "vmac4s": 9216,
+      "input_lw": 2304,
+      "stack_lw": 148,
+      "output_sw": 256,
+      "stack_sw": 108,
+      "other_loads": 0,
+      "other_stores": 0,
+      "all_loads": 2452,
+      "all_stores": 364
+    },
+    "candidate": {
+      "weight": 288,
+      "bias": 4,
+      "multiplier": 4,
+      "weight_words": 1152,
+      "bias_words": 16,
+      "multiplier_words": 16,
+      "vmac4s": 9216,
+      "input_lw": 1920,
+      "stack_lw": 7077,
+      "output_sw": 256,
+      "stack_sw": 1410,
+      "other_loads": 0,
+      "other_stores": 0,
+      "all_loads": 8997,
+      "all_stores": 1666
+    }
+  },
+  "score_differences": {
+    "first_score0": {
+      "baseline": 3420861719,
+      "candidate": 994476160,
+      "equal": false
+    },
+    "first_score1": {
+      "baseline": 3367549388,
+      "candidate": 2832492722,
+      "equal": false
+    },
+    "first_score2": {
+      "baseline": 9505,
+      "candidate": 32941,
+      "equal": false
+    },
+    "mirror_decision": {
+      "baseline": 4097,
+      "candidate": 8705,
+      "equal": false
+    },
+    "final_score0": {
+      "baseline": 3473431,
+      "candidate": 4286644096,
+      "equal": false
+    },
+    "final_score1": {
+      "baseline": 4291559398,
+      "candidate": 3866694,
+      "equal": false
+    },
+    "final_score2": {
+      "baseline": 4290379724,
+      "candidate": 6881202,
+      "equal": false
+    },
+    "final_score3": {
+      "baseline": 4291362744,
+      "candidate": 4289265620,
+      "equal": false
+    },
+    "final_score4": {
+      "baseline": 2424865,
+      "candidate": 4286644141,
+      "equal": false
+    }
+  },
+  "checks": {
+    "baseline_hash_matches_formal": true,
+    "only_conv2_changed": true,
+    "input_reads_as_predicted": true,
+    "weight_lvb_as_predicted": true,
+    "vmac_count_unchanged": true,
+    "physical_vrf_not_expanded": true,
+    "scores_differ": true,
+    "cycles_regress": true,
+    "no_board_run": true
+  },
+  "decision": "Reject. The 8x4 tile reduces input and weight reads but spill/reload cost and changed scores eliminate any benefit. Do not run on PYNQ."
+}

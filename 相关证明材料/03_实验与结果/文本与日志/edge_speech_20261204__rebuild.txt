@@ -1,0 +1,15 @@
+Vivado build from an independently extracted engineering package.
+image.bin: 28496 bytes, byte-for-byte equal to released program
+image10.bin: 31088 bytes, byte-for-byte equal to released program
+kws.bin: 21644 bytes, byte-for-byte equal to released program
+kws_events.bin: 25821 bytes, byte-for-byte equal to released program
+resident.bin: 21032 bytes, byte-for-byte equal to released program
+FPGA configuration words beginning with the sync word: 4045516 bytes, identical
+Routed setup slack: 1.872 ns; hold slack: 0.039 ns; failing endpoints: 0 setup, 0 hold
+Slice LUTs: 12684
+Slice Registers: 4081
+Block RAM Tile: 13
+DSPs: 20
+Hardware description matches after removing the generation time and build paths for firmware_hi.mem and firmware_lo.mem.
+Extracted package and rebuilt overlay independently ran a 15-second WAV on the board: 57 verified windows, 684 matching scores and one EPV32 trigger on both.
+Extracted final package also classified a deer image, a yes WAV and the same image as deer, yes and deer in a single invocation.

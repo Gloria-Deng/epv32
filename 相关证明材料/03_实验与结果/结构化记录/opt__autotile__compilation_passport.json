@@ -1,0 +1,235 @@
+{
+  "schema": "epv32-autotile-compilation-passport-v1",
+  "hardware_budget": {
+    "vrf_registers": 20,
+    "vrf_width_bits": 128,
+    "wbuf36_entries": 36,
+    "wbuf36_storage": "Vivado distributed RAM (LUTRAM)",
+    "wbuf36_luts": 309,
+    "wbuf36_lutram": 172,
+    "wbuf36_bram": 0
+  },
+  "vrf_residency_map": {
+    "10x10_conv1_4x4": {
+      "tile": [
+        4,
+        4
+      ],
+      "accumulators": "v0..v15",
+      "weight": "v18",
+      "multiplier": "v19",
+      "bias": "inline",
+      "regalloc": {
+        "nregs": 20,
+        "accumulators": 16,
+        "pin_bias": false,
+        "max_live": 17,
+        "spills": 0,
+        "reloads": 0,
+        "spill_slots": 0,
+        "fits_without_spill": true
+      },
+      "weight_lvb_before": 216,
+      "weight_lvb_after": 144,
+      "board_conv1_before": 8748.0,
+      "board_conv1_after": 8253.0,
+      "board_whole_before": 36025.85,
+      "board_whole_after": 35245.23
+    },
+    "10x10_conv2_6x3": {
+      "tile": [
+        6,
+        3
+      ],
+      "accumulators": "v0..v17",
+      "weight": "v18",
+      "multiplier": "v19",
+      "bias": "inline",
+      "regalloc": {
+        "nregs": 20,
+        "accumulators": 18,
+        "pin_bias": false,
+        "max_live": 19,
+        "spills": 0,
+        "reloads": 0,
+        "spill_slots": 0,
+        "fits_without_spill": true
+      },
+      "weight_lvb_before": 432,
+      "weight_lvb_after": 288,
+      "board_conv2_before": 11863,
+      "board_conv2_after": 10577,
+      "board_whole_before": 38053.9,
+      "board_whole_after": 36025.85
+    },
+    "12x12_conv1_5x3": {
+      "tile": [
+        5,
+        3
+      ],
+      "accumulators": "v0..v14",
+      "weight": "v18",
+      "multiplier": "v19",
+      "bias": "inline",
+      "regalloc": {
+        "nregs": 20,
+        "accumulators": 15,
+        "pin_bias": false,
+        "max_live": 16,
+        "spills": 0,
+        "reloads": 0,
+        "spill_slots": 0,
+        "fits_without_spill": true
+      },
+      "board_conv1_before": 16305.0,
+      "board_conv1_after": 13124.0,
+      "board_whole_before": 39784.579277,
+      "board_whole_after": 36603.579277
+    },
+    "12x12_conv2_4x4_v18": {
+      "tile": [
+        4,
+        4
+      ],
+      "accumulators": "v0..v15",
+      "weight": "v16",
+      "multiplier": "v17",
+      "bias": "v18",
+      "regalloc": {
+        "nregs": 20,
+        "accumulators": 16,
+        "pin_bias": true,
+        "max_live": 17,
+        "spills": 0,
+        "reloads": 0,
+        "spill_slots": 0,
+        "fits_without_spill": true
+      },
+      "bias_lvb_before": 16,
+      "bias_lvb_after": 4,
+      "conv2_before_bias_reuse": 19231,
+      "conv2_after_bias_reuse": 19123,
+      "conv2_after_wbuf36": 17407,
+      "whole_23645_before_wbuf36": 36511.57927680271,
+      "whole_23645_after_wbuf36": 34783.57927680271
+    },
+    "12x12_conv2_8x4_rejected": {
+      "tile": [
+        8,
+        4
+      ],
+      "regalloc": {
+        "nregs": 20,
+        "accumulators": 32,
+        "pin_bias": true,
+        "max_live": 20,
+        "spills": 40,
+        "reloads": 40,
+        "spill_slots": 14,
+        "fits_without_spill": false
+      },
+      "conv2_baseline": 19123,
+      "conv2_candidate": 89054,
+      "stack_frame_bytes_baseline": 96,
+      "stack_frame_bytes_candidate": 496,
+      "stack_lw_baseline": 148,
+      "stack_lw_candidate": 7077,
+      "decision": "reject: wrong and 4.66x slower in conv2; no formal generator fix because 8x4 is not reachable"
+    }
+  },
+  "conv2_12_weight_waterfall": {
+    "stage1_six_tile_lvb": 864,
+    "stage2_autotile_4x4_lvb": 576,
+    "stage3_wbuf36_bram_misses": 144,
+    "wbuf36_hits": 432,
+    "autotile_reduction_pct": 33.33,
+    "total_bram_reduction_pct": 83.33,
+    "cycles_saved_by_wbuf36": 1728,
+    "cycles_per_hit": 4
+  },
+  "instruction_fusion_and_coverage": {
+    "vreq4_relu_dynamic_executions": 256,
+    "vreq4_relu_iss_match": true,
+    "combined_isa_coverage": "20/20",
+    "board_23645_images": 23645,
+    "board_23645_correct": 12863,
+    "board_23645_score_mismatches": 0
+  },
+  "bitnet_ternary_silicon": {
+    "cifar10_test_acc_pct": 52.26,
+    "quad_int8_baseline_acc_pct": 55.43,
+    "weight_compression_ratio": 4.0,
+    "sim_speedup": 50.923,
+    "board_live": true,
+    "board_clock_mhz": 30.30303,
+    "board_epv_cycles": 3043,
+    "board_speedup": 43.617,
+    "board_mismatches": 0
+  },
+  "tflite2epv_bridge": {
+    "tflm_probe_layers": 6,
+    "tflm_probe_vectors": 489,
+    "subgraphs_compiled": 4,
+    "samples_executed_on_iss": 11,
+    "total_spills": 0,
+    "total_mismatches": 0
+  },
+  "provenance": [
+    {
+      "path": "03_实验与结果/results/bench/image_conv1_4x4_20261206/ab_4x4/ab_metrics.json",
+      "sha256": "eaccca2c0586d9bf9b1ecc45a6b41aa82f99d0647926abd8930b4b603965765c"
+    },
+    {
+      "path": "03_实验与结果/results/bench/image_conv1_4x4_20261206/board_cycle_summary.json",
+      "sha256": "80dba4d2d9a99ff75bd51f0b49d040ce6f97092926062839eeb27b3a3a391beb"
+    },
+    {
+      "path": "03_实验与结果/results/bench/image_conv2_vrf20_20261206/ab_6x3/ab_metrics.json",
+      "sha256": "dd5fa94ac1a61b172a5564fa02b4ae77e7fd12c3f1cf514792e1cbbc99cdf222"
+    },
+    {
+      "path": "03_实验与结果/results/bench/image_conv2_vrf20_20261206/board_batch_6x3_compare.json",
+      "sha256": "4ea40c0289bc14588547b424b1829896c4fdf69b353a7e3c802e2ddcbb52417e"
+    },
+    {
+      "path": "03_实验与结果/results/bench/next10_delivery_20261216/day8_5x3_compare_23645.json",
+      "sha256": "196bc9a560e8fd9c470aebac348c96ea9ccb18295e55fad8a7d940f708513b6d"
+    },
+    {
+      "path": "03_实验与结果/results/bench/conv2_4x4_bias_reuse_20261206/summary.json",
+      "sha256": "b076f1c55f85116fb411ea9195ff91ad33fd05658ad85727f5806218b0fe91b0"
+    },
+    {
+      "path": "03_实验与结果/results/bench/night_road_next10/day11_conv2_8x4_debug/cost_summary.json",
+      "sha256": "1684a4be3709787adcd674633d7b10faa4b68f1b7f2c63a09396e06cd6fda05a"
+    },
+    {
+      "path": "03_实验与结果/results/bench/night_road_next10/day12_conv2_weight_buffer/summary.json",
+      "sha256": "0e985e2450c9e8359290e5f2cb7b66ac47e324bdc932c51d5582c3b03b2fad9a"
+    },
+    {
+      "path": "03_实验与结果/results/bench/night_road_next10/day14_resident_weight_buffer/summary.json",
+      "sha256": "f852ac217456c8e0aa5fdfcd0e36bf5c781696766b53f8e282262942e6a76ddf"
+    },
+    {
+      "path": "03_实验与结果/results/bench/night_road_next10/day15_release/timing/results/summary.json",
+      "sha256": "9e3b5615885073308bc29a0fcde891c307c49d5d025543972873e25192caaa54"
+    },
+    {
+      "path": "03_实验与结果/results/bench/night_road_next10/day12_vreq4_relu/summary.json",
+      "sha256": "d67649fa0717a06775c9250d792d28590792f7218c9dcf724d63e58d4f483cf2"
+    },
+    {
+      "path": "03_实验与结果/results/bench/nn_ternary.json",
+      "sha256": "aa46b712372c59c2cc0127193eaa902fd1dc6f3015923d7815840ef23be7227f"
+    },
+    {
+      "path": "03_实验与结果/results/opt/autotile/tflm_compat.json",
+      "sha256": "b3d2fc53f37521265bea6898a0c6ff37e77b4e3385b070e5ed12964329745c90"
+    },
+    {
+      "path": "03_实验与结果/results/opt/autotile/tflite_bridge_report.json",
+      "sha256": "6bea6c2a3f7e52dcb4573e31ba2b6423fd108611bdb6404b1f21755c1ef83dda"
+    }
+  ]
+}

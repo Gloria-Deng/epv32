@@ -1,0 +1,14 @@
+address and sequence True True
+576 144 {4: 144} {2: 432, 6: 144} 432 1728
+23645 True errors 0
+conv1_cycles {0: 23645}
+conv2_cycles {1728: 23645}
+pool_fc_cycles {0: 23645}
+image_cycles {1728: 23645}
+other {'count': 23645.0, 'mean': 0.0, 'std': 0.0, 'min': 0.0, '25%': 0.0, '50%': 0.0, '75%': 0.0, 'max': 0.0}
+64 True errors 0
+conv1_cycles {0: 64}
+conv2_cycles {1728: 64}
+pool_fc_cycles {0: 64}
+image_cycles {1728: 64}
+other {'count': 64.0, 'mean': 0.0, 'std': 0.0, 'min': 0.0, '25%': 0.0, '50%': 0.0, '75%': 0.0, 'max': 0.0}

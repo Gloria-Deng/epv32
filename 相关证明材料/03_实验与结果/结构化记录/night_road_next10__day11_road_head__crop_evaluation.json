@@ -1,0 +1,7 @@
+{
+  "source": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day11_detection_crop",
+  "source_read_only": true,
+  "detector_matched_is_oracle_association": true,
+  "detector_auto_is_actual_selection": true,
+  "no_vehicle_confirmed_available": false
+}

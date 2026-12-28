@@ -1,0 +1,21 @@
+{
+  "description": "Minimal source-only base; production RTL is copied by build_candidate.py.",
+  "files": [
+    {
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\flow\\pynq_z2\\build_overlay.tcl",
+      "bytes": 5371,
+      "sha256": "972768d25b536e7db8ecdebd16864933974c75f40a31467c61c1ffba4f0470c7"
+    },
+    {
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\flow\\pynq_z2\\epv32_pynq.xdc",
+      "bytes": 74,
+      "sha256": "744c32b2299ad2d8b4267d3d8a3697deaacc64c99c0d86bc865ab003a9995d07"
+    },
+    {
+      "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\flow\\pynq_z2\\run_epv32.py",
+      "bytes": 13161,
+      "sha256": "e9aee8b4b93e60e4e04c41041f453e42d18519a9e610f5d9087b07b76c9b9359"
+    }
+  ],
+  "created_utc": "2026-12-08T07:31:53.837775+00:00"
+}

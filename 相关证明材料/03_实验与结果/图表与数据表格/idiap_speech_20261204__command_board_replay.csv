@@ -1,0 +1,4 @@
+﻿model,command_hits,mixed_hits,no_target_false,target_clip_extra,board_seconds,cycles_per_window,verify_windows,verify_class_scores
+reference,68,28,6,0,99.981,38814.0,9313,111756
+phonetic_distant,68,28,6,0,100.452,42654.19,9313,111756
+seed_20261292,64,27,7,0,100.107,38814.0,9313,111756

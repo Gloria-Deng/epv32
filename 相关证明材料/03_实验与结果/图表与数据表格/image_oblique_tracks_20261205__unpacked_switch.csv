@@ -1,0 +1,7 @@
+workflow,view,input,label,cycles,scores
+auto,published,uav0000120_04775_v_0000803.jpg,automobile,48941,-12 45 -32 -44 -41 -51 -54 -39 -3 26
+switch,marked,uav0000120_04775_v_0000803.jpg,truck,48935,-42 2 -21 -23 -28 -25 -38 -39 -40 17
+switch,short speech,004ae714_nohash_0.wav,yes,39196,-9 -8 0 -4 -14 -17 -5 -8 -9 2 -19 -3
+switch,marked,uav0000120_04775_v_0000803.jpg,truck,48935,-42 2 -21 -23 -28 -25 -38 -39 -40 17
+roundabout,marked,uav0000355_00001_v_0000044.jpg,truck,48937,1 15 -32 -44 -38 -43 -48 -23 -17 21
+overpass,marked,uav0000370_00001_v_0000133.jpg,truck,48937,8 27 -43 -58 -43 -67 -55 -39 5 35

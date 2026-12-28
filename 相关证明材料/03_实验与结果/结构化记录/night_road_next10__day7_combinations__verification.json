@@ -1,0 +1,23 @@
+{
+  "status": "pass",
+  "checks": {
+    "frame_rows": true,
+    "target_rows": true,
+    "known_rows": true,
+    "forward_calls": true,
+    "combo_counts": true,
+    "night_counts": true,
+    "mio_counts": true,
+    "known_box_counts": true,
+    "no_combo_adopted": true,
+    "false_trigger_unavailable": true,
+    "selected_owner_valid": true,
+    "selection_unchanged_by_classifier": true,
+    "timing_finite": true,
+    "prior_day_reproduction": true,
+    "paired_counts": true
+  },
+  "failed_checks": [],
+  "prior_day_differences": [],
+  "decision": "No combination is adopted. New-classifier combinations fail retained-source and no-vehicle false-trigger criteria."
+}

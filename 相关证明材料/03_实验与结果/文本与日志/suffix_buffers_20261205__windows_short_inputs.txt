@@ -1,0 +1,3 @@
+IS1009d_48000_24_stereo.wav layout frication_fast hop_ms 250 input_ms 925 batch 8 windows 128 compared_bytes 4096 fft_frames 3840 band_reductions 15360 before {'total_ms': 17.558, 'first_ms': 0.447, 'p95_ms': 0.20964} after {'total_ms': 15.557, 'first_ms': 0.204, 'p95_ms': 0.19486}
+yes_ext_24in32_stereo_48k.wav layout frication_fast hop_ms 250 input_ms 925 batch 8 windows 14 compared_bytes 448 fft_frames 420 band_reductions 1680 before {'total_ms': 1.901, 'first_ms': 0.257, 'p95_ms': 0.13004} after {'total_ms': 1.579, 'first_ms': 0.176, 'p95_ms': 0.12005}
+total_windows 142 identical_suffix_bytes 4544

@@ -1,0 +1,2 @@
+24 inputs, 3072 pooling outputs individually match scalar values
+- ../../pynq_pool_reference.v:96: Verilog $finish

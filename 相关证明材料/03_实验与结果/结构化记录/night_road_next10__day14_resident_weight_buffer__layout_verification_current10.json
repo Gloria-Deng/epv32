@@ -1,0 +1,33 @@
+{
+  "work": "E:\\codexproject\\day14_current10",
+  "independent": {
+    "address": 2147509888,
+    "bytes": 2304
+  },
+  "independent_qualifying_reads": 0,
+  "resident_image10": {
+    "address": 2147494828,
+    "bytes": 2304
+  },
+  "resident_image8": {
+    "address": 2147497148,
+    "bytes": 2304
+  },
+  "independent_sha256": "ee686aed385a7df6024efa4b3c34a0d069601b6fc16d3f38196471b386591ba5",
+  "resident_sha256": "cc7913dca2ae60bda36c66dcf8a054e4ff1cb59c5d2ce743dbc4d558bbb02e14",
+  "old_resident_sha256": "59bdc5463267546f8aaacebcc7003153d0d993f921f1568a856ef25cfa808ba0",
+  "old_resident_address": "0x800046D4",
+  "old_resident_qualifying_reads": 0,
+  "old_behavior": "Old resident used duplicate generated static names and placed conv2 at 0x800046D4, giving 0/576 qualifying reads. The current12 board sample matched independent scores and cycles, so no 8x8 misroute is claimed.",
+  "checks": {
+    "independent_address": true,
+    "independent_layout_as_expected": true,
+    "resident_image10_576_addresses_end_in_C": true,
+    "resident_image8_576_addresses_end_in_C": true,
+    "resident_image10_weights_equal_independent": true,
+    "resident_image10_weights_differ_from_image8": true,
+    "resident_fits_ram": true,
+    "two_infer_image_implementations": true
+  },
+  "all_passed": true
+}

@@ -1,0 +1,35 @@
+{
+  "formal_archived": {
+    "slice_luts": 14260,
+    "slice_registers": 5626,
+    "lut_as_distributed_ram": 88,
+    "block_ram_tiles": 13,
+    "clock_period_ns": 33.0,
+    "clock_mhz": 30.303,
+    "wns_ns": 1.8,
+    "whs_ns": 0.027,
+    "max_frequency_mhz": 32.05128205128205
+  },
+  "candidate_day13": {
+    "slice_luts": 14752,
+    "slice_registers": 5699,
+    "lut_as_distributed_ram": 260,
+    "block_ram_tiles": 13,
+    "clock_period_ns": 33.0,
+    "clock_mhz": 30.303,
+    "wns_ns": 0.967,
+    "whs_ns": 0.04,
+    "max_frequency_mhz": 31.21780663690569
+  },
+  "delta_candidate_minus_formal": {
+    "slice_luts": 492,
+    "slice_registers": 73,
+    "lut_as_distributed_ram": 172,
+    "block_ram_tiles": 0,
+    "clock_period_ns": 0.0,
+    "clock_mhz": 0.0,
+    "wns_ns": -0.8330000000000001,
+    "whs_ns": 0.013000000000000001,
+    "max_frequency_mhz": -0.8334754143763625
+  }
+}

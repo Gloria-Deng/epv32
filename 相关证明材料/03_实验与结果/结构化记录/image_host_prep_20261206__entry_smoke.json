@@ -1,0 +1,71 @@
+{
+  "fake_board_only": true,
+  "requests_per_mode": 2,
+  "uploaded_bytes": 432,
+  "uploaded_sha256": "658eefc392c56d31678f405620ae192693ade0043158cab7d1888a4a3bc232a3",
+  "all_uploads_byte_equal_to_baseline": true,
+  "cached_prepare_ms": [
+    68.46,
+    1.254
+  ],
+  "disabled_prepare_ms": [
+    67.734,
+    83.551
+  ],
+  "cached_labels": [
+    "airplane",
+    "airplane"
+  ],
+  "disabled_labels": [
+    "airplane",
+    "airplane"
+  ],
+  "cached_stats": {
+    "enabled": true,
+    "hits": 1,
+    "misses": 1,
+    "ordinary_hits": 1,
+    "ordinary_misses": 1,
+    "locator_hits": 0,
+    "locator_misses": 0
+  },
+  "disabled_stats": {
+    "enabled": false,
+    "hits": 0,
+    "misses": 0,
+    "ordinary_hits": 0,
+    "ordinary_misses": 0,
+    "locator_hits": 0,
+    "locator_misses": 0
+  },
+  "auto_uploaded_bytes": 432,
+  "auto_uploaded_sha256": "515816d5818e54731e15c0d66f3d37a661033a305e7db994c3404c1baabce50c",
+  "auto_all_uploads_byte_equal_to_baseline": true,
+  "auto_cached_prepare_ms": [
+    75.508,
+    12.172
+  ],
+  "auto_disabled_prepare_ms": [
+    83.029,
+    92.322
+  ],
+  "auto_cached_stats": {
+    "enabled": true,
+    "hits": 1,
+    "misses": 1,
+    "ordinary_hits": 1,
+    "ordinary_misses": 1,
+    "locator_hits": 2,
+    "locator_misses": 1
+  },
+  "auto_disabled_stats": {
+    "enabled": false,
+    "hits": 0,
+    "misses": 0,
+    "ordinary_hits": 0,
+    "ordinary_misses": 0,
+    "locator_hits": 0,
+    "locator_misses": 0
+  },
+  "parallel_prepare_calls": 1
+}

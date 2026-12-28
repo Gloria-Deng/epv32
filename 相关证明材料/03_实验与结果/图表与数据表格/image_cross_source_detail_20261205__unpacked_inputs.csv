@@ -1,0 +1,7 @@
+run,input,model,label,passes,cycles,scores
+switch,deer_test26.png,image10,deer,1,32732,"[-44, -47, -13, 1, 19, -10, -1, 2, -56, -29]"
+switch,004ae714_nohash_0.wav,kws,yes,1,39196,"[-9, -8, 0, -4, -14, -17, -5, -8, -9, 2, -19, -3]"
+switch,deer_test26.png,image10,deer,1,32732,"[-44, -47, -13, 1, 19, -10, -1, 2, -56, -29]"
+high_single,deer_test26.png,image10,deer,1,32732,"[-44, -47, -13, 1, 19, -10, -1, 2, -56, -29]"
+8_balanced,deer_test26.png,image,deer,2,56417,"[-49, -54, -10, -6, 27, -17, 0, -1, -110, -44]"
+8_single,deer_test26.png,image,deer,1,27830,"[-27, -31, -2, -5, 15, -6, -1, 10, -61, -14]"

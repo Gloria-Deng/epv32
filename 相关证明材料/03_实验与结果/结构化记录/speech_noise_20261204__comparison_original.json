@@ -1,0 +1,128 @@
+{
+  "added_targets": 36,
+  "lost_targets": 23,
+  "original": {
+    "target_clips": 192,
+    "target_hits": 55,
+    "negative_seconds": 1968.694,
+    "negative_triggers": 20,
+    "negative_triggers_per_hour": 36.572468854987115,
+    "mixed_unmatched_triggers": 0,
+    "median_detection_from_clip_start_ms": 402.0,
+    "p95_detection_from_clip_start_ms": 967.5999999999999,
+    "median_detection_from_clip_end_ms": 19.0,
+    "target_groups": {
+      "clean/single": {
+        "hits": 8,
+        "targets": 32
+      },
+      "clean/pair_first": {
+        "hits": 3,
+        "targets": 32
+      },
+      "clean/pair_second": {
+        "hits": 17,
+        "targets": 32
+      },
+      "mixed/single": {
+        "hits": 9,
+        "targets": 32
+      },
+      "mixed/pair_first": {
+        "hits": 8,
+        "targets": 32
+      },
+      "mixed/pair_second": {
+        "hits": 10,
+        "targets": 32
+      }
+    },
+    "negative_groups": {
+      "clean": {
+        "seconds": 981.176,
+        "triggers": 14
+      },
+      "mixed": {
+        "seconds": 987.518,
+        "triggers": 6
+      }
+    },
+    "unmatched_ms": [
+      75500,
+      202500,
+      226500,
+      304750,
+      316000,
+      611750,
+      629250,
+      734000,
+      822750,
+      857500,
+      929000,
+      930500,
+      945000,
+      961750,
+      1236000,
+      1428750,
+      1464500,
+      1486250,
+      1674500,
+      1838000
+    ]
+  },
+  "candidate": {
+    "target_clips": 192,
+    "target_hits": 68,
+    "negative_seconds": 1968.694,
+    "negative_triggers": 6,
+    "negative_triggers_per_hour": 10.971740656496134,
+    "mixed_unmatched_triggers": 0,
+    "median_detection_from_clip_start_ms": 393.0,
+    "p95_detection_from_clip_start_ms": 879.3,
+    "median_detection_from_clip_end_ms": 30.5,
+    "target_groups": {
+      "clean/single": {
+        "hits": 12,
+        "targets": 32
+      },
+      "clean/pair_first": {
+        "hits": 12,
+        "targets": 32
+      },
+      "clean/pair_second": {
+        "hits": 16,
+        "targets": 32
+      },
+      "mixed/single": {
+        "hits": 8,
+        "targets": 32
+      },
+      "mixed/pair_first": {
+        "hits": 10,
+        "targets": 32
+      },
+      "mixed/pair_second": {
+        "hits": 10,
+        "targets": 32
+      }
+    },
+    "negative_groups": {
+      "clean": {
+        "seconds": 981.176,
+        "triggers": 5
+      },
+      "mixed": {
+        "seconds": 987.518,
+        "triggers": 1
+      }
+    },
+    "unmatched_ms": [
+      304750,
+      609750,
+      822250,
+      857500,
+      930500,
+      1837750
+    ]
+  }
+}

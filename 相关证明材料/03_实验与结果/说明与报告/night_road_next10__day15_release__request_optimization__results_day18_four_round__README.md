@@ -1,0 +1,5 @@
+# 本次显式四轮测量
+
+`per_request.csv` 来自工作区 `03_开发复现/第17天独立验收与后续优化_20261209/本次四轮逐请求.csv`，使用普通负载两轮、多框四轮，共 242 行。多框为 48 对、96 次请求，每侧 80 次分类、48 次定位。
+
+`paired_analysis.json` 由本目录上级的 `analyze_requests.py` 从 `per_request.csv` 重算，`性能汇总.md` 与 `性能汇总.csv` 由同目录上级的 `summarize_performance.py` 生成，两个程序均随工程包交付。有效框数按 `signature[].selected_box_pixels` 统计，分类次数单独列出；同图立即重复按 `repeat_index` 分列首次与第二次。

@@ -1,0 +1,294 @@
+{
+  "frames": 152,
+  "targets": 182,
+  "model": "E:\\codexproject\\epv32_next10_accept_1rb3g9vt\\corrected\\selected_epoch2\\yolox_road_car2.onnx",
+  "model_sha256": "bb821407a85282d42be05e162c12d4142571068f423f42d8501d305dce9136f8",
+  "overall": {
+    "targets": 182,
+    "with_suitable_candidate": 128,
+    "selected": 78,
+    "selected_and_correct": 14
+  },
+  "by_source": {
+    "mio": {
+      "targets": 108,
+      "with_suitable_candidate": 76,
+      "selected": 58,
+      "selected_and_correct": 14
+    },
+    "traffic": {
+      "targets": 74,
+      "with_suitable_candidate": 52,
+      "selected": 20,
+      "selected_and_correct": 0
+    }
+  },
+  "by_date": {
+    "unknown": {
+      "targets": 108,
+      "with_suitable_candidate": 76,
+      "selected": 58,
+      "selected_and_correct": 14
+    },
+    "2023-10-27": {
+      "targets": 15,
+      "with_suitable_candidate": 9,
+      "selected": 4,
+      "selected_and_correct": 0
+    },
+    "2023-11-01": {
+      "targets": 59,
+      "with_suitable_candidate": 43,
+      "selected": 16,
+      "selected_and_correct": 0
+    }
+  },
+  "by_class": {
+    "car": {
+      "targets": 98,
+      "with_suitable_candidate": 83,
+      "selected": 54,
+      "selected_and_correct": 11
+    },
+    "truck": {
+      "targets": 84,
+      "with_suitable_candidate": 45,
+      "selected": 24,
+      "selected_and_correct": 3
+    }
+  },
+  "by_first_loss": {
+    "candidate_below_crop_threshold": {
+      "targets": 17,
+      "with_suitable_candidate": 17,
+      "selected": 0,
+      "selected_and_correct": 0
+    },
+    "outside_search_area": {
+      "targets": 6,
+      "with_suitable_candidate": 0,
+      "selected": 0,
+      "selected_and_correct": 0
+    },
+    "selected_classification_wrong": {
+      "targets": 64,
+      "with_suitable_candidate": 64,
+      "selected": 64,
+      "selected_and_correct": 0
+    },
+    "formal_priority_selected_other": {
+      "targets": 33,
+      "with_suitable_candidate": 33,
+      "selected": 0,
+      "selected_and_correct": 0
+    },
+    "vehicle_score_below_0.10": {
+      "targets": 26,
+      "with_suitable_candidate": 0,
+      "selected": 0,
+      "selected_and_correct": 0
+    },
+    "no_anchor_iou_050": {
+      "targets": 22,
+      "with_suitable_candidate": 0,
+      "selected": 0,
+      "selected_and_correct": 0
+    },
+    "selected_correct": {
+      "targets": 14,
+      "with_suitable_candidate": 14,
+      "selected": 14,
+      "selected_and_correct": 14
+    }
+  },
+  "paired": {
+    "mio": {
+      "newly_suitable": 29,
+      "lost_suitable": 0,
+      "newly_selected": 27,
+      "lost_selected": 1,
+      "newly_correct": 8,
+      "lost_correct": 4,
+      "newly_suitable_ids": [
+        "VM001_T01",
+        "VM002_T01",
+        "VM012_T01",
+        "VM013_T01",
+        "VM015_T01",
+        "VM018_T01",
+        "VM026_T01",
+        "VM027_T01",
+        "VM031_T01",
+        "VM035_T01",
+        "VM036_T01",
+        "VM041_T01",
+        "VM042_T01",
+        "VM046_T01",
+        "VM047_T01",
+        "VM054_T01",
+        "VM056_T01",
+        "VM057_T01",
+        "VM058_T01",
+        "VM060_T01",
+        "VM066_T01",
+        "VM077_T01",
+        "VM078_T01",
+        "VM079_T01",
+        "VM082_T01",
+        "VM089_T01",
+        "VM094_T01",
+        "VM097_T01",
+        "VM104_T01"
+      ],
+      "lost_suitable_ids": [],
+      "newly_selected_ids": [
+        "VM009_T01",
+        "VM012_T01",
+        "VM013_T01",
+        "VM015_T01",
+        "VM016_T01",
+        "VM026_T01",
+        "VM031_T01",
+        "VM035_T01",
+        "VM042_T01",
+        "VM047_T01",
+        "VM054_T01",
+        "VM055_T01",
+        "VM056_T01",
+        "VM058_T01",
+        "VM060_T01",
+        "VM066_T01",
+        "VM067_T01",
+        "VM077_T01",
+        "VM078_T01",
+        "VM079_T01",
+        "VM080_T01",
+        "VM081_T01",
+        "VM089_T01",
+        "VM092_T01",
+        "VM094_T01",
+        "VM097_T01",
+        "VM104_T01"
+      ],
+      "lost_selected_ids": [
+        "VM030_T01"
+      ],
+      "newly_correct_ids": [
+        "VM013_T01",
+        "VM052_T01",
+        "VM055_T01",
+        "VM067_T01",
+        "VM079_T01",
+        "VM092_T01",
+        "VM095_T01",
+        "VM105_T01"
+      ],
+      "lost_correct_ids": [
+        "VM004_T01",
+        "VM030_T01",
+        "VM106_T01",
+        "VM107_T01"
+      ]
+    },
+    "traffic": {
+      "newly_suitable": 43,
+      "lost_suitable": 0,
+      "newly_selected": 17,
+      "lost_selected": 2,
+      "newly_correct": 0,
+      "lost_correct": 0,
+      "newly_suitable_ids": [
+        "VT003_T01",
+        "VT004_T01",
+        "VT005_T01",
+        "VT005_T02",
+        "VT006_T01",
+        "VT007_T01",
+        "VT008_T01",
+        "VT009_T01",
+        "VT010_T01",
+        "VT011_T01",
+        "VT012_T02",
+        "VT013_T02",
+        "VT014_T02",
+        "VT016_T01",
+        "VT017_T01",
+        "VT017_T02",
+        "VT019_T01",
+        "VT019_T02",
+        "VT021_T02",
+        "VT022_T01",
+        "VT022_T02",
+        "VT024_T01",
+        "VT025_T01",
+        "VT025_T02",
+        "VT026_T01",
+        "VT028_T01",
+        "VT028_T02",
+        "VT029_T01",
+        "VT029_T02",
+        "VT031_T01",
+        "VT032_T01",
+        "VT033_T01",
+        "VT033_T02",
+        "VT034_T01",
+        "VT036_T01",
+        "VT037_T01",
+        "VT037_T02",
+        "VT039_T01",
+        "VT040_T01",
+        "VT041_T01",
+        "VT043_T01",
+        "VT044_T01",
+        "VT044_T02"
+      ],
+      "lost_suitable_ids": [],
+      "newly_selected_ids": [
+        "VT004_T01",
+        "VT005_T01",
+        "VT007_T01",
+        "VT009_T01",
+        "VT013_T01",
+        "VT016_T01",
+        "VT017_T01",
+        "VT022_T02",
+        "VT024_T01",
+        "VT026_T01",
+        "VT031_T01",
+        "VT034_T01",
+        "VT035_T01",
+        "VT036_T01",
+        "VT040_T01",
+        "VT041_T01",
+        "VT044_T01"
+      ],
+      "lost_selected_ids": [
+        "VT018_T01",
+        "VT038_T01"
+      ],
+      "newly_correct_ids": [],
+      "lost_correct_ids": []
+    }
+  },
+  "frame_errors": {
+    "candidates": 6172,
+    "unmatched_candidates": 2930,
+    "frames_with_unmatched_candidates": 115,
+    "locator_found_frames": 129,
+    "returned_full_image_frames": 23,
+    "no_vehicle_frames": 0,
+    "false_trigger_rate": null
+  },
+  "timing_ms": {
+    "yolox_median": 9.47394996182993,
+    "yolox_p95": 13.930334924953058
+  },
+  "run": {
+    "completed_unix_time": 1796628209.0618775,
+    "elapsed_seconds": 38.732891399995424,
+    "actual_yolox_forward_calls": 152,
+    "classifier_sha256": "442c23ab4becdb48a8fe67fa1dd6f38236621e5b6a9566e91544c2428916ef7c",
+    "head_sha256": "34a1d15126f28038933597bda0d6f56a2700427c6bb1f87e8270552f34d1c38a",
+    "script_sha256": "282911ff632c2fa90b41f64cdef7c8226ee801b3f8b731a7468c1ddbef9d3032"
+  }
+}

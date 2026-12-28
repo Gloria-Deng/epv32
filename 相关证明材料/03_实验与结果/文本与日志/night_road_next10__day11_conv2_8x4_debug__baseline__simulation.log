@@ -1,0 +1,6 @@
+$ vvp E:\codexproject\day11_conv2_8x4_debug\sim_build\conv2_debug.vvp +entry=80001c88 +end=80002644 +weights=800075a0 +weights_end=80007ea0 +activations=800096bc +activations_end=80009d0c +multipliers=800047e4 +multipliers_end=80004824 +bias=800047a4 +bias_end=800047e4 +output=80009228 +output_end=80009638 +stack_start=8000b600 +stack_end=8000be00 +frame_bytes=496 +event_csv=active_cycles.csv +raw_csv=raw_memory.txt +spill_pc=00000000 +vmac_pc=00000000 +svb_csv=svb_trace.csv +l1=800096bc +l2=80009228 +pool=80009198 +scores=80009d6c +debug_ptr=800090a0
+RESULTS 13125 21715 3846 3420861719 3367549388 9505 4097 0 39058 3473431 4291559398 4290379724 4291362744 2424865 weight_words=2304 weight_events=576 active_cycles=21583 stall_cycles=6295 commit_cycles=15288
+CATEGORIES 576,2880,3456 8,40,48 2304,1744,4048 9216,0,9216 768,1280,2048 2416,351,2767
+ISSUES weight=576 bias=4 multiplier=4 weight_words=2304 bias_words=16 multiplier_words=16 vmac4s=9216 input_lw=2304 stack_lw=169 output_sw=256 stack_sw=125 other_loads=256 other_stores=0 all_loads=2729 all_stores=381
+STACK 2147530240 2147532288 496
+E:\codexproject\day11_conv2_8x4_debug\sim_build\conv2_debug_bench.v:259: $finish called at 535860000 (1ps)

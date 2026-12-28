@@ -1,0 +1,10 @@
+source,label,images,baseline_correct,candidate_correct,corrected,regressed
+MIO,automobile,54,1,7,6,0
+MIO,truck,54,2,7,5,0
+MIO,all,108,3,14,11,0
+TrafficNight,automobile,133,3,5,3,1
+TrafficNight,truck,92,7,9,2,0
+TrafficNight,all,225,10,14,5,1
+all,automobile,187,4,12,9,1
+all,truck,146,9,16,7,0
+all,all,333,13,28,16,1

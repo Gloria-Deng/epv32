@@ -1,0 +1,61 @@
+{
+  "audio_seconds": 2329.181,
+  "windows": 9313,
+  "hop_ms": 250,
+  "target_clips": 192,
+  "target_hits": 55,
+  "negative_seconds": 1968.694,
+  "negative_triggers": 20,
+  "negative_triggers_per_hour": 36.572468854987115,
+  "mixed_unmatched_triggers": 0,
+  "median_detection_from_clip_start_ms": 402.0,
+  "p95_detection_from_clip_start_ms": 967.5999999999999,
+  "median_detection_from_clip_end_ms": 19.0,
+  "target_groups": {
+    "clean/single": {
+      "hits": 8,
+      "targets": 32
+    },
+    "clean/pair_first": {
+      "hits": 3,
+      "targets": 32
+    },
+    "clean/pair_second": {
+      "hits": 17,
+      "targets": 32
+    },
+    "mixed/single": {
+      "hits": 9,
+      "targets": 32
+    },
+    "mixed/pair_first": {
+      "hits": 8,
+      "targets": 32
+    },
+    "mixed/pair_second": {
+      "hits": 10,
+      "targets": 32
+    }
+  },
+  "negative_groups": {
+    "clean": {
+      "seconds": 981.176,
+      "triggers": 14
+    },
+    "mixed": {
+      "seconds": 987.518,
+      "triggers": 6
+    }
+  },
+  "median_epv_cycles": 39196.0,
+  "median_host_window_ms": 23.187,
+  "p95_host_window_ms": 39.8284,
+  "keyword_ids": [
+    1,
+    9313
+  ],
+  "core_request_ids": [
+    1,
+    9313
+  ]
+}

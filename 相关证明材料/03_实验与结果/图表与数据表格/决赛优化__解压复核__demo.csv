@@ -1,0 +1,10 @@
+﻿action,live,model,program,written_bytes,request_id,clock_mhz,layers,kernel_cycles,image_cycles,speech_cycles,scores,source,api_ms
+connect,False,image10,offline-verified-reference,,,30.303,,,,,,,16.173
+image,False,,,,,,,,,,"[-21, -23, -24, 11, -25, -3, -30, -45, 7, -32]",,376.961
+keyword,False,,,,,,,,,,"[0, -3, -13, -7, -8, -4, -8, -5, -5, -8, -19, -1]",down/004ae714_nohash_0.wav,62.579
+image,False,,,,,,,,,,"[-21, -23, -24, 11, -25, -3, -30, -45, 7, -32]",,7.706
+0,False,,,,,,,,,,"[-21, -23, -24, 11, -25, -3, -30, -45, 7, -32]",,6.786
+image,False,,,,,,,,,,"[-21, -23, -24, 11, -25, -3, -30, -45, 7, -32]",,7.854
+keyword,False,,,,,,,,,,"[0, -3, -13, -7, -8, -4, -8, -5, -5, -8, -19, -1]",down/004ae714_nohash_0.wav,5.042
+0,False,,,,,,,,,,"[-21, -23, -24, 11, -25, -3, -30, -45, 7, -32]",,9.477
+road,False,,,,,,,,,,"[-30, -17, -9, -13, -24, -20, -43, -10, -47, -32]",多车路口 · 00313a01 / 31,943.075

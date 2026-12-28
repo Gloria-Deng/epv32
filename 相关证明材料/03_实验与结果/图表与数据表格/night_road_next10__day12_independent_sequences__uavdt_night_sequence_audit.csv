@@ -1,0 +1,6 @@
+﻿source,view,sequence,timeofday,annotation_rows,annotated_frames,car_count,truck_count,other_vehicle_count,historical_reference_count,historical_relation,new_sequence_available,no_vehicle_evidence
+UAVDT benchmark M test,aerial_bird,M0203,night,5619,995,5404,215,0,40,already referenced in project results,0,No explicit empty-frame annotation was found; missing rows are not treated as empty labels
+UAVDT benchmark M test,aerial_side,M0205,night,5458,646,5412,46,0,43,already referenced in project results,0,No explicit empty-frame annotation was found; missing rows are not treated as empty labels
+UAVDT benchmark M test,aerial_front,M1001,night,22633,1859,18578,1182,2873,38,already referenced in project results,0,No explicit empty-frame annotation was found; missing rows are not treated as empty labels
+UAVDT benchmark M test,aerial_front,M1007,night,4680,659,4675,0,5,15,already referenced in project results,0,No explicit empty-frame annotation was found; missing rows are not treated as empty labels
+UAVDT benchmark M test,aerial_side,M1101,night,7891,864,7569,0,322,39,already referenced in project results,0,No explicit empty-frame annotation was found; missing rows are not treated as empty labels

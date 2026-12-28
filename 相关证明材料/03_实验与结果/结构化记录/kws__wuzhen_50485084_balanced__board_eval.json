@@ -1,0 +1,26 @@
+{
+  "tested_utc": "2026-12-02T09:17:23+00:00",
+  "samples": 4890,
+  "top1_hits": 2493,
+  "top1": 0.5098159509202455,
+  "clock_mhz": 25.0,
+  "median_cycles": 228428.0,
+  "median_ms": 9.13712,
+  "scalar_layer_mismatches": 0,
+  "python_scores_compared": 58680,
+  "offline_pred_mismatches": 0,
+  "classes": [
+    "down",
+    "go",
+    "left",
+    "no",
+    "off",
+    "on",
+    "right",
+    "stop",
+    "up",
+    "yes",
+    "silence",
+    "unknown"
+  ]
+}

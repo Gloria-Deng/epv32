@@ -1,0 +1,359 @@
+{
+  "input_sha256": "a780b433bbc7f19e3f787888528b7d55593d8cb3129c80ed10dea1791544b38a",
+  "same_firmware": true,
+  "same_input": true,
+  "firmware_sha256": "153bf12aaab6a1409dc1f6ca0de80019ff5e49153257e0b70de5681998344a8b",
+  "baseline": {
+    "tag": "baseline",
+    "buffer_enabled": false,
+    "source": "E:\\codexproject\\epv32_enhanced_rebuild_20261207\\current12\\image10\\src",
+    "input": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\image_resolution_20261205\\image12.mem",
+    "input_sha256": "a780b433bbc7f19e3f787888528b7d55593d8cb3129c80ed10dea1791544b38a",
+    "firmware_bytes": 37100,
+    "firmware_sha256": "153bf12aaab6a1409dc1f6ca0de80019ff5e49153257e0b70de5681998344a8b",
+    "conv2_symbol": "at_cifar10_int8_op_conv2.constprop.0",
+    "addresses": {
+      "at_cifar10_int8_op_conv2.constprop.0": [
+        2147490940,
+        2147493144
+      ],
+      "at_cifar10_int8_w_conv2": [
+        2147513836,
+        2147516140
+      ],
+      "l1a": [
+        2147522308,
+        2147523924
+      ],
+      "l2a": [
+        2147521136,
+        2147522176
+      ],
+      "at_cifar10_int8_m_conv2": [
+        2147502128,
+        2147502192
+      ],
+      "at_cifar10_int8_b_conv2": [
+        2147502064,
+        2147502128
+      ],
+      "__stack_top": [
+        2147532288,
+        2147532288
+      ]
+    },
+    "stack_frame": {
+      "start": 2147530240,
+      "end": 2147532288,
+      "bytes": 96,
+      "linker_stack_top": 2147532288,
+      "allocation_instruction": "addi\tsp,sp,-96"
+    },
+    "results": {
+      "conv1_cycles": 13123,
+      "conv2_cycles": 19123,
+      "pool_fc_cycles": 3847,
+      "first_score0": 3420861719,
+      "first_score1": 3367549388,
+      "first_score2": 9505,
+      "mirror_decision": 4097,
+      "mirror_cycles": 0,
+      "whole_image_cycles": 36504,
+      "final_score0": 3473431,
+      "final_score1": 4291559398,
+      "final_score2": 4290379724,
+      "final_score3": 4291362744,
+      "final_score4": 2424865
+    },
+    "final_ten_signed_scores": [
+      23,
+      53,
+      -26,
+      -53,
+      -52,
+      -71,
+      -72,
+      -56,
+      33,
+      37
+    ],
+    "counters": {
+      "weight_words": 2304,
+      "weight_events": 576,
+      "active_cycles": 18967,
+      "stall_cycles": 4743,
+      "commit_cycles": 14224
+    },
+    "categories": {
+      "weight_lvb": {
+        "instructions": 576,
+        "stall_cycles": 2880,
+        "cycles": 3456,
+        "issue_cycles": 576
+      },
+      "bias_multiplier_lvb": {
+        "instructions": 8,
+        "stall_cycles": 40,
+        "cycles": 48,
+        "issue_cycles": 8
+      },
+      "scalar_input_l1a": {
+        "instructions": 2304,
+        "stall_cycles": 1744,
+        "cycles": 4048,
+        "issue_cycles": 2304
+      },
+      "vmac4s": {
+        "instructions": 9216,
+        "stall_cycles": 0,
+        "cycles": 9216,
+        "issue_cycles": 9216
+      },
+      "requant_relu_writeback": {
+        "instructions": 512,
+        "stall_cycles": 0,
+        "cycles": 512,
+        "issue_cycles": 512
+      },
+      "other": {
+        "instructions": 1608,
+        "stall_cycles": 79,
+        "cycles": 1687,
+        "issue_cycles": 1608
+      }
+    },
+    "issues": {
+      "weight": 576,
+      "bias": 4,
+      "multiplier": 4,
+      "weight_words": 2304,
+      "bias_words": 16,
+      "multiplier_words": 16,
+      "vmac4s": 9216,
+      "input_lw": 2304,
+      "stack_lw": 148,
+      "output_sw": 256,
+      "stack_sw": 108,
+      "other_loads": 0,
+      "other_stores": 0,
+      "all_loads": 2452,
+      "all_stores": 364
+    },
+    "buffer": {},
+    "checks": {
+      "cycle_conservation": true,
+      "instruction_conservation": true,
+      "stall_conservation": true,
+      "cycle_csv_rows": true,
+      "csv_reclassification_matches": true,
+      "active_equals_issue_plus_stall": true,
+      "weight_event_csv_count": true,
+      "input_event_csv_count": true,
+      "weight_event_csv_cycles": true,
+      "weight_event_csv_stalls": true,
+      "input_event_csv_cycles": true,
+      "input_event_csv_stalls": true,
+      "weight_addresses_remain_formal": true
+    },
+    "layer_files": {
+      "l1a": "l1a.hex",
+      "l2a": "l2a.hex"
+    }
+  },
+  "candidate": {
+    "tag": "candidate",
+    "buffer_enabled": true,
+    "source": "E:\\codexproject\\epv32_enhanced_rebuild_20261207\\current12\\image10\\src",
+    "input": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\image_resolution_20261205\\image12.mem",
+    "input_sha256": "a780b433bbc7f19e3f787888528b7d55593d8cb3129c80ed10dea1791544b38a",
+    "firmware_bytes": 37100,
+    "firmware_sha256": "153bf12aaab6a1409dc1f6ca0de80019ff5e49153257e0b70de5681998344a8b",
+    "conv2_symbol": "at_cifar10_int8_op_conv2.constprop.0",
+    "addresses": {
+      "at_cifar10_int8_op_conv2.constprop.0": [
+        2147490940,
+        2147493144
+      ],
+      "at_cifar10_int8_w_conv2": [
+        2147513836,
+        2147516140
+      ],
+      "l1a": [
+        2147522308,
+        2147523924
+      ],
+      "l2a": [
+        2147521136,
+        2147522176
+      ],
+      "at_cifar10_int8_m_conv2": [
+        2147502128,
+        2147502192
+      ],
+      "at_cifar10_int8_b_conv2": [
+        2147502064,
+        2147502128
+      ],
+      "__stack_top": [
+        2147532288,
+        2147532288
+      ]
+    },
+    "stack_frame": {
+      "start": 2147530240,
+      "end": 2147532288,
+      "bytes": 96,
+      "linker_stack_top": 2147532288,
+      "allocation_instruction": "addi\tsp,sp,-96"
+    },
+    "results": {
+      "conv1_cycles": 13123,
+      "conv2_cycles": 17395,
+      "pool_fc_cycles": 3847,
+      "first_score0": 3420861719,
+      "first_score1": 3367549388,
+      "first_score2": 9505,
+      "mirror_decision": 4097,
+      "mirror_cycles": 0,
+      "whole_image_cycles": 34776,
+      "final_score0": 3473431,
+      "final_score1": 4291559398,
+      "final_score2": 4290379724,
+      "final_score3": 4291362744,
+      "final_score4": 2424865
+    },
+    "final_ten_signed_scores": [
+      23,
+      53,
+      -26,
+      -53,
+      -52,
+      -71,
+      -72,
+      -56,
+      33,
+      37
+    ],
+    "counters": {
+      "weight_words": 576,
+      "weight_events": 144,
+      "active_cycles": 17239,
+      "stall_cycles": 3015,
+      "commit_cycles": 14224
+    },
+    "categories": {
+      "weight_lvb": {
+        "instructions": 576,
+        "stall_cycles": 1152,
+        "cycles": 1728,
+        "issue_cycles": 576
+      },
+      "bias_multiplier_lvb": {
+        "instructions": 8,
+        "stall_cycles": 40,
+        "cycles": 48,
+        "issue_cycles": 8
+      },
+      "scalar_input_l1a": {
+        "instructions": 2304,
+        "stall_cycles": 1744,
+        "cycles": 4048,
+        "issue_cycles": 2304
+      },
+      "vmac4s": {
+        "instructions": 9216,
+        "stall_cycles": 0,
+        "cycles": 9216,
+        "issue_cycles": 9216
+      },
+      "requant_relu_writeback": {
+        "instructions": 512,
+        "stall_cycles": 0,
+        "cycles": 512,
+        "issue_cycles": 512
+      },
+      "other": {
+        "instructions": 1608,
+        "stall_cycles": 79,
+        "cycles": 1687,
+        "issue_cycles": 1608
+      }
+    },
+    "issues": {
+      "weight": 576,
+      "bias": 4,
+      "multiplier": 4,
+      "weight_words": 576,
+      "bias_words": 16,
+      "multiplier_words": 16,
+      "vmac4s": 9216,
+      "input_lw": 2304,
+      "stack_lw": 148,
+      "output_sw": 256,
+      "stack_sw": 108,
+      "other_loads": 0,
+      "other_stores": 0,
+      "all_loads": 2452,
+      "all_stores": 364
+    },
+    "buffer": {
+      "hits": 432,
+      "misses": 144,
+      "fills": 144,
+      "group_changes": 4,
+      "invalidations": 14
+    },
+    "checks": {
+      "cycle_conservation": true,
+      "instruction_conservation": true,
+      "stall_conservation": true,
+      "cycle_csv_rows": true,
+      "csv_reclassification_matches": true,
+      "active_equals_issue_plus_stall": true,
+      "weight_event_csv_count": true,
+      "input_event_csv_count": true,
+      "weight_event_csv_cycles": true,
+      "weight_event_csv_stalls": true,
+      "input_event_csv_cycles": true,
+      "input_event_csv_stalls": true,
+      "weight_addresses_remain_formal": true,
+      "weight_outcome_count": true,
+      "buffer_hits": true,
+      "buffer_misses": true,
+      "buffer_fills": true,
+      "buffer_group_changes": true,
+      "memory_weight_events": true,
+      "memory_weight_words": true,
+      "outcome_addresses_match_events": true,
+      "hit_events_two_cycles": true,
+      "miss_events_six_cycles": true
+    },
+    "layer_files": {
+      "l1a": "l1a.hex",
+      "l2a": "l2a.hex"
+    }
+  },
+  "layer_comparison": {
+    "l1a": {
+      "words": 404,
+      "bytes": 1616,
+      "equal": true,
+      "mismatches": 0
+    },
+    "l2a": {
+      "words": 260,
+      "bytes": 1040,
+      "equal": true,
+      "mismatches": 0
+    }
+  },
+  "final_ten_scores_equal": true,
+  "first_pass_and_mirror_equal": true,
+  "conv2_cycle_delta": -1728,
+  "whole_image_cycle_delta": -1728,
+  "active_cycle_delta": -1728,
+  "stall_cycle_delta": -1728,
+  "weight_memory_word_delta": -1728,
+  "weight_lvb_instruction_delta": 0,
+  "decision": "PENDING_RESOURCE_AND_TIMING"
+}

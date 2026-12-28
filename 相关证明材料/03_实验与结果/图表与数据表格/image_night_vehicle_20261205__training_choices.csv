@@ -1,0 +1,5 @@
+start,treatment,epoch,fraction,ordering,air,air_n,air_car,air_car_n,air_truck,air_truck_n,marked,marked_n,marked_car,marked_car_n,marked_truck,marked_truck_n,road,road_n,road_car,road_car_n,road_truck,road_truck_n,cifar,cifar_n,cifar_car,cifar_car_n,cifar_truck,cifar_truck_n
+small_ordinary_plain,synthetic,2,1.0,0.048397575757575764,26,74,11,44,15,30,18,74,12,44,6,30,145,240,60,120,85,120,773,2000,120,200,123,200
+small_ordinary_plain,real_night,4,1.0,0.13009727272727276,44,74,32,44,12,30,34,74,29,44,5,30,138,240,72,120,66,120,770,2000,126,200,113,200
+small_ordinary_plain_extra_side,synthetic,4,0.7,0.037731818181818186,29,74,13,44,16,30,17,74,13,44,4,30,143,240,57,120,86,120,778,2000,119,200,119,200
+small_ordinary_plain_extra_side,real_night,4,1.0,0.12994939393939398,43,74,26,44,17,30,31,74,24,44,7,30,139,240,53,120,86,120,772,2000,118,200,112,200

@@ -1,0 +1,1 @@
+road_target_id,npz_id,source,frame,photo,label,old_rule_selected,geometric_selected,formal_iou,old_rule_best_target_id,geometric_winner_id,chosen_best_annotation_id,chosen_best_annotation_iou,explanation

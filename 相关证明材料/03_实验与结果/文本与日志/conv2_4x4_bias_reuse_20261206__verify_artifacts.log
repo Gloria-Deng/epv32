@@ -1,0 +1,50 @@
+{
+  "decoded_epv_instruction_sites": 357,
+  "vmac4s_instruction_sites": 288,
+  "vmac4s_destinations": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "vmac4s_weight_register": [
+    16
+  ],
+  "vreq4_relu_instruction_sites": 16,
+  "vreq4_relu_destinations": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "vreq4_relu_multiplier_register": [
+    17
+  ],
+  "lvb_weight_register_sites": 18,
+  "lvb_multiplier_register_sites": 1,
+  "lvb_bias_register_sites": 1
+}

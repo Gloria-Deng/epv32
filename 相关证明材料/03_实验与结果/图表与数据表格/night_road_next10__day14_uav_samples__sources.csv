@@ -1,0 +1,6 @@
+source_id,url,status,note
+official_project,https://vision4robotics.github.io/NAT2021/,verified,作者项目页：NAT2021-test 180 序列、141k 帧，DJI Mavic Air 2 夜间拍摄。
+official_repo,https://github.com/vision4robotics/NAT2021,verified,官方仓库只含项目网页，不包含数据标注；数据下载链接指向 Google Drive 和百度。
+airscape_mirror,https://huggingface.co/datasets/flora67/AirScape-Dataset,verified,二次镜像，非官方新发布；固定 revision a2faf5f4326baa2968a6e6992aa65166b1c59479，镜像元数据标注 MIT。
+airscape_mirror_files,https://hf-mirror.com/datasets/flora67/AirScape-Dataset,verified,通过镜像 API 获取文件大小、LFS SHA-256 和逐视频描述；描述只作查找线索。
+uavdark135,https://vision4robotics.github.io/project/uavdark135/,not_downloaded,官方百度分享需要图形验证码，本轮未绕过，未使用该来源。

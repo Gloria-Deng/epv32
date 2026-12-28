@@ -1,0 +1,50 @@
+{
+  "candidate_images": 36,
+  "candidate_uuid_groups": 36,
+  "candidate_no_vehicle_label_images": 24,
+  "candidate_positive_images": 12,
+  "candidate_positive_trucks": 87,
+  "confirmed_new_independent_capture_sequences": 0,
+  "confirmed_new_independent_no_vehicle_images": 0,
+  "visually_confirmed_no_vehicle_images": 23,
+  "retained_review_images": 38,
+  "bdd_history_overlap": [
+    {
+      "historical_manifest": "bdd_train_1040",
+      "path": "03_实验与结果/results/bench/image_domain_train_20261205/partitions.csv",
+      "rows": 1572,
+      "candidate_photo_overlap": 0,
+      "candidate_uuid_prefix_overlap": 0
+    },
+    {
+      "historical_manifest": "bdd_fresh_93",
+      "path": "03_实验与结果/results/bench/image_vehicle_latency_20261205/fresh_bdd_photos.csv",
+      "rows": 93,
+      "candidate_photo_overlap": 0,
+      "candidate_uuid_prefix_overlap": 0
+    },
+    {
+      "historical_manifest": "bdd_road_views_233",
+      "path": "03_实验与结果/results/bench/image_road_views_20261205/dashcam/photos.csv",
+      "rows": 233,
+      "candidate_photo_overlap": 0,
+      "candidate_uuid_prefix_overlap": 0
+    },
+    {
+      "historical_manifest": "bdd_day11_58",
+      "path": "03_实验与结果/results/bench/night_road_next10/day11_independent_night/images.csv",
+      "rows": 58,
+      "candidate_photo_overlap": 0,
+      "candidate_uuid_prefix_overlap": 0
+    }
+  ],
+  "night_acceleration_per_vehicle_by_source": {
+    "TrafficNight": 225,
+    "UAVDT": 93,
+    "Iraq UAV": 51,
+    "VisDrone daylight": 39,
+    "DroneVehicle RGB": 216
+  },
+  "night_acceleration_unique_photos": 523,
+  "scope_note": "All project results CSV/JSON/MD/TXT were scanned for BDD UUIDs and UAVDT M#### references. Explicit training/dev/holdout/board manifests were also counted. BDD UUID prefixes are not official drive IDs."
+}

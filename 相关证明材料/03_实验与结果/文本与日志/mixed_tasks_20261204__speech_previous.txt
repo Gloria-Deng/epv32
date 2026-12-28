@@ -1,0 +1,2 @@
+EPV32 FCLK0=30.303 MHz
+Speech Commands: 3668/4890 correct, 58680 scores verified, 38819 median cycles, 36.083 s

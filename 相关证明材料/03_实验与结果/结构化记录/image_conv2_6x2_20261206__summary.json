@@ -1,0 +1,96 @@
+{
+  "baseline": {
+    "firmware_bytes": 36892,
+    "conv2_cycles": 21723,
+    "whole_image_cycles": 42285,
+    "weight_lvb": 864,
+    "weight_words": 3456,
+    "bias_lvb": 24,
+    "multiplier_lvb": 4,
+    "scalar_reads": 2768
+  },
+  "rows": [
+    {
+      "candidate": "6x2",
+      "firmware_bytes": 35788,
+      "firmware_delta": -1104,
+      "conv2_cycles": 24305,
+      "conv2_delta": 2582,
+      "whole_image_cycles": 44867,
+      "whole_image_delta": 2582,
+      "weight_lvb": 1152,
+      "weight_words": 4608,
+      "bias_lvb": 32,
+      "multiplier_lvb": 4,
+      "scalar_reads": 3112,
+      "scores_and_mirror_equal": true,
+      "byte_mismatches": 0,
+      "compared_bytes": 64512
+    },
+    {
+      "candidate": "four-cols",
+      "firmware_bytes": 37632,
+      "firmware_delta": 740,
+      "conv2_cycles": 21710,
+      "conv2_delta": -13,
+      "whole_image_cycles": 42272,
+      "whole_image_delta": -13,
+      "weight_lvb": 864,
+      "weight_words": 3456,
+      "bias_lvb": 24,
+      "multiplier_lvb": 4,
+      "scalar_reads": 2768,
+      "scores_and_mirror_equal": true,
+      "byte_mismatches": 0,
+      "compared_bytes": 64512
+    },
+    {
+      "candidate": "four-rows + bias reuse",
+      "firmware_bytes": 36888,
+      "firmware_delta": -4,
+      "conv2_cycles": 21583,
+      "conv2_delta": -140,
+      "whole_image_cycles": 42145,
+      "whole_image_delta": -140,
+      "weight_lvb": 864,
+      "weight_words": 3456,
+      "bias_lvb": 4,
+      "multiplier_lvb": 4,
+      "scalar_reads": 2756,
+      "scores_and_mirror_equal": true,
+      "byte_mismatches": 0,
+      "compared_bytes": 64512
+    }
+  ],
+  "actual_model": {
+    "input": [
+      12,
+      12,
+      16
+    ],
+    "compact_rgb_input": [
+      12,
+      12,
+      3
+    ],
+    "conv1_output": [
+      10,
+      10,
+      16
+    ],
+    "conv2_output": [
+      8,
+      8,
+      16
+    ]
+  },
+  "six_by_six_note": {
+    "model": "10x10 input",
+    "four_rows_tiles": 3,
+    "four_rows_weight_lvb": 432,
+    "6x2_tiles": 3,
+    "6x2_weight_lvb": 432
+  },
+  "autotile_regression": "34 passed in 8.32s",
+  "scope": "optional 02_验证与工具/tools/autotile mappings and new results directory only; defaults unchanged"
+}

@@ -1,0 +1,893 @@
+{
+  "dataset": "dronevehicle",
+  "frames": 18,
+  "targets": 0,
+  "initialization_seconds": 3.0270596999907866,
+  "combos": {
+    "oldloc_oldcls": {
+      "frame_metrics": {
+        "frames": 18,
+        "locator_found": 0,
+        "reported_vehicle": 15
+      },
+      "target_metrics": null,
+      "by_group": {
+        "source": {
+          "dronevehicle": {
+            "frames": 18,
+            "locator_found": 0,
+            "reported_vehicle": 15
+          }
+        },
+        "group": {
+          "dvn_test_05942_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          },
+          "dvn_test_06074_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          },
+          "dvn_test_06489_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          },
+          "dvn_test_07060_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          },
+          "dvn_test_07339_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          },
+          "dvn_test_07972_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          },
+          "dvn_train_00810_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 0
+          },
+          "dvn_train_09630_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          },
+          "dvn_train_10753_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          },
+          "dvn_train_12503_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          },
+          "dvn_train_13489_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          },
+          "dvn_train_14798_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          },
+          "dvn_train_15167_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 0
+          },
+          "dvn_train_15970_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          },
+          "dvn_train_16069_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 0
+          },
+          "dvn_train_17554_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          },
+          "dvn_train_17726_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          },
+          "dvn_val_01320_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          }
+        }
+      },
+      "timing_ms": {
+        "first/all": {
+          "samples": 18,
+          "input_ready_ms": {
+            "median": 14.771149959415197,
+            "p95": 15.948915062472222
+          },
+          "local_total_ms": {
+            "median": 15.1715999818407,
+            "p95": 16.393585072364658
+          },
+          "classifier_ms": {
+            "median": 0.42815000051632524,
+            "p95": 0.7500699663069097
+          },
+          "locate_ms": {
+            "median": 7.6749499421566725,
+            "p95": 8.545050013344733
+          },
+          "crop_ms": {
+            "median": 0.03000005381181836,
+            "p95": 0.056804966880008564
+          },
+          "quantize_ms": {
+            "median": 0.06019999273121357,
+            "p95": 0.11019002413377166
+          }
+        },
+        "first/dronevehicle": {
+          "samples": 18,
+          "input_ready_ms": {
+            "median": 14.771149959415197,
+            "p95": 15.948915062472222
+          },
+          "local_total_ms": {
+            "median": 15.1715999818407,
+            "p95": 16.393585072364658
+          },
+          "classifier_ms": {
+            "median": 0.42815000051632524,
+            "p95": 0.7500699663069097
+          },
+          "locate_ms": {
+            "median": 7.6749499421566725,
+            "p95": 8.545050013344733
+          },
+          "crop_ms": {
+            "median": 0.03000005381181836,
+            "p95": 0.056804966880008564
+          },
+          "quantize_ms": {
+            "median": 0.06019999273121357,
+            "p95": 0.11019002413377166
+          }
+        },
+        "duplicate/all": {
+          "samples": 18,
+          "input_ready_ms": {
+            "median": 8.050100062973797,
+            "p95": 9.184519940754397
+          },
+          "local_total_ms": {
+            "median": 8.457900024950504,
+            "p95": 9.747969993622972
+          },
+          "classifier_ms": {
+            "median": 0.44249999336898327,
+            "p95": 0.5634500528685745
+          },
+          "locate_ms": {
+            "median": 7.771449978463352,
+            "p95": 8.807624981272964
+          },
+          "crop_ms": {
+            "median": 0.03544992068782449,
+            "p95": 0.057569972705096
+          },
+          "quantize_ms": {
+            "median": 0.05975004751235247,
+            "p95": 0.09523500921204686
+          }
+        },
+        "duplicate/dronevehicle": {
+          "samples": 18,
+          "input_ready_ms": {
+            "median": 8.050100062973797,
+            "p95": 9.184519940754397
+          },
+          "local_total_ms": {
+            "median": 8.457900024950504,
+            "p95": 9.747969993622972
+          },
+          "classifier_ms": {
+            "median": 0.44249999336898327,
+            "p95": 0.5634500528685745
+          },
+          "locate_ms": {
+            "median": 7.771449978463352,
+            "p95": 8.807624981272964
+          },
+          "crop_ms": {
+            "median": 0.03544992068782449,
+            "p95": 0.057569972705096
+          },
+          "quantize_ms": {
+            "median": 0.05975004751235247,
+            "p95": 0.09523500921204686
+          }
+        }
+      }
+    },
+    "newloc_oldcls": {
+      "frame_metrics": {
+        "frames": 18,
+        "locator_found": 0,
+        "reported_vehicle": 15
+      },
+      "target_metrics": null,
+      "by_group": {
+        "source": {
+          "dronevehicle": {
+            "frames": 18,
+            "locator_found": 0,
+            "reported_vehicle": 15
+          }
+        },
+        "group": {
+          "dvn_test_05942_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          },
+          "dvn_test_06074_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          },
+          "dvn_test_06489_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          },
+          "dvn_test_07060_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          },
+          "dvn_test_07339_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          },
+          "dvn_test_07972_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          },
+          "dvn_train_00810_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 0
+          },
+          "dvn_train_09630_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          },
+          "dvn_train_10753_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          },
+          "dvn_train_12503_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          },
+          "dvn_train_13489_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          },
+          "dvn_train_14798_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          },
+          "dvn_train_15167_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 0
+          },
+          "dvn_train_15970_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          },
+          "dvn_train_16069_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 0
+          },
+          "dvn_train_17554_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          },
+          "dvn_train_17726_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          },
+          "dvn_val_01320_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          }
+        }
+      },
+      "timing_ms": {
+        "first/all": {
+          "samples": 18,
+          "input_ready_ms": {
+            "median": 14.781700039748102,
+            "p95": 17.131885001435872
+          },
+          "local_total_ms": {
+            "median": 15.231100027449429,
+            "p95": 18.53699005441739
+          },
+          "classifier_ms": {
+            "median": 0.43804995948448777,
+            "p95": 1.593975006835528
+          },
+          "locate_ms": {
+            "median": 7.722400012426078,
+            "p95": 8.597739972174168
+          },
+          "crop_ms": {
+            "median": 0.02654996933415532,
+            "p95": 0.042679958278313244
+          },
+          "quantize_ms": {
+            "median": 0.05984999006614089,
+            "p95": 0.10522003285586827
+          }
+        },
+        "first/dronevehicle": {
+          "samples": 18,
+          "input_ready_ms": {
+            "median": 14.781700039748102,
+            "p95": 17.131885001435872
+          },
+          "local_total_ms": {
+            "median": 15.231100027449429,
+            "p95": 18.53699005441739
+          },
+          "classifier_ms": {
+            "median": 0.43804995948448777,
+            "p95": 1.593975006835528
+          },
+          "locate_ms": {
+            "median": 7.722400012426078,
+            "p95": 8.597739972174168
+          },
+          "crop_ms": {
+            "median": 0.02654996933415532,
+            "p95": 0.042679958278313244
+          },
+          "quantize_ms": {
+            "median": 0.05984999006614089,
+            "p95": 0.10522003285586827
+          }
+        },
+        "duplicate/all": {
+          "samples": 18,
+          "input_ready_ms": {
+            "median": 8.07309994706884,
+            "p95": 8.91380004468374
+          },
+          "local_total_ms": {
+            "median": 8.440549951046705,
+            "p95": 9.371815022313967
+          },
+          "classifier_ms": {
+            "median": 0.37130003329366446,
+            "p95": 0.4811750026419758
+          },
+          "locate_ms": {
+            "median": 7.769650022964925,
+            "p95": 8.616835001157597
+          },
+          "crop_ms": {
+            "median": 0.02619996666908264,
+            "p95": 0.0462199852336198
+          },
+          "quantize_ms": {
+            "median": 0.05270005203783512,
+            "p95": 0.06908994400873779
+          }
+        },
+        "duplicate/dronevehicle": {
+          "samples": 18,
+          "input_ready_ms": {
+            "median": 8.07309994706884,
+            "p95": 8.91380004468374
+          },
+          "local_total_ms": {
+            "median": 8.440549951046705,
+            "p95": 9.371815022313967
+          },
+          "classifier_ms": {
+            "median": 0.37130003329366446,
+            "p95": 0.4811750026419758
+          },
+          "locate_ms": {
+            "median": 7.769650022964925,
+            "p95": 8.616835001157597
+          },
+          "crop_ms": {
+            "median": 0.02619996666908264,
+            "p95": 0.0462199852336198
+          },
+          "quantize_ms": {
+            "median": 0.05270005203783512,
+            "p95": 0.06908994400873779
+          }
+        }
+      }
+    },
+    "oldloc_newcls": {
+      "frame_metrics": {
+        "frames": 18,
+        "locator_found": 0,
+        "reported_vehicle": 10
+      },
+      "target_metrics": null,
+      "by_group": {
+        "source": {
+          "dronevehicle": {
+            "frames": 18,
+            "locator_found": 0,
+            "reported_vehicle": 10
+          }
+        },
+        "group": {
+          "dvn_test_05942_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 0
+          },
+          "dvn_test_06074_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          },
+          "dvn_test_06489_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          },
+          "dvn_test_07060_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          },
+          "dvn_test_07339_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 0
+          },
+          "dvn_test_07972_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          },
+          "dvn_train_00810_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 0
+          },
+          "dvn_train_09630_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 0
+          },
+          "dvn_train_10753_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 0
+          },
+          "dvn_train_12503_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          },
+          "dvn_train_13489_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          },
+          "dvn_train_14798_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          },
+          "dvn_train_15167_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 0
+          },
+          "dvn_train_15970_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          },
+          "dvn_train_16069_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 0
+          },
+          "dvn_train_17554_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 0
+          },
+          "dvn_train_17726_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          },
+          "dvn_val_01320_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          }
+        }
+      },
+      "timing_ms": {
+        "first/all": {
+          "samples": 18,
+          "input_ready_ms": {
+            "median": 14.889949990902096,
+            "p95": 16.513604985084385
+          },
+          "local_total_ms": {
+            "median": 15.54200000828132,
+            "p95": 17.21245502703823
+          },
+          "classifier_ms": {
+            "median": 0.7024499936960638,
+            "p95": 0.9188549709506331
+          },
+          "locate_ms": {
+            "median": 7.609749969560653,
+            "p95": 8.585569931892675
+          },
+          "crop_ms": {
+            "median": 0.026149966288357973,
+            "p95": 0.05472491611726575
+          },
+          "quantize_ms": {
+            "median": 0.0601499923504889,
+            "p95": 0.10305501637049012
+          }
+        },
+        "first/dronevehicle": {
+          "samples": 18,
+          "input_ready_ms": {
+            "median": 14.889949990902096,
+            "p95": 16.513604985084385
+          },
+          "local_total_ms": {
+            "median": 15.54200000828132,
+            "p95": 17.21245502703823
+          },
+          "classifier_ms": {
+            "median": 0.7024499936960638,
+            "p95": 0.9188549709506331
+          },
+          "locate_ms": {
+            "median": 7.609749969560653,
+            "p95": 8.585569931892675
+          },
+          "crop_ms": {
+            "median": 0.026149966288357973,
+            "p95": 0.05472491611726575
+          },
+          "quantize_ms": {
+            "median": 0.0601499923504889,
+            "p95": 0.10305501637049012
+          }
+        },
+        "duplicate/all": {
+          "samples": 18,
+          "input_ready_ms": {
+            "median": 8.104899956379086,
+            "p95": 9.001479949802158
+          },
+          "local_total_ms": {
+            "median": 8.823250012937933,
+            "p95": 9.904229972744359
+          },
+          "classifier_ms": {
+            "median": 0.6347000016830862,
+            "p95": 0.8950500458013266
+          },
+          "locate_ms": {
+            "median": 7.781649997923523,
+            "p95": 8.682294946629552
+          },
+          "crop_ms": {
+            "median": 0.02529995981603861,
+            "p95": 0.04218507092446088
+          },
+          "quantize_ms": {
+            "median": 0.055100012104958296,
+            "p95": 0.08781995275057851
+          }
+        },
+        "duplicate/dronevehicle": {
+          "samples": 18,
+          "input_ready_ms": {
+            "median": 8.104899956379086,
+            "p95": 9.001479949802158
+          },
+          "local_total_ms": {
+            "median": 8.823250012937933,
+            "p95": 9.904229972744359
+          },
+          "classifier_ms": {
+            "median": 0.6347000016830862,
+            "p95": 0.8950500458013266
+          },
+          "locate_ms": {
+            "median": 7.781649997923523,
+            "p95": 8.682294946629552
+          },
+          "crop_ms": {
+            "median": 0.02529995981603861,
+            "p95": 0.04218507092446088
+          },
+          "quantize_ms": {
+            "median": 0.055100012104958296,
+            "p95": 0.08781995275057851
+          }
+        }
+      }
+    },
+    "newloc_newcls": {
+      "frame_metrics": {
+        "frames": 18,
+        "locator_found": 0,
+        "reported_vehicle": 10
+      },
+      "target_metrics": null,
+      "by_group": {
+        "source": {
+          "dronevehicle": {
+            "frames": 18,
+            "locator_found": 0,
+            "reported_vehicle": 10
+          }
+        },
+        "group": {
+          "dvn_test_05942_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 0
+          },
+          "dvn_test_06074_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          },
+          "dvn_test_06489_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          },
+          "dvn_test_07060_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          },
+          "dvn_test_07339_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 0
+          },
+          "dvn_test_07972_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          },
+          "dvn_train_00810_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 0
+          },
+          "dvn_train_09630_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 0
+          },
+          "dvn_train_10753_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 0
+          },
+          "dvn_train_12503_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          },
+          "dvn_train_13489_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          },
+          "dvn_train_14798_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          },
+          "dvn_train_15167_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 0
+          },
+          "dvn_train_15970_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          },
+          "dvn_train_16069_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 0
+          },
+          "dvn_train_17554_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 0
+          },
+          "dvn_train_17726_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          },
+          "dvn_val_01320_visual": {
+            "frames": 1,
+            "locator_found": 0,
+            "reported_vehicle": 1
+          }
+        }
+      },
+      "timing_ms": {
+        "first/all": {
+          "samples": 18,
+          "input_ready_ms": {
+            "median": 15.170649974606931,
+            "p95": 16.79436998092569
+          },
+          "local_total_ms": {
+            "median": 15.826349961571395,
+            "p95": 17.479279986582693
+          },
+          "classifier_ms": {
+            "median": 0.6240499787963927,
+            "p95": 0.797434983542189
+          },
+          "locate_ms": {
+            "median": 7.501149957533926,
+            "p95": 8.98706000880338
+          },
+          "crop_ms": {
+            "median": 0.02729997504502535,
+            "p95": 0.06187000544741749
+          },
+          "quantize_ms": {
+            "median": 0.059850048273801804,
+            "p95": 0.09966002544388172
+          }
+        },
+        "first/dronevehicle": {
+          "samples": 18,
+          "input_ready_ms": {
+            "median": 15.170649974606931,
+            "p95": 16.79436998092569
+          },
+          "local_total_ms": {
+            "median": 15.826349961571395,
+            "p95": 17.479279986582693
+          },
+          "classifier_ms": {
+            "median": 0.6240499787963927,
+            "p95": 0.797434983542189
+          },
+          "locate_ms": {
+            "median": 7.501149957533926,
+            "p95": 8.98706000880338
+          },
+          "crop_ms": {
+            "median": 0.02729997504502535,
+            "p95": 0.06187000544741749
+          },
+          "quantize_ms": {
+            "median": 0.059850048273801804,
+            "p95": 0.09966002544388172
+          }
+        },
+        "duplicate/all": {
+          "samples": 18,
+          "input_ready_ms": {
+            "median": 7.837450073566288,
+            "p95": 9.72424502833746
+          },
+          "local_total_ms": {
+            "median": 8.670250012073666,
+            "p95": 10.799290012801062
+          },
+          "classifier_ms": {
+            "median": 0.7134000188671052,
+            "p95": 1.204840082209557
+          },
+          "locate_ms": {
+            "median": 7.526349974796176,
+            "p95": 9.403330052737143
+          },
+          "crop_ms": {
+            "median": 0.02719997428357601,
+            "p95": 0.05807495908811686
+          },
+          "quantize_ms": {
+            "median": 0.055699958465993404,
+            "p95": 0.10614999337121843
+          }
+        },
+        "duplicate/dronevehicle": {
+          "samples": 18,
+          "input_ready_ms": {
+            "median": 7.837450073566288,
+            "p95": 9.72424502833746
+          },
+          "local_total_ms": {
+            "median": 8.670250012073666,
+            "p95": 10.799290012801062
+          },
+          "classifier_ms": {
+            "median": 0.7134000188671052,
+            "p95": 1.204840082209557
+          },
+          "locate_ms": {
+            "median": 7.526349974796176,
+            "p95": 9.403330052737143
+          },
+          "crop_ms": {
+            "median": 0.02719997428357601,
+            "p95": 0.05807495908811686
+          },
+          "quantize_ms": {
+            "median": 0.055699958465993404,
+            "p95": 0.10614999337121843
+          }
+        }
+      }
+    }
+  },
+  "score_columns": "formal ten-class base scores; road_small prediction is separate",
+  "timing_scope": "Actual RoadPreparation.prepare plus local integer classifier. First and duplicate are separate calls; no stage is subtracted. Model initialization excluded.",
+  "models": {
+    "old_locator_sha256": "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d",
+    "new_locator_sha256": "bb821407a85282d42be05e162c12d4142571068f423f42d8501d305dce9136f8",
+    "old_classifier_sha256": "442c23ab4becdb48a8fe67fa1dd6f38236621e5b6a9566e91544c2428916ef7c",
+    "new_classifier": "road_small",
+    "new_classifier_sha256": "956098dd8c9d64896a5e66fb870bcbb858dcee82290314f0b39c516ac282859e"
+  }
+}

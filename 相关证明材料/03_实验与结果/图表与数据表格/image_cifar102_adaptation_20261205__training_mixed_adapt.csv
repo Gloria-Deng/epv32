@@ -1,0 +1,3 @@
+candidate,size,cifar,cifar_1,cifar_3,cifar_5,cifar_9,stl,stl_1,stl_3,stl_5,stl_9,coco,coco_1,coco_3,coco_5,coco_9,cifar102,cifar102_1,cifar102_3,cifar102_5,cifar102_9
+epoch3,12,2439,277,169,146,285,491,78,26,22,54,165,20,30,6,25,935,92,75,73,102
+epoch6,12,2470,306,192,177,271,484,83,29,28,44,174,31,33,9,20,950,110,88,93,92

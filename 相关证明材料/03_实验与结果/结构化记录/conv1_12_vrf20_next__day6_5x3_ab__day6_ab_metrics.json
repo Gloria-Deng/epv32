@@ -1,0 +1,362 @@
+{
+  "method": "Icarus whole formal 20-VRF firmware; one compiled bench and simulator, same image12.mem",
+  "input": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\image_resolution_20261205\\image12.mem",
+  "input_sha256": "a780b433bbc7f19e3f787888528b7d55593d8cb3129c80ed10dea1791544b38a",
+  "bench": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\conv1_12_vrf20_next\\day6_5x3_ab\\day4_bench12.v",
+  "bench_sha256": "7835f5fd09b13369b1445e7ffe675815e9888944d96357bc3a0312b1204417c5",
+  "rtl_defs_sha256": "c9f35d358d50a4d1eeb1a8b7421afc210e414d33d373a903402cdbd15662868d",
+  "rtl_epv_sha256": "8e5de0e0f54753cf66ec3ec4ba23bb12fe6ed797610794825a090b1600f520af",
+  "rtl_note": "formal RTL; simulation copy only moves the mrun declaration for Icarus",
+  "formal": {
+    "results": {
+      "conv1_cycles": 16304,
+      "conv2_cycles": 19231,
+      "pool_fc_cycles": 3847,
+      "first_score0": 3420861719,
+      "first_score1": 3367549388,
+      "first_score2": 9505,
+      "mirror_decision": 4097,
+      "mirror_cycles": 0,
+      "whole_image_cycles": 39793,
+      "final_score0": 3473431,
+      "final_score1": 4291559398,
+      "final_score2": 4290379724,
+      "final_score3": 4291362744,
+      "final_score4": 2424865
+    },
+    "raw_results": [
+      16304,
+      19231,
+      3847,
+      3420861719,
+      3367549388,
+      9505,
+      4097,
+      0,
+      39793,
+      3473431,
+      4291559398,
+      4290379724,
+      4291362744,
+      2424865
+    ],
+    "final_score_words": [
+      3473431,
+      4291559398,
+      4290379724,
+      4291362744,
+      2424865
+    ],
+    "final_scores": [
+      23,
+      53,
+      -26,
+      -53,
+      -52,
+      -71,
+      -72,
+      -56,
+      33,
+      37
+    ],
+    "counters": {
+      "weight_words": 2880,
+      "weight_events": 720,
+      "active_cycles": 15639,
+      "stall_cycles": 5539,
+      "commit_cycles": 10100
+    },
+    "categories": {
+      "rgb_prepack": {
+        "instructions": 1312,
+        "stall_cycles": 0,
+        "cycles": 1312,
+        "issue_cycles": 1312
+      },
+      "weight_lvb": {
+        "instructions": 720,
+        "stall_cycles": 3599,
+        "cycles": 4319,
+        "issue_cycles": 720
+      },
+      "bias_multiplier_lvb": {
+        "instructions": 84,
+        "stall_cycles": 420,
+        "cycles": 504,
+        "issue_cycles": 84
+      },
+      "scalar_input": {
+        "instructions": 1920,
+        "stall_cycles": 1519,
+        "cycles": 3439,
+        "issue_cycles": 1920
+      },
+      "vmac4s": {
+        "instructions": 3600,
+        "stall_cycles": 0,
+        "cycles": 3600,
+        "issue_cycles": 3600
+      },
+      "writeback": {
+        "instructions": 1200,
+        "stall_cycles": 0,
+        "cycles": 1200,
+        "issue_cycles": 1200
+      },
+      "other": {
+        "instructions": 1264,
+        "stall_cycles": 1,
+        "cycles": 1265,
+        "issue_cycles": 1264
+      }
+    },
+    "issues": {
+      "lvb": 804,
+      "svb": 0,
+      "weight": 720,
+      "bias": 80,
+      "multiplier": 4,
+      "vmac4s": 3600,
+      "input_lw": 432,
+      "packed_lw": 1488,
+      "output_sw": 400,
+      "stack_sw": 192,
+      "all_scalar_loads": 1920,
+      "all_scalar_stores": 592,
+      "other_loads": 0
+    },
+    "cycle_conservation": true,
+    "instruction_conservation": true,
+    "stall_conservation": true,
+    "scalar_load_conservation": true,
+    "scalar_load_address_conservation": true,
+    "scalar_store_address_conservation": true,
+    "tag": "original12",
+    "source": "E:\\codexproject\\epv32_20vrf_next10\\original12",
+    "conv1_symbol": "at_cifar10_int8_op_conv1.constprop.0",
+    "addresses": {
+      "at_cifar10_int8_op_conv1.constprop.0": [
+        2147493140,
+        2147494184
+      ],
+      "at_cifar10_int8_w_conv1": [
+        2147501436,
+        2147502012
+      ],
+      "l1a": [
+        2147521420,
+        2147523036
+      ],
+      "at_cifar10_int8_m_conv1": [
+        2147501308,
+        2147501372
+      ],
+      "at_cifar10_int8_b_conv1": [
+        2147501372,
+        2147501436
+      ],
+      "__stack_top": [
+        2147532288,
+        2147532288
+      ]
+    },
+    "image_firmware_bytes": 36216,
+    "image_firmware_sha256": "0825d77e809ddf8a28ff8f36acbeec96675ff651044cbc633c7c3dba20999b24",
+    "resident": {
+      "ram_bytes": 49152,
+      "firmware_image_bytes": 23056,
+      "firmware_image_sha256": "983f94e57763166df66ed60a5a84d2dec85ad10f81d37ba216fdd8e380041777",
+      "static_memory_bytes": 30172,
+      "host_input_bytes": 512,
+      "available_stack_bytes": 18468,
+      "bss_end": 2147513820,
+      "stack_top": 2147532288
+    },
+    "method": "same ab_bench12.v, image12.mem, simulator and formal 20-VRF RTL for both tags"
+  },
+  "candidate": {
+    "results": {
+      "conv1_cycles": 13123,
+      "conv2_cycles": 19231,
+      "pool_fc_cycles": 3847,
+      "first_score0": 3420861719,
+      "first_score1": 3367549388,
+      "first_score2": 9505,
+      "mirror_decision": 4097,
+      "mirror_cycles": 0,
+      "whole_image_cycles": 36612,
+      "final_score0": 3473431,
+      "final_score1": 4291559398,
+      "final_score2": 4290379724,
+      "final_score3": 4291362744,
+      "final_score4": 2424865
+    },
+    "raw_results": [
+      13123,
+      19231,
+      3847,
+      3420861719,
+      3367549388,
+      9505,
+      4097,
+      0,
+      36612,
+      3473431,
+      4291559398,
+      4290379724,
+      4291362744,
+      2424865
+    ],
+    "final_score_words": [
+      3473431,
+      4291559398,
+      4290379724,
+      4291362744,
+      2424865
+    ],
+    "final_scores": [
+      23,
+      53,
+      -26,
+      -53,
+      -52,
+      -71,
+      -72,
+      -56,
+      33,
+      37
+    ],
+    "counters": {
+      "weight_words": 1152,
+      "weight_events": 288,
+      "active_cycles": 12302,
+      "stall_cycles": 2963,
+      "commit_cycles": 9339
+    },
+    "categories": {
+      "rgb_prepack": {
+        "instructions": 1312,
+        "stall_cycles": 0,
+        "cycles": 1312,
+        "issue_cycles": 1312
+      },
+      "weight_lvb": {
+        "instructions": 288,
+        "stall_cycles": 1439,
+        "cycles": 1727,
+        "issue_cycles": 288
+      },
+      "bias_multiplier_lvb": {
+        "instructions": 36,
+        "stall_cycles": 180,
+        "cycles": 216,
+        "issue_cycles": 36
+      },
+      "scalar_input": {
+        "instructions": 1756,
+        "stall_cycles": 1343,
+        "cycles": 3099,
+        "issue_cycles": 1756
+      },
+      "vmac4s": {
+        "instructions": 3600,
+        "stall_cycles": 0,
+        "cycles": 3600,
+        "issue_cycles": 3600
+      },
+      "writeback": {
+        "instructions": 1200,
+        "stall_cycles": 0,
+        "cycles": 1200,
+        "issue_cycles": 1200
+      },
+      "other": {
+        "instructions": 1147,
+        "stall_cycles": 1,
+        "cycles": 1148,
+        "issue_cycles": 1147
+      }
+    },
+    "issues": {
+      "lvb": 324,
+      "svb": 0,
+      "weight": 288,
+      "bias": 32,
+      "multiplier": 4,
+      "vmac4s": 3600,
+      "input_lw": 432,
+      "packed_lw": 1324,
+      "output_sw": 400,
+      "stack_sw": 220,
+      "all_scalar_loads": 1756,
+      "all_scalar_stores": 620,
+      "other_loads": 0
+    },
+    "cycle_conservation": true,
+    "instruction_conservation": true,
+    "stall_conservation": true,
+    "scalar_load_conservation": true,
+    "scalar_load_address_conservation": true,
+    "scalar_store_address_conservation": true,
+    "tag": "day6_5x3",
+    "source": "E:\\codexproject\\epv32_20vrf_next10\\day6_5x3",
+    "conv1_symbol": "at_cifar10_int8_op_conv1.constprop.0",
+    "addresses": {
+      "at_cifar10_int8_op_conv1.constprop.0": [
+        2147493140,
+        2147495064
+      ],
+      "at_cifar10_int8_w_conv1": [
+        2147502316,
+        2147502892
+      ],
+      "l1a": [
+        2147522300,
+        2147523916
+      ],
+      "at_cifar10_int8_m_conv1": [
+        2147502188,
+        2147502252
+      ],
+      "at_cifar10_int8_b_conv1": [
+        2147502252,
+        2147502316
+      ],
+      "__stack_top": [
+        2147532288,
+        2147532288
+      ]
+    },
+    "image_firmware_bytes": 37096,
+    "image_firmware_sha256": "039b88bf0fa1ffd3e97e1c929685100d4d7c9b6552ab592a44adefb5fb658616",
+    "resident": {
+      "ram_bytes": 49152,
+      "firmware_image_bytes": 23936,
+      "firmware_image_sha256": "f4e22f67f65b52eb54d55a7856325d43e39d75b6291e35d0a604c1b0612693b9",
+      "static_memory_bytes": 31052,
+      "host_input_bytes": 512,
+      "available_stack_bytes": 17588,
+      "bss_end": 2147514700,
+      "stack_top": 2147532288
+    },
+    "method": "same ab_bench12.v, image12.mem, simulator and formal 20-VRF RTL for both tags"
+  },
+  "all_ten_final_scores_equal": true,
+  "first_pass_packed_scores_equal": true,
+  "mirror_decision_equal": true,
+  "deltas_candidate_minus_formal": {
+    "conv1_cycles": -3181,
+    "conv2_cycles": 0,
+    "whole_image_cycles": -3181,
+    "weight_lvb_issues": -432,
+    "scalar_input_loads": -164,
+    "host_input_byte_loads": 0,
+    "packed_rgb_stack_loads": -164,
+    "scalar_output_stores": 0,
+    "stack_stores": 28,
+    "image_firmware_bytes": 880,
+    "resident_firmware_bytes": 880,
+    "available_stack_bytes": -880
+  },
+  "counter_positions": "conv1/conv2/whole cycles are firmware epv_rd_cycle differences; category cycles are idex_valid inside the conv1 ELF range; stalls are ex_stall in that range"
+}

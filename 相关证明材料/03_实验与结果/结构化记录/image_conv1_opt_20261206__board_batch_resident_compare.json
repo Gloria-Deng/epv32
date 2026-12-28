@@ -1,0 +1,16 @@
+{
+  "rows": 21469,
+  "score_and_decision_columns": 38,
+  "mismatches": 0,
+  "first_mismatch": null,
+  "accuracy_old": 11788,
+  "accuracy_new": 11788,
+  "mean_image_cycles_old": 46844.19,
+  "mean_image_cycles_new": 38053.9,
+  "p95_image_cycles_old": 59762.0,
+  "p95_image_cycles_new": 48614.0,
+  "mean_conv2_old": 11863,
+  "mean_conv2_new": 11863,
+  "mirror_rows_old": 12388,
+  "mirror_rows_new": 12388
+}

@@ -1,0 +1,3 @@
+-r ../demo/pynq_z2/requirements.txt
+pandas==3.1.2
+psutil==7.2.2

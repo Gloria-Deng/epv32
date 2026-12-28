@@ -1,0 +1,43 @@
+diff --git a/tools/autotile/regalloc.py b/results/bench/night_road_next10/day8_conv2_input_reuse/research_source/tools/autotile/regalloc.py
+index c50dd37..808958d 100644
+--- a/tools/autotile/regalloc.py
++++ b/results/bench/night_road_next10/day8_conv2_input_reuse/research_source/tools/autotile/regalloc.py
+@@ -99,7 +99,8 @@ def allocate(ops: Iterable[VecOp], nregs: int = 8, spill_base: str = "spill") ->
+         if free:
+             return free[0]
+         candidates = [(next_use, physical, vreg) for physical, (vreg, next_use)
+-                      in active.items() if vreg.name not in protected and next_use > index]
++                      in active.items() if vreg.name not in protected
++                       and vreg.name not in constraints and next_use > index]
+         if not candidates:
+             raise AllocationError(f"vector register pressure at op {index}: no spillable value")
+         _, physical, vreg = max(candidates, key=lambda row: (row[0], row[1]))
+@@ -119,6 +120,7 @@ def allocate(ops: Iterable[VecOp], nregs: int = 8, spill_base: str = "spill") ->
+             mapping[vreg.name] = physical
+             active[physical] = (vreg, last_use[vreg.name])
+         protected = {u.name for u in op.uses}
++        replaced_inputs = []
+         for vreg in op.defs:
+             # A read/modify/write vector op keeps the same virtual value and
+             # physical register (including when it is pinned).
+@@ -134,8 +136,8 @@ def allocate(ops: Iterable[VecOp], nregs: int = 8, spill_base: str = "spill") ->
+                      if old.name in protected and next_use == index]
+             if dying and constraints.get(vreg.name) is None:
+                 physical = dying[0]
+-                old = active.pop(physical)[0]
+-                mapping.pop(old.name, None)
++                old = active[physical][0]
++                replaced_inputs.append(old)
+             else:
+                 physical = make_room(index, protected, constraints.get(vreg.name))
+             mapping[vreg.name] = physical
+@@ -147,6 +149,9 @@ def allocate(ops: Iterable[VecOp], nregs: int = 8, spill_base: str = "spill") ->
+                 raise AllocationError(f"internal error: {vreg.name} was not allocated")
+             rendered = rendered.replace("{" + vreg.name + "}", str(mapping[vreg.name]))
+         result.lines.append(rendered)
++        for old in replaced_inputs:
++            if old.name not in op.defs:
++                mapping.pop(old.name, None)
+         result.max_live = max(result.max_live, len(active))
+         for vreg in op.uses:
+             if last_use[vreg.name] == index and vreg.name not in op.defs:

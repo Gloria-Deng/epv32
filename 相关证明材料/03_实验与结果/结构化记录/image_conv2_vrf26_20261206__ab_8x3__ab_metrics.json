@@ -1,0 +1,147 @@
+{
+  "input": "E:\\codexproject\\epv32_vrf26_work\\results\\bench\\image_resolution_20261205\\image12.mem",
+  "tile_name": "8x3",
+  "rtl": "formal 26-register RTL; Icarus compatibility copy only moves mrun declaration",
+  "rtl_defs_sha256": "6a7f1b30a09cf9e61ea324add88a02de0e098914770130da34539858d56158ae",
+  "rtl_epv_sha256": "a3a66e6f127954b9627a3e6a0789af664825f189981bb05dae02b82d97927183",
+  "bench": "existing ab_bench12.v plus read-only issue counters",
+  "previous": {
+    "weight_words": 2304,
+    "weight_events": 576,
+    "weight_lvb_issues": 576,
+    "bias_lvb_issues": 16,
+    "multiplier_lvb_issues": 4,
+    "scalar_reads": 2464,
+    "word_reads": 2464,
+    "conv1_cycles": 16304,
+    "conv2_cycles": 19231,
+    "pool_fc_cycles": 3847,
+    "first_scores_0": 3420861719,
+    "first_scores_1": 3367549388,
+    "first_scores_2": 9505,
+    "decision": 4097,
+    "mirror_cycles": 0,
+    "whole_image_cycles": 39793,
+    "final_scores_0": 3473431,
+    "final_scores_1": 4291559398,
+    "final_scores_2": 4290379724,
+    "final_scores_3": 4291362744,
+    "final_scores_4": 2424865
+  },
+  "candidate": {
+    "weight_words": 1728,
+    "weight_events": 432,
+    "weight_lvb_issues": 432,
+    "bias_lvb_issues": 12,
+    "multiplier_lvb_issues": 4,
+    "scalar_reads": 2812,
+    "word_reads": 2812,
+    "conv1_cycles": 16304,
+    "conv2_cycles": 19161,
+    "pool_fc_cycles": 3847,
+    "first_scores_0": 3420861719,
+    "first_scores_1": 3367549388,
+    "first_scores_2": 9505,
+    "decision": 4097,
+    "mirror_cycles": 0,
+    "whole_image_cycles": 39723,
+    "final_scores_0": 3473431,
+    "final_scores_1": 4291559398,
+    "final_scores_2": 4290379724,
+    "final_scores_3": 4291362744,
+    "final_scores_4": 2424865
+  },
+  "scores_and_mirror_equal": true,
+  "conv2_cycle_delta": -70,
+  "conv2_cycle_percent": -0.364,
+  "whole_image_cycle_delta": -70,
+  "whole_image_cycle_percent": -0.1759,
+  "previous_firmware_bytes": 36216,
+  "candidate_firmware_bytes": 37044,
+  "previous_firmware_sha256": "b877f7f67428fbaa126c26894f890eee8070d43882b63fbd8012c2bde4f3caa1",
+  "candidate_firmware_sha256": "82b4169e1e90d635ad8d023345707282003e5428bf9ae86fc38c161f18280767",
+  "boundary": {
+    "image_input_shape": [
+      12,
+      12,
+      3
+    ],
+    "conv2_input_shape": [
+      10,
+      10,
+      16
+    ],
+    "output_shape": [
+      8,
+      8,
+      16
+    ],
+    "four_by_four": {
+      "tile_width": 4,
+      "tile_height": 4,
+      "tiles": 4,
+      "sections_y": [
+        [
+          0,
+          8
+        ]
+      ],
+      "sections_x": [
+        [
+          0,
+          4
+        ],
+        [
+          4,
+          8
+        ]
+      ],
+      "weight_lvb": 576,
+      "weight_words": 2304,
+      "bias_lvb": 16
+    },
+    "candidate": {
+      "tile_width": 8,
+      "tile_height": 3,
+      "tiles": 3,
+      "sections": [
+        [
+          [
+            0,
+            6
+          ],
+          [
+            0,
+            8
+          ]
+        ],
+        [
+          [
+            6,
+            8
+          ],
+          [
+            0,
+            8
+          ]
+        ]
+      ],
+      "main_strip_tiles_y": [
+        0,
+        3
+      ],
+      "tail_tile_y": 6,
+      "tail_tile_width": 8,
+      "tail_tile_height": 2,
+      "registers": {
+        "accumulators": "v0..v23",
+        "weight": "v24",
+        "multiplier": "v25"
+      },
+      "spill_reload_operations": 0,
+      "weight_lvb": 432,
+      "weight_words": 1728,
+      "bias_lvb": 12
+    }
+  }
+}

@@ -1,0 +1,9 @@
+headset_cap,array_cap,confirmation_span,headset_hits,array_hits,headset_false,array_false,weak,strong,holdoff
+6,6,2,,,,,,,
+6,6,3,,,,,,,
+12,12,2,,,,,,,
+12,12,3,,,,,,,
+18,18,2,,,,,,,
+18,18,3,,,,,,,
+23,25,2,4,1,15,21,68,76,2
+23,25,3,4,1,16,21,68,76,2

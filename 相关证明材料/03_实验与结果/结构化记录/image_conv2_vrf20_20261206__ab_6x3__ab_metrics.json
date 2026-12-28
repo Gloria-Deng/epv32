@@ -1,0 +1,149 @@
+{
+  "input": "E:\\codexproject\\epv32_vrf20_work\\results\\bench\\image_conv2_weight_trace_20261205\\image10.mem",
+  "tile_name": "6x3",
+  "rtl": "formal 20-register RTL; Icarus compatibility copy only moves mrun declaration",
+  "rtl_defs_sha256": "c9f35d358d50a4d1eeb1a8b7421afc210e414d33d373a903402cdbd15662868d",
+  "rtl_epv_sha256": "8e5de0e0f54753cf66ec3ec4ba23bb12fe6ed797610794825a090b1600f520af",
+  "bench": "existing ab_bench.v plus read-only issue counters",
+  "previous": {
+    "weight_words": 1728,
+    "weight_events": 432,
+    "weight_lvb_issues": 432,
+    "bias_lvb_issues": 12,
+    "multiplier_lvb_issues": 4,
+    "scalar_reads": 1528,
+    "word_reads": 1528,
+    "conv1_cycles": 8747,
+    "conv2_cycles": 11887,
+    "pool_fc_cycles": 2600,
+    "first_scores_0": 233171436,
+    "first_scores_1": 3722707948,
+    "first_scores_2": 58384,
+    "decision": 769,
+    "mirror_cycles": 0,
+    "whole_image_cycles": 23647,
+    "final_scores_0": 4293525484,
+    "final_scores_1": 917477,
+    "final_scores_2": 262124,
+    "final_scores_3": 4292739044,
+    "final_scores_4": 4293132304
+  },
+  "candidate": {
+    "weight_words": 1152,
+    "weight_events": 288,
+    "weight_lvb_issues": 288,
+    "bias_lvb_issues": 8,
+    "multiplier_lvb_issues": 4,
+    "scalar_reads": 1373,
+    "word_reads": 1373,
+    "conv1_cycles": 8747,
+    "conv2_cycles": 10594,
+    "pool_fc_cycles": 2600,
+    "first_scores_0": 233171436,
+    "first_scores_1": 3722707948,
+    "first_scores_2": 58384,
+    "decision": 769,
+    "mirror_cycles": 0,
+    "whole_image_cycles": 22354,
+    "final_scores_0": 4293525484,
+    "final_scores_1": 917477,
+    "final_scores_2": 262124,
+    "final_scores_3": 4292739044,
+    "final_scores_4": 4293132304
+  },
+  "scores_and_mirror_equal": true,
+  "conv2_cycle_delta": -1293,
+  "whole_image_cycle_delta": -1293,
+  "previous_firmware_bytes": 33940,
+  "candidate_firmware_bytes": 33468,
+  "previous_firmware_sha256": "1fdc5d1106381c1be6b711ecee0a5dd13dc41109d2fc9379adfc8d9bcf68ca2a",
+  "candidate_firmware_sha256": "cd03cbcd948eecda12bf5dc210d8721fad90debc432aa2c1db936c054f74a721",
+  "boundary": {
+    "image_input_shape": [
+      10,
+      10,
+      3
+    ],
+    "conv2_input_shape": [
+      8,
+      8,
+      16
+    ],
+    "output_shape": [
+      6,
+      6,
+      16
+    ],
+    "four_rows": {
+      "tile_width": 3,
+      "tile_height": 4,
+      "tiles": 3,
+      "sections": [
+        [
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            4
+          ],
+          [
+            3,
+            6
+          ]
+        ],
+        [
+          [
+            4,
+            6
+          ],
+          [
+            0,
+            6
+          ]
+        ]
+      ],
+      "tail_strip_width": 6,
+      "weight_lvb": 432,
+      "weight_words": 1728,
+      "bias_lvb": 12
+    },
+    "candidate": {
+      "tile_width": 6,
+      "tile_height": 3,
+      "tiles": 2,
+      "sections_y": [
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "sections_x": [
+        [
+          0,
+          6
+        ]
+      ],
+      "registers": {
+        "accumulators": "v0..v17",
+        "weight": "v18",
+        "multiplier": "v19"
+      },
+      "spill_reload_operations": 0,
+      "weight_lvb": 288,
+      "weight_words": 1152,
+      "bias_lvb": 8
+    }
+  }
+}

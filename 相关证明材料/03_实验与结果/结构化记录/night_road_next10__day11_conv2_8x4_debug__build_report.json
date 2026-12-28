@@ -1,0 +1,71 @@
+{
+  "baseline_src": "E:\\codexproject\\epv32_enhanced_rebuild_20261207\\current12\\image10\\src",
+  "work": "E:\\codexproject\\day11_conv2_8x4_debug",
+  "baseline_c_sha256": "7da69c3e0d20f84f1ff35597ef8fd67c9de3ccee277728f853102f80c8ac60eb",
+  "baseline_firmware_sha256": "153bf12aaab6a1409dc1f6ca0de80019ff5e49153257e0b70de5681998344a8b",
+  "candidate_original_c_sha256": "89319de8d45c188b31c11c8fa68a02babbe2f1a926cd040df8e6a39b0519119b",
+  "candidate_original_firmware_sha256": "a0ae491000c14a52033b62769a1a315384ed83cce31d6b926d12e3c6dfcc6786",
+  "candidate_original_firmware_bytes": 39592,
+  "baseline_firmware_bytes": 37100,
+  "baseline_selection": {
+    "conv1": "wide_rgb-5x3-opt-in",
+    "conv2": "wide-4x4-bias-reuse"
+  },
+  "candidate_selection": {
+    "conv1": "wide_rgb-5x3-opt-in",
+    "conv2": "wide-8x4-bias-reuse"
+  },
+  "research_allocation": {
+    "spills": 158,
+    "reloads": 158,
+    "max_live": 19,
+    "spill_slots": 16,
+    "fixed_assignments": {
+      "bias_1": 18,
+      "m_3": 17,
+      "acc_4": 18,
+      "acc_5": 0,
+      "acc_6": 1,
+      "acc_7": 2,
+      "acc_8": 3,
+      "acc_9": 4,
+      "acc_10": 5,
+      "acc_11": 6,
+      "acc_12": 7,
+      "acc_13": 8,
+      "acc_14": 9,
+      "acc_15": 10,
+      "acc_16": 11,
+      "acc_17": 12,
+      "acc_18": 13,
+      "acc_19": 14,
+      "acc_20": 15,
+      "acc_21": 16,
+      "acc_22": 16,
+      "acc_23": 16,
+      "acc_24": 16,
+      "acc_25": 16,
+      "acc_26": 16,
+      "acc_27": 16,
+      "acc_28": 16,
+      "acc_29": 16,
+      "acc_30": 16,
+      "acc_31": 16,
+      "acc_32": 16,
+      "acc_33": 16,
+      "acc_34": 16,
+      "acc_35": 16,
+      "w_2": 16
+    }
+  },
+  "formal_generator_8x4_error": "KeyError: '8x4'",
+  "formal_allocator_8x4_error": "AllocationError: internal error: bias_1 was not allocated",
+  "instrumented_firmware_bytes": {
+    "baseline": 37028,
+    "candidate": 39812
+  },
+  "instrumented_firmware_sha256": {
+    "baseline": "5b030ce06c202a5287af31d11d20bc6dfe4be31ab199a03b0ac00502ca2e8cee",
+    "candidate": "2c6796fe09edd78a3b8c6be8628230f046b6b2b65dbe8afe55609bbfe0a9da0d"
+  }
+}

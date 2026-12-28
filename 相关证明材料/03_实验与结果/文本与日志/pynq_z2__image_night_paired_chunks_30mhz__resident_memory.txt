@@ -1,0 +1,5 @@
+RAM: 49,152 bytes
+Firmware image: 23,212 bytes
+Static memory including zero-initialized data and alignment: 30,332 bytes
+Host input area: 512 bytes
+Available stack: 18,308 bytes

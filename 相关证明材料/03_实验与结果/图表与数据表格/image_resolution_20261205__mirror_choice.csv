@@ -1,0 +1,2 @@
+model,budget,threshold,cifar_correct,cifar_repeats,cifar_cycles,stl_correct,stl_repeats,stl_cycles,coco_correct,coco_repeats,coco_cycles
+mixed12,62727,-1,2459,0,51553.0,504,0,51553.0,169,0,51553.0

@@ -1,0 +1,18 @@
+{
+  "existing": {
+    "target_clips": 64,
+    "target_hits": 36,
+    "negative_triggers": 8,
+    "negative_triggers_per_hour": 27.87996127783156,
+    "mixed_unmatched_triggers": 0,
+    "median_detection_from_clip_start_ms": 1000.0
+  },
+  "calibrated": {
+    "target_clips": 64,
+    "target_hits": 36,
+    "negative_triggers": 5,
+    "negative_triggers_per_hour": 17.424975798644724,
+    "mixed_unmatched_triggers": 0,
+    "median_detection_from_clip_start_ms": 1000.0
+  }
+}

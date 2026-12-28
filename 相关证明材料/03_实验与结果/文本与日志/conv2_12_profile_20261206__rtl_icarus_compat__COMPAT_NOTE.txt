@@ -1,0 +1,1 @@
+Derived simulation-only copy. Sole edit: move `reg mrun;` above first use for Icarus. The twenty-register logic is otherwise identical to formal RTL.

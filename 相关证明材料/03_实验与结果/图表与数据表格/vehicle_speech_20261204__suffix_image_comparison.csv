@@ -1,0 +1,5 @@
+mode,images,correct,final_scores,board_ms
+10_balanced,10000,6140,100000,1.7842
+10_standard,10000,6072,100000,1.4064
+8_balanced,10000,5908,100000,1.4218
+8_fast,10000,5848,100000,1.1054

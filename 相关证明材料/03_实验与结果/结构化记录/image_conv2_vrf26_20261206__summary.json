@@ -1,0 +1,79 @@
+{
+  "status": "IMPLEMENTED_AND_VERIFIED_NOT_ADOPTED",
+  "tile": [
+    8,
+    3
+  ],
+  "registers": {
+    "accumulators": "v0..v23",
+    "weight": "v24",
+    "multiplier": "v25"
+  },
+  "allocation": {
+    "spills": 0,
+    "reloads": 0,
+    "spill_slots": 0,
+    "max_live": 26
+  },
+  "correctness": {
+    "autotile_tests_passed": 39,
+    "independent_naive_python_samples": 63,
+    "independent_naive_python_bytes": 64512,
+    "independent_naive_python_mismatches": 0,
+    "protected_default_paths_byte_equal": 5,
+    "whole_firmware_scores_equal": true,
+    "mirror_decision": 4097,
+    "mirror_cycles": 0
+  },
+  "performance": {
+    "conv2_cycles": [
+      19231,
+      19161
+    ],
+    "conv2_cycle_delta": -70,
+    "conv2_cycle_percent": -0.364,
+    "whole_image_cycles": [
+      39793,
+      39723
+    ],
+    "whole_image_cycle_delta": -70,
+    "whole_image_cycle_percent": -0.1759,
+    "conv1_cycles": [
+      16304,
+      16304
+    ],
+    "pool_fc_cycles": [
+      3847,
+      3847
+    ],
+    "weight_lvb_issues": [
+      576,
+      432
+    ],
+    "weight_words": [
+      2304,
+      1728
+    ],
+    "bias_lvb_issues": [
+      16,
+      12
+    ],
+    "multiplier_lvb_issues": [
+      4,
+      4
+    ],
+    "conv2_active_scalar_reads": [
+      2464,
+      2812
+    ]
+  },
+  "firmware": {
+    "baseline_bytes": 36216,
+    "candidate_bytes": 37044,
+    "delta_bytes": 828,
+    "delta_percent": 2.2863,
+    "baseline_sha256": "b877f7f67428fbaa126c26894f890eee8070d43882b63fbd8012c2bde4f3caa1",
+    "candidate_sha256": "82b4169e1e90d635ad8d023345707282003e5428bf9ae86fc38c161f18280767"
+  },
+  "recommendation": "Do not replace the 4x4 default: the whole-image gain is only 70 cycles while firmware grows by 828 bytes and conv2 scalar reads increase."
+}

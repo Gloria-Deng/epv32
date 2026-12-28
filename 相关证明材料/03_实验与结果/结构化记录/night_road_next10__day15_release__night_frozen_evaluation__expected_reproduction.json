@@ -1,0 +1,9 @@
+{
+  "expected_file": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day15_release\\night_frozen_evaluation\\expected_108.csv",
+  "expected_rows": 108,
+  "actual_rows": 108,
+  "field_count": 15,
+  "difference_count": 0,
+  "row_order_equal": true,
+  "all_108_rows_exact": true
+}

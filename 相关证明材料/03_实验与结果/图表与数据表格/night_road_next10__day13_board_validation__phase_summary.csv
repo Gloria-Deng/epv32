@@ -1,0 +1,8 @@
+phase,arm,runs,clock_mhz,prediction,conv1_cycles,conv2_cycles,pool_fc_cycles,layer_sum_cycles,cycles,conv2_min,conv2_max,cycles_min,cycles_max,score_0,score_1,score_2,score_3,score_4,score_5,score_6,score_7,score_8,score_9
+formal_initial,formal,3,30.30303,1,13123,19123,3847,36093,36504,19123,19123,36504,36504,23,53,-26,-53,-52,-71,-72,-56,33,37
+candidate_initial,candidate,12,30.30303,1,13123.0,17395.0,3847.0,34365.0,34776.0,17395,17395,34776,34776,23,53,-26,-53,-52,-71,-72,-56,33,37
+candidate_after_bit_reload,candidate,3,30.30303,1,13123,17395,3847,34365,34776,17395,17395,34776,34776,23,53,-26,-53,-52,-71,-72,-56,33,37
+candidate_after_firmware_switch,candidate,3,30.30303,1,13123,17395,3847,34365,34776,17395,17395,34776,34776,23,53,-26,-53,-52,-71,-72,-56,33,37
+candidate_after_second_bit_reload,candidate,3,30.30303,1,13123,17395,3847,34365,34776,17395,17395,34776,34776,23,53,-26,-53,-52,-71,-72,-56,33,37
+formal_return,formal,1,30.30303,1,13123,19123,3847,36093,36504,19123,19123,36504,36504,23,53,-26,-53,-52,-71,-72,-56,33,37
+candidate_final_reload,candidate,2,30.30303,1,13123.0,17395.0,3847.0,34365.0,34776.0,17395,17395,34776,34776,23,53,-26,-53,-52,-71,-72,-56,33,37

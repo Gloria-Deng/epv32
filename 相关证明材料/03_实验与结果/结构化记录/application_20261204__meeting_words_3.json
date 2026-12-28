@@ -1,0 +1,280 @@
+{
+  "meeting": "TS3009b",
+  "microphone": "Mix-Headset",
+  "targets": 45,
+  "hits": 2,
+  "false_triggers": 4,
+  "negative_seconds": 2420.039,
+  "words": [
+    {
+      "speaker": "MTD036ME",
+      "start_ms": 98070,
+      "end_ms": 98490,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "MTD033PM",
+      "start_ms": 256500,
+      "end_ms": 257730,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "MTD036ME",
+      "start_ms": 350340,
+      "end_ms": 350690,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "MTD033PM",
+      "start_ms": 373560,
+      "end_ms": 374320,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "MTD036ME",
+      "start_ms": 425430,
+      "end_ms": 425860,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "MTD033PM",
+      "start_ms": 605120,
+      "end_ms": 605550,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "MTD035UID",
+      "start_ms": 650170,
+      "end_ms": 650450,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "MTD033PM",
+      "start_ms": 663720,
+      "end_ms": 664160,
+      "trigger_ms": 664250
+    },
+    {
+      "speaker": "MTD033PM",
+      "start_ms": 691300,
+      "end_ms": 691550,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "MTD033PM",
+      "start_ms": 831930,
+      "end_ms": 832400,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "MTD033PM",
+      "start_ms": 844760,
+      "end_ms": 845690,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "MTD033PM",
+      "start_ms": 1132590,
+      "end_ms": 1133090,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "MTD035UID",
+      "start_ms": 1284520,
+      "end_ms": 1284770,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "MTD035UID",
+      "start_ms": 1325600,
+      "end_ms": 1326600,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "MTD033PM",
+      "start_ms": 1395180,
+      "end_ms": 1395610,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "MTD033PM",
+      "start_ms": 1411560,
+      "end_ms": 1412470,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "MTD033PM",
+      "start_ms": 1647480,
+      "end_ms": 1648340,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "MTD033PM",
+      "start_ms": 1702050,
+      "end_ms": 1702420,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "MTD033PM",
+      "start_ms": 1794200,
+      "end_ms": 1794350,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "MTD033PM",
+      "start_ms": 1877230,
+      "end_ms": 1877610,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "MTD033PM",
+      "start_ms": 1895800,
+      "end_ms": 1896300,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "MTD033PM",
+      "start_ms": 1917560,
+      "end_ms": 1917800,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "MTD033PM",
+      "start_ms": 1923410,
+      "end_ms": 1923870,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "MTD033PM",
+      "start_ms": 1932210,
+      "end_ms": 1932720,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "MTD033PM",
+      "start_ms": 1932720,
+      "end_ms": 1933060,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "MTD035UID",
+      "start_ms": 1932940,
+      "end_ms": 1933190,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "MTD033PM",
+      "start_ms": 1987080,
+      "end_ms": 1987440,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "MTD033PM",
+      "start_ms": 1996500,
+      "end_ms": 1996800,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "MTD033PM",
+      "start_ms": 2056900,
+      "end_ms": 2058190,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "MTD033PM",
+      "start_ms": 2081750,
+      "end_ms": 2082230,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "MTD033PM",
+      "start_ms": 2084220,
+      "end_ms": 2084640,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "MTD033PM",
+      "start_ms": 2106120,
+      "end_ms": 2106520,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "MTD033PM",
+      "start_ms": 2113320,
+      "end_ms": 2113570,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "MTD033PM",
+      "start_ms": 2133050,
+      "end_ms": 2133540,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "MTD033PM",
+      "start_ms": 2158770,
+      "end_ms": 2159160,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "MTD033PM",
+      "start_ms": 2248630,
+      "end_ms": 2249040,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "MTD033PM",
+      "start_ms": 2258660,
+      "end_ms": 2259080,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "MTD033PM",
+      "start_ms": 2284530,
+      "end_ms": 2285820,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "MTD033PM",
+      "start_ms": 2285820,
+      "end_ms": 2286510,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "MTD033PM",
+      "start_ms": 2286510,
+      "end_ms": 2287080,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "MTD033PM",
+      "start_ms": 2308380,
+      "end_ms": 2308810,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "MTD035UID",
+      "start_ms": 2309550,
+      "end_ms": 2309890,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "MTD033PM",
+      "start_ms": 2401140,
+      "end_ms": 2401650,
+      "trigger_ms": 2401750
+    },
+    {
+      "speaker": "MTD033PM",
+      "start_ms": 2404160,
+      "end_ms": 2404400,
+      "trigger_ms": null
+    },
+    {
+      "speaker": "MTD034ID",
+      "start_ms": 2429450,
+      "end_ms": 2429670,
+      "trigger_ms": null
+    }
+  ]
+}

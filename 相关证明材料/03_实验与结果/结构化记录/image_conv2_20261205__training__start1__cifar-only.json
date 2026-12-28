@@ -1,0 +1,19 @@
+{
+  "mode": "cifar-only",
+  "seed": 20261251,
+  "epoch": 6,
+  "threshold": 10,
+  "calibration_replays": 1113,
+  "cifar_single": 2393,
+  "cifar_correct": 2462,
+  "cifar_replays": 2160,
+  "stl_single": 435,
+  "stl_correct": 439,
+  "stl_replays": 516,
+  "rank": [
+    -0.008888888888888889,
+    -0.01688888888888889,
+    -0.008,
+    -2676
+  ]
+}

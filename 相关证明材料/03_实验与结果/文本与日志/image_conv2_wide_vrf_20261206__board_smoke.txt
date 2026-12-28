@@ -1,0 +1,19 @@
+实板冒烟（2026-12-06，PYNQ-Z2 @30.303 MHz，加宽 RTL 位流 E:/codexproject/epv32_day8_shared/shared）
+================================================================================
+
+命令链：pwsh 导入 04_本机运行/本机配置/board-ssh.xml 凭据 →
+python tools/run_shared_inference.py --overlay-dir E:/codexproject/epv32_day8_shared/shared
+  --image-10 --balanced <deer_test26.png>
+
+{"input": "deer_test26.png", "model": "image10", "label": "deer", "passes": 1,
+ "cycles": 29226,
+ "scores": [-44, -47, -13, 1, 19, -10, -1, 2, -56, -29], "elapsed_ms": 45.441}
+
+对照（旧位流 + 3×2 tile，goal_acceptance_20261205/mixed_input_smoke.txt）：
+{"input": "deer_test26.png", "label": "deer", "cycles": 32732,
+ "scores": [-44, -47, -13, 1, 19, -10, -1, 2, -56, -29]}
+
+结论：
+- 十类分数逐项相同（deer 判类不变）。
+- 32,732 → 29,226 周期，−3,506（−10.7%），与仿真预测 −3,551 相差 45 周期（0.14%）。
+- 注：冒烟脚本里 WAV 路径写错未跑成语音支路；语音固件未改动，不影响本结论。

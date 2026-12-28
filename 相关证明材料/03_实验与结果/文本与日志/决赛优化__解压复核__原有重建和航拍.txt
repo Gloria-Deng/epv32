@@ -1,0 +1,1865 @@
+{
+  "status": "PASS",
+  "archive": "E:\\codexproject\\epv32dec12\\submit\\端侧神经网络加速芯片_决赛优化版_20261212.zip",
+  "archive_bytes": 460303232,
+  "archive_sha256": "3db42482ec6657d67901a00750b609638a5cca068ad0613517bea55985975cfa",
+  "members": 7593,
+  "zip_crc_test": "PASS",
+  "source_files_compared": 7591,
+  "source_differences": [],
+  "unpack_differences": [],
+  "forbidden_members": [],
+  "required_missing": [],
+  "input_manifest_files": 7590,
+  "input_manifest_mismatches": [],
+  "receipt": {
+    "archive_filename": {
+      "expected": "端侧神经网络加速芯片_决赛优化版_20261212.zip",
+      "recorded": "端侧神经网络加速芯片_决赛优化版_20261212.zip",
+      "match": true
+    },
+    "archive_bytes": {
+      "expected": 460303232,
+      "recorded": 460303232,
+      "match": true
+    },
+    "archive_sha256": {
+      "expected": "3db42482ec6657d67901a00750b609638a5cca068ad0613517bea55985975cfa",
+      "recorded": "3db42482ec6657d67901a00750b609638a5cca068ad0613517bea55985975cfa",
+      "match": true
+    },
+    "members": {
+      "expected": 7593,
+      "recorded": 7593,
+      "match": true
+    }
+  },
+  "result_summaries": {
+    "results/bench/night_road_next10/day15_release/verification.json": true,
+    "results/bench/night_road_next10/day15_release/entry_validation/board_validation_summary.json": true,
+    "results/bench/night_road_next10/day15_release/scoring/validation_summary.json": true,
+    "results/bench/night_road_next10/day15_release/joint_measurement/results/summary.json": true,
+    "results/bench/night_road_next10/day15_release/joint_measurement/normal_entry_validation.json": true,
+    "results/bench/night_road_next10/day15_release/bitstream_rebuild/board_validation/summary.json": true,
+    "results/bench/night_road_next10/day15_release/timing/results/summary.json": true,
+    "results/bench/night_road_next10/day15_release/bitstream_rebuild/verification.json": true,
+    "results/bench/night_road_next10/day15_release/night_sequences/review_summary.json": true,
+    "results/bench/night_road_next10/day15_release/night_sequences_extra/summary.json": true,
+    "results/bench/night_road_next10/day15_release/night_frozen_evaluation/summary.json": true,
+    "results/bench/night_road_next10/day15_release/request_optimization/results/summary.json": true,
+    "results/bench/night_road_next10/day15_release/request_optimization/results/output_validation.json": true,
+    "results/bench/night_road_next10/day15_release/request_optimization/results/board_output_validation.json": true
+  },
+  "failures": []
+}
+AutoTile: conv1=vmac16+ReLU, conv2=vmac16+ReLU
+Convolution: conv1=wide_rgb-5x3-opt-in, conv2=wide-4x4-bias-reuse
+E:/msys64/ucrt64/bin/../lib/gcc/riscv64-unknown-elf/16.1.0/../../../../riscv64-unknown-elf/bin/ld.exe: warning: firmware.elf has a LOAD segment with RWX permissions
+Firmware loaded into BRAM image: 37100 bytes
+KWS_EXPORT_OK top1_small=11/16 weights=1760
+E:/msys64/ucrt64/bin/../lib/gcc/riscv64-unknown-elf/16.1.0/../../../../riscv64-unknown-elf/bin/ld.exe: warning: firmware.elf has a LOAD segment with RWX permissions
+Firmware loaded into BRAM image: 21644 bytes
+AutoTile: conv1=vmac16+ReLU, conv2=vmac16+ReLU
+Convolution: conv1=sliding, conv2=sliding
+E:/msys64/ucrt64/bin/../lib/gcc/riscv64-unknown-elf/16.1.0/../../../../riscv64-unknown-elf/bin/ld.exe: warning: firmware.elf has a LOAD segment with RWX permissions
+Firmware loaded into BRAM image: 28496 bytes
+KWS_EXPORT_OK top1_small=6/16 weights=1760
+E:/msys64/ucrt64/bin/../lib/gcc/riscv64-unknown-elf/16.1.0/../../../../riscv64-unknown-elf/bin/ld.exe: warning: firmware.elf has a LOAD segment with RWX permissions
+Firmware loaded into BRAM image: 25789 bytes
+E:/msys64/ucrt64/bin/../lib/gcc/riscv64-unknown-elf/16.1.0/../../../../riscv64-unknown-elf/bin/ld.exe: warning: E:\codexproject\epv32dec12\leg4\current12\shared\resident.elf has a LOAD segment with RWX permissions
+RAM: 49,152 bytes
+Firmware image: 23,980 bytes
+Static memory including zero-initialized data and alignment: 31,100 bytes
+Host input area: 512 bytes
+Available stack: 17,540 bytes
+epv32_image8_cifar10_int8_w_conv2: 0x8000384C, 144/144 distinct addresses end in C
+epv32_image10_cifar10_int8_w_conv2: 0x80002F3C, 144/144 distinct addresses end in C
+图像与语音工程目录 E:\codexproject\epv32dec12\leg4\current12\shared
+AutoTile: conv1=vmac16+ReLU, conv2=vmac16+ReLU
+Convolution: conv1=wide_rgb-tiled, conv2=wide-4x4
+E:/msys64/ucrt64/bin/../lib/gcc/riscv64-unknown-elf/16.1.0/../../../../riscv64-unknown-elf/bin/ld.exe: warning: firmware.elf has a LOAD segment with RWX permissions
+Firmware loaded into BRAM image: 36216 bytes
+KWS_EXPORT_OK top1_small=11/16 weights=1760
+E:/msys64/ucrt64/bin/../lib/gcc/riscv64-unknown-elf/16.1.0/../../../../riscv64-unknown-elf/bin/ld.exe: warning: firmware.elf has a LOAD segment with RWX permissions
+Firmware loaded into BRAM image: 21644 bytes
+AutoTile: conv1=vmac16+ReLU, conv2=vmac16+ReLU
+Convolution: conv1=sliding, conv2=sliding
+E:/msys64/ucrt64/bin/../lib/gcc/riscv64-unknown-elf/16.1.0/../../../../riscv64-unknown-elf/bin/ld.exe: warning: firmware.elf has a LOAD segment with RWX permissions
+Firmware loaded into BRAM image: 28496 bytes
+KWS_EXPORT_OK top1_small=6/16 weights=1760
+E:/msys64/ucrt64/bin/../lib/gcc/riscv64-unknown-elf/16.1.0/../../../../riscv64-unknown-elf/bin/ld.exe: warning: firmware.elf has a LOAD segment with RWX permissions
+Firmware loaded into BRAM image: 25789 bytes
+E:/msys64/ucrt64/bin/../lib/gcc/riscv64-unknown-elf/16.1.0/../../../../riscv64-unknown-elf/bin/ld.exe: warning: E:\codexproject\epv32dec12\leg4\legacy12\shared\resident.elf has a LOAD segment with RWX permissions
+RAM: 49,152 bytes
+Firmware image: 23,084 bytes
+Static memory including zero-initialized data and alignment: 30,204 bytes
+Host input area: 512 bytes
+Available stack: 18,436 bytes
+epv32_image8_cifar10_int8_w_conv2: 0x800034CC, 144/144 distinct addresses end in C
+epv32_image10_cifar10_int8_w_conv2: 0x80002BBC, 144/144 distinct addresses end in C
+图像与语音工程目录 E:\codexproject\epv32dec12\leg4\legacy12\shared
+AutoTile: conv1=vmac16+ReLU, conv2=vmac16+ReLU
+Convolution: conv1=wide_rgb-4x4-opt-in, conv2=wide-6x3
+E:/msys64/ucrt64/bin/../lib/gcc/riscv64-unknown-elf/16.1.0/../../../../riscv64-unknown-elf/bin/ld.exe: warning: firmware.elf has a LOAD segment with RWX permissions
+Firmware loaded into BRAM image: 33152 bytes
+KWS_EXPORT_OK top1_small=11/16 weights=1760
+E:/msys64/ucrt64/bin/../lib/gcc/riscv64-unknown-elf/16.1.0/../../../../riscv64-unknown-elf/bin/ld.exe: warning: firmware.elf has a LOAD segment with RWX permissions
+Firmware loaded into BRAM image: 21644 bytes
+AutoTile: conv1=vmac16+ReLU, conv2=vmac16+ReLU
+Convolution: conv1=sliding, conv2=sliding
+E:/msys64/ucrt64/bin/../lib/gcc/riscv64-unknown-elf/16.1.0/../../../../riscv64-unknown-elf/bin/ld.exe: warning: firmware.elf has a LOAD segment with RWX permissions
+Firmware loaded into BRAM image: 28496 bytes
+KWS_EXPORT_OK top1_small=6/16 weights=1760
+E:/msys64/ucrt64/bin/../lib/gcc/riscv64-unknown-elf/16.1.0/../../../../riscv64-unknown-elf/bin/ld.exe: warning: firmware.elf has a LOAD segment with RWX permissions
+Firmware loaded into BRAM image: 25789 bytes
+E:/msys64/ucrt64/bin/../lib/gcc/riscv64-unknown-elf/16.1.0/../../../../riscv64-unknown-elf/bin/ld.exe: warning: E:\codexproject\epv32dec12\leg4\current10\shared\resident.elf has a LOAD segment with RWX permissions
+RAM: 49,152 bytes
+Firmware image: 23,068 bytes
+Static memory including zero-initialized data and alignment: 29,164 bytes
+Host input area: 512 bytes
+Available stack: 19,476 bytes
+epv32_image8_cifar10_int8_w_conv2: 0x800034BC, 144/144 distinct addresses end in C
+epv32_image10_cifar10_int8_w_conv2: 0x80002BAC, 144/144 distinct addresses end in C
+图像与语音工程目录 E:\codexproject\epv32dec12\leg4\current10\shared
+AutoTile: conv1=vmac16+ReLU, conv2=vmac16+ReLU
+Convolution: conv1=wide_rgb-5x3-opt-in, conv2=wide-4x4
+E:/msys64/ucrt64/bin/../lib/gcc/riscv64-unknown-elf/16.1.0/../../../../riscv64-unknown-elf/bin/ld.exe: warning: firmware.elf has a LOAD segment with RWX permissions
+Firmware loaded into BRAM image: 37096 bytes
+KWS_EXPORT_OK top1_small=11/16 weights=1760
+E:/msys64/ucrt64/bin/../lib/gcc/riscv64-unknown-elf/16.1.0/../../../../riscv64-unknown-elf/bin/ld.exe: warning: firmware.elf has a LOAD segment with RWX permissions
+Firmware loaded into BRAM image: 21644 bytes
+AutoTile: conv1=vmac16+ReLU, conv2=vmac16+ReLU
+Convolution: conv1=sliding, conv2=sliding
+E:/msys64/ucrt64/bin/../lib/gcc/riscv64-unknown-elf/16.1.0/../../../../riscv64-unknown-elf/bin/ld.exe: warning: firmware.elf has a LOAD segment with RWX permissions
+Firmware loaded into BRAM image: 28496 bytes
+KWS_EXPORT_OK top1_small=6/16 weights=1760
+E:/msys64/ucrt64/bin/../lib/gcc/riscv64-unknown-elf/16.1.0/../../../../riscv64-unknown-elf/bin/ld.exe: warning: firmware.elf has a LOAD segment with RWX permissions
+Firmware loaded into BRAM image: 25789 bytes
+E:/msys64/ucrt64/bin/../lib/gcc/riscv64-unknown-elf/16.1.0/../../../../riscv64-unknown-elf/bin/ld.exe: warning: E:\codexproject\epv32dec12\leg4\preceding5x3\shared\resident.elf has a LOAD segment with RWX permissions
+RAM: 49,152 bytes
+Firmware image: 23,964 bytes
+Static memory including zero-initialized data and alignment: 31,084 bytes
+Host input area: 512 bytes
+Available stack: 17,556 bytes
+epv32_image8_cifar10_int8_w_conv2: 0x8000383C, 144/144 distinct addresses end in C
+epv32_image10_cifar10_int8_w_conv2: 0x80002F2C, 144/144 distinct addresses end in C
+图像与语音工程目录 E:\codexproject\epv32dec12\leg4\preceding5x3\shared
+........................................                                 [100%]
+40 passed in 34.28s
+{
+  "status": "PASS",
+  "archive": "E:\\codexproject\\epv32dec12\\submit\\端侧神经网络加速芯片_决赛优化版_20261212.zip",
+  "archive_bytes": 460303232,
+  "archive_sha256": "3db42482ec6657d67901a00750b609638a5cca068ad0613517bea55985975cfa",
+  "members": 7593,
+  "zip_crc_test": "PASS",
+  "forbidden_members": [],
+  "source_files_compared": 7591,
+  "source_differences": [],
+  "unpack_differences": [],
+  "receipt": {
+    "archive_filename": {
+      "expected": "端侧神经网络加速芯片_决赛优化版_20261212.zip",
+      "recorded": "端侧神经网络加速芯片_决赛优化版_20261212.zip",
+      "match": true
+    },
+    "archive_bytes": {
+      "expected": 460303232,
+      "recorded": 460303232,
+      "match": true
+    },
+    "archive_sha256": {
+      "expected": "3db42482ec6657d67901a00750b609638a5cca068ad0613517bea55985975cfa",
+      "recorded": "3db42482ec6657d67901a00750b609638a5cca068ad0613517bea55985975cfa",
+      "match": true
+    },
+    "members": {
+      "expected": 7593,
+      "recorded": 7593,
+      "match": true
+    }
+  },
+  "required_missing": [],
+  "input_manifest_files": 0,
+  "input_manifest_mismatches": [],
+  "firmware_rebuilds": {
+    "current12": [
+      {
+        "program": "image.bin",
+        "member": "results/pynq_z2/image_night12_wbuf36_resident_30mhz/image.bin",
+        "bytes": 28496,
+        "rebuilt_sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42",
+        "package_sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42",
+        "identical": true
+      },
+      {
+        "program": "image10.bin",
+        "member": "results/pynq_z2/image_night12_wbuf36_resident_30mhz/image10.bin",
+        "bytes": 37100,
+        "rebuilt_sha256": "153bf12aaab6a1409dc1f6ca0de80019ff5e49153257e0b70de5681998344a8b",
+        "package_sha256": "153bf12aaab6a1409dc1f6ca0de80019ff5e49153257e0b70de5681998344a8b",
+        "identical": true
+      },
+      {
+        "program": "resident.bin",
+        "member": "results/pynq_z2/image_night12_wbuf36_resident_30mhz/resident.bin",
+        "bytes": 23980,
+        "rebuilt_sha256": "45484de946d7dd446bd3f30f1aac90055c8a1f969883f586cd9a13aed5831c18",
+        "package_sha256": "45484de946d7dd446bd3f30f1aac90055c8a1f969883f586cd9a13aed5831c18",
+        "identical": true
+      },
+      {
+        "program": "kws.bin",
+        "member": "results/pynq_z2/image_night12_wbuf36_resident_30mhz/kws.bin",
+        "bytes": 21644,
+        "rebuilt_sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a",
+        "package_sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a",
+        "identical": true
+      },
+      {
+        "program": "kws_events.bin",
+        "member": "results/pynq_z2/image_night12_wbuf36_resident_30mhz/kws_events.bin",
+        "bytes": 25789,
+        "rebuilt_sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf",
+        "package_sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf",
+        "identical": true
+      }
+    ],
+    "legacy12": [
+      {
+        "program": "image.bin",
+        "member": "results/pynq_z2/image_night12_vrf20_compat_30mhz/image.bin",
+        "bytes": 28496,
+        "rebuilt_sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42",
+        "package_sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42",
+        "identical": true
+      },
+      {
+        "program": "image10.bin",
+        "member": "results/pynq_z2/image_night12_vrf20_compat_30mhz/image10.bin",
+        "bytes": 36216,
+        "rebuilt_sha256": "b877f7f67428fbaa126c26894f890eee8070d43882b63fbd8012c2bde4f3caa1",
+        "package_sha256": "b877f7f67428fbaa126c26894f890eee8070d43882b63fbd8012c2bde4f3caa1",
+        "identical": true
+      },
+      {
+        "program": "resident.bin",
+        "member": "results/pynq_z2/image_night12_vrf20_compat_30mhz/resident.bin",
+        "bytes": 23084,
+        "rebuilt_sha256": "80dd413450e3b80734b7965dc18b1cf13967af8bc9ffa771a953f076aca3f769",
+        "package_sha256": "80dd413450e3b80734b7965dc18b1cf13967af8bc9ffa771a953f076aca3f769",
+        "identical": true
+      },
+      {
+        "program": "kws.bin",
+        "member": "results/pynq_z2/image_night12_vrf20_compat_30mhz/kws.bin",
+        "bytes": 21644,
+        "rebuilt_sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a",
+        "package_sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a",
+        "identical": true
+      },
+      {
+        "program": "kws_events.bin",
+        "member": "results/pynq_z2/image_night12_vrf20_compat_30mhz/kws_events.bin",
+        "bytes": 25789,
+        "rebuilt_sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf",
+        "package_sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf",
+        "identical": true
+      }
+    ],
+    "current10": [
+      {
+        "program": "image.bin",
+        "member": "results/pynq_z2/image10_wbuf36_resident_30mhz/image.bin",
+        "bytes": 28496,
+        "rebuilt_sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42",
+        "package_sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42",
+        "identical": true
+      },
+      {
+        "program": "image10.bin",
+        "member": "results/pynq_z2/image10_wbuf36_resident_30mhz/image10.bin",
+        "bytes": 33152,
+        "rebuilt_sha256": "ee686aed385a7df6024efa4b3c34a0d069601b6fc16d3f38196471b386591ba5",
+        "package_sha256": "ee686aed385a7df6024efa4b3c34a0d069601b6fc16d3f38196471b386591ba5",
+        "identical": true
+      },
+      {
+        "program": "resident.bin",
+        "member": "results/pynq_z2/image10_wbuf36_resident_30mhz/resident.bin",
+        "bytes": 23068,
+        "rebuilt_sha256": "cc7913dca2ae60bda36c66dcf8a054e4ff1cb59c5d2ce743dbc4d558bbb02e14",
+        "package_sha256": "cc7913dca2ae60bda36c66dcf8a054e4ff1cb59c5d2ce743dbc4d558bbb02e14",
+        "identical": true
+      },
+      {
+        "program": "kws.bin",
+        "member": "results/pynq_z2/image10_wbuf36_resident_30mhz/kws.bin",
+        "bytes": 21644,
+        "rebuilt_sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a",
+        "package_sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a",
+        "identical": true
+      },
+      {
+        "program": "kws_events.bin",
+        "member": "results/pynq_z2/image10_wbuf36_resident_30mhz/kws_events.bin",
+        "bytes": 25789,
+        "rebuilt_sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf",
+        "package_sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf",
+        "identical": true
+      }
+    ],
+    "preceding5x3": [
+      {
+        "program": "image.bin",
+        "member": "results/pynq_z2/image_night12_conv1_5x3_30mhz/image.bin",
+        "bytes": 28496,
+        "rebuilt_sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42",
+        "package_sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42",
+        "identical": true
+      },
+      {
+        "program": "image10.bin",
+        "member": "results/pynq_z2/image_night12_conv1_5x3_30mhz/image10.bin",
+        "bytes": 37096,
+        "rebuilt_sha256": "039b88bf0fa1ffd3e97e1c929685100d4d7c9b6552ab592a44adefb5fb658616",
+        "package_sha256": "039b88bf0fa1ffd3e97e1c929685100d4d7c9b6552ab592a44adefb5fb658616",
+        "identical": true
+      },
+      {
+        "program": "resident.bin",
+        "member": "results/pynq_z2/image_night12_conv1_5x3_30mhz/resident.bin",
+        "bytes": 23964,
+        "rebuilt_sha256": "2e9a0ac911cd1c27708a7adb7f3555b78f3399bda633dfb3d915f4a261347676",
+        "package_sha256": "2e9a0ac911cd1c27708a7adb7f3555b78f3399bda633dfb3d915f4a261347676",
+        "identical": true
+      },
+      {
+        "program": "kws.bin",
+        "member": "results/pynq_z2/image_night12_conv1_5x3_30mhz/kws.bin",
+        "bytes": 21644,
+        "rebuilt_sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a",
+        "package_sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a",
+        "identical": true
+      },
+      {
+        "program": "kws_events.bin",
+        "member": "results/pynq_z2/image_night12_conv1_5x3_30mhz/kws_events.bin",
+        "bytes": 25789,
+        "rebuilt_sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf",
+        "package_sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf",
+        "identical": true
+      }
+    ]
+  },
+  "firmware_programs_checked": 20,
+  "firmware_all_identical": true,
+  "autotile_40_passed": true,
+  "result_summaries": {
+    "resident_chip": {
+      "present": true,
+      "all_passed": true
+    },
+    "road_scoring": {
+      "present": true,
+      "all_passed": true
+    },
+    "uav_samples": {
+      "present": true,
+      "all_passed": true
+    },
+    "integration": {
+      "present": true,
+      "all_passed": true
+    }
+  },
+  "failures": [],
+  "notes": [
+    "README.md and 研发计划.md are generated by the packaging script and excluded from source identity comparison.",
+    "Resident, road and UAV summaries are read from the archive; their raw outputs remain in the package.",
+    "Day-14 input manifest skipped for a later archive; use that archive's own manifest verification."
+  ]
+}
+      |         ^~~~~~~~~~~~~
+g++ -Os  -I.  -MMD -ID:/msys64/ucrt64/share/verilator/include -ID:/msys64/ucrt64/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-int-in-bool-context -Wno-shadow -Wno-sign-compare -Wno-subobject-linkage -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -O2 -std=c++17 -I/e/codexproject/epv32dec12/r4/rtl   -x c++-header Vepv32_trace_top__pch.h -o Vepv32_trace_top__pch.h.fast.gch
+g++   -I.  -MMD -ID:/msys64/ucrt64/share/verilator/include -ID:/msys64/ucrt64/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-int-in-bool-context -Wno-shadow -Wno-sign-compare -Wno-subobject-linkage -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -O2 -std=c++17 -I/e/codexproject/epv32dec12/r4/rtl   -x c++-header Vepv32_trace_top__pch.h -o Vepv32_trace_top__pch.h.slow.gch
+g++ -Os  -I.  -MMD -ID:/msys64/ucrt64/share/verilator/include -ID:/msys64/ucrt64/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-int-in-bool-context -Wno-shadow -Wno-sign-compare -Wno-subobject-linkage -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -O2 -std=c++17 -I/e/codexproject/epv32dec12/r4/rtl   -include Vepv32_trace_top__pch.h.fast -c Vepv32_trace_top.cpp
+g++ -Os  -I.  -MMD -ID:/msys64/ucrt64/share/verilator/include -ID:/msys64/ucrt64/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-int-in-bool-context -Wno-shadow -Wno-sign-compare -Wno-subobject-linkage -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -O2 -std=c++17 -I/e/codexproject/epv32dec12/r4/rtl   -include Vepv32_trace_top__pch.h.fast -c Vepv32_trace_top___024root__0.cpp
+g++ -Os  -I.  -MMD -ID:/msys64/ucrt64/share/verilator/include -ID:/msys64/ucrt64/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-int-in-bool-context -Wno-shadow -Wno-sign-compare -Wno-subobject-linkage -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -O2 -std=c++17 -I/e/codexproject/epv32dec12/r4/rtl   -include Vepv32_trace_top__pch.h.fast -c Vepv32_trace_top___024root__1.cpp
+g++ -Os  -I.  -MMD -ID:/msys64/ucrt64/share/verilator/include -ID:/msys64/ucrt64/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-int-in-bool-context -Wno-shadow -Wno-sign-compare -Wno-subobject-linkage -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -O2 -std=c++17 -I/e/codexproject/epv32dec12/r4/rtl   -include Vepv32_trace_top__pch.h.fast -c Vepv32_trace_top__Trace__0.cpp
+g++   -I.  -MMD -ID:/msys64/ucrt64/share/verilator/include -ID:/msys64/ucrt64/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-int-in-bool-context -Wno-shadow -Wno-sign-compare -Wno-subobject-linkage -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -O2 -std=c++17 -I/e/codexproject/epv32dec12/r4/rtl   -include Vepv32_trace_top__pch.h.slow -c Vepv32_trace_top__ConstPool__0__Slow.cpp
+g++   -I.  -MMD -ID:/msys64/ucrt64/share/verilator/include -ID:/msys64/ucrt64/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-int-in-bool-context -Wno-shadow -Wno-sign-compare -Wno-subobject-linkage -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -O2 -std=c++17 -I/e/codexproject/epv32dec12/r4/rtl   -include Vepv32_trace_top__pch.h.slow -c Vepv32_trace_top___024root__Slow.cpp
+g++   -I.  -MMD -ID:/msys64/ucrt64/share/verilator/include -ID:/msys64/ucrt64/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-int-in-bool-context -Wno-shadow -Wno-sign-compare -Wno-subobject-linkage -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -O2 -std=c++17 -I/e/codexproject/epv32dec12/r4/rtl   -include Vepv32_trace_top__pch.h.slow -c Vepv32_trace_top___024root__0__Slow.cpp
+g++   -I.  -MMD -ID:/msys64/ucrt64/share/verilator/include -ID:/msys64/ucrt64/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-int-in-bool-context -Wno-shadow -Wno-sign-compare -Wno-subobject-linkage -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -O2 -std=c++17 -I/e/codexproject/epv32dec12/r4/rtl   -include Vepv32_trace_top__pch.h.slow -c Vepv32_trace_top___024root__1__Slow.cpp
+g++   -I.  -MMD -ID:/msys64/ucrt64/share/verilator/include -ID:/msys64/ucrt64/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-int-in-bool-context -Wno-shadow -Wno-sign-compare -Wno-subobject-linkage -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -O2 -std=c++17 -I/e/codexproject/epv32dec12/r4/rtl   -include Vepv32_trace_top__pch.h.slow -c Vepv32_trace_top__Syms__Slow.cpp
+g++   -I.  -MMD -ID:/msys64/ucrt64/share/verilator/include -ID:/msys64/ucrt64/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-int-in-bool-context -Wno-shadow -Wno-sign-compare -Wno-subobject-linkage -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -O2 -std=c++17 -I/e/codexproject/epv32dec12/r4/rtl   -include Vepv32_trace_top__pch.h.slow -c Vepv32_trace_top__Trace__0__Slow.cpp
+g++   -I.  -MMD -ID:/msys64/ucrt64/share/verilator/include -ID:/msys64/ucrt64/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-int-in-bool-context -Wno-shadow -Wno-sign-compare -Wno-subobject-linkage -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -O2 -std=c++17 -I/e/codexproject/epv32dec12/r4/rtl   -include Vepv32_trace_top__pch.h.slow -c Vepv32_trace_top__TraceDecls__0__Slow.cpp
+g++    sim_main.o verilated.o verilated_vcd_c.o verilated_threads.o Vepv32_trace_top__ALL.a    -pthread -lpthread -latomic   -o epv32sim
+rm Vepv32_trace_top__ALL.verilator_deplist.tmp
+make: Leaving directory '/e/codexproject/epv32dec12/r4/build/sim'
+- V e r i l a t i o n   R e p o r t: Verilator 5.050 2026-07-01 rev vUNKNOWN-built20260702
+- Verilator: Built from 0.735 MB sources in 15 modules, into 3.007 MB in 11 C++ files needing 0.002 MB
+- Verilator: Walltime 45.232 s (elab=0.141, cvt=1.563, bld=43.177); cpu 0.000 s on 4 threads; allocated 42.637 MB
+BUILD_SIM_OK ASSERT=0 MDIR=build/sim BIN=build/sim/epv32sim
+E:/msys64/ucrt64/bin/../lib/gcc/riscv64-unknown-elf/16.1.0/../../../../riscv64-unknown-elf/bin/ld.exe: warning: E:\codexproject\epv32dec12\leg4\current12\shared\resident.elf has a LOAD segment with RWX permissions
+RAM: 49,152 bytes
+Firmware image: 23,980 bytes
+Static memory including zero-initialized data and alignment: 31,100 bytes
+Host input area: 512 bytes
+Available stack: 17,540 bytes
+epv32_image8_cifar10_int8_w_conv2: 0x8000384C, 144/144 distinct addresses end in C
+epv32_image10_cifar10_int8_w_conv2: 0x80002F3C, 144/144 distinct addresses end in C
+{
+  "work": "E:\\codexproject\\epv32dec12\\leg4\\current12",
+  "independent": {
+    "address": 2147513836,
+    "bytes": 2304
+  },
+  "independent_qualifying_reads": 576,
+  "resident_image10": {
+    "address": 2147495740,
+    "bytes": 2304
+  },
+  "resident_image8": {
+    "address": 2147498060,
+    "bytes": 2304
+  },
+  "independent_sha256": "153bf12aaab6a1409dc1f6ca0de80019ff5e49153257e0b70de5681998344a8b",
+  "resident_sha256": "45484de946d7dd446bd3f30f1aac90055c8a1f969883f586cd9a13aed5831c18",
+  "old_resident_sha256": "59bdc5463267546f8aaacebcc7003153d0d993f921f1568a856ef25cfa808ba0",
+  "old_resident_address": "0x800046D4",
+  "old_resident_qualifying_reads": 0,
+  "old_behavior": "Old resident used duplicate generated static names and placed conv2 at 0x800046D4, giving 0/576 qualifying reads. The current12 board sample matched independent scores and cycles, so no 8x8 misroute is claimed.",
+  "checks": {
+    "independent_address": true,
+    "independent_layout_as_expected": true,
+    "resident_image10_576_addresses_end_in_C": true,
+    "resident_image8_576_addresses_end_in_C": true,
+    "resident_image10_weights_equal_independent": true,
+    "resident_image10_weights_differ_from_image8": true,
+    "resident_fits_ram": true,
+    "two_infer_image_implementations": true
+  },
+  "all_passed": true
+}
+{
+  "work": "E:\\codexproject\\epv32dec12\\leg4\\current10",
+  "independent": {
+    "address": 2147509888,
+    "bytes": 2304
+  },
+  "independent_qualifying_reads": 0,
+  "resident_image10": {
+    "address": 2147494828,
+    "bytes": 2304
+  },
+  "resident_image8": {
+    "address": 2147497148,
+    "bytes": 2304
+  },
+  "independent_sha256": "ee686aed385a7df6024efa4b3c34a0d069601b6fc16d3f38196471b386591ba5",
+  "resident_sha256": "cc7913dca2ae60bda36c66dcf8a054e4ff1cb59c5d2ce743dbc4d558bbb02e14",
+  "old_resident_sha256": "59bdc5463267546f8aaacebcc7003153d0d993f921f1568a856ef25cfa808ba0",
+  "old_resident_address": "0x800046D4",
+  "old_resident_qualifying_reads": 0,
+  "old_behavior": "Old resident used duplicate generated static names and placed conv2 at 0x800046D4, giving 0/576 qualifying reads. The current12 board sample matched independent scores and cycles, so no 8x8 misroute is claimed.",
+  "checks": {
+    "independent_address": true,
+    "independent_layout_as_expected": true,
+    "resident_image10_576_addresses_end_in_C": true,
+    "resident_image8_576_addresses_end_in_C": true,
+    "resident_image10_weights_equal_independent": true,
+    "resident_image10_weights_differ_from_image8": true,
+    "resident_fits_ram": true,
+    "two_infer_image_implementations": true
+  },
+  "all_passed": true
+}
+formal [('image10_original', '13124', '19135', '3820', '4097', '0'), ('image10_zero', '13124', '19135', '3820', '514', '36079'), ('image10_changed', '13124', '19135', '3820', '770', '36079'), ('image10_original_again', '13124', '19135', '3820', '4097', '0'), ('image10_no_mirror', '13124', '19135', '3820', '4097', '0'), ('image10_balanced', '13124', '19135', '3820', '4097', '0'), ('image8_fast', '11357', '14062', '1998', '7937', '0'), ('image8_balanced', '11357', '14062', '1998', '7937', '0'), ('keyword_zero', '39196', '4210817023', '4194303740', '0', '0'), ('keyword_changed', '39196', '4076794361', '4143247879', '0', '0'), ('keyword_zero_again', '39196', '4210817023', '4194303740', '0', '0'), ('image10_after_keyword', '13124', '19135', '3820', '4097', '0'), ('image10_offset_-12', '13124', '19135', '3820', '258', '36079'), ('image10_offset_-6', '13124', '19135', '3820', '770', '36079'), ('image10_offset_6', '13124', '19135', '3820', '514', '36079'), ('image10_offset_12', '13124', '19135', '3820', '258', '36079'), ('image10_offset_24', '13124', '19135', '3820', '258', '36079')]
+candidate [('image10_original', '13124', '17407', '3820', '4097', '0'), ('image10_zero', '13124', '17407', '3820', '514', '34351'), ('image10_changed', '13124', '17407', '3820', '770', '34351'), ('image10_original_again', '13124', '17407', '3820', '4097', '0'), ('image10_no_mirror', '13124', '17407', '3820', '4097', '0'), ('image10_balanced', '13124', '17407', '3820', '4097', '0'), ('image8_fast', '11357', '14062', '1998', '7937', '0'), ('image8_balanced', '11357', '14062', '1998', '7937', '0'), ('keyword_zero', '39196', '4210817023', '4194303740', '0', '0'), ('keyword_changed', '39196', '4076794361', '4143247879', '0', '0'), ('keyword_zero_again', '39196', '4210817023', '4194303740', '0', '0'), ('image10_after_keyword', '13124', '17407', '3820', '4097', '0'), ('image10_offset_-12', '13124', '17407', '3820', '258', '34351'), ('image10_offset_-6', '13124', '17407', '3820', '770', '34351'), ('image10_offset_6', '13124', '17407', '3820', '514', '34351'), ('image10_offset_12', '13124', '17407', '3820', '258', '34351'), ('image10_offset_24', '13124', '17407', '3820', '258', '34351')]
+formal_independent [('independent_image10', '13123', '19123', '3847', '4097', '0')]
+candidate_independent [('independent_image10', '13123', '17395', '3847', '4097', '0')]
+{
+  "all_cases_completed": true,
+  "writable_image_changes_scores": true,
+  "writable_keyword_changes_scores": true,
+  "keyword_reload_same": true,
+  "image_after_keyword_same": true,
+  "mirror_triggered": true,
+  "mirror_not_triggered": true,
+  "all_rtl_outputs_equal": true,
+  "conv1_cycles_unchanged": true,
+  "keyword_cycles_unchanged": true,
+  "range_outside_keyword_no_buffer_activity": true,
+  "image10_hit_432_miss_144": true,
+  "image8_access_pattern_no_cycle_change": true,
+  "independent_hit_432_miss_144": true,
+  "image10_reference_scores": true,
+  "independent_image10_scores": true,
+  "independent_image10_conv2_17395": true,
+  "independent_image10_whole_34776": true,
+  "independent_formal_candidate_scores_equal": true,
+  "independent_cycle_gain_1728": true,
+  "image10_original_cycle_gain": true,
+  "image10_balanced_cycle_gain": true,
+  "image10_after_keyword_cycle_gain": true
+}
+formal [('image10_original', '8253', '10577', '2609', '1537', '0'), ('image10_zero', '8253', '10577', '2609', '514', '21439'), ('keyword_zero', '39196', '4210817023', '4194303740', '0', '0'), ('keyword_changed', '39196', '4076794361', '4143247879', '0', '0'), ('image10_after_keyword', '8253', '10577', '2609', '1537', '0')]
+resident [('image10_original', '8253', '10001', '2609', '1537', '0'), ('image10_zero', '8253', '10001', '2609', '514', '20863'), ('keyword_zero', '39196', '4210817023', '4194303740', '0', '0'), ('keyword_changed', '39196', '4076794361', '4143247879', '0', '0'), ('image10_after_keyword', '8253', '10001', '2609', '1537', '0')]
+{
+  "all_outputs_equal": true,
+  "conv1_unchanged": true,
+  "image10_cycle_gain_576": true,
+  "image10_hit_144_miss_144": true,
+  "keyword_no_buffer_activity": true,
+  "keyword_cycles_unchanged": true,
+  "current10_reference_scores": true
+}
+wbuf36 0 E:\codexproject\epv32dec12\r4\results\bench\night_road_next10\day14_resident_weight_buffer\logs\lint_candidate_wbuf36.txt
+top 0 E:\codexproject\epv32dec12\r4\results\bench\night_road_next10\day14_resident_weight_buffer\logs\lint_candidate_top.txt
+E:\codexproject\epv32dec12\leg4\resident_work\encoding_rtl
+epv_selftest   R=2343  /2343   AGREE  S=176   /176    AGREE  EPV退休=56     不同指令=17/20 设备读豁免=80 {'UART': 80}
+epv_vmac4s_selftest R=388   /388    AGREE  S=66    /66     AGREE  EPV退休=4      不同指令=3/20 设备读豁免=51 {'UART': 51}
+epv_directed   R=6225  /6225   AGREE  S=434   /434    AGREE  EPV退休=112    不同指令=17/20 设备读豁免=0 {}
+epv_mem_traps  R=349   /349    AGREE  S=33    /33     AGREE  EPV退休=9      不同指令=3/20 设备读豁免=0 {}
+epv_bisect     R=4523  /4523   AGREE  S=564   /564    AGREE  EPV退休=20     不同指令=5/20 设备读豁免=824 {'UART': 824}
+nn_bench       R=575879/575879 AGREE  S=14830 /14830  AGREE  EPV退休=10882  不同指令=6/20 设备读豁免=301 {'UART': 301}
+nn_net         R=3751110/3751110 AGREE  S=32151 /32151  AGREE  EPV退休=19092  不同指令=7/20 设备读豁免=857 {'UART': 857}
+tmac_directed  R=299773/299773 AGREE  S=11875 /11875  AGREE  EPV退休=1595   不同指令=4/20 设备读豁免=0 {}
+ISCO epv: R=7/7 S=7/7 E=7/7 T=7/7 B=7/7 complete=7/7  EPV=19/20 trap_contract=True all_agree=True -> results/isco_probe/epv.json
+DEFAULT 19/20 instructions, all_agree=True
+PRODUCTION VREQ4.RELU dynamic=256/256 vectors_agree=True final_logits_agree=True all_agree=True
+COMBINED 20/20 all_agree=True
+Staged overlays under E:\codexproject\epv32dec12\leg4\resident_work\overlays
+{
+  "status": "CANDIDATE_READY_FOR_ROOT_PUBLICATION",
+  "all_passed": true,
+  "checks": {
+    "layout_current12": true,
+    "layout_current10": true,
+    "simulation_current12": true,
+    "simulation_current10": true,
+    "encoding_20_of_20": true,
+    "lint_no_errors": true,
+    "vivado_three_targets": true,
+    "timing_33ns": true,
+    "bitstream_scope_separated": true,
+    "board_no_errors": true,
+    "old_resident_sample_recorded": true,
+    "fixed_resident_matches_independent": true,
+    "formal_resident_scores_equal": true,
+    "conv2_gain_1728": true,
+    "whole_image_gain_1728": true,
+    "four_modes_present": true,
+    "normal_resident_image_entry": true,
+    "ten_by_ten_image": true,
+    "writable_image": true,
+    "writable_keyword": true,
+    "mirror_triggered": true,
+    "mirror_not_triggered": true,
+    "firmware_reload": true,
+    "image_image10_switch": true,
+    "image_keyword_switch": true,
+    "independent_board_scores": true,
+    "independent_board_conv2_17395": true,
+    "independent_board_formal_candidate_equal": true,
+    "independent_board_conv2_gain_1728": true,
+    "current10_independent_board_scores": true,
+    "current10_resident_board_scores": true,
+    "current10_resident_conv2_gain_576": true
+  },
+  "layout": {
+    "independent_current12_address": "0x800075EC",
+    "independent_current12_qualifying_reads": 576,
+    "resident_current12_image10_address": "0x80002F3C",
+    "resident_current12_image8_address": "0x8000384C",
+    "resident_current12_qualifying_reads_each": 576,
+    "independent_current10_address": "0x80006680",
+    "independent_current10_qualifying_reads": 0,
+    "resident_current10_image10_address": "0x80002BAC",
+    "resident_current10_image8_address": "0x800034BC",
+    "resident_current10_qualifying_reads_each": 576,
+    "resident_current12_sha256": "45484de946d7dd446bd3f30f1aac90055c8a1f969883f586cd9a13aed5831c18",
+    "resident_current10_sha256": "cc7913dca2ae60bda36c66dcf8a054e4ff1cb59c5d2ce743dbc4d558bbb02e14",
+    "old_resident_sha256": "59bdc5463267546f8aaacebcc7003153d0d993f921f1568a856ef25cfa808ba0"
+  },
+  "cycles": {
+    "independent_current12": {
+      "conv2_formal": 19123,
+      "conv2_candidate": 17395,
+      "whole_formal": 36504,
+      "whole_candidate": 34776,
+      "hits": 432,
+      "misses": 144
+    },
+    "resident_current12": {
+      "conv2_formal": 19135,
+      "conv2_candidate": 17407,
+      "whole_formal": 36514,
+      "whole_candidate": 34786,
+      "hits": 432,
+      "misses": 144
+    },
+    "resident_current10": {
+      "conv2_formal": 10577,
+      "conv2_candidate": 10001,
+      "whole_formal": 21879,
+      "whole_candidate": 21303,
+      "hits": 144,
+      "misses": 144
+    }
+  },
+  "board_runs": 48,
+  "board_errors": [],
+  "old_resident_observation": {
+    "scores": [
+      "23",
+      "53",
+      "-26",
+      "-53",
+      "-52",
+      "-71",
+      "-72",
+      "-56",
+      "33",
+      "37"
+    ],
+    "conv2": "19135",
+    "whole": "36514",
+    "matches_independent": true
+  },
+  "board_cycles": {
+    "resident_formal": {
+      "conv2": "19135",
+      "whole": "36514"
+    },
+    "resident_candidate": {
+      "conv2": "17407",
+      "whole": "34786"
+    },
+    "independent_formal": {
+      "conv2": "19123"
+    },
+    "independent_candidate": {
+      "conv2": "17395"
+    },
+    "current10_independent_formal": {
+      "conv2": "10594"
+    },
+    "current10_resident_formal": {
+      "conv2": "10577"
+    },
+    "current10_resident_candidate": {
+      "conv2": "10001"
+    }
+  },
+  "encoding": {
+    "instructions_seen": 20,
+    "instructions_total": 20,
+    "missing": [],
+    "coverage": "20/20",
+    "all_agree": true
+  },
+  "lint": {
+    "wbuf36": {
+      "returncode": 0,
+      "log": "results\\bench\\night_road_next10\\day14_resident_weight_buffer\\logs\\lint_candidate_wbuf36.txt"
+    },
+    "top": {
+      "returncode": 0,
+      "log": "results\\bench\\night_road_next10\\day14_resident_weight_buffer\\logs\\lint_candidate_top.txt"
+    }
+  },
+  "lint_production": {
+    "wbuf36": {
+      "returncode": 0,
+      "log": "results\\bench\\night_road_next10\\day14_resident_weight_buffer\\logs\\lint_production_wbuf36.txt"
+    },
+    "top": {
+      "returncode": 0,
+      "log": "results\\bench\\night_road_next10\\day14_resident_weight_buffer\\logs\\lint_production_top.txt"
+    }
+  },
+  "vivado": {
+    "status": "built",
+    "targets": {
+      "resident": {
+        "status": "built",
+        "target": "resident",
+        "ranges": [
+          {
+            "base": "0x80002F3C",
+            "end_exclusive": "0x8000383C",
+            "bytes": 2304
+          },
+          {
+            "base": "0x8000384C",
+            "end_exclusive": "0x8000414C",
+            "bytes": 2304
+          }
+        ],
+        "design": "shared",
+        "clock_period_ns": 33.0,
+        "wns_ns": 1.366,
+        "whs_ns": 0.027,
+        "max_frequency_mhz": 31.611557185306946,
+        "slice_luts": 14787,
+        "slice_registers": 5702,
+        "block_ram_tiles": 13,
+        "lut_as_distributed_ram": 260,
+        "resident_bytes": 23980,
+        "resident_sha256": "45484de946d7dd446bd3f30f1aac90055c8a1f969883f586cd9a13aed5831c18",
+        "bit_sha256": "dc018c22fc70651717891f252b38668ca230218ef7d2063ec2255dff9505236f",
+        "work": "E:\\codexproject\\day14_resident_weight_buffer\\vivado_resident"
+      },
+      "independent": {
+        "status": "built",
+        "target": "independent",
+        "ranges": [
+          {
+            "base": "0x800075EC",
+            "end_exclusive": "0x80007EEC",
+            "bytes": 2304
+          }
+        ],
+        "design": "shared",
+        "clock_period_ns": 33.0,
+        "wns_ns": 1.068,
+        "whs_ns": 0.021,
+        "max_frequency_mhz": 31.316547663785546,
+        "slice_luts": 14806,
+        "slice_registers": 5705,
+        "block_ram_tiles": 13,
+        "lut_as_distributed_ram": 260,
+        "resident_bytes": 23980,
+        "resident_sha256": "45484de946d7dd446bd3f30f1aac90055c8a1f969883f586cd9a13aed5831c18",
+        "bit_sha256": "33d843c18bd1123c9e46159df6122f71002f27bf907c88610a8484356c6d0f07",
+        "work": "E:\\codexproject\\day14_resident_weight_buffer\\vivado_independent"
+      },
+      "current10_resident": {
+        "status": "built",
+        "target": "current10_resident",
+        "ranges": [
+          {
+            "base": "0x80002BAC",
+            "end_exclusive": "0x800034AC",
+            "bytes": 2304
+          },
+          {
+            "base": "0x800034BC",
+            "end_exclusive": "0x80003DBC",
+            "bytes": 2304
+          }
+        ],
+        "design": "shared",
+        "clock_period_ns": 33.0,
+        "wns_ns": 1.627,
+        "whs_ns": 0.075,
+        "max_frequency_mhz": 31.874541803461575,
+        "slice_luts": 14801,
+        "slice_registers": 5702,
+        "block_ram_tiles": 13,
+        "lut_as_distributed_ram": 260,
+        "resident_bytes": 23068,
+        "resident_sha256": "cc7913dca2ae60bda36c66dcf8a054e4ff1cb59c5d2ce743dbc4d558bbb02e14",
+        "bit_sha256": "e33cc68e5a1f1025610161c8e2695903e020c1530aec77bdfb24095914fc6d1c",
+        "work": "E:\\codexproject\\day14_resident_weight_buffer\\vivado_current10_resident"
+      }
+    }
+  },
+  "decision": "Candidate passed; root may publish the three separate overlays listed below.",
+  "suggested_formal_directories": [
+    "results/pynq_z2/image_night12_wbuf36_resident_30mhz",
+    "results/pynq_z2/image_night12_wbuf36_independent_30mhz",
+    "results/pynq_z2/image10_wbuf36_resident_30mhz"
+  ]
+}
+{
+  "all_passed": true,
+  "checks": {
+    "manifest_frozen": true,
+    "fitting_disabled": true,
+    "source_counts": true,
+    "four_combos_reproduced": true,
+    "legacy_multi_match_outputs_zero": true,
+    "unique_output_owner": true,
+    "unique_target_owner": true,
+    "synthetic_one_to_one": true,
+    "rule_fitted_on_training_only": true,
+    "train_category_total": true,
+    "rule_target_evaluated": true,
+    "integer_unique_target_owner": true
+  },
+  "reproduction": {
+    "oldloc_oldcls": {
+      "bdd_empty": 0,
+      "bdd_positive": 7,
+      "bdd_boxes": 2,
+      "bdd_tracks": 2,
+      "uav_boxes": 1,
+      "uav_tracks": 1
+    },
+    "newloc_oldcls": {
+      "bdd_empty": 0,
+      "bdd_positive": 4,
+      "bdd_boxes": 3,
+      "bdd_tracks": 2,
+      "uav_boxes": 2,
+      "uav_tracks": 1
+    },
+    "oldloc_newcls": {
+      "bdd_empty": 3,
+      "bdd_positive": 7,
+      "bdd_boxes": 3,
+      "bdd_tracks": 2,
+      "uav_boxes": 2,
+      "uav_tracks": 2
+    },
+    "newloc_newcls": {
+      "bdd_empty": 3,
+      "bdd_positive": 7,
+      "bdd_boxes": 5,
+      "bdd_tracks": 4,
+      "uav_boxes": 2,
+      "uav_tracks": 1
+    }
+  },
+  "selected_rule": {
+    "confidence_percent_min": 68,
+    "vehicle_margin_min": 13,
+    "car_minus_truck_min": -15
+  },
+  "training_result": {
+    "pure_background_total": 39,
+    "pure_background_pass": 1,
+    "partial_vehicle_total": 129,
+    "partial_vehicle_pass": 37,
+    "qualified_vehicle_total": 607,
+    "qualified_vehicle_pass": 357,
+    "qualified_vehicle_coverage": 0.5881383855024712,
+    "accepted_type_correct": 271,
+    "accepted_type_accuracy": 0.7591036414565826,
+    "confusion": [
+      {
+        "true_label": 1,
+        "predicted_label": 1,
+        "count": 264
+      },
+      {
+        "true_label": 1,
+        "predicted_label": 9,
+        "count": 4
+      },
+      {
+        "true_label": 9,
+        "predicted_label": 1,
+        "count": 82
+      },
+      {
+        "true_label": 9,
+        "predicted_label": 9,
+        "count": 7
+      }
+    ],
+    "meets_pure_background_5pct": true,
+    "meets_vehicle_90pct": false
+  },
+  "adoption_decision": {
+    "retain_formal_model": true,
+    "adopt_integer_rule": false,
+    "clear_evidence_for_upgrade": false,
+    "reasons": [
+      "整数规则在训练纯背景上通过1/39，但定位合格车辆仅覆盖357/607，未达到预先要求的90%。",
+      "新定位整数规则在BDD有车图报车4/16，少于正式组合7/16；分对轨迹2/92，也少于道路分类4/92。",
+      "整数规则在冻结BDD上没有分对卡车轨迹；航拍没有夜间无车图，不能验证航拍误报。",
+      "正式定位整数规则虽在BDD分对3条轨迹，但有车图报车降到5/16，样本仅12个序列，不足以升级。"
+    ]
+  },
+  "out": "E:\\codexproject\\epv32dec12\\leg4\\road_scoring"
+}
+production_night 1/12 nat2021_N01001_0000 located=1 pred=automobile report=1
+production_night 2/12 nat2021_N01001_0002 located=1 pred=automobile report=1
+production_night 3/12 nat2021_N01006_0000 located=0 pred=automobile report=0
+production_night 4/12 nat2021_N01006_0002 located=0 pred=cat report=0
+production_night 5/12 nat2021_N01008_0000 located=1 pred=automobile report=1
+production_night 6/12 nat2021_N01008_0002 located=1 pred=automobile report=1
+production_night 7/12 nat2021_N04013_0000 located=0 pred=ship report=0
+production_night 8/12 nat2021_N04013_0002 located=0 pred=ship report=0
+production_night 9/12 nat2021_N04013_0004 located=0 pred=ship report=0
+production_night 10/12 nat2021_N05005_0000 located=1 pred=ship report=0
+production_night 11/12 nat2021_N05005_0002 located=0 pred=ship report=0
+production_night 12/12 nat2021_N05005_0004 located=0 pred=ship report=0
+normal_aerial 1/12 nat2021_N01001_0000 located=1 pred=automobile report=1
+normal_aerial 2/12 nat2021_N01001_0002 located=1 pred=automobile report=1
+normal_aerial 3/12 nat2021_N01006_0000 located=0 pred=automobile report=0
+normal_aerial 4/12 nat2021_N01006_0002 located=0 pred=automobile report=0
+normal_aerial 5/12 nat2021_N01008_0000 located=1 pred=automobile report=1
+normal_aerial 6/12 nat2021_N01008_0002 located=1 pred=automobile report=1
+normal_aerial 7/12 nat2021_N04013_0000 located=0 pred=automobile report=0
+normal_aerial 8/12 nat2021_N04013_0002 located=0 pred=ship report=0
+normal_aerial 9/12 nat2021_N04013_0004 located=0 pred=automobile report=0
+normal_aerial 10/12 nat2021_N05005_0000 located=1 pred=automobile report=1
+normal_aerial 11/12 nat2021_N05005_0002 located=0 pred=automobile report=0
+normal_aerial 12/12 nat2021_N05005_0004 located=0 pred=automobile report=0
+{
+  "evaluation_method": "host_reference",
+  "fitting_used": false,
+  "frames": 12,
+  "sequences": 5,
+  "manual_vehicle_boxes": 24,
+  "configs": {
+    "production_night": {
+      "name": "生产夜间档＋正式定位",
+      "backend": "host_reference",
+      "overlay": "E:\\codexproject\\epv32dec12\\r4\\results\\pynq_z2\\image_night12_conv2_bias_reuse_30mhz",
+      "classifier": "E:\\codexproject\\epv32dec12\\r4\\results\\bench\\image_cifar102_adaptation_20261205\\vehicle_selected",
+      "locator": "E:\\codexproject\\epv32dec12\\r4\\results\\bench\\image_vehicle_locator_20261205\\yolox_nano.onnx",
+      "metrics": {
+        "images": 12,
+        "vehicle_images": 6,
+        "no_vehicle_images": 6,
+        "vehicle_targets": 24,
+        "selected_targets": 4,
+        "selected_and_correct": 4,
+        "vehicle_images_reported": 4,
+        "vehicle_images_unlocated": 2,
+        "legacy_no_vehicle_reports": 0,
+        "located_no_vehicle_reports": 0,
+        "no_vehicle_unlocated": 5,
+        "no_vehicle_unconfirmed": 1
+      }
+    },
+    "normal_aerial": {
+      "name": "普通航拍入口＋正式定位",
+      "backend": "host_reference",
+      "overlay": "E:\\codexproject\\epv32dec12\\r4\\results\\pynq_z2\\image_aerial_vehicle_30mhz",
+      "classifier": "E:\\codexproject\\epv32dec12\\r4\\results\\bench\\image_aerial_vehicle_20261205\\weights\\small_ordinary_plain",
+      "locator": "E:\\codexproject\\epv32dec12\\r4\\results\\bench\\image_vehicle_locator_20261205\\yolox_nano.onnx",
+      "metrics": {
+        "images": 12,
+        "vehicle_images": 6,
+        "no_vehicle_images": 6,
+        "vehicle_targets": 24,
+        "selected_targets": 4,
+        "selected_and_correct": 4,
+        "vehicle_images_reported": 4,
+        "vehicle_images_unlocated": 2,
+        "legacy_no_vehicle_reports": 5,
+        "located_no_vehicle_reports": 1,
+        "no_vehicle_unlocated": 5,
+        "no_vehicle_unconfirmed": 0
+      }
+    }
+  },
+  "errors": [],
+  "normal_entry_class_verified": true,
+  "image_root": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\03_开发复现\\第14天航拍样本_20261208\\final_images",
+  "locator_sha256": "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d",
+  "overlay_sha256": {
+    "production_night": "96a7433f5a9d0c145b27052a081723a4d3cc30eb51496918a8471eaaee3466a5",
+    "normal_aerial": "9bde9567519087f0d9915c443cffd131dab0b5c3ff778d770e9cf6df10d1bd64"
+  },
+  "firmware_sha256": {
+    "production_night": "153bf12aaab6a1409dc1f6ca0de80019ff5e49153257e0b70de5681998344a8b",
+    "normal_aerial": "c9c651214204c425b5563f3c917312786206c4f1ed783fa7294ce0211a24b16d"
+  }
+}
+{
+  "source": {
+    "name": "NAT2021",
+    "version": "NAT2021-test",
+    "official_project": "https://vision4robotics.github.io/NAT2021/",
+    "official_repo": "https://github.com/vision4robotics/NAT2021",
+    "download_mirror": "https://huggingface.co/datasets/flora67/AirScape-Dataset",
+    "mirror_revision": "a2faf5f4326baa2968a6e6992aa65166b1c59479",
+    "mirror_is_official_release": false
+  },
+  "sequence_count": 5,
+  "frame_count": 12,
+  "vehicle_image_count": 6,
+  "no_vehicle_image_count": 6,
+  "vehicle_count": 24,
+  "car_count": 19,
+  "truck_count": 5,
+  "positive_sequence_count": 3,
+  "negative_sequence_count": 2,
+  "evaluation_method": "host_reference",
+  "image_root": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\03_开发复现\\第14天航拍样本_20261208\\final_images",
+  "positive_coverage": {
+    "selected_targets": 4,
+    "vehicle_targets": 24,
+    "selected_and_correct": 4,
+    "missed_targets": 20,
+    "vehicle_images_reported": 4,
+    "vehicle_images_unlocated": 2
+  },
+  "no_vehicle_false_positives": {
+    "production_night": {
+      "total": {
+        "images": 6,
+        "legacy_reports": 0,
+        "located_reports": 0
+      },
+      "road": {
+        "images": 3,
+        "legacy_reports": 0,
+        "located_reports": 0
+      },
+      "nonroad": {
+        "images": 3,
+        "legacy_reports": 0,
+        "located_reports": 0
+      }
+    },
+    "normal_aerial": {
+      "total": {
+        "images": 6,
+        "legacy_reports": 5,
+        "located_reports": 1
+      },
+      "road": {
+        "images": 3,
+        "legacy_reports": 3,
+        "located_reports": 1
+      },
+      "nonroad": {
+        "images": 3,
+        "legacy_reports": 2,
+        "located_reports": 0
+      }
+    }
+  },
+  "false_positive_location": "普通航拍档唯一有效框误报位于 N05005 第0秒帧的背景亮灯建筑，不在前景桥面；不能解释为桥面车辆误判。",
+  "board_evidence": null,
+  "configs": {
+    "production_night": {
+      "images": 12,
+      "vehicle_images": 6,
+      "no_vehicle_images": 6,
+      "vehicle_targets": 24,
+      "selected_targets": 4,
+      "selected_and_correct": 4,
+      "vehicle_images_reported": 4,
+      "vehicle_images_unlocated": 2,
+      "legacy_no_vehicle_reports": 0,
+      "located_no_vehicle_reports": 0,
+      "no_vehicle_unlocated": 5,
+      "no_vehicle_unconfirmed": 1
+    },
+    "normal_aerial": {
+      "images": 12,
+      "vehicle_images": 6,
+      "no_vehicle_images": 6,
+      "vehicle_targets": 24,
+      "selected_targets": 4,
+      "selected_and_correct": 4,
+      "vehicle_images_reported": 4,
+      "vehicle_images_unlocated": 2,
+      "legacy_no_vehicle_reports": 5,
+      "located_no_vehicle_reports": 1,
+      "no_vehicle_unlocated": 5,
+      "no_vehicle_unconfirmed": 0
+    }
+  },
+  "all_passed": true,
+  "checks": [
+    {
+      "name": "12 frozen frames",
+      "passed": true
+    },
+    {
+      "name": "6 vehicle and 6 no-vehicle frames",
+      "passed": true
+    },
+    {
+      "name": "5 official sequences",
+      "passed": true
+    },
+    {
+      "name": "3 road and 3 non-road no-vehicle frames",
+      "passed": true
+    },
+    {
+      "name": "24 manual vehicle boxes",
+      "passed": true
+    },
+    {
+      "name": "all frames manually reviewed with context",
+      "passed": true
+    },
+    {
+      "name": "negative frames have no boxes",
+      "passed": true
+    },
+    {
+      "name": "frame SHA-256 values match",
+      "passed": true
+    },
+    {
+      "name": "source video check skipped for frame-only data root",
+      "passed": true
+    },
+    {
+      "name": "manual boxes are inside frame bounds",
+      "passed": true
+    },
+    {
+      "name": "sequence IDs absent from historical manifests",
+      "passed": true
+    },
+    {
+      "name": "evaluation has both configurations",
+      "passed": true
+    },
+    {
+      "name": "evaluation has no errors",
+      "passed": true
+    },
+    {
+      "name": "normal road entry class used",
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "UAVDark135 官方百度分享需要图形验证码，本轮未绕过，最终使用 NAT2021 二次镜像。",
+    "AirScape 是二次镜像，不是官方新发布；固定 revision a2faf5f4326baa2968a6e6992aa65166b1c59479，镜像元数据标注 MIT，原始数据集许可未单独核实。",
+    "NAT2021 是单目标跟踪基准，本任务没有把跟踪框当检测真值；24 个框来自整帧和前后文人工复核，只覆盖可辨识车辆。",
+    "6 张无车图分为 3 张夜间桥梁路面远景和 3 张园区步道；N05005 的 3 张桥梁图很暗，置信度为中等。道路与步道误报分别统计。",
+    "正式定位在 N01006 的两帧未检出车辆，板端评估的有车目标覆盖较低；不能据此宣称道路模型已解决夜间航拍漏检。",
+    "样本只有 5 个序列、12 帧，道路负样本只有 3 帧且很暗；不能据此估计稳定的跨序列误报率。",
+    "本轮只完成主机定位＋整数参考分类，未取得实板结果；板端网络可达不等于已完成实板评估。"
+  ]
+}
+{
+  "all_passed": true,
+  "checks": {
+    "road_152_per_image_exact": true,
+    "road_624_per_target_exact": true,
+    "road_order_invariance": {
+      "orders": [
+        "original",
+        "reversed",
+        "annotation_id_sorted"
+      ],
+      "per_image_rows": 152,
+      "per_target_rows": 624,
+      "per_image_differences": {
+        "reversed": 0,
+        "annotation_id_sorted": 0
+      },
+      "per_target_differences": {
+        "reversed": 0,
+        "annotation_id_sorted": 0
+      },
+      "correct_track_sets_equal": true,
+      "all_passed": true,
+      "correct_track_set_size": 15
+    },
+    "nat_host_24_per_image_exact": true,
+    "nat_host_48_per_target_exact": true,
+    "nat_board_48_rescored_exact": true,
+    "nat_both_configs_4_of_24": true,
+    "nat_order_invariance": {
+      "orders": [
+        "original",
+        "reversed",
+        "annotation_id_sorted"
+      ],
+      "per_image_rows": 24,
+      "per_target_rows": 48,
+      "per_image_differences": {
+        "reversed": 0,
+        "annotation_id_sorted": 0
+      },
+      "per_target_differences": {
+        "reversed": 0,
+        "annotation_id_sorted": 0
+      },
+      "correct_track_sets_equal": true,
+      "all_passed": true,
+      "correct_track_set_size": 8
+    },
+    "nat_real_candidates": {
+      "source": "actual frozen NAT2021 JPG files and the existing YOLOX locator",
+      "valid_candidate_rule": "confidence >= 0.20 and positive width/height, matching RoadPreparation",
+      "box_format": "xywh",
+      "frames": 12,
+      "candidate_rows": 180,
+      "all_one_to_one": true,
+      "multi_candidate_frames": 5,
+      "multi_candidate_image_ids": [
+        "nat2021_N01001_0000",
+        "nat2021_N01001_0002",
+        "nat2021_N01008_0000",
+        "nat2021_N01008_0002",
+        "nat2021_N05005_0000"
+      ],
+      "competing_truth_frames": 4,
+      "competing_truth_image_ids": [
+        "nat2021_N01001_0000",
+        "nat2021_N01001_0002",
+        "nat2021_N01008_0000",
+        "nat2021_N01008_0002"
+      ],
+      "overlapping_multi_truth_frames": 0,
+      "overlapping_multi_truth_image_ids": [],
+      "all_passed": true
+    }
+  }
+}
+1/12 nat2021_N01001_0000 production_night: raw=30 dedup=3 outputs=3+0
+1/12 nat2021_N01001_0000 normal_aerial: raw=30 dedup=3 outputs=3+0
+2/12 nat2021_N01001_0002 production_night: raw=14 dedup=2 outputs=2+0
+2/12 nat2021_N01001_0002 normal_aerial: raw=14 dedup=2 outputs=2+0
+3/12 nat2021_N01006_0000 production_night: raw=0 dedup=0 outputs=1+0
+3/12 nat2021_N01006_0000 normal_aerial: raw=0 dedup=0 outputs=1+0
+4/12 nat2021_N01006_0002 production_night: raw=0 dedup=0 outputs=1+2
+4/12 nat2021_N01006_0002 normal_aerial: raw=0 dedup=0 outputs=1+2
+5/12 nat2021_N01008_0000 production_night: raw=138 dedup=12 outputs=3+0
+5/12 nat2021_N01008_0000 normal_aerial: raw=138 dedup=12 outputs=3+0
+6/12 nat2021_N01008_0002 production_night: raw=82 dedup=9 outputs=3+0
+6/12 nat2021_N01008_0002 normal_aerial: raw=82 dedup=9 outputs=3+0
+7/12 nat2021_N04013_0000 production_night: raw=0 dedup=0 outputs=1+0
+7/12 nat2021_N04013_0000 normal_aerial: raw=0 dedup=0 outputs=1+0
+8/12 nat2021_N04013_0002 production_night: raw=0 dedup=0 outputs=1+0
+8/12 nat2021_N04013_0002 normal_aerial: raw=0 dedup=0 outputs=1+0
+9/12 nat2021_N04013_0004 production_night: raw=0 dedup=0 outputs=1+0
+9/12 nat2021_N04013_0004 normal_aerial: raw=0 dedup=0 outputs=1+0
+10/12 nat2021_N05005_0000 production_night: raw=22 dedup=2 outputs=2+0
+10/12 nat2021_N05005_0000 normal_aerial: raw=22 dedup=2 outputs=2+0
+11/12 nat2021_N05005_0002 production_night: raw=1 dedup=0 outputs=1+0
+11/12 nat2021_N05005_0002 normal_aerial: raw=1 dedup=0 outputs=1+0
+12/12 nat2021_N05005_0004 production_night: raw=8 dedup=0 outputs=1+0
+12/12 nat2021_N05005_0004 normal_aerial: raw=8 dedup=0 outputs=1+0
+{
+  "evaluation_method": "host_reference",
+  "frames": 12,
+  "sequences": 5,
+  "manual_vehicle_boxes": 24,
+  "max_objects": 3,
+  "locator": "E:\\codexproject\\epv32dec12\\r4\\results\\bench\\image_vehicle_locator_20261205\\yolox_nano.onnx",
+  "locator_sha256": "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d",
+  "candidate_threshold": 0.2,
+  "same_vehicle_iou": 0.5,
+  "assignment": "one-to-one maximum IoU, IoU >= 0.50",
+  "coordinate_convention": "Metrics use the existing candidate_pixels coordinates of the 0.76 square locator view, matching archived proposals and road scoring. The locator uses ImageOps.fit to 416x416, so normalized boxes are not multiplied directly by original-image width and height.",
+  "raw_candidate_confidence": 0.1,
+  "qualified_candidate_confidence": 0.2,
+  "local_search": {
+    "enabled": true,
+    "trigger": "zero raw candidates from the normal 0.76 locator pass",
+    "tiles": 4,
+    "tile_pixels": [
+      560,
+      360
+    ],
+    "max_outputs": 3,
+    "note": "Local-search gains are additional search results, not an improved base locator."
+  },
+  "configs": {
+    "production_night": {
+      "classifier": "E:\\codexproject\\epv32dec12\\r4\\results\\bench\\image_cifar102_adaptation_20261205\\vehicle_selected",
+      "images": 12,
+      "vehicle_images": 6,
+      "no_vehicle_images": 6,
+      "vehicle_targets": 24,
+      "qualified_raw_covered_targets": 14,
+      "raw_candidate_covered_targets": 15,
+      "legacy_selected_targets": 4,
+      "legacy_correct_targets": 4,
+      "top1_covered_targets": 4,
+      "top2_covered_targets": 7,
+      "top3_covered_targets": 10,
+      "top1_correct_targets": 2,
+      "top2_correct_targets": 5,
+      "top3_correct_targets": 6,
+      "top3_selected_targets": 10,
+      "vehicle_images_with_at_least_one_correct_top3": 4,
+      "local_search_triggered_frames": 5,
+      "local_search_new_correct_targets": 0,
+      "local_search_no_vehicle_reported_frames": 0,
+      "base_no_vehicle_reported_frames": 0,
+      "combined_no_vehicle_reported_frames": 0,
+      "additional_no_vehicle_reported_frames": 0,
+      "classification_calls": 22,
+      "mean_classification_calls_per_frame": 1.8333333333333333,
+      "max_classification_calls_per_frame": 3,
+      "multi_prepare_ms_median": 0.5730000011681113,
+      "multi_prepare_ms_p95": 3.4071149970259285,
+      "multi_request_ms_median": 59.32534999737982,
+      "multi_request_ms_p95": 195.27389999821023,
+      "local_search_ms_total": 745.5639999971027,
+      "local_search_ms_median_triggered": 133.50569999602158,
+      "local_search_forwards_total": 20
+    },
+    "normal_aerial": {
+      "classifier": "E:\\codexproject\\epv32dec12\\r4\\results\\bench\\image_aerial_vehicle_20261205\\weights\\small_ordinary_plain",
+      "images": 12,
+      "vehicle_images": 6,
+      "no_vehicle_images": 6,
+      "vehicle_targets": 24,
+      "qualified_raw_covered_targets": 14,
+      "raw_candidate_covered_targets": 15,
+      "legacy_selected_targets": 4,
+      "legacy_correct_targets": 4,
+      "top1_covered_targets": 4,
+      "top2_covered_targets": 7,
+      "top3_covered_targets": 10,
+      "top1_correct_targets": 2,
+      "top2_correct_targets": 5,
+      "top3_correct_targets": 6,
+      "top3_selected_targets": 10,
+      "vehicle_images_with_at_least_one_correct_top3": 4,
+      "local_search_triggered_frames": 5,
+      "local_search_new_correct_targets": 0,
+      "local_search_no_vehicle_reported_frames": 0,
+      "base_no_vehicle_reported_frames": 1,
+      "combined_no_vehicle_reported_frames": 1,
+      "additional_no_vehicle_reported_frames": 0,
+      "classification_calls": 22,
+      "mean_classification_calls_per_frame": 1.8333333333333333,
+      "max_classification_calls_per_frame": 3,
+      "multi_prepare_ms_median": 0.7667000027140602,
+      "multi_prepare_ms_p95": 8.253849998436635,
+      "multi_request_ms_median": 3.115399998932844,
+      "multi_request_ms_p95": 23.399695002444776,
+      "local_search_ms_total": 745.5639999971027,
+      "local_search_ms_median_triggered": 133.50569999602158,
+      "local_search_forwards_total": 20
+    }
+  },
+  "compatibility_all_passed": true
+}
+1/18 day15_N04042_0000
+2/18 day15_N04042_2000
+3/18 day15_N04042_4000
+4/18 day15_N04014_0000
+5/18 day15_N04014_2000
+6/18 day15_N04014_4000
+7/18 day15_N04043_0000
+8/18 day15_N04043_2000
+9/18 day15_N02044_0000
+10/18 day15_N02044_2000
+11/18 day15_N08003_0000
+12/18 day15_N08003_2000
+13/18 day15_N08019_0000
+14/18 day15_N08019_1000
+15/18 day15_N09001_1000
+16/18 day15_N09001_2000
+17/18 day15_N02054_1000
+18/18 day15_N02054_3000
+{
+  "all_passed": true,
+  "checks": {
+    "accepted_frames_18": true,
+    "rejected_frames_excluded": true,
+    "accepted_annotations_37": true,
+    "development_10_frames_23_boxes": true,
+    "independent_8_frames_14_boxes": true,
+    "road_negative_3_frames": true,
+    "park_walkway_5_frames": true,
+    "image_hashes_match": true,
+    "expected_108_rows_exact": true,
+    "expected_metrics": true,
+    "development_correct_as_expected": true,
+    "one_to_one_all_images": true,
+    "annotation_order_invariant": true,
+    "target_rows_222": true
+  },
+  "expected_reproduction": {
+    "expected_file": "E:\\codexproject\\epv32dec12\\r4\\results\\bench\\night_road_next10\\day15_release\\night_frozen_evaluation\\expected_108.csv",
+    "expected_rows": 108,
+    "actual_rows": 108,
+    "field_count": 15,
+    "difference_count": 0,
+    "row_order_equal": true,
+    "all_108_rows_exact": true
+  },
+  "development_correct": {
+    "production_night": [
+      1,
+      1,
+      1
+    ],
+    "normal_aerial": [
+      1,
+      2,
+      2
+    ]
+  },
+  "out": "E:\\codexproject\\epv32dec12\\leg4\\night_frozen_evaluation"
+}
+{
+  "fake_board_only": true,
+  "real_photos": [
+    "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\03_开发复现\\第14天航拍样本_20261208\\final_images\\00967_NAT2021_test_N01008_0_t0000.jpg",
+    "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\03_开发复现\\第14天航拍样本_20261208\\final_images\\00959_NAT2021_test_N01006_1_t0000.jpg"
+  ],
+  "single_selected_box_items": 5,
+  "multi_selected_box_items": [
+    5,
+    5,
+    5
+  ],
+  "multi_confidences": [
+    0.8264443278312683,
+    0.7523879408836365,
+    0.7236599922180176
+  ],
+  "single_and_multi_boxes_may_differ": true,
+  "repeated_photo_locator_forwards": 1,
+  "repeated_photo_candidate_cache_hits": 1,
+  "repeated_photo_pixels_equal": true,
+  "unlocated_fallback_calls": 1,
+  "unlocated_reported_vehicle": false,
+  "image_keyword_image_object_replies": {
+    "sequential": 6,
+    "batch": 6
+  },
+  "image_keyword_image_classification_calls": {
+    "sequential": 6,
+    "batch": 6
+  },
+  "image_keyword_image_batches": {
+    "sequential": 0,
+    "batch": 2
+  },
+  "chinese_status_preserved": true,
+  "timing_checks": {
+    "multi_sequential/reply_counts": true,
+    "multi_sequential/board_call_counts": true,
+    "multi_sequential/single_pass": true,
+    "multi_sequential/chinese_status": true,
+    "multi_sequential/request_0_object_count": true,
+    "multi_sequential/request_0_object_order": true,
+    "multi_sequential/request_0_same_prepare_time": true,
+    "multi_sequential/request_0_road_prepare_time": true,
+    "multi_sequential/request_0_object_0_elapsed": true,
+    "multi_sequential/request_0_object_1_elapsed": true,
+    "multi_sequential/request_0_object_2_elapsed": true,
+    "multi_sequential/request_0_last_elapsed_not_after_whole": true,
+    "multi_sequential/request_0_whole_covers_prepare_and_submit": true,
+    "multi_sequential/all_objects_grouped": true,
+    "image_keyword_image_sequential/reply_counts": true,
+    "image_keyword_image_sequential/board_call_counts": true,
+    "image_keyword_image_sequential/single_pass": true,
+    "image_keyword_image_sequential/chinese_status": true,
+    "image_keyword_image_sequential/request_0_object_count": true,
+    "image_keyword_image_sequential/request_0_object_order": true,
+    "image_keyword_image_sequential/request_0_same_prepare_time": true,
+    "image_keyword_image_sequential/request_0_road_prepare_time": true,
+    "image_keyword_image_sequential/request_0_object_0_elapsed": true,
+    "image_keyword_image_sequential/request_0_object_1_elapsed": true,
+    "image_keyword_image_sequential/request_0_object_2_elapsed": true,
+    "image_keyword_image_sequential/request_0_last_elapsed_not_after_whole": true,
+    "image_keyword_image_sequential/request_0_whole_covers_prepare_and_submit": true,
+    "image_keyword_image_sequential/request_1_object_count": true,
+    "image_keyword_image_sequential/request_1_object_order": true,
+    "image_keyword_image_sequential/request_1_same_prepare_time": true,
+    "image_keyword_image_sequential/request_1_road_prepare_time": true,
+    "image_keyword_image_sequential/request_1_object_0_elapsed": true,
+    "image_keyword_image_sequential/request_1_object_1_elapsed": true,
+    "image_keyword_image_sequential/request_1_object_2_elapsed": true,
+    "image_keyword_image_sequential/request_1_last_elapsed_not_after_whole": true,
+    "image_keyword_image_sequential/request_1_whole_covers_prepare_and_submit": true,
+    "image_keyword_image_sequential/all_objects_grouped": true,
+    "multi_batch/reply_counts": true,
+    "multi_batch/board_call_counts": true,
+    "multi_batch/single_pass": true,
+    "multi_batch/chinese_status": true,
+    "multi_batch/request_0_object_count": true,
+    "multi_batch/request_0_object_order": true,
+    "multi_batch/request_0_same_prepare_time": true,
+    "multi_batch/request_0_road_prepare_time": true,
+    "multi_batch/request_0_object_0_elapsed": true,
+    "multi_batch/request_0_object_1_elapsed": true,
+    "multi_batch/request_0_object_2_elapsed": true,
+    "multi_batch/request_0_last_elapsed_not_after_whole": true,
+    "multi_batch/request_0_whole_covers_prepare_and_submit": true,
+    "multi_batch/all_objects_grouped": true,
+    "image_keyword_image_batch/reply_counts": true,
+    "image_keyword_image_batch/board_call_counts": true,
+    "image_keyword_image_batch/single_pass": true,
+    "image_keyword_image_batch/chinese_status": true,
+    "image_keyword_image_batch/request_0_object_count": true,
+    "image_keyword_image_batch/request_0_object_order": true,
+    "image_keyword_image_batch/request_0_same_prepare_time": true,
+    "image_keyword_image_batch/request_0_road_prepare_time": true,
+    "image_keyword_image_batch/request_0_object_0_elapsed": true,
+    "image_keyword_image_batch/request_0_object_1_elapsed": true,
+    "image_keyword_image_batch/request_0_object_2_elapsed": true,
+    "image_keyword_image_batch/request_0_last_elapsed_not_after_whole": true,
+    "image_keyword_image_batch/request_0_whole_covers_prepare_and_submit": true,
+    "image_keyword_image_batch/request_1_object_count": true,
+    "image_keyword_image_batch/request_1_object_order": true,
+    "image_keyword_image_batch/request_1_same_prepare_time": true,
+    "image_keyword_image_batch/request_1_road_prepare_time": true,
+    "image_keyword_image_batch/request_1_object_0_elapsed": true,
+    "image_keyword_image_batch/request_1_object_1_elapsed": true,
+    "image_keyword_image_batch/request_1_object_2_elapsed": true,
+    "image_keyword_image_batch/request_1_last_elapsed_not_after_whole": true,
+    "image_keyword_image_batch/request_1_whole_covers_prepare_and_submit": true,
+    "image_keyword_image_batch/all_objects_grouped": true,
+    "unlocated_one_fallback": true,
+    "chinese_unlocated": true,
+    "sequential_elapsed_cumulative": true,
+    "batch_elapsed_from_batch_start": true,
+    "batch_last_not_after_whole": true
+  },
+  "cases": {
+    "multi_sequential": {
+      "objects": 3,
+      "summaries": 1,
+      "keywords": 0,
+      "timings": [
+        {
+          "submit": "sequential",
+          "prepare_ms": 49.741,
+          "board_submit_ms": 16.723,
+          "whole_request_ms": 67.032,
+          "last_elapsed_ms": 66.437,
+          "objects": [
+            {
+              "object_index": 0,
+              "board_request_ms": 8.749,
+              "expected_elapsed_ms": 58.49,
+              "elapsed_ms": 58.49,
+              "matches": true
+            },
+            {
+              "object_index": 1,
+              "board_request_ms": 3.228,
+              "expected_elapsed_ms": 61.718,
+              "elapsed_ms": 61.718,
+              "matches": true
+            },
+            {
+              "object_index": 2,
+              "board_request_ms": 4.719,
+              "expected_elapsed_ms": 66.437,
+              "elapsed_ms": 66.437,
+              "matches": true
+            }
+          ]
+        }
+      ]
+    },
+    "image_keyword_image_sequential": {
+      "objects": 6,
+      "summaries": 2,
+      "keywords": 1,
+      "timings": [
+        {
+          "submit": "sequential",
+          "prepare_ms": 45.86,
+          "board_submit_ms": 8.493,
+          "whole_request_ms": 55.342,
+          "last_elapsed_ms": 54.321,
+          "objects": [
+            {
+              "object_index": 0,
+              "board_request_ms": 2.397,
+              "expected_elapsed_ms": 48.257,
+              "elapsed_ms": 48.257,
+              "matches": true
+            },
+            {
+              "object_index": 1,
+              "board_request_ms": 2.508,
+              "expected_elapsed_ms": 50.765,
+              "elapsed_ms": 50.765,
+              "matches": true
+            },
+            {
+              "object_index": 2,
+              "board_request_ms": 3.557,
+              "expected_elapsed_ms": 54.322,
+              "elapsed_ms": 54.321,
+              "matches": true
+            }
+          ]
+        },
+        {
+          "submit": "sequential",
+          "prepare_ms": 5.015,
+          "board_submit_ms": 9.327,
+          "whole_request_ms": 15.064,
+          "last_elapsed_ms": 14.315,
+          "objects": [
+            {
+              "object_index": 0,
+              "board_request_ms": 2.899,
+              "expected_elapsed_ms": 7.914,
+              "elapsed_ms": 7.914,
+              "matches": true
+            },
+            {
+              "object_index": 1,
+              "board_request_ms": 3.19,
+              "expected_elapsed_ms": 11.104,
+              "elapsed_ms": 11.103,
+              "matches": true
+            },
+            {
+              "object_index": 2,
+              "board_request_ms": 3.212,
+              "expected_elapsed_ms": 14.315999999999999,
+              "elapsed_ms": 14.315,
+              "matches": true
+            }
+          ]
+        }
+      ]
+    },
+    "multi_batch": {
+      "objects": 3,
+      "summaries": 1,
+      "keywords": 0,
+      "timings": [
+        {
+          "submit": "batch",
+          "prepare_ms": 48.571,
+          "board_submit_ms": 8.514,
+          "whole_request_ms": 57.675,
+          "last_elapsed_ms": 56.993,
+          "objects": [
+            {
+              "object_index": 0,
+              "board_request_ms": 2.571,
+              "expected_elapsed_ms": 51.141999999999996,
+              "elapsed_ms": 51.142,
+              "matches": true
+            },
+            {
+              "object_index": 1,
+              "board_request_ms": 5.132,
+              "expected_elapsed_ms": 53.702999999999996,
+              "elapsed_ms": 53.703,
+              "matches": true
+            },
+            {
+              "object_index": 2,
+              "board_request_ms": 8.422,
+              "expected_elapsed_ms": 56.992999999999995,
+              "elapsed_ms": 56.993,
+              "matches": true
+            }
+          ]
+        }
+      ]
+    },
+    "image_keyword_image_batch": {
+      "objects": 6,
+      "summaries": 2,
+      "keywords": 1,
+      "timings": [
+        {
+          "submit": "batch",
+          "prepare_ms": 54.209,
+          "board_submit_ms": 7.929,
+          "whole_request_ms": 62.599,
+          "last_elapsed_ms": 62.078,
+          "objects": [
+            {
+              "object_index": 0,
+              "board_request_ms": 3.023,
+              "expected_elapsed_ms": 57.232000000000006,
+              "elapsed_ms": 57.232,
+              "matches": true
+            },
+            {
+              "object_index": 1,
+              "board_request_ms": 5.363,
+              "expected_elapsed_ms": 59.572,
+              "elapsed_ms": 59.572,
+              "matches": true
+            },
+            {
+              "object_index": 2,
+              "board_request_ms": 7.87,
+              "expected_elapsed_ms": 62.079,
+              "elapsed_ms": 62.078,
+              "matches": true
+            }
+          ]
+        },
+        {
+          "submit": "batch",
+          "prepare_ms": 4.997,
+          "board_submit_ms": 9.012,
+          "whole_request_ms": 14.308,
+          "last_elapsed_ms": 13.964,
+          "objects": [
+            {
+              "object_index": 0,
+              "board_request_ms": 3.866,
+              "expected_elapsed_ms": 8.863,
+              "elapsed_ms": 8.863,
+              "matches": true
+            },
+            {
+              "object_index": 1,
+              "board_request_ms": 6.575,
+              "expected_elapsed_ms": 11.572,
+              "elapsed_ms": 11.572,
+              "matches": true
+            },
+            {
+              "object_index": 2,
+              "board_request_ms": 8.967,
+              "expected_elapsed_ms": 13.964,
+              "elapsed_ms": 13.964,
+              "matches": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "all_passed": true
+}
+PASS: 8 checks; board_connected=false; outputs in E:\codexproject\epv32dec12\r4\results\bench\night_road_next10\day15_release\entry_validation
+{
+  "all_passed": true,
+  "checks": {
+    "autotile_40_passed": true,
+    "entry_config_all_passed": true,
+    "scoring_all_passed": true,
+    "road_scoring_all_passed": true,
+    "multi_default_compatible": true,
+    "multi_optional_results": true,
+    "frozen_night_all_passed": true,
+    "request_output_validation_passed": true
+  },
+  "failed": [],
+  "mode": "external_rebuild",
+  "rebuild": "E:\\codexproject\\epv32dec12\\leg4",
+  "current_sources": {
+    "autotile_40_passed": "E:\\codexproject\\epv32dec12\\leg4\\autotile.txt",
+    "entry_config_all_passed": "E:\\codexproject\\epv32dec12\\leg4\\entry_validation\\summary.json",
+    "scoring_all_passed": "E:\\codexproject\\epv32dec12\\leg4\\day15_scoring\\validation_summary.json",
+    "road_scoring_all_passed": "E:\\codexproject\\epv32dec12\\leg4\\road_scoring\\summary.json",
+    "multi_default_compatible": "E:\\codexproject\\epv32dec12\\leg4\\multi_object\\summary.json",
+    "multi_optional_results": "E:\\codexproject\\epv32dec12\\leg4\\multi_object\\summary.json",
+    "frozen_night_all_passed": "E:\\codexproject\\epv32dec12\\leg4\\night_frozen_evaluation\\summary.json",
+    "request_output_validation_passed": "E:\\codexproject\\epv32dec12\\leg4\\request_optimization\\results\\output_validation.json"
+  },
+  "executed_this_run": [
+    "autotile_40_passed",
+    "entry_config_all_passed",
+    "scoring_all_passed",
+    "road_scoring_all_passed",
+    "multi_default_compatible",
+    "multi_optional_results",
+    "frozen_night_all_passed",
+    "request_output_validation_passed"
+  ],
+  "historical_references": {
+    "scoring_track_results_present": {
+      "path": "E:\\codexproject\\epv32dec12\\r4\\results\\bench\\night_road_next10\\day15_release\\scoring\\track_summary.json",
+      "all_passed": true,
+      "scope": "historical_reference_not_executed_in_this_rebuild"
+    },
+    "entry_board_all_passed": {
+      "path": "E:\\codexproject\\epv32dec12\\r4\\results\\bench\\night_road_next10\\day15_release\\entry_validation\\board_validation_summary.json",
+      "all_passed": true,
+      "scope": "historical_reference_not_executed_in_this_rebuild"
+    },
+    "joint_all_passed": {
+      "path": "E:\\codexproject\\epv32dec12\\r4\\results\\bench\\night_road_next10\\day15_release\\joint_measurement\\results\\summary.json",
+      "all_passed": true,
+      "scope": "historical_reference_not_executed_in_this_rebuild"
+    },
+    "joint_normal_entry_all_passed": {
+      "path": "E:\\codexproject\\epv32dec12\\r4\\results\\bench\\night_road_next10\\day15_release\\joint_measurement\\normal_entry_validation.json",
+      "all_passed": true,
+      "scope": "historical_reference_not_executed_in_this_rebuild"
+    },
+    "request_measurements_all_passed": {
+      "path": "E:\\codexproject\\epv32dec12\\r4\\results\\bench\\night_road_next10\\day15_release\\request_optimization\\results\\summary.json",
+      "all_passed": true,
+      "scope": "historical_reference_not_executed_in_this_rebuild"
+    },
+    "request_scores_equal": {
+      "path": "E:\\codexproject\\epv32dec12\\r4\\results\\bench\\night_road_next10\\day15_release\\request_optimization\\results\\summary.json",
+      "all_passed": true,
+      "scope": "historical_reference_not_executed_in_this_rebuild"
+    },
+    "request_all_outputs_equal": {
+      "path": "E:\\codexproject\\epv32dec12\\r4\\results\\bench\\night_road_next10\\day15_release\\request_optimization\\results\\summary.json",
+      "all_passed": true,
+      "scope": "historical_reference_not_executed_in_this_rebuild"
+    },
+    "request_board_output_validation_passed": {
+      "path": "E:\\codexproject\\epv32dec12\\r4\\results\\bench\\night_road_next10\\day15_release\\request_optimization\\results\\board_output_validation.json",
+      "all_passed": true,
+      "scope": "historical_reference_not_executed_in_this_rebuild"
+    },
+    "bitstream_build_all_passed": {
+      "path": "E:\\codexproject\\epv32dec12\\r4\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\verification.json",
+      "all_passed": true,
+      "scope": "historical_reference_not_executed_in_this_rebuild"
+    },
+    "bitstream_board_all_passed": {
+      "path": "E:\\codexproject\\epv32dec12\\r4\\results\\bench\\night_road_next10\\day15_release\\bitstream_rebuild\\board_validation\\summary.json",
+      "all_passed": true,
+      "scope": "historical_reference_not_executed_in_this_rebuild"
+    },
+    "eight_sources_all_passed": {
+      "path": "E:\\codexproject\\epv32dec12\\r4\\results\\bench\\night_road_next10\\day15_release\\timing\\results\\summary.json",
+      "all_passed": true,
+      "scope": "historical_reference_not_executed_in_this_rebuild"
+    },
+    "eight_sources_23645": {
+      "path": "E:\\codexproject\\epv32dec12\\r4\\results\\bench\\night_road_next10\\day15_release\\timing\\results\\summary.json",
+      "all_passed": true,
+      "scope": "historical_reference_not_executed_in_this_rebuild"
+    },
+    "eight_sources_correct_12863": {
+      "path": "E:\\codexproject\\epv32dec12\\r4\\results\\bench\\night_road_next10\\day15_release\\timing\\results\\summary.json",
+      "all_passed": true,
+      "scope": "historical_reference_not_executed_in_this_rebuild"
+    },
+    "eight_sources_zero_score_mismatches": {
+      "path": "E:\\codexproject\\epv32dec12\\r4\\results\\bench\\night_road_next10\\day15_release\\timing\\results\\summary.json",
+      "all_passed": true,
+      "scope": "historical_reference_not_executed_in_this_rebuild"
+    },
+    "eight_sources_cycle_gain_1728": {
+      "path": "E:\\codexproject\\epv32dec12\\r4\\results\\bench\\night_road_next10\\day15_release\\timing\\results\\summary.json",
+      "all_passed": true,
+      "scope": "historical_reference_not_executed_in_this_rebuild"
+    },
+    "eight_sources_resident_selected": {
+      "path": "E:\\codexproject\\epv32dec12\\r4\\results\\bench\\night_road_next10\\day15_release\\timing\\results\\summary.json",
+      "all_passed": true,
+      "scope": "historical_reference_not_executed_in_this_rebuild"
+    },
+    "timing_result": {
+      "scope": "historical_reference_not_executed_in_this_rebuild",
+      "all_passed": true
+    },
+    "report_checks_passed": {
+      "path": "E:\\codexproject\\epv32dec12\\r4\\results\\bench\\night_road_next10\\day15_release\\report\\report_fix_checks.json",
+      "all_passed": true,
+      "scope": "historical_reference_not_executed_in_this_rebuild"
+    },
+    "night_sequences_second_review": {
+      "path": "E:\\codexproject\\epv32dec12\\r4\\results\\bench\\night_road_next10\\day15_release\\night_sequences\\review_summary.json",
+      "all_passed": true,
+      "scope": "historical_reference_not_executed_in_this_rebuild"
+    },
+    "night_sequences_independent_frozen": {
+      "path": "E:\\codexproject\\epv32dec12\\r4\\results\\bench\\night_road_next10\\day15_release\\night_sequences\\review_summary.json",
+      "all_passed": true,
+      "scope": "historical_reference_not_executed_in_this_rebuild"
+    },
+    "night_extra_scan_complete": {
+      "path": "E:\\codexproject\\epv32dec12\\r4\\results\\bench\\night_road_next10\\day15_release\\night_sequences_extra\\summary.json",
+      "all_passed": true,
+      "scope": "historical_reference_not_executed_in_this_rebuild"
+    }
+  },
+  "note": "historical_references are not counted as checks executed in this rebuild"
+}
+当前交付包干净重建完成：E:/codexproject/epv32dec12/leg4

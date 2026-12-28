@@ -1,0 +1,42 @@
+{
+  "reference_package": "端侧神经网络加速芯片_高校赛道_首层四乘四复核版_20261206.zip",
+  "reference_directory": "03_实验与结果/results/pynq_z2/image_night12_vrf20_compat_30mhz/",
+  "rows": [
+    {
+      "program": "image.bin",
+      "legacy_bytes": 28496,
+      "formal_bytes": 28496,
+      "identical": true,
+      "received_rebuild_bytes_different": 0
+    },
+    {
+      "program": "image10.bin",
+      "legacy_bytes": 36216,
+      "formal_bytes": 36216,
+      "identical": true,
+      "received_rebuild_bytes_different": 198
+    },
+    {
+      "program": "resident.bin",
+      "legacy_bytes": 23056,
+      "formal_bytes": 23056,
+      "identical": true,
+      "received_rebuild_bytes_different": 198
+    },
+    {
+      "program": "kws.bin",
+      "legacy_bytes": 21644,
+      "formal_bytes": 21644,
+      "identical": true,
+      "received_rebuild_bytes_different": 0
+    },
+    {
+      "program": "kws_events.bin",
+      "legacy_bytes": 25789,
+      "formal_bytes": 25789,
+      "identical": true,
+      "received_rebuild_bytes_different": 0
+    }
+  ],
+  "all_five_identical": true
+}

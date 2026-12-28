@@ -1,0 +1,70 @@
+diff --git a/tools/autotile/codegen.py b/results/bench/night_road_next10/day8_conv2_input_reuse/research_source/tools/autotile/codegen.py
+index bb73e28..5cf8b6a 100644
+--- a/tools/autotile/codegen.py
++++ b/results/bench/night_road_next10/day8_conv2_input_reuse/research_source/tools/autotile/codegen.py
+@@ -131,6 +131,7 @@ class LayerEmitter:
+         # opt-in 4x4 / 6x3 conv2 tiles temporarily widen this emitter to eighteen /
+         # twenty registers (v0..v15/v0..v17 accumulators, then weight, multiplier).
+         self.vrf_words = VRF_WORDS
++        self.spill_allowed = False
+ 
+     def line(self, text: str = "", indent: int = 2) -> None:
+         self.items.append("  " * indent + text)
+@@ -264,7 +265,7 @@ class LayerEmitter:
+         declarations = ["  int8_t at_patch[32] __attribute__((aligned(4)));"]
+         if self.uses_temp:
+             declarations.append("  int8_t at_temp[32] __attribute__((aligned(4)));")
+-        if self.vrf_words in (18, 19, 20):
++        if self.vrf_words in (18, 19, 20) and not self.spill_allowed:
+             # Exact-fill opt-in conv2 tiles need no spill buffer declaration.
+             self.items[0:0] = declarations
+             return
+@@ -624,7 +625,7 @@ class LayerEmitter:
+         layer, item = self.layer, self.item
+         oh, ow = layer.spatial_out
+         bias = None
+-        if reuse_bias and width * height != 16:
++        if reuse_bias and width * height not in (16, 32):
+             if width * height + 3 > VRF_WORDS:
+                 raise ValueError("wide bias reuse needs three pinned registers")
+             bias = self.vreg("bias", VRF_WORDS - 4)
+@@ -653,6 +654,20 @@ class LayerEmitter:
+             # cover it, with all eighteen accumulators live in each tile.
+             self.vrf_words = 20
+             weight, multiplier = self.vreg("w", 18), self.vreg("m", 19)
++        elif width * height == 32:
++            if (layer.name != "conv2" or layer.kind != "conv2d"
++                    or layer.input_shape != (10, 10, 16)
++                    or layer.output_shape != (8, 8, 16)
++                    or layer.kernel != (3, 3) or layer.stride != (1, 1)
++                    or any(a or b for a, b in layer.pads) or not reuse_bias):
++                raise ValueError("conv2 8x4 input/weight reuse requires the 12x12 model and bias reuse")
++            # Thirty-two accumulators do not expand the physical register file.
++            # The allocator spills within nineteen registers; weight, multiplier
++            # and bias stay pinned at v16..v18.
++            self.vrf_words = 19
++            self.spill_allowed = True
++            bias = self.vreg("bias", 18)
++            weight, multiplier = self.vreg("w", 16), self.vreg("m", 17)
+         elif width * height == 16:
+             if (layer.name == "conv1" and layer.kind == "conv2d"
+                     and layer.input_shape == (10, 10, 3)
+@@ -729,7 +744,8 @@ class LayerEmitter:
+         chunks = math.ceil(cin / 4)
+         prefix = ident(self.graph.name)
+         cols = width + kw - 1
+-        accs = [self.vreg("acc", pixel) for pixel in range(width * height)]
++        accs = [self.vreg("acc", None if width * height == 32 else pixel)
++                for pixel in range(width * height)]
+         if prepack_rgb:
+             self.line(f"const uint32_t *tile = packed_rgb + y * {iw} + x;", 4)
+         else:
+@@ -1093,7 +1109,7 @@ def generate_broadcast_relu_c(graph: Graph, plan: dict[str, TileConfig],
+             # accumulators and needs the widened 16-entry vector register file.
+             wide_tile = {"persistent": (6, 1), "two-rows": (3, 2), "three-rows": (2, 3),
+                          "four-rows": (3, 4), "6x2": (6, 2), "four-cols": (4, 3),
+-                         "6x3": (6, 3), "4x4": (4, 4)}[wide_conv2_tile]
++                         "6x3": (6, 3), "4x4": (4, 4), "8x4": (8, 4)}[wide_conv2_tile]
+         elif selected == "wide_rgb" and layer.spatial_out == (10, 10) and wide_conv2_tile != "row":
+             wide_tile = (2, 3)
+         if selections is not None:

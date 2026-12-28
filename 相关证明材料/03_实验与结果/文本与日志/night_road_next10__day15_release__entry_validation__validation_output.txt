@@ -1,0 +1,31 @@
+$ python tools/run_shared_inference.py --overlay-dir results/pynq_z2/image_night12_wbuf36_resident_30mhz --show-config
+Release selection: {"name": "image_night12_wbuf36_resident_30mhz", "overlay_dir": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_resident_30mhz", "input_size": 12, "reference_model": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\image_cifar102_adaptation_20261205\\vehicle_selected", "prefer_resident": true, "image_model": "image10", "configured": true, "reference_size": 12, "bitstream": "results\\pynq_z2\\image_night12_wbuf36_resident_30mhz\\epv32_pynq.bit", "input_layout": "results\\pynq_z2\\image_night12_wbuf36_resident_30mhz\\cifar_input10.txt"}
+exit_code=0
+
+$ python tools/run_shared_inference.py --overlay-dir results/pynq_z2/image_night12_wbuf36_independent_30mhz --show-config
+Release selection: {"name": "image_night12_wbuf36_independent_30mhz", "overlay_dir": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_independent_30mhz", "input_size": 12, "reference_model": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\image_cifar102_adaptation_20261205\\vehicle_selected", "prefer_resident": false, "image_model": "image10", "configured": true, "reference_size": 12, "bitstream": "results\\pynq_z2\\image_night12_wbuf36_independent_30mhz\\epv32_pynq.bit", "input_layout": "results\\pynq_z2\\image_night12_wbuf36_independent_30mhz\\cifar_input10.txt"}
+exit_code=0
+
+$ python tools/run_shared_inference.py --overlay-dir results/pynq_z2/image10_wbuf36_resident_30mhz --show-config
+Release selection: {"name": "image10_wbuf36_resident_30mhz", "overlay_dir": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image10_wbuf36_resident_30mhz", "input_size": 10, "reference_model": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\cifar10x10_20261204", "prefer_resident": true, "image_model": "image10", "configured": true, "reference_size": 10, "bitstream": "results\\pynq_z2\\image10_wbuf36_resident_30mhz\\epv32_pynq.bit", "input_layout": "results\\pynq_z2\\image10_wbuf36_resident_30mhz\\cifar_input10.txt"}
+exit_code=0
+
+$ python tools/run_shared_inference.py --overlay-dir results/pynq_z2/image10_wbuf36_resident_30mhz --road-framing context --show-config
+Release selection: {"name": "image10_wbuf36_resident_30mhz", "overlay_dir": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image10_wbuf36_resident_30mhz", "input_size": 10, "reference_model": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\cifar10x10_20261204", "prefer_resident": true, "image_model": "image10", "configured": true, "reference_size": 10, "bitstream": "results\\pynq_z2\\image10_wbuf36_resident_30mhz\\epv32_pynq.bit", "input_layout": "results\\pynq_z2\\image10_wbuf36_resident_30mhz\\cifar_input10.txt"}
+exit_code=0
+
+$ python tools/run_shared_inference.py --overlay-dir results/pynq_z2/image10_conv1_4x4_30mhz --image-10 --show-config
+Release selection: {"name": "image10_conv1_4x4_30mhz", "overlay_dir": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image10_conv1_4x4_30mhz", "input_size": 10, "reference_model": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\cifar10x10_20261204", "prefer_resident": true, "image_model": "image10", "configured": false, "reference_size": 10, "bitstream": "results\\pynq_z2\\image10_conv1_4x4_30mhz\\epv32_pynq.bit", "input_layout": "results\\pynq_z2\\image10_conv1_4x4_30mhz\\cifar_input10.txt"}
+exit_code=0
+
+$ python tools/run_shared_inference.py --overlay-dir results/pynq_z2/image_night12_conv2_bias_reuse_30mhz --image-10 --show-config
+Release selection: {"name": "image_night12_conv2_bias_reuse_30mhz", "overlay_dir": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_conv2_bias_reuse_30mhz", "input_size": 12, "reference_model": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\image_cifar102_adaptation_20261205\\vehicle_selected", "prefer_resident": true, "image_model": "image10", "configured": false, "reference_size": 12, "bitstream": "results\\pynq_z2\\image_night12_conv2_bias_reuse_30mhz\\epv32_pynq.bit", "input_layout": "results\\pynq_z2\\image_night12_conv2_bias_reuse_30mhz\\cifar_input10.txt"}
+exit_code=0
+
+$ python tools/run_shared_inference.py --overlay-dir results/pynq_z2/image_night12_wbuf36_independent_30mhz --image-model-dir results/bench/image_resolution_20261205/mixed12 --show-config
+Release selection: {"name": "image_night12_wbuf36_independent_30mhz", "overlay_dir": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_independent_30mhz", "input_size": 12, "reference_model": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\image_resolution_20261205\\mixed12", "prefer_resident": false, "image_model": "image10", "configured": true, "reference_size": 12, "bitstream": "results\\pynq_z2\\image_night12_wbuf36_independent_30mhz\\epv32_pynq.bit", "input_layout": "results\\pynq_z2\\image_night12_wbuf36_independent_30mhz\\cifar_input10.txt"}
+exit_code=0
+
+$ python -c "import sys; sys.path.insert(0, 'tools'); sys.path.insert(0, 'demo/pynq_z2'); from release_config import load_release_config; from server import Board; c=load_release_config('results/pynq_z2/image_night12_wbuf36_independent_30mhz'); b=Board('unused','unused','unused',live_image_clock=30,overlay_dir=c['overlay_dir'],prefer_resident=c['prefer_resident']); print('server Board prefer_resident=' + str(b.prefer_resident)); assert b.prefer_resident is False"
+server Board prefer_resident=False
+exit_code=0

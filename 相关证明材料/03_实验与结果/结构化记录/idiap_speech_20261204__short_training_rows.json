@@ -1,0 +1,72 @@
+[
+  {
+    "recording": "IN1008.Array1-01",
+    "short_words": 18,
+    "phase_windows": 90
+  },
+  {
+    "recording": "EN2006a.Array1-01",
+    "short_words": 5,
+    "phase_windows": 25
+  },
+  {
+    "recording": "ES2013d.Array1-01",
+    "short_words": 3,
+    "phase_windows": 15
+  },
+  {
+    "recording": "TS3010d.Array1-01",
+    "short_words": 9,
+    "phase_windows": 45
+  },
+  {
+    "recording": "TS3008d.Array1-01",
+    "short_words": 14,
+    "phase_windows": 70
+  },
+  {
+    "recording": "IS1008d.Array1-01",
+    "short_words": 9,
+    "phase_windows": 45
+  },
+  {
+    "recording": "TS3005d.Array1-01",
+    "short_words": 3,
+    "phase_windows": 15
+  },
+  {
+    "recording": "IN1016.Array1-01",
+    "short_words": 2,
+    "phase_windows": 10
+  },
+  {
+    "recording": "IB4004.Array1-01",
+    "short_words": 5,
+    "phase_windows": 25
+  },
+  {
+    "recording": "IS1000a.Array1-01",
+    "short_words": 9,
+    "phase_windows": 45
+  },
+  {
+    "recording": "IS1000d.Array1-01",
+    "short_words": 24,
+    "phase_windows": 120
+  },
+  {
+    "recording": "IS1008c.Array1-01",
+    "short_words": 1,
+    "phase_windows": 5
+  },
+  {
+    "recording": "TS3008b.Array1-01",
+    "short_words": 12,
+    "phase_windows": 60
+  },
+  {
+    "recording": "TS3010b.Array1-01",
+    "short_words": 8,
+    "phase_windows": 40
+  }
+]

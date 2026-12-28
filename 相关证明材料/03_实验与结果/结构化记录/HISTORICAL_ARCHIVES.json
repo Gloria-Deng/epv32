@@ -1,0 +1,1859 @@
+{
+  "current_tree_head": "d5002e0acede14d3",
+  "entries": [
+    {
+      "cited_by": [
+        "README.md",
+        "参赛项目设计报告.md",
+        "演示脚本与讲稿.md",
+        "附件A_缺陷与门禁台账.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/bench/cifar10_int8.json",
+      "produced_by": "cifar10_net",
+      "reason": "真实数据集口径读数:新鲜度由它自己记的数据集/浮点权重哈希与 torch/numpy 版本保证,增量写入者内容未变时不重写"
+    },
+    {
+      "cited_by": [
+        "附件A_缺陷与门禁台账.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/bench/delivery_completeness_20261206/acceptance_summary.json",
+      "reason": "12 月 6 日交付完备性验收摘要快照,后续已被第 13/14 天现役板端汇总取代",
+      "supersedes": "03_实验与结果/results/bench/night_road_next10/day13_board_validation/board_run_summary.json"
+    },
+    {
+      "cited_by": [
+        "附件A_缺陷与门禁台账.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/bench/image_conv1_4x4_20261206/ab_4x4/ab_metrics.json",
+      "reason": "12 月 6 日 conv1 4x4 A/B 实板对比快照,已被第 13/14 天现役实板验证取代",
+      "supersedes": "03_实验与结果/results/bench/night_road_next10/day13_board_validation/board_run_summary.json"
+    },
+    {
+      "cited_by": [
+        "附件A_缺陷与门禁台账.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/bench/image_conv1_4x4_20261206/byte_check/byte_check.json",
+      "reason": "12 月 6 日 conv1 4x4 字节一致性实测快照,已被第 13/14 天现役实板验证取代",
+      "supersedes": "03_实验与结果/results/bench/night_road_next10/day13_board_validation/board_run_summary.json"
+    },
+    {
+      "cited_by": [
+        "附件A_缺陷与门禁台账.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/bench/image_conv1_4x4_20261206/candidate.json",
+      "reason": "12 月 6 日 conv1 4x4 候选生成与验证快照,已被第 13/14 天现役实板验证取代",
+      "supersedes": "03_实验与结果/results/bench/night_road_next10/day13_board_validation/board_run_summary.json"
+    },
+    {
+      "cited_by": [
+        "附件A_缺陷与门禁台账.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/bench/image_conv1_opt_20261206/adopted_build_rebuild.json",
+      "reason": "12 月 6 日 conv1 4x3 采纳重建比对快照,已被第 13/14 天现役实板验证取代",
+      "supersedes": "03_实验与结果/results/bench/night_road_next10/day13_board_validation/board_run_summary.json"
+    },
+    {
+      "cited_by": [
+        "附件A_缺陷与门禁台账.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/bench/image_conv1_opt_20261206/board_resident_cycle_summary.json",
+      "reason": "12 月 6 日 conv1 4x3 常驻板端周期汇总快照,已被第 13/14 天现役实板验证取代",
+      "supersedes": "03_实验与结果/results/bench/night_road_next10/day13_board_validation/board_run_summary.json"
+    },
+    {
+      "cited_by": [
+        "附件A_缺陷与门禁台账.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/bench/image_conv1_opt_20261206/evidence/byte_check.json",
+      "reason": "12 月 6 日 conv1 4x3 字节一致性证据快照,已被第 13/14 天现役实板验证取代",
+      "supersedes": "03_实验与结果/results/bench/night_road_next10/day13_board_validation/board_run_summary.json"
+    },
+    {
+      "cited_by": [
+        "附件A_缺陷与门禁台账.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/bench/image_conv2_6x2_20261206/adopted_build_rebuild.json",
+      "reason": "12 月 6 日 conv2 bias 复用采纳重建比对快照,已被第 13/14 天现役实板验证取代",
+      "supersedes": "03_实验与结果/results/bench/night_road_next10/day13_board_validation/board_run_summary.json"
+    },
+    {
+      "cited_by": [
+        "附件A_缺陷与门禁台账.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/bench/image_conv2_6x2_20261206/board_cycle_summary.json",
+      "reason": "12 月 6 日 conv2 bias 复用板端周期汇总快照,已被第 13/14 天现役实板验证取代",
+      "supersedes": "03_实验与结果/results/bench/night_road_next10/day13_board_validation/board_run_summary.json"
+    },
+    {
+      "cited_by": [
+        "附件A_缺陷与门禁台账.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/bench/image_conv2_6x2_20261206/board_vehicle333_bias_reuse_compare.json",
+      "reason": "12 月 6 日 333 车目标 bias 复用对比快照,已被第 13/14 天现役实板验证取代",
+      "supersedes": "03_实验与结果/results/bench/night_road_next10/day13_board_validation/board_run_summary.json"
+    },
+    {
+      "cited_by": [
+        "附件A_缺陷与门禁台账.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/bench/image_conv2_6x2_20261206/byte_check_bias_reuse/byte_check.json",
+      "reason": "12 月 6 日 bias 复用字节校验快照,已被第 13/14 天现役实板验证取代",
+      "supersedes": "03_实验与结果/results/bench/night_road_next10/day13_board_validation/board_run_summary.json"
+    },
+    {
+      "cited_by": [
+        "附件A_缺陷与门禁台账.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/bench/image_conv2_vrf18_20261206/board_batch_10x10_compat_standalone_compare.json",
+      "reason": "12 月 6 日 18-VRF 兼容实板批量对比快照,已被第 13/14 天现役实板验证取代",
+      "supersedes": "03_实验与结果/results/bench/night_road_next10/day13_board_validation/board_run_summary.json"
+    },
+    {
+      "cited_by": [
+        "附件A_缺陷与门禁台账.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/bench/image_conv2_vrf18_20261206/board_vehicle333_4x4_compare.json",
+      "reason": "12 月 6 日 18-VRF 333 车目标对比快照,已被第 13/14 天现役实板验证取代",
+      "supersedes": "03_实验与结果/results/bench/night_road_next10/day13_board_validation/board_run_summary.json"
+    },
+    {
+      "cited_by": [
+        "附件A_缺陷与门禁台账.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/bench/image_conv2_vrf18_20261206/byte_check/byte_check.json",
+      "reason": "12 月 6 日 18-VRF 字节一致性校验快照,已被第 13/14 天现役实板验证取代",
+      "supersedes": "03_实验与结果/results/bench/night_road_next10/day13_board_validation/board_run_summary.json"
+    },
+    {
+      "cited_by": [
+        "附件A_缺陷与门禁台账.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/bench/image_conv2_vrf20_20261206/board_batch_12x12_compat_compare.json",
+      "reason": "12 月 6 日 20-VRF 12x12 兼容实板批量对比快照,已被第 13/14 天现役实板验证取代",
+      "supersedes": "03_实验与结果/results/bench/night_road_next10/day13_board_validation/board_run_summary.json"
+    },
+    {
+      "cited_by": [
+        "附件A_缺陷与门禁台账.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/bench/image_conv2_vrf20_20261206/byte_check/byte_check.json",
+      "reason": "12 月 6 日 20-VRF 字节一致性校验快照,已被第 13/14 天现役实板验证取代",
+      "supersedes": "03_实验与结果/results/bench/night_road_next10/day13_board_validation/board_run_summary.json"
+    },
+    {
+      "cited_by": [
+        "附件A_缺陷与门禁台账.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/bench/image_conv2_vrf26_20261206/ab_8x3/ab_metrics.json",
+      "reason": "12 月 6 日 26-VRF 8x3 试探对比快照,已被第 13/14 天现役实板验证取代",
+      "supersedes": "03_实验与结果/results/bench/night_road_next10/day13_board_validation/board_run_summary.json"
+    },
+    {
+      "cited_by": [
+        "附件A_缺陷与门禁台账.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/bench/image_host_prep_20261206/cold_comparison.json",
+      "reason": "12 月 6 日主机图像准备冷对比实测快照,已被第 13/14 天现役实板验证取代",
+      "supersedes": "03_实验与结果/results/bench/night_road_next10/day13_board_validation/board_run_summary.json"
+    },
+    {
+      "cited_by": [
+        "附件A_缺陷与门禁台账.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/bench/image_host_prep_20261206/entry_smoke.json",
+      "produced_by": "03_实验与结果/results/bench/image_host_prep_20261206/test_entry_cache.py",
+      "reason": "12 月 6 日主机入口冒烟实测快照,由 test_entry_cache.py 生成"
+    },
+    {
+      "cited_by": [
+        "附件A_缺陷与门禁台账.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/bench/image_host_prep_20261206/paired_comparison.json",
+      "reason": "12 月 6 日主机图像准备配对实测快照,已被第 13/14 天现役实板验证取代",
+      "supersedes": "03_实验与结果/results/bench/night_road_next10/day13_board_validation/board_run_summary.json"
+    },
+    {
+      "cited_by": [
+        "附件A_缺陷与门禁台账.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/bench/image_host_prep_20261206/task12_cold.json",
+      "reason": "12 月 6 日 Task12 冷对比实测快照,已被第 13/14 天现役实板验证取代",
+      "supersedes": "03_实验与结果/results/bench/night_road_next10/day13_board_validation/board_run_summary.json"
+    },
+    {
+      "cited_by": [
+        "附件A_缺陷与门禁台账.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/bench/image_host_prep_20261206/task12_paired.json",
+      "reason": "12 月 6 日 Task12 配对对比实测快照,已被第 13/14 天现役实板验证取代",
+      "supersedes": "03_实验与结果/results/bench/night_road_next10/day13_board_validation/board_run_summary.json"
+    },
+    {
+      "cited_by": [
+        "附件A_缺陷与门禁台账.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/bench/image_host_prep_20261206/task13_cold_n61.json",
+      "reason": "12 月 6 日 Task13 61 样本冷对比实测快照,已被第 13/14 天现役实板验证取代",
+      "supersedes": "03_实验与结果/results/bench/night_road_next10/day13_board_validation/board_run_summary.json"
+    },
+    {
+      "cited_by": [
+        "附件A_缺陷与门禁台账.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/bench/image_host_prep_20261206/task13_paired.json",
+      "reason": "12 月 6 日 Task13 配对对比实测快照,已被第 13/14 天现役实板验证取代",
+      "supersedes": "03_实验与结果/results/bench/night_road_next10/day13_board_validation/board_run_summary.json"
+    },
+    {
+      "cited_by": [
+        "附件A_缺陷与门禁台账.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/bench/image_host_prep_20261206/validation.json",
+      "produced_by": "03_实验与结果/results/bench/image_host_prep_20261206/validate_host_prep.py",
+      "reason": "12 月 6 日主机图像准备验证汇总,由 validate_host_prep.py 生成"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "90f32e2e57d3c608",
+      "path": "03_实验与结果/results/bench/kws/benchmark.json",
+      "reason": "旧代读数留档;代际由 rtl 指纹判,矩阵不为当前树重取"
+    },
+    {
+      "cited_by": [
+        "README.md",
+        "参赛项目设计报告.md",
+        "附件A_缺陷与门禁台账.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/bench/mem_sensitivity.json",
+      "produced_by": "mem_sensitivity",
+      "reason": "访存敏感性读数:新鲜度由它记的被扫镜像与所引归档哈希保证,由 mem_sensitivity 步骤产出"
+    },
+    {
+      "cited_by": [
+        "附件A_缺陷与门禁台账.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/bench/night_road_next10/day12_conv2_weight_buffer/summary.json",
+      "produced_by": "03_实验与结果/results/bench/night_road_next10/day12_conv2_weight_buffer/make_report.py",
+      "reason": "第 12 天 36 项只读权重缓冲验证汇总,由 make_report.py 产出"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "69bba15e3f58daab",
+      "path": "03_实验与结果/results/bench/night_road_next10/day12_vreq4_relu/production_epv_timeout_8m.json",
+      "reason": "第 12 天超时对比基线归档(带旧代 rtl 指纹);现役生产验证由 day12_vreq4_relu/summary.json 与 production_epv.json 承担"
+    },
+    {
+      "cited_by": [
+        "README.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/bench/night_road_next10/day12_vreq4_relu/summary.json",
+      "produced_by": "03_实验与结果/results/bench/night_road_next10/day12_vreq4_relu/run_vreq4_relu.py",
+      "reason": "第 12 天 20 条扩展指令与 VREQ4.RELU 联合验证汇总,由 run_vreq4_relu.py 产出"
+    },
+    {
+      "cited_by": [
+        "附件A_缺陷与门禁台账.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/bench/night_road_next10/day14_resident_weight_buffer/summary.json",
+      "produced_by": "03_实验与结果/results/bench/night_road_next10/day14_resident_weight_buffer/make_report.py",
+      "reason": "第 14 天常驻只读权重缓冲集成实测汇总,由 make_report.py 产出"
+    },
+    {
+      "cited_by": [
+        "附件A_缺陷与门禁台账.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/bench/night_road_next10/day15_release/joint_measurement/results/summary.json",
+      "produced_by": "03_实验与结果/results/bench/night_road_next10/day15_release/joint_measurement/measure.py",
+      "reason": "第 15 天 12 张 NAT 图三档 180 次连续请求联合实测耗时汇总,由 measure.py 生成"
+    },
+    {
+      "cited_by": [
+        "附件A_缺陷与门禁台账.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/bench/night_road_next10/day15_release/request_optimization/results/output_validation.json",
+      "produced_by": "03_实验与结果/results/bench/night_road_next10/day15_release/request_optimization/validate_outputs.py",
+      "reason": "第 15 天请求协议选框与中文状态一致性核对结果,由 validate_outputs.py 生成"
+    },
+    {
+      "cited_by": [
+        "附件A_缺陷与门禁台账.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/bench/night_road_next10/day15_release/request_optimization/results/paired_analysis.json",
+      "produced_by": "03_实验与结果/results/bench/night_road_next10/day15_release/request_optimization/analyze_requests.py",
+      "reason": "第 15 天逐请求配对与有效框统计读数,由 analyze_requests.py 生成"
+    },
+    {
+      "cited_by": [
+        "附件A_缺陷与门禁台账.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/bench/night_road_next10/day15_release/request_optimization/results/summary.json",
+      "produced_by": "03_实验与结果/results/bench/night_road_next10/day15_release/request_optimization/summarize_performance.py",
+      "reason": "第 15 天多请求与连续不同图实板耗时汇总,由 summarize_performance.py 生成"
+    },
+    {
+      "cited_by": [
+        "附件A_缺陷与门禁台账.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/bench/night_road_next10/day15_release/timing/results/summary.json",
+      "produced_by": "03_实验与结果/results/bench/night_road_next10/day15_release/timing/measure_eight_sources.py",
+      "reason": "第 15 天八来源 23,645 图物理实板周期汇总,由 measure_eight_sources.py 产出"
+    },
+    {
+      "cited_by": [
+        "附件A_缺陷与门禁台账.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/bench/night_road_next10/day18_pipelined_road/summary.json",
+      "produced_by": "02_验证与工具/tools/pipelined_road_runner.py",
+      "reason": "第 18 天 33 帧连续夜间实板双缓冲流水线实测汇总,由 pipelined_road_runner.py 产出"
+    },
+    {
+      "cited_by": [
+        "README.md",
+        "附件A_缺陷与门禁台账.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/bench/nn_ternary.json",
+      "produced_by": "02_验证与工具/tools/autotile/verify_ternary_layer.py",
+      "reason": "EPV.VDOT2T 真权重 BitNet-1.58b 分类头 10k 公测 + Verilator-ISS 锁步 + PYNQ-Z2 实板上硅读数,由 verify_ternary_layer.py 产出"
+    },
+    {
+      "cited_by": [
+        "参赛项目设计报告.md",
+        "附件A_缺陷与门禁台账.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/compliance/rv32mi.json",
+      "produced_by": "rv32mi",
+      "reason": "合规套件读数:本身不记逐文件 rtl 全串,由 rv32mi 步骤产出并随矩阵刷新"
+    },
+    {
+      "cited_by": [
+        "README.md",
+        "参赛项目设计报告.md",
+        "附件A_缺陷与门禁台账.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/compliance/rv32ui.json",
+      "produced_by": "rv32ui",
+      "reason": "合规套件读数:本身不记逐文件 rtl 全串,由 rv32ui 步骤产出并随矩阵刷新"
+    },
+    {
+      "cited_by": [
+        "README.md",
+        "参赛项目设计报告.md",
+        "附件A_缺陷与门禁台账.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/compliance/rv32um.json",
+      "produced_by": "rv32um",
+      "reason": "合规套件读数:本身不记逐文件 rtl 全串,由 rv32um 步骤产出并随矩阵刷新"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/demo/06b_wave_archive.json",
+      "reason": "演示成片相关旧代读数;现役由 03_实验与结果/results/demo/demo_video.json 及其硬指标门承担"
+    },
+    {
+      "cited_by": [
+        "README.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/demo/video_limits.json",
+      "produced_by": "02_验证与工具/tools/check_video_limits.py",
+      "reason": "演示成片相关旧代读数;现役由 03_实验与结果/results/demo/demo_video.json 及其硬指标门承担"
+    },
+    {
+      "cited_by": [
+        "README.md",
+        "附件A_缺陷与门禁台账.md"
+      ],
+      "class": "historical",
+      "generation_head": "69bba15e3f58daab",
+      "path": "03_实验与结果/results/isco_probe/epv.json",
+      "reason": "isco 兼容性探针的旧代读数;探针按一次性运行设计,矩阵不为当前树重跑它"
+    },
+    {
+      "cited_by": [
+        "README.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/iss/selftest.json",
+      "produced_by": "iss_selftest",
+      "reason": "ISS 自测读数:记 ISS 源文件哈希头,由 iss_selftest 步骤产出并随矩阵刷新"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "67b751f6dc2d9224",
+      "path": "03_实验与结果/results/opt/autotile/cifar_sim.json",
+      "reason": "优化轮的旧代审计/分析读数留档;代际由 rtl 指纹判,矩阵不为当前树重取"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "67b751f6dc2d9224",
+      "path": "03_实验与结果/results/opt/autotile/kws_sim.json",
+      "reason": "优化轮的旧代审计/分析读数留档;代际由 rtl 指纹判,矩阵不为当前树重取"
+    },
+    {
+      "cited_by": [
+        "README.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/opt/autotile/tflite_bridge_report.json",
+      "produced_by": "02_验证与工具/tools/autotile/tflite_bridge.py",
+      "reason": "tflite2epv 端到端微编译链 4 子图 11 样本 0 溢出 0 失配黄金 ISS 验证报告,由 tflite_bridge.py 产出"
+    },
+    {
+      "cited_by": [
+        "附件A_缺陷与门禁台账.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/opt/autotile/tflm_compat.json",
+      "produced_by": "02_验证与工具/tools/autotile/verify_tflm_compat.py",
+      "reason": "第 18 天 TFLite-Micro 逐通道量化参数零失配 ISS 验证读数,由 verify_tflm_compat.py 产出"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": null,
+      "path": "03_实验与结果/results/opt/baseline.json",
+      "reason": "优化轮的旧代审计/分析读数留档;代际由 rtl 指纹判,矩阵不为当前树重取"
+    },
+    {
+      "cited_by": [
+        "README.md"
+      ],
+      "class": "historical",
+      "generation_head": null,
+      "path": "03_实验与结果/results/opt/baseline_v2.json",
+      "reason": "优化轮的旧代审计/分析读数留档;代际由 rtl 指纹判,矩阵不为当前树重取"
+    },
+    {
+      "cited_by": [
+        "附件A_缺陷与门禁台账.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/opt/dse/simulation.json",
+      "produced_by": "02_验证与工具/tools/run_dse.py",
+      "reason": "保存 A16 等内存与处理器配置的仿真结果，由 02_验证与工具/tools/run_dse.py 生成"
+    },
+    {
+      "cited_by": [
+        "README.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/opt/full_prompt_audit.json",
+      "produced_by": "02_验证与工具/tools/verify_full_prompt.py",
+      "reason": "优化轮的旧代审计/分析读数留档;代际由 rtl 指纹判,矩阵不为当前树重取"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "35d69448e77517bf",
+      "path": "03_实验与结果/results/opt/kernel/ablation.json",
+      "reason": "优化轮的旧代审计/分析读数留档;代际由 rtl 指纹判,矩阵不为当前树重取"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "35d69448e77517bf",
+      "path": "03_实验与结果/results/opt/kernel/runs/control16.json",
+      "reason": "kernel 枚举某一臂的旧代运行读数;汇总由 03_实验与结果/results/opt/kernel/summary.json 承担,这份是逐臂过程证据"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "35d69448e77517bf",
+      "path": "03_实验与结果/results/opt/kernel/runs/dot4_nhwc.json",
+      "reason": "kernel 枚举某一臂的旧代运行读数;汇总由 03_实验与结果/results/opt/kernel/summary.json 承担,这份是逐臂过程证据"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "35d69448e77517bf",
+      "path": "03_实验与结果/results/opt/kernel/runs/dot4_oc_major.json",
+      "reason": "kernel 枚举某一臂的旧代运行读数;汇总由 03_实验与结果/results/opt/kernel/summary.json 承担,这份是逐臂过程证据"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "35d69448e77517bf",
+      "path": "03_实验与结果/results/opt/kernel/runs/dot4_ws_x4.json",
+      "reason": "kernel 枚举某一臂的旧代运行读数;汇总由 03_实验与结果/results/opt/kernel/summary.json 承担,这份是逐臂过程证据"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "35d69448e77517bf",
+      "path": "03_实验与结果/results/opt/kernel/runs/dot8_nhwc.json",
+      "reason": "kernel 枚举某一臂的旧代运行读数;汇总由 03_实验与结果/results/opt/kernel/summary.json 承担,这份是逐臂过程证据"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "35d69448e77517bf",
+      "path": "03_实验与结果/results/opt/kernel/runs/vmac_bcast16.json",
+      "reason": "kernel 枚举某一臂的旧代运行读数;汇总由 03_实验与结果/results/opt/kernel/summary.json 承担,这份是逐臂过程证据"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "35d69448e77517bf",
+      "path": "03_实验与结果/results/opt/kernel/runs/vmac_bcast16_pad16.json",
+      "reason": "kernel 枚举某一臂的旧代运行读数;汇总由 03_实验与结果/results/opt/kernel/summary.json 承担,这份是逐臂过程证据"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "35d69448e77517bf",
+      "path": "03_实验与结果/results/opt/kernel/runs/vmac_bcast16_tail.json",
+      "reason": "kernel 枚举某一臂的旧代运行读数;汇总由 03_实验与结果/results/opt/kernel/summary.json 承担,这份是逐臂过程证据"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "35d69448e77517bf",
+      "path": "03_实验与结果/results/opt/kernel/runs/vmac_bcast4.json",
+      "reason": "kernel 枚举某一臂的旧代运行读数;汇总由 03_实验与结果/results/opt/kernel/summary.json 承担,这份是逐臂过程证据"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "35d69448e77517bf",
+      "path": "03_实验与结果/results/opt/kernel/runs/vmac_bcast8.json",
+      "reason": "kernel 枚举某一臂的旧代运行读数;汇总由 03_实验与结果/results/opt/kernel/summary.json 承担,这份是逐臂过程证据"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "35d69448e77517bf",
+      "path": "03_实验与结果/results/opt/kernel/runs/vmac_joint_space_channel.json",
+      "reason": "kernel 枚举某一臂的旧代运行读数;汇总由 03_实验与结果/results/opt/kernel/summary.json 承担,这份是逐臂过程证据"
+    },
+    {
+      "cited_by": [
+        "附件A_缺陷与门禁台账.md"
+      ],
+      "class": "historical",
+      "generation_head": "35d69448e77517bf",
+      "path": "03_实验与结果/results/opt/kernel/summary.json",
+      "reason": "优化轮的旧代审计/分析读数留档;代际由 rtl 指纹判,矩阵不为当前树重取"
+    },
+    {
+      "cited_by": [
+        "附件A_缺陷与门禁台账.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/opt/verify/formal_summary.json",
+      "produced_by": "02_验证与工具/flow/run_epv_formal.py",
+      "reason": "优化轮的旧代审计/分析读数留档;代际由 rtl 指纹判,矩阵不为当前树重取"
+    },
+    {
+      "cited_by": [
+        "README.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/ppt/verify.json",
+      "produced_by": "ppt",
+      "reason": "PPT 回读校验产物:由 ppt 步骤产出"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/rand_trace/prefix_divzero_summary.json",
+      "reason": "rand_trace 除零那一格的 A/B 判决件：反例臂把 muldiv.v 退回旧行为，所以它记的指纹属改前那一代；现役随机流结论由 03_实验与结果/results/rand_trace/summary.json 承担"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "67b751f6dc2d9224",
+      "path": "03_实验与结果/results/sim/autotile_cifar_compare_autotile.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "67b751f6dc2d9224",
+      "path": "03_实验与结果/results/sim/autotile_kws_bench_autotile.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/chainab__00_isco.json",
+      "reason": "09-26 链式 A/B（一次改动多臂对照）留下的逐发读数，由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "f960d9faeca19b53",
+      "path": "03_实验与结果/results/sim/conv2_check_new.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "f960d9faeca19b53",
+      "path": "03_实验与结果/results/sim/conv2_check_old.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "69bba15e3f58daab",
+      "path": "03_实验与结果/results/sim/epv_bisect_epvisco.json",
+      "reason": "EPV 二分定位过程的历史读数;定位完成后这一臂不再进矩阵,是过程证据不是结论"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/epv_bisect_wave.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "ddaf07aeddfddfb1",
+      "path": "03_实验与结果/results/sim/epv_bisect_wave2.json",
+      "reason": "EPV 二分定位的第二发波形;定位完成后不再复跑,留档只为那条分叉可回看"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "ddaf07aeddfddfb1",
+      "path": "03_实验与结果/results/sim/epv_bisect_wavegen.json",
+      "reason": "EPV 二分定位的波形生成件,一次性过程产物,矩阵不复跑"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "69bba15e3f58daab",
+      "path": "03_实验与结果/results/sim/epv_directed_epvisco.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "0b85b7b8b45a3560",
+      "path": "03_实验与结果/results/sim/epv_fallback_dbg.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "0b85b7b8b45a3560",
+      "path": "03_实验与结果/results/sim/epv_fallback_dbg2.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "0b85b7b8b45a3560",
+      "path": "03_实验与结果/results/sim/epv_fallback_dbg3.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "0b85b7b8b45a3560",
+      "path": "03_实验与结果/results/sim/epv_fallback_dbg4.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "0b85b7b8b45a3560",
+      "path": "03_实验与结果/results/sim/epv_fallback_dbg5.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "0b85b7b8b45a3560",
+      "path": "03_实验与结果/results/sim/epv_fallback_native.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "0b85b7b8b45a3560",
+      "path": "03_实验与结果/results/sim/epv_fallback_noepv.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "69bba15e3f58daab",
+      "path": "03_实验与结果/results/sim/epv_mem_traps_epvisco.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "69bba15e3f58daab",
+      "path": "03_实验与结果/results/sim/epv_selftest_epvisco.json",
+      "reason": "自测程序在 isco 上的旧代读数;现役自测走另一臂,这份只作历史对照"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/epv_selftest_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "56938e1be6a4f8e3",
+      "path": "03_实验与结果/results/sim/epv_selftest_memsync0.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "47ed2b99597cd1f9",
+      "path": "03_实验与结果/results/sim/epv_selftest_postgen.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "0b85b7b8b45a3560",
+      "path": "03_实验与结果/results/sim/epv_selftest_randcheck.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "89156bdd79bf4345",
+      "path": "03_实验与结果/results/sim/epv_vmac4s_selftest.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "69bba15e3f58daab",
+      "path": "03_实验与结果/results/sim/epv_vmac4s_selftest_epvisco.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "69bba15e3f58daab",
+      "path": "03_实验与结果/results/sim/epv_vrf18_selftest.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "69bba15e3f58daab",
+      "path": "03_实验与结果/results/sim/epv_vrf20_selftest.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "90f32e2e57d3c608",
+      "path": "03_实验与结果/results/sim/hi_test.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "35d69448e77517bf",
+      "path": "03_实验与结果/results/sim/kernel_control16.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "35d69448e77517bf",
+      "path": "03_实验与结果/results/sim/kernel_dot4_nhwc.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "35d69448e77517bf",
+      "path": "03_实验与结果/results/sim/kernel_dot4_oc_major.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "35d69448e77517bf",
+      "path": "03_实验与结果/results/sim/kernel_dot4_ws_x4.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "35d69448e77517bf",
+      "path": "03_实验与结果/results/sim/kernel_dot8_nhwc.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "35d69448e77517bf",
+      "path": "03_实验与结果/results/sim/kernel_vmac_bcast16.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "35d69448e77517bf",
+      "path": "03_实验与结果/results/sim/kernel_vmac_bcast16_pad16.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "35d69448e77517bf",
+      "path": "03_实验与结果/results/sim/kernel_vmac_bcast16_tail.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "35d69448e77517bf",
+      "path": "03_实验与结果/results/sim/kernel_vmac_bcast4.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "35d69448e77517bf",
+      "path": "03_实验与结果/results/sim/kernel_vmac_bcast8.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "35d69448e77517bf",
+      "path": "03_实验与结果/results/sim/kernel_vmac_joint_space_channel.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "90f32e2e57d3c608",
+      "path": "03_实验与结果/results/sim/kws_bench_kws.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/minimal__repro_isco.json",
+      "reason": "09-26 最小复现程序的一发读数（定位过程证据，不是结论），由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代"
+    },
+    {
+      "cited_by": [
+        "README.md",
+        "附件A_缺陷与门禁台账.md"
+      ],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/misalign_bisect.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "69bba15e3f58daab",
+      "path": "03_实验与结果/results/sim/nn_bench_epvisco.json",
+      "reason": "bench 在 isco 平台上的旧代读数;同一网络的现役结论由 03_实验与结果/results/bench/nn_bench.json 承担"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/nn_bench_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "90f32e2e57d3c608",
+      "path": "03_实验与结果/results/sim/nn_cifar_bcast16.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "69bba15e3f58daab",
+      "path": "03_实验与结果/results/sim/nn_net_epvisco.json",
+      "reason": "合成网络在 isco 平台上的旧代读数;现役结论由 03_实验与结果/results/bench/nn_net.json 承担"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/rem2__c00.json",
+      "reason": "09-26 rem 除零那一格的 A/B 逐发读数（反例臂把 REM 退回返回 |被除数|），由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/rem2__c01.json",
+      "reason": "09-26 rem 除零那一格的 A/B 逐发读数（反例臂把 REM 退回返回 |被除数|），由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/rem2__c02.json",
+      "reason": "09-26 rem 除零那一格的 A/B 逐发读数（反例臂把 REM 退回返回 |被除数|），由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/rem2__c03.json",
+      "reason": "09-26 rem 除零那一格的 A/B 逐发读数（反例臂把 REM 退回返回 |被除数|），由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/rem2__c04.json",
+      "reason": "09-26 rem 除零那一格的 A/B 逐发读数（反例臂把 REM 退回返回 |被除数|），由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/rem2__c05.json",
+      "reason": "09-26 rem 除零那一格的 A/B 逐发读数（反例臂把 REM 退回返回 |被除数|），由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/rem2__c06.json",
+      "reason": "09-26 rem 除零那一格的 A/B 逐发读数（反例臂把 REM 退回返回 |被除数|），由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/rem2__c07.json",
+      "reason": "09-26 rem 除零那一格的 A/B 逐发读数（反例臂把 REM 退回返回 |被除数|），由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/rem2__c08.json",
+      "reason": "09-26 rem 除零那一格的 A/B 逐发读数（反例臂把 REM 退回返回 |被除数|），由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/rem2__c09.json",
+      "reason": "09-26 rem 除零那一格的 A/B 逐发读数（反例臂把 REM 退回返回 |被除数|），由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/rem2__c10.json",
+      "reason": "09-26 rem 除零那一格的 A/B 逐发读数（反例臂把 REM 退回返回 |被除数|），由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/rem2__c11.json",
+      "reason": "09-26 rem 除零那一格的 A/B 逐发读数（反例臂把 REM 退回返回 |被除数|），由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/rem2__c12.json",
+      "reason": "09-26 rem 除零那一格的 A/B 逐发读数（反例臂把 REM 退回返回 |被除数|），由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32mi__breakpoint_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32mi__csr_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32mi__illegal_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32mi__instret_overflow_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32mi__lh-misaligned_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32mi__lw-misaligned_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32mi__ma_addr_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32mi__ma_fetch_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32mi__mcsr_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32mi__pmpaddr_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32mi__sbreak_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32mi__scall_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32mi__sh-misaligned_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32mi__shamt_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32mi__sw-misaligned_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32mi__zicntr_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32ui__add_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c535522de96aa8d5",
+      "path": "03_实验与结果/results/sim/rv32ui__add_memsync0.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "47ed2b99597cd1f9",
+      "path": "03_实验与结果/results/sim/rv32ui__add_postgen.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32ui__addi_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32ui__and_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c535522de96aa8d5",
+      "path": "03_实验与结果/results/sim/rv32ui__and_memsync0.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32ui__andi_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32ui__auipc_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32ui__beq_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "56938e1be6a4f8e3",
+      "path": "03_实验与结果/results/sim/rv32ui__beq_memsync0.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32ui__bge_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32ui__bgeu_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32ui__blt_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32ui__bltu_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32ui__bne_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32ui__fence_i_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32ui__jal_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "56938e1be6a4f8e3",
+      "path": "03_实验与结果/results/sim/rv32ui__jal_memsync0.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "47ed2b99597cd1f9",
+      "path": "03_实验与结果/results/sim/rv32ui__jal_postgen.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32ui__jalr_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32ui__lb_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "56938e1be6a4f8e3",
+      "path": "03_实验与结果/results/sim/rv32ui__lb_memsync0.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32ui__lbu_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32ui__ld_st_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32ui__lh_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32ui__lhu_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32ui__lui_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32ui__lw_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32ui__ma_data_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32ui__or_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32ui__ori_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32ui__sb_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "56938e1be6a4f8e3",
+      "path": "03_实验与结果/results/sim/rv32ui__sb_memsync0.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "47ed2b99597cd1f9",
+      "path": "03_实验与结果/results/sim/rv32ui__sb_postgen.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32ui__sh_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32ui__simple_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32ui__sll_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32ui__slli_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32ui__slt_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32ui__slti_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32ui__sltiu_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32ui__sltu_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32ui__sra_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32ui__srai_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32ui__srl_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32ui__srli_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32ui__st_ld_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32ui__sub_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32ui__sw_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "56938e1be6a4f8e3",
+      "path": "03_实验与结果/results/sim/rv32ui__sw_memsync0.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32ui__xor_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32ui__xori_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32um__div_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32um__divu_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32um__mul_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32um__mulh_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32um__mulhsu_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32um__mulhu_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32um__rem_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/rv32um__remu_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/shrink__0001_isco.json",
+      "reason": "09-26 那轮缩例探针（把复现程序逐条删到最小）的逐发读数，由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代。矩阵不为当前树重跑这些探针，现役结论由同名的无 tag 归档承担"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/shrink__0002_isco.json",
+      "reason": "09-26 那轮缩例探针（把复现程序逐条删到最小）的逐发读数，由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代。矩阵不为当前树重跑这些探针，现役结论由同名的无 tag 归档承担"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/shrink__0003_isco.json",
+      "reason": "09-26 那轮缩例探针（把复现程序逐条删到最小）的逐发读数，由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代。矩阵不为当前树重跑这些探针，现役结论由同名的无 tag 归档承担"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/shrink__0004_isco.json",
+      "reason": "09-26 那轮缩例探针（把复现程序逐条删到最小）的逐发读数，由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代。矩阵不为当前树重跑这些探针，现役结论由同名的无 tag 归档承担"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/shrink__0005_isco.json",
+      "reason": "09-26 那轮缩例探针（把复现程序逐条删到最小）的逐发读数，由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代。矩阵不为当前树重跑这些探针，现役结论由同名的无 tag 归档承担"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/shrink__0006_isco.json",
+      "reason": "09-26 那轮缩例探针（把复现程序逐条删到最小）的逐发读数，由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代。矩阵不为当前树重跑这些探针，现役结论由同名的无 tag 归档承担"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/shrink__0007_isco.json",
+      "reason": "09-26 那轮缩例探针（把复现程序逐条删到最小）的逐发读数，由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代。矩阵不为当前树重跑这些探针，现役结论由同名的无 tag 归档承担"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/shrink__0008_isco.json",
+      "reason": "09-26 那轮缩例探针（把复现程序逐条删到最小）的逐发读数，由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代。矩阵不为当前树重跑这些探针，现役结论由同名的无 tag 归档承担"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/shrink__0009_isco.json",
+      "reason": "09-26 那轮缩例探针（把复现程序逐条删到最小）的逐发读数，由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代。矩阵不为当前树重跑这些探针，现役结论由同名的无 tag 归档承担"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/shrink__0010_isco.json",
+      "reason": "09-26 那轮缩例探针（把复现程序逐条删到最小）的逐发读数，由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代。矩阵不为当前树重跑这些探针，现役结论由同名的无 tag 归档承担"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/shrink__0011_isco.json",
+      "reason": "09-26 那轮缩例探针（把复现程序逐条删到最小）的逐发读数，由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代。矩阵不为当前树重跑这些探针，现役结论由同名的无 tag 归档承担"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/shrink__0012_isco.json",
+      "reason": "09-26 那轮缩例探针（把复现程序逐条删到最小）的逐发读数，由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代。矩阵不为当前树重跑这些探针，现役结论由同名的无 tag 归档承担"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/shrink__0013_isco.json",
+      "reason": "09-26 那轮缩例探针（把复现程序逐条删到最小）的逐发读数，由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代。矩阵不为当前树重跑这些探针，现役结论由同名的无 tag 归档承担"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/shrink__0014_isco.json",
+      "reason": "09-26 那轮缩例探针（把复现程序逐条删到最小）的逐发读数，由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代。矩阵不为当前树重跑这些探针，现役结论由同名的无 tag 归档承担"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/shrink__0015_isco.json",
+      "reason": "09-26 那轮缩例探针（把复现程序逐条删到最小）的逐发读数，由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代。矩阵不为当前树重跑这些探针，现役结论由同名的无 tag 归档承担"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/shrink__0016_isco.json",
+      "reason": "09-26 那轮缩例探针（把复现程序逐条删到最小）的逐发读数，由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代。矩阵不为当前树重跑这些探针，现役结论由同名的无 tag 归档承担"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/shrink__0017_isco.json",
+      "reason": "09-26 那轮缩例探针（把复现程序逐条删到最小）的逐发读数，由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代。矩阵不为当前树重跑这些探针，现役结论由同名的无 tag 归档承担"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/shrink__0018_isco.json",
+      "reason": "09-26 那轮缩例探针（把复现程序逐条删到最小）的逐发读数，由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代。矩阵不为当前树重跑这些探针，现役结论由同名的无 tag 归档承担"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/shrink__0019_isco.json",
+      "reason": "09-26 那轮缩例探针（把复现程序逐条删到最小）的逐发读数，由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代。矩阵不为当前树重跑这些探针，现役结论由同名的无 tag 归档承担"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/shrink__0020_isco.json",
+      "reason": "09-26 那轮缩例探针（把复现程序逐条删到最小）的逐发读数，由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代。矩阵不为当前树重跑这些探针，现役结论由同名的无 tag 归档承担"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/shrink__0021_isco.json",
+      "reason": "09-26 那轮缩例探针（把复现程序逐条删到最小）的逐发读数，由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代。矩阵不为当前树重跑这些探针，现役结论由同名的无 tag 归档承担"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/shrink__0022_isco.json",
+      "reason": "09-26 那轮缩例探针（把复现程序逐条删到最小）的逐发读数，由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代。矩阵不为当前树重跑这些探针，现役结论由同名的无 tag 归档承担"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/shrink__0023_isco.json",
+      "reason": "09-26 那轮缩例探针（把复现程序逐条删到最小）的逐发读数，由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代。矩阵不为当前树重跑这些探针，现役结论由同名的无 tag 归档承担"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/shrink__0024_isco.json",
+      "reason": "09-26 那轮缩例探针（把复现程序逐条删到最小）的逐发读数，由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代。矩阵不为当前树重跑这些探针，现役结论由同名的无 tag 归档承担"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/shrink__0025_isco.json",
+      "reason": "09-26 那轮缩例探针（把复现程序逐条删到最小）的逐发读数，由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代。矩阵不为当前树重跑这些探针，现役结论由同名的无 tag 归档承担"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/shrink__0026_isco.json",
+      "reason": "09-26 那轮缩例探针（把复现程序逐条删到最小）的逐发读数，由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代。矩阵不为当前树重跑这些探针，现役结论由同名的无 tag 归档承担"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/shrink__0027_isco.json",
+      "reason": "09-26 那轮缩例探针（把复现程序逐条删到最小）的逐发读数，由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代。矩阵不为当前树重跑这些探针，现役结论由同名的无 tag 归档承担"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/shrink__0028_isco.json",
+      "reason": "09-26 那轮缩例探针（把复现程序逐条删到最小）的逐发读数，由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代。矩阵不为当前树重跑这些探针，现役结论由同名的无 tag 归档承担"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/shrink__0029_isco.json",
+      "reason": "09-26 那轮缩例探针（把复现程序逐条删到最小）的逐发读数，由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代。矩阵不为当前树重跑这些探针，现役结论由同名的无 tag 归档承担"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/shrink__0030_isco.json",
+      "reason": "09-26 那轮缩例探针（把复现程序逐条删到最小）的逐发读数，由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代。矩阵不为当前树重跑这些探针，现役结论由同名的无 tag 归档承担"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/signab__00_isco.json",
+      "reason": "09-26 有符号除法 A/B 两臂的逐发读数（把商与余数的符号处理退回旧行为那一臂），由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/signab__01_isco.json",
+      "reason": "09-26 有符号除法 A/B 两臂的逐发读数（把商与余数的符号处理退回旧行为那一臂），由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/signab__02_isco.json",
+      "reason": "09-26 有符号除法 A/B 两臂的逐发读数（把商与余数的符号处理退回旧行为那一臂），由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/signab__03_isco.json",
+      "reason": "09-26 有符号除法 A/B 两臂的逐发读数（把商与余数的符号处理退回旧行为那一臂），由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/signab__04_isco.json",
+      "reason": "09-26 有符号除法 A/B 两臂的逐发读数（把商与余数的符号处理退回旧行为那一臂），由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/signab__05_isco.json",
+      "reason": "09-26 有符号除法 A/B 两臂的逐发读数（把商与余数的符号处理退回旧行为那一臂），由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/signab__06_isco.json",
+      "reason": "09-26 有符号除法 A/B 两臂的逐发读数（把商与余数的符号处理退回旧行为那一臂），由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "6192d45d963ea0f3",
+      "path": "03_实验与结果/results/sim/signab__07_isco.json",
+      "reason": "09-26 有符号除法 A/B 两臂的逐发读数（把商与余数的符号处理退回旧行为那一臂），由 02_验证与工具/flow/rt.py bench --tag 产出；与当前树唯一的差是本轮改掉的 01_设计源码/rtl/epv32_muldiv.v，故属旧代"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "69bba15e3f58daab",
+      "path": "03_实验与结果/results/sim/tmac_directed_epvisco.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [],
+      "class": "historical",
+      "generation_head": "c89ed138b7066f33",
+      "path": "03_实验与结果/results/sim/tmac_directed_mainmerge.json",
+      "reason": "旧代逐用例仿真读数留档(带它当时的 rtl 指纹);同代现役读数由矩阵重跑的 03_实验与结果/results/sim/ 无后缀归档或 bench/ 承担,这份只作历史对照与追溯"
+    },
+    {
+      "cited_by": [
+        "README.md",
+        "附件A_缺陷与门禁台账.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/word_limits.json",
+      "produced_by": "word_gate",
+      "reason": "字数上限台账:由 check_word_limits 从赛题原文现读,由 word_gate 步骤产出"
+    },
+    {
+      "cited_by": [
+        "README.md",
+        "附件A_缺陷与门禁台账.md"
+      ],
+      "class": "unsigned",
+      "path": "03_实验与结果/results/word_style.json",
+      "produced_by": "word_gate",
+      "reason": "字数口径读数:由字数门现算,增量写入时内容未变就不重写,故不按每代刷新读它"
+    }
+  ],
+  "note": "03_实验与结果/results/ 归档的读数类别登记表。historical=旧代取到、矩阵不为当前树重取；unsigned=不记逐文件 rtl 全串、新鲜度由别的键或别的步骤保证。类别/代前缀/produced_by 一律由 02_验证与工具/tools/historical_archives.py 现填并复核，不要手改本文件。",
+  "schema": "epv32.historical_archives.v1"
+}

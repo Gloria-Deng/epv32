@@ -1,0 +1,16 @@
+source_hz=48000 channels=2 bytes_per_sample=3 duration_s=12.373
+reader=whole windows=46 elapsed_s=0.986 peak_traced_mib=39.653
+source_hz=48000 channels=2 bytes_per_sample=3 duration_s=12.373
+reader=stream windows=46 elapsed_s=0.930 peak_traced_mib=3.938
+source_hz=48000 channels=2 bytes_per_sample=3 duration_s=12.373
+equal_pcm_samples=197968 equal_windows=46 single_file_features=equal
+reader=compare windows=46 elapsed_s=2.937 peak_traced_mib=39.653
+source_hz=48000 channels=2 bytes_per_sample=3 duration_s=60.373
+reader=whole windows=238 elapsed_s=9.024 peak_traced_mib=193.461
+source_hz=48000 channels=2 bytes_per_sample=3 duration_s=60.373
+reader=stream windows=238 elapsed_s=4.660 peak_traced_mib=3.938
+source_hz=48000 channels=2 bytes_per_sample=3 duration_s=60.373
+equal_pcm_samples=965968 equal_windows=238 single_file_features=equal
+reader=compare windows=238 elapsed_s=13.945 peak_traced_mib=193.461
+source_hz=48000 channels=2 bytes_per_sample=3 duration_s=120.373
+reader=stream windows=478 elapsed_s=10.033 peak_traced_mib=3.938

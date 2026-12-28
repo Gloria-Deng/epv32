@@ -1,0 +1,18 @@
+mode,photo,label,cycles,scores
+context_cpu,c9197398-2fea0795.jpg,truck,50172,-16 18 -42 -21 -42 -31 -22 -48 4 31
+context_cpu,20180807145028_camera_frontcenter_000028147.png,truck,50174,-13 3 -41 -28 -28 -33 -50 -29 -21 12
+context_cpu,3826.jpg,truck,50174,10 10 -38 -35 -28 -46 -60 -23 -9 13
+context_cpu,c3436372-eb18934d.jpg,truck,50172,9 19 -31 -25 -45 -35 -42 -41 12 22
+context_cpu,00067504.jpg,cat,50178,-38 -22 -10 -9 -13 -15 -40 -21 -42 -30
+context_gpu,c9197398-2fea0795.jpg,truck,50172,-16 18 -42 -21 -42 -31 -22 -48 4 31
+context_gpu,20180807145028_camera_frontcenter_000028147.png,truck,50174,-13 3 -41 -28 -28 -33 -50 -29 -21 12
+context_gpu,3826.jpg,truck,50174,10 10 -38 -35 -28 -46 -60 -23 -9 13
+context_gpu,c3436372-eb18934d.jpg,truck,50172,9 19 -31 -25 -45 -35 -42 -41 12 22
+context_gpu,00067504.jpg,cat,50178,-38 -22 -10 -9 -13 -15 -40 -21 -42 -30
+cpu_tight,c9197398-2fea0795.jpg,truck,50172,-14 11 -23 -14 -48 -28 -23 -65 -2 28
+gpu_tight,c9197398-2fea0795.jpg,truck,50172,-14 11 -23 -14 -48 -28 -23 -65 -2 28
+cpu_tight,20180807145028_camera_frontcenter_000028147.png,automobile,50180,-8 3 -30 -22 -18 -36 -41 -35 -22 1
+gpu_tight,20180807145028_camera_frontcenter_000028147.png,automobile,50180,-8 3 -30 -22 -18 -36 -42 -35 -22 1
+default,deer_test26.png,deer,33712,-44 -47 -13 1 19 -10 -1 2 -56 -29
+default,004ae714_nohash_0.wav,yes,39196,-9 -8 0 -4 -14 -17 -5 -8 -9 2 -19 -3
+default,deer_test26.png,deer,33712,-44 -47 -13 1 19 -10 -1 2 -56 -29

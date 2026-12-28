@@ -1,0 +1,112 @@
+source,label,old_prediction,new_prediction,images
+CIFAR-10,airplane,frog,cat,1
+CIFAR-10,bird,dog,cat,1
+CIFAR-10,bird,dog,frog,1
+CIFAR-10,bird,horse,dog,1
+CIFAR-10,cat,cat,dog,2
+CIFAR-10,cat,dog,frog,3
+CIFAR-10,cat,frog,cat,3
+CIFAR-10,deer,cat,dog,2
+CIFAR-10,deer,dog,frog,1
+CIFAR-10,deer,frog,cat,1
+CIFAR-10,dog,cat,dog,1
+CIFAR-10,dog,dog,cat,4
+CIFAR-10,dog,dog,frog,5
+CIFAR-10,dog,horse,dog,2
+CIFAR-10,frog,dog,frog,1
+CIFAR-10,frog,frog,cat,1
+CIFAR-10,ship,dog,frog,1
+CIFAR-10.1,cat,dog,frog,1
+CIFAR-10.1,cat,frog,cat,1
+CIFAR-10.1,dog,dog,frog,1
+CIFAR-10.1,dog,frog,cat,2
+CIFAR-10.1,dog,horse,dog,1
+CIFAR-10.1,horse,horse,dog,1
+CIFAR-10.2,cat,cat,dog,1
+CIFAR-10.2,cat,cat,frog,1
+CIFAR-10.2,cat,dog,frog,1
+CIFAR-10.2,dog,dog,frog,1
+CIFAR-10.2,dog,horse,dog,1
+CIFAR-10.2,frog,frog,cat,1
+CIFAR-10.2,horse,horse,dog,3
+STL-10,bird,dog,cat,1
+STL-10,bird,dog,frog,3
+STL-10,bird,frog,cat,1
+STL-10,cat,cat,dog,2
+STL-10,cat,dog,cat,1
+STL-10,cat,dog,frog,3
+STL-10,deer,dog,frog,1
+STL-10,dog,cat,dog,1
+STL-10,dog,horse,dog,4
+STL-10,horse,cat,frog,1
+STL-10,horse,horse,dog,1
+COCO,cat,cat,dog,1
+COCO,cat,dog,frog,1
+COCO,dog,dog,cat,1
+Open Images test,cat,dog,cat,1
+Open Images test,dog,dog,frog,1
+Open Images validation,cat,dog,cat,1
+Open Images validation,dog,cat,dog,1
+CINIC-10 test ImageNet,cat,dog,frog,1
+CINIC-10 test ImageNet,cat,horse,dog,1
+CINIC-10 test ImageNet,deer,frog,cat,1
+CINIC-10 validation ImageNet,bird,frog,cat,1
+CINIC-10 validation ImageNet,cat,dog,frog,1
+CINIC-10 validation ImageNet,cat,frog,cat,1
+CINIC-10 validation ImageNet,horse,dog,cat,1
+Oxford-IIIT Pet,cat,dog,cat,1
+Oxford-IIIT Pet,cat,horse,dog,1
+Oxford-IIIT Pet,dog,dog,frog,2
+Oxford-IIIT Pet,dog,frog,cat,1
+Oxford-IIIT Pet,dog,horse,dog,2
+New VOC2007 test crops,cat,dog,cat,2
+New VOC2007 test crops,dog,horse,dog,2
+New CINIC-10 train ImageNet,cat,frog,cat,1
+New CINIC-10 train ImageNet,dog,dog,cat,2
+New CINIC-10 train ImageNet,horse,horse,dog,1
+CIFARNet holdout,automobile,dog,frog,1
+CIFARNet holdout,bird,cat,dog,1
+CIFARNet holdout,bird,dog,cat,1
+CIFARNet holdout,bird,dog,frog,1
+CIFARNet holdout,cat,cat,frog,1
+CIFARNet holdout,cat,dog,cat,2
+CIFARNet holdout,cat,frog,cat,1
+CIFARNet holdout,deer,cat,dog,1
+CIFARNet holdout,dog,cat,dog,1
+CIFARNet holdout,dog,dog,frog,3
+CIFARNet holdout,dog,horse,dog,1
+CIFARNet holdout,frog,dog,frog,1
+CIFARNet holdout,frog,frog,cat,2
+CIFARNet holdout,horse,dog,frog,2
+CIFARNet holdout,horse,horse,dog,4
+CIFARNet holdout,truck,horse,dog,1
+ImageNetV2 matched-frequency,dog,frog,cat,1
+All images,airplane,frog,cat,1
+All images,automobile,dog,frog,1
+All images,bird,cat,dog,1
+All images,bird,dog,cat,3
+All images,bird,dog,frog,5
+All images,bird,frog,cat,2
+All images,bird,horse,dog,1
+All images,cat,cat,dog,6
+All images,cat,cat,frog,2
+All images,cat,dog,cat,8
+All images,cat,dog,frog,11
+All images,cat,frog,cat,7
+All images,cat,horse,dog,2
+All images,deer,cat,dog,3
+All images,deer,dog,frog,2
+All images,deer,frog,cat,2
+All images,dog,cat,dog,4
+All images,dog,dog,cat,7
+All images,dog,dog,frog,13
+All images,dog,frog,cat,4
+All images,dog,horse,dog,13
+All images,frog,dog,frog,2
+All images,frog,frog,cat,4
+All images,horse,cat,frog,1
+All images,horse,dog,cat,1
+All images,horse,dog,frog,2
+All images,horse,horse,dog,10
+All images,ship,dog,frog,1
+All images,truck,horse,dog,1

@@ -1,0 +1,3 @@
+mode,inputs,score_vectors_equal,before_conv1_cycles,after_conv1_cycles,minimum_saved_conv1_cycles,maximum_saved_conv1_cycles,before_conv2_cycles,after_conv2_cycles,minimum_saved_conv2_cycles,maximum_saved_conv2_cycles,before_pool_fc_cycles,after_pool_fc_cycles,minimum_saved_pool_fc_cycles,maximum_saved_pool_fc_cycles,before_image_cycles,after_image_cycles,minimum_saved_image_cycles,maximum_saved_image_cycles
+road,3761,3761,16305,16305,0,0,28521,28521,0,0,3859,3820,39,39,49117.6655,49078.6655,39,39
+aerial,933,933,16305,16305,0,0,28521,28521,0,0,3859,3820,39,39,49117.3226,49078.3226,39,39

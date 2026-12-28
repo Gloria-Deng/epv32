@@ -1,0 +1,13 @@
+source,split,date,class,total,ten_class,old_pair,frozen_readout
+mio,train,unknown,car,432,34,229,312
+mio,train,unknown,truck,432,10,288,352
+mio,dev,unknown,car,54,2,30,35
+mio,dev,unknown,truck,54,3,35,42
+traffic,train,20231026,car,32,0,11,31
+traffic,train,20231026,truck,9,0,5,9
+traffic,train,20231029,car,63,0,39,58
+traffic,train,20231029,truck,34,0,30,33
+traffic,dev,20231027,car,10,0,0,8
+traffic,dev,20231027,truck,5,0,5,1
+traffic,dev,20231101,car,34,0,14,26
+traffic,dev,20231101,truck,25,0,16,13

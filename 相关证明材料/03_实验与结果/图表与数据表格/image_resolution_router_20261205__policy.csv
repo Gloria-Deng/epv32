@@ -1,0 +1,2 @@
+model,reward,candidates,correct,cars,trucks,mean_locate_ms,p95_locate_ms,photos_ordinary,photos_224,photos_288,photos_352,photos_416
+hidden_241,0.17,ordinary 224 288 352,132,65,67,12.2137,30.9253,91,58,45,3,43

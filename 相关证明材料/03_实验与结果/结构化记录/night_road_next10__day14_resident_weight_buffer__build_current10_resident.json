@@ -1,0 +1,29 @@
+{
+  "status": "built",
+  "target": "current10_resident",
+  "ranges": [
+    {
+      "base": "0x80002BAC",
+      "end_exclusive": "0x800034AC",
+      "bytes": 2304
+    },
+    {
+      "base": "0x800034BC",
+      "end_exclusive": "0x80003DBC",
+      "bytes": 2304
+    }
+  ],
+  "design": "shared",
+  "clock_period_ns": 33.0,
+  "wns_ns": 1.627,
+  "whs_ns": 0.075,
+  "max_frequency_mhz": 31.874541803461575,
+  "slice_luts": 14801,
+  "slice_registers": 5702,
+  "block_ram_tiles": 13,
+  "lut_as_distributed_ram": 260,
+  "resident_bytes": 23068,
+  "resident_sha256": "cc7913dca2ae60bda36c66dcf8a054e4ff1cb59c5d2ce743dbc4d558bbb02e14",
+  "bit_sha256": "e33cc68e5a1f1025610161c8e2695903e020c1530aec77bdfb24095914fc6d1c",
+  "work": "E:\\codexproject\\day14_resident_weight_buffer\\vivado_current10_resident"
+}

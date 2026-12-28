@@ -1,0 +1,2 @@
+RESULTS 13123 19123 3847 3420861719 3367549388 9505 4097 0 36504 3473431 4291559398 4290379724 4291362744 2424865 weight_words=2304 weight_events=576 weight_lvb_issues=576 bias_lvb_issues=4 multiplier_lvb_issues=4
+D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\results\bench\conv2_4x4_bias_reuse_20261206\ab\conv2_bias_reuse_bench.v:101: $finish called at 514630000 (1ps)

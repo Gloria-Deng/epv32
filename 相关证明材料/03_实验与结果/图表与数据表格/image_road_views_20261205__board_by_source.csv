@@ -1,0 +1,181 @@
+source,category,model,view,images,ordinary_correct,correct,gained,lost,truck_as_car,car_as_truck,cycles_mean,cycles_p95,conv2_mean
+FishEye8K,all,default,ordinary,105,0,0,0,0,1,2,33713.733,33718.0,16385
+FishEye8K,all,default,center_zoom,105,0,0,0,0,0,0,33713.105,33714.0,16385
+FishEye8K,all,default,detail_crop,105,0,5,5,0,0,16,33711.752,33714.0,16385
+FishEye8K,all,default,label_crop,105,0,6,6,0,1,0,33714.971,33718.0,16385
+FishEye8K,all,outdoor,ordinary,105,13,13,0,0,3,0,50177.314,50182.0,29579
+FishEye8K,all,outdoor,center_zoom,105,13,0,0,13,0,0,50176.933,50180.0,29579
+FishEye8K,all,outdoor,detail_crop,105,13,4,4,13,0,8,50174.571,50178.0,29579
+FishEye8K,all,outdoor,label_crop,105,13,6,6,13,3,4,50177.676,50182.0,29579
+FishEye8K,all,road_trained,ordinary,105,19,19,0,0,5,0,50176.895,50180.0,29579
+FishEye8K,all,road_trained,center_zoom,105,19,0,0,19,0,0,50177.124,50180.0,29579
+FishEye8K,all,road_trained,detail_crop,105,19,5,4,18,0,14,50174.495,50178.0,29579
+FishEye8K,all,road_trained,label_crop,105,19,12,10,17,5,8,50177.314,50182.0,29579
+FishEye8K,all,road_retained,ordinary,105,18,18,0,0,6,0,50177.314,50182.0,29579
+FishEye8K,all,road_retained,center_zoom,105,18,1,1,18,1,1,50176.552,50180.0,29579
+FishEye8K,all,road_retained,detail_crop,105,18,6,6,18,0,18,50174.171,50178.0,29579
+FishEye8K,all,road_retained,label_crop,105,18,15,11,14,5,7,50177.371,50182.0,29579
+FishEye8K,all,cifar102,ordinary,105,6,6,0,0,1,3,50176.057,50180.0,29579
+FishEye8K,all,cifar102,center_zoom,105,6,0,0,6,0,0,50174.743,50177.6,29579
+FishEye8K,all,cifar102,detail_crop,105,6,5,5,6,0,20,50173.714,50178.0,29579
+FishEye8K,all,cifar102,label_crop,105,6,4,3,5,2,2,50177.067,50181.6,29579
+FishEye8K,automobile,default,ordinary,80,0,0,0,0,0,2,33713.675,33718.0,16385
+FishEye8K,automobile,default,center_zoom,80,0,0,0,0,0,0,33712.875,33714.0,16385
+FishEye8K,automobile,default,detail_crop,80,0,1,1,0,0,16,33711.65,33714.1,16385
+FishEye8K,automobile,default,label_crop,80,0,6,6,0,0,0,33715.275,33718.1,16385
+FishEye8K,automobile,outdoor,ordinary,80,13,13,0,0,0,0,50177.125,50182.0,29579
+FishEye8K,automobile,outdoor,center_zoom,80,13,0,0,13,0,0,50176.75,50180.0,29579
+FishEye8K,automobile,outdoor,detail_crop,80,13,1,1,13,0,8,50174.35,50178.0,29579
+FishEye8K,automobile,outdoor,label_crop,80,13,6,6,13,0,4,50177.7,50182.0,29579
+FishEye8K,automobile,road_trained,ordinary,80,18,18,0,0,0,0,50176.725,50180.0,29579
+FishEye8K,automobile,road_trained,center_zoom,80,18,0,0,18,0,0,50177,50180.0,29579
+FishEye8K,automobile,road_trained,detail_crop,80,18,1,1,18,0,14,50174.2,50178.0,29579
+FishEye8K,automobile,road_trained,label_crop,80,18,12,10,16,0,8,50177.4,50182.0,29579
+FishEye8K,automobile,road_retained,ordinary,80,18,18,0,0,0,0,50177.175,50182.0,29579
+FishEye8K,automobile,road_retained,center_zoom,80,18,1,1,18,0,1,50176.5,50180.0,29579
+FishEye8K,automobile,road_retained,detail_crop,80,18,2,2,18,0,18,50173.825,50178.0,29579
+FishEye8K,automobile,road_retained,label_crop,80,18,14,10,14,0,7,50177.55,50182.0,29579
+FishEye8K,automobile,cifar102,ordinary,80,3,3,0,0,0,3,50176.1,50180.0,29579
+FishEye8K,automobile,cifar102,center_zoom,80,3,0,0,3,0,0,50174.55,50176.1,29579
+FishEye8K,automobile,cifar102,detail_crop,80,3,1,1,3,0,20,50173.4,50178.0,29579
+FishEye8K,automobile,cifar102,label_crop,80,3,4,3,2,0,2,50177.225,50182.0,29579
+FishEye8K,truck,default,ordinary,25,0,0,0,0,1,0,33713.92,33718.0,16385
+FishEye8K,truck,default,center_zoom,25,0,0,0,0,0,0,33713.84,33715.6,16385
+FishEye8K,truck,default,detail_crop,25,0,4,4,0,0,0,33712.08,33714.0,16385
+FishEye8K,truck,default,label_crop,25,0,0,0,0,1,0,33714,33718.0,16385
+FishEye8K,truck,outdoor,ordinary,25,0,0,0,0,3,0,50177.92,50180.0,29579
+FishEye8K,truck,outdoor,center_zoom,25,0,0,0,0,0,0,50177.52,50178.0,29579
+FishEye8K,truck,outdoor,detail_crop,25,0,3,3,0,0,0,50175.28,50178.0,29579
+FishEye8K,truck,outdoor,label_crop,25,0,0,0,0,3,0,50177.6,50182.0,29579
+FishEye8K,truck,road_trained,ordinary,25,1,1,0,0,5,0,50177.44,50178.0,29579
+FishEye8K,truck,road_trained,center_zoom,25,1,0,0,1,0,0,50177.52,50180.0,29579
+FishEye8K,truck,road_trained,detail_crop,25,1,4,3,0,0,0,50175.44,50178.0,29579
+FishEye8K,truck,road_trained,label_crop,25,1,0,0,1,5,0,50177.04,50180.0,29579
+FishEye8K,truck,road_retained,ordinary,25,0,0,0,0,6,0,50177.76,50181.2,29579
+FishEye8K,truck,road_retained,center_zoom,25,0,0,0,0,1,0,50176.72,50180.0,29579
+FishEye8K,truck,road_retained,detail_crop,25,0,4,4,0,0,0,50175.28,50178.0,29579
+FishEye8K,truck,road_retained,label_crop,25,0,1,1,0,5,0,50176.8,50180.0,29579
+FishEye8K,truck,cifar102,ordinary,25,3,3,0,0,1,0,50175.92,50180.0,29579
+FishEye8K,truck,cifar102,center_zoom,25,3,0,0,3,0,0,50175.36,50177.6,29579
+FishEye8K,truck,cifar102,detail_crop,25,3,4,4,3,0,0,50174.72,50177.6,29579
+FishEye8K,truck,cifar102,label_crop,25,3,0,0,3,2,0,50176.56,50180.0,29579
+VisDrone,all,default,ordinary,111,4,4,0,0,1,2,33714,33718.0,16385
+VisDrone,all,default,center_zoom,111,4,1,0,3,1,0,33714.432,33718.0,16385
+VisDrone,all,default,detail_crop,111,4,3,2,3,0,1,33714.847,33718.0,16385
+VisDrone,all,default,label_crop,111,4,10,9,3,2,0,33715.64,33718.0,16385
+VisDrone,all,outdoor,ordinary,111,3,3,0,0,2,4,50176.559,50180.0,29579
+VisDrone,all,outdoor,center_zoom,111,3,1,1,3,1,1,50177.315,50180.0,29579
+VisDrone,all,outdoor,detail_crop,111,3,6,6,3,3,4,50177.063,50180.0,29579
+VisDrone,all,outdoor,label_crop,111,3,7,6,2,2,2,50177.622,50180.0,29579
+VisDrone,all,road_trained,ordinary,111,5,5,0,0,3,7,50176.378,50180.0,29579
+VisDrone,all,road_trained,center_zoom,111,5,3,0,2,3,3,50177.135,50180.0,29579
+VisDrone,all,road_trained,detail_crop,111,5,9,7,3,6,4,50177.189,50180.0,29579
+VisDrone,all,road_trained,label_crop,111,5,13,12,4,3,3,50177.766,50181.0,29579
+VisDrone,all,road_retained,ordinary,111,5,5,0,0,4,4,50176.613,50180.0,29579
+VisDrone,all,road_retained,center_zoom,111,5,2,0,3,3,3,50177.495,50180.0,29579
+VisDrone,all,road_retained,detail_crop,111,5,8,6,3,7,4,50177.387,50182.0,29579
+VisDrone,all,road_retained,label_crop,111,5,13,13,5,4,3,50177.784,50181.0,29579
+VisDrone,all,cifar102,ordinary,111,2,2,0,0,1,4,50176.27,50180.0,29579
+VisDrone,all,cifar102,center_zoom,111,2,5,4,1,1,2,50176.739,50180.0,29579
+VisDrone,all,cifar102,detail_crop,111,2,3,2,1,4,3,50176.811,50180.0,29579
+VisDrone,all,cifar102,label_crop,111,2,9,9,2,2,2,50177.802,50180.0,29579
+VisDrone,automobile,default,ordinary,80,3,3,0,0,0,2,33713.825,33716.1,16385
+VisDrone,automobile,default,center_zoom,80,3,1,0,2,0,0,33714.35,33718.0,16385
+VisDrone,automobile,default,detail_crop,80,3,3,2,2,0,1,33714.875,33718.0,16385
+VisDrone,automobile,default,label_crop,80,3,9,8,2,0,0,33715.825,33718.1,16385
+VisDrone,automobile,outdoor,ordinary,80,1,1,0,0,0,4,50176.3,50180.0,29579
+VisDrone,automobile,outdoor,center_zoom,80,1,1,1,1,0,1,50177.2,50180.0,29579
+VisDrone,automobile,outdoor,detail_crop,80,1,4,4,1,0,4,50176.775,50180.0,29579
+VisDrone,automobile,outdoor,label_crop,80,1,7,6,0,0,2,50177.45,50180.1,29579
+VisDrone,automobile,road_trained,ordinary,80,3,3,0,0,0,7,50175.975,50180.0,29579
+VisDrone,automobile,road_trained,center_zoom,80,3,2,0,1,0,3,50177.125,50180.0,29579
+VisDrone,automobile,road_trained,detail_crop,80,3,7,5,1,0,4,50176.95,50180.1,29579
+VisDrone,automobile,road_trained,label_crop,80,3,12,11,2,0,3,50177.675,50182.0,29579
+VisDrone,automobile,road_retained,ordinary,80,3,3,0,0,0,4,50176.325,50180.0,29579
+VisDrone,automobile,road_retained,center_zoom,80,3,2,0,1,0,3,50177.375,50180.1,29579
+VisDrone,automobile,road_retained,detail_crop,80,3,7,5,1,0,4,50177,50182.0,29579
+VisDrone,automobile,road_retained,label_crop,80,3,12,12,3,0,3,50177.675,50182.0,29579
+VisDrone,automobile,cifar102,ordinary,80,2,2,0,0,0,4,50175.925,50180.0,29579
+VisDrone,automobile,cifar102,center_zoom,80,2,5,4,1,0,2,50176.65,50180.0,29579
+VisDrone,automobile,cifar102,detail_crop,80,2,3,2,1,0,3,50176.825,50180.0,29579
+VisDrone,automobile,cifar102,label_crop,80,2,8,8,2,0,2,50177.975,50180.1,29579
+VisDrone,truck,default,ordinary,31,1,1,0,0,1,0,33714.452,33718.0,16385
+VisDrone,truck,default,center_zoom,31,1,0,0,1,1,0,33714.645,33718.0,16385
+VisDrone,truck,default,detail_crop,31,1,0,0,1,0,0,33714.774,33718.0,16385
+VisDrone,truck,default,label_crop,31,1,1,1,1,2,0,33715.161,33718.0,16385
+VisDrone,truck,outdoor,ordinary,31,2,2,0,0,2,0,50177.226,50180.0,29579
+VisDrone,truck,outdoor,center_zoom,31,2,0,0,2,1,0,50177.613,50180.0,29579
+VisDrone,truck,outdoor,detail_crop,31,2,2,2,2,3,0,50177.806,50181.0,29579
+VisDrone,truck,outdoor,label_crop,31,2,0,0,2,2,0,50178.065,50180.0,29579
+VisDrone,truck,road_trained,ordinary,31,2,2,0,0,3,0,50177.419,50180.0,29579
+VisDrone,truck,road_trained,center_zoom,31,2,1,0,1,3,0,50177.161,50180.0,29579
+VisDrone,truck,road_trained,detail_crop,31,2,2,2,2,6,0,50177.806,50180.0,29579
+VisDrone,truck,road_trained,label_crop,31,2,1,1,2,3,0,50178,50180.0,29579
+VisDrone,truck,road_retained,ordinary,31,2,2,0,0,4,0,50177.355,50180.0,29579
+VisDrone,truck,road_retained,center_zoom,31,2,0,0,2,3,0,50177.806,50180.0,29579
+VisDrone,truck,road_retained,detail_crop,31,2,1,1,2,7,0,50178.387,50182.0,29579
+VisDrone,truck,road_retained,label_crop,31,2,1,1,2,4,0,50178.065,50180.0,29579
+VisDrone,truck,cifar102,ordinary,31,0,0,0,0,1,0,50177.161,50180.0,29579
+VisDrone,truck,cifar102,center_zoom,31,0,0,0,0,1,0,50176.968,50180.0,29579
+VisDrone,truck,cifar102,detail_crop,31,0,0,0,0,4,0,50176.774,50181.0,29579
+VisDrone,truck,cifar102,label_crop,31,0,1,1,0,2,0,50177.355,50180.0,29579
+VisDrone validation,all,default,ordinary,184,4,4,0,0,2,2,33714.337,33716.0,16385
+VisDrone validation,all,default,center_zoom,184,4,4,2,2,0,1,33714.163,33718.0,16385
+VisDrone validation,all,default,detail_crop,184,4,6,3,1,0,6,33714.478,33718.0,16385
+VisDrone validation,all,default,label_crop,184,4,23,23,4,4,5,33716.13,33720.0,16385
+VisDrone validation,all,outdoor,ordinary,184,5,5,0,0,2,2,50177.098,50180.0,29579
+VisDrone validation,all,outdoor,center_zoom,184,5,1,1,5,0,2,50177.37,50180.0,29579
+VisDrone validation,all,outdoor,detail_crop,184,5,5,2,2,2,5,50177.13,50180.0,29579
+VisDrone validation,all,outdoor,label_crop,184,5,20,20,5,2,6,50177.554,50180.0,29579
+VisDrone validation,all,road_trained,ordinary,184,11,11,0,0,4,6,50176.989,50180.0,29579
+VisDrone validation,all,road_trained,center_zoom,184,11,5,3,9,1,5,50177.283,50180.0,29579
+VisDrone validation,all,road_trained,detail_crop,184,11,13,6,4,3,10,50177.098,50180.0,29579
+VisDrone validation,all,road_trained,label_crop,184,11,28,26,9,2,12,50177.674,50182.0,29579
+VisDrone validation,all,road_retained,ordinary,184,10,10,0,0,4,7,50176.87,50180.0,29579
+VisDrone validation,all,road_retained,center_zoom,184,10,3,1,8,4,3,50177.543,50180.0,29579
+VisDrone validation,all,road_retained,detail_crop,184,10,12,6,4,3,9,50177.152,50180.0,29579
+VisDrone validation,all,road_retained,label_crop,184,10,34,33,9,4,8,50177.815,50182.0,29579
+VisDrone validation,all,cifar102,ordinary,184,8,8,0,0,1,11,50176,50180.0,29579
+VisDrone validation,all,cifar102,center_zoom,184,8,4,2,6,0,2,50176.511,50180.0,29579
+VisDrone validation,all,cifar102,detail_crop,184,8,9,5,4,2,11,50176.283,50180.0,29579
+VisDrone validation,all,cifar102,label_crop,184,8,26,24,6,3,4,50178.076,50180.0,29579
+VisDrone validation,automobile,default,ordinary,164,1,1,0,0,0,2,33714.305,33716.0,16385
+VisDrone validation,automobile,default,center_zoom,164,1,0,0,1,0,1,33714.28,33718.0,16385
+VisDrone validation,automobile,default,detail_crop,164,1,3,2,0,0,6,33714.549,33718.0,16385
+VisDrone validation,automobile,default,label_crop,164,1,22,22,1,0,5,33716.207,33719.7,16385
+VisDrone validation,automobile,outdoor,ordinary,164,5,5,0,0,0,2,50177.049,50180.0,29579
+VisDrone validation,automobile,outdoor,center_zoom,164,5,1,1,5,0,2,50177.378,50180.0,29579
+VisDrone validation,automobile,outdoor,detail_crop,164,5,5,2,2,0,5,50177.171,50180.0,29579
+VisDrone validation,automobile,outdoor,label_crop,164,5,16,16,5,0,6,50177.744,50181.7,29579
+VisDrone validation,automobile,road_trained,ordinary,164,10,10,0,0,0,6,50176.951,50180.0,29579
+VisDrone validation,automobile,road_trained,center_zoom,164,10,2,0,8,0,5,50177.305,50180.0,29579
+VisDrone validation,automobile,road_trained,detail_crop,164,10,13,6,3,0,10,50177.073,50180.0,29579
+VisDrone validation,automobile,road_trained,label_crop,164,10,24,22,8,0,12,50177.915,50182.0,29579
+VisDrone validation,automobile,road_retained,ordinary,164,9,9,0,0,0,7,50176.817,50180.0,29579
+VisDrone validation,automobile,road_retained,center_zoom,164,9,2,0,7,0,3,50177.524,50180.0,29579
+VisDrone validation,automobile,road_retained,detail_crop,164,9,12,6,3,0,9,50177.11,50180.0,29579
+VisDrone validation,automobile,road_retained,label_crop,164,9,30,29,8,0,8,50178.024,50182.0,29579
+VisDrone validation,automobile,cifar102,ordinary,164,3,3,0,0,0,11,50176.012,50180.0,29579
+VisDrone validation,automobile,cifar102,center_zoom,164,3,1,1,3,0,2,50176.585,50180.0,29579
+VisDrone validation,automobile,cifar102,detail_crop,164,3,8,5,0,0,11,50176.28,50180.0,29579
+VisDrone validation,automobile,cifar102,label_crop,164,3,24,23,2,0,4,50178.317,50181.7,29579
+VisDrone validation,truck,default,ordinary,20,3,3,0,0,2,0,33714.6,33718.0,16385
+VisDrone validation,truck,default,center_zoom,20,3,4,2,1,0,0,33713.2,33716.0,16385
+VisDrone validation,truck,default,detail_crop,20,3,3,1,1,0,0,33713.9,33718.1,16385
+VisDrone validation,truck,default,label_crop,20,3,1,1,3,4,0,33715.5,33720.0,16385
+VisDrone validation,truck,outdoor,ordinary,20,0,0,0,0,2,0,50177.5,50182.0,29579
+VisDrone validation,truck,outdoor,center_zoom,20,0,0,0,0,0,0,50177.3,50180.1,29579
+VisDrone validation,truck,outdoor,detail_crop,20,0,0,0,0,2,0,50176.8,50180.0,29579
+VisDrone validation,truck,outdoor,label_crop,20,0,4,4,0,2,0,50176,50180.0,29579
+VisDrone validation,truck,road_trained,ordinary,20,1,1,0,0,4,0,50177.3,50182.0,29579
+VisDrone validation,truck,road_trained,center_zoom,20,1,3,3,1,1,0,50177.1,50182.0,29579
+VisDrone validation,truck,road_trained,detail_crop,20,1,0,0,1,3,0,50177.3,50180.0,29579
+VisDrone validation,truck,road_trained,label_crop,20,1,4,4,1,2,0,50175.7,50180.0,29579
+VisDrone validation,truck,road_retained,ordinary,20,1,1,0,0,4,0,50177.3,50180.1,29579
+VisDrone validation,truck,road_retained,center_zoom,20,1,1,1,1,4,0,50177.7,50182.0,29579
+VisDrone validation,truck,road_retained,detail_crop,20,1,0,0,1,3,0,50177.5,50180.0,29579
+VisDrone validation,truck,road_retained,label_crop,20,1,4,4,1,4,0,50176.1,50180.1,29579
+VisDrone validation,truck,cifar102,ordinary,20,5,5,0,0,1,0,50175.9,50180.1,29579
+VisDrone validation,truck,cifar102,center_zoom,20,5,3,1,3,0,0,50175.9,50180.0,29579
+VisDrone validation,truck,cifar102,detail_crop,20,5,1,0,4,2,0,50176.3,50180.1,29579
+VisDrone validation,truck,cifar102,label_crop,20,5,2,1,4,3,0,50176.1,50180.0,29579

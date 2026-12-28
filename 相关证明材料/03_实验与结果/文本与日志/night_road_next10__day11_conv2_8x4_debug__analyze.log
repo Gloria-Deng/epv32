@@ -1,0 +1,29 @@
+{
+  "trace_events_checked": 576,
+  "first_input_mismatch": null,
+  "first_mac_arithmetic_mismatch": null,
+  "first_state_divergence": {
+    "16": {
+      "q": 1,
+      "tap": 0,
+      "channel": 0,
+      "pc": "80001fa4",
+      "actual_old": 1944,
+      "expected_old": 3491
+    },
+    "31": {
+      "q": 1,
+      "tap": 0,
+      "channel": 0,
+      "pc": "80002094",
+      "actual_old": -22298619,
+      "expected_old": 1944
+    }
+  },
+  "p16_inherited_p31_q0_final": {
+    "p16_actual_old": 1944,
+    "p31_q0_final": 1944,
+    "equal": true
+  },
+  "conclusion": "The static allocator models one pass through the q loop but not its back edge. At q=1 tap=0, p16 is used from v15 although v15 physically holds p31 from the previous q. The generated SVB(v16,224) before the weight reload overwrites p31's slot14 with the weight vector. Inputs and VMAC arithmetic are correct; the first error is loop-carried register/spill state."
+}

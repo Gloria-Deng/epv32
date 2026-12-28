@@ -1,0 +1,12 @@
+Batch 1
+layout=frication_fast hop_ms=250 input_ms=1000 method=reference batch=1 windows=512 compared_bytes=16384 fft_frames=15360 band_reductions=61440 total_ms=4783.3354 first_ms=12.4788 warm_mean_ms=9.3363 warm_median_ms=9.2184 warm_p95_ms=10.1018
+layout=frication_fast hop_ms=250 input_ms=1000 method=stream batch=1 windows=512 compared_bytes=16384 fft_frames=15360 band_reductions=61440 total_ms=4635.0668 first_ms=11.2790 warm_mean_ms=9.0485 warm_median_ms=9.0087 warm_p95_ms=9.5419
+Batch 2
+layout=frication_fast hop_ms=250 input_ms=1000 method=reference batch=1 windows=512 compared_bytes=16384 fft_frames=15360 band_reductions=61440 total_ms=4748.1400 first_ms=12.5459 warm_mean_ms=9.2673 warm_median_ms=9.2120 warm_p95_ms=9.4490
+layout=frication_fast hop_ms=250 input_ms=1000 method=stream batch=2 windows=512 compared_bytes=16384 fft_frames=15360 band_reductions=61440 total_ms=4472.7959 first_ms=11.3349 warm_mean_ms=8.7308 warm_median_ms=8.6990 warm_p95_ms=9.0983
+Batch 4
+layout=frication_fast hop_ms=250 input_ms=1000 method=reference batch=1 windows=512 compared_bytes=16384 fft_frames=15360 band_reductions=61440 total_ms=4756.0947 first_ms=12.3535 warm_mean_ms=9.2833 warm_median_ms=9.2524 warm_p95_ms=9.5520
+layout=frication_fast hop_ms=250 input_ms=1000 method=stream batch=4 windows=512 compared_bytes=16384 fft_frames=15360 band_reductions=61440 total_ms=4122.7835 first_ms=11.2704 warm_mean_ms=8.0460 warm_median_ms=8.0190 warm_p95_ms=8.2180
+Batch 8
+layout=frication_fast hop_ms=250 input_ms=1000 method=reference batch=1 windows=512 compared_bytes=16384 fft_frames=15360 band_reductions=61440 total_ms=4761.0477 first_ms=12.3724 warm_mean_ms=9.2929 warm_median_ms=9.2439 warm_p95_ms=9.3921
+layout=frication_fast hop_ms=250 input_ms=1000 method=stream batch=8 windows=512 compared_bytes=16384 fft_frames=15360 band_reductions=61440 total_ms=4012.9955 first_ms=11.3453 warm_mean_ms=7.8310 warm_median_ms=7.8047 warm_p95_ms=7.9770

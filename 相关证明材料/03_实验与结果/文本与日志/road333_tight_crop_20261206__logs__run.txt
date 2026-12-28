@@ -1,0 +1,119 @@
+prepared 1/241 frames
+prepared 40/241 frames
+prepared 80/241 frames
+prepared 120/241 frames
+prepared 160/241 frames
+prepared 200/241 frames
+prepared 240/241 frames
+classified exact_bbox: 15/333
+classified pixel_training_1p24: 27/333
+classified aerial_region: 28/333
+{
+  "variants": {
+    "exact_bbox": {
+      "correct": 15,
+      "total": 333,
+      "accuracy": 0.04504505,
+      "correct_by_source": {
+        "mio": 15
+      },
+      "correct_by_class": {
+        "truck": 6,
+        "automobile": 9
+      },
+      "correct_by_daynight": {
+        "unknown": 15
+      },
+      "car_as_truck": 11,
+      "truck_as_car": 18,
+      "other_eight": 289
+    },
+    "pixel_training_1p24": {
+      "correct": 27,
+      "total": 333,
+      "accuracy": 0.08108108,
+      "correct_by_source": {
+        "mio": 24,
+        "traffic": 3
+      },
+      "correct_by_class": {
+        "truck": 8,
+        "automobile": 19
+      },
+      "correct_by_daynight": {
+        "unknown": 24,
+        "night": 3
+      },
+      "car_as_truck": 7,
+      "truck_as_car": 10,
+      "other_eight": 289
+    },
+    "aerial_region": {
+      "correct": 28,
+      "total": 333,
+      "accuracy": 0.08408408,
+      "correct_by_source": {
+        "mio": 18,
+        "traffic": 10
+      },
+      "correct_by_class": {
+        "truck": 15,
+        "automobile": 13
+      },
+      "correct_by_daynight": {
+        "unknown": 18,
+        "night": 10
+      },
+      "car_as_truck": 5,
+      "truck_as_car": 13,
+      "other_eight": 287
+    }
+  },
+  "controls": {
+    "archived_correct": 13,
+    "training_marked_correct": 28,
+    "auto_correct_by_class_name": 15,
+    "auto_correct_and_selected": 9,
+    "auto_correct_not_selected": 6
+  },
+  "transitions": {
+    "exact_vs_aerial": {
+      "both_correct": 5,
+      "exact_only": 10,
+      "aerial_only": 23,
+      "both_wrong": 295
+    },
+    "exact_vs_pixel_training": {
+      "both_correct": 5,
+      "exact_only": 10,
+      "pixel_training_only": 22,
+      "both_wrong": 296
+    }
+  },
+  "comparisons": {
+    "exact_bbox_vs_aerial_region": {
+      "rgb_equal_targets": 0,
+      "int8_equal_targets": 0,
+      "score_equal_targets": 0,
+      "prediction_equal_targets": 107,
+      "max_abs_int8_difference": 232,
+      "max_abs_score_difference": 94
+    },
+    "exact_bbox_vs_pixel_training_1p24": {
+      "rgb_equal_targets": 0,
+      "int8_equal_targets": 0,
+      "score_equal_targets": 0,
+      "prediction_equal_targets": 123,
+      "max_abs_int8_difference": 231,
+      "max_abs_score_difference": 86
+    },
+    "pixel_training_1p24_vs_aerial_region": {
+      "rgb_equal_targets": 0,
+      "int8_equal_targets": 0,
+      "score_equal_targets": 0,
+      "prediction_equal_targets": 163,
+      "max_abs_int8_difference": 196,
+      "max_abs_score_difference": 70
+    }
+  }
+}

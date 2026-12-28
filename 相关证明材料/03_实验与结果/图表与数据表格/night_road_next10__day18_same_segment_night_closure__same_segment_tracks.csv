@@ -1,0 +1,10 @@
+﻿sequence,track_id,scored_frames,l1_qualified_frames,l2_selected_frames,l3_car_or_truck_frames,l4_exact_truck_frames,track_hit_l2,track_hit_l4_official,gt_replay_car_or_truck_frames,gt_replay_exact_truck_frames,gt_replay_track_hit
+002b562f-e0ac84fe,00108680,2,0,0,0,0,0,0,0,0,0
+00313a01-b53a2998,00038221,2,0,0,0,0,0,0,2,0,0
+015b88d3-48cc2dc4,00085462,3,1,1,0,0,1,0,0,0,0
+015b88d3-48cc2dc4,00085488,2,0,0,0,0,0,0,2,0,0
+0195c13b-01c07d6a,00016904,2,0,0,0,0,0,0,1,0,0
+026ebbcd-610bf3b0,00025614,3,0,0,0,0,0,0,0,0,0
+02fd08c1-f0e81827,00009078,3,1,0,0,0,0,0,0,0,0
+cb25d8ec-e52ef234,T01,2,0,0,0,0,0,0,2,0,0
+cb25d8ec-e52ef234,T02,2,1,0,0,0,0,0,0,0,0

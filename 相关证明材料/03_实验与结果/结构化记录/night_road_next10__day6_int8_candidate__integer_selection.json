@@ -1,0 +1,32 @@
+{
+  "ordinary": {
+    "night_all": 73,
+    "mio_holdout": 58,
+    "road333_all": 131,
+    "mio_dev": 217,
+    "traffic_dev": 339,
+    "cifar10": 4639,
+    "cifar101": 683,
+    "cifar102": 730,
+    "stl10": 2819,
+    "coco": 96,
+    "open_images_test": 202,
+    "open_images_validation": 183,
+    "cinic10_imagenet": 463
+  },
+  "teacher": {
+    "night_all": 20,
+    "mio_holdout": 47,
+    "road333_all": 67,
+    "mio_dev": 175,
+    "traffic_dev": 98,
+    "cifar10": 5623,
+    "cifar101": 884,
+    "cifar102": 913,
+    "stl10": 3616,
+    "coco": 104,
+    "open_images_test": 220,
+    "open_images_validation": 199,
+    "cinic10_imagenet": 553
+  }
+}

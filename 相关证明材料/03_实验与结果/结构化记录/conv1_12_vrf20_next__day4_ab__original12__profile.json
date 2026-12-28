@@ -1,0 +1,167 @@
+{
+  "results": {
+    "conv1_cycles": 16304,
+    "conv2_cycles": 19231,
+    "pool_fc_cycles": 3847,
+    "first_score0": 3420861719,
+    "first_score1": 3367549388,
+    "first_score2": 9505,
+    "mirror_decision": 4097,
+    "mirror_cycles": 0,
+    "whole_image_cycles": 39793,
+    "final_score0": 3473431,
+    "final_score1": 4291559398,
+    "final_score2": 4290379724,
+    "final_score3": 4291362744,
+    "final_score4": 2424865
+  },
+  "raw_results": [
+    16304,
+    19231,
+    3847,
+    3420861719,
+    3367549388,
+    9505,
+    4097,
+    0,
+    39793,
+    3473431,
+    4291559398,
+    4290379724,
+    4291362744,
+    2424865
+  ],
+  "final_score_words": [
+    3473431,
+    4291559398,
+    4290379724,
+    4291362744,
+    2424865
+  ],
+  "final_scores": [
+    23,
+    53,
+    -26,
+    -53,
+    -52,
+    -71,
+    -72,
+    -56,
+    33,
+    37
+  ],
+  "counters": {
+    "weight_words": 2880,
+    "weight_events": 720,
+    "active_cycles": 15639,
+    "stall_cycles": 5539,
+    "commit_cycles": 10100
+  },
+  "categories": {
+    "rgb_prepack": {
+      "instructions": 1312,
+      "stall_cycles": 0,
+      "cycles": 1312,
+      "issue_cycles": 1312
+    },
+    "weight_lvb": {
+      "instructions": 720,
+      "stall_cycles": 3599,
+      "cycles": 4319,
+      "issue_cycles": 720
+    },
+    "bias_multiplier_lvb": {
+      "instructions": 84,
+      "stall_cycles": 420,
+      "cycles": 504,
+      "issue_cycles": 84
+    },
+    "scalar_input": {
+      "instructions": 1920,
+      "stall_cycles": 1519,
+      "cycles": 3439,
+      "issue_cycles": 1920
+    },
+    "vmac4s": {
+      "instructions": 3600,
+      "stall_cycles": 0,
+      "cycles": 3600,
+      "issue_cycles": 3600
+    },
+    "writeback": {
+      "instructions": 1200,
+      "stall_cycles": 0,
+      "cycles": 1200,
+      "issue_cycles": 1200
+    },
+    "other": {
+      "instructions": 1264,
+      "stall_cycles": 1,
+      "cycles": 1265,
+      "issue_cycles": 1264
+    }
+  },
+  "issues": {
+    "lvb": 804,
+    "svb": 0,
+    "weight": 720,
+    "bias": 80,
+    "multiplier": 4,
+    "vmac4s": 3600,
+    "input_lw": 432,
+    "packed_lw": 1488,
+    "output_sw": 400,
+    "stack_sw": 192,
+    "all_scalar_loads": 1920,
+    "all_scalar_stores": 592,
+    "other_loads": 0
+  },
+  "cycle_conservation": true,
+  "instruction_conservation": true,
+  "stall_conservation": true,
+  "scalar_load_conservation": true,
+  "scalar_load_address_conservation": true,
+  "scalar_store_address_conservation": true,
+  "tag": "original12",
+  "source": "E:\\codexproject\\epv32_20vrf_next10\\original12",
+  "conv1_symbol": "at_cifar10_int8_op_conv1.constprop.0",
+  "addresses": {
+    "at_cifar10_int8_op_conv1.constprop.0": [
+      2147493140,
+      2147494184
+    ],
+    "at_cifar10_int8_w_conv1": [
+      2147501436,
+      2147502012
+    ],
+    "l1a": [
+      2147521420,
+      2147523036
+    ],
+    "at_cifar10_int8_m_conv1": [
+      2147501308,
+      2147501372
+    ],
+    "at_cifar10_int8_b_conv1": [
+      2147501372,
+      2147501436
+    ],
+    "__stack_top": [
+      2147532288,
+      2147532288
+    ]
+  },
+  "image_firmware_bytes": 36216,
+  "image_firmware_sha256": "0825d77e809ddf8a28ff8f36acbeec96675ff651044cbc633c7c3dba20999b24",
+  "resident": {
+    "ram_bytes": 49152,
+    "firmware_image_bytes": 23056,
+    "firmware_image_sha256": "983f94e57763166df66ed60a5a84d2dec85ad10f81d37ba216fdd8e380041777",
+    "static_memory_bytes": 30172,
+    "host_input_bytes": 512,
+    "available_stack_bytes": 18468,
+    "bss_end": 2147513820,
+    "stack_top": 2147532288
+  },
+  "method": "same ab_bench12.v, image12.mem, simulator and formal 20-VRF RTL for both tags"
+}

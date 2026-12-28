@@ -1,0 +1,6 @@
+﻿photo,group,scene,timeofday,weather,source_object_count,source_vehicle_count,label_source
+b51daa04-f4e62d2f.jpg,b51daa04,highway,night,clear,3,0,BDD100K Detection 2020 det_val.json
+b9d42546-22bbbe03.jpg,b9d42546,city street,night,clear,9,0,BDD100K Detection 2020 det_val.json
+c3ac34e8-2701e034.jpg,c3ac34e8,city street,night,clear,13,0,BDD100K Detection 2020 det_val.json
+c55fef10-97ed70d9.jpg,c55fef10,city street,night,clear,3,0,BDD100K Detection 2020 det_val.json
+c5b7b466-eac86195.jpg,c5b7b466,highway,night,clear,3,0,BDD100K Detection 2020 det_val.json

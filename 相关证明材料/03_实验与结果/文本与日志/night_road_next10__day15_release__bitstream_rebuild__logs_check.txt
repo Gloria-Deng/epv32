@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "vivado": "E:\\AMDDesignTools\\2026.1\\Vivado\\bin\\vivado.bat",
+  "vivado_version": "vivado v2026.1 (64-bit)\nTool Version Limit: 2026.06\nSW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026\nIP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026\nSharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026\nCopyright 1986-2022 Xilinx, Inc. All Rights Reserved.\nCopyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.\n",
+  "vivado_version_exit_code": 1,
+  "firmware_current12": {
+    "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image_night12_wbuf36_resident_30mhz\\resident.bin",
+    "bytes": 23980,
+    "sha256": "45484de946d7dd446bd3f30f1aac90055c8a1f969883f586cd9a13aed5831c18"
+  },
+  "firmware_current10": {
+    "absolute_path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\pynq_z2\\image10_wbuf36_resident_30mhz\\resident.bin",
+    "bytes": 23068,
+    "sha256": "cc7913dca2ae60bda36c66dcf8a054e4ff1cb59c5d2ce743dbc4d558bbb02e14"
+  },
+  "problems": [],
+  "created_utc": "2026-12-08T07:23:25.757449+00:00"
+}

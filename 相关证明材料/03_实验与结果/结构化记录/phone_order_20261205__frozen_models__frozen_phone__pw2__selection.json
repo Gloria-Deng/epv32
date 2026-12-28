@@ -1,0 +1,52 @@
+{
+  "source": "pw2",
+  "residual_centre": 63,
+  "residual_shift": 3,
+  "residual_range": [
+    0,
+    18
+  ],
+  "suffix": true,
+  "rank": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "rooms": {
+    "Edinburgh": [
+      0,
+      0
+    ],
+    "Idiap": [
+      0,
+      0
+    ],
+    "TNO": [
+      0,
+      0
+    ]
+  },
+  "commands": [
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0
+    ]
+  ]
+}

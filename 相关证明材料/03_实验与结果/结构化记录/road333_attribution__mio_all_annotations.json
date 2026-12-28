@@ -1,0 +1,2339 @@
+{
+  "00033192.jpg": [
+    {
+      "category": "motorized_vehicle",
+      "left": 59,
+      "top": 134,
+      "right": 128,
+      "bottom": 198
+    },
+    {
+      "category": "single_unit_truck",
+      "left": 271,
+      "top": 196,
+      "right": 451,
+      "bottom": 276
+    },
+    {
+      "category": "articulated_truck",
+      "left": 88,
+      "top": 189,
+      "right": 488,
+      "bottom": 467
+    }
+  ],
+  "00039502.jpg": [
+    {
+      "category": "articulated_truck",
+      "left": 259,
+      "top": 105,
+      "right": 458,
+      "bottom": 266
+    }
+  ],
+  "00097520.jpg": [
+    {
+      "category": "single_unit_truck",
+      "left": 253,
+      "top": 138,
+      "right": 536,
+      "bottom": 289
+    },
+    {
+      "category": "car",
+      "left": 239,
+      "top": 259,
+      "right": 400,
+      "bottom": 355
+    }
+  ],
+  "00109179.jpg": [
+    {
+      "category": "articulated_truck",
+      "left": 54,
+      "top": 100,
+      "right": 417,
+      "bottom": 327
+    },
+    {
+      "category": "pickup_truck",
+      "left": 313,
+      "top": 173,
+      "right": 421,
+      "bottom": 232
+    }
+  ],
+  "00107240.jpg": [
+    {
+      "category": "single_unit_truck",
+      "left": 197,
+      "top": 129,
+      "right": 274,
+      "bottom": 207
+    },
+    {
+      "category": "pickup_truck",
+      "left": 1,
+      "top": 217,
+      "right": 64,
+      "bottom": 323
+    }
+  ],
+  "00046610.jpg": [
+    {
+      "category": "single_unit_truck",
+      "left": 41,
+      "top": 67,
+      "right": 200,
+      "bottom": 151
+    }
+  ],
+  "00028481.jpg": [
+    {
+      "category": "car",
+      "left": 314,
+      "top": 92,
+      "right": 337,
+      "bottom": 106
+    },
+    {
+      "category": "car",
+      "left": 245,
+      "top": 79,
+      "right": 264,
+      "bottom": 94
+    },
+    {
+      "category": "car",
+      "left": 238,
+      "top": 92,
+      "right": 256,
+      "bottom": 107
+    },
+    {
+      "category": "articulated_truck",
+      "left": 68,
+      "top": 90,
+      "right": 160,
+      "bottom": 168
+    },
+    {
+      "category": "articulated_truck",
+      "left": 352,
+      "top": 72,
+      "right": 490,
+      "bottom": 105
+    }
+  ],
+  "00055154.jpg": [
+    {
+      "category": "single_unit_truck",
+      "left": 414,
+      "top": 41,
+      "right": 490,
+      "bottom": 119
+    },
+    {
+      "category": "motorized_vehicle",
+      "left": 661,
+      "top": 182,
+      "right": 716,
+      "bottom": 240
+    }
+  ],
+  "00006522.jpg": [
+    {
+      "category": "pickup_truck",
+      "left": 299,
+      "top": 171,
+      "right": 397,
+      "bottom": 234
+    },
+    {
+      "category": "articulated_truck",
+      "left": 38,
+      "top": 157,
+      "right": 499,
+      "bottom": 479
+    },
+    {
+      "category": "car",
+      "left": 612,
+      "top": 135,
+      "right": 641,
+      "bottom": 159
+    },
+    {
+      "category": "car",
+      "left": 676,
+      "top": 114,
+      "right": 702,
+      "bottom": 128
+    },
+    {
+      "category": "car",
+      "left": 197,
+      "top": 150,
+      "right": 252,
+      "bottom": 171
+    }
+  ],
+  "00082810.jpg": [
+    {
+      "category": "articulated_truck",
+      "left": 412,
+      "top": 16,
+      "right": 499,
+      "bottom": 60
+    }
+  ],
+  "00022075.jpg": [
+    {
+      "category": "articulated_truck",
+      "left": 237,
+      "top": 45,
+      "right": 493,
+      "bottom": 196
+    },
+    {
+      "category": "car",
+      "left": 76,
+      "top": 109,
+      "right": 143,
+      "bottom": 143
+    }
+  ],
+  "00085838.jpg": [
+    {
+      "category": "car",
+      "left": 594,
+      "top": 14,
+      "right": 625,
+      "bottom": 29
+    },
+    {
+      "category": "articulated_truck",
+      "left": 474,
+      "top": 6,
+      "right": 580,
+      "bottom": 51
+    },
+    {
+      "category": "car",
+      "left": 663,
+      "top": 90,
+      "right": 714,
+      "bottom": 152
+    },
+    {
+      "category": "work_van",
+      "left": 318,
+      "top": 36,
+      "right": 350,
+      "bottom": 56
+    },
+    {
+      "category": "car",
+      "left": 416,
+      "top": 19,
+      "right": 440,
+      "bottom": 30
+    }
+  ],
+  "00022649.jpg": [
+    {
+      "category": "motorized_vehicle",
+      "left": 3,
+      "top": 45,
+      "right": 24,
+      "bottom": 60
+    },
+    {
+      "category": "articulated_truck",
+      "left": 24,
+      "top": 40,
+      "right": 226,
+      "bottom": 110
+    },
+    {
+      "category": "pickup_truck",
+      "left": 163,
+      "top": 23,
+      "right": 196,
+      "bottom": 34
+    },
+    {
+      "category": "motorized_vehicle",
+      "left": 44,
+      "top": 30,
+      "right": 60,
+      "bottom": 36
+    },
+    {
+      "category": "motorized_vehicle",
+      "left": 308,
+      "top": 56,
+      "right": 338,
+      "bottom": 98
+    },
+    {
+      "category": "motorized_vehicle",
+      "left": 66,
+      "top": 28,
+      "right": 84,
+      "bottom": 37
+    },
+    {
+      "category": "non-motorized_vehicle",
+      "left": 203,
+      "top": 50,
+      "right": 306,
+      "bottom": 96
+    }
+  ],
+  "00044961.jpg": [
+    {
+      "category": "articulated_truck",
+      "left": 379,
+      "top": 47,
+      "right": 484,
+      "bottom": 119
+    },
+    {
+      "category": "car",
+      "left": 416,
+      "top": 23,
+      "right": 429,
+      "bottom": 33
+    },
+    {
+      "category": "single_unit_truck",
+      "left": 507,
+      "top": 4,
+      "right": 559,
+      "bottom": 32
+    },
+    {
+      "category": "articulated_truck",
+      "left": 375,
+      "top": 14,
+      "right": 406,
+      "bottom": 31
+    },
+    {
+      "category": "car",
+      "left": 685,
+      "top": 41,
+      "right": 715,
+      "bottom": 68
+    }
+  ],
+  "00001729.jpg": [
+    {
+      "category": "car",
+      "left": 386,
+      "top": 80,
+      "right": 423,
+      "bottom": 100
+    },
+    {
+      "category": "articulated_truck",
+      "left": 172,
+      "top": 63,
+      "right": 348,
+      "bottom": 147
+    }
+  ],
+  "00006881.jpg": [
+    {
+      "category": "car",
+      "left": 103,
+      "top": 174,
+      "right": 150,
+      "bottom": 212
+    },
+    {
+      "category": "single_unit_truck",
+      "left": 145,
+      "top": 127,
+      "right": 226,
+      "bottom": 178
+    }
+  ],
+  "00027848.jpg": [
+    {
+      "category": "car",
+      "left": 331,
+      "top": 365,
+      "right": 561,
+      "bottom": 478
+    },
+    {
+      "category": "articulated_truck",
+      "left": 162,
+      "top": 138,
+      "right": 627,
+      "bottom": 390
+    }
+  ],
+  "00054745.jpg": [
+    {
+      "category": "car",
+      "left": 443,
+      "top": 86,
+      "right": 482,
+      "bottom": 110
+    },
+    {
+      "category": "car",
+      "left": 363,
+      "top": 64,
+      "right": 393,
+      "bottom": 78
+    },
+    {
+      "category": "single_unit_truck",
+      "left": 247,
+      "top": 77,
+      "right": 429,
+      "bottom": 215
+    },
+    {
+      "category": "car",
+      "left": 485,
+      "top": 76,
+      "right": 507,
+      "bottom": 90
+    },
+    {
+      "category": "car",
+      "left": 54,
+      "top": 125,
+      "right": 141,
+      "bottom": 173
+    }
+  ],
+  "00052220.jpg": [
+    {
+      "category": "work_van",
+      "left": 348,
+      "top": 193,
+      "right": 480,
+      "bottom": 312
+    },
+    {
+      "category": "car",
+      "left": 688,
+      "top": 146,
+      "right": 710,
+      "bottom": 180
+    },
+    {
+      "category": "articulated_truck",
+      "left": 184,
+      "top": 104,
+      "right": 414,
+      "bottom": 242
+    },
+    {
+      "category": "car",
+      "left": 614,
+      "top": 136,
+      "right": 640,
+      "bottom": 160
+    },
+    {
+      "category": "pickup_truck",
+      "left": 617,
+      "top": 113,
+      "right": 639,
+      "bottom": 133
+    },
+    {
+      "category": "car",
+      "left": 611,
+      "top": 169,
+      "right": 651,
+      "bottom": 213
+    },
+    {
+      "category": "car",
+      "left": 291,
+      "top": 199,
+      "right": 381,
+      "bottom": 246
+    }
+  ],
+  "00019682.jpg": [
+    {
+      "category": "articulated_truck",
+      "left": 176,
+      "top": 10,
+      "right": 473,
+      "bottom": 178
+    }
+  ],
+  "00054632.jpg": [
+    {
+      "category": "car",
+      "left": 544,
+      "top": 38,
+      "right": 601,
+      "bottom": 70
+    },
+    {
+      "category": "articulated_truck",
+      "left": 364,
+      "top": 38,
+      "right": 475,
+      "bottom": 130
+    },
+    {
+      "category": "motorized_vehicle",
+      "left": 694,
+      "top": 34,
+      "right": 717,
+      "bottom": 65
+    }
+  ],
+  "00108904.jpg": [
+    {
+      "category": "car",
+      "left": 460,
+      "top": 38,
+      "right": 508,
+      "bottom": 66
+    },
+    {
+      "category": "motorized_vehicle",
+      "left": 602,
+      "top": 15,
+      "right": 626,
+      "bottom": 35
+    },
+    {
+      "category": "single_unit_truck",
+      "left": 462,
+      "top": 8,
+      "right": 522,
+      "bottom": 45
+    },
+    {
+      "category": "articulated_truck",
+      "left": 498,
+      "top": 1,
+      "right": 612,
+      "bottom": 47
+    },
+    {
+      "category": "motorized_vehicle",
+      "left": 425,
+      "top": 15,
+      "right": 454,
+      "bottom": 31
+    }
+  ],
+  "00018308.jpg": [
+    {
+      "category": "single_unit_truck",
+      "left": 196,
+      "top": 195,
+      "right": 625,
+      "bottom": 362
+    }
+  ],
+  "00035212.jpg": [
+    {
+      "category": "single_unit_truck",
+      "left": 228,
+      "top": 80,
+      "right": 633,
+      "bottom": 419
+    },
+    {
+      "category": "car",
+      "left": 174,
+      "top": 30,
+      "right": 195,
+      "bottom": 44
+    }
+  ],
+  "00002218.jpg": [
+    {
+      "category": "car",
+      "left": 563,
+      "top": 9,
+      "right": 593,
+      "bottom": 23
+    },
+    {
+      "category": "articulated_truck",
+      "left": 469,
+      "top": 6,
+      "right": 554,
+      "bottom": 34
+    },
+    {
+      "category": "car",
+      "left": 662,
+      "top": 86,
+      "right": 715,
+      "bottom": 146
+    }
+  ],
+  "00069135.jpg": [
+    {
+      "category": "articulated_truck",
+      "left": 45,
+      "top": 138,
+      "right": 134,
+      "bottom": 198
+    },
+    {
+      "category": "articulated_truck",
+      "left": 344,
+      "top": 92,
+      "right": 544,
+      "bottom": 174
+    },
+    {
+      "category": "bus",
+      "left": 34,
+      "top": 178,
+      "right": 150,
+      "bottom": 284
+    }
+  ],
+  "00061282.jpg": [
+    {
+      "category": "articulated_truck",
+      "left": 83,
+      "top": 5,
+      "right": 626,
+      "bottom": 196
+    }
+  ],
+  "00007230.jpg": [
+    {
+      "category": "car",
+      "left": 175,
+      "top": 136,
+      "right": 209,
+      "bottom": 153
+    },
+    {
+      "category": "car",
+      "left": 491,
+      "top": 143,
+      "right": 534,
+      "bottom": 166
+    },
+    {
+      "category": "car",
+      "left": 107,
+      "top": 323,
+      "right": 322,
+      "bottom": 479
+    },
+    {
+      "category": "articulated_truck",
+      "left": 83,
+      "top": 100,
+      "right": 424,
+      "bottom": 310
+    },
+    {
+      "category": "car",
+      "left": 631,
+      "top": 122,
+      "right": 685,
+      "bottom": 138
+    }
+  ],
+  "00080096.jpg": [
+    {
+      "category": "single_unit_truck",
+      "left": 402,
+      "top": 48,
+      "right": 448,
+      "bottom": 90
+    }
+  ],
+  "00030744.jpg": [
+    {
+      "category": "motorized_vehicle",
+      "left": 275,
+      "top": 89,
+      "right": 298,
+      "bottom": 109
+    },
+    {
+      "category": "articulated_truck",
+      "left": 110,
+      "top": 96,
+      "right": 275,
+      "bottom": 303
+    },
+    {
+      "category": "motorized_vehicle",
+      "left": 277,
+      "top": 90,
+      "right": 297,
+      "bottom": 107
+    }
+  ],
+  "00021775.jpg": [
+    {
+      "category": "articulated_truck",
+      "left": 421,
+      "top": 72,
+      "right": 641,
+      "bottom": 241
+    }
+  ],
+  "00046180.jpg": [
+    {
+      "category": "articulated_truck",
+      "left": 427,
+      "top": 84,
+      "right": 502,
+      "bottom": 143
+    },
+    {
+      "category": "car",
+      "left": 78,
+      "top": 164,
+      "right": 129,
+      "bottom": 202
+    },
+    {
+      "category": "car",
+      "left": 259,
+      "top": 114,
+      "right": 284,
+      "bottom": 130
+    },
+    {
+      "category": "pickup_truck",
+      "left": 574,
+      "top": 211,
+      "right": 699,
+      "bottom": 292
+    }
+  ],
+  "00055207.jpg": [
+    {
+      "category": "car",
+      "left": 563,
+      "top": 68,
+      "right": 625,
+      "bottom": 104
+    },
+    {
+      "category": "articulated_truck",
+      "left": 487,
+      "top": 2,
+      "right": 617,
+      "bottom": 56
+    },
+    {
+      "category": "motorized_vehicle",
+      "left": 463,
+      "top": 1,
+      "right": 528,
+      "bottom": 27
+    }
+  ],
+  "00043939.jpg": [
+    {
+      "category": "single_unit_truck",
+      "left": 216,
+      "top": 292,
+      "right": 513,
+      "bottom": 479
+    },
+    {
+      "category": "car",
+      "left": 124,
+      "top": 205,
+      "right": 202,
+      "bottom": 251
+    },
+    {
+      "category": "motorized_vehicle",
+      "left": 7,
+      "top": 149,
+      "right": 27,
+      "bottom": 170
+    }
+  ],
+  "00046015.jpg": [
+    {
+      "category": "pickup_truck",
+      "left": 559,
+      "top": 60,
+      "right": 646,
+      "bottom": 114
+    },
+    {
+      "category": "articulated_truck",
+      "left": 479,
+      "top": 2,
+      "right": 585,
+      "bottom": 40
+    },
+    {
+      "category": "car",
+      "left": 679,
+      "top": 31,
+      "right": 712,
+      "bottom": 54
+    },
+    {
+      "category": "motorized_vehicle",
+      "left": 462,
+      "top": 0,
+      "right": 490,
+      "bottom": 13
+    },
+    {
+      "category": "motorized_vehicle",
+      "left": 562,
+      "top": 0,
+      "right": 613,
+      "bottom": 11
+    }
+  ],
+  "00006123.jpg": [
+    {
+      "category": "motorized_vehicle",
+      "left": 5,
+      "top": 49,
+      "right": 16,
+      "bottom": 57
+    },
+    {
+      "category": "car",
+      "left": 57,
+      "top": 65,
+      "right": 106,
+      "bottom": 84
+    },
+    {
+      "category": "articulated_truck",
+      "left": 152,
+      "top": 15,
+      "right": 297,
+      "bottom": 41
+    }
+  ],
+  "00021071.jpg": [
+    {
+      "category": "car",
+      "left": 377,
+      "top": 197,
+      "right": 475,
+      "bottom": 260
+    },
+    {
+      "category": "car",
+      "left": 614,
+      "top": 137,
+      "right": 638,
+      "bottom": 157
+    },
+    {
+      "category": "car",
+      "left": 600,
+      "top": 162,
+      "right": 638,
+      "bottom": 208
+    },
+    {
+      "category": "motorized_vehicle",
+      "left": 482,
+      "top": 75,
+      "right": 522,
+      "bottom": 101
+    },
+    {
+      "category": "articulated_truck",
+      "left": 109,
+      "top": 94,
+      "right": 394,
+      "bottom": 262
+    }
+  ],
+  "00060691.jpg": [
+    {
+      "category": "articulated_truck",
+      "left": 175,
+      "top": 8,
+      "right": 505,
+      "bottom": 153
+    }
+  ],
+  "00074050.jpg": [
+    {
+      "category": "articulated_truck",
+      "left": 386,
+      "top": 40,
+      "right": 459,
+      "bottom": 98
+    },
+    {
+      "category": "car",
+      "left": 466,
+      "top": 67,
+      "right": 499,
+      "bottom": 91
+    }
+  ],
+  "00042174.jpg": [
+    {
+      "category": "single_unit_truck",
+      "left": 73,
+      "top": 28,
+      "right": 254,
+      "bottom": 107
+    },
+    {
+      "category": "car",
+      "left": 233,
+      "top": 29,
+      "right": 265,
+      "bottom": 41
+    }
+  ],
+  "00095495.jpg": [
+    {
+      "category": "car",
+      "left": 67,
+      "top": 30,
+      "right": 81,
+      "bottom": 33
+    },
+    {
+      "category": "car",
+      "left": 54,
+      "top": 35,
+      "right": 65,
+      "bottom": 39
+    },
+    {
+      "category": "motorized_vehicle",
+      "left": 0,
+      "top": 53,
+      "right": 16,
+      "bottom": 72
+    },
+    {
+      "category": "car",
+      "left": 58,
+      "top": 61,
+      "right": 98,
+      "bottom": 83
+    },
+    {
+      "category": "car",
+      "left": 70,
+      "top": 53,
+      "right": 109,
+      "bottom": 66
+    },
+    {
+      "category": "car",
+      "left": 114,
+      "top": 27,
+      "right": 137,
+      "bottom": 36
+    },
+    {
+      "category": "articulated_truck",
+      "left": 191,
+      "top": 14,
+      "right": 304,
+      "bottom": 47
+    },
+    {
+      "category": "motorized_vehicle",
+      "left": 9,
+      "top": 46,
+      "right": 22,
+      "bottom": 55
+    }
+  ],
+  "00084358.jpg": [
+    {
+      "category": "car",
+      "left": 16,
+      "top": 162,
+      "right": 34,
+      "bottom": 183
+    },
+    {
+      "category": "single_unit_truck",
+      "left": 271,
+      "top": 179,
+      "right": 580,
+      "bottom": 355
+    },
+    {
+      "category": "single_unit_truck",
+      "left": 33,
+      "top": 130,
+      "right": 69,
+      "bottom": 167
+    }
+  ],
+  "00066436.jpg": [
+    {
+      "category": "motorized_vehicle",
+      "left": 281,
+      "top": 26,
+      "right": 337,
+      "bottom": 52
+    },
+    {
+      "category": "articulated_truck",
+      "left": 27,
+      "top": 41,
+      "right": 312,
+      "bottom": 119
+    }
+  ],
+  "00029725.jpg": [
+    {
+      "category": "articulated_truck",
+      "left": 416,
+      "top": 18,
+      "right": 515,
+      "bottom": 67
+    },
+    {
+      "category": "motorized_vehicle",
+      "left": 399,
+      "top": 11,
+      "right": 447,
+      "bottom": 31
+    }
+  ],
+  "00040274.jpg": [
+    {
+      "category": "articulated_truck",
+      "left": 482,
+      "top": 5,
+      "right": 592,
+      "bottom": 38
+    },
+    {
+      "category": "articulated_truck",
+      "left": 375,
+      "top": 30,
+      "right": 502,
+      "bottom": 130
+    }
+  ],
+  "00025682.jpg": [
+    {
+      "category": "articulated_truck",
+      "left": 467,
+      "top": 0,
+      "right": 542,
+      "bottom": 22
+    },
+    {
+      "category": "articulated_truck",
+      "left": 411,
+      "top": 12,
+      "right": 513,
+      "bottom": 60
+    }
+  ],
+  "00082640.jpg": [
+    {
+      "category": "motorized_vehicle",
+      "left": 0,
+      "top": 228,
+      "right": 35,
+      "bottom": 300
+    },
+    {
+      "category": "single_unit_truck",
+      "left": 431,
+      "top": 102,
+      "right": 491,
+      "bottom": 139
+    }
+  ],
+  "00089920.jpg": [
+    {
+      "category": "articulated_truck",
+      "left": 450,
+      "top": 2,
+      "right": 529,
+      "bottom": 28
+    },
+    {
+      "category": "car",
+      "left": 629,
+      "top": 200,
+      "right": 717,
+      "bottom": 355
+    },
+    {
+      "category": "articulated_truck",
+      "left": 346,
+      "top": 22,
+      "right": 378,
+      "bottom": 35
+    }
+  ],
+  "00077833.jpg": [
+    {
+      "category": "pickup_truck",
+      "left": 654,
+      "top": 90,
+      "right": 714,
+      "bottom": 148
+    },
+    {
+      "category": "articulated_truck",
+      "left": 476,
+      "top": 3,
+      "right": 562,
+      "bottom": 37
+    },
+    {
+      "category": "car",
+      "left": 574,
+      "top": 17,
+      "right": 612,
+      "bottom": 35
+    }
+  ],
+  "00060015.jpg": [
+    {
+      "category": "car",
+      "left": 427,
+      "top": 39,
+      "right": 447,
+      "bottom": 53
+    },
+    {
+      "category": "articulated_truck",
+      "left": 210,
+      "top": 24,
+      "right": 294,
+      "bottom": 126
+    },
+    {
+      "category": "car",
+      "left": 340,
+      "top": 8,
+      "right": 352,
+      "bottom": 18
+    },
+    {
+      "category": "car",
+      "left": 331,
+      "top": 22,
+      "right": 346,
+      "bottom": 35
+    }
+  ],
+  "00020612.jpg": [
+    {
+      "category": "bicycle",
+      "left": 2,
+      "top": 207,
+      "right": 43,
+      "bottom": 266
+    },
+    {
+      "category": "single_unit_truck",
+      "left": 157,
+      "top": 61,
+      "right": 350,
+      "bottom": 138
+    },
+    {
+      "category": "car",
+      "left": 445,
+      "top": 60,
+      "right": 532,
+      "bottom": 89
+    }
+  ],
+  "00039754.jpg": [
+    {
+      "category": "single_unit_truck",
+      "left": 175,
+      "top": 292,
+      "right": 350,
+      "bottom": 404
+    }
+  ],
+  "00103629.jpg": [
+    {
+      "category": "car",
+      "left": 608,
+      "top": 168,
+      "right": 649,
+      "bottom": 207
+    },
+    {
+      "category": "car",
+      "left": 612,
+      "top": 134,
+      "right": 638,
+      "bottom": 155
+    },
+    {
+      "category": "articulated_truck",
+      "left": 220,
+      "top": 91,
+      "right": 428,
+      "bottom": 211
+    }
+  ],
+  "00097808.jpg": [
+    {
+      "category": "articulated_truck",
+      "left": 376,
+      "top": 79,
+      "right": 511,
+      "bottom": 180
+    },
+    {
+      "category": "car",
+      "left": 348,
+      "top": 112,
+      "right": 396,
+      "bottom": 140
+    }
+  ],
+  "00058002.jpg": [
+    {
+      "category": "single_unit_truck",
+      "left": 270,
+      "top": 72,
+      "right": 339,
+      "bottom": 137
+    },
+    {
+      "category": "car",
+      "left": 28,
+      "top": 60,
+      "right": 55,
+      "bottom": 86
+    },
+    {
+      "category": "car",
+      "left": 171,
+      "top": 94,
+      "right": 293,
+      "bottom": 182
+    },
+    {
+      "category": "car",
+      "left": 155,
+      "top": 26,
+      "right": 182,
+      "bottom": 36
+    },
+    {
+      "category": "pickup_truck",
+      "left": 212,
+      "top": 35,
+      "right": 256,
+      "bottom": 52
+    }
+  ],
+  "00036981.jpg": [
+    {
+      "category": "car",
+      "left": 258,
+      "top": 41,
+      "right": 359,
+      "bottom": 103
+    }
+  ],
+  "00109773.jpg": [
+    {
+      "category": "car",
+      "left": 367,
+      "top": 267,
+      "right": 502,
+      "bottom": 410
+    }
+  ],
+  "00105164.jpg": [
+    {
+      "category": "car",
+      "left": 142,
+      "top": 180,
+      "right": 286,
+      "bottom": 249
+    },
+    {
+      "category": "car",
+      "left": 313,
+      "top": 17,
+      "right": 341,
+      "bottom": 29
+    }
+  ],
+  "00075560.jpg": [
+    {
+      "category": "car",
+      "left": 293,
+      "top": 166,
+      "right": 534,
+      "bottom": 383
+    },
+    {
+      "category": "car",
+      "left": 273,
+      "top": 8,
+      "right": 344,
+      "bottom": 35
+    }
+  ],
+  "00022864.jpg": [
+    {
+      "category": "car",
+      "left": 316,
+      "top": 196,
+      "right": 429,
+      "bottom": 324
+    },
+    {
+      "category": "car",
+      "left": 494,
+      "top": 101,
+      "right": 558,
+      "bottom": 124
+    }
+  ],
+  "00038984.jpg": [
+    {
+      "category": "car",
+      "left": 20,
+      "top": 38,
+      "right": 53,
+      "bottom": 63
+    },
+    {
+      "category": "car",
+      "left": 121,
+      "top": 38,
+      "right": 254,
+      "bottom": 103
+    },
+    {
+      "category": "car",
+      "left": 191,
+      "top": 224,
+      "right": 501,
+      "bottom": 448
+    }
+  ],
+  "00002755.jpg": [
+    {
+      "category": "car",
+      "left": 110,
+      "top": 152,
+      "right": 301,
+      "bottom": 238
+    }
+  ],
+  "00075271.jpg": [
+    {
+      "category": "car",
+      "left": 378,
+      "top": 95,
+      "right": 446,
+      "bottom": 120
+    },
+    {
+      "category": "car",
+      "left": 306,
+      "top": 199,
+      "right": 411,
+      "bottom": 304
+    }
+  ],
+  "00058375.jpg": [
+    {
+      "category": "bus",
+      "left": 239,
+      "top": 13,
+      "right": 329,
+      "bottom": 97
+    },
+    {
+      "category": "car",
+      "left": 654,
+      "top": 185,
+      "right": 710,
+      "bottom": 275
+    },
+    {
+      "category": "car",
+      "left": 28,
+      "top": 112,
+      "right": 150,
+      "bottom": 188
+    },
+    {
+      "category": "car",
+      "left": 368,
+      "top": 40,
+      "right": 409,
+      "bottom": 84
+    },
+    {
+      "category": "car",
+      "left": 255,
+      "top": 128,
+      "right": 430,
+      "bottom": 208
+    }
+  ],
+  "00051835.jpg": [
+    {
+      "category": "car",
+      "left": 17,
+      "top": 111,
+      "right": 96,
+      "bottom": 144
+    },
+    {
+      "category": "car",
+      "left": 181,
+      "top": 125,
+      "right": 289,
+      "bottom": 179
+    }
+  ],
+  "00010534.jpg": [
+    {
+      "category": "car",
+      "left": 325,
+      "top": 202,
+      "right": 423,
+      "bottom": 311
+    },
+    {
+      "category": "car",
+      "left": 366,
+      "top": 94,
+      "right": 426,
+      "bottom": 118
+    }
+  ],
+  "00007125.jpg": [
+    {
+      "category": "car",
+      "left": 38,
+      "top": 168,
+      "right": 160,
+      "bottom": 250
+    },
+    {
+      "category": "car",
+      "left": 197,
+      "top": 100,
+      "right": 308,
+      "bottom": 141
+    }
+  ],
+  "00060769.jpg": [
+    {
+      "category": "car",
+      "left": 507,
+      "top": 99,
+      "right": 535,
+      "bottom": 120
+    },
+    {
+      "category": "car",
+      "left": 170,
+      "top": 240,
+      "right": 317,
+      "bottom": 332
+    },
+    {
+      "category": "car",
+      "left": 609,
+      "top": 136,
+      "right": 637,
+      "bottom": 158
+    }
+  ],
+  "00037856.jpg": [
+    {
+      "category": "car",
+      "left": 309,
+      "top": 88,
+      "right": 499,
+      "bottom": 151
+    }
+  ],
+  "00106650.jpg": [
+    {
+      "category": "car",
+      "left": 259,
+      "top": 125,
+      "right": 437,
+      "bottom": 222
+    }
+  ],
+  "00005706.jpg": [
+    {
+      "category": "car",
+      "left": 322,
+      "top": 214,
+      "right": 430,
+      "bottom": 328
+    },
+    {
+      "category": "car",
+      "left": 437,
+      "top": 101,
+      "right": 508,
+      "bottom": 123
+    }
+  ],
+  "00012831.jpg": [
+    {
+      "category": "pickup_truck",
+      "left": 162,
+      "top": 101,
+      "right": 230,
+      "bottom": 142
+    },
+    {
+      "category": "car",
+      "left": 44,
+      "top": 185,
+      "right": 90,
+      "bottom": 220
+    },
+    {
+      "category": "car",
+      "left": 148,
+      "top": 184,
+      "right": 338,
+      "bottom": 288
+    },
+    {
+      "category": "car",
+      "left": 425,
+      "top": 20,
+      "right": 465,
+      "bottom": 41
+    }
+  ],
+  "00047984.jpg": [
+    {
+      "category": "motorized_vehicle",
+      "left": 321,
+      "top": 74,
+      "right": 338,
+      "bottom": 91
+    },
+    {
+      "category": "car",
+      "left": 222,
+      "top": 52,
+      "right": 258,
+      "bottom": 79
+    },
+    {
+      "category": "car",
+      "left": 325,
+      "top": 86,
+      "right": 339,
+      "bottom": 124
+    },
+    {
+      "category": "car",
+      "left": 211,
+      "top": 36,
+      "right": 241,
+      "bottom": 54
+    },
+    {
+      "category": "motorized_vehicle",
+      "left": 319,
+      "top": 186,
+      "right": 341,
+      "bottom": 226
+    },
+    {
+      "category": "car",
+      "left": 85,
+      "top": 71,
+      "right": 159,
+      "bottom": 119
+    },
+    {
+      "category": "motorized_vehicle",
+      "left": 326,
+      "top": 131,
+      "right": 341,
+      "bottom": 167
+    }
+  ],
+  "00027121.jpg": [
+    {
+      "category": "car",
+      "left": 347,
+      "top": 114,
+      "right": 420,
+      "bottom": 152
+    }
+  ],
+  "00034426.jpg": [
+    {
+      "category": "car",
+      "left": 296,
+      "top": 147,
+      "right": 518,
+      "bottom": 242
+    }
+  ],
+  "00023409.jpg": [
+    {
+      "category": "car",
+      "left": 598,
+      "top": 160,
+      "right": 637,
+      "bottom": 203
+    },
+    {
+      "category": "car",
+      "left": 614,
+      "top": 136,
+      "right": 640,
+      "bottom": 158
+    },
+    {
+      "category": "car",
+      "left": 425,
+      "top": 103,
+      "right": 457,
+      "bottom": 127
+    },
+    {
+      "category": "car",
+      "left": 353,
+      "top": 167,
+      "right": 433,
+      "bottom": 212
+    }
+  ],
+  "00052341.jpg": [
+    {
+      "category": "car",
+      "left": 425,
+      "top": 118,
+      "right": 476,
+      "bottom": 151
+    },
+    {
+      "category": "car",
+      "left": 152,
+      "top": 246,
+      "right": 309,
+      "bottom": 363
+    }
+  ],
+  "00023305.jpg": [
+    {
+      "category": "car",
+      "left": 364,
+      "top": 49,
+      "right": 379,
+      "bottom": 61
+    },
+    {
+      "category": "car",
+      "left": 137,
+      "top": 289,
+      "right": 204,
+      "bottom": 382
+    },
+    {
+      "category": "car",
+      "left": 328,
+      "top": 30,
+      "right": 347,
+      "bottom": 50
+    },
+    {
+      "category": "car",
+      "left": 337,
+      "top": 75,
+      "right": 364,
+      "bottom": 99
+    },
+    {
+      "category": "car",
+      "left": 418,
+      "top": 135,
+      "right": 461,
+      "bottom": 168
+    }
+  ],
+  "00110179.jpg": [
+    {
+      "category": "car",
+      "left": 201,
+      "top": 327,
+      "right": 397,
+      "bottom": 452
+    },
+    {
+      "category": "single_unit_truck",
+      "left": 64,
+      "top": 163,
+      "right": 129,
+      "bottom": 206
+    }
+  ],
+  "00031270.jpg": [
+    {
+      "category": "car",
+      "left": 79,
+      "top": 44,
+      "right": 93,
+      "bottom": 51
+    },
+    {
+      "category": "motorized_vehicle",
+      "left": 23,
+      "top": 81,
+      "right": 48,
+      "bottom": 97
+    },
+    {
+      "category": "car",
+      "left": 189,
+      "top": 66,
+      "right": 235,
+      "bottom": 85
+    },
+    {
+      "category": "car",
+      "left": 70,
+      "top": 73,
+      "right": 107,
+      "bottom": 93
+    },
+    {
+      "category": "car",
+      "left": 30,
+      "top": 49,
+      "right": 44,
+      "bottom": 60
+    }
+  ],
+  "00033596.jpg": [
+    {
+      "category": "car",
+      "left": 417,
+      "top": 287,
+      "right": 583,
+      "bottom": 415
+    }
+  ],
+  "00015299.jpg": [
+    {
+      "category": "car",
+      "left": 118,
+      "top": 42,
+      "right": 212,
+      "bottom": 77
+    }
+  ],
+  "00008471.jpg": [
+    {
+      "category": "car",
+      "left": 390,
+      "top": 118,
+      "right": 604,
+      "bottom": 276
+    }
+  ],
+  "00018584.jpg": [
+    {
+      "category": "car",
+      "left": 126,
+      "top": 201,
+      "right": 332,
+      "bottom": 316
+    },
+    {
+      "category": "car",
+      "left": 240,
+      "top": 94,
+      "right": 290,
+      "bottom": 116
+    }
+  ],
+  "00047870.jpg": [
+    {
+      "category": "car",
+      "left": 47,
+      "top": 49,
+      "right": 76,
+      "bottom": 68
+    },
+    {
+      "category": "car",
+      "left": 189,
+      "top": 81,
+      "right": 274,
+      "bottom": 122
+    }
+  ],
+  "00023048.jpg": [
+    {
+      "category": "non-motorized_vehicle",
+      "left": 670,
+      "top": 1,
+      "right": 711,
+      "bottom": 74
+    },
+    {
+      "category": "car",
+      "left": 454,
+      "top": 14,
+      "right": 490,
+      "bottom": 31
+    },
+    {
+      "category": "car",
+      "left": 210,
+      "top": 216,
+      "right": 434,
+      "bottom": 348
+    },
+    {
+      "category": "car",
+      "left": 585,
+      "top": 40,
+      "right": 655,
+      "bottom": 75
+    }
+  ],
+  "00055386.jpg": [
+    {
+      "category": "car",
+      "left": 258,
+      "top": 118,
+      "right": 529,
+      "bottom": 246
+    }
+  ],
+  "00019319.jpg": [
+    {
+      "category": "car",
+      "left": 216,
+      "top": 156,
+      "right": 540,
+      "bottom": 286
+    }
+  ],
+  "00090514.jpg": [
+    {
+      "category": "car",
+      "left": 42,
+      "top": 132,
+      "right": 71,
+      "bottom": 157
+    },
+    {
+      "category": "car",
+      "left": 349,
+      "top": 78,
+      "right": 501,
+      "bottom": 139
+    }
+  ],
+  "00070489.jpg": [
+    {
+      "category": "motorized_vehicle",
+      "left": 611,
+      "top": 149,
+      "right": 714,
+      "bottom": 268
+    },
+    {
+      "category": "car",
+      "left": 347,
+      "top": 266,
+      "right": 643,
+      "bottom": 477
+    }
+  ],
+  "00090823.jpg": [
+    {
+      "category": "car",
+      "left": 446,
+      "top": 80,
+      "right": 505,
+      "bottom": 123
+    }
+  ],
+  "00076893.jpg": [
+    {
+      "category": "car",
+      "left": 382,
+      "top": 109,
+      "right": 586,
+      "bottom": 262
+    }
+  ],
+  "00073542.jpg": [
+    {
+      "category": "non-motorized_vehicle",
+      "left": 1,
+      "top": 215,
+      "right": 96,
+      "bottom": 407
+    },
+    {
+      "category": "car",
+      "left": 244,
+      "top": 267,
+      "right": 410,
+      "bottom": 386
+    }
+  ],
+  "00076323.jpg": [
+    {
+      "category": "car",
+      "left": 101,
+      "top": 98,
+      "right": 200,
+      "bottom": 138
+    }
+  ],
+  "00008097.jpg": [
+    {
+      "category": "car",
+      "left": 462,
+      "top": 112,
+      "right": 499,
+      "bottom": 129
+    },
+    {
+      "category": "car",
+      "left": 140,
+      "top": 98,
+      "right": 180,
+      "bottom": 116
+    },
+    {
+      "category": "car",
+      "left": 256,
+      "top": 347,
+      "right": 499,
+      "bottom": 479
+    },
+    {
+      "category": "car",
+      "left": 406,
+      "top": 97,
+      "right": 437,
+      "bottom": 112
+    },
+    {
+      "category": "car",
+      "left": 500,
+      "top": 122,
+      "right": 550,
+      "bottom": 141
+    },
+    {
+      "category": "car",
+      "left": 435,
+      "top": 104,
+      "right": 479,
+      "bottom": 121
+    },
+    {
+      "category": "car",
+      "left": 377,
+      "top": 95,
+      "right": 408,
+      "bottom": 112
+    }
+  ],
+  "00084376.jpg": [
+    {
+      "category": "car",
+      "left": 92,
+      "top": 97,
+      "right": 175,
+      "bottom": 131
+    },
+    {
+      "category": "car",
+      "left": 71,
+      "top": 137,
+      "right": 181,
+      "bottom": 188
+    }
+  ],
+  "00090932.jpg": [
+    {
+      "category": "car",
+      "left": 276,
+      "top": 188,
+      "right": 585,
+      "bottom": 330
+    }
+  ],
+  "00055029.jpg": [
+    {
+      "category": "car",
+      "left": 556,
+      "top": 74,
+      "right": 577,
+      "bottom": 94
+    },
+    {
+      "category": "car",
+      "left": 198,
+      "top": 312,
+      "right": 429,
+      "bottom": 478
+    },
+    {
+      "category": "car",
+      "left": 350,
+      "top": 138,
+      "right": 448,
+      "bottom": 189
+    },
+    {
+      "category": "car",
+      "left": 316,
+      "top": 65,
+      "right": 358,
+      "bottom": 91
+    },
+    {
+      "category": "car",
+      "left": 524,
+      "top": 70,
+      "right": 551,
+      "bottom": 87
+    }
+  ],
+  "00005645.jpg": [
+    {
+      "category": "car",
+      "left": 424,
+      "top": 191,
+      "right": 584,
+      "bottom": 314
+    }
+  ],
+  "00004900.jpg": [
+    {
+      "category": "car",
+      "left": 150,
+      "top": 186,
+      "right": 214,
+      "bottom": 234
+    },
+    {
+      "category": "motorized_vehicle",
+      "left": 60,
+      "top": 128,
+      "right": 76,
+      "bottom": 146
+    }
+  ],
+  "00054461.jpg": [
+    {
+      "category": "car",
+      "left": 459,
+      "top": 63,
+      "right": 490,
+      "bottom": 87
+    },
+    {
+      "category": "pickup_truck",
+      "left": 619,
+      "top": 158,
+      "right": 714,
+      "bottom": 267
+    },
+    {
+      "category": "car",
+      "left": 440,
+      "top": 80,
+      "right": 485,
+      "bottom": 113
+    }
+  ],
+  "00073368.jpg": [
+    {
+      "category": "car",
+      "left": 573,
+      "top": 15,
+      "right": 611,
+      "bottom": 27
+    },
+    {
+      "category": "car",
+      "left": 488,
+      "top": 12,
+      "right": 517,
+      "bottom": 31
+    },
+    {
+      "category": "car",
+      "left": 439,
+      "top": 85,
+      "right": 501,
+      "bottom": 127
+    }
+  ],
+  "00073229.jpg": [
+    {
+      "category": "car",
+      "left": 600,
+      "top": 162,
+      "right": 637,
+      "bottom": 203
+    },
+    {
+      "category": "car",
+      "left": 612,
+      "top": 133,
+      "right": 636,
+      "bottom": 157
+    },
+    {
+      "category": "car",
+      "left": 125,
+      "top": 188,
+      "right": 218,
+      "bottom": 249
+    },
+    {
+      "category": "car",
+      "left": 682,
+      "top": 140,
+      "right": 712,
+      "bottom": 163
+    }
+  ],
+  "00075545.jpg": [
+    {
+      "category": "car",
+      "left": 617,
+      "top": 210,
+      "right": 708,
+      "bottom": 250
+    },
+    {
+      "category": "car",
+      "left": 505,
+      "top": 221,
+      "right": 602,
+      "bottom": 280
+    },
+    {
+      "category": "car",
+      "left": 401,
+      "top": 145,
+      "right": 452,
+      "bottom": 165
+    },
+    {
+      "category": "car",
+      "left": 682,
+      "top": 182,
+      "right": 715,
+      "bottom": 219
+    },
+    {
+      "category": "car",
+      "left": 376,
+      "top": 187,
+      "right": 460,
+      "bottom": 210
+    },
+    {
+      "category": "motorized_vehicle",
+      "left": 687,
+      "top": 307,
+      "right": 715,
+      "bottom": 368
+    },
+    {
+      "category": "car",
+      "left": 374,
+      "top": 178,
+      "right": 453,
+      "bottom": 195
+    },
+    {
+      "category": "car",
+      "left": 441,
+      "top": 210,
+      "right": 527,
+      "bottom": 254
+    },
+    {
+      "category": "car",
+      "left": 552,
+      "top": 237,
+      "right": 652,
+      "bottom": 305
+    },
+    {
+      "category": "car",
+      "left": 650,
+      "top": 182,
+      "right": 691,
+      "bottom": 204
+    },
+    {
+      "category": "car",
+      "left": 391,
+      "top": 204,
+      "right": 450,
+      "bottom": 237
+    },
+    {
+      "category": "car",
+      "left": 567,
+      "top": 158,
+      "right": 633,
+      "bottom": 187
+    },
+    {
+      "category": "car",
+      "left": 161,
+      "top": 188,
+      "right": 214,
+      "bottom": 209
+    },
+    {
+      "category": "car",
+      "left": 209,
+      "top": 272,
+      "right": 288,
+      "bottom": 339
+    },
+    {
+      "category": "car",
+      "left": 612,
+      "top": 263,
+      "right": 715,
+      "bottom": 340
+    },
+    {
+      "category": "car",
+      "left": 487,
+      "top": 153,
+      "right": 516,
+      "bottom": 176
+    },
+    {
+      "category": "car",
+      "left": 599,
+      "top": 171,
+      "right": 660,
+      "bottom": 199
+    },
+    {
+      "category": "car",
+      "left": 510,
+      "top": 145,
+      "right": 542,
+      "bottom": 172
+    },
+    {
+      "category": "car",
+      "left": 569,
+      "top": 140,
+      "right": 621,
+      "bottom": 158
+    }
+  ],
+  "00078088.jpg": [
+    {
+      "category": "car",
+      "left": 320,
+      "top": 220,
+      "right": 617,
+      "bottom": 477
+    }
+  ],
+  "00034007.jpg": [
+    {
+      "category": "car",
+      "left": 115,
+      "top": 130,
+      "right": 232,
+      "bottom": 191
+    },
+    {
+      "category": "car",
+      "left": 149,
+      "top": 97,
+      "right": 237,
+      "bottom": 130
+    }
+  ],
+  "00093206.jpg": [
+    {
+      "category": "car",
+      "left": 351,
+      "top": 74,
+      "right": 543,
+      "bottom": 225
+    },
+    {
+      "category": "car",
+      "left": 268,
+      "top": 164,
+      "right": 490,
+      "bottom": 366
+    }
+  ],
+  "00001133.jpg": [
+    {
+      "category": "car",
+      "left": 275,
+      "top": 119,
+      "right": 510,
+      "bottom": 249
+    },
+    {
+      "category": "motorized_vehicle",
+      "left": 1,
+      "top": 129,
+      "right": 46,
+      "bottom": 185
+    },
+    {
+      "category": "car",
+      "left": 516,
+      "top": 77,
+      "right": 660,
+      "bottom": 141
+    }
+  ]
+}

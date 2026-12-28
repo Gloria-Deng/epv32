@@ -1,0 +1,439 @@
+
+=== 0. hand encoders vs published RISC-V encodings ===
+ok    add x1,x1,x2 == 0x002080B3                                       0x002080b3 (2130099)
+ok    nop == 0x00000013                                                0x00000013 (19)
+ok    ebreak == 0x00100073                                             0x00100073 (1048691)
+ok    ecall == 0x00000073                                              0x00000073 (115)
+ok    mret == 0x30200073                                               0x30200073 (807403635)
+ok    wfi == 0x10500073                                                0x10500073 (273678451)
+ok    jal x0,0 == 0x0000006F                                           0x0000006f (111)
+ok    bne x0,x0,-4 == 0xFE001EE3                                       0xfe001ee3 (4261420771)
+ok    beq x0,x0,0 really decodes to offset 0 (spin in place)           0x80000000 (2147483648)
+ok    BNE taken with offset -8 really goes to pc-8                     0x80000038 (2147483704)
+ok    jal x0,-8 from RAM leaves the map -> cause 0                     (0x00000000 (0), 0x7ffffff8 (2147483640), 0x80000040 (2147483712))
+ok    JAL with inst[14:12] != 0 is legal (RTL: other_f3_bad bug)       (None, 0x80000004 (2147483652), 0x80001000 (2147487744))
+
+=== 1. RV32I base ALU ===
+ok    ADD wraps mod 2^32: 0xFFFFFFF0 + 0x20                            0x00000010 (16)
+ok    ADD commits rd=3, retires 1, pc -> pc+4                          (0x00000003 (3), 'int', 0x00000001 (1), 0x80000004 (2147483652))
+ok    a write to x0 is not a commit (rd/wdata None)                    (None, None, True)
+ok    SLT both negative: -5 < -2 -> 1                                  0x00000001 (1)
+ok    SLTU 0xFFFFFFFB < 0xFFFFFFFE -> 1                                0x00000001 (1)
+ok    OP funct3=4 is XOR                                               0xffffffd0 (4294967248)
+ok    OP funct3=6 is OR                                                0x000000ff (255)
+ok    OP funct3=7 is AND                                               0x0000000f (15)
+ok    OP funct3=3 is SLTU 1 vs -1                                      0x00000001 (1)
+ok    OP funct3=2 is SLT 1 vs -1                                       0x00000000 (0)
+ok    OP-IMM funct3=0 is ADDI -5+3                                     0xfffffffe (4294967294)
+ok    OP-IMM funct3=2 is SLTI -5<3                                     0x00000001 (1)
+ok    OP-IMM funct3=3 is SLTIU -5<3                                    0x00000000 (0)
+ok    OP-IMM funct3=4 is XORI                                          0x0f0f0fff (252645375)
+ok    OP-IMM funct3=6 is ORI                                           0x000000ff (255)
+ok    OP-IMM funct3=7 is ANDI -16                                      0x000000f0 (240)
+ok    SLT 5 < -2 -> 0                                                  0x00000000 (0)
+ok    SUB 5 - 9                                                        0xfffffffc (4294967292)
+ok    SRA 0x80000000 >> 4 (register form)                              0xf8000000 (4160749568)
+ok    SRL 0x80000000 >> 4                                              0x08000000 (134217728)
+ok    SLL shift amount taken mod 32 (shamt 31)                         0x80000000 (2147483648)
+ok    SLLI x3 = x1 << 4  (legal: inst[31:25]==0)                       0x00000ab0 (2736)
+ok    SRAI -32 >>i 3 = -4  (inst[30]=1 IS a legal SRAI)                0xfffffffc (4294967292)
+ok    ORI imm=0x400 stays legal (inst[30] 属于立即数, 不是 funct)             0x00000401 (1025)
+ok    SLLI shamt[5]=1 -> illegal (rv32mi/shamt 的 0x02051513)           (0x00000002 (2), 0x02009193 (33591699))
+ok    SRLI shamt[5]=1 -> illegal (旧 RTL 只看 inst[31:26], 漏的就是这一位)       0x00000002 (2)
+ok    SLLI x3,x1,16 仍然合法 (shamt[4] 置位不该陷入)                             0x00010000 (65536)
+ok    DIV 仍然合法 (旧 RTL 把 f3=4/5 判非法, rv32um/div 栽过)                     0x00000000 (0)
+ok    M8 之后 RTL 镜像 == 规范 (六条编码逐位相同)                                    (True, [True, True, False, False, False, False])
+ok    旧 RTL 形状确实与规范不同 (否则这条合流断言是空跑)                                    True
+ok    LUI x3, 0x12345                                                  0x12345000 (305418240)
+ok    AUIPC x4, 1 at pc=0x80000004                                     0x80001004 (2147487748)
+
+=== 2. branches, jumps, and the branch-to-nowhere quirk ===
+ok    BRANCH NOT TAKEN: pc+4, no redirect, no reg write                (None, None, 0x80000004 (2147483652))
+ok    ... a not-taken branch still retires (minstret +1)               0x00000001 (1)
+ok    BEQ taken -> pc + 16                                             0x80000010 (2147483664)
+ok    BNE equal -> taken=False                                         0x80000004 (2147483652)
+ok    BNE differ -> taken=True                                         0x80000008 (2147483656)
+ok    BLT -1 < 1 -> taken=True                                         0x80000008 (2147483656)
+ok    BGE -1, 1 -> taken=False                                         0x80000004 (2147483652)
+ok    BLT 1 < -1 -> taken=False                                        0x80000004 (2147483652)
+ok    BGE 1, -1 -> taken=True                                          0x80000008 (2147483656)
+ok    BLTU 0xFFFFFFFF < 1 -> taken=False                               0x80000004 (2147483652)
+ok    BGEU 0xFFFFFFFF, 1 -> taken=True                                 0x80000008 (2147483656)
+ok    BEQ taken with offset -8: 0x80000040 -> 0x80000038               0x80000038 (2147483704)
+ok    JAL: rd = pc+4, pc = pc + imm                                    (0x80000004 (2147483652), 0x80000008 (2147483656))
+ok    JAL backwards: link = pc+4, target = pc-4096                     (0x80001004 (2147487748), 0x80000000 (2147483648))
+ok    JALR clears target bit0 (x1 = 0x80000011, imm = 0)               (0x80000004 (2147483652), 0x80000010 (2147483664))
+ok    JALR 0x80000013-2 = 0x80000011 -> 0x80000010                     0x80000010 (2147483664)
+ok    JALR to a halfword-misaligned target -> cause 0, mtval = target  (0x00000000 (0), 0x00000000 (0), 0x80000002 (2147483650))
+ok    ... the jumping instruction does not retire                      (0x00000000 (0), 0x80000040 (2147483712))
+ok    not-taken BEQ to an unmapped target does NOT trap (M5)           (None, 0x00000001 (1), 0x80000004 (2147483652))
+ok    taken BEQ to an unmapped target traps cause 0                    (0x00000000 (0), 0x00000000 (0), 0x7ffff000 (2147479552))
+ok    ... mepc = the branch pc, bit0 cleared                           0x80000000 (2147483648)
+
+=== 3. loads, stores, byte enables ===
+ok    SW commit tuple (addr, wdata, be)                                (0x80000100 (2147483904), 0xdeadbeef (3735928559), 0x0000000f (15), 0x00000001 (1))
+ok    SW really wrote the RAM array                                    0xdeadbeef (3735928559)
+ok    SW commits no register write and no loads                        (None, [])
+ok    LW round trip: rd/wdata, stores empty                            (0x00000004 (4), 0xdeadbeef (3735928559), [], [(0x80000100 (2147483904), 0xdeadbeef (3735928559))])
+ok    LB 0x99 -> 0xFFFFFF99                                            0xffffff99 (4294967193)
+ok    LBU 0x99 -> 0x99                                                 0x00000099 (153)
+ok    LH 0x7899 -> 0x7899                                              0x00007899 (30873)
+ok    LHU 0x7899 -> 0x7899                                             0x00007899 (30873)
+ok    SB at addr%4==0 -> be=0b0001                                     (0x00000001 (1), 0xffffffab (4294967211))
+ok    SH at addr%4==0 -> be=0b0011                                     (0x00000003 (3), 0xffffcdde (4294954462))
+ok    LB at addr%4==1 does NOT fault and reads byte 1 (M6 hardware path) (None, 0xffffffff (4294967295))
+ok    lb @addr%4==0 (off=0 取字节 0..1)                                   (None, 0x00000011 (17))
+ok    lb @addr%4==1 (off=1 取字节 1..2)                                   (None, 0x00000022 (34))
+ok    lb @addr%4==3 (off=3 取字节 3..4)                                   (None, 0x00000044 (68))
+ok    lbu @addr%4==3 (off=3 取字节 3..4)                                  (None, 0x00000044 (68))
+ok    lh @addr%4==0 (off=0 取字节 0..2)                                   (None, 0x00002211 (8721))
+ok    lh @addr%4==2 (off=2 取字节 2..4)                                   (None, 0x00004433 (17459))
+ok    lh @addr%4==1 (off=1 取字节 1..3)                                   (None, 0x00003322 (13090))
+ok    lhu @addr%4==1 (off=1 取字节 1..3)                                  (None, 0x00003322 (13090))
+ok    lhu @addr%4==3 (off=3 取字节 3..5)                                  (None, 0x00005544 (21828))
+ok    lw @addr%4==0 (off=0 取字节 0..3)                                   (None, 0x44332211 (1144201745))
+ok    lw @addr%4==1 (off=1 取字节 1..4)                                   (None, 0x55443322 (1430532898))
+ok    lw @addr%4==2 (off=2 取字节 2..5)                                   (None, 0x66554433 (1716864051))
+ok    lw @addr%4==3 (off=3 取字节 3..6)                                   (None, 0x77665544 (2003195204))
+ok    quirk 3 (legacy addr_ok demanded %4==0) still reproducible on demand 0x00000005 (5)
+ok    LW across a word boundary is assembled from two aligned reads (M6) (None, 0xaaffffff (2868903935))
+ok    SW at addr%4==1 lands across two words, be is the byte-lane union (0x80000101 (2147483905), 0x44332211 (1144201745), 0x0000000f (15), 0x33221100 (857870592), 0x00000044 (68))
+ok    rs1=x0 bases the address at 0, so 16(x0) is off the map -> cause 5 0x00000005 (5)
+ok    LW with a negative imm_i reads x1-4                              0xcafef00d (3405705229)
+ok    SW with a negative imm_s writes x1-4                             (0x80000100 (2147483904), 0xfeedface (4277009102))
+ok    load_image is little-endian and byte granular                    [0x04030201 (67305985), 0x00000005 (5)]
+ok    reads of unwritten words return 0 (sparse RAM)                   0x00000000 (0)
+
+=== 4. precise traps and RTL priority order ===
+ok    hardware tier (M6): LW at addr%4==2 splits across two words, no trap (None, 0x00001122 (4386))
+ok    trapping tier (=SUPPORT_UNALIGNED 0): cause 4, mtval = faulting address (0x00000004 (4), 0x00000004 (4), 0x80000102 (2147483906))
+ok    ... nothing commits: rd None, retired False, minstret 0          (None, False, 0x00000000 (0), [])
+ok    ... mepc = pc with bit0 cleared, pc = mtvec_base (mode bits masked) (0x80000000 (2147483648), 0x80000080 (2147483776))
+ok    trapping tier: UNALIGNED SW reports cause 6 and writes nothing   (0x00000006 (6), 0x00000000 (0))
+ok    LW from aligned-but-unmapped -> cause 5                          0x00000005 (5)
+ok    aligned SW one word past the last RAM word -> cause 7            0x00000007 (7)
+ok    M6 tier: LH at addr%4==2 is aligned for a halfword -> reads, no fault 0x00001122 (4386)
+ok    M6 tier: LHU at addr%4==3 splits across the two words            0x00007711 (30481)
+ok    legacy tier: LH at addr%4==2 -> LOAD ACCESS FAULT, not misaligned 0x00000005 (5)
+ok    ILLEGAL instruction -> cause 2, mtval = whole instruction word   (0x00000002 (2), 0x00000002 (2), 0xffffffff (4294967295))
+ok    SYSTEM funct3=4 (csr_f3_bad)                                     0x00000002 (2)
+ok    OP funct7=0x7F (reg_op_bad)                                      0x00000002 (2)
+ok    OP funct3=4 f7=0 = XOR (legal)                                   None
+ok    BRANCH funct3=2 (br_f3_bad)                                      0x00000002 (2)
+ok    LOAD funct3=3 (ld_f3_bad)                                        0x00000002 (2)
+ok    STORE funct3=3 (st_f3_bad)                                       0x00000002 (2)
+ok    JALR funct3=1 (other_f3_bad)                                     0x00000002 (2)
+ok    SYSTEM code 0x123 (sys_bad)                                      0x00000002 (2)
+ok    LOAD funct3=7 NOT rejected (quirk 5)                             None
+ok    opcode 0x7F unknown                                              0x00000002 (2)
+ok    OP f7=1 funct3=4 = DIV (legal)                                   None
+ok    priority: illegal decode beats instruction access fault          (0x00000002 (2), 0xffffffff (4294967295))
+ok    instruction access fault: bad EX pc -> cause 1, mtval = pc       (0x00000001 (1), 0x00000001 (1), 0xc0000000 (3221225472))
+ok    mret to a bad address: mepc write cleared bit0, pc = mepc        (0xc0000000 (3221225472), 0xc0000000 (3221225472))
+ok    ... and the next fetch faults with cause 1                       0x00000001 (1)
+
+=== 5. ebreak / ecall / mret / wfi ===
+ok    EBREAK -> cause 3, mtval = pc                                    (0x00000003 (3), 0x80000000 (2147483648), 0x00000003 (3))
+ok    ... trapped instruction does not retire                          0x00000000 (0)
+ok    ECALL from M -> cause 11, mtval 0                                (0x0000000b (11), 0x00000000 (0))
+ok    ... MIE cleared, MPIE <- MIE, MPP forced to 11                   0x00001880 (6272)
+ok    ... MPIE <- 0 when MIE was already 0                             0x00001800 (6144)
+ok    handler entry: pc = mtvec, mepc = ecall pc                       (0x80000040 (2147483712), 0x80000000 (2147483648))
+ok    MRET: pc <- mepc[31:1]0, MIE <- MPIE, MPIE <- 1                  (0x80000000 (2147483648), 0x00001888 (6280))
+ok    MRET never retires (ex_commit excludes mret_go)                  (0x00000000 (0), 0x00000000 (0), False, None)
+ok    WFI = NOP (retires, pc+4, no reg write)                          (None, 0x80000004 (2147483652), 0x00000001 (1))
+ok    FENCE = NOP                                                      (None, 0x80000004 (2147483652), 0x00000001 (1))
+ok    FENCE.I (funct3=1) = NOP                                         (None, 0x80000008 (2147483656), 0x00000002 (2))
+
+=== 6. Zicsr + machine-mode CSRs ===
+ok    CSRRW with rd=x0: no commit, CSR still written                   (None, 0xcafebabe (3405691582))
+ok    CSRRS with rs1=x0: reads the old value, write suppressed         (0xcafebabe (3405691582), 0xcafebabe (3405691582))
+ok    CSRRC clears exactly the bits it read                            (None, 0x00000000 (0))
+ok    CSRRWI writes the 5-bit zimm, rd gets the old value              (0x00000000 (0), 0x00000009 (9))
+ok    CSRRCI clears the zimm bits                                      (0x0000000f (15), 0x00000006 (6))
+ok    undefined CSR: NO TRAP, rd <- 0, write ignored                   (None, 0x00000000 (0), 0x00000000 (0))
+ok    misa == 0x40001200                                               0x40001200 (1073746432)
+ok    mvendorid/marchid/mhartid = 0, mimpid = IMPID                    [0x00000000 (0), 0x00000000 (0), 0x00000000 (0), 0x00000003 (3)]
+ok    mstatus reads 0 out of reset (MPP not forced until written)      (0x00000000 (0), 0x00000000 (0))
+ok    a mstatus write only ever lands MIE / MPIE / MPP=11              (0x00001888 (6280), 0x00001888 (6280))
+ok    ... and clearing it can never clear MPP                          0x00001800 (6144)
+ok    MIE is settable, MPIE stays 0, MPP stays 11                      0x00001808 (6152)
+ok    mepc write clears bit0                                           0x00001112 (4370)
+ok    mtvec keeps the raw mode bits (no WARL masking)                  0x80000103 (2147483907)
+ok    mip is read-only                                                 0x00000000 (0)
+ok    misa write ignored                                               0x40001200 (1073746432)
+ok    M9: mcycle accepts a write (it used to be swallowed)             0x00001234 (4660)
+ok    M9: mcycleh composes into the same 64-bit counter                0x00000000000000000000000500001234 (21474841140)
+ok    M9: two half-writes make ONE 64-bit minstret                     0x0000000000000000ffffffffffffffff (18446744073709551615)
+ok    M9: the writer instruction suppresses its own increment (low)    0x00000000 (0)
+ok    M9: ... and the high half reads back 0 too                       0x00000000 (0)
+ok    M9: csrw minstret,x0 leaves exactly 0, not 1                     0x00000000 (0)
+ok    M9: the very next read sees the written value                    0x00000000 (0)
+ok    M9: mcountinhibit.IR freezes minstret                            0x00000004 (4)
+ok    M9: ... and clearing IR restarts it                              0x00000005 (5)
+ok    M9: mcountinhibit is WARL to CY|IR only                          0x00000000 (0)
+ok    M9: mcountinhibit keeps CY and IR, drops TM/HPM                  0x00000005 (5)
+ok    M9: pmpaddr0 WARL drops the 2 bits with no physical address      0x3fffffff (1073741823)
+ok    M9: pmpcfg0 keeps 6 writable bits per entry                      0x3f3f3f3f (1061109567)
+ok    M9: ... and that same write locked all four entries              [0x00000001 (1), 0x00000001 (1), 0x00000001 (1), 0x00000001 (1)]
+ok    M9: a locked pmpcfg cannot be cleared before reset               0x3f3f3f3f (1061109567)
+ok    M9: the lock protects the paired pmpaddr too                     0x00000000 (0)
+ok    M9: an unlocked pmpaddr retains all 30 implemented bits          0x12345678 (305419896)
+ok    M9: pmpaddr4 (not implemented) still reads 0 and ignores writes  0x00000000 (0)
+ok    csrr x3, mcycle samples the EX-stage clock (IF@0 ID@1 EX@2)      0x00000002 (2)
+ok    csrr x4, minstret reads the retired count                        0x00000008 (8)
+ok    mcycle/mcycleh and cycle/cycleh aliases                          [0x00000002 (2), 0x00000001 (1), 0x00000002 (2), 0x00000001 (1)]
+ok    minstret/minstreth and instret/instreth aliases                  [0x00000003 (3), 0x00000001 (1), 0x00000003 (3), 0x00000001 (1)]
+ok    0x7C0 mirrors vcfg                                               0x00001234 (4660)
+ok    0x7C0 mirror is read-only                                        0x00001234 (4660)
+ok    EPV_ENABLE=0 makes the 0x7C0 mirror read 0                       0x00000000 (0)
+
+=== 7. RV32M with the two RISC-V corner cases ===
+ok    MUL                                                              0x00020001 (131073)
+ok    MUL -1*2                                                         0xfffffffe (4294967294)
+ok    MULH -1*-1                                                       0x00000000 (0)
+ok    MULH -1*2                                                        0xffffffff (4294967295)
+ok    MULHU                                                            0xfffffffe (4294967294)
+ok    MULHSU -1*2u                                                     0xffffffff (4294967295)
+ok    MULHSU INT_MIN*(2^32-1): -2^63+2^31                              0x80000000 (2147483648)
+ok    DIV -20/3 trunc                                                  0xfffffffa (4294967290)
+ok    DIVU                                                             0x7fffffff (2147483647)
+ok    REM -7%2 = -1                                                    0xffffffff (4294967295)
+ok    REMU                                                             0x00000001 (1)
+ok    REM 17%5                                                         0x00000002 (2)
+ok    DIV INT_MIN/-1 -> INT_MIN                                        0x80000000 (2147483648)
+ok    REM INT_MIN%-1 -> 0                                              0x00000000 (0)
+ok    DIV by zero -> -1                                                0xffffffff (4294967295)
+ok    DIVU by zero -> -1                                               0xffffffff (4294967295)
+ok    REM by zero -> dividend                                          0x0000000c (12)
+ok    REMU by zero -> dividend                                         0x0000000c (12)
+ok    REM with a negative dividend keeps the dividend's sign (RTL sign fix) 0x00000000 (0)
+ok    MULHSU INT_MIN * INT_MAX: -2^62+2^31 -> high 0xC0000000          0xc0000000 (3221225472)
+ok    MIRROR_RTL_DECODE_BUGS 两侧一致 (DIV/SLLI 都不再被判非法)                   [(None, 0x00000005 (5)), (None, 0x00000010 (16)), (None, 0x00000005 (5)), (None, 0x00000010 (16))]
+ok    旧 RTL 形状确实会把 DIV 与 SLLI 判非法 (合流断言不是空跑)                           [True, True, False, False]
+ok    ... and the flag is restored                                     False
+
+=== 8. machine timer interrupt ===
+ok    TIMER IRQ: mcause = (1<<31)|7                                    0x80000007 (2147483655)
+ok    ... taken at the trap vector with mtval = 0                      (0x80000040 (2147483712), 0x00000000 (0))
+ok    ... the interrupted instruction does not commit                  (False, None)
+ok    ... MIE cleared, MPIE set from the old MIE                       (0x00000000 (0), 0x00000080 (128))
+ok    ... mepc = the preempted pc                                      0x80000004 (2147483652)
+ok    ... minstret counted the one instruction that retired first: mtime hits mtimecmp=3 during the branch's own EX (cycle 3) 0x00000001 (1)
+ok    ... the IRQ never re-fires because MIE is now 0                  None
+ok    IRQ mode 0 (Direct) -> target 0x80000100                         0x80000100 (2147483904)
+ok    IRQ mode 1 (Vectored, per spec) -> target 0x8000011c             0x8000011c (2147483932)
+ok    IRQ mode 2 (reserved -> direct) -> target 0x80000100             0x80000100 (2147483904)
+ok    IRQ mode 3 (reserved -> direct) -> target 0x80000100             0x80000100 (2147483904)
+ok    MIRROR_RTL_MTVEC_MODE_BIT: the RTL reads mtvec[1], so mode 1 is DIRECT 0x80000100 (2147483904)
+ok    ... and mode 2 is the one the RTL treats as vectored             0x8000011c (2147483932)
+ok    mstatus.MIE = 0 masks the interrupt                              None
+ok    mie = 0 masks the interrupt                                      None
+ok    mip bit7 tracks mtime >= mtimecmp                                0x00000001 (1)
+ok    priority: external (11) beats timer (7) beats soft (3)           0x0000000b (11)
+ok    ... then timer (7)                                               0x00000007 (7)
+ok    ... then software (3)                                            0x00000003 (3)
+ok    mie without a matching mip source stays silent                   None
+ok    cycles_per_step hook charges 8 cycles per step                   0x00000008 (8)
+ok    set_cycle_model hook drives the cycle counter                    [0x00000064 (100), 0x000000d2 (210), 0x0000014a (330)]
+ok    mtime counts real cycles; loads sample it at their MEM beat      (0x00000003 (3), 0x00000004 (4))
+ok    writing TIMER mtime lands on the edge that ends the store's MEM beat, so the very next load's MEM beat reads it back unchanged 0x00000064 (100)
+ok    TIMER mtime is readable as a word                                0x00000064 (100)
+ok    TIMER mtimehi write lands in bits 63:32                          0xdeadbeef (3735928559)
+ok    TIMER mtimehi read-back                                          0xdeadbeef (3735928559)
+
+=== 9. UART / TIMER / SYSC observable behaviour ===
+ok    UART DATA write appends the low byte to uart_tx                  (b'H', b'H')
+ok    UART STATUS reads tx-idle / rx-empty = 1                         0x00000001 (1)
+ok    a UART store shows up in the commit trace                        (0x90000000 (2415919104), 0x0000000f (15))
+ok    UART DATA keeps only data[7:0]                                   b'f'
+ok    TIMER mtimecmp low write leaves the reset all-ones high half     0x0000000000000000ffffffff00003039 (18446744069414596665)
+ok    TIMER mtimecmp high word writable                                0x00000000000000000000001200003039 (77309423673)
+ok    mtimecmp = 0 makes mtime >= mtimecmp, so mip bit7 rises          0x00000001 (1)
+ok    ... and mtimecmph = 0 clears the top half                        0x00000000 (0)
+ok    SYSC COMMIT raises SimHalt(written value)                        0x0000005a (90)
+ok    ... StepResult.halt carries the same value                       0x0000005a (90)
+ok    SYSC SYSID reads the platform signature                          0xe01c9a53 (3759970899)
+ok    SYSC CTRL is not implemented: reads 0                            0x00000000 (0)
+ok    UART DIV reads back the reset divisor                            0x000001b2 (434)
+ok    addr_ok (M6): RAM / UART aligned / UART+2 / hole / last word / past [True, True, True, False, True, False]
+ok    legacy addr_ok rejected UART+2 too (that is what quirk 3 was)    False
+ok    the whole 64-byte peripheral window decodes                      [True, False, True, True]
+ok    UART shifter: 'H' written at bus cycle 3 loads the shifter on the next edge; tx_run holds cycles 5..14 (divisor 1, 10 bits) [0x00000001 (1), 0x00000000 (0), 0x00000000 (0), 0x00000000 (0), 0x00000000 (0), 0x00000000 (0), 0x00000000 (0), 0x00000000 (0), 0x00000001 (1)]
+ok    ... and the byte itself still reached uart_tx                    b'H'
+ok    a taken branch flushes two slots: the target's EX lands at cycle 5 0x00000005 (5)
+ok    load-use hazard costs one ID stall: the dependent CSR reads at 4 0x00000004 (4)
+ok    ... and the pipeline recovers to one EX per cycle (next at 5)    0x00000005 (5)
+ok    DIV freezes EX for 33 beats: the next EX samples mcycle at 35    0x00000023 (35)
+ok    an LVB behind a store waits one grant beat: its last EX is 7 and the following CSR samples mcycle at 8 0x00000008 (8)
+ok    an LVB with a free bus takes 4 beats: the following CSR reads at 6 0x00000006 (6)
+
+=== 10. EPV: all 17 opcodes decode legal, field_bad traps ===
+ok    EPV.LVB v1, 0(x15) legal                                         None
+ok    EPV.SVB v2, 0(x15) legal                                         None
+ok    EPV.MVX v7, x1 legal                                             None
+ok    EPV.XMV x5, v3 legal (rd < 8)                                    None
+ok    EPV.CFG x1 legal                                                 None
+ok    EPV.CFGR x2 legal                                                None
+ok    EPV.VDOT8 x5,v1,v2 legal                                         None
+ok    EPV.VMAC4 legal                                                  None
+ok    EPV.VADD8 legal                                                  None
+ok    EPV.VREQ4 legal                                                  None
+ok    EPV.VMAX8 legal                                                  None
+ok    EPV.VRELU8 legal                                                 None
+ok    EPV.VSRA4 legal                                                  None
+ok    EPV.VZERO legal                                                  None
+ok    EPV.VPOOL2 legal                                                 None
+ok    EPV.VSUB8 legal                                                  None
+ok    EPV.VMIN8 legal                                                  None
+ok    EPV.VDOT2T vector fields legal                                   None
+ok    LVB rd=8 legal (rd not a vec field)                              None
+ok    SVB [11:7]=8 legal (vs3, unchecked)                              None
+ok    CFGR x11 legal (the nn_bench encoding)                           None
+ok    XMV rd=8 legal (rd is a GPR)                                     None
+ok    CFG rs1=8 legal (C0 never checks rs1)                            None
+ok    MVX rs2=8 legal (rs2 unchecked)                                  None
+ok    MVX vd=15 legal (VRF widened to 16)                              None
+ok    MVX vd=16 -> illegal (rd_is_vec)                                 0x00000002 (2)
+ok    VDOT8 rd/vs1/vs2 all >=8 legal                                   None
+ok    VZERO vs1/vs2 >=8 legal                                          None
+ok    VRELU8 vs2=8 legal (single-source)                               None
+ok    VPOOL2 vs2=8 legal (single-source)                               None
+ok    C1 vd/vs1/vs2 = 15 legal                                         None
+ok    VSRA4 vs1=16 -> illegal (rs1_is_vec)                             0x00000002 (2)
+ok    VREQ4 vs2=16 -> illegal                                          0x00000002 (2)
+ok    C1 vs2=16 -> illegal                                             0x00000002 (2)
+ok    C1 vs1=16 -> illegal (rs1 checked)                               0x00000002 (2)
+ok    C1 vd=16 -> illegal                                              0x00000002 (2)
+ok    C1 funct3!=0 -> illegal                                          0x00000002 (2)
+ok    C1 funct7=0 undefined -> illegal                                 0x00000002 (2)
+ok    VREQ4.RELU is illegal when the extension is disabled             0x00000002 (2)
+ok    VDOT2T vd>=16 -> illegal                                         0x00000002 (2)
+ok    VDOT2T vs1>=16 -> illegal                                        0x00000002 (2)
+ok    VDOT2T vs2>=16 -> illegal                                        0x00000002 (2)
+ok    VDOT2T funct3!=0 -> illegal                                      0x00000002 (2)
+ok    C0 funct3=6 undefined -> illegal                                 0x00000002 (2)
+ok    C0 funct3=7 undefined -> illegal                                 0x00000002 (2)
+ok    EPV_ENABLE=0: CUSTOM1 becomes an illegal instruction             0x00000002 (2)
+ok    EPV_TMAC_ENABLE=0: VDOT2T becomes an illegal instruction         0x00000002 (2)
+ok    VDOT2T decodes four ternary groups and accumulates int32 lanes   (None, [0x00000115 (277), 0x00000115 (277), 0x00000115 (277), 0x00000115 (277)])
+ok    VDOT2T all +1 at INT8_MAX gives 4*2032 without saturation        [0x000007f0 (2032), 0x000007f0 (2032), 0x000007f0 (2032), 0x000007f0 (2032)]
+ok    VDOT2T all -1 at INT8_MAX gives 4*-2032 without saturation       [0xfffff810 (4294965264), 0xfffff810 (4294965264), 0xfffff810 (4294965264), 0xfffff810 (4294965264)]
+ok    VDOT2T all-zero weights preserve accumulators exactly            [0x00000001 (1), 0xffffffff (4294967295), 0x7fffffff (2147483647), 0x80000000 (2147483648)]
+ok    VDOT2T accumulation wraps modulo 2^32, never saturates           [0x800007e0 (2147485664), 0x80000800 (2147485696), 0x000007ef (2031), 0x000007f0 (2032)]
+ok    an EPV instruction never writes a GPR unless it is VDOT8/XMV/CFGR None
+
+=== 11. EPV.LVB + EPV.VMAC4 + EPV.VDOT8 on a hand-built int8 vector ===
+ok    EPV.VZERO cleared v3 before the MACs                             0x00000000 (0)
+ok    the 6-instruction EPV program retires all 6                      0x00000006 (6)
+ok    EPV.LVB lanes are words at base+4k (little-endian)               [0x04030201 (67305985), 0xfcfdfeff (4244504319), 0x0a0a0a0a (168430090), 0x7f807f80 (2139127680)]
+ok    EPV.LVB v2 comes from the second base register (the imm field is dead on the R-type encoding) [0x01010101 (16843009), 0x01010101 (16843009), 0x05040302 (84148994), 0xfefe0202 (4278059522)]
+ok    EPV.LVB destination vector v0 is legal                           None
+ok    EPV.LVB destination vector v7 is legal                           None
+ok    EPV.LVB destination vector v15 is legal                          None
+ok    EPV.LVB destination vector 16 is illegal                         0x00000002 (2)
+ok    EPV.LVB destination vector 24 is illegal                         0x00000002 (2)
+ok    EPV.LVB writes the rs2-field vector and ignores rd entirely      (0x44444444333333332222222211111111 (90741964506968379421385823203701625105), None)
+ok    EPV.LVB byte lanes decode as the hand int8 vector                [0x00000001 (1), 0x00000002 (2), 0x00000003 (3), 0x00000004 (4), 0x000000ff (255), 0x000000fe (254), 0x000000fd (253), 0x000000fc (252), 0x0000000a (10), 0x0000000a (10), 0x0000000a (10), 0x0000000a (10), 0x00000080 (128), 0x0000007f (127), 0x00000080 (128), 0x0000007f (127)]
+ok    StepResult lists the vector register written                     [0x00000002 (2)]
+ok    EPV.VMAC4 per-int32-lane accumulate, run twice                   [0x00000014 (20), 0xffffffec (4294967276), 0x00000118 (280), 0x00000000 (0)]
+ok    EPV.VDOT8 16-lane int8 dot product -> GPR                        0x0000008c (140)
+ok    EPV.VDOT8 commits a register write and reports it                (0x00000005 (5), 0x0000008c (140))
+ok    EPV.VMAC4 accumulates on top of vd and uses lanes 4j..4j+3       [0x000003f0 (1008), 0x00000007 (7), 0x00000008 (8), 0x0000000f (15)]
+ok    EPV.VMAC4S uses the scalar register and repeats its four signed bytes [0xffffff8c (4294967180), 0xfffffe16 (4294966806), 0x0000009e (158), 0x00000026 (38)]
+ok    VDOT8 with 16 lanes of -128 * -128 = 16*16384                    0x00040000 (262144)
+ok    VMAC4 lanes of -128*-128 = 4*16384 each                          [0x00010000 (65536), 0x00010000 (65536), 0x00010000 (65536), 0x00010000 (65536)]
+
+=== 12. EPV.SVB / LVB round trip through the memory map ===
+ok    EPV.SVB stores 4 words at base+4k, lane k -> word k              [0x11223344 (287454020), 0x55667788 (1432778632), 0x99aabbcc (2578103244), 0xddeeff00 (3723427584)]
+ok    EPV.SVB retires with NO store record (o_tr_memwr=0, quirk 17): the S projection sees none of the four bus beats ([], None)
+ok    EPV.LVB <- EPV.SVB round-trips the vector                        0xddeeff0099aabbcc5566778811223344 (295000325782804238807111832499518583620)
+ok    EPV.XMV takes lane 0 of the rs2-field vector into a GPR (quirk 11) 0x11223344 (287454020)
+ok    EPV.SVB vs2=6 transfers v6's content at exactly base (no imm shift) ([], [0x11223344 (287454020), 0x55667788 (1432778632), 0x99aabbcc (2578103244), 0xddeeff00 (3723427584)])
+ok    EPV.SVB into the UART window: 4 bus beats, only off==0 is DATA   (b'H', [])
+
+=== 13. EPV.MVX / CFG / CFGR / vcfg field rules ===
+ok    EPV.MVX broadcasts the GPR into all 4 int32 lanes                0xf00df00df00df00df00df00df00df00d (319087087730105003360261841008689278989)
+ok    EPV.CFG writes vcfg = x1 & 0x0003FFFF                            0x0001f00d (126989)
+ok    EPV.CFGR reads vcfg back into a GPR, and 0x7C0 mirrors it        (0x0001f00d (126989), 0x0001f00d (126989))
+ok    EPV.CFG keeps vcfg[17:0], bits 31:18 read 0                      0x0003ffff (262143)
+ok    a reserved vcfg bit write is ignored (no SAT/RND/S side effect)  (0x00000000 (0), 0x00000000 (0))
+
+=== 14. EPV.VREQ4 with a known M / S / RND / RB combination ===
+ok    the hand-built vcfg word                                         0x00030302 (197378)
+ok    EPV.VREQ4 M=2^30 S=2 RND=1 RB=+3 lanes                           0x807f0303 (2155807491)
+ok    EPV.VREQ4 zeroes bits [127:32] (epv32_epv.v:213)                 0x00000000 (0)
+ok    EPV.VREQ4 result is 4 int8 lanes: word = 0x807F0303              0x807f0303 (2155807491)
+ok    EPV.VREQ4.RELU matches VREQ4 followed by VRELU8                  0x007f0303 (8323843)
+ok    EPV.VREQ4.RELU retains positive saturation and clears negatives  0x007f0303 (8323843)
+ok    VREQ4 RND=0 truncates: hi=6, S=2 -> 6>>>2 = 1                    0x00000001 (1)
+ok    VREQ4 RND=1 rounds: (6+2)>>>2 = 2                                0x00000002 (2)
+ok    VREQ4 RB=+5 is added after the shift (1 + 5 = 6)                 0x00000006 (6)
+ok    VREQ4 RB=+127 (int8 max) can push a lane past +127 -> clamps: acc=25, M=2^29 gives sh=6, 6+127 = 133 -> 127 0x0000007f (127)
+ok    VREQ4 RB is SIGN-EXTENDED: RB=0xFF (-1 intended) gives -1 (0xFF); the zero-extension concat was ledger defect 13 and is fixed 0x000000ff (255)
+ok    VREQ4 negative accumulator saturates to -128                     0x00000080 (128)
+ok    VREQ4 S=31 comes from a saturated vcfg.S field (raw 40)          0x00000000 (0)
+
+=== 15. EPV.VSRA4 arithmetic shift + rounding ===
+ok    EPV.VSRA4 S=4 RND=1 (bias=8): 8,-8,INT_MAX,1                     [0x00000001 (1), 0x00000000 (0), 0x08000000 (134217728), 0x00000000 (0)]
+ok    EPV.VSRA4 S=4 RND=0 truncates toward -inf                        [0x00000000 (0), 0xffffffff (4294967295), 0x07ffffff (134217727), 0x00000000 (0)]
+ok    EPV.VSRA4 with vcfg.S = 40 uses S=31 (epv32_epv.v:102-103)       [0xffffffff (4294967295), 0x00000000 (0), 0xffffffff (4294967295), 0x00000000 (0)]
+ok    EPV.VSRA4 leaves vcfg untouched                                  0x00000028 (40)
+
+=== 16. EPV.VADD8 / VSUB8 with SAT on and off ===
+ok    VADD8 SAT=1: -128+-1 saturates to -128, 100+50 and 127+1 to +127 [0x00000080 (128), 0x0000007f (127), 0x000000f6 (246), 0x00000000 (0), 0x0000007f (127), 0x000000fe (254)]
+ok    VADD8 SAT=1 full vector                                          [0x00f67f80 (16154496), 0x0000fe7f (65151), 0x00000000 (0), 0x00000000 (0)]
+ok    VADD8 SAT=0 wraps mod 256 (-129 -> 0x7F, 150 -> 0x96, 128 -> 0x80) [0x00f6967f (16160383), 0x0000fe80 (65152), 0x00000000 (0), 0x00000000 (0)]
+ok    VSUB8 SAT=1: -128-(-1), 100-50, -5-(-5), 0-0                     [0x00000081 (129), 0x00000032 (50), 0x00000000 (0), 0x00000000 (0)]
+ok    VSUB8 SAT=1 lane4/5: 127-1 = 126, -1-(-1) = 0                    [0x0000007e (126), 0x00000000 (0)]
+ok    VSUB8 SAT=0 edge: -128 - (-1) = -127 -> 0x81                     0x00000081 (129)
+ok    VSUB8 SAT=1 rails: 127-(-1) -> 127 and -128-127 -> -128          [0x0000007f (127), 0x00000080 (128)]
+ok    VSUB8 of all-zero lanes is all-zero                              0x00000000 (0)
+
+=== 17. EPV.VMAX8 / VMIN8 / VRELU8 ===
+ok    EPV.VMAX8 signed per-lane max                                    [0x00000003 (3), 0x00000005 (5), 0x0000007f (127), 0x0000007f (127), 0x00000002 (2), 0x00000001 (1), 0x00000000 (0), 0x00000000 (0)]
+ok    EPV.VMIN8 signed per-lane min                                    [0x000000fb (251), 0x000000fd (253), 0x00000080 (128), 0x00000080 (128), 0x000000ff (255), 0x000000fe (254), 0x00000000 (0), 0x00000000 (0)]
+ok    EPV.VRELU8 clamps negatives to 0, keeps positives                [0x00000000 (0), 0x00000005 (5), 0x0000007f (127), 0x00000000 (0), 0x00000000 (0), 0x00000001 (1), 0x00000000 (0), 0x00000000 (0)]
+
+=== 18. EPV.VPOOL2 2x1 max-pool ===
+ok    EPV.VPOOL2 pairwise signed max into the LOW 8 lanes              [0x00000002 (2), 0x00000004 (4), 0x00000005 (5), 0x000000f9 (249), 0x0000007f (127), 0x00000000 (0), 0x00000000 (0), 0x000000ff (255), 0x00000000 (0), 0x00000000 (0), 0x00000000 (0), 0x00000000 (0), 0x00000000 (0), 0x00000000 (0), 0x00000000 (0), 0x00000000 (0)]
+ok    EPV.VPOOL2 words: 0xF9050402 / 0xFF00007F / 0 / 0                [0xf9050402 (4177855490), 0xff00007f (4278190207), 0x00000000 (0), 0x00000000 (0)]
+ok    EPV.VPOOL2 of (-1,-2) picks -1 (0xFF), of (0,0) picks 0          [0x000000ff (255), 0x00000000 (0), 0x00000000 (0)]
+ok    EPV.VZERO then VPOOL2 gives zero                                 (0x00000000 (0), 0x00000000 (0))
+
+=== 19. commit-trace shape and machine-state accessors ===
+ok    the trace built from step() has one entry per write, in order    [(0x80000000 (2147483648), 0x00000006 (6), 0x00000005 (5)), (0x80000004 (2147483652), 0x00000007 (7), 0x00000005 (5)), (0x80000008 (2147483656), 0x00000001 (1), 0x80000000 (2147483648)), (0x80000100 (2147483904), 0x00000005 (5), 0x0000000f (15)), (0x80000010 (2147483664), 0x00000008 (8), 0x00000005 (5))]
+ok    machine-state accessors look as documented                       (0x00000020 (32), 0x00000010 (16), 0x00000006 (6))
+ok    x0 stays 0 no matter what                                        0x00000000 (0)
+ok    regs are plain 32-bit ints                                       True
+ok    vregs are plain 128-bit ints                                     True
+ok    vcfg is exposed on the ISS                                       0x00000000 (0)
+ok    ram keys are word indices and every value fits 32 bits           True
+ok    ram[] is addressable by word index (addr >> 2 masked to RAM)     0x00000005 (5)
+
+=== 20. run(): tohost, SYSC commit, max_instr ===
+ok    riscv-tests tohost = 1 -> PASS                                   (True, 0x00000000 (0), 'tohost')
+ok    ... three instructions retired before the poll                   0x00000003 (3)
+ok    tohost = (testnum<<1)|1 -> FAIL with testnum 3                   (False, 0x00000003 (3), 'tohost')
+ok    tohost = 0 keeps running until max_instr                         (False, None, 'max_instr', 0x00000032 (50))
+ok    a write to SYSC COMMIT ends the run with reason=commit           (True, 0x00000001 (1), 'commit')
+ok    ... and the committing store itself retired (lui+addi+sw)        0x00000003 (3)
+ok    run() reports the UART text                                      ('H', b'H', 'commit')
+ok    an endless trap loop is bounded and reports the trap             (False, 'max_steps', 0x00000000 (0), 0x00000002 (2))
+ok    ... step() was still called (and cycles still charged) 320 times 0x00000140 (320)
+ok    ... and mcycle kept advancing                                    True
+
+=== 21. mixed program: EPV + scalar, and the imm/stride switches ===
+ok    all bytes of 0xAAAAAAAA.. have bit7 set -> VRELU8 gives all zeros [0x00000000 (0), 0x00000000 (0), 0x00000000 (0), 0x00000000 (0), 0x00000000 (0), 0x00000000 (0), 0x00000000 (0), 0x00000000 (0), 0x00000000 (0), 0x00000000 (0), 0x00000000 (0), 0x00000000 (0), 0x00000000 (0), 0x00000000 (0), 0x00000000 (0), 0x00000000 (0)]
+ok    EPV.LVB -> VRELU8 -> VDOT8 -> ADD chains vregs and GPRs          (0x00000000 (0), 0x00000000 (0))
+ok    hand check: VRELU8 of FF 22 C3 41 = 00 22 00 41                  0x41002200 (1090527744)
+ok    hand check: VDOT8 = 34*34 + 65*65 = 5381, ADD doubles it         (0x00001505 (5381), 0x00002a0a (10762))
+ok    EPV_MEM_ADDR_STRIDE_X4=False reproduces the pre-fix walk (one word 4x) [0xaaaaaaaa (2863311530), 0xaaaaaaaa (2863311530), 0xaaaaaaaa (2863311530), 0xaaaaaaaa (2863311530)]
+ok    EPV.LVB ignores the imm field: base is exactly rs1 even with imm=0xFE0 (None, [0xaaaaaaaa (2863311530), 0xbbbbbbbb (3149642683), 0xcccccccc (3435973836), 0xdddddddd (3722304989)])
+ok    legacy imm mode, zero-extended offset (unaligned => precise access fault) (0x00000005 (5), 0x800036e1 (2147497697), [0x00000000 (0), 0x00000000 (0), 0x00000000 (0), 0x00000000 (0)])
+ok    legacy imm mode, sign-extended offset (unaligned => precise access fault) (0x00000005 (5), 0x800026e1 (2147493601), [0x00000000 (0), 0x00000000 (0), 0x00000000 (0), 0x00000000 (0)])
+ok    EPV.LVB with a vector number > 15 is field_bad (inst[24:20][4] set) 0x00000002 (2)
+
+========================================================================
+self test: 391 assertions passed, 0 failed
+========================================================================

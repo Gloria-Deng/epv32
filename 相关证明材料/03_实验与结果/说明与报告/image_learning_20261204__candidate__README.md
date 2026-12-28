@@ -1,0 +1,7 @@
+# candidate
+
+本目录属于基准实验 image_learning_20261204，实验总说明见 该实验的 README（../README.md）。
+
+本目录含 4 个文件。
+
+文件：cifar_int8.h、cifar_quadrants.npz、fusion_scale.csv、model.pt。

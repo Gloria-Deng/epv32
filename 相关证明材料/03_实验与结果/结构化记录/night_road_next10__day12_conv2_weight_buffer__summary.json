@@ -1,0 +1,97 @@
+{
+  "formal_source": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day11_conv2_weight_buffer",
+  "day12_module_synthesis": {
+    "slice_luts": 309,
+    "lut_as_distributed_ram": 172,
+    "slice_registers": 229,
+    "block_ram_tiles": 0,
+    "ram64m_primitives": 43,
+    "fdce_primitives": 229,
+    "synthesis_errors": 0
+  },
+  "day12_simulation": {
+    "input_sha256": "a780b433bbc7f19e3f787888528b7d55593d8cb3129c80ed10dea1791544b38a",
+    "firmware_sha256": "153bf12aaab6a1409dc1f6ca0de80019ff5e49153257e0b70de5681998344a8b",
+    "firmware_bytes": 37100,
+    "layer_comparison": {
+      "l1a": {
+        "words": 404,
+        "bytes": 1616,
+        "equal": true,
+        "mismatches": 0
+      },
+      "l2a": {
+        "words": 260,
+        "bytes": 1040,
+        "equal": true,
+        "mismatches": 0
+      }
+    },
+    "final_ten_scores_equal": true,
+    "final_ten_signed_scores": [
+      23,
+      53,
+      -26,
+      -53,
+      -52,
+      -71,
+      -72,
+      -56,
+      33,
+      37
+    ],
+    "firmware_stack_frame_bytes": 96,
+    "buffer": {
+      "hits": 432,
+      "misses": 144,
+      "fills": 144,
+      "group_changes": 4,
+      "invalidations": 14
+    },
+    "conv2_cycles": 17395,
+    "whole_image_cycles": 34776
+  },
+  "day12_vivado": {
+    "baseline": {
+      "slice_luts": 14211,
+      "slice_registers": 5626,
+      "lut_as_distributed_ram": 88,
+      "block_ram_tiles": 13,
+      "clock_period_ns": 33.0,
+      "clock_mhz": 30.303,
+      "wns_ns": 1.932,
+      "whs_ns": 0.098,
+      "max_frequency_mhz": 32.18745976567529,
+      "setup_slack_pct": 5.8545454545454545,
+      "tool_version": "Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026",
+      "device": "7z020-clg400"
+    },
+    "candidate": {
+      "slice_luts": 14699,
+      "slice_registers": 5696,
+      "lut_as_distributed_ram": 260,
+      "block_ram_tiles": 13,
+      "clock_period_ns": 33.0,
+      "clock_mhz": 30.303,
+      "wns_ns": 1.046,
+      "whs_ns": 0.027,
+      "max_frequency_mhz": 31.294986543155787,
+      "setup_slack_pct": 3.16969696969697,
+      "tool_version": "Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026",
+      "device": "7z020-clg400"
+    },
+    "delta_candidate_minus_baseline": {
+      "slice_luts": 488,
+      "slice_registers": 70,
+      "lut_as_distributed_ram": 172,
+      "block_ram_tiles": 0,
+      "wns_ns": -0.8859999999999999,
+      "whs_ns": -0.07100000000000001,
+      "max_frequency_mhz": -0.8924732225195058
+    }
+  },
+  "decision": "ADOPT_DAY12_DISTRIBUTED_RAM_CANDIDATE_FOR_INTEGRATION",
+  "decision_scope": "research candidate for formal integration and board validation; production RTL unchanged",
+  "day11_ff_prototype": "DISCARD",
+  "four_bank_fallback": "NOT_RUN_STORAGE_IS_LUTRAM_AND_TIMING_MET"
+}

@@ -1,0 +1,19 @@
+{
+  "result": "DEFER",
+  "decision": "暂缓",
+  "reason": "Icarus收益真实且正确性通过，但当前Vivado实现把36×128b数据阵列落成4,608个数据触发器。候选比同约束基线增加1,419 LUT（9.99%）和4,673 FF（83.06%），BRAM不减少；整图仅减少1,728周期（4.73%）。WHS余量从0.098 ns降到0.081 ns。面积代价与收益不相称，且尚未上板，因此暂缓接入。",
+  "cycle_overhead": {
+    "address_selection": 0,
+    "fill": 0,
+    "group_change": 0,
+    "note": "三项均复用原LVB首拍和完成拍，不增加周期；否决来自资源和保持余量，不是来自静态读取估算。"
+  },
+  "conditions_to_reopen": [
+    "强制或改写为真正的分布式RAM/BRAM，使4,608 bit数据不再成为FF，再重跑同约束Vivado。",
+    "在30.303 MHz下同时确认WNS/WHS不劣于基线，并保留至少当前基线的保持余量。",
+    "上板重跑23,645张和333个固定输入，核实1,728周期收益在实际板端的比例。",
+    "复核替换固件和运行时SVB重载权重的板端行为。"
+  ],
+  "formal_integration": false,
+  "board_tested": false
+}

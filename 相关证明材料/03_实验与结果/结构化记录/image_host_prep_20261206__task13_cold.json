@@ -1,0 +1,64 @@
+{
+  "photo": "E:\\codexproject\\epv32_night_vehicle_20261205\\traffic\\photos\\DJI_20231031220350_0017_V.JPG",
+  "samples_per_implementation": 31,
+  "warmup_pairs": 5,
+  "cold_cache_per_sample": true,
+  "operations": {
+    "serial": {
+      "hits": 0,
+      "misses": 37,
+      "ordinary_hits": 0,
+      "ordinary_misses": 37,
+      "locator_hits": 0,
+      "locator_misses": 37
+    },
+    "parallel": {
+      "hits": 0,
+      "misses": 36,
+      "ordinary_hits": 0,
+      "ordinary_misses": 36,
+      "locator_hits": 36,
+      "locator_misses": 36
+    }
+  },
+  "onnx_forward_calls": 73,
+  "expected_onnx_forward_calls": 73,
+  "parallel_prepare_calls": 36,
+  "int8_sha256": "515816d5818e54731e15c0d66f3d37a661033a305e7db994c3404c1baabce50c",
+  "all_samples_byte_equal": true,
+  "implementations": {
+    "serial": {
+      "n": 31,
+      "median_ms": 76.9892999669537,
+      "p95_ms": 91.46885003428906,
+      "min_ms": 72.73220003116876,
+      "max_ms": 92.41010004188865,
+      "stage_median_ms": {
+        "decode_ms": 28.96819997113198,
+        "input_prepare_ms": 26.14570001605898,
+        "locate_and_frame_ms": 22.084999945946038,
+        "area_quantize_ms": 0.06860005669295788
+      }
+    },
+    "parallel": {
+      "n": 31,
+      "median_ms": 65.25029998738319,
+      "p95_ms": 75.31235000351444,
+      "min_ms": 62.34930001664907,
+      "max_ms": 79.43759998306632,
+      "stage_median_ms": {
+        "decode_ms": 29.272550018504262,
+        "input_prepare_ms": 27.020499983336776,
+        "locate_and_frame_ms": 9.99639998190105,
+        "area_quantize_ms": 0.06775005022063851
+      }
+    }
+  },
+  "median_saved_ms": 11.738999979570508,
+  "median_saved_percent": 15.247573344100113,
+  "paired_parallel_minus_serial_ms": {
+    "n": 31,
+    "median": -10.34439995419234,
+    "p95": -5.192500015255064
+  }
+}

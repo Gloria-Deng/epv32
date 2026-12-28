@@ -1,0 +1,4 @@
+baseline_audit {"total": 986, "sources": {"cifar": 321, "cifar102": 248, "stl": 150, "coco": 94, "coco_new": 90, "bdd": 39, "visdrone": 23, "uavdt": 19, "drone": 2}, "classes": {"1": 201, "2": 59, "3": 69}}
+{"seed": 1, "mode": "accuracy", "epoch": 1, "loss": 89.7213363647461, "projected_batches": 1, "fallback_batches": 0, "accuracy_rejects": 2, "audit_total": 986, "max_positive_projection": 2.846289648417155e-09}
+BN_FOLD_MAX_ABS_DEV 6.217e-15
+WROTE cifar_int8.h 213669 bytes

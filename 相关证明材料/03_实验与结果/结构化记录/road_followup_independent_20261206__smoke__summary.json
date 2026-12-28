@@ -1,0 +1,354 @@
+{
+  "frames": 2,
+  "targets": 2,
+  "variants": {
+    "baseline_076": {
+      "overall": {
+        "targets": 2,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "selected_but_wrong": 0,
+        "with_suitable_candidate": 0,
+        "classification_correct_regardless_of_selection": 0
+      },
+      "by_source": {
+        "mio": {
+          "targets": 2,
+          "selected": 0,
+          "selected_and_correct": 0,
+          "selected_but_wrong": 0,
+          "with_suitable_candidate": 0,
+          "classification_correct_regardless_of_selection": 0
+        }
+      },
+      "by_visibility": {
+        "partial": {
+          "targets": 2,
+          "selected": 0,
+          "selected_and_correct": 0,
+          "selected_but_wrong": 0,
+          "with_suitable_candidate": 0,
+          "classification_correct_regardless_of_selection": 0
+        }
+      },
+      "by_date": {
+        "unknown": {
+          "targets": 2,
+          "selected": 0,
+          "selected_and_correct": 0,
+          "selected_but_wrong": 0,
+          "with_suitable_candidate": 0,
+          "classification_correct_regardless_of_selection": 0
+        }
+      },
+      "by_vehicle_type": {
+        "automobile": {
+          "targets": 1,
+          "selected": 0,
+          "selected_and_correct": 0,
+          "selected_but_wrong": 0,
+          "with_suitable_candidate": 0,
+          "classification_correct_regardless_of_selection": 0
+        },
+        "truck": {
+          "targets": 1,
+          "selected": 0,
+          "selected_and_correct": 0,
+          "selected_but_wrong": 0,
+          "with_suitable_candidate": 0,
+          "classification_correct_regardless_of_selection": 0
+        }
+      },
+      "frame_latency_ms": {
+        "yolox_median": 32.92734996648505,
+        "yolox_p95": 52.15166498092003,
+        "locate_and_classify_median": 40.944599953945726,
+        "locate_and_classify_p95": 65.2905899391044,
+        "yolox_forward_calls": 2
+      },
+      "baseline_whole_visible": {
+        "targets": 0,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "selected_but_wrong": 0,
+        "with_suitable_candidate": 0,
+        "classification_correct_regardless_of_selection": 0
+      }
+    },
+    "central_square_100": {
+      "overall": {
+        "targets": 2,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "selected_but_wrong": 0,
+        "with_suitable_candidate": 0,
+        "classification_correct_regardless_of_selection": 1
+      },
+      "by_source": {
+        "mio": {
+          "targets": 2,
+          "selected": 0,
+          "selected_and_correct": 0,
+          "selected_but_wrong": 0,
+          "with_suitable_candidate": 0,
+          "classification_correct_regardless_of_selection": 1
+        }
+      },
+      "by_visibility": {
+        "partial": {
+          "targets": 2,
+          "selected": 0,
+          "selected_and_correct": 0,
+          "selected_but_wrong": 0,
+          "with_suitable_candidate": 0,
+          "classification_correct_regardless_of_selection": 1
+        }
+      },
+      "by_date": {
+        "unknown": {
+          "targets": 2,
+          "selected": 0,
+          "selected_and_correct": 0,
+          "selected_but_wrong": 0,
+          "with_suitable_candidate": 0,
+          "classification_correct_regardless_of_selection": 1
+        }
+      },
+      "by_vehicle_type": {
+        "automobile": {
+          "targets": 1,
+          "selected": 0,
+          "selected_and_correct": 0,
+          "selected_but_wrong": 0,
+          "with_suitable_candidate": 0,
+          "classification_correct_regardless_of_selection": 1
+        },
+        "truck": {
+          "targets": 1,
+          "selected": 0,
+          "selected_and_correct": 0,
+          "selected_but_wrong": 0,
+          "with_suitable_candidate": 0,
+          "classification_correct_regardless_of_selection": 0
+        }
+      },
+      "frame_latency_ms": {
+        "yolox_median": 11.36229996336624,
+        "yolox_p95": 11.366529943188652,
+        "locate_and_classify_median": 13.194049941375852,
+        "locate_and_classify_p95": 13.543204928282648,
+        "yolox_forward_calls": 2
+      },
+      "baseline_whole_visible": {
+        "targets": 0,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "selected_but_wrong": 0,
+        "with_suitable_candidate": 0,
+        "classification_correct_regardless_of_selection": 0
+      }
+    },
+    "full_frame_3tiles": {
+      "overall": {
+        "targets": 2,
+        "selected": 1,
+        "selected_and_correct": 0,
+        "selected_but_wrong": 1,
+        "with_suitable_candidate": 1,
+        "classification_correct_regardless_of_selection": 0
+      },
+      "by_source": {
+        "mio": {
+          "targets": 2,
+          "selected": 1,
+          "selected_and_correct": 0,
+          "selected_but_wrong": 1,
+          "with_suitable_candidate": 1,
+          "classification_correct_regardless_of_selection": 0
+        }
+      },
+      "by_visibility": {
+        "partial": {
+          "targets": 2,
+          "selected": 1,
+          "selected_and_correct": 0,
+          "selected_but_wrong": 1,
+          "with_suitable_candidate": 1,
+          "classification_correct_regardless_of_selection": 0
+        }
+      },
+      "by_date": {
+        "unknown": {
+          "targets": 2,
+          "selected": 1,
+          "selected_and_correct": 0,
+          "selected_but_wrong": 1,
+          "with_suitable_candidate": 1,
+          "classification_correct_regardless_of_selection": 0
+        }
+      },
+      "by_vehicle_type": {
+        "automobile": {
+          "targets": 1,
+          "selected": 0,
+          "selected_and_correct": 0,
+          "selected_but_wrong": 0,
+          "with_suitable_candidate": 0,
+          "classification_correct_regardless_of_selection": 0
+        },
+        "truck": {
+          "targets": 1,
+          "selected": 1,
+          "selected_and_correct": 0,
+          "selected_but_wrong": 1,
+          "with_suitable_candidate": 1,
+          "classification_correct_regardless_of_selection": 0
+        }
+      },
+      "frame_latency_ms": {
+        "yolox_median": 34.10989994881675,
+        "yolox_p95": 34.49977993150242,
+        "locate_and_classify_median": 36.442299955524504,
+        "locate_and_classify_p95": 37.54065993707627,
+        "yolox_forward_calls": 6
+      },
+      "baseline_whole_visible": {
+        "targets": 0,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "selected_but_wrong": 0,
+        "with_suitable_candidate": 0,
+        "classification_correct_regardless_of_selection": 0
+      }
+    },
+    "local_zoom1p5": {
+      "overall": {
+        "targets": 2,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "selected_but_wrong": 0,
+        "with_suitable_candidate": 0,
+        "classification_correct_regardless_of_selection": 0
+      },
+      "by_source": {
+        "mio": {
+          "targets": 2,
+          "selected": 0,
+          "selected_and_correct": 0,
+          "selected_but_wrong": 0,
+          "with_suitable_candidate": 0,
+          "classification_correct_regardless_of_selection": 0
+        }
+      },
+      "by_visibility": {
+        "partial": {
+          "targets": 2,
+          "selected": 0,
+          "selected_and_correct": 0,
+          "selected_but_wrong": 0,
+          "with_suitable_candidate": 0,
+          "classification_correct_regardless_of_selection": 0
+        }
+      },
+      "by_date": {
+        "unknown": {
+          "targets": 2,
+          "selected": 0,
+          "selected_and_correct": 0,
+          "selected_but_wrong": 0,
+          "with_suitable_candidate": 0,
+          "classification_correct_regardless_of_selection": 0
+        }
+      },
+      "by_vehicle_type": {
+        "automobile": {
+          "targets": 1,
+          "selected": 0,
+          "selected_and_correct": 0,
+          "selected_but_wrong": 0,
+          "with_suitable_candidate": 0,
+          "classification_correct_regardless_of_selection": 0
+        },
+        "truck": {
+          "targets": 1,
+          "selected": 0,
+          "selected_and_correct": 0,
+          "selected_but_wrong": 0,
+          "with_suitable_candidate": 0,
+          "classification_correct_regardless_of_selection": 0
+        }
+      },
+      "frame_latency_ms": {
+        "yolox_median": 11.40990003477782,
+        "yolox_p95": 11.74083004007116,
+        "locate_and_classify_median": 13.332750066183507,
+        "locate_and_classify_p95": 13.349715038202703,
+        "yolox_forward_calls": 2
+      },
+      "baseline_whole_visible": {
+        "targets": 0,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "selected_but_wrong": 0,
+        "with_suitable_candidate": 0,
+        "classification_correct_regardless_of_selection": 0
+      }
+    }
+  },
+  "paired_vs_baseline": {
+    "central_square_100": {
+      "newly_selected": 0,
+      "lost_selected": 0,
+      "newly_selected_and_correct": 0,
+      "lost_selected_and_correct": 0,
+      "whole_visible_newly_selected": 0,
+      "partial_outside_newly_selected": 0
+    },
+    "full_frame_3tiles": {
+      "newly_selected": 1,
+      "lost_selected": 0,
+      "newly_selected_and_correct": 0,
+      "lost_selected_and_correct": 0,
+      "whole_visible_newly_selected": 0,
+      "partial_outside_newly_selected": 1
+    },
+    "local_zoom1p5": {
+      "newly_selected": 0,
+      "lost_selected": 0,
+      "newly_selected_and_correct": 0,
+      "lost_selected_and_correct": 0,
+      "whole_visible_newly_selected": 0,
+      "partial_outside_newly_selected": 0
+    }
+  },
+  "baseline_historical": {
+    "checks": 0,
+    "matches": 0
+  },
+  "full_frame_tile_coverage": {
+    "frames": 2,
+    "failures": []
+  },
+  "run": {
+    "completed_unix_time": 1796611319.2958357,
+    "elapsed_seconds": 49.858624699991196,
+    "actual_yolox_forward_calls": 12,
+    "classifier_forward_calls": 8,
+    "frame_variant_rows": 8,
+    "target_variant_rows": 8,
+    "smoke_test_limit": 2,
+    "variants": [
+      "baseline_076",
+      "local_zoom1p5",
+      "central_square_100",
+      "full_frame_3tiles"
+    ],
+    "yolox_sha256": "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d",
+    "classifier_sha256": "442c23ab4becdb48a8fe67fa1dd6f38236621e5b6a9566e91544c2428916ef7c",
+    "head_sha256": "34a1d15126f28038933597bda0d6f56a2700427c6bb1f87e8270552f34d1c38a",
+    "search_script_sha256": "59a0fbef9963317573288c6f51f6aa05afb0e99a6d8bbdec696ad613da0cffb8",
+    "validation_script_sha256": "e997475b72ea100cee822ba02c5c8ba8ca9e1d212b0802f5e2a46ba9b822d8cd",
+    "manifest_sha256": "a69dc38cc72ddef0db2ad43c56259a4c2678be74aab3c5c7380f58088b9511be",
+    "independence_limit": "TrafficNight uses dates 2023-10-27 and 2023-11-01, disjoint from the 333-target held dates. MIO has no camera/sequence metadata; its 108 dev photos are photo-disjoint only."
+  }
+}

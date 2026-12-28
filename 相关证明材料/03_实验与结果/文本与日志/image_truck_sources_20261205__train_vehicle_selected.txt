@@ -1,0 +1,19 @@
+teacher cifar (46000, 3, 12, 12)
+teacher cifar102 (8000, 3, 12, 12)
+teacher stl (3600, 3, 12, 12)
+teacher coco (1920, 3, 12, 12)
+teacher coco_new (1024, 3, 12, 12)
+teacher bdd (1040, 3, 12, 12)
+teacher visdrone (713, 3, 12, 12)
+teacher uavdt (75, 3, 12, 12)
+teacher drone (103, 3, 12, 12)
+{"seed": 20261430, "epoch": 1, "loss": 3.754529854986403}
+{"seed": 20261430, "epoch": 2, "loss": 3.56760856045617}
+{"seed": 20261430, "epoch": 3, "loss": 3.5177867240375944}
+BN_FOLD_MAX_ABS_DEV 7.105e-15
+WROTE cifar_int8.h 213641 bytes
+{"seed": 20261430, "epoch": 4, "loss": 3.480160094632043}
+{"seed": 20261430, "epoch": 5, "loss": 3.4513239012824166}
+{"seed": 20261430, "epoch": 6, "loss": 3.4263216773668925}
+BN_FOLD_MAX_ABS_DEV 8.882e-15
+WROTE cifar_int8.h 213644 bytes

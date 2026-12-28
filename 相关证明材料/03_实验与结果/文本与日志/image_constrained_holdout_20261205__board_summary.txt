@@ -1,0 +1,9 @@
+{'source': 'CIFAR-10', 'images': 10000, 'baseline_correct': 5975, 'candidate_correct': 5937, 'corrected': 117, 'regressed': 155, 'baseline_cycles': 48282.5178, 'candidate_cycles': 48282.4276}
+{'source': 'CIFAR-10.1', 'images': 2000, 'baseline_correct': 948, 'candidate_correct': 946, 'corrected': 24, 'regressed': 26, 'baseline_cycles': 48282.257, 'candidate_cycles': 48282.096}
+{'source': 'CIFAR-10.2', 'images': 2000, 'baseline_correct': 985, 'candidate_correct': 980, 'corrected': 25, 'regressed': 30, 'baseline_cycles': 48282.267, 'candidate_cycles': 48282.159}
+{'source': 'STL-10', 'images': 7200, 'baseline_correct': 3846, 'candidate_correct': 3854, 'corrected': 106, 'regressed': 98, 'baseline_cycles': 48282.801666666666, 'candidate_cycles': 48282.70527777778}
+{'source': 'COCO', 'images': 269, 'baseline_correct': 104, 'candidate_correct': 110, 'corrected': 8, 'regressed': 2, 'baseline_cycles': 48283.28996282528, 'candidate_cycles': 48283.14126394052}
+{'source': 'Open Images test', 'images': 512, 'baseline_correct': 218, 'candidate_correct': 222, 'corrected': 16, 'regressed': 12, 'baseline_cycles': 48282.96875, 'candidate_cycles': 48282.84375}
+{'source': 'Open Images validation', 'images': 384, 'baseline_correct': 197, 'candidate_correct': 195, 'corrected': 11, 'regressed': 13, 'baseline_cycles': 48282.541666666664, 'candidate_cycles': 48282.375}
+{'source': 'CINIC-10 ImageNet', 'images': 1280, 'baseline_correct': 590, 'candidate_correct': 587, 'corrected': 15, 'regressed': 18, 'baseline_cycles': 48282.50625, 'candidate_cycles': 48282.4109375}
+{'source': 'all', 'images': 23645, 'baseline_correct': 12863, 'candidate_correct': 12831, 'corrected': 322, 'regressed': 354, 'baseline_cycles': 48282.57927680271, 'candidate_cycles': 48282.476760414465}

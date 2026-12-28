@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "selection_status": "no_accepted_extra_sequences",
+  "reviewer": "night-extra",
+  "review_date": "2026-12-08",
+  "selection_rule": "按官方序列整组检查；只看 1280×720 无框原帧和前后文，视频描述与定位器输出不作真值。发现可辨识汽车即剔除；官方序列缺段、极暗无法确认无车、已冻结或已在现有 night_sequences 的序列不计新增。",
+  "mirror_revision": "a2faf5f4326baa2968a6e6992aa65166b1c59479",
+  "license_note": "AirScape 是二次镜像，不是官方新发布；镜像元数据标注 MIT，NAT2021 原始数据许可未单独核实。仅限研究复核，不宣称已获原始作者单独授权。",
+  "frozen_day14_sequences": [
+    "N01001",
+    "N01006",
+    "N01008",
+    "N04013",
+    "N05005"
+  ],
+  "target_count": 3,
+  "accepted_road_negative_sequence_count": 0,
+  "shortfall": 3,
+  "accepted_sequences": [],
+  "qualitative_vehicle_controls": [],
+  "note": "本轮没有接受任何新增道路或桥梁负序列；未用有车帧、步道、广场、冻结序列或缺失官方片段的序列充数。"
+}

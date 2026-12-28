@@ -1,0 +1,17 @@
+view,subset,method,targets,correct,covered,coverage,car_targets,car_correct,truck_targets,truck_correct,car_as_truck,truck_as_car,other_eight,fallback_other
+detector_auto,all,always_car,78,54,78,1.0,54,54,24,0,0,24,0,0
+detector_auto,all,formal_ten,78,14,20,0.2564102564102564,54,11,24,3,1,5,58,0
+detector_auto,all,old_vehicle_head,78,50,78,1.0,54,40,24,10,14,14,0,0
+detector_auto,all,road_small,78,36,49,0.6282051282051282,54,26,24,10,3,10,9,20
+detector_matched,all,always_car,128,83,128,1.0,83,83,45,0,0,45,0,0
+detector_matched,all,formal_ten,128,16,25,0.1953125,83,14,45,2,1,8,103,0
+detector_matched,all,old_vehicle_head,128,84,128,1.0,83,66,45,18,17,27,0,0
+detector_matched,all,road_small,128,51,68,0.53125,83,38,45,13,4,13,23,37
+manual_pixel_training,all,always_car,182,98,182,1.0,98,98,84,0,0,84,0,0
+manual_pixel_training,all,formal_ten,182,29,43,0.23626373626373626,98,20,84,9,2,12,139,0
+manual_pixel_training,all,old_vehicle_head,182,118,182,1.0,98,77,84,41,21,43,0,0
+manual_pixel_training,all,road_small,182,77,111,0.6098901098901099,98,44,84,33,11,23,28,43
+perturbed_train_error,all,always_car,182,98,182,1.0,98,98,84,0,0,84,0,0
+perturbed_train_error,all,formal_ten,182,23,33,0.1813186813186813,98,14,84,9,1,9,149,0
+perturbed_train_error,all,old_vehicle_head,182,113,182,1.0,98,77,84,36,21,48,0,0
+perturbed_train_error,all,road_small,182,73,106,0.5824175824175825,98,42,84,31,12,21,34,42

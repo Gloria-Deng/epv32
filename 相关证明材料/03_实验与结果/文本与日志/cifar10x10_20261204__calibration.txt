@@ -1,0 +1,3 @@
+Calibration budget 25%, margin <= 3: 458/2048 (22.36%); at 4: 565/2048
+Validation 2440/4000 -> 2476/4000, 145 corrected, 109 regressed
+Second inference 913/4000 (22.825%)

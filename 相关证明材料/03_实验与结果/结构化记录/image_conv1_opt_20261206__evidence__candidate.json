@@ -1,0 +1,12 @@
+{
+  "conv1_tile": [
+    4,
+    3
+  ],
+  "selections": {
+    "conv1": "wide_rgb-4x3-opt-in",
+    "conv2": "wide-four-rows"
+  },
+  "firmware_bytes": 33940,
+  "baseline_src": "E:\\codexproject\\epv32_day10_rebuild\\image10\\src"
+}

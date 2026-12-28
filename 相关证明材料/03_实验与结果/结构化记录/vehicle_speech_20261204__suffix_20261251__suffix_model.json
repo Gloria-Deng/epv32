@@ -1,0 +1,12 @@
+{
+  "residual_shift": 1,
+  "residual_centre": -16,
+  "weights": [
+    1,
+    -51,
+    86,
+    30
+  ],
+  "bias": 157,
+  "shift": 6
+}

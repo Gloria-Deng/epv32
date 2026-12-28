@@ -1,0 +1,214 @@
+{
+  "schema": "epv32-telemetry-v1",
+  "source": {
+    "path": "03_实验与结果/results/profiler/verified/verified_telemetry.bin",
+    "sha256": "1f4b6ea18a38f825c25945a0380ba687a65fc833497cc5a75905f94357612ed4"
+  },
+  "synthetic": false,
+  "hardware_live": false,
+  "records": [
+    {
+      "seq": 0,
+      "mode": 0,
+      "layer": 1,
+      "metrics": {
+        "cycles": 361967,
+        "instret": 284717,
+        "mac_ops": 36864,
+        "active_lanes": 1,
+        "total_lanes": 16
+      },
+      "hardware_live": false,
+      "synthetic": false,
+      "activity_valid": true
+    },
+    {
+      "seq": 1,
+      "mode": 1,
+      "layer": 1,
+      "metrics": {
+        "cycles": 23005,
+        "instret": 12568,
+        "mac_ops": 36864,
+        "active_lanes": 16,
+        "total_lanes": 16
+      },
+      "hardware_live": false,
+      "synthetic": false,
+      "activity_valid": true
+    },
+    {
+      "seq": 2,
+      "mode": 0,
+      "layer": 2,
+      "metrics": {
+        "cycles": 1872386,
+        "instret": 1621932,
+        "mac_ops": 52576,
+        "active_lanes": 1,
+        "total_lanes": 16,
+        "top1": 11
+      },
+      "hardware_live": false,
+      "synthetic": false,
+      "activity_valid": true
+    },
+    {
+      "seq": 3,
+      "mode": 1,
+      "layer": 2,
+      "metrics": {
+        "cycles": 94649,
+        "instret": 59772,
+        "epv_mem_cycles": 8580,
+        "mac_ops": 52576,
+        "active_lanes": 7,
+        "total_lanes": 16,
+        "top1": 11
+      },
+      "hardware_live": false,
+      "synthetic": false,
+      "activity_valid": true
+    },
+    {
+      "seq": 4,
+      "mode": 1,
+      "layer": 2,
+      "metrics": {
+        "cycles": 82699,
+        "instret": 51237,
+        "epv_mem_cycles": 9048,
+        "mac_ops": 52576,
+        "active_lanes": 7,
+        "total_lanes": 16,
+        "top1": 11
+      },
+      "hardware_live": false,
+      "synthetic": false,
+      "activity_valid": true
+    },
+    {
+      "seq": 5,
+      "mode": 1,
+      "layer": 2,
+      "metrics": {
+        "cycles": 72648,
+        "instret": 49024,
+        "epv_mem_cycles": 4224,
+        "mac_ops": 52576,
+        "active_lanes": 7,
+        "total_lanes": 16,
+        "top1": 11
+      },
+      "hardware_live": false,
+      "synthetic": false,
+      "activity_valid": true
+    },
+    {
+      "seq": 6,
+      "mode": 1,
+      "layer": 2,
+      "metrics": {
+        "cycles": 49507,
+        "instret": 31179,
+        "epv_mem_cycles": 4224,
+        "mac_ops": 52576,
+        "active_lanes": 7,
+        "total_lanes": 16,
+        "top1": 11
+      },
+      "hardware_live": false,
+      "synthetic": false,
+      "activity_valid": true
+    },
+    {
+      "seq": 7,
+      "mode": 1,
+      "layer": 2,
+      "metrics": {
+        "cycles": 37003,
+        "instret": 21475,
+        "epv_mem_cycles": 4224,
+        "mac_ops": 52576,
+        "active_lanes": 7,
+        "total_lanes": 16,
+        "top1": 11
+      },
+      "hardware_live": false,
+      "synthetic": false,
+      "activity_valid": true
+    },
+    {
+      "seq": 8,
+      "mode": 2,
+      "layer": 3,
+      "metrics": {
+        "cycles": 3441,
+        "instret": 2297,
+        "epv_mem_cycles": 20,
+        "mac_ops": 1,
+        "stall_cycles": 17,
+        "active_lanes": 17,
+        "total_lanes": 32
+      },
+      "hardware_live": false,
+      "synthetic": false,
+      "activity_valid": true
+    },
+    {
+      "seq": 9,
+      "mode": 1,
+      "layer": 4,
+      "metrics": {
+        "cycles": 13124,
+        "active_lanes": 16,
+        "total_lanes": 16
+      },
+      "hardware_live": false,
+      "synthetic": false,
+      "activity_valid": true
+    },
+    {
+      "seq": 10,
+      "mode": 1,
+      "layer": 5,
+      "metrics": {
+        "cycles": 17407,
+        "epv_mem_cycles": 144,
+        "mac_ops": 147456,
+        "active_lanes": 16,
+        "total_lanes": 16,
+        "top1": 1,
+        "logits": [
+          23,
+          53,
+          -26,
+          -53
+        ]
+      },
+      "hardware_live": false,
+      "synthetic": false,
+      "activity_valid": true
+    },
+    {
+      "seq": 11,
+      "mode": 1,
+      "layer": 6,
+      "metrics": {
+        "cycles": 34784,
+        "active_lanes": 16,
+        "total_lanes": 16,
+        "top1": 1,
+        "logits": [
+          23,
+          53,
+          -26,
+          -53
+        ]
+      },
+      "hardware_live": false,
+      "synthetic": false,
+      "activity_valid": true
+    }
+  ]
+}

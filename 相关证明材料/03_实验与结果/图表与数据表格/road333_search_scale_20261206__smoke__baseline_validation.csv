@@ -1,0 +1,5 @@
+stage,source,frame,photo,candidate_count_new,candidate_count_old,chosen_index_new,chosen_index_old,max_chosen_abs_difference,matches_historical
+stage1_whole182,mio,00010534.jpg,00010534.jpg,13,13,2,2,0.0,1
+stage1_whole182,mio,00015299.jpg,00015299.jpg,0,0,-1,-1,0.0,1
+stage2_partial_outside111,mio,00001729.jpg,00001729.jpg,0,0,-1,-1,0.0,1
+stage2_partial_outside111,mio,00002218.jpg,00002218.jpg,0,0,-1,-1,0.0,1

@@ -1,0 +1,5 @@
+Batch 8
+numpy windows 512 input_fft_bands_describe_ms [1.5038506836333454, 2.773072378914776, 2.7178021521763185, 0.45237301566203314] spectral_values_different 0 max_spectral_error 0.0 suffix_bytes_different 0
+scipy_1_worker windows 512 input_fft_bands_describe_ms [1.4938140643891984, 2.841942240223716, 2.6829630391773662, 0.4498068593363769] spectral_values_different 3278078 max_spectral_error 4.692851652099372e-10 suffix_bytes_different 0
+scipy_2_workers windows 512 input_fft_bands_describe_ms [1.528445286993474, 1.883003158241081, 2.7140089375734533, 0.45274728705635425] spectral_values_different 3278078 max_spectral_error 4.692851652099372e-10 suffix_bytes_different 0
+numpy_2_workers windows 512 input_fft_bands_describe_ms [1.5130932637248407, 2.4854197598642713, 2.706631874929144, 0.4550797753495317] spectral_values_different 0 max_spectral_error 0.0 suffix_bytes_different 0

@@ -1,0 +1,247 @@
+{
+  "all_checks_passed": true,
+  "checks": {
+    "all_prepared_hashes_match": true,
+    "all_selected_sources_match_manifest": true,
+    "no_legacy_experiment_input": true,
+    "resident_base_files_match": true,
+    "resident_production_rtl_matches": true,
+    "resident_transformed_rtl_matches": true,
+    "resident_board_files_match": true,
+    "resident_firmware_mem_matches": true,
+    "resident_bit_hash_matches": true,
+    "resident_firmware_hash_matches": true,
+    "resident_clock_constraint_33ns": true,
+    "resident_timing_met": true,
+    "independent_base_files_match": true,
+    "independent_production_rtl_matches": true,
+    "independent_transformed_rtl_matches": true,
+    "independent_board_files_match": true,
+    "independent_firmware_mem_matches": true,
+    "independent_bit_hash_matches": true,
+    "independent_firmware_hash_matches": true,
+    "independent_clock_constraint_33ns": true,
+    "independent_timing_met": true,
+    "current10_resident_base_files_match": true,
+    "current10_resident_production_rtl_matches": true,
+    "current10_resident_transformed_rtl_matches": true,
+    "current10_resident_board_files_match": true,
+    "current10_resident_firmware_mem_matches": true,
+    "current10_resident_bit_hash_matches": true,
+    "current10_resident_firmware_hash_matches": true,
+    "current10_resident_clock_constraint_33ns": true,
+    "current10_resident_timing_met": true,
+    "current12_simulation_passed": true,
+    "current10_simulation_passed": true
+  },
+  "targets": {
+    "resident": {
+      "status": "built",
+      "target": "resident",
+      "ranges": [
+        {
+          "base": "0x80002F3C",
+          "end_exclusive": "0x8000383C",
+          "bytes": 2304
+        },
+        {
+          "base": "0x8000384C",
+          "end_exclusive": "0x8000414C",
+          "bytes": 2304
+        }
+      ],
+      "design": "shared",
+      "clock_period_ns": 33.0,
+      "wns_ns": 1.366,
+      "whs_ns": 0.027,
+      "max_frequency_mhz": 31.611557185306946,
+      "slice_luts": 14787,
+      "slice_registers": 5702,
+      "dsp_slices": 20,
+      "block_ram_tiles": 13,
+      "lut_as_distributed_ram": 260,
+      "resident_bytes": 23980,
+      "resident_sha256": "45484de946d7dd446bd3f30f1aac90055c8a1f969883f586cd9a13aed5831c18",
+      "bit_sha256": "fd84d1846a86c5a3d0a788e4a81976ea69a3ef7a9d307672626ad9a61162e581",
+      "work": "E:\\codexproject\\rvfinal26\\vivado\\work\\vivado_resident"
+    },
+    "independent": {
+      "status": "built",
+      "target": "independent",
+      "ranges": [
+        {
+          "base": "0x800075EC",
+          "end_exclusive": "0x80007EEC",
+          "bytes": 2304
+        }
+      ],
+      "design": "shared",
+      "clock_period_ns": 33.0,
+      "wns_ns": 1.068,
+      "whs_ns": 0.021,
+      "max_frequency_mhz": 31.316547663785546,
+      "slice_luts": 14806,
+      "slice_registers": 5705,
+      "dsp_slices": 20,
+      "block_ram_tiles": 13,
+      "lut_as_distributed_ram": 260,
+      "resident_bytes": 23980,
+      "resident_sha256": "45484de946d7dd446bd3f30f1aac90055c8a1f969883f586cd9a13aed5831c18",
+      "bit_sha256": "07e464c7b887ef67de26394c985dc9dc4c9b409a53e77d5a7053945136ec2e62",
+      "work": "E:\\codexproject\\rvfinal26\\vivado\\work\\vivado_independent"
+    },
+    "current10_resident": {
+      "status": "built",
+      "target": "current10_resident",
+      "ranges": [
+        {
+          "base": "0x80002BAC",
+          "end_exclusive": "0x800034AC",
+          "bytes": 2304
+        },
+        {
+          "base": "0x800034BC",
+          "end_exclusive": "0x80003DBC",
+          "bytes": 2304
+        }
+      ],
+      "design": "shared",
+      "clock_period_ns": 33.0,
+      "wns_ns": 1.627,
+      "whs_ns": 0.075,
+      "max_frequency_mhz": 31.874541803461575,
+      "slice_luts": 14801,
+      "slice_registers": 5702,
+      "dsp_slices": 20,
+      "block_ram_tiles": 13,
+      "lut_as_distributed_ram": 260,
+      "resident_bytes": 23068,
+      "resident_sha256": "cc7913dca2ae60bda36c66dcf8a054e4ff1cb59c5d2ce743dbc4d558bbb02e14",
+      "bit_sha256": "4b5bf8031dd7f6225f8dd101b3b22c4ead2a607db9a2b29e9b1baee439541cb7",
+      "work": "E:\\codexproject\\rvfinal26\\vivado\\work\\vivado_current10_resident"
+    }
+  },
+  "simulations": {
+    "current12": {
+      "all_passed": true,
+      "checks": {
+        "all_cases_completed": true,
+        "all_outputs_equal": true,
+        "conv1_unchanged": true,
+        "keyword_no_buffer_activity": true,
+        "writable_image_changes_scores": true,
+        "writable_keyword_changes_scores": true,
+        "keyword_reload_same": true,
+        "image_after_keyword_same": true,
+        "mirror_triggered": true,
+        "mirror_not_triggered": true,
+        "image10_hit_432_miss_144": true,
+        "image10_cycle_gain_1728": true,
+        "current12_reference_scores": true,
+        "independent_all_outputs_equal": true,
+        "independent_hit_432_miss_144": true,
+        "independent_conv2_17395": true,
+        "independent_whole_34776": true,
+        "independent_cycle_gain_1728": true
+      },
+      "report": "E:\\codexproject\\rvfinal26\\vivado\\simulation_current12.json"
+    },
+    "current10": {
+      "all_passed": true,
+      "checks": {
+        "all_cases_completed": true,
+        "all_outputs_equal": true,
+        "conv1_unchanged": true,
+        "keyword_no_buffer_activity": true,
+        "image10_cycle_gain_576": true,
+        "image10_hit_144_miss_144": true,
+        "current10_reference_scores": true
+      },
+      "report": "E:\\codexproject\\rvfinal26\\vivado\\simulation_current10.json"
+    }
+  },
+  "output_root": "E:\\codexproject\\rvfinal26\\vivado",
+  "legacy_experiment_inputs": [],
+  "source_checks": {
+    "selected_source_files": 88,
+    "selected_production_rtl": [
+      "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\rtl\\epv32_core.v",
+      "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\rtl\\epv32_alu.v",
+      "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\rtl\\epv32_rf.v",
+      "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\rtl\\epv32_csr.v",
+      "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\rtl\\epv32_muldiv.v",
+      "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\rtl\\epv32_epv.v",
+      "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\rtl\\epv32_soc.v",
+      "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\rtl\\epv32_defs.vh",
+      "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\rtl\\epv32_wbuf36.v",
+      "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\rtl\\board\\epv32_pynq_top.v"
+    ],
+    "selected_board_files_root": "E:\\codexproject\\rvfinal26\\vivado\\prepared\\board_files",
+    "selected_firmware": [
+      "E:\\codexproject\\rvfinal26\\vivado\\prepared\\firmware\\current12\\shared",
+      "E:\\codexproject\\rvfinal26\\vivado\\prepared\\firmware\\current10\\shared"
+    ],
+    "selected_source_project": "E:\\codexproject\\rvfinal26\\vivado\\source_base"
+  },
+  "base_proof": {
+    "source": {
+      "absolute_path": "E:\\codexproject\\rvfinal26\\vivado\\source_base",
+      "build_command_passes_base": true,
+      "copied_files": [
+        {
+          "name": "build_overlay.tcl",
+          "absolute_path": "E:\\codexproject\\rvfinal26\\vivado\\source_base\\build_overlay.tcl",
+          "bytes": 5371,
+          "sha256": "972768d25b536e7db8ecdebd16864933974c75f40a31467c61c1ffba4f0470c7",
+          "prepared": {
+            "absolute_path": "E:\\codexproject\\rvfinal26\\vivado\\prepared\\source_base\\build_overlay.tcl",
+            "bytes": 5371,
+            "sha256": "972768d25b536e7db8ecdebd16864933974c75f40a31467c61c1ffba4f0470c7"
+          }
+        },
+        {
+          "name": "epv32_pynq.xdc",
+          "absolute_path": "E:\\codexproject\\rvfinal26\\vivado\\source_base\\epv32_pynq.xdc",
+          "bytes": 74,
+          "sha256": "744c32b2299ad2d8b4267d3d8a3697deaacc64c99c0d86bc865ab003a9995d07",
+          "prepared": {
+            "absolute_path": "E:\\codexproject\\rvfinal26\\vivado\\prepared\\source_base\\epv32_pynq.xdc",
+            "bytes": 74,
+            "sha256": "744c32b2299ad2d8b4267d3d8a3697deaacc64c99c0d86bc865ab003a9995d07"
+          }
+        },
+        {
+          "name": "run_epv32.py",
+          "absolute_path": "E:\\codexproject\\rvfinal26\\vivado\\source_base\\run_epv32.py",
+          "bytes": 13161,
+          "sha256": "e9aee8b4b93e60e4e04c41041f453e42d18519a9e610f5d9087b07b76c9b9359",
+          "prepared": {
+            "absolute_path": "E:\\codexproject\\rvfinal26\\vivado\\prepared\\source_base\\run_epv32.py",
+            "bytes": 13161,
+            "sha256": "e9aee8b4b93e60e4e04c41041f453e42d18519a9e610f5d9087b07b76c9b9359"
+          }
+        }
+      ]
+    },
+    "actual_work_files": {
+      "resident": {
+        "build_overlay.tcl": "972768d25b536e7db8ecdebd16864933974c75f40a31467c61c1ffba4f0470c7",
+        "epv32_pynq.xdc": "744c32b2299ad2d8b4267d3d8a3697deaacc64c99c0d86bc865ab003a9995d07",
+        "run_epv32.py": "e9aee8b4b93e60e4e04c41041f453e42d18519a9e610f5d9087b07b76c9b9359",
+        "source_base.json": "4f66b48184933c6c41a4a1f6e39ddf776b93294452a20622a546cc7e6990bd10"
+      },
+      "independent": {
+        "build_overlay.tcl": "972768d25b536e7db8ecdebd16864933974c75f40a31467c61c1ffba4f0470c7",
+        "epv32_pynq.xdc": "744c32b2299ad2d8b4267d3d8a3697deaacc64c99c0d86bc865ab003a9995d07",
+        "run_epv32.py": "e9aee8b4b93e60e4e04c41041f453e42d18519a9e610f5d9087b07b76c9b9359",
+        "source_base.json": "4f66b48184933c6c41a4a1f6e39ddf776b93294452a20622a546cc7e6990bd10"
+      },
+      "current10_resident": {
+        "build_overlay.tcl": "972768d25b536e7db8ecdebd16864933974c75f40a31467c61c1ffba4f0470c7",
+        "epv32_pynq.xdc": "744c32b2299ad2d8b4267d3d8a3697deaacc64c99c0d86bc865ab003a9995d07",
+        "run_epv32.py": "e9aee8b4b93e60e4e04c41041f453e42d18519a9e610f5d9087b07b76c9b9359",
+        "source_base.json": "4f66b48184933c6c41a4a1f6e39ddf776b93294452a20622a546cc7e6990bd10"
+      }
+    }
+  }
+}

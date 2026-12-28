@@ -1,0 +1,12 @@
+PRODUCTION VREQ4.RELU dynamic=0/0 vectors_agree=True final_logits_agree=True all_agree=False
+Traceback (most recent call last):
+  File "D:\Desktop\全国RISC-V高水平创新及应用大赛-高校赛道\01_项目源库_整合版\results\bench\night_road_next10\day12_vreq4_relu\run_vreq4_relu.py", line 505, in <module>
+    if __name__ == "__main__":
+                         ^^^^^^
+  File "D:\Desktop\全国RISC-V高水平创新及应用大赛-高校赛道\01_项目源库_整合版\results\bench\night_road_next10\day12_vreq4_relu\run_vreq4_relu.py", line 495, in main
+    if default is not None:
+                  ^^^^^^^^^
+  File "D:\Desktop\全国RISC-V高水平创新及应用大赛-高校赛道\01_项目源库_整合版\results\bench\night_road_next10\day12_vreq4_relu\run_vreq4_relu.py", line 398, in write_reports
+    with (HERE / "vreq4_relu_records.csv").open("w", encoding="utf-8", newline="") as handle:
+                                                        ^^^^^^^^^^^^
+IndexError: list index out of range

@@ -1,0 +1,29 @@
+{
+  "applied": true,
+  "files": [
+    {
+      "file": "rtl/epv32_core.v",
+      "candidate_sha256": "d5002e0acede14d309a84723247445108162ab6fbd4dfe3889e45d029bc620ff",
+      "production_before_sha256": "69bba15e3f58daab8a0ab24c28062a7c6c6448b57a1e0e001d03e52e535ba1b9",
+      "production_after_sha256": "d5002e0acede14d309a84723247445108162ab6fbd4dfe3889e45d029bc620ff"
+    },
+    {
+      "file": "rtl/epv32_epv.v",
+      "candidate_sha256": "005dcd43cc5adf748414e04bbf0e031cc924390e0dc11547a137091f70fde76e",
+      "production_before_sha256": "e4470daecb3faf0f21395e933f06415edafb7f20c162856f0e3b3afb8f05a7dd",
+      "production_after_sha256": "005dcd43cc5adf748414e04bbf0e031cc924390e0dc11547a137091f70fde76e"
+    },
+    {
+      "file": "rtl/board/epv32_pynq_top.v",
+      "candidate_sha256": "1abeeb97cebc48421f8ccc9f40618167485c5290ac4fa6a2be569693d1804701",
+      "production_before_sha256": "042a88d64c430e9b9613527b482d957c30a1ae37f5fbb2c2b41f0abe901793cb",
+      "production_after_sha256": "1abeeb97cebc48421f8ccc9f40618167485c5290ac4fa6a2be569693d1804701"
+    },
+    {
+      "file": "rtl/epv32_wbuf36.v",
+      "candidate_sha256": "b191357f8085ff89dd1d45e7e8c124c6f7681aacb6aaa62da1109bf429e4a39e",
+      "production_before_sha256": null,
+      "production_after_sha256": "b191357f8085ff89dd1d45e7e8c124c6f7681aacb6aaa62da1109bf429e4a39e"
+    }
+  ]
+}

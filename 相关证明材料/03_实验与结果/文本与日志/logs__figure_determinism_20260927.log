@@ -1,0 +1,7 @@
+fig_a_operator_bars.png                disk==registry:True  redraw1==redraw2:True  disk==redraw:True  sizes 50515/50515/50515
+fig_b_layer_stack.png                  disk==registry:True  redraw1==redraw2:True  disk==redraw:True  sizes 40677/40677/40677
+fig_e_compliance.png                   disk==registry:True  redraw1==redraw2:True  disk==redraw:True  sizes 51424/51424/51424
+fig_f_yosys_area.png                   disk==registry:True  redraw1==redraw2:True  disk==redraw:True  sizes 40649/40649/40649
+fig_g_cifar10_accuracy.png             disk==registry:True  redraw1==redraw2:True  disk==redraw:True  sizes 65961/65961/65961
+fig_h_mem_penalty_curve.png            disk==registry:True  redraw1==redraw2:True  disk==redraw:True  sizes 87609/87609/87609
+SUMMARY nondeterministic=0 stale_on_disk=2 figures=8

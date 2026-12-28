@@ -1,0 +1,310 @@
+{
+  "clock_mhz": 30.30303,
+  "images": 10000,
+  "score_comparisons": 100000,
+  "original": {
+    "correct": 5354,
+    "accuracy_pct": 53.54,
+    "cycles": 44762,
+    "board_ms": 1.4771460147714601,
+    "request_median_ms": 4.955,
+    "request_p95_ms": 6.024049999999999,
+    "conv1_cycles": 21019,
+    "conv2_cycles": 22932,
+    "pool_fc_cycles": 811
+  },
+  "original_paired": {
+    "correct": 5354,
+    "accuracy_pct": 53.54,
+    "cycles": 30756,
+    "board_ms": 1.01494801014948,
+    "request_median_ms": 5.003,
+    "request_p95_ms": 6.096249999999997,
+    "conv1_cycles": 13752,
+    "conv2_cycles": 16192,
+    "pool_fc_cycles": 812
+  },
+  "joint": {
+    "correct": 5543,
+    "accuracy_pct": 55.43,
+    "cycles": 44762,
+    "board_ms": 1.4771460147714601,
+    "request_median_ms": 5.323,
+    "request_p95_ms": 6.539049999999999,
+    "conv1_cycles": 21019,
+    "conv2_cycles": 22932,
+    "pool_fc_cycles": 811
+  },
+  "improved": {
+    "correct": 5543,
+    "accuracy_pct": 55.43,
+    "cycles": 30756,
+    "board_ms": 1.01494801014948,
+    "request_median_ms": 4.948,
+    "request_p95_ms": 6.515,
+    "conv1_cycles": 13752,
+    "conv2_cycles": 16192,
+    "pool_fc_cycles": 812
+  },
+  "corrected": 910,
+  "regressed": 721,
+  "class_results": [
+    {
+      "class": 0,
+      "images": 1000,
+      "original_correct": 566,
+      "improved_correct": 592,
+      "common_errors": [
+        [
+          8,
+          152
+        ],
+        [
+          9,
+          53
+        ]
+      ]
+    },
+    {
+      "class": 1,
+      "images": 1000,
+      "original_correct": 665,
+      "improved_correct": 663,
+      "common_errors": [
+        [
+          9,
+          175
+        ],
+        [
+          8,
+          52
+        ]
+      ]
+    },
+    {
+      "class": 2,
+      "images": 1000,
+      "original_correct": 401,
+      "improved_correct": 404,
+      "common_errors": [
+        [
+          4,
+          122
+        ],
+        [
+          6,
+          96
+        ]
+      ]
+    },
+    {
+      "class": 3,
+      "images": 1000,
+      "original_correct": 374,
+      "improved_correct": 382,
+      "common_errors": [
+        [
+          5,
+          204
+        ],
+        [
+          6,
+          119
+        ]
+      ]
+    },
+    {
+      "class": 4,
+      "images": 1000,
+      "original_correct": 459,
+      "improved_correct": 477,
+      "common_errors": [
+        [
+          2,
+          120
+        ],
+        [
+          7,
+          100
+        ]
+      ]
+    },
+    {
+      "class": 5,
+      "images": 1000,
+      "original_correct": 404,
+      "improved_correct": 418,
+      "common_errors": [
+        [
+          3,
+          235
+        ],
+        [
+          7,
+          87
+        ]
+      ]
+    },
+    {
+      "class": 6,
+      "images": 1000,
+      "original_correct": 646,
+      "improved_correct": 651,
+      "common_errors": [
+        [
+          3,
+          97
+        ],
+        [
+          4,
+          84
+        ]
+      ]
+    },
+    {
+      "class": 7,
+      "images": 1000,
+      "original_correct": 592,
+      "improved_correct": 642,
+      "common_errors": [
+        [
+          5,
+          94
+        ],
+        [
+          4,
+          67
+        ]
+      ]
+    },
+    {
+      "class": 8,
+      "images": 1000,
+      "original_correct": 664,
+      "improved_correct": 691,
+      "common_errors": [
+        [
+          0,
+          116
+        ],
+        [
+          1,
+          61
+        ]
+      ]
+    },
+    {
+      "class": 9,
+      "images": 1000,
+      "original_correct": 583,
+      "improved_correct": 623,
+      "common_errors": [
+        [
+          1,
+          162
+        ],
+        [
+          8,
+          63
+        ]
+      ]
+    }
+  ],
+  "cycles_saved_pct": 31.289933425673567,
+  "web": {
+    "improved": {
+      "uploads": 50,
+      "startup_ms": [
+        19392.114,
+        20676.103
+      ],
+      "page_ready_ms": [
+        162.403,
+        124.76
+      ],
+      "total_ms": {
+        "median": 14.600000023841858,
+        "p95": 25.614999994635568
+      },
+      "browser_request_ms": {
+        "median": 12.450000017881393,
+        "p95": 22.819999963045106
+      },
+      "display_ms": {
+        "median": 2.25,
+        "p95": 4.010000029206275
+      },
+      "service_ms": {
+        "median": 6.789950013626367,
+        "p95": 10.710635004215874
+      },
+      "preprocess_ms": {
+        "median": 0.6374499935191125,
+        "p95": 2.152149999164976
+      },
+      "board_request_ms": {
+        "median": 5.049250001320615,
+        "p95": 7.6667799934511995
+      },
+      "arm_wait_ms": {
+        "median": 1.630803,
+        "p95": 1.6555031999999998
+      },
+      "axi_upload_ms": {
+        "median": 1.0078675,
+        "p95": 1.0964520999999998
+      },
+      "axi_read_ms": {
+        "median": 0.3578365,
+        "p95": 0.36707069999999997
+      }
+    },
+    "original": {
+      "uploads": 50,
+      "startup_ms": [
+        20952.6,
+        22589.348
+      ],
+      "page_ready_ms": [
+        383.614,
+        135.501
+      ],
+      "total_ms": {
+        "median": 17.69999998807907,
+        "p95": 25.840000015497207
+      },
+      "browser_request_ms": {
+        "median": 16.75,
+        "p95": 22.960000005364414
+      },
+      "display_ms": {
+        "median": 2.400000035762787,
+        "p95": 3.955000016093254
+      },
+      "service_ms": {
+        "median": 7.892850000644103,
+        "p95": 12.032289992203003
+      },
+      "preprocess_ms": {
+        "median": 0.8464000129606575,
+        "p95": 2.6241449901135625
+      },
+      "board_request_ms": {
+        "median": 6.631850003032014,
+        "p95": 8.661525009665635
+      },
+      "arm_wait_ms": {
+        "median": 1.943197,
+        "p95": 2.01227975
+      },
+      "axi_upload_ms": {
+        "median": 0.9348620000000001,
+        "p95": 1.1811000499999997
+      },
+      "axi_read_ms": {
+        "median": 0.3634465,
+        "p95": 0.41597595
+      }
+    }
+  }
+}

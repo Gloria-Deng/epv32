@@ -1,0 +1,514 @@
+{
+  "frames": 152,
+  "targets": 182,
+  "variants": {
+    "baseline_076": {
+      "overall": {
+        "targets": 182,
+        "selected": 32,
+        "selected_and_correct": 10,
+        "selected_but_wrong": 22,
+        "with_suitable_candidate": 47,
+        "classification_correct_regardless_of_selection": 22
+      },
+      "by_source": {
+        "mio": {
+          "targets": 108,
+          "selected": 32,
+          "selected_and_correct": 10,
+          "selected_but_wrong": 22,
+          "with_suitable_candidate": 47,
+          "classification_correct_regardless_of_selection": 22
+        },
+        "traffic": {
+          "targets": 74,
+          "selected": 0,
+          "selected_and_correct": 0,
+          "selected_but_wrong": 0,
+          "with_suitable_candidate": 0,
+          "classification_correct_regardless_of_selection": 0
+        }
+      },
+      "by_visibility": {
+        "partial": {
+          "targets": 64,
+          "selected": 13,
+          "selected_and_correct": 5,
+          "selected_but_wrong": 8,
+          "with_suitable_candidate": 21,
+          "classification_correct_regardless_of_selection": 14
+        },
+        "outside": {
+          "targets": 80,
+          "selected": 0,
+          "selected_and_correct": 0,
+          "selected_but_wrong": 0,
+          "with_suitable_candidate": 0,
+          "classification_correct_regardless_of_selection": 0
+        },
+        "whole": {
+          "targets": 38,
+          "selected": 19,
+          "selected_and_correct": 5,
+          "selected_but_wrong": 14,
+          "with_suitable_candidate": 26,
+          "classification_correct_regardless_of_selection": 8
+        }
+      },
+      "by_date": {
+        "unknown": {
+          "targets": 108,
+          "selected": 32,
+          "selected_and_correct": 10,
+          "selected_but_wrong": 22,
+          "with_suitable_candidate": 47,
+          "classification_correct_regardless_of_selection": 22
+        },
+        "2023-10-27": {
+          "targets": 15,
+          "selected": 0,
+          "selected_and_correct": 0,
+          "selected_but_wrong": 0,
+          "with_suitable_candidate": 0,
+          "classification_correct_regardless_of_selection": 0
+        },
+        "2023-11-01": {
+          "targets": 59,
+          "selected": 0,
+          "selected_and_correct": 0,
+          "selected_but_wrong": 0,
+          "with_suitable_candidate": 0,
+          "classification_correct_regardless_of_selection": 0
+        }
+      },
+      "by_vehicle_type": {
+        "automobile": {
+          "targets": 98,
+          "selected": 25,
+          "selected_and_correct": 8,
+          "selected_but_wrong": 17,
+          "with_suitable_candidate": 35,
+          "classification_correct_regardless_of_selection": 14
+        },
+        "truck": {
+          "targets": 84,
+          "selected": 7,
+          "selected_and_correct": 2,
+          "selected_but_wrong": 5,
+          "with_suitable_candidate": 12,
+          "classification_correct_regardless_of_selection": 8
+        }
+      },
+      "frame_latency_ms": {
+        "yolox_median": 15.239999978803098,
+        "yolox_p95": 27.604614972369742,
+        "locate_and_classify_median": 18.153649929445237,
+        "locate_and_classify_p95": 57.832369988318526,
+        "yolox_forward_calls": 152
+      },
+      "baseline_whole_visible": {
+        "targets": 38,
+        "selected": 19,
+        "selected_and_correct": 5,
+        "selected_but_wrong": 14,
+        "with_suitable_candidate": 26,
+        "classification_correct_regardless_of_selection": 8
+      }
+    },
+    "central_square_100": {
+      "overall": {
+        "targets": 182,
+        "selected": 43,
+        "selected_and_correct": 13,
+        "selected_but_wrong": 30,
+        "with_suitable_candidate": 62,
+        "classification_correct_regardless_of_selection": 25
+      },
+      "by_source": {
+        "mio": {
+          "targets": 108,
+          "selected": 43,
+          "selected_and_correct": 13,
+          "selected_but_wrong": 30,
+          "with_suitable_candidate": 62,
+          "classification_correct_regardless_of_selection": 25
+        },
+        "traffic": {
+          "targets": 74,
+          "selected": 0,
+          "selected_and_correct": 0,
+          "selected_but_wrong": 0,
+          "with_suitable_candidate": 0,
+          "classification_correct_regardless_of_selection": 0
+        }
+      },
+      "by_visibility": {
+        "partial": {
+          "targets": 64,
+          "selected": 20,
+          "selected_and_correct": 6,
+          "selected_but_wrong": 14,
+          "with_suitable_candidate": 30,
+          "classification_correct_regardless_of_selection": 17
+        },
+        "outside": {
+          "targets": 80,
+          "selected": 2,
+          "selected_and_correct": 0,
+          "selected_but_wrong": 2,
+          "with_suitable_candidate": 5,
+          "classification_correct_regardless_of_selection": 1
+        },
+        "whole": {
+          "targets": 38,
+          "selected": 21,
+          "selected_and_correct": 7,
+          "selected_but_wrong": 14,
+          "with_suitable_candidate": 27,
+          "classification_correct_regardless_of_selection": 7
+        }
+      },
+      "by_date": {
+        "unknown": {
+          "targets": 108,
+          "selected": 43,
+          "selected_and_correct": 13,
+          "selected_but_wrong": 30,
+          "with_suitable_candidate": 62,
+          "classification_correct_regardless_of_selection": 25
+        },
+        "2023-10-27": {
+          "targets": 15,
+          "selected": 0,
+          "selected_and_correct": 0,
+          "selected_but_wrong": 0,
+          "with_suitable_candidate": 0,
+          "classification_correct_regardless_of_selection": 0
+        },
+        "2023-11-01": {
+          "targets": 59,
+          "selected": 0,
+          "selected_and_correct": 0,
+          "selected_but_wrong": 0,
+          "with_suitable_candidate": 0,
+          "classification_correct_regardless_of_selection": 0
+        }
+      },
+      "by_vehicle_type": {
+        "automobile": {
+          "targets": 98,
+          "selected": 29,
+          "selected_and_correct": 10,
+          "selected_but_wrong": 19,
+          "with_suitable_candidate": 36,
+          "classification_correct_regardless_of_selection": 19
+        },
+        "truck": {
+          "targets": 84,
+          "selected": 14,
+          "selected_and_correct": 3,
+          "selected_but_wrong": 11,
+          "with_suitable_candidate": 26,
+          "classification_correct_regardless_of_selection": 6
+        }
+      },
+      "frame_latency_ms": {
+        "yolox_median": 15.453549975063652,
+        "yolox_p95": 34.786160022486,
+        "locate_and_classify_median": 18.489900103304535,
+        "locate_and_classify_p95": 68.50940002477726,
+        "yolox_forward_calls": 152
+      },
+      "baseline_whole_visible": {
+        "targets": 38,
+        "selected": 21,
+        "selected_and_correct": 7,
+        "selected_but_wrong": 14,
+        "with_suitable_candidate": 27,
+        "classification_correct_regardless_of_selection": 7
+      }
+    },
+    "full_frame_3tiles": {
+      "overall": {
+        "targets": 182,
+        "selected": 38,
+        "selected_and_correct": 10,
+        "selected_but_wrong": 28,
+        "with_suitable_candidate": 71,
+        "classification_correct_regardless_of_selection": 28
+      },
+      "by_source": {
+        "mio": {
+          "targets": 108,
+          "selected": 38,
+          "selected_and_correct": 10,
+          "selected_but_wrong": 28,
+          "with_suitable_candidate": 71,
+          "classification_correct_regardless_of_selection": 27
+        },
+        "traffic": {
+          "targets": 74,
+          "selected": 0,
+          "selected_and_correct": 0,
+          "selected_but_wrong": 0,
+          "with_suitable_candidate": 0,
+          "classification_correct_regardless_of_selection": 1
+        }
+      },
+      "by_visibility": {
+        "partial": {
+          "targets": 64,
+          "selected": 14,
+          "selected_and_correct": 5,
+          "selected_but_wrong": 9,
+          "with_suitable_candidate": 39,
+          "classification_correct_regardless_of_selection": 18
+        },
+        "outside": {
+          "targets": 80,
+          "selected": 2,
+          "selected_and_correct": 0,
+          "selected_but_wrong": 2,
+          "with_suitable_candidate": 5,
+          "classification_correct_regardless_of_selection": 1
+        },
+        "whole": {
+          "targets": 38,
+          "selected": 22,
+          "selected_and_correct": 5,
+          "selected_but_wrong": 17,
+          "with_suitable_candidate": 27,
+          "classification_correct_regardless_of_selection": 9
+        }
+      },
+      "by_date": {
+        "unknown": {
+          "targets": 108,
+          "selected": 38,
+          "selected_and_correct": 10,
+          "selected_but_wrong": 28,
+          "with_suitable_candidate": 71,
+          "classification_correct_regardless_of_selection": 27
+        },
+        "2023-10-27": {
+          "targets": 15,
+          "selected": 0,
+          "selected_and_correct": 0,
+          "selected_but_wrong": 0,
+          "with_suitable_candidate": 0,
+          "classification_correct_regardless_of_selection": 0
+        },
+        "2023-11-01": {
+          "targets": 59,
+          "selected": 0,
+          "selected_and_correct": 0,
+          "selected_but_wrong": 0,
+          "with_suitable_candidate": 0,
+          "classification_correct_regardless_of_selection": 1
+        }
+      },
+      "by_vehicle_type": {
+        "automobile": {
+          "targets": 98,
+          "selected": 25,
+          "selected_and_correct": 8,
+          "selected_but_wrong": 17,
+          "with_suitable_candidate": 39,
+          "classification_correct_regardless_of_selection": 21
+        },
+        "truck": {
+          "targets": 84,
+          "selected": 13,
+          "selected_and_correct": 2,
+          "selected_but_wrong": 11,
+          "with_suitable_candidate": 32,
+          "classification_correct_regardless_of_selection": 7
+        }
+      },
+      "frame_latency_ms": {
+        "yolox_median": 46.535649977158755,
+        "yolox_p95": 101.71230008709243,
+        "locate_and_classify_median": 49.584200023673475,
+        "locate_and_classify_p95": 136.29322004271668,
+        "yolox_forward_calls": 456
+      },
+      "baseline_whole_visible": {
+        "targets": 38,
+        "selected": 22,
+        "selected_and_correct": 5,
+        "selected_but_wrong": 17,
+        "with_suitable_candidate": 27,
+        "classification_correct_regardless_of_selection": 9
+      }
+    },
+    "local_zoom1p5": {
+      "overall": {
+        "targets": 182,
+        "selected": 9,
+        "selected_and_correct": 5,
+        "selected_but_wrong": 4,
+        "with_suitable_candidate": 18,
+        "classification_correct_regardless_of_selection": 19
+      },
+      "by_source": {
+        "mio": {
+          "targets": 108,
+          "selected": 9,
+          "selected_and_correct": 5,
+          "selected_but_wrong": 4,
+          "with_suitable_candidate": 18,
+          "classification_correct_regardless_of_selection": 19
+        },
+        "traffic": {
+          "targets": 74,
+          "selected": 0,
+          "selected_and_correct": 0,
+          "selected_but_wrong": 0,
+          "with_suitable_candidate": 0,
+          "classification_correct_regardless_of_selection": 0
+        }
+      },
+      "by_visibility": {
+        "partial": {
+          "targets": 64,
+          "selected": 0,
+          "selected_and_correct": 0,
+          "selected_but_wrong": 0,
+          "with_suitable_candidate": 1,
+          "classification_correct_regardless_of_selection": 11
+        },
+        "outside": {
+          "targets": 80,
+          "selected": 0,
+          "selected_and_correct": 0,
+          "selected_but_wrong": 0,
+          "with_suitable_candidate": 0,
+          "classification_correct_regardless_of_selection": 0
+        },
+        "whole": {
+          "targets": 38,
+          "selected": 9,
+          "selected_and_correct": 5,
+          "selected_but_wrong": 4,
+          "with_suitable_candidate": 17,
+          "classification_correct_regardless_of_selection": 8
+        }
+      },
+      "by_date": {
+        "unknown": {
+          "targets": 108,
+          "selected": 9,
+          "selected_and_correct": 5,
+          "selected_but_wrong": 4,
+          "with_suitable_candidate": 18,
+          "classification_correct_regardless_of_selection": 19
+        },
+        "2023-10-27": {
+          "targets": 15,
+          "selected": 0,
+          "selected_and_correct": 0,
+          "selected_but_wrong": 0,
+          "with_suitable_candidate": 0,
+          "classification_correct_regardless_of_selection": 0
+        },
+        "2023-11-01": {
+          "targets": 59,
+          "selected": 0,
+          "selected_and_correct": 0,
+          "selected_but_wrong": 0,
+          "with_suitable_candidate": 0,
+          "classification_correct_regardless_of_selection": 0
+        }
+      },
+      "by_vehicle_type": {
+        "automobile": {
+          "targets": 98,
+          "selected": 9,
+          "selected_and_correct": 5,
+          "selected_but_wrong": 4,
+          "with_suitable_candidate": 16,
+          "classification_correct_regardless_of_selection": 11
+        },
+        "truck": {
+          "targets": 84,
+          "selected": 0,
+          "selected_and_correct": 0,
+          "selected_but_wrong": 0,
+          "with_suitable_candidate": 2,
+          "classification_correct_regardless_of_selection": 8
+        }
+      },
+      "frame_latency_ms": {
+        "yolox_median": 14.727899921126664,
+        "yolox_p95": 21.71966992318629,
+        "locate_and_classify_median": 17.609049973543733,
+        "locate_and_classify_p95": 52.29682498611509,
+        "yolox_forward_calls": 152
+      },
+      "baseline_whole_visible": {
+        "targets": 38,
+        "selected": 9,
+        "selected_and_correct": 5,
+        "selected_but_wrong": 4,
+        "with_suitable_candidate": 17,
+        "classification_correct_regardless_of_selection": 8
+      }
+    }
+  },
+  "paired_vs_baseline": {
+    "central_square_100": {
+      "newly_selected": 15,
+      "lost_selected": 4,
+      "newly_selected_and_correct": 6,
+      "lost_selected_and_correct": 3,
+      "whole_visible_newly_selected": 4,
+      "partial_outside_newly_selected": 11
+    },
+    "full_frame_3tiles": {
+      "newly_selected": 15,
+      "lost_selected": 9,
+      "newly_selected_and_correct": 6,
+      "lost_selected_and_correct": 6,
+      "whole_visible_newly_selected": 5,
+      "partial_outside_newly_selected": 10
+    },
+    "local_zoom1p5": {
+      "newly_selected": 1,
+      "lost_selected": 24,
+      "newly_selected_and_correct": 3,
+      "lost_selected_and_correct": 8,
+      "whole_visible_newly_selected": 1,
+      "partial_outside_newly_selected": 0
+    }
+  },
+  "baseline_historical": {
+    "checks": 44,
+    "matches": 44
+  },
+  "full_frame_tile_coverage": {
+    "frames": 152,
+    "failures": []
+  },
+  "run": {
+    "completed_unix_time": 1796611037.5672424,
+    "elapsed_seconds": 86.79473259998485,
+    "actual_yolox_forward_calls": 912,
+    "classifier_forward_calls": 608,
+    "frame_variant_rows": 608,
+    "target_variant_rows": 728,
+    "smoke_test_limit": 0,
+    "variants": [
+      "baseline_076",
+      "local_zoom1p5",
+      "central_square_100",
+      "full_frame_3tiles"
+    ],
+    "yolox_sha256": "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d",
+    "classifier_sha256": "442c23ab4becdb48a8fe67fa1dd6f38236621e5b6a9566e91544c2428916ef7c",
+    "head_sha256": "34a1d15126f28038933597bda0d6f56a2700427c6bb1f87e8270552f34d1c38a",
+    "search_script_sha256": "59a0fbef9963317573288c6f51f6aa05afb0e99a6d8bbdec696ad613da0cffb8",
+    "validation_script_sha256": "e997475b72ea100cee822ba02c5c8ba8ca9e1d212b0802f5e2a46ba9b822d8cd",
+    "manifest_sha256": "a69dc38cc72ddef0db2ad43c56259a4c2678be74aab3c5c7380f58088b9511be",
+    "independence_limit": "TrafficNight uses dates 2023-10-27 and 2023-11-01, disjoint from the 333-target held dates. MIO has no camera/sequence metadata; its 108 dev photos are photo-disjoint only."
+  }
+}

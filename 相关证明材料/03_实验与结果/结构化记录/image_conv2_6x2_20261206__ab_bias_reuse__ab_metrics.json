@@ -1,0 +1,128 @@
+{
+  "input": "D:\\Desktop\\\u5168\u56fdRISC-V\u9ad8\u6c34\u5e73\u521b\u65b0\u53ca\u5e94\u7528\u5927\u8d5b-\u9ad8\u6821\u8d5b\u9053\\01_\u9879\u76ee\u6e90\u5e93_\u6574\u5408\u7248\\results\\bench\\image_resolution_20261205\\image12.mem",
+  "tile_name": "four-rows",
+  "reuse_bias": true,
+  "rtl": "existing widened Icarus compatibility copy; only mrun declaration moved",
+  "bench": "existing ab_bench12.v plus read-only counters",
+  "previous": {
+    "weight_words": 3456,
+    "weight_events": 864,
+    "weight_lvb_issues": 864,
+    "bias_lvb_issues": 24,
+    "multiplier_lvb_issues": 4,
+    "scalar_reads": 2768,
+    "word_reads": 2768,
+    "conv1_cycles": 16304,
+    "conv2_cycles": 21723,
+    "pool_fc_cycles": 3847,
+    "first_scores_0": 3420861719,
+    "first_scores_1": 3367549388,
+    "first_scores_2": 9505,
+    "decision": 4097,
+    "mirror_cycles": 0,
+    "whole_image_cycles": 42285,
+    "final_scores_0": 3473431,
+    "final_scores_1": 4291559398,
+    "final_scores_2": 4290379724,
+    "final_scores_3": 4291362744,
+    "final_scores_4": 2424865
+  },
+  "candidate": {
+    "weight_words": 3456,
+    "weight_events": 864,
+    "weight_lvb_issues": 864,
+    "bias_lvb_issues": 4,
+    "multiplier_lvb_issues": 4,
+    "scalar_reads": 2756,
+    "word_reads": 2756,
+    "conv1_cycles": 16304,
+    "conv2_cycles": 21583,
+    "pool_fc_cycles": 3847,
+    "first_scores_0": 3420861719,
+    "first_scores_1": 3367549388,
+    "first_scores_2": 9505,
+    "decision": 4097,
+    "mirror_cycles": 0,
+    "whole_image_cycles": 42145,
+    "final_scores_0": 3473431,
+    "final_scores_1": 4291559398,
+    "final_scores_2": 4290379724,
+    "final_scores_3": 4291362744,
+    "final_scores_4": 2424865
+  },
+  "scores_and_mirror_equal": true,
+  "conv2_cycle_delta": -140,
+  "previous_firmware_bytes": 36892,
+  "candidate_firmware_bytes": 36888,
+  "previous_firmware_sha256": "cc18bb6777320b9e669f6eb8499c66a8a26d63971e36212c3485d689c6c82a3b",
+  "candidate_firmware_sha256": "3698e865c37c3a8495862414bf4b043f170355e6e01dc03ea9b2d92cde54e265",
+  "boundary": {
+    "output_shape": [
+      8,
+      8
+    ],
+    "four_rows": {
+      "tile_width": 3,
+      "tile_height": 4,
+      "tiles": 6,
+      "sections_y": [
+        [
+          0,
+          4
+        ],
+        [
+          4,
+          8
+        ]
+      ],
+      "sections_x": [
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      "weight_lvb": 864,
+      "weight_words": 3456
+    },
+    "candidate": {
+      "tile_width": 3,
+      "tile_height": 4,
+      "tiles": 6,
+      "sections_y": [
+        [
+          0,
+          4
+        ],
+        [
+          4,
+          8
+        ]
+      ],
+      "sections_x": [
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      "bias_lvb": 4,
+      "weight_lvb": 864,
+      "weight_words": 3456
+    }
+  }
+}

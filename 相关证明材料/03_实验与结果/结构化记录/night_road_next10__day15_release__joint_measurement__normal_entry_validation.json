@@ -1,0 +1,70 @@
+{
+  "all_passed": true,
+  "checks": {
+    "old_night_independent_12_replies": true,
+    "old_night_independent_loading": true,
+    "old_night_independent_matches_joint": true,
+    "new_night_independent_12_replies": true,
+    "new_night_independent_loading": true,
+    "new_night_independent_matches_joint": true,
+    "new_night_resident_12_replies": true,
+    "new_night_resident_loading": true,
+    "new_night_resident_matches_joint": true
+  },
+  "configs": {
+    "old_night_independent": {
+      "replies": 12,
+      "differences": [],
+      "cycles": [
+        36506,
+        36504,
+        36504,
+        36506,
+        36506,
+        36508,
+        36504,
+        36504,
+        36504,
+        36502,
+        36502,
+        36500
+      ]
+    },
+    "new_night_independent": {
+      "replies": 12,
+      "differences": [],
+      "cycles": [
+        34778,
+        34776,
+        34776,
+        34778,
+        34778,
+        34780,
+        34776,
+        34776,
+        34776,
+        34774,
+        34774,
+        34772
+      ]
+    },
+    "new_night_resident": {
+      "replies": 12,
+      "differences": [],
+      "cycles": [
+        34788,
+        34786,
+        34786,
+        34788,
+        34788,
+        34790,
+        34786,
+        34786,
+        34786,
+        34784,
+        34784,
+        34782
+      ]
+    }
+  }
+}

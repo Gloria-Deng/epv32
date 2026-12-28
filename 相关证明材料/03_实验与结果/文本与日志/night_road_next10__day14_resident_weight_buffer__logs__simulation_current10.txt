@@ -1,0 +1,11 @@
+formal [('image10_original', '8253', '10577', '2609', '1537', '0'), ('image10_zero', '8253', '10577', '2609', '514', '21439'), ('keyword_zero', '39196', '4210817023', '4194303740', '0', '0'), ('keyword_changed', '39196', '4076794361', '4143247879', '0', '0'), ('image10_after_keyword', '8253', '10577', '2609', '1537', '0')]
+resident [('image10_original', '8253', '10001', '2609', '1537', '0'), ('image10_zero', '8253', '10001', '2609', '514', '20863'), ('keyword_zero', '39196', '4210817023', '4194303740', '0', '0'), ('keyword_changed', '39196', '4076794361', '4143247879', '0', '0'), ('image10_after_keyword', '8253', '10001', '2609', '1537', '0')]
+{
+  "all_outputs_equal": true,
+  "conv1_unchanged": true,
+  "image10_cycle_gain_576": true,
+  "image10_hit_144_miss_144": true,
+  "keyword_no_buffer_activity": true,
+  "keyword_cycles_unchanged": true,
+  "current10_reference_scores": true
+}

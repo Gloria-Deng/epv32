@@ -1,0 +1,2723 @@
+diff --git a/flow/pynq_z2/build.py b/flow/pynq_z2/build.py
+index ea0fdfe..96111c6 100644
+--- a/flow/pynq_z2/build.py
++++ b/flow/pynq_z2/build.py
+@@ -1,252 +1,634 @@
+-"""Build a PYNQ-Z2 overlay with the EPV32 demo firmware in block RAM."""
+-
+-import argparse
+-import os
+-from pathlib import Path
+-import shutil
+-import subprocess
+-import sys
+-from dataclasses import replace
+-
+-
+-FLOW = Path(__file__).resolve().parent
+-ROOT = FLOW.parents[1]
+-RAM_BYTES = 48 * 1024
+-OUTPUT_ROOT = Path("E:/EPV32-PYNQ-Z2")
+-
+-
+-def generate_autotile(src, padded_input, compare_fusion, prepack_rgb, cifar_weights,
+-                      rowwise_conv2, unroll_conv2, quadrant_head):
+-    sys.path.insert(0, str(ROOT))
+-    from tools.autotile.codegen import c_array, generate_broadcast_relu_c, generate_weights_header, weight_arrays
+-    from tools.autotile.ir import validate_graph
+-    from tools.autotile.parser import load_model
+-    from tools.autotile.search import TileConfig, search
+-
+-    model = load_model(str(cifar_weights or ROOT / 'results/bench/cifar10_int8.json'), str(ROOT))
+-    graph = model.graph
+-    if quadrant_head:
+-        import numpy as np
+-        from tools.cifar_quadrants import int8_parameters, load_head, scores_from_features
+-        from tools.train_cifar_int8 import forward_int8
+-
+-        if graph.input_shape != (8, 8, 16):
+-            raise ValueError('The four-quadrant classifier requires 8 × 8 CIFAR weights')
+-        head = load_head(quadrant_head)
+-        weights, bias, multiplier, shift = head
+-        images = np.asarray(model.test_inputs, dtype=np.int8).reshape(-1, 8, 8, 16)
+-        _, layers = forward_int8(images[:, :, :, :3].transpose(0, 3, 1, 2) / 127,
+-                                 int8_parameters(graph), want_layers=True)
+-        expected = scores_from_features(layers['l2'], head)
+-        (src / 'cifar_quadrants.h').write_text('\n'.join([
+-            f'#define CIF_QUAD_SF {shift}',
+-            c_array('cif_quad_wf', 'int8_t', weights.ravel().tolist()),
+-            c_array('cif_quad_bf', 'int32_t', bias.tolist()),
+-            c_array('cif_quad_mf', 'int32_t', multiplier.tolist()),
+-            c_array('cif_quad_expect_logits', 'int8_t', expected.ravel().tolist()),
+-        ]) + '\n', encoding='ascii')
+-    height, width, channels = graph.input_shape
+-    first, *rest = graph.layers
+-
+-    def rgb(values):
+-        return [value for start in range(0, len(values), channels)
+-                for value in values[start:start + 3]]
+-
+-    # All variants store the same compact samples. Only the convolution's layout varies.
+-    if any(first.weights[i] for i in range(len(first.weights)) if i % channels >= 3):
+-        raise ValueError('CIFAR first layer has weights outside its RGB input')
+-    if not padded_input:
+-        shape = (height, width, 3)
+-        graph = validate_graph(replace(graph, input_shape=shape, layers=[
+-            replace(first, input_shape=shape, weights=rgb(first.weights)), *rest]))
+-    plan = {name: TileConfig(**cfg) for name, cfg in search(graph)['selected'].items()}
+-    arrays = weight_arrays(graph, plan)
+-    weights_name = 'autotile_cifar10_int8_weights.h'
+-    code = generate_broadcast_relu_c(graph, plan, arrays, weights_name,
+-                                     compare_fusion=compare_fusion, prepack_rgb=prepack_rgb,
+-                                     rowwise_conv2=rowwise_conv2, unroll_conv2=unroll_conv2)
+-    (src / 'autotile_cifar10_int8.c').write_text(code, encoding='utf-8')
+-    (src / weights_name).write_text(generate_weights_header(graph, plan, arrays), encoding='utf-8')
+-    images = rgb([value for sample in model.test_inputs for value in sample])
+-    (src / 'autotile_cifar10_int8_inputs.h').write_text(c_array('board_rgb', 'int8_t', images) + '\n',
+-                                                     encoding='utf-8')
+-    print('AutoTile: ' + ', '.join(f'{name}={cfg.lane_pack}+ReLU' for name, cfg in plan.items()
+-                                  if cfg.lane_pack == 'vmac16'), flush=True)
+-    return height, len(model.test_inputs)
+-
+-
+-def prepare(work, gcc_bin, autotile=False, padded_input=False, compare_fusion=False,
+-            kws_source=None, prepack_rgb=False, fallback=None, fallback_selftest=False,
+-            live_image=False, cifar_weights=None, rowwise_conv2=False, unroll_conv2=False,
+-            quadrant_head=None):
+-    src = work / "src"
+-    src.mkdir(parents=True, exist_ok=True)
+-    rtl = ROOT / "rtl"
+-    for name in ("alu", "core", "csr", "epv", "muldiv", "rf", "soc"):
+-        shutil.copy2(rtl / f"epv32_{name}.v", src)
+-    for name in (rtl / "epv32_defs.vh", rtl / "board/epv32_pynq_top.v"):
+-        shutil.copy2(name, src)
+-    for name in ("inc/epv32_hw.h", "lib/platform.c", "mem/crt0.S", "mem/epv32_board.ld"):
+-        shutil.copy2(ROOT / "sw" / name, src)
+-    for name in ("build_overlay.tcl", "epv32_pynq.xdc", "run_epv32.py"):
+-        shutil.copy2(FLOW / name, work)
+-    defines = ["-DEPV32_PYNQ"]
+-    link_options = []
+-    sources = ["crt0.S", "platform.c"]
+-    if fallback:
+-        shutil.copy2(ROOT / "sw/bench/epv_fallback.c", src)
+-        if fallback_selftest:
+-            for name in ("epv_selftest.c", "tmac_directed.c"):
+-                shutil.copy2(ROOT / "sw/bench" / name, src)
+-                sources.append(name)
+-            defines.append("-DEPV32_FALLBACK_SELFTEST")
+-        sources.append("epv_fallback.c")
+-    elif kws_source is None:
+-        for name in ("board_demo.c", "epv_selftest.c"):
+-            shutil.copy2(ROOT / "sw/bench" / name, src)
+-        shutil.copy2(cifar_weights or ROOT / "sw/bench/cifar_int8.h", src / "cifar_int8.h")
+-        sources += ["epv_selftest.c", "board_demo.c"]
+-    else:
+-        for name in ("kws_bench.c", "kws_runtime.c", "kws_runtime.h", "kws_autotile.h"):
+-            shutil.copy2(ROOT / "sw/kws" / name, src)
+-        for name in ("kws_int8.c", "kws_int8.h"):
+-            shutil.copy2(kws_source / name, src)
+-        defines.append("-DEPV32_PYNQ_KWS")
+-        sources += ["kws_runtime.c", "kws_int8.c", "kws_bench.c"]
+-    if kws_source is not None or live_image:
+-        link_options.append("-Wl,--defsym=__host_feature_bytes=512")
+-    if live_image:
+-        defines.append("-DEPV32_PYNQ_LIVE_IMAGE")
+-    if autotile:
+-        size, samples = generate_autotile(src, padded_input, compare_fusion, prepack_rgb, cifar_weights,
+-                                         rowwise_conv2, unroll_conv2, quadrant_head)
+-        if live_image:
+-            if size * size * 3 > 512:
+-                raise ValueError(f"{size} × {size} RGB input does not fit in the 512-byte upload area")
+-            (work / "cifar_input.txt").write_text(f"{size} {samples}\n", encoding="ascii")
+-        defines.append("-DEPV32_PYNQ_AUTOTILE")
+-    if quadrant_head:
+-        defines.append("-DEPV32_PYNQ_CIFAR_QUADRANTS")
+-    if padded_input:
+-        defines.append("-DEPV32_PYNQ_PADDED_AUTOTILE")
+-    if compare_fusion:
+-        defines.append("-DEPV32_PYNQ_COMPARE_FUSION")
+-
+-    gcc = gcc_bin / "riscv64-unknown-elf-gcc.exe"
+-    objcopy = gcc_bin / "riscv64-unknown-elf-objcopy.exe"
+-    compiler_env = os.environ.copy()
+-    compiler_env["PATH"] = str(gcc_bin) + os.pathsep + compiler_env["PATH"]
+-    subprocess.run([str(gcc), "-march=rv32im_zicsr_zifencei", "-mabi=ilp32", "-O2",
+-                    "-msmall-data-limit=0", "-static", "-nostdlib", "-nostartfiles",
+-                    *defines, "-I.", *link_options, "-Tepv32_board.ld", "-Wl,-Map=firmware.map",
+-                    *sources, "-lgcc",
+-                    "-o", "firmware.elf"], cwd=src, env=compiler_env, check=True)
+-    subprocess.run([str(objcopy), "-O", "binary", "--gap-fill=0", "firmware.elf", "firmware.bin"],
+-                   cwd=src, env=compiler_env, check=True)
+-    image = (src / "firmware.bin").read_bytes()
+-    if len(image) > RAM_BYTES:
+-        raise ValueError(f"Firmware requires {len(image)} bytes. Board RAM holds {RAM_BYTES} bytes.")
+-    padded = image.ljust(RAM_BYTES, b"\0")
+-    for name, begin, end in (("lo", 0, 32 * 1024), ("hi", 32 * 1024, RAM_BYTES)):
+-        words = (f"{int.from_bytes(padded[i:i + 4], 'little'):08x}\n" for i in range(begin, end, 4))
+-        (src / f"firmware_{name}.mem").write_text("".join(words), encoding="ascii")
+-    print(f"Firmware loaded into BRAM image: {len(image)} bytes", flush=True)
+-
+-
+-def main():
+-    parser = argparse.ArgumentParser(description=__doc__)
+-    parser.add_argument("--out", type=Path)
+-    parser.add_argument("--board-files", type=Path, default=Path("E:/EPV32-PYNQ-Z2/wired_led/board_files"))
+-    parser.add_argument("--gcc-bin", type=Path, default=Path("E:/msys64/ucrt64/bin"))
+-    parser.add_argument("--vivado", type=Path, default=Path("E:/AMDDesignTools/2026.1/Vivado/bin/vivado.bat"))
+-    parser.add_argument("--prepare-only", action="store_true")
+-    parser.add_argument("--clock-mhz", type=float, default=12.5, help="requested PS-to-PL clock in MHz")
+-    parser.add_argument("--autotile", action="store_true", help="add a generated CIFAR path for comparison")
+-    parser.add_argument("--padded-input", action="store_true",
+-                        help="feed the generated convolution the original padded RGB layout")
+-    parser.add_argument("--prepack-rgb", action="store_true",
+-                        help="prepare one aligned word per RGB pixel before the first convolution")
+-    parser.add_argument("--live-image", action="store_true",
+-                        help="accept compact RGB images from the ARM host")
+-    parser.add_argument("--rowwise-conv2", action="store_true",
+-                        help="reuse the input window address across the second convolution's taps")
+-    parser.add_argument("--unroll-conv2", action="store_true",
+-                        help="unroll the input-channel groups in the rowwise second convolution")
+-    parser.add_argument("--cifar-weights", type=Path, metavar="HEADER",
+-                        help="use a compatible alternate CIFAR INT8 weight header")
+-    parser.add_argument("--quadrant-head", type=Path,
+-                        help="build with a four-quadrant INT8 classifier instead of global pooling")
+-    parser.add_argument("--compare-fusion", action="store_true",
+-                        help="compare fused and separate ReLU on the same compact RGB input")
+-    parser.add_argument("--kws", type=Path, nargs="?", const=ROOT / "sw/kws",
+-                        metavar="WEIGHTS_DIR", help="build WAV-to-board keyword inference using exported weights")
+-    parser.add_argument("--fallback", choices=("native", "software"),
+-                        help="run the same convolution firmware with hardware EPV or trap emulation")
+-    parser.add_argument("--fallback-selftest", action="store_true",
+-                        help="run the instruction and ternary-dot checks before the fallback convolution")
+-    args = parser.parse_args()
+-    if args.padded_input and not args.autotile:
+-        parser.error("--padded-input requires --autotile")
+-    if args.compare_fusion and (not args.autotile or args.padded_input):
+-        parser.error("--compare-fusion requires --autotile and compact RGB input")
+-    if args.prepack_rgb and (not args.autotile or args.padded_input):
+-        parser.error("--prepack-rgb requires --autotile and compact RGB input")
+-    if args.rowwise_conv2 and not args.autotile:
+-        parser.error("--rowwise-conv2 requires --autotile")
+-    if args.unroll_conv2 and not args.rowwise_conv2:
+-        parser.error("--unroll-conv2 requires --rowwise-conv2")
+-    if args.live_image and (not args.autotile or args.padded_input):
+-        parser.error("--live-image requires --autotile and compact RGB input")
+-    if args.kws and args.autotile:
+-        parser.error("--kws and --autotile select different firmware")
+-    if args.fallback and (args.kws or args.autotile):
+-        parser.error("--fallback selects its own convolution firmware")
+-    if args.fallback_selftest and not args.fallback:
+-        parser.error("--fallback-selftest requires --fallback")
+-    if args.cifar_weights and (args.kws or args.fallback):
+-        parser.error("--cifar-weights needs a CIFAR firmware")
+-    if args.quadrant_head and not (args.autotile and args.cifar_weights):
+-        parser.error("--quadrant-head requires --autotile and --cifar-weights")
+-    default_folder = "epv32_bram"
+-    if args.autotile:
+-        default_folder = "epv32_autotile_padded" if args.padded_input else "epv32_autotile_compare"
+-    if args.compare_fusion:
+-        default_folder = "epv32_autotile_fusion"
+-    if args.prepack_rgb:
+-        default_folder += "_prepack"
+-    if args.live_image:
+-        default_folder = "epv32_cifar_live"
+-    if args.rowwise_conv2:
+-        default_folder += "_rowwise"
+-    if args.unroll_conv2:
+-        default_folder += "_unroll"
+-    if args.quadrant_head:
+-        default_folder += "_quadrants"
+-    if args.kws:
+-        default_folder = "epv32_kws"
+-    if args.fallback:
+-        default_folder = f"epv32_fallback_{args.fallback}"
+-        if args.fallback_selftest:
+-            default_folder += "_selftest"
+-    if args.clock_mhz != 12.5:
+-        default_folder += f"_{args.clock_mhz:g}mhz"
+-    work = (args.out or OUTPUT_ROOT / default_folder).resolve()
+-    prepare(work, args.gcc_bin.resolve(), args.autotile, args.padded_input,
+-            args.compare_fusion, args.kws, prepack_rgb=args.prepack_rgb,
+-            fallback=args.fallback, fallback_selftest=args.fallback_selftest,
+-            live_image=args.live_image, cifar_weights=args.cifar_weights, rowwise_conv2=args.rowwise_conv2,
+-            unroll_conv2=args.unroll_conv2, quadrant_head=args.quadrant_head)
+-    if not args.prepare_only:
+-        design = "kws" if args.kws else "cifar-live" if args.live_image else "cifar"
+-        if args.fallback:
+-            design = f"fallback-{args.fallback}"
+-        command = [str(args.vivado.resolve()), "-mode", "batch", "-nolog", "-nojournal",
+-                   "-source", "build_overlay.tcl", "-tclargs", str(args.board_files.resolve()),
+-                   design, f"{args.clock_mhz:g}"]
+-        with (work / "vivado-build.txt").open("wb") as output:
+-            subprocess.run(command, cwd=work, stdout=output, stderr=subprocess.STDOUT, check=True)
+-        print(f"Overlay ready: {work / 'epv32_pynq.bit'}")
+-
+-
+-if __name__ == "__main__":
+-    main()
++"""Build a PYNQ-Z2 overlay with the EPV32 demo firmware in block RAM."""
++
++import argparse
++import csv
++import json
++import os
++from pathlib import Path
++import shutil
++import subprocess
++import sys
++from dataclasses import replace
++
++
++FLOW = Path(__file__).resolve().parent
++ROOT = FLOW.parents[1]
++sys.path.insert(0, str(ROOT))
++RAM_BYTES = 48 * 1024
++OUTPUT_ROOT = Path(os.environ.get("EPV32_PYNQ_WORKSPACE") or (ROOT.parent / "04_本机运行" / "PYNQ-Z2"))
++RISCV_TARGET = ("-march=rv32im_zicsr_zifencei", "-mabi=ilp32", "-msmall-data-limit=0")
++
++
++def add_compiler_argument(parser):
++    compiler = shutil.which("riscv64-unknown-elf-gcc.exe")
++    default = Path(compiler).parent if compiler else Path("E:/msys64/ucrt64/bin")
++    parser.add_argument("--gcc-bin", type=Path, default=os.environ.get("EPV32_PYNQ_GCC_BIN", default))
++
++
++def toolchain_environment(gcc_bin):
++    env = os.environ.copy()
++    env["PATH"] = str(gcc_bin) + os.pathsep + env["PATH"]
++    return env
++
++
++def image_replay_scale(bundle, calibration):
++    if calibration is None:
++        calibration = bundle / 'fusion_scale.csv'
++    with calibration.open(encoding='utf-8', newline='') as stream:
++        row, = csv.DictReader(stream)
++    numerator, denominator = int(row['numerator']), int(row['denominator'])
++    if denominator != 65536 or not 0 < numerator <= 255 * denominator:
++        raise ValueError('The replay scale must use denominator 65536 and fit signed 16-bit combined scores')
++    return numerator
++
++
++def generate_kws_trigger(profile_path, src):
++    profile = json.loads(profile_path.read_text(encoding="utf-8"))
++    trigger = profile.get("trigger", {})
++    parameters = {
++        "weak_margin": (-32768, 32767),
++        "strong_margin": (-32768, 32767),
++        "confirm_windows": (1, 255),
++        "rearm_windows": (1, 255),
++        "holdoff_windows": (0, 255),
++    }
++
++    def fits(value, low, high):
++        return type(value) is int and low <= value <= high
++
++    if trigger.get("confirmation_span") == 3 and trigger.get("confirm_windows") == 2:
++        parameters["confirmation_span"] = (3, 3)
++    if not all(fits(trigger.get(name), *bounds) for name, bounds in parameters.items()):
++        return False
++
++    encoded = json.dumps(profile, sort_keys=True, separators=(",", ":"), ensure_ascii=True)
++    lines = [f"#define KWS_TRIGGER_{name.upper()} {trigger[name]}" for name in parameters]
++    lines.extend((
++        'static const char kws_trigger_profile[] __attribute__((used)) =',
++        r'    "EPV32_KWS_TRIGGER_V1\0"',
++        f"    {json.dumps(encoded)};",
++    ))
++    if trigger.keys() == parameters.keys():
++        (src / "kws_trigger_model.h").write_text("\n".join(lines) + "\n", encoding="ascii")
++        return True
++    if trigger.keys() != parameters.keys() | {"score_network"} or trigger["score_network"] is None:
++        return False
++    model = trigger["score_network"]
++    classes, history, hidden = 12, 3, 16
++    features = (classes + 2) * history
++
++    def vector(values, size, low, high):
++        return len(values) == size and all(fits(value, low, high) for value in values)
++
++    weights = model["weights"]
++    if not (
++        model["history"] == history
++        and len(weights) == features
++        and all(vector(row, hidden, -128, 127) for row in weights)
++        and vector(model["bias"], hidden, -32768, 32767)
++        and vector(model["output"], hidden, -128, 127)
++        and fits(model["output_bias"], -32768, 32767)
++    ):
++        return False
++
++    from tools.autotile.codegen import c_array
++
++    constants = dict(classes=classes, history=history, hidden=hidden, output_bias=model["output_bias"])
++    lines.extend(f"#define KWS_TRIGGER_{name.upper()} {value}" for name, value in constants.items())
++    score_weights, gap_weights = [], []
++    for column in zip(*weights):
++        for start in range(0, features, classes + 2):
++            score_weights.extend(column[start:start + classes])
++            score_weights.extend([0] * (16 - classes))
++            gap_weights.extend(column[start + classes:start + classes + 2])
++    lines += [
++        c_array("kws_trigger_score_weights", "int8_t", score_weights),
++        c_array("kws_trigger_gap_weights", "int8_t", gap_weights),
++        c_array("kws_trigger_bias", "int16_t", model["bias"]),
++        c_array("kws_trigger_output", "int8_t", model["output"]),
++    ]
++    (src / "kws_trigger_model.h").write_text("\n".join(lines) + "\n", encoding="ascii")
++    return True
++
++
++def generate_autotile(src, padded_input, compare_fusion, prepack_rgb, cifar_weights,
++                      rowwise_conv2, unroll_conv2, quadrant_head, paired_conv2, paired_conv1,
++                      sliding_window=False, convolution=None, selections=None, unroll_wide_conv2=False,
++                      image_replay_bundle=None, wide_conv2_tile="row", fuse_conv2_requant_relu=False,
++                      conv1_wide_tile="auto", reuse_wide_conv2_bias="auto"):
++    from tools.autotile.codegen import c_array, generate_broadcast_relu_c, generate_weights_header, weight_arrays
++    from tools.autotile.ir import validate_graph
++    from tools.autotile.parser import load_model
++    from tools.autotile.search import TileConfig, search
++
++    model = load_model(str(cifar_weights or ROOT / 'results/bench/cifar10_int8.json'), str(ROOT))
++    graph = model.graph
++    if quadrant_head:
++        import numpy as np
++        from tools.cifar_quadrants import (int8_parameters, load_head, load_pair_refiners,
++                                          load_pet_amendment, scores_from_features)
++        from tools.train_cifar_int8 import forward_int8
++
++        if graph.input_shape not in ((8, 8, 16), (10, 10, 16), (12, 12, 16)):
++            raise ValueError('The four-quadrant classifier requires 8 × 8, 10 × 10, or 12 × 12 CIFAR weights')
++        head = load_head(quadrant_head)
++        pet_amendment = load_pet_amendment(quadrant_head)
++        pair_refiners = load_pair_refiners(quadrant_head)
++        weights, bias, multiplier, shift = head
++        images = np.asarray(model.test_inputs, dtype=np.int8).reshape(-1, *graph.input_shape)
++        _, layers = forward_int8(images[:, :, :, :3].transpose(0, 3, 1, 2) / 127,
++                                 int8_parameters(graph), want_layers=True)
++        expected = scores_from_features(layers['l2'], head, pet_amendment, pair_refiners)
++        lines = [
++            f'#define CIF_QUAD_FEATURES {weights.shape[1]}',
++            f'#define CIF_QUAD_SF {shift}',
++            c_array('cif_quad_wf', 'int8_t', weights.ravel().tolist()),
++            c_array('cif_quad_bf', 'int32_t', bias.tolist()),
++            c_array('cif_quad_mf', 'int32_t', multiplier.tolist()),
++            c_array('cif_quad_expect_logits', 'int8_t', expected.ravel().tolist()),
++        ]
++        if pet_amendment is not None:
++            lines.extend((f'#define CIF_PET_SOURCES {pet_amendment.sources}',
++                          f'#define CIF_PET_DISTANCE {pet_amendment.distance}',
++                          f'#define CIF_PET_LEAD {pet_amendment.lead}',
++                          f'#define CIF_PET_SEPARATION {pet_amendment.separation}',
++                          f'#define CIF_PET_SHIFT {pet_amendment.shift}',
++                          c_array('cif_pet_weights', 'int8_t', pet_amendment.weights.ravel().tolist()),
++                          c_array('cif_pet_bias', 'int32_t', pet_amendment.bias.tolist()),
++                          c_array('cif_pet_multiplier', 'int32_t', pet_amendment.multiplier.tolist())))
++        if pair_refiners is not None:
++            labels = sorted(set(pair_refiners.classes.ravel().tolist()))
++            lookup = np.zeros((weights.shape[0], weights.shape[0]), dtype=np.uint8)
++            for row, (a, b) in enumerate(pair_refiners.classes, 1):
++                lookup[a, b] = lookup[b, a] = row
++            lines.extend((f'#define CIF_PAIR_CLASSES {len(labels)}',
++                          f'#define CIF_PAIR_CLASS_MASK {sum(1 << label for label in labels)}',
++                          c_array('cif_pair_classes', 'uint8_t', labels),
++                          c_array('cif_pair_lookup', 'uint8_t', lookup.ravel().tolist()),
++                          c_array('cif_pair_weights', 'int8_t', pair_refiners.weights.ravel().tolist()),
++                          c_array('cif_pair_bias', 'int32_t', pair_refiners.bias.tolist()),
++                          c_array('cif_pair_margin', 'uint8_t', pair_refiners.margin.tolist()),
++                          c_array('cif_pair_lower', 'int32_t', pair_refiners.lower.tolist()),
++                          c_array('cif_pair_upper', 'int32_t', pair_refiners.upper.tolist())))
++        (src / 'cifar_quadrants.h').write_text('\n'.join(lines) + '\n', encoding='ascii')
++    height, width, channels = graph.input_shape
++
++    def rgb(values):
++        return [value for start in range(0, len(values), channels)
++                for value in values[start:start + 3]]
++
++    # All variants store the same compact samples. Only the convolution's layout varies.
++    def prepare_input(graph):
++        first, *rest = graph.layers
++        if any(value for i, value in enumerate(first.weights) if i % channels >= 3):
++            raise ValueError('CIFAR first layer has weights outside its RGB input')
++        if padded_input:
++            return graph
++        shape = (height, width, 3)
++        return validate_graph(replace(graph, input_shape=shape, layers=[
++            replace(first, input_shape=shape, weights=rgb(first.weights)), *rest]))
++
++    graph = prepare_input(graph)
++    if wide_conv2_tile == "auto":
++        wide_conv2_tile = "4x4" if graph.input_shape[:2] == (12, 12) else (
++            "6x3" if graph.input_shape[:2] == (10, 10) else "four-rows")
++    if conv1_wide_tile == "auto":
++        conv1_tile = ((4, 4) if graph.input_shape == (10, 10, 3) else
++                      (5, 3) if graph.input_shape == (12, 12, 3) else None)
++    else:
++        conv1_tile = {"off": None, "4x3": (4, 3), "4x4": (4, 4),
++                      "5x2": (5, 2), "5x3": (5, 3)}[conv1_wide_tile]
++    reuse_bias = reuse_wide_conv2_bias == "on" or (
++        reuse_wide_conv2_bias == "auto" and graph.input_shape[:2] == (12, 12)
++        and conv1_tile == (5, 3))
++    if wide_conv2_tile == "6x3":
++        reuse_bias = False
++    plan = {name: TileConfig(**cfg) for name, cfg in search(graph)['selected'].items()}
++    arrays = weight_arrays(graph, plan)
++    if image_replay_bundle is not None:
++        secondary = load_model(str(image_replay_bundle / 'cifar_int8.h'), str(ROOT)).graph
++        if graph.input_shape != (10, 10, 3) or secondary.input_shape != (10, 10, channels):
++            raise ValueError('The replay model requires two compact 10 × 10 image models')
++        secondary = prepare_input(secondary)
++        quantization = dict(weights=[], bias=[], multiplier=[])
++        if [replace(layer, **quantization) for layer in graph.layers[:4]] != [
++                replace(layer, **quantization) for layer in secondary.layers[:4]]:
++            raise ValueError('Both image passes require matching convolution shapes and quantization shifts')
++        replay_head = load_head(image_replay_bundle / 'cifar_quadrants.npz')
++        if weights.shape != (10, 128) or replay_head[0].shape != weights.shape:
++            raise ValueError('Both image passes require the same 128-feature classifier shape')
++        secondary_arrays = weight_arrays(secondary, plan)
++        lines = []
++        for name in ('conv1', 'conv2'):
++            item = secondary_arrays[name]
++            lines.extend((c_array(f'image_replay_{name}_weights', 'int8_t', item['weights']),
++                          c_array(f'image_replay_{name}_bias', 'int32_t', item['bias']),
++                          c_array(f'image_replay_{name}_mult', 'int32_t', item['multiplier'])))
++        replay_weights, replay_bias, replay_mult, replay_shift = replay_head
++        lines.extend((f'#define IMAGE_REPLAY_FC_SHIFT {replay_shift}',
++                      c_array('image_replay_fc_weights', 'int8_t', replay_weights.ravel().tolist()),
++                      c_array('image_replay_fc_bias', 'int32_t', replay_bias.tolist()),
++                      c_array('image_replay_fc_mult', 'int32_t', replay_mult.tolist())))
++        (src / 'image_replay_weights.h').write_text('\n'.join(lines) + '\n', encoding='ascii')
++    weights_name = 'autotile_cifar10_int8_weights.h'
++    code = generate_broadcast_relu_c(graph, plan, arrays, weights_name,
++                                     compare_fusion=compare_fusion, prepack_rgb=prepack_rgb,
++                                     rowwise_conv2=rowwise_conv2, unroll_conv2=unroll_conv2,
++                                     paired_conv2=paired_conv2, paired_conv1=paired_conv1,
++                                     sliding_window=sliding_window, convolution=convolution,
++                                     selections=selections, unroll_wide_conv2=unroll_wide_conv2,
++                                     shared_weights=image_replay_bundle is not None, wide_conv2_tile=wide_conv2_tile,
++                                     fuse_conv2_requant_relu=fuse_conv2_requant_relu,
++                                     conv1_wide_tile=conv1_tile, reuse_wide_conv2_bias=reuse_bias)
++    (src / 'autotile_cifar10_int8.c').write_text(code, encoding='utf-8')
++    (src / weights_name).write_text(generate_weights_header(graph, plan, arrays), encoding='utf-8')
++    images = rgb([value for sample in model.test_inputs for value in sample])
++    (src / 'autotile_cifar10_int8_inputs.h').write_text(c_array('board_rgb', 'int8_t', images) + '\n',
++                                                     encoding='utf-8')
++    print('AutoTile: ' + ', '.join(f'{name}={cfg.lane_pack}+ReLU' for name, cfg in plan.items()
++                                  if cfg.lane_pack == 'vmac16'), flush=True)
++    return height, len(model.test_inputs)
++
++
++def prepare(work, gcc_bin, autotile=False, padded_input=False, compare_fusion=False,
++            kws_source=None, prepack_rgb=False, fallback=None, fallback_selftest=False,
++            live_image=False, cifar_weights=None, rowwise_conv2=False, unroll_conv2=False,
++            quadrant_head=None, paired_conv2=False, paired_conv1=False, sliding_window=False,
++            kws_generated_depthwise=False, convolution=None, profile_convolution=False,
++            continuous_image=False, adaptive_image=False, kws_sliding_first=False, mirror_margin=2,
++            kws_trigger_profile=None, wide_scalar_mac=False, image10_balanced_margin=5,
++            unroll_wide_conv2=False, image_replay_bundle=None, image_replay_calibration=None,
++            wide_conv2_tile="row", reuse_classifier_input=False, fuse_conv2_requant_relu=False,
++            pair_conv2_chunks=False, kws_reply_weights=None, conv1_wide_tile="auto",
++            reuse_wide_conv2_bias="auto"):
++    src = work / "src"
++    src.mkdir(parents=True, exist_ok=True)
++    rtl = ROOT / "rtl"
++    for name in ("alu", "core", "csr", "epv", "muldiv", "rf", "soc"):
++        shutil.copy2(rtl / f"epv32_{name}.v", src)
++    for name in (rtl / "epv32_defs.vh", rtl / "board/epv32_pynq_top.v"):
++        shutil.copy2(name, src)
++    if fuse_conv2_requant_relu:
++        definitions = src / "epv32_defs.vh"
++        original = definitions.read_text(encoding="utf-8")
++        definitions.write_text("`define EPV_ENABLE_VREQ4_RELU\n" + original, encoding="utf-8")
++    for name in ("inc/epv32_hw.h", "lib/platform.c", "mem/crt0.S", "mem/epv32_board.ld"):
++        shutil.copy2(ROOT / "sw" / name, src)
++    for name in ("build_overlay.tcl", "epv32_pynq.xdc", "run_epv32.py"):
++        shutil.copy2(FLOW / name, work)
++    defines = ["-DEPV32_PYNQ"]
++    if wide_scalar_mac:
++        defines.append("-DEPV32_WIDE_SCALAR_MAC")
++    if reuse_classifier_input:
++        defines.append("-DEPV32_REUSE_CLASSIFIER_INPUT")
++    if pair_conv2_chunks:
++        defines.append("-DEPV32_PAIR_CONV2_CHUNKS")
++    link_options = []
++    sources = ["crt0.S", "platform.c"]
++    if fallback:
++        shutil.copy2(ROOT / "sw/bench/epv_fallback.c", src)
++        if fallback_selftest:
++            for name in ("epv_selftest.c", "tmac_directed.c"):
++                shutil.copy2(ROOT / "sw/bench" / name, src)
++                sources.append(name)
++            defines.append("-DEPV32_FALLBACK_SELFTEST")
++        sources.append("epv_fallback.c")
++    elif kws_source is None:
++        for name in ("board_demo.c", "epv_selftest.c"):
++            shutil.copy2(ROOT / "sw/bench" / name, src)
++        shutil.copy2(cifar_weights or ROOT / "sw/bench/cifar_int8.h", src / "cifar_int8.h")
++        sources += ["epv_selftest.c", "board_demo.c"]
++    else:
++        for name in ("kws_bench.c", "kws_runtime.c", "kws_runtime.h", "kws_autotile.h"):
++            shutil.copy2(ROOT / "sw/kws" / name, src)
++        for name in ("kws_int8.c", "kws_int8.h"):
++            shutil.copy2(kws_source / name, src)
++        defines.append("-DEPV32_PYNQ_KWS")
++        temporal_model = kws_source / "kws_temporal_model.h"
++        if temporal_model.is_file():
++            shutil.copy2(temporal_model, src)
++            shutil.copy2(ROOT / "sw/kws/kws_temporal.h", src)
++            defines.append("-DEPV32_KWS_TEMPORAL")
++        suffix_model = kws_source / "kws_suffix_model.h"
++        if suffix_model.is_file():
++            shutil.copy2(suffix_model, src)
++            shutil.copy2(ROOT / "sw/kws/kws_suffix.h", src)
++            defines.append("-DEPV32_KWS_SUFFIX")
++        if kws_sliding_first:
++            defines.append("-DEPV32_KWS_SLIDING_FIRST")
++        if kws_generated_depthwise:
++            from tools.autotile.kws import generate_depthwise
++
++            generate_depthwise(kws_source, src)
++            defines.append("-DEPV32_KWS_GENERATED_DEPTHWISE")
++        sources += ["kws_runtime.c", "kws_int8.c", "kws_bench.c"]
++        if kws_reply_weights is not None:
++            reply = ROOT / "results/bench/reply_endpoints_20261205/reply_endpoint.c"
++            shutil.copy2(reply, src)
++            shutil.copy2(kws_reply_weights, src / "reply_weights.h")
++            defines.extend(("-DEPV32_KWS_REPLY", "-DEPV32_REPLY_VECTOR"))
++            sources.append(reply.name)
++        if kws_trigger_profile and generate_kws_trigger(kws_trigger_profile, src):
++            for name in ("kws_trigger.c", "kws_trigger.h"):
++                shutil.copy2(ROOT / "sw/kws" / name, src)
++            sources.append("kws_trigger.c")
++            defines.append("-DEPV32_KWS_TRIGGER")
++    if kws_source is not None or live_image:
++        link_options.append("-Wl,--defsym=__host_feature_bytes=512")
++    if live_image:
++        defines.append("-DEPV32_PYNQ_LIVE_IMAGE")
++    if profile_convolution:
++        defines.append("-DEPV32_PYNQ_PROFILE_CONVOLUTION")
++    if continuous_image:
++        defines.append("-DEPV32_PYNQ_CONTINUOUS_IMAGE")
++    if adaptive_image:
++        defines.extend(("-DEPV32_PYNQ_ADAPTIVE_IMAGE", f"-DIMAGE_MIRROR_MARGIN={mirror_margin}"))
++        defines.append(f"-DEPV32_IMAGE10_BALANCED_MARGIN={image10_balanced_margin}")
++    if image_replay_bundle is not None:
++        defines.append(f"-DEPV32_IMAGE10_SECONDARY_Q16={image_replay_scale(image_replay_bundle, image_replay_calibration)}")
++    selections = {}
++    if autotile:
++        size, samples = generate_autotile(src, padded_input, compare_fusion, prepack_rgb, cifar_weights,
++                                         rowwise_conv2, unroll_conv2, quadrant_head, paired_conv2, paired_conv1,
++                                         sliding_window, convolution, selections, unroll_wide_conv2,
++                                         image_replay_bundle, wide_conv2_tile, fuse_conv2_requant_relu,
++                                         conv1_wide_tile, reuse_wide_conv2_bias)
++        print("Convolution: " + ", ".join(f"{name}={path}" for name, path in selections.items()), flush=True)
++        if live_image:
++            if size * size * 3 > 512:
++                raise ValueError(f"{size} × {size} RGB input does not fit in the 512-byte upload area")
++            (work / "cifar_input.txt").write_text(f"{size} {samples}\n", encoding="ascii")
++        defines.append("-DEPV32_PYNQ_AUTOTILE")
++    if any(path != "single" for path in selections.values()):
++        defines.append("-DEPV32_PYNQ_PAIRED_CONV")
++    if quadrant_head:
++        defines.append("-DEPV32_PYNQ_CIFAR_QUADRANTS")
++    if padded_input:
++        defines.append("-DEPV32_PYNQ_PADDED_AUTOTILE")
++    if compare_fusion:
++        defines.append("-DEPV32_PYNQ_COMPARE_FUSION")
++
++    gcc = gcc_bin / "riscv64-unknown-elf-gcc.exe"
++    objcopy = gcc_bin / "riscv64-unknown-elf-objcopy.exe"
++    compiler_env = toolchain_environment(gcc_bin)
++    subprocess.run([str(gcc), *RISCV_TARGET, "-O2", "-static", "-nostdlib", "-nostartfiles",
++                    *defines, "-I.", *link_options, "-Tepv32_board.ld", "-Wl,-Map=firmware.map",
++                    *sources, "-lgcc",
++                    "-o", "firmware.elf"], cwd=src, env=compiler_env, check=True)
++    subprocess.run([str(objcopy), "-O", "binary", "--gap-fill=0", "firmware.elf", "firmware.bin"],
++                   cwd=src, env=compiler_env, check=True)
++    (src / "firmware.defines").write_text("\n".join(defines) + "\n", encoding="ascii")
++    image = (src / "firmware.bin").read_bytes()
++    if len(image) > RAM_BYTES:
++        raise ValueError(f"Firmware requires {len(image)} bytes. Board RAM holds {RAM_BYTES} bytes.")
++    padded = image.ljust(RAM_BYTES, b"\0")
++    for name, begin, end in (("lo", 0, 32 * 1024), ("hi", 32 * 1024, RAM_BYTES)):
++        words = (f"{int.from_bytes(padded[i:i + 4], 'little'):08x}\n" for i in range(begin, end, 4))
++        (src / f"firmware_{name}.mem").write_text("".join(words), encoding="ascii")
++    print(f"Firmware loaded into BRAM image: {len(image)} bytes", flush=True)
++
++
++def main():
++    parser = argparse.ArgumentParser(description=__doc__)
++    parser.add_argument("--out", type=Path)
++    default_board_files = OUTPUT_ROOT / "wired_led" / "board_files"
++    if not default_board_files.is_dir():
++        default_board_files = FLOW / "board_files"
++    parser.add_argument("--board-files", type=Path, default=os.environ.get("EPV32_PYNQ_BOARD_FILES", default_board_files))
++    add_compiler_argument(parser)
++    default_vivado = shutil.which("vivado.bat") or "E:/AMDDesignTools/2026.1/Vivado/bin/vivado.bat"
++    parser.add_argument("--vivado", type=Path, default=os.environ.get("EPV32_PYNQ_VIVADO", default_vivado))
++    parser.add_argument("--jobs", type=int, default=4, help="number of concurrent Vivado jobs")
++    parser.add_argument("--prepare-only", action="store_true")
++    parser.add_argument("--clock-mhz", type=float, default=12.5, help="requested PS-to-PL clock in MHz")
++    parser.add_argument("--autotile", action="store_true", help="add a generated CIFAR path for comparison")
++    parser.add_argument("--padded-input", action="store_true",
++                        help="feed the generated convolution the original padded RGB layout")
++    parser.add_argument("--prepack-rgb", action="store_true",
++                        help="prepare one aligned word per RGB pixel before the first convolution")
++    parser.add_argument("--live-image", action="store_true",
++                        help="accept compact RGB images from the ARM host")
++    parser.add_argument("--axi-word-input", action="store_true",
++                        help="add a 32-bit AXI path to the live image input buffer")
++    parser.add_argument("--wide-scalar-mac", action="store_true", help="use VMAC4S in the wide image convolution")
++    parser.add_argument("--image10-balanced-margin", type=int, default=5)
++    parser.add_argument("--rowwise-conv2", action="store_true",
++                        help="reuse the input window address across the second convolution's taps")
++    parser.add_argument("--unroll-conv2", action="store_true",
++                        help="unroll the input-channel groups in the rowwise second convolution")
++    parser.add_argument("--paired-conv2", action="store_true",
++                        help="reuse second-layer weights across two adjacent pixels")
++    parser.add_argument("--paired-conv1", action="store_true",
++                        help="reuse first-layer weights across two adjacent pixels with packed RGB")
++    parser.add_argument("--sliding-window", action="store_true",
++                        help="reuse overlapping input columns in the selected paired convolutions")
++    parser.add_argument("--conv-kernel", choices=("auto", "single", "paired", "sliding", "wide"),
++                        help="choose a generated convolution loop (live-image auto uses six outputs on compatible layers)")
++    parser.add_argument("--profile-convolution", action="store_true",
++                        help="return per-layer EPV memory, MAC and stall counts for live images")
++    parser.add_argument("--continuous-image", action="store_true",
++                        help="keep the RISC-V core running between successive uploaded images")
++    parser.add_argument("--adaptive-image", action="store_true",
++                        help="let the RISC-V core optionally mirror and reclassify an ambiguous image")
++    parser.add_argument("--mirror-margin", type=int, default=2,
++                        help="first-pass score gap that triggers a mirror pass (default: 2)")
++    parser.add_argument("--suffix-input", action="store_true", help="enable the upper-band keyword input on the shared overlay")
++    parser.add_argument("--shared-overlay", action="store_true",
++                        help="allow ARM to replace RISC-V firmware in the same FPGA configuration")
++    parser.add_argument("--unroll-wide-conv2", action="store_true", help="unroll the channel loop of wide conv2")
++    parser.add_argument("--pair-conv2-chunks", action="store_true",
++                        help="process two 4-channel chunks per iteration in the tiled second convolution")
++    parser.add_argument("--wide-conv2-tile", choices=("auto", "row", "persistent", "two-rows", "three-rows", "four-rows", "4x4", "6x3"), default="row",
++                        help="choose the scalar vector-MAC schedule for the 6 x 6 second convolution; auto uses 6x3 for 10x10 and 4x4 for 12x12")
++    parser.add_argument("--fuse-conv2-requant-relu", action="store_true",
++                        help="enable the combined requantization and ReLU instruction for tiled conv2")
++    parser.add_argument("--conv1-wide-tile", choices=("auto", "off", "4x3", "4x4", "5x2", "5x3"), default="auto",
++                        help="use an explicit wide conv1 kernel; auto uses 4x4 for 10x10 and adopted 5x3 for 12x12; off restores the legacy 12x12 2x3 path")
++    parser.add_argument("--reuse-wide-conv2-bias", choices=("auto", "off", "on"), default="auto",
++                        help="keep conv2 bias in v12 across spatial tiles (auto enables for compact 12x12)")
++    parser.add_argument("--cifar-weights", type=Path, metavar="HEADER",
++                        help="use a compatible alternate CIFAR INT8 weight header")
++    parser.add_argument("--quadrant-head", type=Path,
++                        help="build with a four-quadrant INT8 classifier instead of global pooling")
++    parser.add_argument("--reuse-classifier-input", action="store_true",
++                        help="load each pooled vector once in the 128-feature classifier")
++    parser.add_argument("--image-replay-bundle", type=Path,
++                        help="build the experimental second model for 10 × 10 balanced replay")
++    parser.add_argument("--image-replay-calibration", type=Path,
++                        help="read the ratio calibrated for the chosen pair of image models")
++    parser.add_argument("--compare-fusion", action="store_true",
++                        help="compare fused and separate ReLU on the same compact RGB input")
++    parser.add_argument("--kws", type=Path, nargs="?", const=ROOT / "sw/kws",
++                        metavar="WEIGHTS_DIR", help="build WAV-to-board keyword inference using exported weights")
++    parser.add_argument("--kws-generated-depthwise", action=argparse.BooleanOptionalAction,
++                        help="generate both fused depthwise operators (default for --kws)")
++    parser.add_argument("--kws-sliding-first", action=argparse.BooleanOptionalAction,
++                        help="reuse first-layer filters and overlapping frames (default for --kws)")
++    parser.add_argument("--kws-trigger-profile", type=Path,
++                        help="embed a supported keyword score network for continuous requests")
++    parser.add_argument("--kws-reply-weights", type=Path,
++                        help="embed the experimental reply endpoint head in the keyword program")
++    parser.add_argument("--fallback", choices=("native", "software"),
++                        help="run the same convolution firmware with hardware EPV or trap emulation")
++    parser.add_argument("--fallback-selftest", action="store_true",
++                        help="run the instruction and ternary-dot checks before the fallback convolution")
++    args = parser.parse_args()
++    if args.wide_conv2_tile != "row" and not args.wide_scalar_mac:
++        parser.error("--wide-conv2-tile requires --wide-scalar-mac")
++    if args.padded_input and not args.autotile:
++        parser.error("--padded-input requires --autotile")
++    if args.compare_fusion and (not args.autotile or args.padded_input):
++        parser.error("--compare-fusion requires --autotile and compact RGB input")
++    if args.prepack_rgb and (not args.autotile or args.padded_input):
++        parser.error("--prepack-rgb requires --autotile and compact RGB input")
++    if args.rowwise_conv2 and not args.autotile:
++        parser.error("--rowwise-conv2 requires --autotile")
++    if args.unroll_conv2 and not args.rowwise_conv2:
++        parser.error("--unroll-conv2 requires --rowwise-conv2")
++    if args.live_image and (not args.autotile or args.padded_input):
++        parser.error("--live-image requires --autotile and compact RGB input")
++    if args.axi_word_input and not args.live_image:
++        parser.error("--axi-word-input requires --live-image")
++    if args.continuous_image and not args.axi_word_input:
++        parser.error("--continuous-image requires --axi-word-input")
++    if args.adaptive_image and not args.continuous_image:
++        parser.error("--adaptive-image requires --continuous-image")
++    if not 0 <= args.mirror_margin <= 255:
++        parser.error("--mirror-margin must be between 0 and 255")
++    if args.shared_overlay and not args.adaptive_image:
++        parser.error("--shared-overlay requires --adaptive-image")
++    if args.profile_convolution and (not args.live_image or args.continuous_image):
++        parser.error("--profile-convolution requires reset-per-image live inference")
++    if args.kws and args.autotile:
++        parser.error("--kws and --autotile select different firmware")
++    if args.kws_generated_depthwise is not None and not args.kws:
++        parser.error("--kws-generated-depthwise requires --kws")
++    if args.kws_sliding_first is not None and not args.kws:
++        parser.error("--kws-sliding-first requires --kws")
++    if args.kws_trigger_profile and not args.kws:
++        parser.error("--kws-trigger-profile requires --kws")
++    kws_generated_depthwise = bool(args.kws and args.kws_generated_depthwise is not False)
++    kws_sliding_first = bool(args.kws and args.kws_sliding_first is not False)
++    if args.conv1_wide_tile != "auto" and not (args.autotile and args.prepack_rgb and not args.padded_input):
++        parser.error("--conv1-wide-tile requires --autotile --prepack-rgb and compact RGB input")
++    if args.conv1_wide_tile in ("4x3", "4x4", "5x2", "5x3") and args.cifar_weights:
++        from tools.autotile.parser import load_model
++        shape = load_model(str(args.cifar_weights), str(ROOT)).graph.input_shape[:2]
++        required = (10, 10) if args.conv1_wide_tile in ("4x3", "4x4") else (12, 12)
++        if shape != required:
++            parser.error(f"--conv1-wide-tile {args.conv1_wide_tile} requires {required[0]}x{required[1]} CIFAR weights")
++    if args.reuse_wide_conv2_bias != "auto" and not args.autotile:
++        parser.error("--reuse-wide-conv2-bias requires --autotile")
++    if args.fallback and (args.kws or args.autotile):
++        parser.error("--fallback selects its own convolution firmware")
++    if args.fallback_selftest and not args.fallback:
++        parser.error("--fallback-selftest requires --fallback")
++    if args.cifar_weights and (args.kws or args.fallback):
++        parser.error("--cifar-weights needs a CIFAR firmware")
++    if args.quadrant_head and not (args.autotile and args.cifar_weights):
++        parser.error("--quadrant-head requires --autotile and --cifar-weights")
++    if args.image_replay_bundle is not None and not (
++            args.adaptive_image and args.quadrant_head and args.image10_balanced_margin == 10
++            and args.mirror_margin != 10):
++        parser.error("--image-replay-bundle requires adaptive four-quadrant images with balanced margin 10")
++    if args.image_replay_calibration is not None and args.image_replay_bundle is None:
++        parser.error("--image-replay-calibration requires --image-replay-bundle")
++    if args.paired_conv2 and not args.rowwise_conv2:
++        parser.error("--paired-conv2 requires --rowwise-conv2")
++    if args.paired_conv1 and not args.prepack_rgb:
++        parser.error("--paired-conv1 requires --prepack-rgb")
++    if args.sliding_window and not (args.paired_conv1 or args.paired_conv2):
++        parser.error("--sliding-window needs --paired-conv1 or --paired-conv2")
++    legacy_pair = args.paired_conv1 or args.paired_conv2
++    if args.conv_kernel and (not args.autotile or legacy_pair):
++        parser.error("--conv-kernel requires --autotile and replaces the paired and sliding flags")
++    convolution = args.conv_kernel or ("auto" if args.live_image and not legacy_pair else None)
++    if not args.prepare_only and not args.board_files.is_dir():
++        parser.error(f"PYNQ-Z2 board files directory not found: {args.board_files}. Set --board-files.")
++    default_folder = "epv32_bram"
++    if args.autotile:
++        default_folder = "epv32_autotile_padded" if args.padded_input else "epv32_autotile_compare"
++    if args.compare_fusion:
++        default_folder = "epv32_autotile_fusion"
++    if args.prepack_rgb:
++        default_folder += "_prepack"
++    if args.live_image:
++        default_folder = "epv32_cifar_live"
++    if args.rowwise_conv2:
++        default_folder += "_rowwise"
++    if args.unroll_conv2:
++        default_folder += "_unroll"
++    if args.quadrant_head:
++        default_folder += "_quadrants"
++    if args.paired_conv2:
++        default_folder += "_paired2"
++    if args.paired_conv1:
++        default_folder += "_paired1"
++    if args.sliding_window:
++        default_folder += "_sliding"
++    if args.axi_word_input:
++        default_folder += "_axi32"
++    if args.continuous_image:
++        default_folder += "_continuous"
++    if args.adaptive_image:
++        default_folder += "_adaptive"
++    if args.image_replay_bundle is not None:
++        default_folder += "_replay"
++    if args.shared_overlay:
++        default_folder += "_shared"
++    if args.profile_convolution:
++        default_folder += "_profile"
++    if args.conv1_wide_tile in ("4x3", "4x4"):
++        default_folder += "_conv1wide" if args.conv1_wide_tile == "4x3" else "_conv1wide4x4"
++    elif args.conv1_wide_tile in ("5x2", "5x3"):
++        default_folder += f"_conv1wide{args.conv1_wide_tile}"
++    if args.kws:
++        default_folder = "epv32_kws"
++        if not kws_generated_depthwise:
++            default_folder += "_handwritten"
++        if not kws_sliding_first:
++            default_folder += "_original_first"
++    if args.fallback:
++        default_folder = f"epv32_fallback_{args.fallback}"
++        if args.fallback_selftest:
++            default_folder += "_selftest"
++    if args.clock_mhz != 12.5:
++        default_folder += f"_{args.clock_mhz:g}mhz"
++    work = (args.out or OUTPUT_ROOT / default_folder).resolve()
++    prepare(work, args.gcc_bin.resolve(), args.autotile, args.padded_input,
++            args.compare_fusion, args.kws, prepack_rgb=args.prepack_rgb,
++            fallback=args.fallback, fallback_selftest=args.fallback_selftest,
++            live_image=args.live_image, cifar_weights=args.cifar_weights, rowwise_conv2=args.rowwise_conv2,
++            unroll_conv2=args.unroll_conv2, quadrant_head=args.quadrant_head,
++            paired_conv2=args.paired_conv2, paired_conv1=args.paired_conv1, sliding_window=args.sliding_window,
++            kws_generated_depthwise=kws_generated_depthwise, convolution=convolution,
++            profile_convolution=args.profile_convolution, continuous_image=args.continuous_image,
++            adaptive_image=args.adaptive_image, kws_sliding_first=kws_sliding_first,
++            mirror_margin=args.mirror_margin, kws_trigger_profile=args.kws_trigger_profile,
++            wide_scalar_mac=args.wide_scalar_mac, unroll_wide_conv2=args.unroll_wide_conv2,
++            image10_balanced_margin=args.image10_balanced_margin, image_replay_bundle=args.image_replay_bundle,
++            image_replay_calibration=args.image_replay_calibration, wide_conv2_tile=args.wide_conv2_tile,
++            reuse_classifier_input=args.reuse_classifier_input, fuse_conv2_requant_relu=args.fuse_conv2_requant_relu,
++            pair_conv2_chunks=args.pair_conv2_chunks, kws_reply_weights=args.kws_reply_weights, conv1_wide_tile=args.conv1_wide_tile, reuse_wide_conv2_bias=args.reuse_wide_conv2_bias)
++    if args.shared_overlay:
++        shutil.copy2(work / "src/firmware.bin", work / "image.bin")
++    if not args.prepare_only:
++        design = "kws" if args.kws else "cifar-live" if args.live_image else "cifar"
++        if args.axi_word_input:
++            design = "cifar-continuous" if args.continuous_image else "cifar-axi32"
++        if args.adaptive_image:
++            design = "cifar-adaptive"
++        if args.shared_overlay:
++            design = "shared-suffix" if args.suffix_input else "shared"
++        if args.fallback:
++            design = f"fallback-{args.fallback}"
++        command = [str(args.vivado.resolve()), "-mode", "batch", "-nolog", "-nojournal",
++                   "-source", "build_overlay.tcl", "-tclargs", str(args.board_files.resolve()),
++                   design, f"{args.clock_mhz:g}", str(args.jobs)]
++        with (work / "vivado-build.txt").open("wb") as output:
++            subprocess.run(command, cwd=work, stdout=output, stderr=subprocess.STDOUT, check=True)
++        print(f"Overlay ready: {work / 'epv32_pynq.bit'}")
++
++
++if __name__ == "__main__":
++    main()
+diff --git a/tools/autotile/codegen.py b/tools/autotile/codegen.py
+index 336c892..bb73e28 100644
+--- a/tools/autotile/codegen.py
++++ b/tools/autotile/codegen.py
+@@ -1,4 +1,4 @@
+-"""C/intrinsic backend.  Every physical v0..v7 token is chosen by regalloc.py."""
++"""C/intrinsic backend.  Every physical v0..v15 token is chosen by regalloc.py."""
+ from __future__ import annotations
+ 
+ import math
+@@ -7,7 +7,12 @@ from typing import Any
+ 
+ from .ir import Graph, Layer, QUANT_KINDS
+ from .regalloc import VReg, VecOp, allocate
+-from .search import TileConfig
++from .search import TileConfig, board_convolution
++
++# Default allocation width mirrors the historical sixteen-register backend.
++# The opt-in conv2 4x4 / 6x3 emitters alone select eighteen / twenty registers
++# without changing any legacy default assignment or generated byte.
++VRF_WORDS = 16
+ 
+ 
+ def ident(value: str) -> str:
+@@ -37,7 +42,17 @@ def weight_arrays(graph: Graph, plan: dict[str, TileConfig]) -> dict[str, dict[s
+         cfg = plan[layer.name]
+         cout, cin = layer.channels_out, layer.channels_in
+         k = math.prod(layer.kernel) if layer.kind else 1
+-        if cfg.lane_pack in ("oc4_ic4", "vmac16"):
++        if layer.kind == "depthwise":
++            packed = layer.weights
++            if cfg.lane_pack == "depthwise_vmac4":
++                packed = [0] * (cout // 4 * k * 16)
++                for channel in range(cout):
++                    group, lane = divmod(channel, 4)
++                    for tap in range(k):
++                        packed[(group * k + tap) * 16 + lane * 5] = layer.weights[channel * k + tap]
++            result[layer.name] = {"weights_name": f"at_{ident(graph.name)}_w_{ident(layer.name)}",
++                                  "weights": packed, "layout": cfg.lane_pack}
++        elif cfg.lane_pack in ("oc4_ic4", "vmac16"):
+             c4, o4 = math.ceil(cin / 4), math.ceil(cout / 4)
+             packed = [0] * (o4 * k * c4 * 16)
+             for oc in range(cout):
+@@ -112,6 +127,10 @@ class LayerEmitter:
+         self.counter = 0
+         self.uses_patch = False
+         self.uses_temp = False
++        # Legacy paths retain the sixteen-register allocation verbatim.  Only the
++        # opt-in 4x4 / 6x3 conv2 tiles temporarily widen this emitter to eighteen /
++        # twenty registers (v0..v15/v0..v17 accumulators, then weight, multiplier).
++        self.vrf_words = VRF_WORDS
+ 
+     def line(self, text: str = "", indent: int = 2) -> None:
+         self.items.append("  " * indent + text)
+@@ -131,10 +150,9 @@ class LayerEmitter:
+         self.vop(f"epv_svb({{{reg.name}}}, {offset}, (uint32_t)(uintptr_t){pointer});",
+                  uses=(reg,), tag="svb")
+ 
+-    def store_result_vector(self, reg: VReg, offset: str, valid: str, full: str = "4",
++    def store_result_vector(self, reg: VReg, offset: str, valid: str,
+                             direct_full: bool = False) -> None:
+-        """SVB always writes 16B.  Compact channel groups need a staging copy;
+-        a full 16-byte pixel vector can safely write its exact output span."""
++        """Write only valid lanes unless the output holds a full 16-byte vector."""
+         if direct_full:
+             self.store_vec(reg, offset, "out")
+             return
+@@ -144,7 +162,7 @@ class LayerEmitter:
+ 
+     def finish(self) -> tuple[list[str], dict[str, Any]]:
+         ops = [item for item in self.items if isinstance(item, VecOp)]
+-        allocation = allocate(ops, 8, "at_spill")
++        allocation = allocate(ops, self.vrf_words, "at_spill")
+         spill_bytes = max(1, allocation.slots) * 16
+         output = []
+         for item in self.items:
+@@ -173,13 +191,14 @@ class LayerEmitter:
+                        "fixed_assignments": {k: v for k, v in allocation.assignments.items()}}
+ 
+     def _spatial_exprs(self, pos: str, k: int) -> tuple[str, str]:
+-        if self.layer.kind == "conv2d":
++        rank = len(self.layer.spatial_in)
++        if rank == 2:
+             ow = self.layer.spatial_out[1]
+             kh_width = self.layer.kernel[1]
+             sy, sx = self.layer.stride
+             return f"((({pos}) / {ow}) * {sy} + {k} / {kh_width} - {self.layer.pads[0][0]})", \
+                    f"((({pos}) % {ow}) * {sx} + {k} % {kh_width} - {self.layer.pads[1][0]})"
+-        if self.layer.kind == "conv1d":
++        if rank == 1:
+             return f"(({pos}) * {self.layer.stride[0]} + {k} - {self.layer.pads[0][0]})", "0"
+         return "0", "0"
+ 
+@@ -245,6 +264,10 @@ class LayerEmitter:
+         declarations = ["  int8_t at_patch[32] __attribute__((aligned(4)));"]
+         if self.uses_temp:
+             declarations.append("  int8_t at_temp[32] __attribute__((aligned(4)));")
++        if self.vrf_words in (18, 19, 20):
++            # Exact-fill opt-in conv2 tiles need no spill buffer declaration.
++            self.items[0:0] = declarations
++            return
+         declarations += ["  int8_t at_spill[32] __attribute__((aligned(4)));",
+                          "  EPV_SVB_HAS_TAIL(at_spill, 16);"]
+         self.items[0:0] = declarations
+@@ -361,6 +384,15 @@ class LayerEmitter:
+         self.items.extend(body)
+         self.line("}")
+ 
++    def emit_prepacked_rgb(self) -> None:
++        pixels = math.prod(self.layer.spatial_in)
++        self.line(f"uint32_t packed_rgb[{pixels}];")
++        self.line(f"for (int i = 0; i < {pixels}; ++i) {{")
++        self.line("packed_rgb[i] = (uint32_t)(uint8_t)in[3 * i]", 3)
++        self.line("| ((uint32_t)(uint8_t)in[3 * i + 1] << 8)", 4)
++        self.line("| ((uint32_t)(uint8_t)in[3 * i + 2] << 16);", 4)
++        self.line("}")
++
+     def emit_vmac16_quant(self, relu: bool = False, *, prepack_rgb: bool = False,
+                           rowwise: bool = False, unroll_chunks: bool = False) -> None:
+         """Four-accumulator broadcast kernel for layers without spatial padding.
+@@ -378,13 +410,7 @@ class LayerEmitter:
+         chunks, tail = divmod(cin, 4)
+         prefix = ident(self.graph.name)
+         if prepack_rgb:
+-            pixels = math.prod(layer.spatial_in)
+-            self.line(f"uint32_t packed_rgb[{pixels}];")
+-            self.line(f"for (int i = 0; i < {pixels}; ++i) {{")
+-            self.line("packed_rgb[i] = (uint32_t)(uint8_t)in[3 * i]", 3)
+-            self.line("| ((uint32_t)(uint8_t)in[3 * i + 1] << 8)", 4)
+-            self.line("| ((uint32_t)(uint8_t)in[3 * i + 2] << 16);", 4)
+-            self.line("}")
++            self.emit_prepacked_rgb()
+         self.line(f"epv_cfg(VCFG_S({layer.shift}) | VCFG_RND | VCFG_RB({layer.zero_point}));")
+         body: list[str] = []
+         old_items, self.items = self.items, body
+@@ -442,6 +468,330 @@ class LayerEmitter:
+         self.items = old_items
+         self.items.extend(body)
+ 
++    def emit_paired_vmac16(self, relu: bool, unroll_chunks: bool, prepack_rgb: bool,
++                           sliding: bool = False) -> None:
++        """Share each weight load across two adjacent output pixels."""
++        layer, item = self.layer, self.item
++        oh, ow = layer.spatial_out
++        _, iw = layer.spatial_in
++        kh, kw = layer.kernel
++        cin, cout = layer.channels_in, layer.channels_out
++        chunks = math.ceil(cin / 4)
++        prefix = ident(self.graph.name)
++        if prepack_rgb:
++            self.emit_prepacked_rgb()
++        self.line(f"epv_cfg(VCFG_S({layer.shift}) | VCFG_RND | VCFG_RB({layer.zero_point}));")
++        self.line(f"for (int y = 0; y < {oh}; ++y) for (int x = 0; x < {ow}; x += 2)")
++        self.line(f"for (int oc = 0; oc < {cout}; oc += 8) {{")
++        self.line(f"const int pos = y * {ow} + x;", 3)
++        if prepack_rgb:
++            self.line(f"const uint32_t *window = packed_rgb + y * {iw} + x;", 3)
++        else:
++            self.line(f"const int8_t *window = in + (y * {iw} + x) * {cin};", 3)
++        accs = [[self.vreg("acc", 4 + 2 * group + pixel) for pixel in range(2)]
++                for group in range(2)]
++        for group, accumulators in enumerate(accs):
++            for acc in accumulators:
++                self.load_vec(acc, f"oc * 4 + {group * 16}", item["bias_name"])
++        columns = "" if sliding else f" for (int kx = 0; kx < {kw}; ++kx)"
++        column_offset = "" if sliding else " + kx"
++        self.line(f"for (int ky = 0; ky < {kh}; ++ky){columns} {{", 3)
++        self.line(f"const int k = ky * {kw}{column_offset};", 4)
++        if prepack_rgb:
++            self.line(f"const uint32_t *tap = window + ky * {iw}{column_offset};", 4)
++        else:
++            self.line(f"const int8_t *tap = window + (ky * {iw}{column_offset}) * {cin};", 4)
++        if unroll_chunks and chunks > 1:
++            self.line(f"#pragma GCC unroll {chunks}", 4)
++        self.line(f"for (int q = 0; q < {chunks}; ++q) {{", 4)
++        acts = [self.vreg("a", pixel) for pixel in range(2)]
++
++        def load_column(act: VReg, column: int) -> None:
++            if prepack_rgb:
++                activation = f"tap[{column}]"
++            else:
++                address = f"__builtin_assume_aligned(tap + q * 4 + {column * cin}, 4)"
++                activation = f"at_{prefix}_load_chunk32({address})"
++            self.vop(f"epv_mvx({{{act.name}}}, {activation});", (act,), tag="mvx")
++
++        weight = self.vreg("w", 2)
++        load_column(acts[0], 0)
++        for column in range(kw if sliding else 1):
++            # The previous right pixel is the next tap's left pixel.
++            left, right = acts[column % 2], acts[(column + 1) % 2]
++            load_column(right, column + 1)
++            tap_index = f"(k + {column})" if column else "k"
++            for group, accumulators in enumerate(accs):
++                offset = (f"(oc / 4 + {group}) * {item['weight_stride']} + "
++                          f"{tap_index} * {item['channel_stride']} + q * 16")
++                self.load_vec(weight, offset, item["weights_name"])
++                for act, acc in zip((left, right), accumulators):
++                    self.vop(f"epv_vmac4({{{acc.name}}}, {{{act.name}}}, {{{weight.name}}});",
++                             (acc,), (acc, act, weight), "vmac4")
++        self.line("}", 4)
++        self.line("}", 3)
++        multiplier, result = self.vreg("m", 2), self.vreg("result", 3)
++        for group, accumulators in enumerate(accs):
++            self.load_vec(multiplier, f"oc * 4 + {group * 16}", item["mult_name"])
++            for pixel, acc in enumerate(accumulators):
++                self.vop(f"epv_vreq4({{{result.name}}}, {{{acc.name}}}, {{{multiplier.name}}});",
++                         (result,), (acc, multiplier), "vreq4")
++                if relu:
++                    self.vop(f"epv_vrelu8({{{result.name}}}, {{{result.name}}});",
++                             (result,), (result,), "vrelu8")
++                # VREQ4 puts its four result bytes in the low word.
++                scalar = f"value_{group}_{pixel}"
++                self.line(f"uint32_t {scalar};", 3)
++                self.vop(f"epv_xmv({scalar}, {{{result.name}}});", uses=(result,), tag="xmv")
++                address = f"out + (pos + {pixel}) * {cout} + oc + {group * 4}"
++                self.line(f"__builtin_memcpy(__builtin_assume_aligned({address}, 4), "
++                          f"&{scalar}, sizeof({scalar}));", 3)
++        self.line("}")
++
++    def emit_wide_vmac16(self, relu: bool, prepack_rgb: bool = False,
++                         unroll_chunks: bool = False) -> None:
++        """Share each weight across adjacent output pixels."""
++        layer, item = self.layer, self.item
++        oh, ow = layer.spatial_out
++        _, iw = layer.spatial_in
++        kh, kw = layer.kernel
++        cin, cout = layer.channels_in, layer.channels_out
++        chunks = math.ceil(cin / 4)
++        prefix = ident(self.graph.name)
++        pixels = (5 if ow == 10 else 4) if prepack_rgb else ow
++        columns = pixels + kw - 1
++        x_loop = f" for (int x = 0; x < {ow}; x += {pixels})" if prepack_rgb else ""
++        x_offset = " + x" if prepack_rgb else ""
++        if prepack_rgb:
++            self.emit_prepacked_rgb()
++        self.line(f"epv_cfg(VCFG_S({layer.shift}) | VCFG_RND | VCFG_RB({layer.zero_point}));")
++        self.line(f"for (int y = 0; y < {oh}; ++y){x_loop} for (int oc = 0; oc < {cout}; oc += 4) {{")
++        accs = [self.vreg("acc", pixel) for pixel in range(pixels)]
++        weight, act = self.vreg("w", 6), self.vreg("a", 7)
++        self.load_vec(accs[0], "oc * 4", item["bias_name"])
++        # Taking the maximum of a register with itself copies all bits.
++        for acc in accs[1:]:
++            first = accs[0]
++            self.vop(f"epv_vmax8({{{acc.name}}}, {{{first.name}}}, {{{first.name}}});",
++                     (acc,), (first,), "vmax8")
++        self.line(f"for (int ky = 0; ky < {kh}; ++ky) {{", 3)
++        if prepack_rgb:
++            self.line(f"const uint32_t *row = packed_rgb + (y + ky) * {iw}{x_offset};", 4)
++        else:
++            self.line(f"const int8_t *row = in + (y + ky) * {iw * cin};", 4)
++        self.line(f"const int8_t *weights = {item['weights_name']} + "
++                  f"(oc / 4) * {item['weight_stride']} + ky * {kw * item['channel_stride']};", 4)
++        if unroll_chunks and chunks > 1:
++            self.line(f"#pragma GCC unroll {chunks}", 0)
++        self.line(f"for (int q = 0; q < {chunks}; ++q) {{", 4)
++        for column in range(columns):
++            if prepack_rgb:
++                self.line(f"const uint32_t a{column} = row[{column}];", 5)
++            else:
++                address = f"__builtin_assume_aligned(row + q * 4 + {column * cin}, 4)"
++                self.line(f"const uint32_t a{column} = at_{prefix}_load_chunk32({address});", 5)
++        for tap in range(kw):
++            self.load_vec(weight, f"{tap * item['channel_stride']} + q * 16", "weights")
++            for pixel, acc in enumerate(accs):
++                if not prepack_rgb:
++                    self.line("#ifdef EPV32_WIDE_SCALAR_MAC", 0)
++                self.vop(f"epv_vmac4s({{{acc.name}}}, a{tap + pixel}, {{{weight.name}}});",
++                         (acc,), (acc, weight), "vmac4s")
++                if not prepack_rgb:
++                    self.line("#else", 0)
++                    self.vop(f"epv_mvx({{{act.name}}}, a{tap + pixel});", (act,), tag="mvx")
++                    self.vop(f"epv_vmac4({{{acc.name}}}, {{{act.name}}}, {{{weight.name}}});",
++                             (acc,), (acc, act, weight), "vmac4")
++                    self.line("#endif", 0)
++        self.line("}", 4)
++        self.line("}", 3)
++        self.load_vec(weight, "oc * 4", item["mult_name"])
++        for pixel, acc in enumerate(accs):
++            self.vop(f"epv_vreq4({{{act.name}}}, {{{acc.name}}}, {{{weight.name}}});",
++                     (act,), (acc, weight), "vreq4")
++            if relu:
++                self.vop(f"epv_vrelu8({{{act.name}}}, {{{act.name}}});", (act,), (act,), "vrelu8")
++            self.line(f"uint32_t value_{pixel};", 3)
++            self.vop(f"epv_xmv(value_{pixel}, {{{act.name}}});", uses=(act,), tag="xmv")
++            self.line(f"__builtin_memcpy(__builtin_assume_aligned(out + (y * {ow}{x_offset} + {pixel}) * {cout} + oc, 4), "
++                      f"&value_{pixel}, sizeof(value_{pixel}));", 3)
++        self.line("}")
++
++    def emit_wide_tiles(self, relu: bool, width: int, height: int, unroll_chunks: bool,
++                        prepack_rgb: bool = False, requant_relu: bool = False,
++                        reuse_bias: bool = False, explicit_conv1: bool = False) -> None:
++        """Keep pixel accumulators and reuse long-lived operands across spatial tiles."""
++        layer, item = self.layer, self.item
++        oh, ow = layer.spatial_out
++        bias = None
++        if reuse_bias and width * height != 16:
++            if width * height + 3 > VRF_WORDS:
++                raise ValueError("wide bias reuse needs three pinned registers")
++            bias = self.vreg("bias", VRF_WORDS - 4)
++        if (explicit_conv1 and layer.name == "conv1" and layer.kind == "conv2d"
++                and layer.input_shape == (12, 12, 3)
++                and layer.output_shape == (10, 10, 16)
++                and layer.kernel == (3, 3) and layer.stride == (1, 1)
++                and not any(a or b for a, b in layer.pads)):
++            if width * height + 2 > 20:
++                raise ValueError("12x12 conv1 wide tile exceeds the twenty-register file")
++            # Explicit 12x12 candidates use the same upper weight/multiplier
++            # registers as the adopted 10x10 4x4 kernel.  The default 2x3 path
++            # never enters this branch and keeps its historical assignment.
++            self.vrf_words = 20
++            weight, multiplier = self.vreg("w", 18), self.vreg("m", 19)
++        elif width * height == 18:
++            if (layer.name != "conv2" or layer.kind != "conv2d"
++                    or layer.input_shape != (8, 8, 16)
++                    or layer.output_shape != (6, 6, 16)
++                    or layer.kernel != (3, 3) or layer.stride != (1, 1)
++                    or any(a or b for a, b in layer.pads)):
++                raise ValueError("conv2 6x3 requires the 10x10 model's 8x8 -> 6x6 sixteen-channel CIFAR conv2")
++            if reuse_bias:
++                raise ValueError("conv2 6x3 needs all eighteen accumulators plus weight and multiplier")
++            # The 10x10 model has a 6x6 conv2 output: two 6x3 strips exactly
++            # cover it, with all eighteen accumulators live in each tile.
++            self.vrf_words = 20
++            weight, multiplier = self.vreg("w", 18), self.vreg("m", 19)
++        elif width * height == 16:
++            if (layer.name == "conv1" and layer.kind == "conv2d"
++                    and layer.input_shape == (10, 10, 3)
++                    and layer.output_shape == (8, 8, 16)
++                    and layer.kernel == (3, 3) and layer.stride == (1, 1)
++                    and not any(a or b for a, b in layer.pads)):
++                if reuse_bias:
++                    raise ValueError("conv1 4x4 needs all sixteen accumulators plus weight and multiplier")
++                # The 20-register 10x10 design leaves v18/v19 for weight and multiplier.
++                self.vrf_words = 20
++                weight, multiplier = self.vreg("w", 18), self.vreg("m", 19)
++            elif (layer.name == "conv2" and layer.kind == "conv2d"
++                    and layer.input_shape == (10, 10, 16)
++                    and layer.output_shape == (8, 8, 16)
++                    and layer.kernel == (3, 3) and layer.stride == (1, 1)
++                    and not any(a or b for a, b in layer.pads)):
++                if reuse_bias:
++                    # Exact nineteen-register layout: sixteen accumulators, weight,
++                    # multiplier and one bias value shared by all spatial tiles.
++                    if width * height + 3 > 19:
++                        raise ValueError("conv2 4x4 bias reuse exceeds the nineteen-register layout")
++                    bias = self.vreg("bias", 18)
++                    self.vrf_words = 19
++                else:
++                    # Exact prospective eighteen-register layout; no allocator slack or
++                    # spill/reload is permitted for the requested 4x4 conv2 candidate.
++                    self.vrf_words = 18
++                weight, multiplier = self.vreg("w", 16), self.vreg("m", 17)
++            else:
++                raise ValueError("4x4 wide tile requires the project's compact CIFAR conv1 or conv2")
++        elif width * height + 2 <= 8:
++            # Legacy 8-register layout: keep the historical pinned assignment so
++            # existing kernel builds generate byte-identical code.
++            weight, multiplier = self.vreg("w", 6), self.vreg("m", 7)
++        else:
++            # Wide tiles (e.g. 4x3 = 12 accumulators) exceed the legacy layout.
++            # Pin weight/multiplier to the top registers so the accumulators never
++            # displace them: the allocator's spill/reload round trip would otherwise
++            # re-execute inside the spatial tile loop and clobber the saved value
++            # with a dead accumulator (observed as wrong requants from the second
++            # tile onward on the widened vector register file).
++            weight, multiplier = self.vreg("w", self.vrf_words - 2), self.vreg("m", self.vrf_words - 1)
++        if prepack_rgb:
++            self.emit_prepacked_rgb()
++        self.line(f"epv_cfg(VCFG_S({layer.shift}) | VCFG_RND | VCFG_RB({layer.zero_point}));")
++        self.line(f"for (int oc = 0; oc < {layer.channels_out}; oc += 4) {{")
++        if bias is not None:
++            self.load_vec(bias, "oc * 4", item["bias_name"])
++        self.load_vec(multiplier, "oc * 4", item["mult_name"])
++        self.line(f"const int8_t *weights = {item['weights_name']} + (oc / 4) * {item['weight_stride']};", 3)
++
++        def sections(length, step):
++            main = length - length % step
++            return [(0, main, step)] + ([(main, length, length - main)] if main < length else [])
++
++        for top, bottom, rows in sections(oh, height):
++            # A shorter final convolution strip can use the same accumulator registers across more columns.
++            strip_width = width * height // rows if layer.name == "conv2" else width
++            for left, right, cols in sections(ow, strip_width):
++                self.line(f"for (int y = {top}; y < {bottom}; y += {rows}) "
++                          f"for (int x = {left}; x < {right}; x += {cols}) {{", 3)
++                self.emit_wide_tile(relu, cols, rows, weight, multiplier, unroll_chunks,
++                                    prepack_rgb, requant_relu, bias)
++                self.line("}", 3)
++        self.line("}")
++
++    def emit_wide_tile(self, relu, width, height, weight, multiplier, unroll_chunks,
++                       prepack_rgb, requant_relu, bias=None):
++        layer, item = self.layer, self.item
++        _, ow = layer.spatial_out
++        _, iw = layer.spatial_in
++        kh, kw = layer.kernel
++        cin, cout = layer.channels_in, layer.channels_out
++        chunks = math.ceil(cin / 4)
++        prefix = ident(self.graph.name)
++        cols = width + kw - 1
++        accs = [self.vreg("acc", pixel) for pixel in range(width * height)]
++        if prepack_rgb:
++            self.line(f"const uint32_t *tile = packed_rgb + y * {iw} + x;", 4)
++        else:
++            self.line(f"const int8_t *tile = in + (y * {iw} + x) * {cin};", 4)
++        first = accs[0]
++        if bias is None:
++            self.load_vec(first, "oc * 4", item["bias_name"])
++        else:
++            self.vop(f"epv_vmax8({{{first.name}}}, {{{bias.name}}}, {{{bias.name}}});",
++                     (first,), (bias,), "vmax8")
++        for acc in accs[1:]:
++            self.vop(f"epv_vmax8({{{acc.name}}}, {{{first.name}}}, {{{first.name}}});",
++                     (acc,), (first,), "vmax8")
++        if unroll_chunks:
++            self.line(f"#pragma GCC unroll {chunks}", 0)
++        elif layer.name == "conv2" and layer.spatial_out in ((6, 6), (8, 8)) and chunks == 4:
++            # Two iterations share one branch while keeping the tile body compact.
++            self.line("#ifdef EPV32_PAIR_CONV2_CHUNKS", 0)
++            self.line("#pragma GCC unroll 2", 0)
++            self.line("#endif", 0)
++        self.line(f"for (int q = 0; q < {chunks}; ++q) {{", 4)
++        loaded = set()
++        # Loading at first use shortens the lifetime of each scalar input.
++        stagger_loads = layer.name == "conv2" and layer.spatial_out in ((6, 6), (8, 8)) and cin == 16
++        taps = [(ky, kx) for ky in range(kh) for kx in range(kw)]
++        if stagger_loads and layer.spatial_out == (8, 8) and height > width:
++            # On a tall tile, moving down first releases each input row earlier.
++            taps.sort(key=lambda tap: (tap[1], tap[0]))
++        for ky, kx in taps:
++            start_column, stop_column = (kx, kx + width) if stagger_loads else (0, cols)
++            for row, column in ((row, column) for row in range(ky, ky + height)
++                                for column in range(start_column, stop_column)):
++                if (row, column) in loaded:
++                    continue
++                loaded.add((row, column))
++                if prepack_rgb:
++                    self.line(f"const uint32_t a{row}_{column} = tile[{row * iw + column}];", 5)
++                else:
++                    offset = (row * iw + column) * cin
++                    address = f"__builtin_assume_aligned(tile + {offset} + q * 4, 4)"
++                    self.line(f"const uint32_t a{row}_{column} = at_{prefix}_load_chunk32({address});", 5)
++            tap_offset = (ky * kw + kx) * item["channel_stride"]
++            self.load_vec(weight, f"{tap_offset} + q * 16", "weights")
++            for pixel, acc in enumerate(accs):
++                dy, dx = divmod(pixel, width)
++                self.vop(f"epv_vmac4s({{{acc.name}}}, a{ky + dy}_{kx + dx}, {{{weight.name}}});",
++                         (acc,), (acc, weight), "vmac4s")
++        self.line("}", 4)
++        fused_relu = relu and requant_relu
++        requant = "epv_vreq4_relu" if fused_relu else "epv_vreq4"
++        for pixel, acc in enumerate(accs):
++            dy, dx = divmod(pixel, width)
++            self.vop(f"{requant}({{{acc.name}}}, {{{acc.name}}}, {{{multiplier.name}}});",
++                     (acc,), (acc, multiplier), "vreq4")
++            if relu and not fused_relu:
++                self.vop(f"epv_vrelu8({{{acc.name}}}, {{{acc.name}}});", (acc,), (acc,), "vrelu8")
++            self.line(f"uint32_t value_{pixel};", 4)
++            self.vop(f"epv_xmv(value_{pixel}, {{{acc.name}}});", uses=(acc,), tag="xmv")
++            target = f"out + ((y + {dy}) * {ow} + x + {dx}) * {cout} + oc"
++            self.line(f"__builtin_memcpy(__builtin_assume_aligned({target}, 4), "
++                      f"&value_{pixel}, sizeof(value_{pixel}));", 4)
++
+     def emit_oc4_quant(self) -> None:
+         layer, cfg, item = self.layer, self.cfg, self.item
+         cout, cin = layer.channels_out, layer.channels_in
+@@ -456,7 +806,7 @@ class LayerEmitter:
+         else:
+             self.line(f"for (int oc0 = 0; oc0 < {cout}; oc0 += 4) for (int pos = 0; pos < {pcount}; ++pos) {{", 3)
+         acc = self.vreg("acc", 0)
+-        self.load_vec(acc, "0", item["bias_name"] + " + oc0")
++        self.load_vec(acc, "oc0 * 4", item["bias_name"])
+         self.line(f"for (int k = 0; k < {kcount}; ++k) for (int ib0 = 0; ib0 < {ic4}; ib0 += {cfg.ic_tile_blocks}) {{", 4)
+         self.line(f"for (int ib = ib0; ib < ib0 + {cfg.ic_tile_blocks} && ib < {ic4}; ++ib) {{", 5)
+         self.line("int ic0 = ib * 4;", 6)
+@@ -469,9 +819,10 @@ class LayerEmitter:
+         self.line("}", 4)
+         mv = self.vreg("mv", 3)
+         q = self.vreg("q", 4)
+-        self.load_vec(mv, "0", item["mult_name"] + " + oc0")
++        self.load_vec(mv, "oc0 * 4", item["mult_name"])
+         self.vop(f"epv_vreq4({{{q.name}}}, {{{acc.name}}}, {{{mv.name}}});", (q,), (acc, mv), "vreq4")
+-        self.store_result_vector(q, f"pos * {cout} + oc0", "4", direct_partial=True)
++        valid = f"({cout} - oc0 < 4 ? {cout} - oc0 : 4)" if cout % 4 else "4"
++        self.store_result_vector(q, f"pos * {cout} + oc0", valid)
+         self.line("}", 3)
+         self.items = old_items
+         self.items.extend(body)
+@@ -538,7 +889,7 @@ class LayerEmitter:
+                                  (acc,), (acc, tmp), "vmax8")
+             q = acc
+         self.line(f"int valid = {cout} - ic0; if (valid > 16) valid = 16;", 5)
+-        self.store_result_vector(q, f"pos * {cout} + ic0", "valid", full="16",
++        self.store_result_vector(q, f"pos * {cout} + ic0", "valid",
+                                  direct_full=(cfg.output_tail == "vector" and cout % 16 == 0))
+         self.line("}", 4)
+         self.line("}", 3)
+@@ -559,18 +910,19 @@ class LayerEmitter:
+             self.line("if (index < %d) value = in[index];" % n, 4)
+         else:
+             rank = len(layer.input_shape) - 1
+-            self.line(f"value = {layer.pad_value};", 4)
++            self.line("value = -128;", 4)
+             for ky in range(layer.kernel[0]):
+                 for kx in range(layer.kernel[1] if len(layer.kernel) > 1 else 1):
+                     if rank == 1:
+-                        yy, xx, iw = f"(pos + {ky} - {layer.pads[0][0]})", "0", "1"
++                        yy, xx, iw = f"(pos * {layer.stride[0]} + {ky} - {layer.pads[0][0]})", "0", "1"
+                     else:
+                         yy = f"(pos / {layer.output_shape[1]} * {layer.stride[0]} + {ky} - {layer.pads[0][0]})"
+                         xx = f"(pos % {layer.output_shape[1]} * {layer.stride[1]} + {kx} - {layer.pads[1][0]})"
+                         iw = layer.input_shape[1]
+                     ih = layer.input_shape[0]
+-                    self.line(f"if ({yy} >= 0 && {yy} < {ih} && {xx} >= 0 && {xx} < {iw} && index < {n}) {{", 4)
+-                    self.line(f"int32_t candidate = in[({yy} * {iw} + {xx}) * {cout} + c];", 5)
++                    valid = f"index < {n} && {yy} >= 0 && {yy} < {ih} && {xx} >= 0 && {xx} < {iw}"
++                    self.line("{", 4)
++                    self.line(f"int32_t candidate = {valid} ? in[({yy} * {iw} + {xx}) * {cout} + c] : {layer.pad_value};", 5)
+                     self.line("if (candidate > value) value = candidate;", 5)
+                     self.line("}", 4)
+         self.line("at_patch[lane] = (int8_t)value;", 4)
+@@ -584,10 +936,99 @@ class LayerEmitter:
+                   "out[base + lane] = at_temp[lane];", 3)
+         self.line("}", 2)
+ 
++    def emit_depthwise(self, relu: bool) -> None:
++        layer, item = self.layer, self.item
++        cin, taps = layer.channels_in, math.prod(layer.kernel)
++        prefix = ident(self.graph.name)
++        weights, bias, mult = (item[key] for key in ("weights_name", "bias_name", "mult_name"))
++        if self.cfg.lane_pack == "depthwise_vmac4":
++            frames = layer.spatial_in[0]
++            stride, pad = layer.stride[0], layer.pads[0][0]
++            self.line(f"epv_cfg(VCFG_S({layer.shift}) | VCFG_RND | VCFG_RB({layer.zero_point}));")
++            self.line(f"for (int c = 0; c < {cin}; c += 4) {{")
++            # Fixed registers keep the taps and multiplier live across the generated time loop.
++            weight_regs = [self.vreg("w", tap) for tap in range(taps)]
++            multiplier, acc, act = self.vreg("m", 5), self.vreg("acc", 6), self.vreg("a", 7)
++            for tap, reg in enumerate(weight_regs):
++                self.load_vec(reg, f"(c / 4 * {taps} + {tap}) * 16", weights)
++            self.load_vec(multiplier, "c * 4", mult)
++            self.line(f"for (int pos = 0; pos < {layer.positions}; ++pos) {{", 3)
++            self.load_vec(acc, "c * 4", bias)
++            for tap, reg in enumerate(weight_regs):
++                self.line(f"const int src_{tap} = pos * {stride} + {tap} - {pad};", 4)
++                self.line(f"if ((unsigned)src_{tap} < {frames}u) {{", 4)
++                self.vop(f"epv_mvx({{{act.name}}}, at_{prefix}_load_chunk32(in + src_{tap} * {cin} + c));",
++                         (act,), tag="mvx")
++                self.vop(f"epv_vmac4({{{acc.name}}}, {{{act.name}}}, {{{reg.name}}});",
++                         (acc,), (acc, act, reg), "vmac4")
++                self.line("}", 4)
++            self.vop(f"epv_vreq4({{{act.name}}}, {{{acc.name}}}, {{{multiplier.name}}});",
++                     (act,), (acc, multiplier), "vreq4")
++            if relu:
++                self.vop(f"epv_vrelu8({{{act.name}}}, {{{act.name}}});", (act,), (act,), "vrelu8")
++            self.line("uint32_t word;", 4)
++            self.vop(f"epv_xmv(word, {{{act.name}}});", uses=(act,), tag="xmv")
++            self.line(f"__builtin_memcpy(out + pos * {cin} + c, &word, sizeof(word));", 4)
++            self.line("}", 3)
++            self.line("}")
++            return
++
++        self.line(f"for (int pos = 0; pos < {layer.positions}; ++pos)")
++        self.line(f"for (int c = 0; c < {cin}; ++c) {{")
++        self.line(f"int32_t acc = {bias}[c];", 3)
++        for tap in range(taps):
++            y, x = self._spatial_exprs("pos", tap)
++            valid = f"(unsigned){y} < {layer.spatial_in[0]}u"
++            index = y
++            if len(layer.spatial_in) == 2:
++                width = layer.spatial_in[1]
++                valid += f" && (unsigned){x} < {width}u"
++                index = f"({y} * {width} + {x})"
++            index = f"{index} * {cin} + c"
++            self.line(f"if ({valid}) acc += in[{index}] * {weights}[c * {taps} + {tap}];", 3)
++        self.line(f"int8_t value = at_{prefix}_requant(acc, {mult}[c], {layer.shift}, {layer.zero_point});", 3)
++        value = "value < 0 ? 0 : value" if relu else "value"
++        self.line(f"out[pos * {cin} + c] = {value};", 3)
++        self.line("}")
++
+     def emit(self, *, fuse_relu: bool = False, prepack_rgb: bool = False,
+-             rowwise: bool = False, unroll_chunks: bool = False) -> tuple[list[str], dict[str, Any]]:
++             rowwise: bool = False, unroll_chunks: bool = False,
++             paired: bool = False, sliding: bool = False, wide: bool = False,
++             unroll_wide: bool = False, wide_tile: tuple[int, int] | None = None,
++             requant_relu: bool = False, conv1_wide_tile: tuple[int, int] | None = None,
++             reuse_wide_bias: bool = False) -> tuple[list[str], dict[str, Any]]:
++        if self.layer.kind == "depthwise":
++            self.emit_depthwise(fuse_relu)
++            return self.finish()
+         if self.layer.kind in QUANT_KINDS:
+-            if self.cfg.lane_pack == "vmac16":
++            if conv1_wide_tile is not None:
++                supported = ((self.layer.input_shape[:2], self.layer.output_shape[:2])
++                             in (((10, 10), (8, 8)), ((12, 12), (10, 10))))
++                if (self.layer.name != "conv1" or self.layer.kind != "conv2d" or not supported
++                        or self.layer.channels_in != 3 or self.layer.channels_out != 16
++                        or self.layer.kernel != (3, 3) or self.layer.stride != (1, 1)
++                        or any(a or b for a, b in self.layer.pads)):
++                    raise ValueError("conv1_wide_tile requires the compact 10x10 -> 8x8 or 12x12 -> 10x10 RGB CIFAR conv1")
++                width, height = conv1_wide_tile
++                register_limit = 20 if self.layer.name == "conv1" else VRF_WORDS
++                if width < 1 or height < 1 or width * height + 2 > register_limit:
++                    raise ValueError("conv1_wide_tile needs positive dimensions and two pinned registers")
++                self.emit_wide_tiles(fuse_relu, width, height, unroll_wide, prepack_rgb,
++                                     requant_relu, explicit_conv1=True)
++            elif wide_tile:
++                self.emit_wide_tiles(fuse_relu, *wide_tile, unroll_wide, prepack_rgb,
++                                     requant_relu, reuse_wide_bias and self.layer.name == "conv2")
++            elif wide:
++                if prepack_rgb:
++                    self.line("#ifdef EPV32_WIDE_SCALAR_MAC", 0)
++                self.emit_wide_vmac16(fuse_relu, prepack_rgb, unroll_wide)
++                if prepack_rgb:
++                    self.line("#else", 0)
++                    self.emit_paired_vmac16(fuse_relu, unroll_chunks, prepack_rgb, sliding=True)
++                    self.line("#endif", 0)
++            elif paired:
++                self.emit_paired_vmac16(fuse_relu, unroll_chunks, prepack_rgb, sliding)
++            elif self.cfg.lane_pack == "vmac16":
+                 self.emit_vmac16_quant(relu=fuse_relu, prepack_rgb=prepack_rgb, rowwise=rowwise,
+                                        unroll_chunks=unroll_chunks)
+             elif self.cfg.lane_pack == "oc4_ic4":
+@@ -619,7 +1060,14 @@ def _c_prelude(graph: Graph, weights_header: str) -> list[str]:
+ def generate_broadcast_relu_c(graph: Graph, plan: dict[str, TileConfig],
+                               arrays: dict[str, dict[str, Any]], weights_header: str,
+                               *, compare_fusion: bool = False, prepack_rgb: bool = False,
+-                              rowwise_conv2: bool = False, unroll_conv2: bool = False) -> str:
++                              rowwise_conv2: bool = False, unroll_conv2: bool = False,
++                              paired_conv2: bool = False, paired_conv1: bool = False,
++                              sliding_window: bool = False, convolution: str | None = None,
++                              selections: dict[str, str] | None = None,
++                              unroll_wide_conv2: bool = False, shared_weights: bool = False,
++                              wide_conv2_tile: str = "row", fuse_conv2_requant_relu: bool = False,
++                               conv1_wide_tile: tuple[int, int] | None = None,
++                               reuse_wide_conv2_bias: bool = False) -> str:
+     """Emit the fused convolutions and, for comparison, their convolution-only versions."""
+     lines = _c_prelude(graph, weights_header)
+     prefix = ident(graph.name)
+@@ -627,14 +1075,61 @@ def generate_broadcast_relu_c(graph: Graph, plan: dict[str, TileConfig],
+         if (plan[layer.name].lane_pack != "vmac16" or next_layer.kind != "relu"
+                 or next_layer.input_name != layer.output_name):
+             continue
++        first_rgb = prepack_rgb and layer is graph.layers[0] and layer.channels_in == 3
++        unit_stride = layer.kind == "conv2d" and layer.stride == (1, 1)
++        full_chunks = layer.channels_in % 4 == 0
++        rowwise = rowwise_conv2 and layer.name == "conv2" and unit_stride and full_chunks
++        requested = convolution
++        if requested is None:
++            legacy_pair = (paired_conv1 and first_rgb) or (paired_conv2 and layer.name == "conv2")
++            requested = ("sliding" if sliding_window else "paired") if legacy_pair else "single"
++        selected = board_convolution(layer, plan[layer.name], packed_rgb=first_rgb, requested=requested)
++        wide_tile = None
++        tiled_conv2 = selected == "wide" and layer.spatial_out == (6, 6)
++        tiled_conv2 |= (requested == "auto" and selected == "sliding" and layer.kernel == (3, 3)
++                        and layer.spatial_out == (8, 8) and layer.channels_in == 16)
++        if tiled_conv2 and layer.name == "conv2" and wide_conv2_tile != "row":
++            # Tuple is (width, height) of one output tile; four-rows keeps 12
++            # accumulators and needs the widened 16-entry vector register file.
++            wide_tile = {"persistent": (6, 1), "two-rows": (3, 2), "three-rows": (2, 3),
++                         "four-rows": (3, 4), "6x2": (6, 2), "four-cols": (4, 3),
++                         "6x3": (6, 3), "4x4": (4, 4)}[wide_conv2_tile]
++        elif selected == "wide_rgb" and layer.spatial_out == (10, 10) and wide_conv2_tile != "row":
++            wide_tile = (2, 3)
++        if selections is not None:
++            if conv1_wide_tile is not None and first_rgb:
++                selections[layer.name] = f"wide_rgb-{conv1_wide_tile[0]}x{conv1_wide_tile[1]}-opt-in"
++            elif wide_tile and first_rgb:
++                selections[layer.name] = "wide_rgb-tiled"
++            elif wide_tile and reuse_wide_conv2_bias and layer.name == "conv2":
++                selections[layer.name] = f"wide-{wide_conv2_tile}-bias-reuse"
++            else:
++                selections[layer.name] = f"wide-{wide_conv2_tile}" if wide_tile else selected
+         variants = (("", True), ("_without_relu", False)) if compare_fusion else (("", True),)
+         for suffix, fuse_relu in variants:
+             emitter = LayerEmitter(graph, layer, plan[layer.name], arrays)
+-            first_rgb = prepack_rgb and layer is graph.layers[0] and layer.channels_in == 3
+-            rowwise = rowwise_conv2 and layer.name == "conv2"
++            if shared_weights:
++                emitter.item = dict(emitter.item, weights_name="layer_weights",
++                                    bias_name="layer_bias", mult_name="layer_multiplier")
+             body, _ = emitter.emit(fuse_relu=fuse_relu, prepack_rgb=first_rgb, rowwise=rowwise,
+-                                   unroll_chunks=rowwise and unroll_conv2)
++                                   unroll_chunks=(rowwise and unroll_conv2) or
++                                   (convolution is not None and selected != "single"),
++                                   paired=selected in ("paired", "sliding"), sliding=selected == "sliding",
++                                   wide=selected in ("wide", "wide_rgb"),
++                                   unroll_wide=unroll_wide_conv2 and layer.name == "conv2", wide_tile=wide_tile,
++                                   requant_relu=fuse_conv2_requant_relu and layer.name == "conv2",
++                                    reuse_wide_bias=reuse_wide_conv2_bias and layer.name == "conv2",
++                                    conv1_wide_tile=conv1_wide_tile if first_rgb else None)
+             name = f"at_{prefix}_op_{ident(layer.name)}{suffix}"
++            if shared_weights:
++                item = arrays[layer.name]
++                lines.append(f"static __attribute__((noipa)) void {name}_with_weights(const int8_t *in, int8_t *out,")
++                lines.append("    const int8_t *layer_weights, const int32_t *layer_bias, const int32_t *layer_multiplier) {")
++                lines.extend(body)
++                lines += ["}", "", f"static void {name}(const int8_t *in, int8_t *out) {{",
++                          f"  {name}_with_weights(in, out, {item['weights_name']}, {item['bias_name']}, {item['mult_name']});",
++                          "}", ""]
++                continue
+             lines.append(f"static void {name}(const int8_t *in, int8_t *out) {{")
+             lines.extend(body)
+             lines += ["}", ""]
+@@ -658,12 +1153,12 @@ def generate_model_c(graph: Graph, plan: dict[str, TileConfig], arrays: dict[str
+         lines.extend(body)
+         lines += ["}", ""]
+     lines.append(f"void at_{prefix}_forward(const int8_t *input, int8_t *output) {{")
+-    source = "input"
++    tensors = {graph.input_name: "input"}
+     for layer in graph.layers:
+         target = f"at_{prefix}_{ident(layer.output_name)}"
+-        lines.append(f"  at_{prefix}_op_{ident(layer.name)}({source}, {target});")
+-        source = target
+-    lines += [f"  for (int32_t i = 0; i < {math.prod(graph.output_shape)}; ++i) output[i] = {source}[i];", "}", ""]
++        lines.append(f"  at_{prefix}_op_{ident(layer.name)}({tensors[layer.input_name]}, {target});")
++        tensors[layer.output_name] = target
++    lines += [f"  for (int32_t i = 0; i < {math.prod(graph.output_shape)}; ++i) output[i] = {tensors[graph.output_name]}[i];", "}", ""]
+     return "\n".join(lines), reports
+ 
+ 
+diff --git a/tools/autotile/tests/test_autotile.py b/tools/autotile/tests/test_autotile.py
+index 0307727..eddf792 100644
+--- a/tools/autotile/tests/test_autotile.py
++++ b/tools/autotile/tests/test_autotile.py
+@@ -1,304 +1,802 @@
+-from __future__ import annotations
+-
+-import copy
+-import json
+-import math
+-import os
+-from pathlib import Path
+-import re
+-import subprocess
+-
+-import pytest
+-
+-from tools.autotile.bench import generate_kws_bench
+-from tools.autotile.codegen import (generate_api_header, generate_expected_header, generate_model_c,
+-                                    generate_weights_header, weight_arrays)
+-from tools.autotile.gate import selftest as gate_selftest, validate_archive
+-from tools.autotile.ir import CompileError, graph_from_dict
+-from tools.autotile.parser import (load_model, model_from_dict, model_to_dict,
+-                                   parse_c_arrays)
+-from tools.autotile.reference import forward, requant, validate_model_reference
+-from tools.autotile.regalloc import AllocationError, VReg, VecOp, allocate
+-from tools.autotile.search import TileConfig, candidates_for, search
+-
+-ROOT = Path(__file__).resolve().parents[3]
+-
+-
+-def tiny_graph(kind="conv2d", kernel=(3, 3)):
+-    if kind == "conv2d":
+-        return dict(name="tiny", input_name="x", input_shape=[5, 5, 3], layers=[
+-            dict(name="conv", kind="conv2d", input_name="x", output_name="y",
+-                 input_shape=[5, 5, 3], output_shape=[5, 5, 4], kernel=list(kernel),
+-                 stride=[1, 1], padding="SAME", weights=[(i % 7) - 3 for i in range(4 * kernel[0] * kernel[1] * 3)],
+-                 bias=[1, -1, 2, 0], multiplier=[1 << 29, -(1 << 29), 1 << 28, 1 << 30],
+-                 shift=3, zero_point=-2)])
+-    return dict(name="tiny1d", input_name="x", input_shape=[7, 3], layers=[
+-        dict(name="conv", kind="conv1d", input_name="x", output_name="y",
+-             input_shape=[7, 3], output_shape=[7, 4], kernel=[3], stride=[1], padding="SAME",
+-             weights=[(i % 7) - 3 for i in range(4 * 3 * 3)], bias=[1, -1, 2, 0],
+-             multiplier=[1 << 29, -(1 << 29), 1 << 28, 1 << 30], shift=3, zero_point=-2)])
+-
+-
+-def test_project_cifar_json_binds_real_header_and_python_reference():
+-    model = load_model(ROOT / "results/bench/cifar10_int8.json", ROOT)
+-    assert model.graph.name == "cifar10_int8"
+-    assert model.source["format"] == "project-cifar-json+header"
+-    assert model.source["header_sha256"]
+-    assert len(model.test_inputs) == 24
+-    assert len(model.graph.layers[0].weights) == 16 * 9 * 16
+-    result = validate_model_reference(model)
+-    assert result["bit_exact_with_exporter_logits"]
+-    assert len(result["per_layer"]["l1"]) == 24 * 6 * 6 * 16
+-
+-
+-def test_header_parser_locates_declared_length_failure():
+-    text = "static const int8_t bad[3] = {1, 2};"
+-    with pytest.raises(CompileError, match="sidecar.h:bad.*declared"):
+-        parse_c_arrays(text, "sidecar.h")
+-
+-
+-def test_missing_cifar_sidecar_does_not_fallback(tmp_path):
+-    path = tmp_path / "cifar10_int8.json"
+-    path.write_text(json.dumps({"benchmark": "cifar10_int8: real", "weights_header": "missing.h"}))
+-    with pytest.raises(CompileError, match="missing.h.*missing"):
+-        load_model(path, tmp_path)
+-
+-
+-@pytest.mark.parametrize("patch,match", [
+-    ({"weights": [1]}, "weights: length"),
+-    ({"multiplier": [1]}, "multiplier: length"),
+-    ({"shift": 32}, "shift: 32 outside"),
+-    ({"zero_point": 128}, "zero_point: outside"),
+-    ({"kind": "conv3d"}, "unsupported"),
+-])
+-def test_strict_ir_negative_cases(patch, match):
+-    data = tiny_graph()
+-    data["layers"][0].update(patch)
+-    with pytest.raises(CompileError, match=match):
+-        graph_from_dict(data)
+-
+-
+-def test_output_shape_is_inferred_not_silently_accepted():
+-    data = tiny_graph()
+-    data["layers"][0]["output_shape"] = [4, 4, 4]
+-    with pytest.raises(CompileError, match="shape inference gives"):
+-        graph_from_dict(data)
+-
+-
+-def test_requant_matches_rtl_negative_arithmetic_shift():
+-    # hi=-7, rounding adds 2 -> -5; RTL arithmetic >>>2 = -2, not away-from-zero -1.
+-    assert requant(-15, 1 << 30, 2, 0) == -2
+-    assert requant(-10**9, 1 << 30, 1, 0) == -128
+-    assert requant(10**9, 1 << 30, 1, 0) == 127
+-
+-
+-def test_conv1d_reference_and_json_roundtrip():
+-    graph = graph_from_dict(tiny_graph("conv1d"))
+-    x = [((i * 11) % 31) - 15 for i in range(7 * 3)]
+-    y = forward(graph, x)
+-    assert len(y) == 7 * 4
+-    data = {"format": "epv-autotile-v1", "graph": json.loads(json.dumps({
+-        "name": graph.name, "input_name": graph.input_name, "input_shape": list(graph.input_shape),
+-        "layers": model_to_dict(load_model(ROOT / "tools/autotile/models/kws.json", ROOT))["graph"]["layers"][:1]
+-    }))}
+-    # The project's KWS fixture is the round-trip source; it also covers SAME and channel tails.
+-    model = load_model(ROOT / "tools/autotile/models/kws.json", ROOT)
+-    restored = model_from_dict(model_to_dict(model))
+-    assert restored.graph.input_shape == (13, 3)
+-    assert forward(restored.graph, restored.test_inputs[0]) == forward(model.graph, model.test_inputs[0])
+-
+-
+-def test_kws_scalar_weights_are_declared_independently_of_packed_weights():
+-    model = load_model(ROOT / "tools/autotile/models/kws.json", ROOT)
+-    bench = generate_kws_bench(model)
+-    for layer in model.graph.layers:
+-        if layer.kind in ("conv1d", "fc"):
+-            symbol = f"at_kws_smoke_scalar_w_{layer.name}"
+-            assert f"static const int8_t {symbol}[{len(layer.weights)}]" in bench
+-            assert bench.count(symbol) == 2  # one definition and one scalar-loop use
+-
+-
+-def test_search_covers_tiles_packing_reuse_and_tails():
+-    model = load_model(ROOT / "tools/autotile/models/kws.json", ROOT)
+-    result = search(model.graph)
+-    assert result["measured"] is False
+-    assert result["candidate_count"] > 100
+-    configs = [row["config"] for layer in result["layers"] for row in layer["candidates"]]
+-    assert {c["packing"] for c in configs} == {"pixel_major", "channel_major"}
+-    assert {c["loop_order"] for c in configs} == {"k_ic_oc", "oc_k_ic"}
+-    assert any(c["weight_reuse"] for c in configs)
+-    assert {c["output_tail"] for c in configs} >= {"vector", "scalar"}
+-    assert {"nhwc16", "oc4_ic4", "pixels4_channels4"} <= {c["lane_pack"] for c in configs}
+-    assert all(layer["pareto_ids"] for layer in result["layers"])
+-    assert all("NOT_CYCLES" in row["cost_basis"] for layer in result["layers"] for row in layer["candidates"])
+-
+-
+-def test_regalloc_spills_reloads_and_honours_fixed_registers():
+-    a, b, c, d = VReg("a", 0), VReg("b", 1), VReg("c"), VReg("d")
+-    ops = [VecOp("def {a};", (a,)), VecOp("def {b};", (b,)), VecOp("def {c};", (c,)),
+-           VecOp("def {d};", (d,)), VecOp("use {a} {b};", uses=(a, b))]
+-    result = allocate(ops, nregs=2, spill_base="at_spill")
+-    assert result.spills >= 1 and result.reloads >= 1
+-    assert result.assignments["a"] == 0 and result.assignments["b"] == 1
+-    assert result.slots >= 1
+-    assert any("epv_svb" in line for line in result.lines)
+-    assert any("epv_lvb" in line and "at_spill" in line for line in result.lines)
+-
+-
+-def test_regalloc_in_place_fixed_and_pressure_failure():
+-    a = VReg("a", 0)
+-    result = allocate([VecOp("def {a};", (a,)), VecOp("inplace {a};", (a,), (a,))], 2)
+-    assert "inplace 0;" in result.lines
+-    x, y, z = VReg("x", 0), VReg("y", 1), VReg("z")
+-    with pytest.raises(AllocationError):
+-        allocate([VecOp("def {x};", (x,)), VecOp("def {y};", (y,)), VecOp("def {z};", (z,)),
+-                  VecOp("three {x} {y} {z};", uses=(x, y, z))], 2)
+-
+-
+-def test_generated_c_has_only_literal_vregs_and_tail_buffers():
+-    model = load_model(ROOT / "tools/autotile/models/kws.json", ROOT)
+-    result = search(model.graph)
+-    plan = {name: TileConfig(**cfg) for name, cfg in result["selected"].items()}
+-    arrays = weight_arrays(model.graph, plan)
+-    assert len(arrays["fc"]["weights"]) == 3 * 32
+-    assert arrays["fc"]["weights"][19] == model.graph.layers[-1].weights[19]
+-    text, report = generate_model_c(model.graph, plan, arrays, "weights.h")
+-    assert not re.search(r"\{[a-z]+_\d+\}", text)
+-    assert "__asm__" not in text and "asm(" not in text
+-    assert "EPV_SVB_BUF" in text and "EPV_SVB_HAS_TAIL" in text
+-    for match in re.finditer(r"epv_(?:lvb|svb|vreq4|vrelu8|vmax8|vdot8|vmac4)\((\d)", text):
+-        assert 0 <= int(match.group(1)) <= 7
+-    assert all(row["spills"] >= 0 for row in report.values())
+-    header = generate_api_header(model.graph)
+-    assert "at_kws_smoke_forward" in header and "caller" in header
+-
+-
+-def test_oc4_weight_repacking_is_real_not_a_label(tmp_path):
+-    data = tiny_graph("conv1d")
+-    graph = graph_from_dict(data)
+-    cfg = TileConfig(lane_pack="oc4_ic4", oc_tile=4, spatial_tile=1)
+-    arrays = weight_arrays(graph, {graph.layers[0].name: cfg})
+-    packed = arrays["conv"]["weights"]
+-    assert len(packed) == 1 * 3 * 1 * 16
+-    # oc=1, k=0, ic=1 maps to oc-within-group 1, channel-within-group 1.
+-    index = (0 * 3 + 0) * 16 + 4 + 1
+-    assert packed[index] == graph.layers[0].weights[1 * 9 + 1]
+-
+-
+-def test_independent_gate_injections_bite(capsys):
+-    assert gate_selftest() == 0
+-    assert "failed=0" in capsys.readouterr().out
+-
+-
+-MOCK_EPV_H = r'''
+-#ifndef MOCK_EPV_H
+-#define MOCK_EPV_H
+-#include <stdint.h>
+-#include <string.h>
+-#define EPV_SVB_TAIL 16
+-#define EPV_SVB_HAS_TAIL(name,n) _Static_assert(sizeof(name)>=(n)+16,"tail");
+-#define EPV_SVB_BUF(name,n) int8_t name[(n)+16]; EPV_SVB_HAS_TAIL(name,n)
+-#define VCFG_S(s) (s)
+-#define VCFG_RND 0x10000
+-#define VCFG_RB(rb) (((rb)&255)<<8)
+-static uint8_t mock_v[8][16];
+-static int mock_shift, mock_rb;
+-static inline void mock_cfg(int c) { mock_shift=c&31; mock_rb=(c>>8)&255; if(mock_rb>=128) mock_rb-=256; }
+-static inline void epv_cfg(int c) { mock_cfg(c); }
+-static inline int32_t mock_i32(const uint8_t *p) { int32_t v; memcpy(&v,p,4); return v; }
+-static inline void mock_put_i32(uint8_t *p,int32_t v) { memcpy(p,&v,4); }
+-static inline void epv_lvb(int vd,uint32_t off,uintptr_t addr) { memcpy(mock_v[vd],(const void *)(addr+off),16); }
+-static inline void epv_svb(int vs,uint32_t off,uintptr_t addr) { memcpy((void *)(uintptr_t)(addr+off),mock_v[vs],16); }
+-static inline void epv_mvx(int vd,uint32_t v) { for(int j=0;j<4;++j) memcpy(mock_v[vd]+4*j,&v,4); }
+-static inline void mock_dot(int32_t *rd,int a,int b) { int32_t v=0; for(int j=0;j<16;++j) v+=(int32_t)(int8_t)mock_v[a][j]*(int8_t)mock_v[b][j]; *rd=v; }
+-#define epv_vdot8(rd,a,b) mock_dot(&(rd),a,b)
+-static inline void epv_vmac4(int d,int a,int b) { for(int j=0;j<4;++j) { int32_t v=mock_i32(mock_v[d]+4*j); for(int m=0;m<4;++m) v+=(int32_t)(int8_t)mock_v[a][4*j+m]*(int8_t)mock_v[b][4*j+m]; mock_put_i32(mock_v[d]+4*j,v); } }
+-static inline void epv_vreq4(int d,int a,int b) { for(int j=0;j<4;++j) { int64_t t=((int64_t)mock_i32(mock_v[a]+4*j)*(int64_t)mock_i32(mock_v[b]+4*j)+(1LL<<30))>>31; if(mock_shift) t+=1LL<<(mock_shift-1); t>>=mock_shift; t+=mock_rb; mock_v[d][j]=(uint8_t)(int8_t)(t>127?127:(t< -128?-128:t)); } }
+-static inline void epv_vrelu8(int d,int a) { for(int j=0;j<16;++j) { int v=(int8_t)mock_v[a][j]; mock_v[d][j]=(uint8_t)(v>0?v:0); } }
+-static inline void epv_vmax8(int d,int a,int b) { for(int j=0;j<16;++j) { int x=(int8_t)mock_v[a][j],y=(int8_t)mock_v[b][j]; mock_v[d][j]=(uint8_t)(x>y?x:y); } }
+-#endif
+-'''
+-
+-
+-def native_generated_check(tmp_path, model, mutate=False):
+-    """Compile generated C against a byte-lane EPV model; require full Python bytes."""
+-    import shutil
+-    compiler = shutil.which("gcc")
+-    if compiler is None and Path(r"E:\msys64\ucrt64\bin\gcc.exe").is_file():
+-        compiler = r"E:\msys64\ucrt64\bin\gcc.exe"
+-    assert compiler, "native GCC required for generated-code negative tests"
+-    graph = model.graph
+-    doc = search(graph)
+-    plan = {name: TileConfig(**cfg) for name, cfg in doc["selected"].items()}
+-    reference = validate_model_reference(model)
+-    if mutate:
+-        graph.layers[-1].bias[0] += 4096
+-    arrays = weight_arrays(graph, plan)
+-    prefix = graph.name
+-    model_c, _ = generate_model_c(graph, plan, arrays, "weights.h")
+-    (tmp_path / "epv32_hw.h").write_text(MOCK_EPV_H, encoding="utf-8")
+-    (tmp_path / "weights.h").write_text(generate_weights_header(graph, plan, arrays), encoding="utf-8")
+-    (tmp_path / "expected.h").write_text(generate_expected_header(graph, reference, model.test_inputs), encoding="utf-8")
+-    # Host pointers may exceed 32 bits (notably stack buffers).  Widen only the
+-    # test copy's address casts; generated RISC-V source remains byte-identical.
+-    native_c = model_c.replace("(uint32_t)(uintptr_t)", "(uintptr_t)")
+-    (tmp_path / "model.c").write_text(native_c, encoding="utf-8")
+-    checks = []
+-    for layer in graph.layers:
+-        n = math.prod(layer.output_shape)
+-        name = layer.output_name
+-        checks.append(f'{{ int nbad=0; for(int i=0;i<{n};++i) nbad += at_{prefix}_{name}[i] != (at_{prefix}_py_{name}+s*{n})[i]; bad+=nbad; printf("LAYER {name} %d\\n",nbad); }}')
+-    checks.append(f'for(int i=0;i<{math.prod(graph.output_shape)};++i) bad += output[i] != (at_{prefix}_py_logits+s*{math.prod(graph.output_shape)})[i];')
+-    harness = f'''#include <stdio.h>
+-#include "model.c"
+-#include "expected.h"
+-int main(void) {{ int bad=0; int8_t output[{math.prod(graph.output_shape)}];
+-for(int s=0;s<{len(model.test_inputs)};++s) {{ at_{prefix}_forward(at_{prefix}_test_inputs+s*{math.prod(graph.input_shape)},output);
+-{os.linesep.join(checks)} }}
+-printf("BAD %d\\n",bad); return 0; }}
+-'''
+-    (tmp_path / "check.c").write_text(harness, encoding="utf-8")
+-    exe = tmp_path / "check.exe"
+-    env = dict(os.environ)
+-    env["PATH"] = str(Path(compiler).parent) + os.pathsep + env.get("PATH", "")
+-    proc = subprocess.run([compiler, "-std=gnu11", "-O0", "-no-pie", "-Wl,--image-base=0x400000", "-I", str(tmp_path),
+-                           str(tmp_path / "check.c"), "-o", str(exe)], capture_output=True, text=True, timeout=120, env=env)
+-    assert proc.returncode == 0, proc.stderr
+-    proc = subprocess.run([str(exe)], capture_output=True, text=True, timeout=120, env=env)
+-    assert proc.returncode == 0, proc.stderr
+-    match = re.search(r"BAD (\d+)", proc.stdout)
+-    assert match, proc.stdout
+-    return int(match.group(1)), model_c
+-
+-
+-def test_native_generated_cifar_vmac16_and_corruption_negative(tmp_path):
+-    model = load_model(ROOT / "results/bench/cifar10_int8.json", ROOT)
+-    bad, text = native_generated_check(tmp_path, model)
+-    assert bad == 0
+-    conv1 = text[text.index("static void at_cifar10_int8_op_conv1"):text.index("static void at_cifar10_int8_op_relu1")]
+-    assert "epv_vmac4(4, 0, 1)" in conv1 and "int32_t dot" not in conv1
+-    bad, _ = native_generated_check(tmp_path, model, mutate=True)
+-    assert bad > 0, "corrupted weights must fail full-byte comparison"
+-
+-
+-def test_native_generated_kws_tails_and_corruption_negative(tmp_path):
+-    from tools.autotile.bench import generate_kws_bench
+-    model = load_model(ROOT / "tools/autotile/models/kws.json", ROOT)
+-    bad, text = native_generated_check(tmp_path, model)
+-    assert bad == 0
+-    # Conv1D and MaxPool must multiply output position by stride, including stride=2.
+-    assert "pos * 2 +" in text and "(p0 + pi) * 1 +" in text
+-    assert "ic0 + lane < 20" in text  # FC non-16B input tail
+-    bench = generate_kws_bench(model)
+-    assert "scalar_auto_mismatch+=(uint32_t)nbad" in bench
+-    assert "py_scalar_mismatch+=(uint32_t)nbad" in bench
+-    assert "py_auto_mismatch+=(uint32_t)nbad" in bench
+-    bad, _ = native_generated_check(tmp_path, model, mutate=True)
+-    assert bad > 0, "corrupted weights must fail full-byte comparison"
+-
+-
+-def test_unknown_json_format_fails_instead_of_onnx_fallback(tmp_path):
+-    path = tmp_path / "model.json"
+-    path.write_text(json.dumps({"nodes": [], "ir_version": 9}))
+-    with pytest.raises(CompileError, match="no ONNX/fallback"):
+-        load_model(path, tmp_path)
++from __future__ import annotations
++
++import copy
++import json
++import math
++import os
++from pathlib import Path
++import re
++import subprocess
++import sys
++
++import pytest
++
++from tools.autotile.bench import generate_kws_bench
++from tools.autotile.codegen import (generate_api_header, generate_broadcast_relu_c,
++                                    generate_expected_header, generate_model_c,
++                                    generate_weights_header, weight_arrays)
++from tools.autotile.gate import selftest as gate_selftest, validate_archive
++from tools.autotile.ir import CompileError, graph_from_dict
++from tools.autotile.parser import (load_model, model_from_dict, model_to_dict,
++                                   parse_c_arrays)
++from tools.autotile.reference import forward, requant, validate_model_reference
++from tools.autotile.regalloc import AllocationError, VReg, VecOp, allocate
++from tools.autotile.search import TileConfig, candidates_for, search
++
++ROOT = Path(__file__).resolve().parents[3]
++
++
++def test_trained_keyword_depthwise_packing_and_edge_frames(tmp_path):
++    import numpy as np
++
++    from tools.autotile.codegen import LayerEmitter
++    from tools.autotile.kws import depthwise_graph
++    from tools.autotile.reference import evaluate_layer
++    from tools.kws_model import forward_int8
++
++    bundle = ROOT / "results/bench/kws/wuzhen_50487971_pool2"
++    subprocess.run([sys.executable, str(ROOT / "tools/train_kws.py"), "export", "--bundle",
++                    str(bundle), "--out", str(tmp_path)], check=True, capture_output=True)
++    with np.load(bundle / "quantized.npz") as data:
++        quantized = dict(data)
++    metadata = json.loads((bundle / "quant.json").read_text(encoding="utf-8"))
++    for name in ("conv1", "dw1", "pw1", "dw2", "pw2", "fc"):
++        quantized[name + "_shift"] = metadata[name + "_shift"]
++        quantized[name + "_multiplier"] = np.asarray(metadata[name + "_m"], dtype=np.int32)
++    _, expected = forward_int8(quantized["features"], quantized)
++    graph = depthwise_graph(tmp_path)
++    plan = {name: TileConfig(**cfg) for name, cfg in search(graph)["selected"].items()}
++    arrays = weight_arrays(graph, plan)
++    for layer, input_name in zip(graph.layers, ("conv1", "pw1")):
++        packed = np.asarray(arrays[layer.name]["weights"]).reshape(4, 3, 4, 4)
++        diagonal = np.diagonal(packed, axis1=2, axis2=3)
++        assert np.count_nonzero(packed) == np.count_nonzero(diagonal)
++        assert diagonal.transpose(0, 2, 1).ravel().tolist() == layer.weights
++        _, report = LayerEmitter(graph, layer, plan[layer.name], arrays).emit(fuse_relu=True)
++        assert report["spills"] == 0
++        results = np.maximum(0, [evaluate_layer(layer, row.ravel().tolist()) for row in expected[input_name]])
++        results = results.reshape(expected[layer.name].shape)
++        np.testing.assert_array_equal(results[:, (0, -1)], expected[layer.name][:, (0, -1)])
++        np.testing.assert_array_equal(results, expected[layer.name])
++
++
++def tiny_graph(kind="conv2d", kernel=(3, 3)):
++    if kind == "conv2d":
++        return dict(name="tiny", input_name="x", input_shape=[5, 5, 3], layers=[
++            dict(name="conv", kind="conv2d", input_name="x", output_name="y",
++                 input_shape=[5, 5, 3], output_shape=[5, 5, 4], kernel=list(kernel),
++                 stride=[1, 1], padding="SAME", weights=[(i % 7) - 3 for i in range(4 * kernel[0] * kernel[1] * 3)],
++                 bias=[1, -1, 2, 0], multiplier=[1 << 29, -(1 << 29), 1 << 28, 1 << 30],
++                 shift=3, zero_point=-2)])
++    return dict(name="tiny1d", input_name="x", input_shape=[7, 3], layers=[
++        dict(name="conv", kind="conv1d", input_name="x", output_name="y",
++             input_shape=[7, 3], output_shape=[7, 4], kernel=[3], stride=[1], padding="SAME",
++             weights=[(i % 7) - 3 for i in range(4 * 3 * 3)], bias=[1, -1, 2, 0],
++             multiplier=[1 << 29, -(1 << 29), 1 << 28, 1 << 30], shift=3, zero_point=-2)])
++
++
++def test_project_cifar_json_binds_real_header_and_python_reference():
++    model = load_model(ROOT / "results/bench/cifar10_int8.json", ROOT)
++    assert model.graph.name == "cifar10_int8"
++    assert model.source["format"] == "project-cifar-json+header"
++    assert model.source["header_sha256"]
++    assert len(model.test_inputs) == 24
++    assert len(model.graph.layers[0].weights) == 16 * 9 * 16
++    result = validate_model_reference(model)
++    assert result["bit_exact_with_exporter_logits"]
++    assert len(result["per_layer"]["l1"]) == 24 * 6 * 6 * 16
++
++
++def test_header_parser_locates_declared_length_failure():
++    text = "static const int8_t bad[3] = {1, 2};"
++    with pytest.raises(CompileError, match="sidecar.h:bad.*declared"):
++        parse_c_arrays(text, "sidecar.h")
++
++
++def test_missing_cifar_sidecar_does_not_fallback(tmp_path):
++    path = tmp_path / "cifar10_int8.json"
++    path.write_text(json.dumps({"benchmark": "cifar10_int8: real", "weights_header": "missing.h"}))
++    with pytest.raises(CompileError, match="missing.h.*missing"):
++        load_model(path, tmp_path)
++
++
++@pytest.mark.parametrize("patch,match", [
++    ({"weights": [1]}, "weights: length"),
++    ({"multiplier": [1]}, "multiplier: length"),
++    ({"shift": 32}, "shift: 32 outside"),
++    ({"zero_point": 128}, "zero_point: outside"),
++    ({"kind": "conv3d"}, "unsupported"),
++])
++def test_strict_ir_negative_cases(patch, match):
++    data = tiny_graph()
++    data["layers"][0].update(patch)
++    with pytest.raises(CompileError, match=match):
++        graph_from_dict(data)
++
++
++def test_output_shape_is_inferred_not_silently_accepted():
++    data = tiny_graph()
++    data["layers"][0]["output_shape"] = [4, 4, 4]
++    with pytest.raises(CompileError, match="shape inference gives"):
++        graph_from_dict(data)
++
++
++def test_requant_matches_rtl_negative_arithmetic_shift():
++    # hi=-7, rounding adds 2 -> -5; RTL arithmetic >>>2 = -2, not away-from-zero -1.
++    assert requant(-15, 1 << 30, 2, 0) == -2
++    assert requant(-10**9, 1 << 30, 1, 0) == -128
++    assert requant(10**9, 1 << 30, 1, 0) == 127
++
++
++def test_conv1d_reference_and_json_roundtrip():
++    graph = graph_from_dict(tiny_graph("conv1d"))
++    x = [((i * 11) % 31) - 15 for i in range(7 * 3)]
++    y = forward(graph, x)
++    assert len(y) == 7 * 4
++    data = {"format": "epv-autotile-v1", "graph": json.loads(json.dumps({
++        "name": graph.name, "input_name": graph.input_name, "input_shape": list(graph.input_shape),
++        "layers": model_to_dict(load_model(ROOT / "tools/autotile/models/kws.json", ROOT))["graph"]["layers"][:1]
++    }))}
++    # The project's KWS fixture is the round-trip source; it also covers SAME and channel tails.
++    model = load_model(ROOT / "tools/autotile/models/kws.json", ROOT)
++    restored = model_from_dict(model_to_dict(model))
++    assert restored.graph.input_shape == (13, 3)
++    assert forward(restored.graph, restored.test_inputs[0]) == forward(model.graph, model.test_inputs[0])
++
++
++def test_kws_scalar_weights_are_declared_independently_of_packed_weights():
++    model = load_model(ROOT / "tools/autotile/models/kws.json", ROOT)
++    bench = generate_kws_bench(model)
++    for layer in model.graph.layers:
++        if layer.kind in ("conv1d", "fc"):
++            symbol = f"at_kws_smoke_scalar_w_{layer.name}"
++            assert f"static const int8_t {symbol}[{len(layer.weights)}]" in bench
++            assert bench.count(symbol) == 2  # one definition and one scalar-loop use
++
++
++def test_search_covers_tiles_packing_reuse_and_tails():
++    model = load_model(ROOT / "tools/autotile/models/kws.json", ROOT)
++    result = search(model.graph)
++    assert result["measured"] is False
++    assert result["candidate_count"] > 100
++    configs = [row["config"] for layer in result["layers"] for row in layer["candidates"]]
++    assert {c["packing"] for c in configs} == {"pixel_major", "channel_major"}
++    assert {c["loop_order"] for c in configs} == {"k_ic_oc", "oc_k_ic"}
++    assert any(c["weight_reuse"] for c in configs)
++    assert {c["output_tail"] for c in configs} >= {"vector", "scalar"}
++    assert {"nhwc16", "oc4_ic4", "pixels4_channels4"} <= {c["lane_pack"] for c in configs}
++    assert all(layer["pareto_ids"] for layer in result["layers"])
++    assert all("NOT_CYCLES" in row["cost_basis"] for layer in result["layers"] for row in layer["candidates"])
++
++
++def test_regalloc_spills_reloads_and_honours_fixed_registers():
++    a, b, c, d = VReg("a", 0), VReg("b", 1), VReg("c"), VReg("d")
++    ops = [VecOp("def {a};", (a,)), VecOp("def {b};", (b,)), VecOp("def {c};", (c,)),
++           VecOp("def {d};", (d,)), VecOp("use {a} {b};", uses=(a, b))]
++    result = allocate(ops, nregs=2, spill_base="at_spill")
++    assert result.spills >= 1 and result.reloads >= 1
++    assert result.assignments["a"] == 0 and result.assignments["b"] == 1
++    assert result.slots >= 1
++    assert any("epv_svb" in line for line in result.lines)
++    assert any("epv_lvb" in line and "at_spill" in line for line in result.lines)
++
++
++def test_regalloc_in_place_fixed_and_pressure_failure():
++    a = VReg("a", 0)
++    result = allocate([VecOp("def {a};", (a,)), VecOp("inplace {a};", (a,), (a,))], 2)
++    assert "inplace 0;" in result.lines
++    x, y, z = VReg("x", 0), VReg("y", 1), VReg("z")
++    with pytest.raises(AllocationError):
++        allocate([VecOp("def {x};", (x,)), VecOp("def {y};", (y,)), VecOp("def {z};", (z,)),
++                  VecOp("three {x} {y} {z};", uses=(x, y, z))], 2)
++
++
++def test_generated_c_has_only_literal_vregs_and_tail_buffers():
++    model = load_model(ROOT / "tools/autotile/models/kws.json", ROOT)
++    result = search(model.graph)
++    plan = {name: TileConfig(**cfg) for name, cfg in result["selected"].items()}
++    arrays = weight_arrays(model.graph, plan)
++    assert len(arrays["fc"]["weights"]) == 3 * 32
++    assert arrays["fc"]["weights"][19] == model.graph.layers[-1].weights[19]
++    text, report = generate_model_c(model.graph, plan, arrays, "weights.h")
++    assert not re.search(r"\{[a-z]+_\d+\}", text)
++    assert "__asm__" not in text and "asm(" not in text
++    assert "EPV_SVB_BUF" in text and "EPV_SVB_HAS_TAIL" in text
++    for match in re.finditer(r"epv_(?:lvb|svb|vreq4|vrelu8|vmax8|vdot8|vmac4)\((\d)", text):
++        assert 0 <= int(match.group(1)) <= 7
++    assert all(row["spills"] >= 0 for row in report.values())
++    header = generate_api_header(model.graph)
++    assert "at_kws_smoke_forward" in header and "caller" in header
++
++
++def test_oc4_weight_repacking_is_real_not_a_label(tmp_path):
++    data = tiny_graph("conv1d")
++    graph = graph_from_dict(data)
++    cfg = TileConfig(lane_pack="oc4_ic4", oc_tile=4, spatial_tile=1)
++    arrays = weight_arrays(graph, {graph.layers[0].name: cfg})
++    packed = arrays["conv"]["weights"]
++    assert len(packed) == 1 * 3 * 1 * 16
++    # oc=1, k=0, ic=1 maps to oc-within-group 1, channel-within-group 1.
++    index = (0 * 3 + 0) * 16 + 4 + 1
++    assert packed[index] == graph.layers[0].weights[1 * 9 + 1]
++
++
++def test_independent_gate_injections_bite(capsys):
++    assert gate_selftest() == 0
++    assert "failed=0" in capsys.readouterr().out
++
++
++MOCK_EPV_H = r'''
++#ifndef MOCK_EPV_H
++#define MOCK_EPV_H
++#include <stdint.h>
++#include <string.h>
++#define EPV_SVB_TAIL 16
++#define EPV_SVB_HAS_TAIL(name,n) _Static_assert(sizeof(name)>=(n)+16,"tail");
++#define EPV_SVB_BUF(name,n) int8_t name[(n)+16]; EPV_SVB_HAS_TAIL(name,n)
++#define VCFG_S(s) (s)
++#define VCFG_RND 0x10000
++#define VCFG_RB(rb) (((rb)&255)<<8)
++static uint8_t mock_v[8][16];
++static int mock_shift, mock_rb;
++static inline void mock_cfg(int c) { mock_shift=c&31; mock_rb=(c>>8)&255; if(mock_rb>=128) mock_rb-=256; }
++static inline void epv_cfg(int c) { mock_cfg(c); }
++static inline int32_t mock_i32(const uint8_t *p) { int32_t v; memcpy(&v,p,4); return v; }
++static inline void mock_put_i32(uint8_t *p,int32_t v) { memcpy(p,&v,4); }
++static inline void epv_lvb(int vd,uint32_t off,uintptr_t addr) { memcpy(mock_v[vd],(const void *)(addr+off),16); }
++static inline void epv_svb(int vs,uint32_t off,uintptr_t addr) { memcpy((void *)(uintptr_t)(addr+off),mock_v[vs],16); }
++static inline void epv_mvx(int vd,uint32_t v) { for(int j=0;j<4;++j) memcpy(mock_v[vd]+4*j,&v,4); }
++#define epv_xmv(rd,vs) memcpy(&(rd),mock_v[vs],4)
++static inline void mock_dot(int32_t *rd,int a,int b) { int32_t v=0; for(int j=0;j<16;++j) v+=(int32_t)(int8_t)mock_v[a][j]*(int8_t)mock_v[b][j]; *rd=v; }
++#define epv_vdot8(rd,a,b) mock_dot(&(rd),a,b)
++static inline void epv_vmac4(int d,int a,int b) { for(int j=0;j<4;++j) { int32_t v=mock_i32(mock_v[d]+4*j); for(int m=0;m<4;++m) v+=(int32_t)(int8_t)mock_v[a][4*j+m]*(int8_t)mock_v[b][4*j+m]; mock_put_i32(mock_v[d]+4*j,v); } }
++static inline void epv_vreq4(int d,int a,int b) { for(int j=0;j<4;++j) { int64_t t=((int64_t)mock_i32(mock_v[a]+4*j)*(int64_t)mock_i32(mock_v[b]+4*j)+(1LL<<30))>>31; if(mock_shift) t+=1LL<<(mock_shift-1); t>>=mock_shift; t+=mock_rb; mock_v[d][j]=(uint8_t)(int8_t)(t>127?127:(t< -128?-128:t)); } }
++static inline void epv_vrelu8(int d,int a) { for(int j=0;j<16;++j) { int v=(int8_t)mock_v[a][j]; mock_v[d][j]=(uint8_t)(v>0?v:0); } }
++static inline void epv_vmax8(int d,int a,int b) { for(int j=0;j<16;++j) { int x=(int8_t)mock_v[a][j],y=(int8_t)mock_v[b][j]; mock_v[d][j]=(uint8_t)(x>y?x:y); } }
++#endif
++'''
++
++
++def run_native_check(tmp_path, harness):
++    import shutil
++    compiler = shutil.which("gcc")
++    if compiler is None and Path(r"E:\msys64\ucrt64\bin\gcc.exe").is_file():
++        compiler = r"E:\msys64\ucrt64\bin\gcc.exe"
++    assert compiler, "native GCC required for generated-code negative tests"
++    (tmp_path / "check.c").write_text(harness, encoding="utf-8")
++    exe = tmp_path / "check.exe"
++    env = dict(os.environ)
++    env["PATH"] = str(Path(compiler).parent) + os.pathsep + env.get("PATH", "")
++    proc = subprocess.run([compiler, "-std=gnu11", "-O0", "-no-pie", "-Wl,--image-base=0x400000", "-I", str(tmp_path),
++                           str(tmp_path / "check.c"), "-o", str(exe)], capture_output=True, text=True, timeout=120, env=env)
++    assert proc.returncode == 0, proc.stderr
++    return subprocess.run([str(exe)], capture_output=True, text=True, timeout=120, env=env)
++
++
++def native_generated_check(tmp_path, model, mutate=False, plan=None):
++    """Compile generated C against a byte-lane EPV model; require full Python bytes."""
++    graph = model.graph
++    if plan is None:
++        doc = search(graph)
++        plan = {name: TileConfig(**cfg) for name, cfg in doc["selected"].items()}
++    reference = validate_model_reference(model)
++    if mutate:
++        graph.layers[-1].bias[0] += 4096
++    arrays = weight_arrays(graph, plan)
++    prefix = graph.name
++    model_c, _ = generate_model_c(graph, plan, arrays, "weights.h")
++    (tmp_path / "epv32_hw.h").write_text(MOCK_EPV_H, encoding="utf-8")
++    (tmp_path / "weights.h").write_text(generate_weights_header(graph, plan, arrays), encoding="utf-8")
++    (tmp_path / "expected.h").write_text(generate_expected_header(graph, reference, model.test_inputs), encoding="utf-8")
++    # Host pointers may exceed 32 bits (notably stack buffers).  Widen only the
++    # test copy's address casts; generated RISC-V source remains byte-identical.
++    native_c = model_c.replace("(uint32_t)(uintptr_t)", "(uintptr_t)")
++    (tmp_path / "model.c").write_text(native_c, encoding="utf-8")
++    checks = []
++    for layer in graph.layers:
++        n = math.prod(layer.output_shape)
++        name = layer.output_name
++        checks.append(f'{{ int nbad=0; for(int i=0;i<{n};++i) nbad += at_{prefix}_{name}[i] != (at_{prefix}_py_{name}+s*{n})[i]; bad+=nbad; printf("LAYER {name} %d\\n",nbad); }}')
++    checks.append(f'for(int i=0;i<{math.prod(graph.output_shape)};++i) bad += output[i] != (at_{prefix}_py_{graph.output_name}+s*{math.prod(graph.output_shape)})[i];')
++    harness = f'''#include <stdio.h>
++#include "model.c"
++#include "expected.h"
++int main(void) {{ int bad=0; int8_t output[{math.prod(graph.output_shape)}];
++for(int s=0;s<{len(model.test_inputs)};++s) {{ at_{prefix}_forward(at_{prefix}_test_inputs+s*{math.prod(graph.input_shape)},output);
++{os.linesep.join(checks)} }}
++printf("BAD %d\\n",bad); return 0; }}
++'''
++    proc = run_native_check(tmp_path, harness)
++    assert proc.returncode == 0, proc.stderr
++    match = re.search(r"BAD (\d+)", proc.stdout)
++    assert match, proc.stdout
++    return int(match.group(1)), model_c
++
++
++def test_optional_conv1_wide_tile_is_opt_in_and_pins_long_lived_registers():
++    from dataclasses import replace
++    from tools.autotile.codegen import LayerEmitter
++
++    model = load_model(ROOT / "results/bench/cifar10x10_20261204/cifar_int8.h", ROOT)
++    graph = model.graph
++    first = graph.layers[0]
++    compact = replace(first, input_shape=(10, 10, 3), weights=[
++        value for start in range(0, len(first.weights), 16) for value in first.weights[start:start + 3]])
++    compact_graph = replace(graph, input_shape=(10, 10, 3), layers=[compact, *graph.layers[1:]])
++    plan = {name: TileConfig(**cfg) for name, cfg in search(compact_graph)["selected"].items()}
++    arrays = weight_arrays(compact_graph, plan)
++    common = dict(prepack_rgb=True, rowwise_conv2=True, unroll_conv2=True,
++                  convolution="auto", wide_conv2_tile="four-rows", fuse_conv2_requant_relu=True)
++    selections = {}
++    default = generate_broadcast_relu_c(compact_graph, plan, arrays, "weights.h", selections=selections, **common)
++    candidate = generate_broadcast_relu_c(compact_graph, plan, arrays, "weights.h",
++                                          selections=selections, conv1_wide_tile=(4, 3), **common)
++    assert selections["conv1"] == "wide_rgb-4x3-opt-in"
++    assert default != candidate
++    conv1 = candidate[candidate.index("static void at_cifar10_int8_op_conv1"):
++                      candidate.index("static void at_cifar10_int8_op_conv2")]
++    assert "epv_lvb(14," in conv1 and "epv_lvb(15," in conv1
++    assert "epv_vmac4s(11," in conv1
++    assert "epv_svb(" not in conv1, [line for line in conv1.splitlines() if "epv_svb(" in line]
++    candidate4x4 = generate_broadcast_relu_c(compact_graph, plan, arrays, "weights.h",
++                                             selections=selections, conv1_wide_tile=(4, 4), **common)
++    assert selections["conv1"] == "wide_rgb-4x4-opt-in"
++    conv1_4x4 = candidate4x4[candidate4x4.index("static void at_cifar10_int8_op_conv1"):
++                            candidate4x4.index("static void at_cifar10_int8_op_conv2")]
++    assert "epv_lvb(18," in conv1_4x4 and "epv_lvb(19," in conv1_4x4
++    assert "epv_vmac4s(15," in conv1_4x4
++    assert "epv_svb(" not in conv1_4x4
++    body, report = LayerEmitter(compact_graph, compact, plan["conv1"], arrays).emit(
++        fuse_relu=True, prepack_rgb=True, conv1_wide_tile=(4, 3))
++    assert report["spills"] == report["reloads"] == 0
++    assert max(report["fixed_assignments"].values()) == 15
++    body, report = LayerEmitter(compact_graph, compact, plan["conv1"], arrays).emit(
++        fuse_relu=True, prepack_rgb=True, conv1_wide_tile=(4, 4))
++    assert report["spills"] == report["reloads"] == 0
++    assert report["fixed_assignments"]["w_1"] == 18
++    assert report["fixed_assignments"]["m_2"] == 19
++    assert max(report["fixed_assignments"].values()) == 19
++    with pytest.raises(ValueError, match="two pinned registers"):
++        LayerEmitter(compact_graph, compact, plan["conv1"], arrays).emit(conv1_wide_tile=(5, 4))
++    with pytest.raises(ValueError, match="compact 10x10"):
++        LayerEmitter(graph, first, plan["conv1"], arrays).emit(conv1_wide_tile=(4, 3))
++
++
++def test_optional_conv2_6x2_tile_preserves_default_and_pins_twelve_accumulators():
++    import hashlib
++    from dataclasses import replace
++    from tools.autotile.codegen import LayerEmitter
++    from tools.autotile.ir import validate_graph
++
++    model = load_model(ROOT / "results/bench/cifar10x10_20261204/cifar_int8.h", ROOT)
++    graph = model.graph
++    first = graph.layers[0]
++    compact = replace(first, input_shape=(10, 10, 3), weights=[
++        value for start in range(0, len(first.weights), 16) for value in first.weights[start:start + 3]])
++    graph = validate_graph(replace(graph, input_shape=(10, 10, 3), layers=[compact, *graph.layers[1:]]))
++    plan = {name: TileConfig(**cfg) for name, cfg in search(graph)["selected"].items()}
++    arrays = weight_arrays(graph, plan)
++    common = dict(prepack_rgb=True, rowwise_conv2=True, unroll_conv2=True,
++                  convolution="auto", fuse_conv2_requant_relu=True)
++    selections = {}
++    default = generate_broadcast_relu_c(graph, plan, arrays, "weights.h",
++                                        selections=selections, wide_conv2_tile="four-rows", **common)
++    assert selections["conv2"] == "wide-four-rows"
++    candidate = generate_broadcast_relu_c(graph, plan, arrays, "weights.h",
++                                          selections=selections, wide_conv2_tile="6x2", **common)
++    assert selections["conv2"] == "wide-6x2"
++    assert candidate != default
++    conv2 = candidate[candidate.index("static void at_cifar10_int8_op_conv2"):]
++    assert "for (int y = 0; y < 6; y += 2) for (int x = 0; x < 6; x += 6)" in conv2
++    assert "epv_lvb(14," in conv2 and "epv_lvb(15," in conv2
++    assert "epv_vmac4s(11," in conv2
++    body, report = LayerEmitter(graph, graph.layers[2], plan["conv2"], arrays).emit(
++        fuse_relu=True, wide_tile=(6, 2), requant_relu=True)
++    assert report["spills"] == report["reloads"] == 0
++    assert max(report["fixed_assignments"].values()) == 15
++
++
++def test_optional_conv2_four_cols_tile_pins_twelve_accumulators():
++    from dataclasses import replace
++    from tools.autotile.codegen import LayerEmitter
++    from tools.autotile.ir import validate_graph
++
++    model = load_model(ROOT / "results/bench/image_cifar102_adaptation_20261205/vehicle_selected/cifar_int8.h", ROOT)
++    graph = model.graph
++    first = graph.layers[0]
++    compact = replace(first, input_shape=(12, 12, 3), weights=[
++        value for start in range(0, len(first.weights), 16) for value in first.weights[start:start + 3]])
++    graph = validate_graph(replace(graph, input_shape=(12, 12, 3), layers=[compact, *graph.layers[1:]]))
++    plan = {name: TileConfig(**cfg) for name, cfg in search(graph)["selected"].items()}
++    arrays = weight_arrays(graph, plan)
++    selections = {}
++    code = generate_broadcast_relu_c(
++        graph, plan, arrays, "weights.h", prepack_rgb=True, rowwise_conv2=True,
++        unroll_conv2=True, convolution="auto", wide_conv2_tile="four-cols",
++        fuse_conv2_requant_relu=True, selections=selections)
++    assert selections["conv2"] == "wide-four-cols"
++    conv2 = code[code.index("static void at_cifar10_int8_op_conv2"):]
++    assert "for (int y = 0; y < 6; y += 3) for (int x = 0; x < 8; x += 4)" in conv2
++    assert "for (int y = 6; y < 8; y += 2) for (int x = 0; x < 6; x += 6)" in conv2
++    assert "for (int x = 6; x < 8; x += 2)" in conv2
++    body, report = LayerEmitter(graph, graph.layers[2], plan["conv2"], arrays).emit(
++        fuse_relu=True, wide_tile=(4, 3), requant_relu=True)
++    assert report["spills"] == report["reloads"] == 0
++    assert max(report["fixed_assignments"].values()) == 15
++
++
++def test_optional_conv2_bias_reuse_pins_v12_and_preserves_default():
++    from dataclasses import replace
++    from tools.autotile.codegen import LayerEmitter
++    from tools.autotile.ir import validate_graph
++
++    model = load_model(ROOT / "results/bench/image_cifar102_adaptation_20261205/vehicle_selected/cifar_int8.h", ROOT)
++    graph = model.graph
++    first = graph.layers[0]
++    compact = replace(first, input_shape=(12, 12, 3), weights=[
++        value for start in range(0, len(first.weights), 16) for value in first.weights[start:start + 3]])
++    graph = validate_graph(replace(graph, input_shape=(12, 12, 3), layers=[compact, *graph.layers[1:]]))
++    plan = {name: TileConfig(**cfg) for name, cfg in search(graph)["selected"].items()}
++    arrays = weight_arrays(graph, plan)
++    common = dict(prepack_rgb=True, rowwise_conv2=True, unroll_conv2=True,
++                  convolution="auto", wide_conv2_tile="four-rows", fuse_conv2_requant_relu=True)
++    default = generate_broadcast_relu_c(graph, plan, arrays, "weights.h", **common)
++    selections = {}
++    candidate = generate_broadcast_relu_c(graph, plan, arrays, "weights.h", selections=selections,
++                                          reuse_wide_conv2_bias=True, **common)
++    assert selections["conv2"] == "wide-four-rows-bias-reuse"
++    assert candidate != default
++    conv2 = candidate[candidate.index("static void at_cifar10_int8_op_conv2"):]
++    assert conv2.count("epv_lvb(12, oc * 4, (uint32_t)(uintptr_t)at_cifar10_int8_b_conv2)") == 1
++    assert "epv_lvb(0, oc * 4, (uint32_t)(uintptr_t)at_cifar10_int8_b_conv2)" not in conv2
++    assert "epv_vmax8(0, 12, 12)" in conv2
++    body, report = LayerEmitter(graph, graph.layers[2], plan["conv2"], arrays).emit(
++        fuse_relu=True, wide_tile=(3, 4), requant_relu=True, reuse_wide_bias=True)
++    assert report["spills"] == report["reloads"] == 0
++    assert max(report["fixed_assignments"].values()) == 15
++
++
++def test_optional_conv2_four_by_four_uses_eighteen_registers_without_spills():
++    import hashlib
++    from dataclasses import replace
++    from tools.autotile.codegen import LayerEmitter
++    from tools.autotile.ir import validate_graph
++
++    model = load_model(ROOT / "results/bench/image_cifar102_adaptation_20261205/vehicle_selected/cifar_int8.h", ROOT)
++    graph = model.graph
++    first = graph.layers[0]
++    compact = replace(first, input_shape=(12, 12, 3), weights=[
++        value for start in range(0, len(first.weights), 16) for value in first.weights[start:start + 3]])
++    graph = validate_graph(replace(graph, input_shape=(12, 12, 3), layers=[compact, *graph.layers[1:]]))
++    plan = {name: TileConfig(**cfg) for name, cfg in search(graph)["selected"].items()}
++    arrays = weight_arrays(graph, plan)
++    common = dict(prepack_rgb=True, rowwise_conv2=True, unroll_conv2=True,
++                  convolution="auto", fuse_conv2_requant_relu=True)
++    selections = {}
++    default = generate_broadcast_relu_c(graph, plan, arrays, "weights.h", selections=selections,
++                                       wide_conv2_tile="four-rows", **common)
++    assert selections["conv2"] == "wide-four-rows"
++    candidate = generate_broadcast_relu_c(graph, plan, arrays, "weights.h", selections=selections,
++                                         wide_conv2_tile="4x4", **common)
++    assert selections["conv2"] == "wide-4x4"
++    assert candidate != default
++    conv2 = candidate[candidate.index("static void at_cifar10_int8_op_conv2"):]
++    assert "for (int y = 0; y < 8; y += 4) for (int x = 0; x < 8; x += 4)" in conv2
++    assert conv2.count("epv_lvb(16,") == 9 and conv2.count("epv_lvb(17,") == 1
++    assert conv2.count("epv_lvb(0, oc * 4, (uint32_t)(uintptr_t)at_cifar10_int8_b_conv2)") == 1
++    for acc in range(16):
++        assert f"epv_vmac4s({acc}," in conv2
++        assert f"epv_vreq4_relu({acc}, {acc}, 17)" in conv2
++    assert "at_spill" not in conv2 and "epv_svb(" not in conv2
++    body, report = LayerEmitter(graph, graph.layers[2], plan["conv2"], arrays).emit(
++        fuse_relu=True, wide_tile=(4, 4), requant_relu=True)
++    assert report["spills"] == report["reloads"] == 0
++    assert report["max_live"] == 18
++    assert {report["fixed_assignments"][f"acc_{index}"] for index in range(3, 19)} == set(range(16))
++    assert report["fixed_assignments"]["w_1"] == 16
++    assert report["fixed_assignments"]["m_2"] == 17
++    reused_body, reused = LayerEmitter(graph, graph.layers[2], plan["conv2"], arrays).emit(
++        fuse_relu=True, wide_tile=(4, 4), requant_relu=True, reuse_wide_bias=True)
++    assert reused["spills"] == reused["reloads"] == 0
++    assert reused["max_live"] == 18
++    assert reused["fixed_assignments"]["bias_1"] == 18
++    assert reused["fixed_assignments"]["w_2"] == 16
++    assert reused["fixed_assignments"]["m_3"] == 17
++    reused_code = generate_broadcast_relu_c(
++        graph, plan, arrays, "weights.h", selections=selections,
++        wide_conv2_tile="4x4", reuse_wide_conv2_bias=True, **common)
++    assert selections["conv2"] == "wide-4x4-bias-reuse"
++    reused_conv2 = reused_code[reused_code.index("static void at_cifar10_int8_op_conv2"):]
++    assert reused_conv2.count("epv_lvb(18, oc * 4, (uint32_t)(uintptr_t)at_cifar10_int8_b_conv2)") == 1
++    assert "epv_lvb(0, oc * 4, (uint32_t)(uintptr_t)at_cifar10_int8_b_conv2)" not in reused_conv2
++    assert "epv_vmax8(0, 18, 18)" in reused_conv2
++    assert "at_spill" not in reused_conv2 and "epv_svb(" not in reused_conv2
++
++
++def test_optional_conv2_six_by_three_uses_twenty_registers_without_spills():
++    from dataclasses import replace
++    from tools.autotile.codegen import LayerEmitter
++    from tools.autotile.ir import validate_graph
++
++    model = load_model(ROOT / "results/bench/cifar10x10_20261204/cifar_int8.h", ROOT)
++    graph = model.graph
++    first = graph.layers[0]
++    compact = replace(first, input_shape=(10, 10, 3), weights=[
++        value for start in range(0, len(first.weights), 16) for value in first.weights[start:start + 3]])
++    graph = validate_graph(replace(graph, input_shape=(10, 10, 3), layers=[compact, *graph.layers[1:]]))
++    plan = {name: TileConfig(**cfg) for name, cfg in search(graph)["selected"].items()}
++    arrays = weight_arrays(graph, plan)
++    common = dict(prepack_rgb=True, rowwise_conv2=True, unroll_conv2=True,
++                  convolution="auto", fuse_conv2_requant_relu=True)
++    selections = {}
++    default = generate_broadcast_relu_c(graph, plan, arrays, "weights.h", selections=selections,
++                                       wide_conv2_tile="four-rows", **common)
++    assert selections["conv2"] == "wide-four-rows"
++    candidate = generate_broadcast_relu_c(graph, plan, arrays, "weights.h", selections=selections,
++                                         wide_conv2_tile="6x3", **common)
++    assert selections["conv2"] == "wide-6x3"
++    assert candidate != default
++    conv2 = candidate[candidate.index("static void at_cifar10_int8_op_conv2"):]
++    assert "for (int y = 0; y < 6; y += 3) for (int x = 0; x < 6; x += 6)" in conv2
++    assert conv2.count("epv_lvb(18,") == 9 and conv2.count("epv_lvb(19,") == 1
++    assert conv2.count("epv_lvb(0, oc * 4, (uint32_t)(uintptr_t)at_cifar10_int8_b_conv2)") == 1
++    for acc in range(18):
++        assert f"epv_vmac4s({acc}," in conv2
++        assert f"epv_vreq4_relu({acc}, {acc}, 19)" in conv2
++    assert "at_spill" not in conv2 and "epv_svb(" not in conv2
++    body, report = LayerEmitter(graph, graph.layers[2], plan["conv2"], arrays).emit(
++        fuse_relu=True, wide_tile=(6, 3), requant_relu=True)
++    assert report["spills"] == report["reloads"] == 0
++    assert report["max_live"] == 20 and report["spill_slots"] == 0
++    assert {report["fixed_assignments"][f"acc_{index}"] for index in range(3, 21)} == set(range(18))
++    assert report["fixed_assignments"]["w_1"] == 18
++    assert report["fixed_assignments"]["m_2"] == 19
++    with pytest.raises(ValueError, match="three pinned registers"):
++        LayerEmitter(graph, graph.layers[2], plan["conv2"], arrays).emit(
++            fuse_relu=True, wide_tile=(6, 3), reuse_wide_bias=True)
++
++
++def test_optional_conv1_four_by_three_source_remains_byte_identical():
++    import hashlib
++    from dataclasses import replace
++    from tools.autotile.codegen import LayerEmitter
++
++    model = load_model(ROOT / "results/bench/cifar10x10_20261204/cifar_int8.h", ROOT)
++    graph = model.graph
++    first = graph.layers[0]
++    compact = replace(first, input_shape=(10, 10, 3), weights=[
++        value for start in range(0, len(first.weights), 16) for value in first.weights[start:start + 3]])
++    compact_graph = replace(graph, input_shape=(10, 10, 3), layers=[compact, *graph.layers[1:]])
++    plan = {name: TileConfig(**cfg) for name, cfg in search(compact_graph)["selected"].items()}
++    arrays = weight_arrays(compact_graph, plan)
++    selections = {}
++    code = generate_broadcast_relu_c(
++        compact_graph, plan, arrays, "autotile_cifar10_int8_weights.h", selections=selections,
++        prepack_rgb=True, rowwise_conv2=True, unroll_conv2=True, convolution="auto",
++        wide_conv2_tile="four-rows", fuse_conv2_requant_relu=True, conv1_wide_tile=(4, 3))
++    assert hashlib.sha256(code.encode("utf-8")).hexdigest() == \
++        "95e48f4778fc6003f52ec00da420ee3cf7561fd9bb72d43d2d38a0689c28e28b"
++    assert selections["conv1"] == "wide_rgb-4x3-opt-in"
++
++
++def test_legacy_three_by_four_conv2_source_remains_byte_identical():
++    import hashlib
++    from dataclasses import replace
++    from tools.autotile.ir import validate_graph
++
++    model = load_model(ROOT / "results/bench/image_cifar102_adaptation_20261205/vehicle_selected/cifar_int8.h", ROOT)
++    graph = model.graph
++    first = graph.layers[0]
++    compact = replace(first, input_shape=(12, 12, 3), weights=[
++        value for start in range(0, len(first.weights), 16) for value in first.weights[start:start + 3]])
++    graph = validate_graph(replace(graph, input_shape=(12, 12, 3), layers=[compact, *graph.layers[1:]]))
++    plan = {name: TileConfig(**cfg) for name, cfg in search(graph)["selected"].items()}
++    arrays = weight_arrays(graph, plan)
++    code = generate_broadcast_relu_c(
++        graph, plan, arrays, "autotile_cifar10_int8_weights.h", prepack_rgb=True,
++        rowwise_conv2=True, unroll_conv2=True, convolution="auto",
++        wide_conv2_tile="four-cols", fuse_conv2_requant_relu=True)
++    assert hashlib.sha256(code.encode("utf-8")).hexdigest() == \
++        "87beca44f0f4d2be1121965cc4d674c28f96a3562e2ffc927f56170e17150563"
++
++
++def test_twelve_pixel_four_rows_default_is_byte_identical():
++    import hashlib
++    from dataclasses import replace
++    from tools.autotile.ir import validate_graph
++
++    model = load_model(ROOT / "results/bench/image_cifar102_adaptation_20261205/vehicle_selected/cifar_int8.h", ROOT)
++    graph = model.graph
++    first = graph.layers[0]
++    compact = replace(first, input_shape=(12, 12, 3), weights=[
++        value for start in range(0, len(first.weights), 16) for value in first.weights[start:start + 3]])
++    graph = validate_graph(replace(graph, input_shape=(12, 12, 3), layers=[compact, *graph.layers[1:]]))
++    plan = {name: TileConfig(**cfg) for name, cfg in search(graph)["selected"].items()}
++    arrays = weight_arrays(graph, plan)
++    code = generate_broadcast_relu_c(
++        graph, plan, arrays, "autotile_cifar10_int8_weights.h", prepack_rgb=True, rowwise_conv2=True,
++        unroll_conv2=True, convolution="auto", wide_conv2_tile="four-rows",
++        fuse_conv2_requant_relu=True)
++    assert hashlib.sha256(code.encode("utf-8")).hexdigest() == \
++        "73bdab59f7dc49ca6b95a143fe8f1b7b6db634ca745d0eebd050be1a837abf0e"
++
++
++def test_native_generated_cifar_vmac16_and_corruption_negative(tmp_path):
++    model = load_model(ROOT / "results/bench/cifar10_int8.json", ROOT)
++    bad, text = native_generated_check(tmp_path, model)
++    assert bad == 0
++    conv1 = text[text.index("static void at_cifar10_int8_op_conv1"):text.index("static void at_cifar10_int8_op_relu1")]
++    assert "epv_vmac4(4, 0, 1)" in conv1 and "int32_t dot" not in conv1
++    bad, _ = native_generated_check(tmp_path, model, mutate=True)
++    assert bad > 0, "corrupted weights must fail full-byte comparison"
++
++
++def test_native_generated_kws_tails_and_corruption_negative(tmp_path):
++    from tools.autotile.bench import generate_kws_bench
++    model = load_model(ROOT / "tools/autotile/models/kws.json", ROOT)
++    bad, text = native_generated_check(tmp_path, model)
++    assert bad == 0
++    # Conv1D and MaxPool must multiply output position by stride, including stride=2.
++    assert "pos * 2 +" in text and "(p0 + pi) * 1 +" in text
++    assert "ic0 + lane < 20" in text  # FC non-16B input tail
++    bench = generate_kws_bench(model)
++    assert "scalar_auto_mismatch+=(uint32_t)nbad" in bench
++    assert "py_scalar_mismatch+=(uint32_t)nbad" in bench
++    assert "py_auto_mismatch+=(uint32_t)nbad" in bench
++    bad, _ = native_generated_check(tmp_path, model, mutate=True)
++    assert bad > 0, "corrupted weights must fail full-byte comparison"
++
++
++def test_kws_four_channel_convolutions_and_classifier(tmp_path):
++    model = load_model(ROOT / "tools/autotile/models/kws.json", ROOT)
++    selected = search(model.graph)["selected"]
++    plan = {name: TileConfig(**cfg) for name, cfg in selected.items()}
++    for layer in model.graph.layers:
++        if layer.kind in ("conv1d", "fc"):
++            plan[layer.name] = TileConfig(lane_pack="oc4_ic4", packing="channel_major")
++    bad, _ = native_generated_check(tmp_path, model, plan=plan)
++    assert bad == 0
++
++
++@pytest.mark.parametrize("cin", [4, 5])
++def test_generated_depthwise_uses_declared_input(tmp_path, cin):
++    # A strided depthwise head reads the same feature tensor as an earlier ReLU head.
++    input_shape = [5, cin]
++    layer = dict(name="depthwise", kind="depthwise", input_name="features", output_name="filtered",
++                 input_shape=input_shape, output_shape=[3, cin], kernel=[3], stride=[2], padding="SAME",
++                 weights=[0, 1, 0] * cin, bias=[0] * cin, multiplier=[1 << 30] * cin)
++    graph = dict(name="filter", input_name="features", input_shape=input_shape, layers=[
++        dict(name="relu", kind="relu", input_name="features", output_name="active",
++             input_shape=input_shape, output_shape=input_shape), layer])
++    samples = [[-8] * cin + [12] * cin + [-16] * cin + [20] * cin + [-24] * cin]
++    expected = [[-4] * cin + [-8] * cin + [-12] * cin]
++    model = model_from_dict(dict(format="epv-autotile-v1", graph=graph, test_inputs=samples))
++    bad, _ = native_generated_check(tmp_path, model)
++    assert bad == 0
++    assert forward(model.graph, samples[0]) == expected[0]
++
++
++@pytest.mark.parametrize("rank", [1, 2])
++def test_strided_convolution_matches_exporter_and_generated_c(tmp_path, rank):
++    input_shape = [5, 1] if rank == 1 else [5, 5, 1]
++    output_shape = [3, 1] if rank == 1 else [3, 3, 1]
++    layer = dict(name="sample", kind=f"conv{rank}d", input_name="features", output_name="sampled",
++                 input_shape=input_shape, output_shape=output_shape, kernel=[1] * rank,
++                 stride=[2] * rank, padding="VALID", weights=[2], bias=[0], multiplier=[1 << 30])
++    graph = dict(name="subsample", input_name="features", input_shape=input_shape, layers=[layer])
++    sample = list(range(math.prod(input_shape)))
++    expected = [0, 2, 4] if rank == 1 else [0, 2, 4, 10, 12, 14, 20, 22, 24]
++    model = model_from_dict(dict(format="epv-autotile-v1", graph=graph, test_inputs=[sample],
++                                 expected_logits=[expected]))
++    bad, _ = native_generated_check(tmp_path, model)
++    assert bad == 0
++
++
++def test_packed_pooling_uses_stride_and_only_pads_outside_input(tmp_path):
++    graph = dict(name="pooling", input_name="features", input_shape=[5, 1], layers=[
++        dict(name="pool", kind="maxpool", input_name="features", output_name="pooled",
++             input_shape=[5, 1], output_shape=[3, 1], kernel=[3], stride=[2],
++             padding="SAME", pad_value=0)])
++    model = model_from_dict(dict(format="epv-autotile-v1", graph=graph,
++                                 test_inputs=[[-2, -4, -6, -8, -10]], expected_logits=[[0, -4, 0]]))
++    bad, _ = native_generated_check(tmp_path, model, plan={
++        "pool": TileConfig(lane_pack="pixels4_channels4", spatial_tile=4)})
++    assert bad == 0
++
++
++def test_custom_2d_model_scalar_bench_matches_generated_code(tmp_path):
++    image, features = [4, 5, 3], [2, 3, 3]
++    quant = dict(bias=[0] * 3, multiplier=[1 << 30] * 3)
++    layers = [
++        dict(name="conv", kind="conv2d", input_name="image", output_name="mixed",
++             input_shape=image, output_shape=image, kernel=[1, 1], stride=[1, 1],
++             weights=[0, 2, 0, 0, 0, 2, 2, 0, 0], **quant),
++        dict(name="filter", kind="depthwise", input_name="mixed", output_name="filtered",
++             input_shape=image, output_shape=features, kernel=[3, 3], stride=[2, 2],
++             padding="SAME", weights=[0, 0, 0, 0, 2, 0, 0, 0, 0] * 3, **quant),
++        dict(name="pool", kind="maxpool", input_name="filtered", output_name="pooled",
++             input_shape=features, output_shape=[2, 2, 3], kernel=[2, 2], stride=[1, 2],
++             padding="SAME", pad_value=12),
++    ]
++    doc = dict(format="epv-autotile-v1",
++               graph=dict(name="image_filter", input_name="image", input_shape=image, layers=layers),
++               test_inputs=[list(range(-100, 20, 2))],
++               expected_logits=[[4, 6, 2, 16, 18, 14, 12, 12, 12, 16, 18, 14]])
++    path = tmp_path / "image_filter.json"
++    path.write_text(json.dumps(doc), encoding="utf-8")
++    model = load_model(path, ROOT)
++    graph = model.graph
++    reference = validate_model_reference(model)
++    plan = {name: TileConfig(**cfg) for name, cfg in search(graph)["selected"].items()}
++    arrays = weight_arrays(graph, plan)
++    model_c, _ = generate_model_c(graph, plan, arrays, "weights.h")
++    (tmp_path / "epv32_hw.h").write_text(MOCK_EPV_H, encoding="utf-8")
++    (tmp_path / "weights.h").write_text(generate_weights_header(graph, plan, arrays), encoding="utf-8")
++    native_model = model_c.replace("(uint32_t)(uintptr_t)", "(uintptr_t)")
++    (tmp_path / "autotile_image_filter.c").write_text(native_model, encoding="utf-8")
++    (tmp_path / "autotile_image_filter_expected.h").write_text(
++        generate_expected_header(graph, reference, model.test_inputs), encoding="utf-8")
++    platform = '''#include <stdio.h>
++#include <stdlib.h>
++#define epv_exit exit
++#define epv_puts(text) fputs((text), stdout)
++#define epv_putu(n) printf("%u", (n))
++#define epv_puti(n) printf("%d", (n))
++#define epv_putu64(n) printf("%llu", (unsigned long long)(n))
++#define epv_rd_cycle() 0
++#define epv_rd_instret() 0
++'''
++    proc = run_native_check(tmp_path, platform + generate_kws_bench(model))
++    assert proc.returncode == 0, proc.stdout + proc.stderr
++    assert "MISMATCH 0\nAUTOTILE_KWS_DONE" in proc.stdout
++
++
++@pytest.mark.parametrize("tile,rows,cols", [((5, 2), [(10, 2)], [(10, 5)]),
++                                             ((5, 3), [(9, 3), (10, 1)], [(10, 5)])])
++def test_explicit_twelve_pixel_conv1_tiles_cover_ten_by_ten(tile, rows, cols):
++    import hashlib
++    from dataclasses import replace
++    from tools.autotile.codegen import LayerEmitter
++    from tools.autotile.ir import validate_graph
++
++    model = load_model(ROOT / "results/bench/image_cifar102_adaptation_20261205/vehicle_selected/cifar_int8.h", ROOT)
++    graph = model.graph
++    first = graph.layers[0]
++    compact = replace(first, input_shape=(12, 12, 3), weights=[
++        value for start in range(0, len(first.weights), 16) for value in first.weights[start:start + 3]])
++    graph = validate_graph(replace(graph, input_shape=(12, 12, 3), layers=[compact, *graph.layers[1:]]))
++    plan = {name: TileConfig(**cfg) for name, cfg in search(graph)["selected"].items()}
++    arrays = weight_arrays(graph, plan)
++    common = dict(prepack_rgb=True, rowwise_conv2=True, unroll_conv2=True,
++                  convolution="auto", wide_conv2_tile="4x4", fuse_conv2_requant_relu=True)
++    default = generate_broadcast_relu_c(graph, plan, arrays, "weights.h", **common)
++    selections = {}
++    candidate = generate_broadcast_relu_c(graph, plan, arrays, "weights.h", selections=selections,
++                                          conv1_wide_tile=tile, **common)
++    assert selections["conv1"] == f"wide_rgb-{tile[0]}x{tile[1]}-opt-in"
++    start, middle = ("static void at_cifar10_int8_op_conv1", "static void at_cifar10_int8_op_conv2")
++    legacy_conv1 = default[default.index(start):default.index(middle)]
++    assert "epv_lvb(6, 0 + q * 16," in legacy_conv1
++    assert "epv_lvb(7, oc * 4," in legacy_conv1
++    assert candidate[:candidate.index(start)] == default[:default.index(start)]
++    assert candidate[candidate.index(middle):] == default[default.index(middle):]
++    conv1 = candidate[candidate.index(start):candidate.index(middle)]
++    for bound, step in rows:
++        assert f"y < {bound}; y += {step}" in conv1
++    for bound, step in cols:
++        assert f"x < {bound}; x += {step}" in conv1
++    assert "at_spill" not in conv1 and "epv_svb(" not in conv1
++    body, report = LayerEmitter(graph, graph.layers[0], plan["conv1"], arrays).emit(
++        fuse_relu=True, prepack_rgb=True, conv1_wide_tile=tile)
++    assert report["spills"] == report["reloads"] == report["spill_slots"] == 0
++    assert {report["fixed_assignments"][f"acc_{index}"] for index in range(3, 3 + tile[0] * tile[1])} == set(range(tile[0] * tile[1]))
++    assert report["fixed_assignments"]["w_1"] == 18
++    assert report["fixed_assignments"]["m_2"] == 19
++    assert hashlib.sha256(default.encode("utf-8")).hexdigest() != hashlib.sha256(candidate.encode("utf-8")).hexdigest()
++
++
++def test_unknown_json_format_fails_instead_of_onnx_fallback(tmp_path):
++    path = tmp_path / "model.json"
++    path.write_text(json.dumps({"nodes": [], "ir_version": 9}))
++    with pytest.raises(CompileError, match="no ONNX/fallback"):
++        load_model(path, tmp_path)

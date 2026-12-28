@@ -1,0 +1,2 @@
+candidate 1024 True 0
+vehicle_selected 1024 True 0

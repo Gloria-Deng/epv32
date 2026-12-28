@@ -1,0 +1,9 @@
+file,bytes,identical
+cifar_input.txt,6,True
+cifar_input10.txt,7,True
+image.bin,28496,True
+image10.bin,35684,True
+kws.bin,21644,True
+kws_events.bin,25789,True
+resident.bin,22540,True
+resident_memory.txt,183,True

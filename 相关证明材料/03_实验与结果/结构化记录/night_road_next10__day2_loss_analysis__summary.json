@@ -1,0 +1,409 @@
+{
+  "frames": 152,
+  "targets": 182,
+  "actual_yolox_forward_calls": 152,
+  "coordinate_schemas": {
+    "legacy": "Values consumed by validate.py. TrafficNight values are central-square normalized but were used as pixels.",
+    "legacy_pixel": "Day-1 historical_* values: normalized values multiplied directly by JPEG width/height.",
+    "corrected": "Day-1 JSON-matched original-JPEG pixel boxes."
+  },
+  "legacy": {
+    "overall": {
+      "targets": 182,
+      "selected": 32,
+      "selected_and_correct": 10,
+      "with_suitable_candidate": 47
+    },
+    "by_source": {
+      "mio": {
+        "targets": 108,
+        "selected": 32,
+        "selected_and_correct": 10,
+        "with_suitable_candidate": 47
+      },
+      "traffic": {
+        "targets": 74,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 0
+      }
+    },
+    "by_first_loss": {
+      "vehicle_score_below_0.10": {
+        "targets": 35,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 0
+      },
+      "outside_search_area": {
+        "targets": 80,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 0
+      },
+      "selected_correct": {
+        "targets": 10,
+        "selected": 10,
+        "selected_and_correct": 10,
+        "with_suitable_candidate": 10
+      },
+      "formal_priority_selected_other": {
+        "targets": 6,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 6
+      },
+      "no_anchor_iou_050": {
+        "targets": 20,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 0
+      },
+      "candidate_below_crop_threshold": {
+        "targets": 8,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 8
+      },
+      "selected_classification_wrong": {
+        "targets": 22,
+        "selected": 22,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 22
+      },
+      "selection_owner_mismatch": {
+        "targets": 1,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 1
+      }
+    },
+    "by_brightness": {
+      "unknown": {
+        "targets": 108,
+        "selected": 32,
+        "selected_and_correct": 10,
+        "with_suitable_candidate": 47
+      },
+      "lt40": {
+        "targets": 36,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 0
+      },
+      "40_80": {
+        "targets": 24,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 0
+      },
+      "ge80": {
+        "targets": 14,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 0
+      }
+    },
+    "by_short_side": {
+      "ge16": {
+        "targets": 108,
+        "selected": 32,
+        "selected_and_correct": 10,
+        "with_suitable_candidate": 47
+      },
+      "lt4": {
+        "targets": 74,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 0
+      }
+    }
+  },
+  "legacy_pixel": {
+    "overall": {
+      "targets": 182,
+      "selected": 32,
+      "selected_and_correct": 10,
+      "with_suitable_candidate": 49
+    },
+    "by_source": {
+      "mio": {
+        "targets": 108,
+        "selected": 32,
+        "selected_and_correct": 10,
+        "with_suitable_candidate": 47
+      },
+      "traffic": {
+        "targets": 74,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 2
+      }
+    },
+    "by_first_loss": {
+      "vehicle_score_below_0.10": {
+        "targets": 80,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 0
+      },
+      "outside_search_area": {
+        "targets": 12,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 0
+      },
+      "selected_correct": {
+        "targets": 10,
+        "selected": 10,
+        "selected_and_correct": 10,
+        "with_suitable_candidate": 10
+      },
+      "formal_priority_selected_other": {
+        "targets": 6,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 6
+      },
+      "no_anchor_iou_050": {
+        "targets": 41,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 0
+      },
+      "candidate_below_crop_threshold": {
+        "targets": 10,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 10
+      },
+      "selected_classification_wrong": {
+        "targets": 22,
+        "selected": 22,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 22
+      },
+      "selection_owner_mismatch": {
+        "targets": 1,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 1
+      }
+    },
+    "by_brightness": {
+      "unknown": {
+        "targets": 108,
+        "selected": 32,
+        "selected_and_correct": 10,
+        "with_suitable_candidate": 47
+      },
+      "ge80": {
+        "targets": 41,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 2
+      },
+      "40_80": {
+        "targets": 25,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 0
+      },
+      "lt40": {
+        "targets": 8,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 0
+      }
+    },
+    "by_short_side": {
+      "ge16": {
+        "targets": 180,
+        "selected": 32,
+        "selected_and_correct": 10,
+        "with_suitable_candidate": 48
+      },
+      "8_16": {
+        "targets": 2,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 1
+      }
+    }
+  },
+  "corrected": {
+    "overall": {
+      "targets": 182,
+      "selected": 37,
+      "selected_and_correct": 10,
+      "with_suitable_candidate": 56
+    },
+    "by_source": {
+      "mio": {
+        "targets": 108,
+        "selected": 32,
+        "selected_and_correct": 10,
+        "with_suitable_candidate": 47
+      },
+      "traffic": {
+        "targets": 74,
+        "selected": 5,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 9
+      }
+    },
+    "by_first_loss": {
+      "vehicle_score_below_0.10": {
+        "targets": 90,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 0
+      },
+      "outside_search_area": {
+        "targets": 6,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 0
+      },
+      "selected_correct": {
+        "targets": 10,
+        "selected": 10,
+        "selected_and_correct": 10,
+        "with_suitable_candidate": 10
+      },
+      "formal_priority_selected_other": {
+        "targets": 7,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 7
+      },
+      "no_anchor_iou_050": {
+        "targets": 30,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 0
+      },
+      "candidate_below_crop_threshold": {
+        "targets": 11,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 11
+      },
+      "selected_classification_wrong": {
+        "targets": 27,
+        "selected": 27,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 27
+      },
+      "selection_owner_mismatch": {
+        "targets": 1,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 1
+      }
+    },
+    "by_brightness": {
+      "unknown": {
+        "targets": 108,
+        "selected": 32,
+        "selected_and_correct": 10,
+        "with_suitable_candidate": 47
+      },
+      "ge80": {
+        "targets": 45,
+        "selected": 3,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 6
+      },
+      "40_80": {
+        "targets": 26,
+        "selected": 1,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 2
+      },
+      "lt40": {
+        "targets": 3,
+        "selected": 1,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 1
+      }
+    },
+    "by_short_side": {
+      "ge16": {
+        "targets": 176,
+        "selected": 37,
+        "selected_and_correct": 10,
+        "with_suitable_candidate": 55
+      },
+      "8_16": {
+        "targets": 6,
+        "selected": 0,
+        "selected_and_correct": 0,
+        "with_suitable_candidate": 1
+      }
+    }
+  },
+  "night": {
+    "targets": 74,
+    "legacy": {
+      "targets": 74,
+      "selected": 0,
+      "selected_and_correct": 0,
+      "with_suitable_candidate": 0
+    },
+    "legacy_pixel": {
+      "targets": 74,
+      "selected": 0,
+      "selected_and_correct": 0,
+      "with_suitable_candidate": 2
+    },
+    "corrected": {
+      "targets": 74,
+      "selected": 5,
+      "selected_and_correct": 0,
+      "with_suitable_candidate": 9
+    },
+    "first_loss": {
+      "outside_search_area": 74
+    },
+    "legacy_pixel_first_loss": {
+      "vehicle_score_below_0.10": 45,
+      "no_anchor_iou_050": 21,
+      "candidate_below_crop_threshold": 2,
+      "outside_search_area": 6
+    },
+    "corrected_first_loss": {
+      "vehicle_score_below_0.10": 55,
+      "selected_classification_wrong": 5,
+      "candidate_below_crop_threshold": 3,
+      "no_anchor_iou_050": 10,
+      "formal_priority_selected_other": 1
+    },
+    "corrected_raw_vehicle_score_near_max": 0.6398560107104885,
+    "corrected_raw_vehicle_score_near_median": 0.004276938236537742,
+    "corrected_targets_raw_vehicle_score_ge_010": 9,
+    "corrected_targets_class_filter_blocks": 0,
+    "corrected_scaled_full_short_px_min": 13.634630053394355,
+    "corrected_scaled_full_short_px_median": 28.632723112128147,
+    "corrected_scaled_full_short_px_max": 61.231884057971016
+  },
+  "frame_errors": {
+    "legacy_unmatched_candidates": 1946,
+    "full_annotation_unmatched_candidates": 1706,
+    "frames_with_candidate_overlap": 115,
+    "no_vehicle_frames": 0,
+    "false_trigger_rate": null
+  },
+  "run": {
+    "completed_unix_time": 1796615672.0549312,
+    "elapsed_seconds": 49.21745340002235,
+    "yolox_sha256": "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d",
+    "classifier_sha256": "442c23ab4becdb48a8fe67fa1dd6f38236621e5b6a9566e91544c2428916ef7c",
+    "head_sha256": "34a1d15126f28038933597bda0d6f56a2700427c6bb1f87e8270552f34d1c38a",
+    "analyze_script_sha256": "843d02e0d812f0c4a75f139a00f4cc2e17d45c69a1e62c082701dd0de2565c73",
+    "historical_targets_sha256": "d589b096f5806964afa7ab1937efa0549ee4c2dce1b6905082b172d6da39bd3d",
+    "historical_frames_sha256": "38a5eb40f79510d46ea9b70a1cf8bc9dc006b4f462bb7a52608965e37bebf70e",
+    "day1_targets_sha256": "3571684b831597e578d39fc44a1d998e88ddf8964e259b459ba889e9fdc5f9e9",
+    "note": "Legacy fields reproduce validate.py exactly. Legacy_pixel fields use day-1 historical_*. Corrected fields use day-1 JSON-matched original-image boxes."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "mode": "train_error_perturbed",
+  "seed": 20261207,
+  "epochs": 3,
+  "steps_per_epoch": 40,
+  "threads": 6,
+  "final_loss": 14.635648369789124,
+  "actual_draw_counts": {
+    "cifar/original": 7680,
+    "cifar102/original": 2880,
+    "stl/original": 1440,
+    "coco/original": 1440,
+    "coco_new/original": 1920,
+    "bdd/existing_alternate": 504,
+    "visdrone/original": 1376,
+    "uavdt/existing_alternate": 360,
+    "drone/existing_alternate": 288,
+    "mio/existing_alternate": 1984,
+    "traffic/original": 1792,
+    "bdd/original": 2376,
+    "drone/original": 1152,
+    "visdrone/existing_alternate": 544,
+    "uavdt/original": 1080,
+    "traffic/train_error_perturbed": 2048,
+    "mio/train_error_perturbed": 1056,
+    "mio/original": 800
+  },
+  "fixed": {
+    "start": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\image_cifar102_adaptation_20261205\\vehicle_selected",
+    "optimizer": "AdamW",
+    "backbone_lr": 0.00015,
+    "head_lr": 0.0004,
+    "weight_decay": 0.0001,
+    "schedule": "CosineAnnealingLR T_max=epochs eta_min=.00004",
+    "class_weights": {
+      "1": 1.2,
+      "9": 1.4
+    },
+    "car_row_frozen": true,
+    "first_layer_and_bn_frozen": true,
+    "flip_probability": 0.5,
+    "road_perturb_probability": 0.5,
+    "existing_mio_closeup_probability": 0.5
+  },
+  "input_sha256": {
+    "mio_train": "ee3d158b10e52348e5071942a4622bbb4823bbd5af24c283f284de3d5f294df7",
+    "traffic_train": "c647222d68ab99a0c75e70f68dc10e877ab5804b92a1f4c8822be22a44298c4d"
+  },
+  "source": "Matched day-6 ordinary training code; only non-alternate road draws may use a train-measured perturbed crop. Separate generators preserve all day-6 random draws."
+}

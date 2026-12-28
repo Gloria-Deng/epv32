@@ -1,0 +1,111 @@
+{
+  "datasets": {
+    "mio_train_broad": {
+      "path": "E:\\codexproject\\epv32_day11_vehicle_definitions\\broad_mio_train.npz",
+      "samples": 2865,
+      "car": 1855,
+      "truck": 1010,
+      "raw_classes": {
+        "articulated_truck": 361,
+        "car": 1855,
+        "motorized_vehicle": 256,
+        "pickup_truck": 173,
+        "single_unit_truck": 174,
+        "work_van": 46
+      }
+    },
+    "mio_train_explicit": {
+      "path": "E:\\codexproject\\epv32_day11_vehicle_definitions\\explicit_mio_train.npz",
+      "samples": 2390,
+      "car": 1855,
+      "truck": 535,
+      "raw_classes": {
+        "articulated_truck": 361,
+        "car": 1855,
+        "single_unit_truck": 174
+      }
+    },
+    "traffic_train_broad": {
+      "path": "E:\\codexproject\\epv32_day11_vehicle_definitions\\broad_traffic_train.npz",
+      "samples": 1767,
+      "car": 1101,
+      "truck": 666,
+      "raw_classes": {
+        "Car": 1101,
+        "Empty Semi-Trailers": 114,
+        "Semi-Trailers": 181,
+        "Tractor": 243,
+        "Trucks": 128
+      }
+    },
+    "traffic_train_explicit": {
+      "path": "E:\\codexproject\\epv32_day11_vehicle_definitions\\explicit_traffic_train.npz",
+      "samples": 1229,
+      "car": 1101,
+      "truck": 128,
+      "raw_classes": {
+        "Car": 1101,
+        "Trucks": 128
+      }
+    },
+    "mio_dev_broad": {
+      "path": "E:\\codexproject\\epv32_day11_vehicle_definitions\\broad_mio_dev.npz",
+      "samples": 374,
+      "car": 232,
+      "truck": 142,
+      "raw_classes": {
+        "articulated_truck": 50,
+        "car": 232,
+        "motorized_vehicle": 42,
+        "pickup_truck": 21,
+        "single_unit_truck": 20,
+        "work_van": 9
+      }
+    },
+    "mio_dev_explicit": {
+      "path": "E:\\codexproject\\epv32_day11_vehicle_definitions\\explicit_mio_dev.npz",
+      "samples": 302,
+      "car": 232,
+      "truck": 70,
+      "raw_classes": {
+        "articulated_truck": 50,
+        "car": 232,
+        "single_unit_truck": 20
+      }
+    },
+    "traffic_dev_broad": {
+      "path": "E:\\codexproject\\epv32_day11_vehicle_definitions\\broad_traffic_dev.npz",
+      "samples": 931,
+      "car": 497,
+      "truck": 434,
+      "raw_classes": {
+        "Car": 497,
+        "Empty Semi-Trailers": 93,
+        "Semi-Trailers": 91,
+        "Tractor": 172,
+        "Trucks": 78
+      }
+    },
+    "traffic_dev_explicit": {
+      "path": "E:\\codexproject\\epv32_day11_vehicle_definitions\\explicit_traffic_dev.npz",
+      "samples": 575,
+      "car": 497,
+      "truck": 78,
+      "raw_classes": {
+        "Car": 497,
+        "Trucks": 78
+      }
+    }
+  },
+  "checks": {
+    "duplicate_exclusions": 13,
+    "duplicate_exclusions_all_excluded_from_new_training": true,
+    "broad_train_samples": 4632,
+    "broad_dev_samples": 1305,
+    "all_explicit_samples_have_original_metadata": true,
+    "expected_day6_train": 4632,
+    "expected_day6_dev": 1305,
+    "day6_train_count_reproduced": true,
+    "day6_dev_count_reproduced": true
+  }
+}

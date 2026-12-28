@@ -1,0 +1,459 @@
+{
+  "started_utc": "2026-12-12T01:17:30Z",
+  "steps": 32,
+  "n_pass": 32,
+  "failed": 0,
+  "skipped": 0,
+  "n_total_in_table": 32,
+  "all_green": true,
+  "ran_subset": false,
+  "rows": [
+    {
+      "step": "lint",
+      "status": "PASS",
+      "wall_s": 2.0,
+      "evidence": {
+        "LINT_CORE_RC": "0",
+        "LINT_NOEPV_RC": "0"
+      }
+    },
+    {
+      "step": "build_sim",
+      "status": "PASS",
+      "wall_s": 15.8,
+      "evidence": {
+        "n_sources": 14,
+        "fp12": "5d29a27eb8d1",
+        "clean_rebuild": true,
+        "sim_sha16": "6aa808b2c8c57c57",
+        "exe_mtime": 1797038267
+      }
+    },
+    {
+      "step": "iss_selftest",
+      "status": "PASS",
+      "wall_s": 1.3,
+      "evidence": {
+        "assertions": 738,
+        "failed": 0
+      }
+    },
+    {
+      "step": "epv_bisect",
+      "status": "PASS",
+      "wall_s": 2.2,
+      "evidence": {
+        "cycles": 9869,
+        "retired": 6738,
+        "verdict": "PASS",
+        "src_sha": "b019e43b02f5143a"
+      }
+    },
+    {
+      "step": "epv_selftest",
+      "status": "PASS",
+      "wall_s": 2.4,
+      "evidence": {
+        "cycles": 4680,
+        "retired": 3356,
+        "verdict": "PASS",
+        "src_sha": "d512a311044e83bc"
+      }
+    },
+    {
+      "step": "epv_profile",
+      "status": "PASS",
+      "wall_s": 2.1,
+      "evidence": {
+        "cycles": 3441,
+        "retired": 2297,
+        "verdict": "PASS",
+        "src_sha": "7119cf3d64e10ea2",
+        "profile": {
+          "PROFILE_MEM_WORDS": 20,
+          "PROFILE_DOT_OPS": 1,
+          "PROFILE_MAC_OPS": 1,
+          "PROFILE_ACTIVE_LANES": 17,
+          "PROFILE_TOTAL_LANES": 32,
+          "PROFILE_STALL_CYCLES": 17,
+          "PROFILE_TRAPS": 1
+        },
+        "lane_fill": 15,
+        "negative_injections": 4
+      }
+    },
+    {
+      "step": "nn_bench",
+      "status": "PASS",
+      "wall_s": 4.7,
+      "evidence": {
+        "speedup": 15.734,
+        "mismatch": 0,
+        "ref_cyc": 361967,
+        "epv_cyc": 23005,
+        "src_sha": "a7f78417b9e850fd"
+      }
+    },
+    {
+      "step": "nn_net",
+      "status": "PASS",
+      "wall_s": 11.8,
+      "evidence": {
+        "speedup": 19.823,
+        "bit_exact_per_layer": true,
+        "samples": 3,
+        "macs": 138432,
+        "cyc_per_mac": [
+          15.69,
+          0.7915
+        ]
+      }
+    },
+    {
+      "step": "cifar10_net",
+      "status": "PASS",
+      "wall_s": 62.3,
+      "evidence": {
+        "speedup": 19.782,
+        "nsamp": 24,
+        "top1_in_sim": [
+          11,
+          11
+        ],
+        "lane_efficiency_pct": 43.83,
+        "bit_exact_three_ways": true,
+        "test_set_top1": 0.4548
+      }
+    },
+    {
+      "step": "mem_sensitivity",
+      "status": "PASS",
+      "wall_s": 47.4,
+      "evidence": {
+        "case": "nn_bench",
+        "words_ref_data": 75288,
+        "words_epv_data_range": [
+          1026,
+          17684
+        ],
+        "speedup_w0": 15.7343,
+        "pessimistic_w4_w16": [
+          7.0739,
+          5.1204
+        ],
+        "curves": 1,
+        "unavailable": 2
+      }
+    },
+    {
+      "step": "rv32ui",
+      "status": "PASS",
+      "wall_s": 15.3,
+      "evidence": {
+        "suite": "rv32ui",
+        "pass": 42,
+        "of": 42,
+        "known_failing": []
+      }
+    },
+    {
+      "step": "rv32um",
+      "status": "PASS",
+      "wall_s": 4.0,
+      "evidence": {
+        "suite": "rv32um",
+        "pass": 8,
+        "of": 8,
+        "known_failing": []
+      }
+    },
+    {
+      "step": "rv32mi",
+      "status": "PASS",
+      "wall_s": 6.6,
+      "evidence": {
+        "suite": "rv32mi",
+        "pass": 16,
+        "of": 16,
+        "known_failing": []
+      }
+    },
+    {
+      "step": "micro_bisect",
+      "status": "PASS",
+      "wall_s": 2.1,
+      "evidence": {
+        "cycles": 32259,
+        "retired": 21132,
+        "verdict": "PASS",
+        "src_sha": "d964183a0b44f977"
+      }
+    },
+    {
+      "step": "isco_trace",
+      "status": "PASS",
+      "wall_s": 28.0,
+      "evidence": {
+        "suites": {
+          "rv32um": "8/8",
+          "rv32ui": "42/42",
+          "rv32mi": "16/16"
+        },
+        "compared_commits": 14700,
+        "diverging": [],
+        "inject": "3 条 (wdata 扰动 / 少一条退休 / 正对照) + 1 条哈希扰动 A/B"
+      }
+    },
+    {
+      "step": "rand_trace",
+      "status": "PASS",
+      "wall_s": 7.0,
+      "evidence": {
+        "programs": 13,
+        "agree": 13,
+        "diverging": 0,
+        "retired": 1687,
+        "problems": 0,
+        "programs_total": 13,
+        "fixtures": "11/11",
+        "gate_rc": 0
+      }
+    },
+    {
+      "step": "synthesis",
+      "status": "PASS",
+      "wall_s": 10.8,
+      "evidence": {
+        "core_epv": 2820,
+        "core_noepv": 1180,
+        "overhead": 1640
+      }
+    },
+    {
+      "step": "encoding_gate",
+      "status": "PASS",
+      "wall_s": 3.5,
+      "evidence": {
+        "injected_rc": 1
+      }
+    },
+    {
+      "step": "doc_gate",
+      "status": "PASS",
+      "wall_s": 0.1,
+      "evidence": {
+        "checked_anchors": 15,
+        "archive_refs": 13,
+        "readme_refs": 129,
+        "demo_anchors": 12,
+        "demo_refs": 4,
+        "cited_paths_policed": 289,
+        "injected_anchors": 14
+      }
+    },
+    {
+      "step": "word_gate",
+      "status": "PASS",
+      "wall_s": 3.5,
+      "evidence": {
+        "sections": 5,
+        "tightest": "设计背景",
+        "tightest_pct": 85.4,
+        "word_style_over": 0,
+        "word_style_tightest_units": 59,
+        "word_style_age_vs_source_sec": 1247.5
+      }
+    },
+    {
+      "step": "figures",
+      "status": "PASS",
+      "wall_s": 16.6,
+      "evidence": {
+        "figures": 8,
+        "numbers_policed": 92
+      }
+    },
+    {
+      "step": "docx",
+      "status": "PASS",
+      "wall_s": 14.8,
+      "evidence": {
+        "title_runs": 418,
+        "bold_runs": 0,
+        "max_level": 3,
+        "selftest_rc": 0,
+        "report_cover_lines": 2,
+        "report_fixtures": "3",
+        "attachment_runs": 2817,
+        "attachment_anchors": 165
+      }
+    },
+    {
+      "step": "ppt",
+      "status": "PASS",
+      "wall_s": 14.6,
+      "evidence": {
+        "slides": 33,
+        "tokens": 428,
+        "tiers": {
+          "A": 415,
+          "B": 10,
+          "C": 3
+        },
+        "selftest_rc": 0
+      }
+    },
+    {
+      "step": "consistency",
+      "status": "PASS",
+      "wall_s": 2.9,
+      "evidence": {
+        "rules": 21,
+        "docs_policed": 4,
+        "sentences_policed": 1330,
+        "problems": 0,
+        "fixture_rules": 21,
+        "fixture_failed": 0,
+        "gate_rc_live": 0,
+        "gate_rc_selftest": 0
+      }
+    },
+    {
+      "step": "pair_gates",
+      "status": "PASS",
+      "wall_s": 168.6,
+      "evidence": {
+        "elf_manifest_elfs": 87,
+        "elf_manifest_mapped": 87,
+        "elf_manifest_fixture": "5/5",
+        "elf_manifest_rc": "0/0",
+        "dump_official_template_paras": 40,
+        "dump_official_template_fixture": "5/5",
+        "dump_official_template_rc": "0/0",
+        "official_coverage_total": 36,
+        "official_coverage_covered": 33,
+        "official_coverage_declared": 3,
+        "official_coverage_fixture": "7/7",
+        "official_coverage_rc": "0/0",
+        "third_party_licenses_copied": 17,
+        "third_party_licenses_expected": 17,
+        "third_party_licenses_fixture": "8/8",
+        "third_party_licenses_rc": "0/0",
+        "fixture_claims_scripts": 18,
+        "fixture_claims_computed": 13,
+        "fixture_claims_literal_declared": 5,
+        "fixture_claims_fixture": "7/7",
+        "fixture_claims_rc": "0/0",
+        "historical_archives_objects": 1253,
+        "historical_archives_current": 175,
+        "historical_archives_historical": 197,
+        "historical_archives_unsigned": 881,
+        "historical_archives_registered": 247,
+        "historical_archives_fixture": "21/21",
+        "historical_archives_rc": "0/0",
+        "defect_count_gate_total": 34,
+        "defect_count_gate_claims": 2,
+        "defect_count_gate_fixture": "9/9",
+        "defect_count_gate_rc": "0/0",
+        "coverage_report_programs": 72,
+        "coverage_report_buckets": 41634,
+        "coverage_report_covered": 33532,
+        "coverage_report_fixture": "5/5",
+        "coverage_report_rc": "0/0",
+        "assert_selfcheck_programs": 13,
+        "assert_selfcheck_tags": 18,
+        "assert_selfcheck_proven": 6,
+        "assert_selfcheck_no_cheap": 12,
+        "assert_selfcheck_fixture": "2/2",
+        "assert_selfcheck_rc": "0/0",
+        "sim_fingerprint_n_sources": 14,
+        "sim_fingerprint_fixture": "9/9",
+        "sim_fingerprint_rc": "0/0"
+      }
+    },
+    {
+      "step": "archive_clobber",
+      "status": "PASS",
+      "wall_s": 1.5,
+      "evidence": {
+        "violations": 0,
+        "gate_rc": 0,
+        "checked": "epv_bisect,epv_selftest,nn_bench"
+      }
+    },
+    {
+      "step": "compact_traces",
+      "status": "PASS",
+      "wall_s": 100.0,
+      "evidence": {
+        "compacted_files": 3,
+        "bytes_saved": 904107134,
+        "gate_rc": 0,
+        "fixture_cases": 3,
+        "threshold_bytes": 4194304
+      }
+    },
+    {
+      "step": "deliverables",
+      "status": "PASS",
+      "wall_s": 1.5,
+      "evidence": {
+        "verdict": "ALL-DELIVERABLE-CHECKS-PASS",
+        "fail_lines": 0,
+        "checks": 17,
+        "gate_rc": 0
+      }
+    },
+    {
+      "step": "table_shape",
+      "status": "PASS",
+      "wall_s": 2.4,
+      "evidence": {
+        "tables": 47,
+        "body_rows": 368,
+        "problems": 0,
+        "fixtures": "5/5",
+        "gate_rc": 0
+      }
+    },
+    {
+      "step": "navigation",
+      "status": "PASS",
+      "wall_s": 73.5,
+      "evidence": {
+        "files": 5,
+        "results_entries": 30,
+        "logs": 97,
+        "used_refs": 8,
+        "fixtures": "9/9",
+        "gate_rc": 0
+      }
+    },
+    {
+      "step": "demo_artifacts",
+      "status": "PASS",
+      "wall_s": 3.0,
+      "evidence": {
+        "readings": 115,
+        "duration_s": 479.0,
+        "size_mib": 4.13,
+        "audio": true,
+        "problems": 0
+      }
+    },
+    {
+      "step": "package_hygiene",
+      "status": "PASS",
+      "wall_s": 17.6,
+      "evidence": {
+        "scanned": 10257,
+        "hits": 0,
+        "cleaned": 35,
+        "still_there": 0,
+        "gate_rc": 0,
+        "fixtures": "13/13"
+      }
+    }
+  ],
+  "rtl_sha256_head": "d5002e0acede14d3"
+}

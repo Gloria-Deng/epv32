@@ -1,0 +1,4 @@
+configuration,rows,score_and_decision_columns,mismatches,accuracy_old,accuracy_new,mean_image_cycles_old,mean_image_cycles_new,p95_image_cycles_old,p95_image_cycles_new,mean_conv2_old,mean_conv2_new,mirror_rows_old,mirror_rows_new
+10x10,21469,38,0,11788,11788,52373.22,46844.19,66774.0,59762.0,15405,11863,12388,12388
+12x12,23645,38,0,12863,12863,48282.58,42274.58,48287.0,42279.0,27725,21717,0,0
+vehicle333,333,38,0,13,13,48282.32,42274.32,48285.0,42277.0,27725,21717,0,0

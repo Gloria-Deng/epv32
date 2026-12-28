@@ -1,0 +1,6 @@
+﻿margin,segments,frames,car_kept,car_before,verified_car,neg,false_positive,targets,qualified,matched,vehicle,exact,vehicle_gain,vehicle_loss,exact_gain,exact_loss,truth_vehicle,truth_exact,tracks,track_vehicle,track_exact,track_truth,crop_p50,crop_p95
+1.240000,28,84,13,13,9,40,2,44,7,2,0,0,0,0,0,0,13,3,22,0,0,3,0.372100,2.305230
+1.000000,28,84,13,13,9,40,3,44,7,2,0,0,0,0,0,0,10,2,22,0,0,2,0.274450,1.302960
+1.120000,28,84,13,13,9,40,2,44,7,2,0,0,0,0,0,0,10,2,22,0,0,2,0.270550,1.888865
+1.360000,28,84,13,13,9,40,2,44,7,2,0,0,0,0,0,0,12,2,22,0,0,2,0.327800,1.897805
+1.480000,28,84,13,13,11,40,3,44,7,2,0,0,0,0,0,0,15,4,22,0,0,4,0.489500,2.907410

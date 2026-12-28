@@ -1,0 +1,1007 @@
+source,label,previous,updated,images
+CIFAR-10,airplane,airplane,cat,9
+CIFAR-10,airplane,airplane,dog,1
+CIFAR-10,airplane,bird,cat,8
+CIFAR-10,airplane,bird,dog,3
+CIFAR-10,airplane,cat,dog,1
+CIFAR-10,airplane,deer,cat,2
+CIFAR-10,airplane,deer,dog,2
+CIFAR-10,airplane,frog,cat,2
+CIFAR-10,airplane,horse,dog,2
+CIFAR-10,airplane,ship,cat,2
+CIFAR-10,airplane,truck,dog,1
+CIFAR-10,automobile,automobile,cat,4
+CIFAR-10,automobile,automobile,dog,2
+CIFAR-10,automobile,bird,cat,1
+CIFAR-10,automobile,dog,cat,1
+CIFAR-10,automobile,frog,cat,2
+CIFAR-10,automobile,horse,dog,1
+CIFAR-10,automobile,ship,cat,1
+CIFAR-10,automobile,truck,cat,2
+CIFAR-10,automobile,truck,dog,2
+CIFAR-10,bird,airplane,cat,2
+CIFAR-10,bird,airplane,dog,1
+CIFAR-10,bird,automobile,cat,4
+CIFAR-10,bird,bird,cat,30
+CIFAR-10,bird,bird,dog,31
+CIFAR-10,bird,cat,dog,2
+CIFAR-10,bird,deer,cat,8
+CIFAR-10,bird,deer,dog,10
+CIFAR-10,bird,dog,cat,3
+CIFAR-10,bird,frog,cat,12
+CIFAR-10,bird,horse,cat,1
+CIFAR-10,bird,horse,dog,7
+CIFAR-10,bird,ship,cat,1
+CIFAR-10,bird,truck,cat,2
+CIFAR-10,cat,airplane,cat,3
+CIFAR-10,cat,airplane,dog,1
+CIFAR-10,cat,automobile,cat,2
+CIFAR-10,cat,bird,cat,12
+CIFAR-10,cat,bird,dog,18
+CIFAR-10,cat,cat,dog,13
+CIFAR-10,cat,deer,cat,17
+CIFAR-10,cat,deer,dog,20
+CIFAR-10,cat,dog,cat,17
+CIFAR-10,cat,frog,cat,19
+CIFAR-10,cat,frog,dog,4
+CIFAR-10,cat,horse,cat,7
+CIFAR-10,cat,horse,dog,10
+CIFAR-10,cat,ship,cat,7
+CIFAR-10,cat,ship,dog,2
+CIFAR-10,cat,truck,cat,4
+CIFAR-10,cat,truck,dog,1
+CIFAR-10,deer,airplane,dog,2
+CIFAR-10,deer,automobile,cat,1
+CIFAR-10,deer,bird,cat,7
+CIFAR-10,deer,bird,dog,7
+CIFAR-10,deer,cat,dog,6
+CIFAR-10,deer,deer,cat,18
+CIFAR-10,deer,deer,dog,25
+CIFAR-10,deer,dog,cat,1
+CIFAR-10,deer,frog,cat,11
+CIFAR-10,deer,frog,dog,2
+CIFAR-10,deer,horse,cat,4
+CIFAR-10,deer,horse,dog,11
+CIFAR-10,deer,ship,cat,1
+CIFAR-10,deer,truck,cat,2
+CIFAR-10,deer,truck,dog,1
+CIFAR-10,dog,airplane,cat,1
+CIFAR-10,dog,airplane,dog,1
+CIFAR-10,dog,bird,cat,6
+CIFAR-10,dog,bird,dog,21
+CIFAR-10,dog,cat,dog,5
+CIFAR-10,dog,deer,cat,7
+CIFAR-10,dog,deer,dog,18
+CIFAR-10,dog,dog,cat,25
+CIFAR-10,dog,frog,cat,7
+CIFAR-10,dog,frog,dog,5
+CIFAR-10,dog,horse,cat,8
+CIFAR-10,dog,horse,dog,25
+CIFAR-10,dog,ship,cat,5
+CIFAR-10,dog,ship,dog,1
+CIFAR-10,dog,truck,cat,2
+CIFAR-10,dog,truck,dog,3
+CIFAR-10,frog,automobile,cat,2
+CIFAR-10,frog,automobile,dog,2
+CIFAR-10,frog,bird,cat,10
+CIFAR-10,frog,bird,dog,5
+CIFAR-10,frog,cat,dog,2
+CIFAR-10,frog,deer,cat,8
+CIFAR-10,frog,deer,dog,6
+CIFAR-10,frog,dog,cat,4
+CIFAR-10,frog,frog,cat,38
+CIFAR-10,frog,frog,dog,10
+CIFAR-10,frog,horse,cat,4
+CIFAR-10,frog,horse,dog,4
+CIFAR-10,frog,ship,cat,2
+CIFAR-10,frog,truck,cat,3
+CIFAR-10,horse,airplane,cat,1
+CIFAR-10,horse,bird,cat,3
+CIFAR-10,horse,bird,dog,7
+CIFAR-10,horse,cat,dog,4
+CIFAR-10,horse,deer,cat,3
+CIFAR-10,horse,deer,dog,6
+CIFAR-10,horse,dog,cat,2
+CIFAR-10,horse,frog,cat,3
+CIFAR-10,horse,frog,dog,2
+CIFAR-10,horse,horse,cat,7
+CIFAR-10,horse,horse,dog,27
+CIFAR-10,horse,ship,dog,1
+CIFAR-10,horse,truck,cat,1
+CIFAR-10,horse,truck,dog,1
+CIFAR-10,ship,airplane,cat,1
+CIFAR-10,ship,automobile,cat,1
+CIFAR-10,ship,deer,cat,2
+CIFAR-10,ship,deer,dog,1
+CIFAR-10,ship,frog,cat,1
+CIFAR-10,ship,horse,dog,1
+CIFAR-10,ship,ship,cat,7
+CIFAR-10,ship,ship,dog,3
+CIFAR-10,ship,truck,dog,2
+CIFAR-10,truck,airplane,dog,1
+CIFAR-10,truck,automobile,cat,2
+CIFAR-10,truck,automobile,dog,4
+CIFAR-10,truck,bird,cat,2
+CIFAR-10,truck,cat,dog,1
+CIFAR-10,truck,deer,cat,3
+CIFAR-10,truck,deer,dog,1
+CIFAR-10,truck,dog,cat,1
+CIFAR-10,truck,horse,cat,1
+CIFAR-10,truck,horse,dog,2
+CIFAR-10,truck,ship,dog,1
+CIFAR-10,truck,truck,cat,4
+CIFAR-10,truck,truck,dog,3
+CIFAR-10.1,airplane,airplane,cat,4
+CIFAR-10.1,airplane,airplane,dog,3
+CIFAR-10.1,airplane,bird,cat,4
+CIFAR-10.1,airplane,frog,cat,3
+CIFAR-10.1,airplane,horse,cat,1
+CIFAR-10.1,airplane,horse,dog,1
+CIFAR-10.1,airplane,ship,cat,1
+CIFAR-10.1,airplane,truck,cat,1
+CIFAR-10.1,airplane,truck,dog,1
+CIFAR-10.1,automobile,airplane,cat,1
+CIFAR-10.1,automobile,automobile,cat,1
+CIFAR-10.1,automobile,automobile,dog,2
+CIFAR-10.1,automobile,deer,cat,1
+CIFAR-10.1,automobile,deer,dog,1
+CIFAR-10.1,automobile,dog,cat,1
+CIFAR-10.1,automobile,frog,cat,1
+CIFAR-10.1,automobile,horse,dog,1
+CIFAR-10.1,automobile,truck,cat,1
+CIFAR-10.1,automobile,truck,dog,1
+CIFAR-10.1,bird,airplane,cat,1
+CIFAR-10.1,bird,automobile,cat,1
+CIFAR-10.1,bird,bird,cat,6
+CIFAR-10.1,bird,bird,dog,5
+CIFAR-10.1,bird,cat,dog,1
+CIFAR-10.1,bird,deer,cat,2
+CIFAR-10.1,bird,deer,dog,3
+CIFAR-10.1,bird,dog,cat,1
+CIFAR-10.1,bird,frog,cat,2
+CIFAR-10.1,bird,frog,dog,2
+CIFAR-10.1,bird,horse,cat,1
+CIFAR-10.1,bird,truck,cat,1
+CIFAR-10.1,cat,airplane,cat,1
+CIFAR-10.1,cat,airplane,dog,1
+CIFAR-10.1,cat,automobile,cat,2
+CIFAR-10.1,cat,bird,cat,1
+CIFAR-10.1,cat,bird,dog,3
+CIFAR-10.1,cat,cat,dog,2
+CIFAR-10.1,cat,deer,cat,1
+CIFAR-10.1,cat,deer,dog,4
+CIFAR-10.1,cat,dog,cat,1
+CIFAR-10.1,cat,frog,cat,6
+CIFAR-10.1,cat,frog,dog,1
+CIFAR-10.1,cat,horse,cat,2
+CIFAR-10.1,cat,horse,dog,2
+CIFAR-10.1,cat,truck,cat,1
+CIFAR-10.1,deer,airplane,dog,1
+CIFAR-10.1,deer,automobile,cat,1
+CIFAR-10.1,deer,automobile,dog,1
+CIFAR-10.1,deer,cat,dog,1
+CIFAR-10.1,deer,deer,cat,4
+CIFAR-10.1,deer,deer,dog,9
+CIFAR-10.1,deer,dog,cat,1
+CIFAR-10.1,deer,frog,cat,2
+CIFAR-10.1,deer,frog,dog,1
+CIFAR-10.1,deer,horse,cat,1
+CIFAR-10.1,deer,horse,dog,1
+CIFAR-10.1,deer,truck,cat,1
+CIFAR-10.1,dog,airplane,cat,1
+CIFAR-10.1,dog,airplane,dog,2
+CIFAR-10.1,dog,bird,cat,3
+CIFAR-10.1,dog,bird,dog,3
+CIFAR-10.1,dog,cat,dog,2
+CIFAR-10.1,dog,deer,cat,1
+CIFAR-10.1,dog,deer,dog,5
+CIFAR-10.1,dog,dog,cat,2
+CIFAR-10.1,dog,frog,cat,3
+CIFAR-10.1,dog,horse,cat,3
+CIFAR-10.1,dog,horse,dog,4
+CIFAR-10.1,dog,truck,dog,1
+CIFAR-10.1,frog,bird,cat,6
+CIFAR-10.1,frog,bird,dog,1
+CIFAR-10.1,frog,deer,cat,3
+CIFAR-10.1,frog,deer,dog,1
+CIFAR-10.1,frog,dog,cat,1
+CIFAR-10.1,frog,frog,cat,11
+CIFAR-10.1,frog,frog,dog,2
+CIFAR-10.1,frog,horse,dog,1
+CIFAR-10.1,horse,automobile,dog,1
+CIFAR-10.1,horse,bird,cat,3
+CIFAR-10.1,horse,bird,dog,3
+CIFAR-10.1,horse,cat,dog,1
+CIFAR-10.1,horse,frog,dog,1
+CIFAR-10.1,horse,horse,cat,2
+CIFAR-10.1,horse,horse,dog,4
+CIFAR-10.1,horse,truck,cat,1
+CIFAR-10.1,horse,truck,dog,1
+CIFAR-10.1,ship,airplane,dog,1
+CIFAR-10.1,ship,bird,dog,1
+CIFAR-10.1,ship,horse,dog,1
+CIFAR-10.1,ship,ship,dog,1
+CIFAR-10.1,ship,truck,cat,1
+CIFAR-10.1,ship,truck,dog,1
+CIFAR-10.1,truck,airplane,cat,1
+CIFAR-10.1,truck,bird,cat,2
+CIFAR-10.1,truck,deer,dog,1
+CIFAR-10.1,truck,frog,cat,4
+CIFAR-10.1,truck,horse,cat,1
+CIFAR-10.1,truck,ship,cat,1
+CIFAR-10.1,truck,truck,cat,3
+CIFAR-10.1,truck,truck,dog,1
+CIFAR-10.2,airplane,airplane,cat,2
+CIFAR-10.2,airplane,automobile,cat,1
+CIFAR-10.2,airplane,bird,cat,1
+CIFAR-10.2,airplane,bird,dog,1
+CIFAR-10.2,airplane,deer,cat,1
+CIFAR-10.2,airplane,dog,cat,1
+CIFAR-10.2,airplane,frog,cat,3
+CIFAR-10.2,airplane,horse,cat,1
+CIFAR-10.2,airplane,ship,cat,1
+CIFAR-10.2,airplane,truck,dog,1
+CIFAR-10.2,automobile,automobile,dog,1
+CIFAR-10.2,automobile,bird,cat,1
+CIFAR-10.2,automobile,frog,cat,1
+CIFAR-10.2,automobile,horse,dog,1
+CIFAR-10.2,automobile,truck,dog,1
+CIFAR-10.2,bird,airplane,cat,1
+CIFAR-10.2,bird,airplane,dog,1
+CIFAR-10.2,bird,bird,cat,4
+CIFAR-10.2,bird,bird,dog,2
+CIFAR-10.2,bird,deer,cat,1
+CIFAR-10.2,bird,deer,dog,1
+CIFAR-10.2,bird,dog,cat,1
+CIFAR-10.2,bird,frog,cat,3
+CIFAR-10.2,bird,frog,dog,2
+CIFAR-10.2,bird,ship,dog,1
+CIFAR-10.2,bird,truck,cat,1
+CIFAR-10.2,bird,truck,dog,1
+CIFAR-10.2,cat,airplane,cat,2
+CIFAR-10.2,cat,automobile,cat,1
+CIFAR-10.2,cat,bird,cat,1
+CIFAR-10.2,cat,bird,dog,2
+CIFAR-10.2,cat,deer,cat,2
+CIFAR-10.2,cat,dog,cat,3
+CIFAR-10.2,cat,frog,cat,6
+CIFAR-10.2,cat,frog,dog,1
+CIFAR-10.2,cat,horse,dog,1
+CIFAR-10.2,cat,ship,cat,2
+CIFAR-10.2,cat,truck,dog,1
+CIFAR-10.2,deer,bird,cat,3
+CIFAR-10.2,deer,deer,cat,5
+CIFAR-10.2,deer,deer,dog,7
+CIFAR-10.2,deer,frog,cat,2
+CIFAR-10.2,deer,horse,dog,4
+CIFAR-10.2,dog,airplane,cat,2
+CIFAR-10.2,dog,airplane,dog,2
+CIFAR-10.2,dog,bird,dog,4
+CIFAR-10.2,dog,deer,cat,4
+CIFAR-10.2,dog,dog,cat,4
+CIFAR-10.2,dog,frog,cat,2
+CIFAR-10.2,dog,horse,cat,1
+CIFAR-10.2,dog,horse,dog,5
+CIFAR-10.2,dog,ship,cat,1
+CIFAR-10.2,dog,ship,dog,2
+CIFAR-10.2,dog,truck,cat,1
+CIFAR-10.2,frog,automobile,cat,1
+CIFAR-10.2,frog,bird,cat,1
+CIFAR-10.2,frog,bird,dog,2
+CIFAR-10.2,frog,cat,dog,1
+CIFAR-10.2,frog,deer,cat,5
+CIFAR-10.2,frog,deer,dog,1
+CIFAR-10.2,frog,dog,cat,1
+CIFAR-10.2,frog,frog,cat,10
+CIFAR-10.2,frog,frog,dog,1
+CIFAR-10.2,frog,horse,cat,1
+CIFAR-10.2,frog,horse,dog,1
+CIFAR-10.2,frog,truck,cat,1
+CIFAR-10.2,frog,truck,dog,1
+CIFAR-10.2,horse,bird,cat,1
+CIFAR-10.2,horse,bird,dog,2
+CIFAR-10.2,horse,cat,dog,3
+CIFAR-10.2,horse,deer,cat,2
+CIFAR-10.2,horse,deer,dog,1
+CIFAR-10.2,horse,dog,cat,2
+CIFAR-10.2,horse,horse,cat,2
+CIFAR-10.2,horse,horse,dog,8
+CIFAR-10.2,horse,ship,cat,1
+CIFAR-10.2,ship,bird,dog,1
+CIFAR-10.2,ship,deer,cat,3
+CIFAR-10.2,ship,frog,cat,1
+CIFAR-10.2,ship,ship,cat,2
+CIFAR-10.2,ship,ship,dog,1
+CIFAR-10.2,ship,truck,cat,2
+CIFAR-10.2,truck,bird,cat,1
+STL-10,airplane,airplane,dog,5
+STL-10,airplane,bird,cat,3
+STL-10,airplane,bird,dog,1
+STL-10,airplane,deer,cat,1
+STL-10,airplane,frog,cat,2
+STL-10,airplane,horse,dog,2
+STL-10,airplane,ship,cat,2
+STL-10,airplane,truck,cat,2
+STL-10,automobile,automobile,cat,2
+STL-10,automobile,automobile,dog,1
+STL-10,automobile,bird,cat,1
+STL-10,automobile,deer,cat,1
+STL-10,automobile,dog,cat,1
+STL-10,automobile,frog,cat,2
+STL-10,automobile,horse,cat,2
+STL-10,automobile,truck,cat,1
+STL-10,automobile,truck,dog,3
+STL-10,bird,airplane,cat,3
+STL-10,bird,airplane,dog,2
+STL-10,bird,automobile,cat,1
+STL-10,bird,automobile,dog,2
+STL-10,bird,bird,cat,24
+STL-10,bird,bird,dog,32
+STL-10,bird,cat,dog,2
+STL-10,bird,deer,cat,4
+STL-10,bird,deer,dog,6
+STL-10,bird,dog,cat,5
+STL-10,bird,frog,cat,14
+STL-10,bird,frog,dog,5
+STL-10,bird,horse,cat,4
+STL-10,bird,horse,dog,8
+STL-10,bird,truck,cat,1
+STL-10,bird,truck,dog,2
+STL-10,cat,automobile,cat,4
+STL-10,cat,automobile,dog,1
+STL-10,cat,bird,cat,13
+STL-10,cat,bird,dog,7
+STL-10,cat,cat,dog,10
+STL-10,cat,deer,cat,27
+STL-10,cat,deer,dog,8
+STL-10,cat,dog,cat,10
+STL-10,cat,frog,cat,41
+STL-10,cat,frog,dog,10
+STL-10,cat,horse,cat,5
+STL-10,cat,horse,dog,8
+STL-10,cat,ship,cat,3
+STL-10,cat,ship,dog,1
+STL-10,cat,truck,cat,5
+STL-10,deer,airplane,cat,1
+STL-10,deer,automobile,cat,2
+STL-10,deer,bird,cat,5
+STL-10,deer,bird,dog,2
+STL-10,deer,deer,cat,17
+STL-10,deer,deer,dog,20
+STL-10,deer,dog,cat,5
+STL-10,deer,frog,cat,15
+STL-10,deer,frog,dog,4
+STL-10,deer,horse,cat,4
+STL-10,deer,horse,dog,13
+STL-10,deer,ship,dog,1
+STL-10,deer,truck,cat,4
+STL-10,dog,airplane,cat,1
+STL-10,dog,airplane,dog,2
+STL-10,dog,automobile,cat,1
+STL-10,dog,automobile,dog,2
+STL-10,dog,bird,cat,13
+STL-10,dog,bird,dog,18
+STL-10,dog,cat,dog,10
+STL-10,dog,deer,cat,5
+STL-10,dog,deer,dog,13
+STL-10,dog,dog,cat,9
+STL-10,dog,frog,cat,7
+STL-10,dog,frog,dog,7
+STL-10,dog,horse,cat,8
+STL-10,dog,horse,dog,34
+STL-10,dog,ship,cat,2
+STL-10,dog,truck,cat,2
+STL-10,dog,truck,dog,3
+STL-10,horse,automobile,cat,3
+STL-10,horse,automobile,dog,1
+STL-10,horse,bird,cat,2
+STL-10,horse,bird,dog,7
+STL-10,horse,cat,dog,5
+STL-10,horse,deer,cat,7
+STL-10,horse,deer,dog,7
+STL-10,horse,dog,cat,4
+STL-10,horse,frog,cat,3
+STL-10,horse,frog,dog,1
+STL-10,horse,horse,cat,15
+STL-10,horse,horse,dog,38
+STL-10,horse,truck,cat,5
+STL-10,horse,truck,dog,5
+STL-10,ship,automobile,dog,1
+STL-10,ship,bird,cat,1
+STL-10,ship,deer,cat,1
+STL-10,ship,deer,dog,2
+STL-10,ship,frog,cat,1
+STL-10,ship,ship,cat,6
+STL-10,ship,ship,dog,1
+STL-10,ship,truck,dog,3
+STL-10,truck,airplane,dog,1
+STL-10,truck,automobile,cat,1
+STL-10,truck,automobile,dog,1
+STL-10,truck,bird,cat,1
+STL-10,truck,dog,cat,1
+STL-10,truck,frog,cat,2
+STL-10,truck,horse,cat,3
+STL-10,truck,horse,dog,2
+STL-10,truck,ship,cat,1
+STL-10,truck,ship,dog,1
+STL-10,truck,truck,cat,4
+STL-10,truck,truck,dog,4
+COCO,automobile,cat,dog,1
+COCO,automobile,dog,cat,1
+COCO,automobile,truck,dog,1
+COCO,bird,airplane,cat,1
+COCO,bird,bird,cat,2
+COCO,bird,bird,dog,2
+COCO,bird,cat,dog,1
+COCO,bird,frog,dog,1
+COCO,cat,automobile,cat,1
+COCO,cat,bird,cat,1
+COCO,cat,bird,dog,1
+COCO,cat,cat,dog,1
+COCO,cat,frog,cat,1
+COCO,cat,horse,cat,1
+COCO,cat,horse,dog,1
+COCO,cat,truck,cat,1
+COCO,dog,bird,cat,1
+COCO,dog,bird,dog,2
+COCO,dog,deer,cat,1
+COCO,dog,deer,dog,1
+COCO,dog,dog,cat,3
+COCO,dog,frog,cat,1
+COCO,dog,horse,dog,4
+COCO,truck,bird,cat,2
+COCO,truck,truck,cat,1
+Open Images test,automobile,bird,dog,1
+Open Images test,automobile,dog,cat,1
+Open Images test,automobile,horse,dog,1
+Open Images test,cat,automobile,cat,1
+Open Images test,cat,bird,cat,1
+Open Images test,cat,bird,dog,2
+Open Images test,cat,cat,dog,2
+Open Images test,cat,deer,cat,3
+Open Images test,cat,deer,dog,3
+Open Images test,cat,dog,cat,7
+Open Images test,cat,frog,cat,3
+Open Images test,cat,frog,dog,1
+Open Images test,cat,horse,dog,2
+Open Images test,cat,truck,cat,1
+Open Images test,dog,airplane,dog,1
+Open Images test,dog,bird,cat,1
+Open Images test,dog,bird,dog,5
+Open Images test,dog,deer,cat,1
+Open Images test,dog,deer,dog,1
+Open Images test,dog,frog,cat,2
+Open Images test,dog,horse,cat,2
+Open Images test,dog,horse,dog,2
+Open Images test,dog,truck,cat,1
+Open Images validation,automobile,automobile,cat,1
+Open Images validation,automobile,deer,cat,1
+Open Images validation,cat,bird,cat,5
+Open Images validation,cat,deer,cat,1
+Open Images validation,cat,dog,cat,1
+Open Images validation,cat,frog,cat,5
+Open Images validation,cat,horse,cat,1
+Open Images validation,cat,horse,dog,2
+Open Images validation,cat,truck,cat,2
+Open Images validation,dog,bird,cat,1
+Open Images validation,dog,bird,dog,2
+Open Images validation,dog,cat,dog,3
+Open Images validation,dog,deer,cat,2
+Open Images validation,dog,deer,dog,1
+Open Images validation,dog,dog,cat,1
+Open Images validation,dog,frog,cat,2
+Open Images validation,dog,frog,dog,2
+Open Images validation,dog,horse,cat,1
+Open Images validation,dog,horse,dog,1
+Open Images validation,dog,truck,cat,2
+Open Images validation,truck,automobile,cat,1
+CINIC-10 test ImageNet,airplane,truck,cat,1
+CINIC-10 test ImageNet,automobile,cat,dog,1
+CINIC-10 test ImageNet,automobile,deer,dog,1
+CINIC-10 test ImageNet,automobile,truck,dog,1
+CINIC-10 test ImageNet,bird,airplane,cat,1
+CINIC-10 test ImageNet,bird,automobile,dog,1
+CINIC-10 test ImageNet,bird,bird,cat,2
+CINIC-10 test ImageNet,bird,bird,dog,6
+CINIC-10 test ImageNet,bird,deer,cat,2
+CINIC-10 test ImageNet,bird,dog,cat,1
+CINIC-10 test ImageNet,bird,frog,cat,3
+CINIC-10 test ImageNet,bird,frog,dog,1
+CINIC-10 test ImageNet,bird,horse,cat,1
+CINIC-10 test ImageNet,bird,ship,cat,1
+CINIC-10 test ImageNet,bird,truck,cat,1
+CINIC-10 test ImageNet,cat,bird,cat,1
+CINIC-10 test ImageNet,cat,bird,dog,3
+CINIC-10 test ImageNet,cat,cat,dog,2
+CINIC-10 test ImageNet,cat,deer,cat,1
+CINIC-10 test ImageNet,cat,deer,dog,3
+CINIC-10 test ImageNet,cat,dog,cat,2
+CINIC-10 test ImageNet,cat,frog,cat,7
+CINIC-10 test ImageNet,cat,horse,dog,4
+CINIC-10 test ImageNet,deer,bird,cat,1
+CINIC-10 test ImageNet,deer,bird,dog,2
+CINIC-10 test ImageNet,deer,deer,cat,4
+CINIC-10 test ImageNet,deer,deer,dog,3
+CINIC-10 test ImageNet,deer,frog,cat,3
+CINIC-10 test ImageNet,deer,horse,dog,1
+CINIC-10 test ImageNet,dog,bird,cat,1
+CINIC-10 test ImageNet,dog,cat,dog,1
+CINIC-10 test ImageNet,dog,deer,cat,1
+CINIC-10 test ImageNet,dog,deer,dog,4
+CINIC-10 test ImageNet,dog,dog,cat,1
+CINIC-10 test ImageNet,dog,frog,cat,1
+CINIC-10 test ImageNet,dog,frog,dog,2
+CINIC-10 test ImageNet,dog,horse,cat,2
+CINIC-10 test ImageNet,dog,horse,dog,3
+CINIC-10 test ImageNet,dog,ship,cat,1
+CINIC-10 test ImageNet,dog,truck,dog,1
+CINIC-10 test ImageNet,frog,bird,cat,2
+CINIC-10 test ImageNet,frog,deer,cat,1
+CINIC-10 test ImageNet,frog,deer,dog,1
+CINIC-10 test ImageNet,frog,frog,cat,7
+CINIC-10 test ImageNet,frog,frog,dog,1
+CINIC-10 test ImageNet,horse,bird,dog,2
+CINIC-10 test ImageNet,horse,cat,dog,1
+CINIC-10 test ImageNet,horse,dog,cat,1
+CINIC-10 test ImageNet,horse,frog,dog,1
+CINIC-10 test ImageNet,horse,horse,cat,1
+CINIC-10 test ImageNet,horse,horse,dog,5
+CINIC-10 test ImageNet,ship,airplane,cat,2
+CINIC-10 test ImageNet,ship,bird,dog,2
+CINIC-10 test ImageNet,ship,deer,dog,2
+CINIC-10 test ImageNet,ship,frog,cat,1
+CINIC-10 test ImageNet,ship,ship,cat,1
+CINIC-10 test ImageNet,truck,automobile,dog,1
+CINIC-10 test ImageNet,truck,horse,dog,1
+CINIC-10 test ImageNet,truck,truck,cat,1
+CINIC-10 validation ImageNet,airplane,bird,cat,1
+CINIC-10 validation ImageNet,airplane,deer,cat,1
+CINIC-10 validation ImageNet,airplane,deer,dog,1
+CINIC-10 validation ImageNet,automobile,bird,cat,1
+CINIC-10 validation ImageNet,automobile,bird,dog,2
+CINIC-10 validation ImageNet,automobile,horse,dog,1
+CINIC-10 validation ImageNet,bird,bird,cat,3
+CINIC-10 validation ImageNet,bird,bird,dog,3
+CINIC-10 validation ImageNet,bird,deer,cat,3
+CINIC-10 validation ImageNet,bird,deer,dog,1
+CINIC-10 validation ImageNet,bird,frog,cat,6
+CINIC-10 validation ImageNet,bird,truck,dog,1
+CINIC-10 validation ImageNet,cat,bird,cat,1
+CINIC-10 validation ImageNet,cat,bird,dog,2
+CINIC-10 validation ImageNet,cat,cat,dog,2
+CINIC-10 validation ImageNet,cat,deer,cat,2
+CINIC-10 validation ImageNet,cat,dog,cat,1
+CINIC-10 validation ImageNet,cat,frog,cat,5
+CINIC-10 validation ImageNet,cat,horse,cat,1
+CINIC-10 validation ImageNet,cat,ship,cat,1
+CINIC-10 validation ImageNet,cat,truck,cat,3
+CINIC-10 validation ImageNet,cat,truck,dog,1
+CINIC-10 validation ImageNet,deer,airplane,dog,2
+CINIC-10 validation ImageNet,deer,bird,cat,1
+CINIC-10 validation ImageNet,deer,bird,dog,1
+CINIC-10 validation ImageNet,deer,cat,dog,2
+CINIC-10 validation ImageNet,deer,deer,cat,3
+CINIC-10 validation ImageNet,deer,deer,dog,3
+CINIC-10 validation ImageNet,deer,frog,cat,2
+CINIC-10 validation ImageNet,deer,horse,cat,1
+CINIC-10 validation ImageNet,deer,truck,cat,1
+CINIC-10 validation ImageNet,dog,airplane,cat,1
+CINIC-10 validation ImageNet,dog,automobile,cat,2
+CINIC-10 validation ImageNet,dog,bird,cat,2
+CINIC-10 validation ImageNet,dog,bird,dog,6
+CINIC-10 validation ImageNet,dog,cat,dog,1
+CINIC-10 validation ImageNet,dog,deer,cat,2
+CINIC-10 validation ImageNet,dog,deer,dog,1
+CINIC-10 validation ImageNet,dog,frog,cat,1
+CINIC-10 validation ImageNet,dog,horse,cat,1
+CINIC-10 validation ImageNet,dog,horse,dog,1
+CINIC-10 validation ImageNet,dog,ship,cat,1
+CINIC-10 validation ImageNet,dog,truck,dog,1
+CINIC-10 validation ImageNet,frog,bird,cat,2
+CINIC-10 validation ImageNet,frog,deer,cat,3
+CINIC-10 validation ImageNet,frog,frog,cat,5
+CINIC-10 validation ImageNet,frog,frog,dog,2
+CINIC-10 validation ImageNet,frog,horse,cat,1
+CINIC-10 validation ImageNet,frog,ship,cat,1
+CINIC-10 validation ImageNet,frog,truck,dog,1
+CINIC-10 validation ImageNet,horse,automobile,cat,2
+CINIC-10 validation ImageNet,horse,bird,cat,1
+CINIC-10 validation ImageNet,horse,bird,dog,2
+CINIC-10 validation ImageNet,horse,deer,dog,1
+CINIC-10 validation ImageNet,horse,dog,cat,1
+CINIC-10 validation ImageNet,horse,horse,cat,2
+CINIC-10 validation ImageNet,horse,horse,dog,4
+CINIC-10 validation ImageNet,horse,ship,cat,1
+CINIC-10 validation ImageNet,ship,bird,cat,1
+CINIC-10 validation ImageNet,ship,dog,cat,1
+CINIC-10 validation ImageNet,ship,frog,cat,1
+CINIC-10 validation ImageNet,ship,horse,dog,1
+CINIC-10 validation ImageNet,ship,truck,cat,2
+CINIC-10 validation ImageNet,truck,automobile,cat,1
+CINIC-10 validation ImageNet,truck,bird,dog,1
+CINIC-10 validation ImageNet,truck,deer,cat,1
+CINIC-10 validation ImageNet,truck,truck,cat,2
+Oxford-IIIT Pet,cat,airplane,cat,1
+Oxford-IIIT Pet,cat,automobile,cat,1
+Oxford-IIIT Pet,cat,bird,cat,5
+Oxford-IIIT Pet,cat,bird,dog,1
+Oxford-IIIT Pet,cat,deer,cat,4
+Oxford-IIIT Pet,cat,deer,dog,1
+Oxford-IIIT Pet,cat,dog,cat,11
+Oxford-IIIT Pet,cat,frog,cat,10
+Oxford-IIIT Pet,cat,frog,dog,2
+Oxford-IIIT Pet,cat,horse,cat,2
+Oxford-IIIT Pet,cat,horse,dog,4
+Oxford-IIIT Pet,cat,ship,cat,1
+Oxford-IIIT Pet,cat,truck,cat,5
+Oxford-IIIT Pet,cat,truck,dog,2
+Oxford-IIIT Pet,dog,airplane,cat,1
+Oxford-IIIT Pet,dog,automobile,cat,2
+Oxford-IIIT Pet,dog,bird,cat,4
+Oxford-IIIT Pet,dog,bird,dog,7
+Oxford-IIIT Pet,dog,cat,dog,1
+Oxford-IIIT Pet,dog,deer,cat,1
+Oxford-IIIT Pet,dog,dog,cat,4
+Oxford-IIIT Pet,dog,frog,cat,6
+Oxford-IIIT Pet,dog,frog,dog,1
+Oxford-IIIT Pet,dog,horse,cat,2
+Oxford-IIIT Pet,dog,horse,dog,11
+Oxford-IIIT Pet,dog,truck,cat,2
+Oxford-IIIT Pet,dog,truck,dog,2
+New VOC2007 test crops,airplane,automobile,dog,1
+New VOC2007 test crops,airplane,bird,cat,1
+New VOC2007 test crops,bird,airplane,cat,1
+New VOC2007 test crops,bird,bird,cat,2
+New VOC2007 test crops,bird,bird,dog,3
+New VOC2007 test crops,bird,deer,cat,1
+New VOC2007 test crops,bird,deer,dog,4
+New VOC2007 test crops,bird,dog,cat,2
+New VOC2007 test crops,bird,frog,cat,3
+New VOC2007 test crops,bird,horse,dog,1
+New VOC2007 test crops,cat,automobile,cat,2
+New VOC2007 test crops,cat,bird,cat,3
+New VOC2007 test crops,cat,bird,dog,2
+New VOC2007 test crops,cat,cat,dog,3
+New VOC2007 test crops,cat,deer,cat,3
+New VOC2007 test crops,cat,dog,cat,5
+New VOC2007 test crops,cat,frog,cat,3
+New VOC2007 test crops,cat,ship,cat,1
+New VOC2007 test crops,cat,ship,dog,1
+New VOC2007 test crops,cat,truck,cat,1
+New VOC2007 test crops,dog,automobile,cat,2
+New VOC2007 test crops,dog,bird,cat,1
+New VOC2007 test crops,dog,bird,dog,2
+New VOC2007 test crops,dog,cat,dog,1
+New VOC2007 test crops,dog,deer,cat,1
+New VOC2007 test crops,dog,deer,dog,4
+New VOC2007 test crops,dog,dog,cat,1
+New VOC2007 test crops,dog,frog,dog,1
+New VOC2007 test crops,dog,horse,cat,3
+New VOC2007 test crops,dog,horse,dog,4
+New VOC2007 test crops,dog,truck,dog,2
+New VOC2007 test crops,horse,automobile,cat,1
+New VOC2007 test crops,horse,bird,dog,1
+New VOC2007 test crops,horse,deer,cat,1
+New VOC2007 test crops,horse,deer,dog,1
+New VOC2007 test crops,horse,dog,cat,1
+New VOC2007 test crops,horse,horse,dog,3
+New VOC2007 test crops,horse,truck,dog,2
+New VOC2007 test crops,ship,bird,dog,1
+New VOC2007 test crops,ship,deer,cat,1
+New VOC2007 test crops,ship,horse,cat,2
+New VOC2007 test crops,ship,horse,dog,1
+New VOC2007 test crops,ship,ship,cat,1
+New CINIC-10 train ImageNet,airplane,bird,cat,1
+New CINIC-10 train ImageNet,airplane,deer,cat,1
+New CINIC-10 train ImageNet,airplane,ship,dog,1
+New CINIC-10 train ImageNet,airplane,truck,dog,1
+New CINIC-10 train ImageNet,automobile,bird,dog,1
+New CINIC-10 train ImageNet,automobile,deer,cat,1
+New CINIC-10 train ImageNet,automobile,frog,cat,1
+New CINIC-10 train ImageNet,automobile,horse,cat,1
+New CINIC-10 train ImageNet,automobile,truck,cat,2
+New CINIC-10 train ImageNet,bird,airplane,cat,1
+New CINIC-10 train ImageNet,bird,bird,dog,1
+New CINIC-10 train ImageNet,bird,deer,cat,4
+New CINIC-10 train ImageNet,bird,deer,dog,2
+New CINIC-10 train ImageNet,bird,frog,cat,1
+New CINIC-10 train ImageNet,bird,horse,dog,1
+New CINIC-10 train ImageNet,cat,automobile,cat,1
+New CINIC-10 train ImageNet,cat,bird,cat,1
+New CINIC-10 train ImageNet,cat,bird,dog,3
+New CINIC-10 train ImageNet,cat,deer,cat,2
+New CINIC-10 train ImageNet,cat,deer,dog,3
+New CINIC-10 train ImageNet,cat,dog,cat,1
+New CINIC-10 train ImageNet,cat,frog,cat,1
+New CINIC-10 train ImageNet,cat,frog,dog,2
+New CINIC-10 train ImageNet,cat,horse,dog,4
+New CINIC-10 train ImageNet,cat,truck,dog,1
+New CINIC-10 train ImageNet,deer,bird,cat,2
+New CINIC-10 train ImageNet,deer,cat,dog,1
+New CINIC-10 train ImageNet,deer,deer,dog,2
+New CINIC-10 train ImageNet,deer,frog,cat,1
+New CINIC-10 train ImageNet,deer,horse,cat,2
+New CINIC-10 train ImageNet,deer,horse,dog,2
+New CINIC-10 train ImageNet,deer,truck,dog,1
+New CINIC-10 train ImageNet,dog,bird,cat,1
+New CINIC-10 train ImageNet,dog,bird,dog,2
+New CINIC-10 train ImageNet,dog,deer,cat,3
+New CINIC-10 train ImageNet,dog,deer,dog,2
+New CINIC-10 train ImageNet,dog,dog,cat,3
+New CINIC-10 train ImageNet,dog,frog,cat,1
+New CINIC-10 train ImageNet,dog,horse,dog,3
+New CINIC-10 train ImageNet,dog,truck,cat,1
+New CINIC-10 train ImageNet,dog,truck,dog,1
+New CINIC-10 train ImageNet,frog,bird,cat,3
+New CINIC-10 train ImageNet,frog,frog,cat,3
+New CINIC-10 train ImageNet,frog,frog,dog,2
+New CINIC-10 train ImageNet,horse,automobile,dog,1
+New CINIC-10 train ImageNet,horse,bird,dog,1
+New CINIC-10 train ImageNet,horse,cat,dog,1
+New CINIC-10 train ImageNet,horse,deer,dog,1
+New CINIC-10 train ImageNet,horse,horse,cat,1
+New CINIC-10 train ImageNet,horse,horse,dog,3
+New CINIC-10 train ImageNet,horse,ship,cat,1
+New CINIC-10 train ImageNet,ship,automobile,cat,1
+New CINIC-10 train ImageNet,ship,bird,cat,1
+New CINIC-10 train ImageNet,ship,cat,dog,1
+New CINIC-10 train ImageNet,ship,deer,cat,1
+New CINIC-10 train ImageNet,ship,frog,dog,1
+New CINIC-10 train ImageNet,ship,horse,dog,2
+New CINIC-10 train ImageNet,ship,truck,dog,1
+New CINIC-10 train ImageNet,truck,frog,cat,1
+New CINIC-10 train ImageNet,truck,frog,dog,1
+New CINIC-10 train ImageNet,truck,horse,cat,1
+New CINIC-10 train ImageNet,truck,truck,cat,3
+New images combined,airplane,automobile,dog,1
+New images combined,airplane,bird,cat,2
+New images combined,airplane,deer,cat,1
+New images combined,airplane,ship,dog,1
+New images combined,airplane,truck,dog,1
+New images combined,automobile,bird,dog,1
+New images combined,automobile,deer,cat,1
+New images combined,automobile,frog,cat,1
+New images combined,automobile,horse,cat,1
+New images combined,automobile,truck,cat,2
+New images combined,bird,airplane,cat,2
+New images combined,bird,bird,cat,2
+New images combined,bird,bird,dog,4
+New images combined,bird,deer,cat,5
+New images combined,bird,deer,dog,6
+New images combined,bird,dog,cat,2
+New images combined,bird,frog,cat,4
+New images combined,bird,horse,dog,2
+New images combined,cat,automobile,cat,3
+New images combined,cat,bird,cat,4
+New images combined,cat,bird,dog,5
+New images combined,cat,cat,dog,3
+New images combined,cat,deer,cat,5
+New images combined,cat,deer,dog,3
+New images combined,cat,dog,cat,6
+New images combined,cat,frog,cat,4
+New images combined,cat,frog,dog,2
+New images combined,cat,horse,dog,4
+New images combined,cat,ship,cat,1
+New images combined,cat,ship,dog,1
+New images combined,cat,truck,cat,1
+New images combined,cat,truck,dog,1
+New images combined,deer,bird,cat,2
+New images combined,deer,cat,dog,1
+New images combined,deer,deer,dog,2
+New images combined,deer,frog,cat,1
+New images combined,deer,horse,cat,2
+New images combined,deer,horse,dog,2
+New images combined,deer,truck,dog,1
+New images combined,dog,automobile,cat,2
+New images combined,dog,bird,cat,2
+New images combined,dog,bird,dog,4
+New images combined,dog,cat,dog,1
+New images combined,dog,deer,cat,4
+New images combined,dog,deer,dog,6
+New images combined,dog,dog,cat,4
+New images combined,dog,frog,cat,1
+New images combined,dog,frog,dog,1
+New images combined,dog,horse,cat,3
+New images combined,dog,horse,dog,7
+New images combined,dog,truck,cat,1
+New images combined,dog,truck,dog,3
+New images combined,frog,bird,cat,3
+New images combined,frog,frog,cat,3
+New images combined,frog,frog,dog,2
+New images combined,horse,automobile,cat,1
+New images combined,horse,automobile,dog,1
+New images combined,horse,bird,dog,2
+New images combined,horse,cat,dog,1
+New images combined,horse,deer,cat,1
+New images combined,horse,deer,dog,2
+New images combined,horse,dog,cat,1
+New images combined,horse,horse,cat,1
+New images combined,horse,horse,dog,6
+New images combined,horse,ship,cat,1
+New images combined,horse,truck,dog,2
+New images combined,ship,automobile,cat,1
+New images combined,ship,bird,cat,1
+New images combined,ship,bird,dog,1
+New images combined,ship,cat,dog,1
+New images combined,ship,deer,cat,2
+New images combined,ship,frog,dog,1
+New images combined,ship,horse,cat,2
+New images combined,ship,horse,dog,3
+New images combined,ship,ship,cat,1
+New images combined,ship,truck,dog,1
+New images combined,truck,frog,cat,1
+New images combined,truck,frog,dog,1
+New images combined,truck,horse,cat,1
+New images combined,truck,truck,cat,3
+All images,airplane,airplane,cat,15
+All images,airplane,airplane,dog,9
+All images,airplane,automobile,cat,1
+All images,airplane,automobile,dog,1
+All images,airplane,bird,cat,19
+All images,airplane,bird,dog,5
+All images,airplane,cat,dog,1
+All images,airplane,deer,cat,6
+All images,airplane,deer,dog,3
+All images,airplane,dog,cat,1
+All images,airplane,frog,cat,10
+All images,airplane,horse,cat,2
+All images,airplane,horse,dog,5
+All images,airplane,ship,cat,6
+All images,airplane,ship,dog,1
+All images,airplane,truck,cat,4
+All images,airplane,truck,dog,4
+All images,automobile,airplane,cat,1
+All images,automobile,automobile,cat,8
+All images,automobile,automobile,dog,6
+All images,automobile,bird,cat,4
+All images,automobile,bird,dog,4
+All images,automobile,cat,dog,2
+All images,automobile,deer,cat,4
+All images,automobile,deer,dog,2
+All images,automobile,dog,cat,5
+All images,automobile,frog,cat,7
+All images,automobile,horse,cat,3
+All images,automobile,horse,dog,5
+All images,automobile,ship,cat,1
+All images,automobile,truck,cat,6
+All images,automobile,truck,dog,9
+All images,bird,airplane,cat,11
+All images,bird,airplane,dog,4
+All images,bird,automobile,cat,6
+All images,bird,automobile,dog,3
+All images,bird,bird,cat,73
+All images,bird,bird,dog,85
+All images,bird,cat,dog,6
+All images,bird,deer,cat,25
+All images,bird,deer,dog,27
+All images,bird,dog,cat,13
+All images,bird,frog,cat,44
+All images,bird,frog,dog,11
+All images,bird,horse,cat,7
+All images,bird,horse,dog,17
+All images,bird,ship,cat,2
+All images,bird,ship,dog,1
+All images,bird,truck,cat,6
+All images,bird,truck,dog,4
+All images,cat,airplane,cat,7
+All images,cat,airplane,dog,2
+All images,cat,automobile,cat,15
+All images,cat,automobile,dog,1
+All images,cat,bird,cat,45
+All images,cat,bird,dog,44
+All images,cat,cat,dog,35
+All images,cat,deer,cat,63
+All images,cat,deer,dog,42
+All images,cat,dog,cat,59
+All images,cat,frog,cat,107
+All images,cat,frog,dog,21
+All images,cat,horse,cat,19
+All images,cat,horse,dog,38
+All images,cat,ship,cat,15
+All images,cat,ship,dog,4
+All images,cat,truck,cat,23
+All images,cat,truck,dog,6
+All images,deer,airplane,cat,1
+All images,deer,airplane,dog,5
+All images,deer,automobile,cat,4
+All images,deer,automobile,dog,1
+All images,deer,bird,cat,19
+All images,deer,bird,dog,12
+All images,deer,cat,dog,10
+All images,deer,deer,cat,51
+All images,deer,deer,dog,69
+All images,deer,dog,cat,7
+All images,deer,frog,cat,36
+All images,deer,frog,dog,7
+All images,deer,horse,cat,12
+All images,deer,horse,dog,32
+All images,deer,ship,cat,1
+All images,deer,ship,dog,1
+All images,deer,truck,cat,8
+All images,deer,truck,dog,2
+All images,dog,airplane,cat,7
+All images,dog,airplane,dog,8
+All images,dog,automobile,cat,7
+All images,dog,automobile,dog,2
+All images,dog,bird,cat,34
+All images,dog,bird,dog,72
+All images,dog,cat,dog,24
+All images,dog,deer,cat,29
+All images,dog,deer,dog,50
+All images,dog,dog,cat,53
+All images,dog,frog,cat,33
+All images,dog,frog,dog,18
+All images,dog,horse,cat,31
+All images,dog,horse,dog,97
+All images,dog,ship,cat,10
+All images,dog,ship,dog,3
+All images,dog,truck,cat,11
+All images,dog,truck,dog,14
+All images,frog,automobile,cat,3
+All images,frog,automobile,dog,2
+All images,frog,bird,cat,24
+All images,frog,bird,dog,8
+All images,frog,cat,dog,3
+All images,frog,deer,cat,20
+All images,frog,deer,dog,9
+All images,frog,dog,cat,6
+All images,frog,frog,cat,74
+All images,frog,frog,dog,18
+All images,frog,horse,cat,6
+All images,frog,horse,dog,6
+All images,frog,ship,cat,3
+All images,frog,truck,cat,4
+All images,frog,truck,dog,2
+All images,horse,airplane,cat,1
+All images,horse,automobile,cat,6
+All images,horse,automobile,dog,3
+All images,horse,bird,cat,10
+All images,horse,bird,dog,25
+All images,horse,cat,dog,15
+All images,horse,deer,cat,13
+All images,horse,deer,dog,17
+All images,horse,dog,cat,11
+All images,horse,frog,cat,6
+All images,horse,frog,dog,5
+All images,horse,horse,cat,30
+All images,horse,horse,dog,92
+All images,horse,ship,cat,3
+All images,horse,ship,dog,1
+All images,horse,truck,cat,7
+All images,horse,truck,dog,9
+All images,ship,airplane,cat,3
+All images,ship,airplane,dog,1
+All images,ship,automobile,cat,2
+All images,ship,automobile,dog,1
+All images,ship,bird,cat,3
+All images,ship,bird,dog,5
+All images,ship,cat,dog,1
+All images,ship,deer,cat,8
+All images,ship,deer,dog,5
+All images,ship,dog,cat,1
+All images,ship,frog,cat,5
+All images,ship,frog,dog,1
+All images,ship,horse,cat,2
+All images,ship,horse,dog,6
+All images,ship,ship,cat,17
+All images,ship,ship,dog,6
+All images,ship,truck,cat,5
+All images,ship,truck,dog,7
+All images,truck,airplane,cat,1
+All images,truck,airplane,dog,2
+All images,truck,automobile,cat,5
+All images,truck,automobile,dog,6
+All images,truck,bird,cat,8
+All images,truck,bird,dog,1
+All images,truck,cat,dog,1
+All images,truck,deer,cat,4
+All images,truck,deer,dog,2
+All images,truck,dog,cat,2
+All images,truck,frog,cat,7
+All images,truck,frog,dog,1
+All images,truck,horse,cat,6
+All images,truck,horse,dog,5
+All images,truck,ship,cat,2
+All images,truck,ship,dog,2
+All images,truck,truck,cat,18
+All images,truck,truck,dog,8

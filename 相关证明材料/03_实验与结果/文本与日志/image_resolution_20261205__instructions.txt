@@ -1,0 +1,9 @@
+current12
+Conv2 cycles=56174 weight_words=18432 other_words=1536 vector_words=19968 VMAC4=9216 vector_busy=24960 LVB_busy=24960 VMAC4_busy=0
+conv2 activation_reads=3072 scalar_other_reads=2 multiplier_words=512
+E:\codexproject\epv32_resolution_20261205\profile\pynq_conv2_profile12.v:119: $finish called at 1301140000 (1ps)
+
+rowtiled
+Conv2 cycles=30912 weight_words=6912 other_words=208 vector_words=7120 VMAC4=9216 vector_busy=8900 LVB_busy=8900 VMAC4_busy=0
+conv2 activation_reads=3584 scalar_other_reads=52 multiplier_words=16
+E:\codexproject\epv32_resolution_20261205\profile\pynq_conv2_profile12.v:119: $finish called at 1301140000 (1ps)

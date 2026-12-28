@@ -1,0 +1,18 @@
+source,first_index,end_index_exclusive
+CIFAR-10,0,10000
+CIFAR-10.1,10000,12000
+CIFAR-10.2,12000,14000
+STL-10,14000,21200
+COCO,21200,21469
+Open Images test,21469,21981
+Open Images validation,21981,22365
+CINIC-10 ImageNet,22365,23645
+NICO++ outdoor,23645,24913
+COCO full scenes,24913,25107
+Open Images full scenes,25107,25577
+KITTI road,25577,25787
+FishEye8K,25787,25892
+VisDrone,25892,26003
+VisDrone validation,26003,26187
+BDD100K previously tested,26187,26420
+BDD100K new,26420,26712

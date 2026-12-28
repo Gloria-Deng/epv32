@@ -1,0 +1,7 @@
+{"seed": 20261441, "mode": "strict", "epoch": 1, "loss": 83.69740200042725, "projected_batches": 35, "fallback_batches": 0, "max_positive_projection": 1.6991155149526094e-08}
+BN_FOLD_MAX_ABS_DEV 6.217e-15
+WROTE cifar_int8.h 213673 bytes
+{"seed": 20261441, "mode": "strict", "epoch": 2, "loss": 80.59504566192626, "projected_batches": 11, "fallback_batches": 0, "max_positive_projection": 1.536008653602039e-08}
+{"seed": 20261441, "mode": "strict", "epoch": 3, "loss": 79.14610748291015, "projected_batches": 16, "fallback_batches": 0, "max_positive_projection": 2.1908711289597704e-08}
+BN_FOLD_MAX_ABS_DEV 5.329e-15
+WROTE cifar_int8.h 213670 bytes

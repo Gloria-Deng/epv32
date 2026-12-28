@@ -1,0 +1,7 @@
+{
+  "base_road333_correct_34": true,
+  "base_night_correct_10": true,
+  "base_mio_holdout_correct_24": true,
+  "all_eight_retained_sources_present": true,
+  "per_sample_rows": 85026
+}

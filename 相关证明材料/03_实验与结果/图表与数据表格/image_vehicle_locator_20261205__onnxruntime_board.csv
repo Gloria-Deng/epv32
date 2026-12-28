@@ -1,0 +1,5 @@
+source,method,images,onnxruntime_correct,cars,trucks,newly_correct,newly_wrong,changed_prediction_vs_opencv,mean_cycles,p95_cycles
+bdd_held,yolox,292,174,126,48,67,37,0,50175.609589041094,50180.0
+bdd_held,yolox_context,292,166,101,65,48,26,0,50174.45205479452,50180.0
+a2d2,yolox,329,194,140,54,162,20,1,50176.51671732523,50182.0
+a2d2,yolox_context,329,106,24,82,65,11,0,50173.32522796353,50180.0

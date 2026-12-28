@@ -1,0 +1,9 @@
+selection_reason,target_id,frame_id,photo,class_name,corrected_first_loss_stage,corrected_raw_vehicle_score_near,corrected_scaled_full_short_px,corrected_suitable_candidate_max_confidence,corrected_selected,prediction,predicted_class_name
+closest_raw_vehicle_score,VT030_T01,VT030,DJI_20231101211205_0146_V.JPG,car,formal_priority_selected_other,0.35325211222715325,29.004576659038904,0.353252112865448,0,6,frog
+closest_raw_vehicle_score,VT036_T02,VT036,DJI_20231101211441_0214_V.JPG,truck,candidate_below_crop_threshold,0.17694346416362805,28.260869565217394,0.17694346606731415,0,3,cat
+closest_raw_vehicle_score,VT013_T01,VT013,DJI_20231101205511_0037_V.JPG,car,candidate_below_crop_threshold,0.11031174346848971,14.874141876430206,0.11031174659729004,0,3,cat
+earliest_no_anchor,VT020_T01,VT020,DJI_20231101210743_0015_V.JPG,car,no_anchor_iou_050,0.0,15.656025934401221,0.0,0,3,cat
+earliest_no_anchor,VT023_T02,VT023,DJI_20231101210907_0057_V.JPG,car,no_anchor_iou_050,0.0,17.54851258581236,0.0,0,3,cat
+earliest_no_anchor,VT042_T01,VT042,DJI_20231101211732_0286_V.JPG,car,no_anchor_iou_050,0.0,29.004576659038904,0.0,0,3,cat
+selected_but_classification_wrong,VT012_T01,VT012,DJI_20231101205445_0024_V.JPG,car,selected_classification_wrong,0.46426595980437924,20.57589626239512,0.46426597237586975,1,3,cat
+selected_but_classification_wrong,VT018_T01,VT018,DJI_20231101205810_0099_V.JPG,car,selected_classification_wrong,0.5324767350916773,31.235697940503428,0.5324767231941223,1,3,cat

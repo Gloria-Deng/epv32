@@ -1,0 +1,427 @@
+{
+  "class_names": {
+    "1": "car",
+    "9": "truck"
+  },
+  "mio": {
+    "class_quotas": {
+      "1": {
+        "quotas": {
+          "dev": 54,
+          "holdout": 54,
+          "train": 432
+        },
+        "source_count": 540
+      },
+      "9": {
+        "quotas": {
+          "dev": 54,
+          "holdout": 54,
+          "train": 432
+        },
+        "source_count": 540
+      }
+    },
+    "source": {
+      "class_counts": {
+        "1": 540,
+        "9": 540
+      },
+      "csv": "E:\\codexproject\\epv32_fixed_vehicle_20261205\\mio\\training.csv",
+      "csv_sha256": "315d60ef0b06e27f0e2954a87ac674f4bdee9c9621a76b301e30e7f8bc8d738e",
+      "npz": "E:\\codexproject\\epv32_fixed_vehicle_20261205\\mio\\training.npz",
+      "npz_sha256": "cfea0f7b1aab046c594cd69716f820d47311f0c5f5528bfcfdd67574caa92efc",
+      "rows": 1080
+    },
+    "split_method": {
+      "class_balance": "independent quotas per label",
+      "hash": "sha256(photo_filename_utf8)",
+      "quota_rounding": "largest_remainder",
+      "target_ratios": {
+        "dev": 0.1,
+        "holdout": 0.1,
+        "train": 0.8
+      },
+      "tie_breaker": "photo_filename",
+      "type": "per_class_stable_hash_rank"
+    },
+    "splits": {
+      "dev": {
+        "arrays": {
+          "closeups": {
+            "dtype": "uint8",
+            "shape": [
+              108,
+              32,
+              32,
+              3
+            ]
+          },
+          "ids": {
+            "dtype": "<U12",
+            "shape": [
+              108
+            ]
+          },
+          "images": {
+            "dtype": "uint8",
+            "shape": [
+              108,
+              32,
+              32,
+              3
+            ]
+          },
+          "labels": {
+            "dtype": "int64",
+            "shape": [
+              108
+            ]
+          }
+        },
+        "class_counts": {
+          "1": 54,
+          "9": 54
+        },
+        "class_names": {
+          "1": "car",
+          "9": "truck"
+        },
+        "count": 108,
+        "file_bytes": 612043,
+        "file_sha256": "7450b68bec4e85bdd38406037d13043a5f3ea3f3545758e4e204f90dc1848ba2",
+        "ids_sha256": "5e17f05a45e064ddec12bca0ac245c3cc897eed8b9116b941b32fee51a15dd9c",
+        "path": "E:\\codexproject\\epv32_diverse_truck_sources_20261205\\mio_dev.npz"
+      },
+      "holdout": {
+        "arrays": {
+          "closeups": {
+            "dtype": "uint8",
+            "shape": [
+              108,
+              32,
+              32,
+              3
+            ]
+          },
+          "ids": {
+            "dtype": "<U12",
+            "shape": [
+              108
+            ]
+          },
+          "images": {
+            "dtype": "uint8",
+            "shape": [
+              108,
+              32,
+              32,
+              3
+            ]
+          },
+          "labels": {
+            "dtype": "int64",
+            "shape": [
+              108
+            ]
+          }
+        },
+        "class_counts": {
+          "1": 54,
+          "9": 54
+        },
+        "class_names": {
+          "1": "car",
+          "9": "truck"
+        },
+        "count": 108,
+        "file_bytes": 612018,
+        "file_sha256": "b2bc93098c8244b669e5a91fa04b40546135516d7f0aa2d8422b3cadb3024c51",
+        "ids_sha256": "659bed13906eaf159c599ea24dc7604b73c1c3bf8c683e670c181a6ff6de983e",
+        "path": "E:\\codexproject\\epv32_diverse_truck_sources_20261205\\mio_holdout.npz"
+      },
+      "train": {
+        "arrays": {
+          "closeups": {
+            "dtype": "uint8",
+            "shape": [
+              864,
+              32,
+              32,
+              3
+            ]
+          },
+          "ids": {
+            "dtype": "<U12",
+            "shape": [
+              864
+            ]
+          },
+          "images": {
+            "dtype": "uint8",
+            "shape": [
+              864,
+              32,
+              32,
+              3
+            ]
+          },
+          "labels": {
+            "dtype": "int64",
+            "shape": [
+              864
+            ]
+          }
+        },
+        "class_counts": {
+          "1": 432,
+          "9": 432
+        },
+        "class_names": {
+          "1": "car",
+          "9": "truck"
+        },
+        "count": 864,
+        "file_bytes": 4891519,
+        "file_sha256": "165c93ea5a660b677af9f0216f54363c09165f3d94c219fd65a5c8f4f8bf4dfa",
+        "ids_sha256": "ea4e71dbb85576dfa4a8be0f7c5547f7ef0f7ac1076307fc636353f5af853abf",
+        "path": "E:\\codexproject\\epv32_diverse_truck_sources_20261205\\mio_train.npz"
+      }
+    }
+  },
+  "row_manifests": {
+    "mio_splits.csv": 1080,
+    "traffic_splits.csv": 437
+  },
+  "schema_version": 1,
+  "traffic": {
+    "date_policy": "ISO date parsed from group/frame/photo; 'unknown' when source metadata is undated",
+    "id_policy": "source|group|partition|frame|photo|track=...|target=...|label=...",
+    "selection": "source == 'TrafficNight' and mode == 'marked' only; original training/development/held partitions preserved",
+    "source_root": "E:\\codexproject\\epv32_night_vehicle_20261205\\views",
+    "splits": {
+      "dev": {
+        "arrays": {
+          "dates": {
+            "dtype": "<U10",
+            "shape": [
+              74
+            ]
+          },
+          "groups": {
+            "dtype": "<U8",
+            "shape": [
+              74
+            ]
+          },
+          "ids": {
+            "dtype": "<U111",
+            "shape": [
+              74
+            ]
+          },
+          "images": {
+            "dtype": "uint8",
+            "shape": [
+              74,
+              32,
+              32,
+              3
+            ]
+          },
+          "labels": {
+            "dtype": "int64",
+            "shape": [
+              74
+            ]
+          }
+        },
+        "class_counts": {
+          "1": 44,
+          "9": 30
+        },
+        "class_names": {
+          "1": "car",
+          "9": "truck"
+        },
+        "date_counts": {
+          "2023-10-27": 15,
+          "2023-11-01": 59
+        },
+        "excluded_rows": 444,
+        "file_bytes": 171984,
+        "file_sha256": "8e971659c44b87d6cc759a765dcc35014076df41b3330e7152b05f3c5b2638ee",
+        "group_counts": {
+          "20231027": 15,
+          "20231101": 59
+        },
+        "ids_sha256": "3b5b20ecc3c636c5bb18e04e6054ef58191fa8019de821ae649d12f93c6d19f1",
+        "marked_rows": 74,
+        "mode_counts": {
+          "automatic": 74,
+          "automatic_local": 74,
+          "automatic_tone": 74,
+          "locator_gamma": 74,
+          "marked": 74,
+          "marked_local": 74,
+          "marked_tone": 74
+        },
+        "path": "E:\\codexproject\\epv32_diverse_truck_sources_20261205\\traffic_dev.npz",
+        "source_counts": {
+          "TrafficNight": 74
+        },
+        "source_partition": "development",
+        "source_rows": 518
+      },
+      "holdout": {
+        "arrays": {
+          "dates": {
+            "dtype": "<U10",
+            "shape": [
+              225
+            ]
+          },
+          "groups": {
+            "dtype": "<U8",
+            "shape": [
+              225
+            ]
+          },
+          "ids": {
+            "dtype": "<U104",
+            "shape": [
+              225
+            ]
+          },
+          "images": {
+            "dtype": "uint8",
+            "shape": [
+              225,
+              32,
+              32,
+              3
+            ]
+          },
+          "labels": {
+            "dtype": "int64",
+            "shape": [
+              225
+            ]
+          }
+        },
+        "class_counts": {
+          "1": 133,
+          "9": 92
+        },
+        "class_names": {
+          "1": "car",
+          "9": "truck"
+        },
+        "date_counts": {
+          "2023-10-28": 80,
+          "2023-10-31": 70,
+          "2023-11-02": 75
+        },
+        "excluded_rows": 2904,
+        "file_bytes": 443501,
+        "file_sha256": "f0a92f6c069af2c988f72c25e09f1bfed114f539cc7122c5f2e805928860bf56",
+        "group_counts": {
+          "20231028": 80,
+          "20231031": 70,
+          "20231102": 75
+        },
+        "ids_sha256": "1f7910c95aea4007becc1e5ad4a67273b67f53e4965597e554f063441ac2341d",
+        "marked_rows": 225,
+        "mode_counts": {
+          "automatic": 408,
+          "automatic_local": 408,
+          "automatic_tone": 408,
+          "dim_automatic": 39,
+          "dim_automatic_local": 39,
+          "dim_automatic_tone": 39,
+          "dim_locator_gamma": 39,
+          "dim_marked": 39,
+          "dim_marked_local": 39,
+          "dim_marked_tone": 39,
+          "locator_gamma": 408,
+          "marked": 408,
+          "marked_local": 408,
+          "marked_tone": 408
+        },
+        "path": "E:\\codexproject\\epv32_diverse_truck_sources_20261205\\traffic_holdout.npz",
+        "source_counts": {
+          "TrafficNight": 225
+        },
+        "source_partition": "held",
+        "source_rows": 3129
+      },
+      "train": {
+        "arrays": {
+          "dates": {
+            "dtype": "<U10",
+            "shape": [
+              138
+            ]
+          },
+          "groups": {
+            "dtype": "<U8",
+            "shape": [
+              138
+            ]
+          },
+          "ids": {
+            "dtype": "<U105",
+            "shape": [
+              138
+            ]
+          },
+          "images": {
+            "dtype": "uint8",
+            "shape": [
+              138,
+              32,
+              32,
+              3
+            ]
+          },
+          "labels": {
+            "dtype": "int64",
+            "shape": [
+              138
+            ]
+          }
+        },
+        "class_counts": {
+          "1": 95,
+          "9": 43
+        },
+        "class_names": {
+          "1": "car",
+          "9": "truck"
+        },
+        "date_counts": {
+          "2023-10-26": 41,
+          "2023-10-29": 97
+        },
+        "excluded_rows": 0,
+        "file_bytes": 300432,
+        "file_sha256": "9a1655205fd8ccc4e8ab9c7d98d224a0c643d2d7cc0e903aa0dbc567f69f7115",
+        "group_counts": {
+          "20231026": 41,
+          "20231029": 97
+        },
+        "ids_sha256": "c3967cc63ecb5881ba5a86e04c974783a55525a6cadfc678405b796da9c3d72c",
+        "marked_rows": 138,
+        "mode_counts": {
+          "marked": 138
+        },
+        "path": "E:\\codexproject\\epv32_diverse_truck_sources_20261205\\traffic_train.npz",
+        "source_counts": {
+          "TrafficNight": 138
+        },
+        "source_partition": "training",
+        "source_rows": 138
+      }
+    }
+  }
+}

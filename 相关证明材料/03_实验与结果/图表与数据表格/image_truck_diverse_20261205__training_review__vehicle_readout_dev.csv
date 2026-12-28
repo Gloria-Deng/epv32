@@ -1,0 +1,9 @@
+source,method,car_correct,cars,truck_correct,trucks,total_correct,balanced_accuracy
+mio,ten_class,2,54,3,54,5,0.046296
+mio,always_car,54,54,0,54,54,0.500000
+mio,old_pair,30,54,35,54,65,0.601852
+mio,frozen_readout,35,54,42,54,77,0.712963
+traffic,ten_class,0,44,0,30,0,0.000000
+traffic,always_car,44,44,0,30,44,0.500000
+traffic,old_pair,14,44,21,30,35,0.509091
+traffic,frozen_readout,34,44,14,30,48,0.619697

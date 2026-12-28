@@ -1,0 +1,187 @@
+{
+  "audio_seconds": 2329.181,
+  "split": "test",
+  "background": [
+    "1-100210-A-36.wav",
+    "2-106072-A-36.wav",
+    "2-106073-A-36.wav"
+  ],
+  "full_input_top1_hop_ms": 125,
+  "targets_with_full_input_top1_window": 131,
+  "published_event_diagnostics": {
+    "hop_ms": 250,
+    "input_ms": 1000,
+    "top1": 116,
+    "weak_margin": 96,
+    "strong_margin": 40,
+    "without_repeat_suppression": 64,
+    "published": 55,
+    "blocked_by_repeat_suppression": 9
+  },
+  "published": {
+    "hop_ms": 250,
+    "input_ms": 1000,
+    "trigger": {
+      "weak_margin": 2,
+      "strong_margin": 5,
+      "confirm_windows": 2,
+      "rearm_windows": 2
+    },
+    "target_clips": 192,
+    "target_hits": 55,
+    "negative_seconds": 1968.694,
+    "negative_triggers": 20,
+    "negative_triggers_per_hour": 36.572468854987115,
+    "mixed_unmatched_triggers": 0,
+    "median_detection_from_clip_start_ms": 402.0,
+    "p95_detection_from_clip_start_ms": 967.5999999999999,
+    "median_detection_from_clip_end_ms": 19.0,
+    "target_groups": {
+      "clean/single": {
+        "hits": 8,
+        "targets": 32
+      },
+      "clean/pair_first": {
+        "hits": 3,
+        "targets": 32
+      },
+      "clean/pair_second": {
+        "hits": 17,
+        "targets": 32
+      },
+      "mixed/single": {
+        "hits": 9,
+        "targets": 32
+      },
+      "mixed/pair_first": {
+        "hits": 8,
+        "targets": 32
+      },
+      "mixed/pair_second": {
+        "hits": 10,
+        "targets": 32
+      }
+    },
+    "negative_groups": {
+      "clean": {
+        "seconds": 981.176,
+        "triggers": 14
+      },
+      "mixed": {
+        "seconds": 987.518,
+        "triggers": 6
+      }
+    }
+  },
+  "selected": {
+    "hop_ms": 250,
+    "input_ms": 1000,
+    "trigger": {
+      "weak_margin": 2,
+      "strong_margin": 5,
+      "confirm_windows": 2,
+      "rearm_windows": 2
+    },
+    "target_clips": 192,
+    "target_hits": 55,
+    "negative_seconds": 1968.694,
+    "negative_triggers": 20,
+    "negative_triggers_per_hour": 36.572468854987115,
+    "mixed_unmatched_triggers": 0,
+    "median_detection_from_clip_start_ms": 402.0,
+    "p95_detection_from_clip_start_ms": 967.5999999999999,
+    "median_detection_from_clip_end_ms": 19.0,
+    "target_groups": {
+      "clean/single": {
+        "hits": 8,
+        "targets": 32
+      },
+      "clean/pair_first": {
+        "hits": 3,
+        "targets": 32
+      },
+      "clean/pair_second": {
+        "hits": 17,
+        "targets": 32
+      },
+      "mixed/single": {
+        "hits": 9,
+        "targets": 32
+      },
+      "mixed/pair_first": {
+        "hits": 8,
+        "targets": 32
+      },
+      "mixed/pair_second": {
+        "hits": 10,
+        "targets": 32
+      }
+    },
+    "negative_groups": {
+      "clean": {
+        "seconds": 981.176,
+        "triggers": 14
+      },
+      "mixed": {
+        "seconds": 987.518,
+        "triggers": 6
+      }
+    }
+  },
+  "challenger": {
+    "hop_ms": 125,
+    "input_ms": 750,
+    "trigger": {
+      "weak_margin": 2,
+      "strong_margin": null,
+      "confirm_windows": 2,
+      "rearm_windows": 2,
+      "average_windows": 2
+    },
+    "target_clips": 192,
+    "target_hits": 42,
+    "negative_seconds": 1968.694,
+    "negative_triggers": 20,
+    "negative_triggers_per_hour": 36.572468854987115,
+    "mixed_unmatched_triggers": 3,
+    "median_detection_from_clip_start_ms": 550.5,
+    "p95_detection_from_clip_start_ms": 1009.8499999999997,
+    "median_detection_from_clip_end_ms": 89.0,
+    "target_groups": {
+      "clean/single": {
+        "hits": 1,
+        "targets": 32
+      },
+      "clean/pair_first": {
+        "hits": 4,
+        "targets": 32
+      },
+      "clean/pair_second": {
+        "hits": 8,
+        "targets": 32
+      },
+      "mixed/single": {
+        "hits": 9,
+        "targets": 32
+      },
+      "mixed/pair_first": {
+        "hits": 8,
+        "targets": 32
+      },
+      "mixed/pair_second": {
+        "hits": 12,
+        "targets": 32
+      }
+    },
+    "negative_groups": {
+      "clean": {
+        "seconds": 981.176,
+        "triggers": 15
+      },
+      "mixed": {
+        "seconds": 987.518,
+        "triggers": 5
+      }
+    }
+  }
+}

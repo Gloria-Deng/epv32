@@ -1,0 +1,377 @@
+﻿source,gap,不变,换成另一错误类别,改对,改错
+CIFAR-10,0,390,0,0,0
+CIFAR-10,1,828,0,0,0
+CIFAR-10,2,763,0,0,0
+CIFAR-10,3,496,67,72,49
+CIFAR-10,4,475,57,51,30
+CIFAR-10,5,463,44,31,31
+CIFAR-10,6,482,21,27,19
+CIFAR-10,7,434,15,13,13
+CIFAR-10,8,444,6,11,3
+CIFAR-10,9,398,0,0,0
+CIFAR-10,10,367,0,0,0
+CIFAR-10,11,353,0,0,0
+CIFAR-10,12,281,0,0,0
+CIFAR-10,13,310,0,0,0
+CIFAR-10,14,244,0,0,0
+CIFAR-10,15,231,0,0,0
+CIFAR-10,16,232,0,0,0
+CIFAR-10,17,210,0,0,0
+CIFAR-10,18,164,0,0,0
+CIFAR-10,19,179,0,0,0
+CIFAR-10,20,175,0,0,0
+CIFAR-10,21,165,0,0,0
+CIFAR-10,22,147,0,0,0
+CIFAR-10,23,118,0,0,0
+CIFAR-10,24,95,0,0,0
+CIFAR-10,25,98,0,0,0
+CIFAR-10,26,88,0,0,0
+CIFAR-10,27,76,0,0,0
+CIFAR-10,28,72,0,0,0
+CIFAR-10,29,75,0,0,0
+CIFAR-10,30,78,0,0,0
+CIFAR-10,31,49,0,0,0
+CIFAR-10,32,55,0,0,0
+CIFAR-10,33,48,0,0,0
+CIFAR-10,34,38,0,0,0
+CIFAR-10,35,35,0,0,0
+CIFAR-10,36,43,0,0,0
+CIFAR-10,37,31,0,0,0
+CIFAR-10,38,32,0,0,0
+CIFAR-10,39,24,0,0,0
+CIFAR-10,40,20,0,0,0
+CIFAR-10,41,24,0,0,0
+CIFAR-10,42,14,0,0,0
+CIFAR-10,43,17,0,0,0
+CIFAR-10,44,12,0,0,0
+CIFAR-10,45,8,0,0,0
+CIFAR-10,46,11,0,0,0
+CIFAR-10,47,7,0,0,0
+CIFAR-10,48,5,0,0,0
+CIFAR-10,49,3,0,0,0
+CIFAR-10,50,5,0,0,0
+CIFAR-10,51,1,0,0,0
+CIFAR-10,52,2,0,0,0
+CIFAR-10,53,5,0,0,0
+CIFAR-10,54,1,0,0,0
+CIFAR-10,55,1,0,0,0
+CIFAR-10,56,3,0,0,0
+CIFAR-10,57,3,0,0,0
+CIFAR-10,59,2,0,0,0
+CIFAR-10,61,3,0,0,0
+CIFAR-10,63,1,0,0,0
+CIFAR-10,65,2,0,0,0
+CIFAR-10,66,1,0,0,0
+CIFAR-10,68,1,0,0,0
+CIFAR-10,70,1,0,0,0
+CIFAR-10,76,1,0,0,0
+CIFAR-10.1,0,91,0,0,0
+CIFAR-10.1,1,183,0,0,0
+CIFAR-10.1,2,185,0,0,0
+CIFAR-10.1,3,103,21,14,10
+CIFAR-10.1,4,109,15,19,6
+CIFAR-10.1,5,112,8,12,5
+CIFAR-10.1,6,103,11,4,4
+CIFAR-10.1,7,85,4,2,4
+CIFAR-10.1,8,96,2,2,3
+CIFAR-10.1,9,82,0,0,0
+CIFAR-10.1,10,71,0,0,0
+CIFAR-10.1,11,57,0,0,0
+CIFAR-10.1,12,55,0,0,0
+CIFAR-10.1,13,48,0,0,0
+CIFAR-10.1,14,61,0,0,0
+CIFAR-10.1,15,53,0,0,0
+CIFAR-10.1,16,36,0,0,0
+CIFAR-10.1,17,37,0,0,0
+CIFAR-10.1,18,33,0,0,0
+CIFAR-10.1,19,27,0,0,0
+CIFAR-10.1,20,28,0,0,0
+CIFAR-10.1,21,22,0,0,0
+CIFAR-10.1,22,22,0,0,0
+CIFAR-10.1,23,19,0,0,0
+CIFAR-10.1,24,14,0,0,0
+CIFAR-10.1,25,23,0,0,0
+CIFAR-10.1,26,11,0,0,0
+CIFAR-10.1,27,12,0,0,0
+CIFAR-10.1,28,10,0,0,0
+CIFAR-10.1,29,14,0,0,0
+CIFAR-10.1,30,9,0,0,0
+CIFAR-10.1,31,4,0,0,0
+CIFAR-10.1,32,3,0,0,0
+CIFAR-10.1,33,5,0,0,0
+CIFAR-10.1,34,3,0,0,0
+CIFAR-10.1,35,3,0,0,0
+CIFAR-10.1,36,5,0,0,0
+CIFAR-10.1,37,3,0,0,0
+CIFAR-10.1,38,1,0,0,0
+CIFAR-10.1,39,3,0,0,0
+CIFAR-10.1,40,1,0,0,0
+CIFAR-10.1,41,1,0,0,0
+CIFAR-10.1,42,2,0,0,0
+CIFAR-10.1,44,1,0,0,0
+CIFAR-10.1,47,4,0,0,0
+CIFAR-10.1,48,1,0,0,0
+CIFAR-10.1,51,1,0,0,0
+CIFAR-10.1,61,2,0,0,0
+CIFAR-10.2,0,84,0,0,0
+CIFAR-10.2,1,187,0,0,0
+CIFAR-10.2,2,165,0,0,0
+CIFAR-10.2,3,115,19,15,8
+CIFAR-10.2,4,107,22,8,4
+CIFAR-10.2,5,104,7,9,7
+CIFAR-10.2,6,101,9,9,1
+CIFAR-10.2,7,95,7,5,0
+CIFAR-10.2,8,91,2,0,3
+CIFAR-10.2,9,77,0,0,0
+CIFAR-10.2,10,84,0,0,0
+CIFAR-10.2,11,78,0,0,0
+CIFAR-10.2,12,72,0,0,0
+CIFAR-10.2,13,60,0,0,0
+CIFAR-10.2,14,48,0,0,0
+CIFAR-10.2,15,38,0,0,0
+CIFAR-10.2,16,39,0,0,0
+CIFAR-10.2,17,38,0,0,0
+CIFAR-10.2,18,27,0,0,0
+CIFAR-10.2,19,31,0,0,0
+CIFAR-10.2,20,19,0,0,0
+CIFAR-10.2,21,24,0,0,0
+CIFAR-10.2,22,22,0,0,0
+CIFAR-10.2,23,22,0,0,0
+CIFAR-10.2,24,13,0,0,0
+CIFAR-10.2,25,12,0,0,0
+CIFAR-10.2,26,12,0,0,0
+CIFAR-10.2,27,7,0,0,0
+CIFAR-10.2,28,14,0,0,0
+CIFAR-10.2,29,6,0,0,0
+CIFAR-10.2,30,11,0,0,0
+CIFAR-10.2,31,7,0,0,0
+CIFAR-10.2,32,5,0,0,0
+CIFAR-10.2,33,7,0,0,0
+CIFAR-10.2,34,9,0,0,0
+CIFAR-10.2,35,8,0,0,0
+CIFAR-10.2,36,3,0,0,0
+CIFAR-10.2,37,1,0,0,0
+CIFAR-10.2,38,2,0,0,0
+CIFAR-10.2,39,2,0,0,0
+CIFAR-10.2,40,4,0,0,0
+CIFAR-10.2,41,3,0,0,0
+CIFAR-10.2,42,1,0,0,0
+CIFAR-10.2,43,1,0,0,0
+CIFAR-10.2,44,1,0,0,0
+CIFAR-10.2,45,2,0,0,0
+CIFAR-10.2,46,1,0,0,0
+CIFAR-10.2,47,1,0,0,0
+CIFAR-10.2,50,1,0,0,0
+CIFAR-10.2,51,1,0,0,0
+CIFAR-10.2,52,1,0,0,0
+CIFAR-10.2,56,1,0,0,0
+CINIC-10 ImageNet,0,58,0,0,0
+CINIC-10 ImageNet,1,127,0,0,0
+CINIC-10 ImageNet,2,120,0,0,0
+CINIC-10 ImageNet,3,66,17,12,6
+CINIC-10 ImageNet,4,78,14,5,6
+CINIC-10 ImageNet,5,58,9,4,4
+CINIC-10 ImageNet,6,60,5,8,4
+CINIC-10 ImageNet,7,51,2,1,2
+CINIC-10 ImageNet,8,53,1,3,1
+CINIC-10 ImageNet,9,49,0,0,0
+CINIC-10 ImageNet,10,48,0,0,0
+CINIC-10 ImageNet,11,41,0,0,0
+CINIC-10 ImageNet,12,36,0,0,0
+CINIC-10 ImageNet,13,38,0,0,0
+CINIC-10 ImageNet,14,23,0,0,0
+CINIC-10 ImageNet,15,31,0,0,0
+CINIC-10 ImageNet,16,24,0,0,0
+CINIC-10 ImageNet,17,30,0,0,0
+CINIC-10 ImageNet,18,24,0,0,0
+CINIC-10 ImageNet,19,15,0,0,0
+CINIC-10 ImageNet,20,15,0,0,0
+CINIC-10 ImageNet,21,7,0,0,0
+CINIC-10 ImageNet,22,19,0,0,0
+CINIC-10 ImageNet,23,18,0,0,0
+CINIC-10 ImageNet,24,11,0,0,0
+CINIC-10 ImageNet,25,8,0,0,0
+CINIC-10 ImageNet,26,5,0,0,0
+CINIC-10 ImageNet,27,13,0,0,0
+CINIC-10 ImageNet,28,6,0,0,0
+CINIC-10 ImageNet,29,4,0,0,0
+CINIC-10 ImageNet,30,6,0,0,0
+CINIC-10 ImageNet,31,5,0,0,0
+CINIC-10 ImageNet,32,3,0,0,0
+CINIC-10 ImageNet,33,3,0,0,0
+CINIC-10 ImageNet,34,4,0,0,0
+CINIC-10 ImageNet,35,2,0,0,0
+CINIC-10 ImageNet,36,1,0,0,0
+CINIC-10 ImageNet,37,2,0,0,0
+CINIC-10 ImageNet,38,1,0,0,0
+CINIC-10 ImageNet,39,1,0,0,0
+CINIC-10 ImageNet,40,2,0,0,0
+CINIC-10 ImageNet,41,1,0,0,0
+CINIC-10 ImageNet,42,2,0,0,0
+CINIC-10 ImageNet,43,1,0,0,0
+CINIC-10 ImageNet,44,2,0,0,0
+CINIC-10 ImageNet,45,1,0,0,0
+CINIC-10 ImageNet,52,1,0,0,0
+CINIC-10 ImageNet,56,1,0,0,0
+CINIC-10 ImageNet,64,1,0,0,0
+COCO,0,14,0,0,0
+COCO,1,36,0,0,0
+COCO,2,21,0,0,0
+COCO,3,18,4,0,1
+COCO,4,11,3,1,1
+COCO,5,20,1,2,0
+COCO,6,9,1,2,0
+COCO,7,11,0,0,0
+COCO,8,15,1,0,0
+COCO,9,14,0,0,0
+COCO,10,10,0,0,0
+COCO,11,9,0,0,0
+COCO,12,15,0,0,0
+COCO,13,9,0,0,0
+COCO,14,2,0,0,0
+COCO,15,5,0,0,0
+COCO,16,4,0,0,0
+COCO,17,3,0,0,0
+COCO,18,3,0,0,0
+COCO,19,4,0,0,0
+COCO,20,3,0,0,0
+COCO,21,6,0,0,0
+COCO,23,2,0,0,0
+COCO,24,2,0,0,0
+COCO,25,2,0,0,0
+COCO,27,1,0,0,0
+COCO,29,1,0,0,0
+COCO,36,1,0,0,0
+COCO,40,1,0,0,0
+Open Images test,0,32,0,0,0
+Open Images test,1,37,0,0,0
+Open Images test,2,42,0,0,0
+Open Images test,3,42,5,4,3
+Open Images test,4,35,4,1,2
+Open Images test,5,29,3,3,1
+Open Images test,6,28,0,2,3
+Open Images test,7,26,2,0,1
+Open Images test,8,21,2,1,1
+Open Images test,9,15,0,0,0
+Open Images test,10,19,0,0,0
+Open Images test,11,15,0,0,0
+Open Images test,12,10,0,0,0
+Open Images test,13,12,0,0,0
+Open Images test,14,13,0,0,0
+Open Images test,15,11,0,0,0
+Open Images test,16,12,0,0,0
+Open Images test,17,11,0,0,0
+Open Images test,18,5,0,0,0
+Open Images test,19,5,0,0,0
+Open Images test,20,4,0,0,0
+Open Images test,21,6,0,0,0
+Open Images test,22,9,0,0,0
+Open Images test,23,1,0,0,0
+Open Images test,24,3,0,0,0
+Open Images test,25,2,0,0,0
+Open Images test,26,3,0,0,0
+Open Images test,27,3,0,0,0
+Open Images test,28,4,0,0,0
+Open Images test,29,4,0,0,0
+Open Images test,31,4,0,0,0
+Open Images test,34,3,0,0,0
+Open Images test,35,3,0,0,0
+Open Images test,37,1,0,0,0
+Open Images test,38,1,0,0,0
+Open Images test,39,1,0,0,0
+Open Images test,49,1,0,0,0
+Open Images test,54,1,0,0,0
+Open Images validation,0,12,0,0,0
+Open Images validation,1,44,0,0,0
+Open Images validation,2,32,0,0,0
+Open Images validation,3,15,4,2,0
+Open Images validation,4,29,1,3,0
+Open Images validation,5,30,2,0,0
+Open Images validation,6,15,3,0,0
+Open Images validation,7,30,0,0,0
+Open Images validation,8,14,2,0,0
+Open Images validation,9,17,0,0,0
+Open Images validation,10,12,0,0,0
+Open Images validation,11,9,0,0,0
+Open Images validation,12,7,0,0,0
+Open Images validation,13,12,0,0,0
+Open Images validation,14,10,0,0,0
+Open Images validation,15,9,0,0,0
+Open Images validation,16,7,0,0,0
+Open Images validation,17,4,0,0,0
+Open Images validation,18,5,0,0,0
+Open Images validation,19,3,0,0,0
+Open Images validation,20,7,0,0,0
+Open Images validation,21,6,0,0,0
+Open Images validation,22,6,0,0,0
+Open Images validation,23,3,0,0,0
+Open Images validation,24,3,0,0,0
+Open Images validation,25,2,0,0,0
+Open Images validation,26,2,0,0,0
+Open Images validation,27,4,0,0,0
+Open Images validation,28,3,0,0,0
+Open Images validation,31,2,0,0,0
+Open Images validation,33,3,0,0,0
+Open Images validation,34,2,0,0,0
+Open Images validation,35,2,0,0,0
+Open Images validation,36,2,0,0,0
+Open Images validation,38,1,0,0,0
+Open Images validation,39,2,0,0,0
+Open Images validation,57,1,0,0,0
+STL-10 九类,0,302,0,0,0
+STL-10 九类,1,619,0,0,0
+STL-10 九类,2,580,0,0,0
+STL-10 九类,3,371,77,50,31
+STL-10 九类,4,378,50,37,28
+STL-10 九类,5,386,28,29,13
+STL-10 九类,6,342,25,17,15
+STL-10 九类,7,361,11,18,4
+STL-10 九类,8,269,11,9,2
+STL-10 九类,9,295,0,0,0
+STL-10 九类,10,268,0,0,0
+STL-10 九类,11,238,0,0,0
+STL-10 九类,12,214,0,0,0
+STL-10 九类,13,208,0,0,0
+STL-10 九类,14,193,0,0,0
+STL-10 九类,15,152,0,0,0
+STL-10 九类,16,148,0,0,0
+STL-10 九类,17,150,0,0,0
+STL-10 九类,18,122,0,0,0
+STL-10 九类,19,119,0,0,0
+STL-10 九类,20,101,0,0,0
+STL-10 九类,21,88,0,0,0
+STL-10 九类,22,93,0,0,0
+STL-10 九类,23,85,0,0,0
+STL-10 九类,24,75,0,0,0
+STL-10 九类,25,52,0,0,0
+STL-10 九类,26,54,0,0,0
+STL-10 九类,27,70,0,0,0
+STL-10 九类,28,58,0,0,0
+STL-10 九类,29,38,0,0,0
+STL-10 九类,30,33,0,0,0
+STL-10 九类,31,27,0,0,0
+STL-10 九类,32,30,0,0,0
+STL-10 九类,33,34,0,0,0
+STL-10 九类,34,34,0,0,0
+STL-10 九类,35,21,0,0,0
+STL-10 九类,36,22,0,0,0
+STL-10 九类,37,20,0,0,0
+STL-10 九类,38,13,0,0,0
+STL-10 九类,39,13,0,0,0
+STL-10 九类,40,10,0,0,0
+STL-10 九类,41,10,0,0,0
+STL-10 九类,42,5,0,0,0
+STL-10 九类,43,3,0,0,0
+STL-10 九类,44,8,0,0,0
+STL-10 九类,45,6,0,0,0
+STL-10 九类,46,6,0,0,0
+STL-10 九类,47,3,0,0,0
+STL-10 九类,48,6,0,0,0
+STL-10 九类,49,4,0,0,0
+STL-10 九类,52,1,0,0,0
+STL-10 九类,53,1,0,0,0
+STL-10 九类,54,2,0,0,0
+STL-10 九类,55,1,0,0,0
+STL-10 九类,57,1,0,0,0
+STL-10 九类,60,1,0,0,0
+STL-10 九类,62,1,0,0,0

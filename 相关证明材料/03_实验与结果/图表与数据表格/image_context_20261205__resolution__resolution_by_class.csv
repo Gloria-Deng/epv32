@@ -1,0 +1,5 @@
+source,comparison,category,images,original,changed,lost,gained,changed_label
+test,32x32_vs_10x10_then_32x32,automobile,400,22,21,11,10,174
+test,32x32_vs_10x10_then_32x32,cat,197,40,54,17,31,131
+test,32x32_vs_10x10_then_32x32,dog,447,4,10,3,9,209
+test,32x32_vs_10x10_then_32x32,truck,224,79,74,30,25,92

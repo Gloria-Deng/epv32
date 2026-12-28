@@ -1,0 +1,61 @@
+cell,note,method,source,car,truck,total,recall_mean_pct
+baseline_delivered,archived views + delivered head,always_car,mio,54/54,0/54,54/108,50.0
+baseline_delivered,archived views + delivered head,ten_class,mio,2/54,3/54,5/108,4.63
+baseline_delivered,archived views + delivered head,old_pair,mio,30/54,35/54,65/108,60.19
+baseline_delivered,archived views + delivered head,delivered_head,mio,35/54,42/54,77/108,71.3
+baseline_delivered,archived views + delivered head,guard_agree,mio,30/54,35/54,65/108,60.19
+baseline_delivered,archived views + delivered head,always_car,night,44/44,0/30,44/74,50.0
+baseline_delivered,archived views + delivered head,ten_class,night,0/44,0/30,0/74,0.0
+baseline_delivered,archived views + delivered head,old_pair,night,14/44,21/30,35/74,50.91
+baseline_delivered,archived views + delivered head,delivered_head,night,34/44,14/30,48/74,61.97
+baseline_delivered,archived views + delivered head,guard_agree,night,14/44,21/30,35/74,50.91
+margin16_frozen,margin 1.6 views + frozen head,always_car,mio,54/54,0/54,54/108,50.0
+margin16_frozen,margin 1.6 views + frozen head,ten_class,mio,2/54,3/54,5/108,4.63
+margin16_frozen,margin 1.6 views + frozen head,old_pair,mio,30/54,35/54,65/108,60.19
+margin16_frozen,margin 1.6 views + frozen head,delivered_head,mio,35/54,42/54,77/108,71.3
+margin16_frozen,margin 1.6 views + frozen head,guard_agree,mio,30/54,35/54,65/108,60.19
+margin16_frozen,margin 1.6 views + frozen head,always_car,night,44/44,0/30,44/74,50.0
+margin16_frozen,margin 1.6 views + frozen head,ten_class,night,0/44,0/30,0/74,0.0
+margin16_frozen,margin 1.6 views + frozen head,old_pair,night,13/44,22/30,35/74,51.44
+margin16_frozen,margin 1.6 views + frozen head,delivered_head,night,37/44,13/30,50/74,63.71
+margin16_frozen,margin 1.6 views + frozen head,guard_agree,night,13/44,22/30,35/74,51.44
+no_context_frozen,full-crop views + frozen head,always_car,mio,54/54,0/54,54/108,50.0
+no_context_frozen,full-crop views + frozen head,ten_class,mio,2/54,3/54,5/108,4.63
+no_context_frozen,full-crop views + frozen head,old_pair,mio,30/54,35/54,65/108,60.19
+no_context_frozen,full-crop views + frozen head,delivered_head,mio,35/54,42/54,77/108,71.3
+no_context_frozen,full-crop views + frozen head,guard_agree,mio,30/54,35/54,65/108,60.19
+no_context_frozen,full-crop views + frozen head,always_car,night,44/44,0/30,44/74,50.0
+no_context_frozen,full-crop views + frozen head,ten_class,night,0/44,0/30,0/74,0.0
+no_context_frozen,full-crop views + frozen head,old_pair,night,20/44,19/30,39/74,54.39
+no_context_frozen,full-crop views + frozen head,delivered_head,night,31/44,12/30,43/74,55.23
+no_context_frozen,full-crop views + frozen head,guard_agree,night,20/44,19/30,39/74,54.39
+margin16_refit,margin16 views + refit head,always_car,mio,54/54,0/54,54/108,50.0
+margin16_refit,margin16 views + refit head,ten_class,mio,2/54,3/54,5/108,4.63
+margin16_refit,margin16 views + refit head,old_pair,mio,30/54,35/54,65/108,60.19
+margin16_refit,margin16 views + refit head,delivered_head,mio,39/54,41/54,80/108,74.07
+margin16_refit,margin16 views + refit head,guard_agree,mio,30/54,35/54,65/108,60.19
+margin16_refit,margin16 views + refit head,always_car,night,44/44,0/30,44/74,50.0
+margin16_refit,margin16 views + refit head,ten_class,night,0/44,0/30,0/74,0.0
+margin16_refit,margin16 views + refit head,old_pair,night,13/44,22/30,35/74,51.44
+margin16_refit,margin16 views + refit head,delivered_head,night,41/44,7/30,48/74,58.26
+margin16_refit,margin16 views + refit head,guard_agree,night,13/44,22/30,35/74,51.44
+no_context_refit,no_context views + refit head,always_car,mio,54/54,0/54,54/108,50.0
+no_context_refit,no_context views + refit head,ten_class,mio,2/54,3/54,5/108,4.63
+no_context_refit,no_context views + refit head,old_pair,mio,30/54,35/54,65/108,60.19
+no_context_refit,no_context views + refit head,delivered_head,mio,39/54,41/54,80/108,74.07
+no_context_refit,no_context views + refit head,guard_agree,mio,30/54,35/54,65/108,60.19
+no_context_refit,no_context views + refit head,always_car,night,44/44,0/30,44/74,50.0
+no_context_refit,no_context views + refit head,ten_class,night,0/44,0/30,0/74,0.0
+no_context_refit,no_context views + refit head,old_pair,night,20/44,19/30,39/74,54.39
+no_context_refit,no_context views + refit head,delivered_head,night,39/44,7/30,46/74,55.98
+no_context_refit,no_context views + refit head,guard_agree,night,20/44,19/30,39/74,54.39
+date_balanced,baseline views + per-date equal truck mass fit,always_car,mio,54/54,0/54,54/108,50.0
+date_balanced,baseline views + per-date equal truck mass fit,ten_class,mio,2/54,3/54,5/108,4.63
+date_balanced,baseline views + per-date equal truck mass fit,old_pair,mio,30/54,35/54,65/108,60.19
+date_balanced,baseline views + per-date equal truck mass fit,delivered_head,mio,38/54,36/54,74/108,68.52
+date_balanced,baseline views + per-date equal truck mass fit,guard_agree,mio,30/54,35/54,65/108,60.19
+date_balanced,baseline views + per-date equal truck mass fit,always_car,night,44/44,0/30,44/74,50.0
+date_balanced,baseline views + per-date equal truck mass fit,ten_class,night,0/44,0/30,0/74,0.0
+date_balanced,baseline views + per-date equal truck mass fit,old_pair,night,14/44,21/30,35/74,50.91
+date_balanced,baseline views + per-date equal truck mass fit,delivered_head,night,38/44,11/30,49/74,61.52
+date_balanced,baseline views + per-date equal truck mass fit,guard_agree,night,14/44,21/30,35/74,50.91

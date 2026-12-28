@@ -1,0 +1,8 @@
+image 211.815 ms 30.303 MHz
+kws 1462.867 ms 25.000 MHz
+image 2238.874 ms 30.303 MHz
+kws 767.602 ms 25.000 MHz
+image 126.170 ms 30.303 MHz
+kws 1008.739 ms 25.000 MHz
+image 125.245 ms 30.303 MHz
+kws 950.362 ms 25.000 MHz

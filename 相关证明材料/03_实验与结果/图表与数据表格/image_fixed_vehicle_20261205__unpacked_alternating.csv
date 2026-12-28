@@ -1,0 +1,4 @@
+input,model,label,passes,cycles,elapsed_ms,scores
+2021-02-25-11-03-33_frame_1043.jpg,image10,automobile,1,50172,75.511,-18 9 -36 -25 -40 -35 -42 -24 -11 9
+004ae714_nohash_0.wav,kws,yes,1,39196,18.58,-9 -8 0 -4 -14 -17 -5 -8 -9 2 -19 -3
+2021-02-25-11-03-33_frame_1043.jpg,image10,automobile,1,50172,43.066,-18 9 -36 -25 -40 -35 -42 -24 -11 9

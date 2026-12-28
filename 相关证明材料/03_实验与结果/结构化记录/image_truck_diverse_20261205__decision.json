@@ -1,0 +1,41 @@
+{
+  "adopted": false,
+  "default_changed": false,
+  "optional_changed": false,
+  "candidate": "selection_accuracy_smooth/best_constrained",
+  "development_gate_passed": false,
+  "new_sources": {
+    "mio_train": 864,
+    "mio_dev": 108,
+    "mio_holdout": 108,
+    "traffic_train": 138,
+    "traffic_dev": 74,
+    "traffic_holdout": 225
+  },
+  "development": {
+    "ordinary": {"passes": false, "mio_truck_gain": 2, "traffic_truck_gain": 4},
+    "projected": {"passes": false, "mio_truck_gain": 1, "traffic_truck_gain": 4,
+                  "cifar": 2310, "cifar102": 898, "stl": 430, "coco": 170},
+    "strict90": {"passes": false, "mio_truck_gain": 2, "traffic_truck_gain": 2,
+                 "cifar": 2350, "cifar102": 915, "stl": 431, "coco": 166},
+    "accuracy_smooth": {"passes": false, "mio_truck_gain": 1, "traffic_truck_gain": 2,
+                        "cifar": 2333, "cifar102": 903, "stl": 427, "coco": 172}
+  },
+  "independent_holdout": {
+    "images": 333,
+    "baseline_correct": 13,
+    "candidate_correct": 30,
+    "delta": 17,
+    "mio_delta": 13,
+    "traffic_delta": 4,
+    "automobile_delta": 10,
+    "truck_delta": 7
+  },
+  "historical_regression": {
+    "images": 23645,
+    "baseline_correct": 12863,
+    "candidate_correct": 12306,
+    "delta": -557
+  },
+  "reason": "Diverse fixed-camera and night data improve the fresh diverse holdout, but retained-source accuracy still regresses; the no-regression gate fails."
+}

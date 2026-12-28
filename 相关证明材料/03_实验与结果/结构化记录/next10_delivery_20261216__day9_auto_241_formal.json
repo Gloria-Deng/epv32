@@ -1,0 +1,10 @@
+{
+  "input": "results\\bench\\road333_attribution\\auto_views.npz",
+  "rows": 241,
+  "clock_mhz": 30.30303,
+  "score_differences": 0,
+  "prediction_differences": 0,
+  "mean_conv1_cycles": 16305.0,
+  "mean_image_cycles": 39784.875519,
+  "p95_image_cycles": 39791.0
+}

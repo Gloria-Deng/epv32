@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+  File "<python311>/Lib\zipfile.py", line 1526, in read
+    with self.open(name, "r", pwd) as fp:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python311>/Lib\zipfile.py", line 1563, in open
+    zinfo = self.getinfo(name)
+            ^^^^^^^^^^^^^^^^^^
+  File "<python311>/Lib\zipfile.py", line 1492, in getinfo
+    raise KeyError(
+KeyError: "There is no item named 'results/bench/image_constrained_holdout_20261205/decision.json' in the archive"
+members 2745 testzip None missing ['results/bench/image_constrained_holdout_20261205/decision.json']
+results/bench/image_constrained_holdout_20261205/README.md True 4e1461c95f4d992f57ae9a29c0d02be660c38eb106dc92c14cf295697b650bec

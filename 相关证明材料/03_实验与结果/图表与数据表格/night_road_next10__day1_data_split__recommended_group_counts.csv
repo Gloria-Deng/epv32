@@ -1,0 +1,13 @@
+source,recommended_role,date,cameras,sequences,photos,registered_targets,car,truck,complete_annotation_photos,incomplete_annotation_photos,confirmed_no_vehicle_photos
+mio,development,unknown,0,0,108,108,54,54,108,0,0
+mio,exclude_duplicate,unknown,0,0,13,13,0,13,13,0,0
+mio,historical_reference,unknown,0,0,108,108,54,54,108,0,0
+mio,training,unknown,0,0,851,851,432,419,851,0,0
+traffic,development,2023-10-27,0,10,10,15,10,5,10,0,0
+traffic,development,2023-11-01,0,34,34,59,34,25,34,0,0
+traffic,historical_reference,2023-10-28,0,50,50,80,50,30,50,0,0
+traffic,historical_reference,2023-10-31,0,45,45,70,45,25,45,0,0
+traffic,historical_reference,2023-11-02,0,38,38,75,38,37,38,0,0
+traffic,training,2023-10-26,0,32,32,41,32,9,32,0,0
+traffic,training,2023-10-29,0,64,64,97,63,34,64,0,0
+traffic,unused_same_training_date,2023-10-29,0,1,1,0,0,0,1,0,0

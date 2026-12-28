@@ -1,0 +1,3 @@
+windows=29720, covered_seconds=7430.750000, triggers=87, crossing_recordings=18
+false_triggers_per_hour=42.149177
+covered_within_recordings_seconds=7194.500000, triggers_within_recordings=69, false_triggers_per_hour_within_recordings=34.526374

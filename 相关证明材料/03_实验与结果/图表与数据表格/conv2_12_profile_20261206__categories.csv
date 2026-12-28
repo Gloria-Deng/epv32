@@ -1,0 +1,8 @@
+category,label,instructions_or_events,issue_cycles,stall_cycles,cycles,cycle_percent,stall_percent
+weight_lvb,权重 LVB,576,576,2880,3456,18.1332,59.8131
+bias_multiplier_lvb,bias/multiplier LVB,20,20,100,120,0.6296,2.0768
+scalar_input_l1a,输入 l1a 标量读取,2304,2304,1744,4048,21.2393,36.2201
+vmac4s,VMAC4S,9216,9216,0,9216,48.3551,0.0000
+requant_relu_writeback,requant/ReLU/写回,512,512,0,512,2.6864,0.0000
+other,其它,1616,1616,91,1707,8.9564,1.8899
+total,合计,14244,14244,4815,19059,100.0000,100.0000

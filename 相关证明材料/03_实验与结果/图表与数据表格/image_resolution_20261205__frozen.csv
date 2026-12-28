@@ -1,0 +1,5 @@
+trial,epoch,selected
+formal10,epoch6,False
+formal12,epoch6,False
+mixed10,epoch6,False
+mixed12,epoch6,True

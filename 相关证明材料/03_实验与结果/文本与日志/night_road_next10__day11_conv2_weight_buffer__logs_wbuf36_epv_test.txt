@@ -1,0 +1,11 @@
+PASS first miss and 16B assembly
+PASS same-group hit
+PASS offset 16 miss
+PASS group change plus 576
+PASS return to old group reloads
+PASS load replacement vector
+PASS SVB invalidation reads new content
+PASS counters hits=1 misses=6 fills=6 groups=5 invalidations=1
+PASS reset plus replacement firmware contents
+WBUF36_EPV_TEST PASS
+01_��ĿԴ��_���ϰ�/results/bench/night_road_next10/day11_conv2_weight_buffer/wbuf36_epv_testbench.v:122: $finish called at 480000 (1ps)

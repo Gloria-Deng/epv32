@@ -1,0 +1,73 @@
+{
+  "fitting_data": "day12_train_selected_crops.csv only",
+  "frozen_sequence_used_for_fitting": false,
+  "acceptance_form": "confidence_percent >= C OR vehicle_margin >= M",
+  "type_form": "car if car_minus_truck >= T else truck",
+  "selection_order": [
+    "maximize qualified car/truck coverage with pure-background errors <= floor(5% of 39)",
+    "then fewest pure-background errors",
+    "then smallest C",
+    "then smallest M",
+    "type threshold maximizes accepted training type correctness, ties closest to zero"
+  ],
+  "pure_background_error_limit": 1,
+  "selected_rule": {
+    "confidence_percent_min": 68,
+    "vehicle_margin_min": 13,
+    "car_minus_truck_min": -15
+  },
+  "selected_search_row": {
+    "confidence_percent_min": 68,
+    "vehicle_margin_min": 13,
+    "pure_background_pass": 1,
+    "pure_background_total": 39,
+    "qualified_vehicle_pass": 357,
+    "qualified_vehicle_total": 607,
+    "partial_vehicle_pass": 37,
+    "partial_vehicle_total": 129,
+    "meets_pure_background_5pct": 1,
+    "meets_vehicle_90pct": 0
+  },
+  "selected_type_row": {
+    "car_minus_truck_min": -15,
+    "accepted_vehicle_boxes": 357,
+    "correct_type": 271
+  },
+  "feasible_acceptance_rules": 1188,
+  "rules_meeting_both_targets": 0,
+  "training_result": {
+    "pure_background_total": 39,
+    "pure_background_pass": 1,
+    "partial_vehicle_total": 129,
+    "partial_vehicle_pass": 37,
+    "qualified_vehicle_total": 607,
+    "qualified_vehicle_pass": 357,
+    "qualified_vehicle_coverage": 0.5881383855024712,
+    "accepted_type_correct": 271,
+    "accepted_type_accuracy": 0.7591036414565826,
+    "confusion": [
+      {
+        "true_label": 1,
+        "predicted_label": 1,
+        "count": 264
+      },
+      {
+        "true_label": 1,
+        "predicted_label": 9,
+        "count": 4
+      },
+      {
+        "true_label": 9,
+        "predicted_label": 1,
+        "count": 82
+      },
+      {
+        "true_label": 9,
+        "predicted_label": 9,
+        "count": 7
+      }
+    ],
+    "meets_pure_background_5pct": true,
+    "meets_vehicle_90pct": false
+  }
+}

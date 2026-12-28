@@ -1,0 +1,993 @@
+{
+  "schema_version": 1,
+  "generated_utc": "2026-12-08T07:27:37.722785+00:00",
+  "all_passed": true,
+  "checks": {
+    "manifest_frozen": true,
+    "fitting_disabled": true,
+    "source_counts": true,
+    "four_combos_reproduced": true,
+    "legacy_multi_match_outputs_zero": true,
+    "unique_output_owner": true,
+    "unique_target_owner": true,
+    "synthetic_one_to_one": true,
+    "rule_fitted_on_training_only": true,
+    "train_category_total": true,
+    "rule_target_evaluated": true,
+    "integer_unique_target_owner": true
+  },
+  "source_counts": {
+    "images": 38,
+    "per_image_rows": 152,
+    "per_target_rows": 624,
+    "annotations": 156,
+    "train_boxes": 783
+  },
+  "unique_assignment": {
+    "algorithm": "descending IoU greedy one-to-one, ties by output_id then annotation_id",
+    "minimum_iou": 0.5,
+    "legacy_multi_match_outputs": 0,
+    "synthetic_assignments": [
+      {
+        "output_id": "a",
+        "annotation_id": "x",
+        "iou": 1.0
+      },
+      {
+        "output_id": "b",
+        "annotation_id": "y",
+        "iou": 1.0
+      }
+    ]
+  },
+  "four_combos": {
+    "oldloc_oldcls": {
+      "BDD100K MOT 2020": {
+        "images": 30,
+        "empty_images": 14,
+        "positive_images": 16,
+        "legacy_empty_reports": 4,
+        "empty_reports": 0,
+        "positive_reports": 7,
+        "positive_unique_owners": 5,
+        "selected_boxes": 5,
+        "correct_boxes": 2,
+        "targets": 105,
+        "correct_tracks": 2,
+        "tracks": 92,
+        "by_class": {
+          "car": {
+            "targets": 76,
+            "correct_boxes": 2,
+            "tracks": 67,
+            "correct_tracks": 2
+          },
+          "truck": {
+            "targets": 26,
+            "correct_boxes": 0,
+            "tracks": 22,
+            "correct_tracks": 0
+          },
+          "other_vehicle": {
+            "targets": 3,
+            "correct_boxes": 0,
+            "tracks": 3,
+            "correct_tracks": 0
+          }
+        }
+      },
+      "VisDrone2019 MOT": {
+        "images": 8,
+        "empty_images": 0,
+        "positive_images": 8,
+        "legacy_empty_reports": 0,
+        "empty_reports": 0,
+        "positive_reports": 4,
+        "positive_unique_owners": 4,
+        "selected_boxes": 4,
+        "correct_boxes": 1,
+        "targets": 51,
+        "correct_tracks": 1,
+        "tracks": 26,
+        "by_class": {
+          "car": {
+            "targets": 38,
+            "correct_boxes": 1,
+            "tracks": 19,
+            "correct_tracks": 1
+          },
+          "truck": {
+            "targets": 2,
+            "correct_boxes": 0,
+            "tracks": 1,
+            "correct_tracks": 0
+          },
+          "other_vehicle": {
+            "targets": 11,
+            "correct_boxes": 0,
+            "tracks": 6,
+            "correct_tracks": 0
+          }
+        }
+      }
+    },
+    "newloc_oldcls": {
+      "BDD100K MOT 2020": {
+        "images": 30,
+        "empty_images": 14,
+        "positive_images": 16,
+        "legacy_empty_reports": 5,
+        "empty_reports": 0,
+        "positive_reports": 4,
+        "positive_unique_owners": 6,
+        "selected_boxes": 6,
+        "correct_boxes": 3,
+        "targets": 105,
+        "correct_tracks": 2,
+        "tracks": 92,
+        "by_class": {
+          "car": {
+            "targets": 76,
+            "correct_boxes": 3,
+            "tracks": 67,
+            "correct_tracks": 2
+          },
+          "truck": {
+            "targets": 26,
+            "correct_boxes": 0,
+            "tracks": 22,
+            "correct_tracks": 0
+          },
+          "other_vehicle": {
+            "targets": 3,
+            "correct_boxes": 0,
+            "tracks": 3,
+            "correct_tracks": 0
+          }
+        }
+      },
+      "VisDrone2019 MOT": {
+        "images": 8,
+        "empty_images": 0,
+        "positive_images": 8,
+        "legacy_empty_reports": 0,
+        "empty_reports": 0,
+        "positive_reports": 4,
+        "positive_unique_owners": 4,
+        "selected_boxes": 4,
+        "correct_boxes": 2,
+        "targets": 51,
+        "correct_tracks": 1,
+        "tracks": 26,
+        "by_class": {
+          "car": {
+            "targets": 38,
+            "correct_boxes": 2,
+            "tracks": 19,
+            "correct_tracks": 1
+          },
+          "truck": {
+            "targets": 2,
+            "correct_boxes": 0,
+            "tracks": 1,
+            "correct_tracks": 0
+          },
+          "other_vehicle": {
+            "targets": 11,
+            "correct_boxes": 0,
+            "tracks": 6,
+            "correct_tracks": 0
+          }
+        }
+      }
+    },
+    "oldloc_newcls": {
+      "BDD100K MOT 2020": {
+        "images": 30,
+        "empty_images": 14,
+        "positive_images": 16,
+        "legacy_empty_reports": 11,
+        "empty_reports": 3,
+        "positive_reports": 7,
+        "positive_unique_owners": 5,
+        "selected_boxes": 5,
+        "correct_boxes": 3,
+        "targets": 105,
+        "correct_tracks": 2,
+        "tracks": 92,
+        "by_class": {
+          "car": {
+            "targets": 76,
+            "correct_boxes": 3,
+            "tracks": 67,
+            "correct_tracks": 2
+          },
+          "truck": {
+            "targets": 26,
+            "correct_boxes": 0,
+            "tracks": 22,
+            "correct_tracks": 0
+          },
+          "other_vehicle": {
+            "targets": 3,
+            "correct_boxes": 0,
+            "tracks": 3,
+            "correct_tracks": 0
+          }
+        }
+      },
+      "VisDrone2019 MOT": {
+        "images": 8,
+        "empty_images": 0,
+        "positive_images": 8,
+        "legacy_empty_reports": 0,
+        "empty_reports": 0,
+        "positive_reports": 6,
+        "positive_unique_owners": 4,
+        "selected_boxes": 4,
+        "correct_boxes": 2,
+        "targets": 51,
+        "correct_tracks": 2,
+        "tracks": 26,
+        "by_class": {
+          "car": {
+            "targets": 38,
+            "correct_boxes": 2,
+            "tracks": 19,
+            "correct_tracks": 2
+          },
+          "truck": {
+            "targets": 2,
+            "correct_boxes": 0,
+            "tracks": 1,
+            "correct_tracks": 0
+          },
+          "other_vehicle": {
+            "targets": 11,
+            "correct_boxes": 0,
+            "tracks": 6,
+            "correct_tracks": 0
+          }
+        }
+      }
+    },
+    "newloc_newcls": {
+      "BDD100K MOT 2020": {
+        "images": 30,
+        "empty_images": 14,
+        "positive_images": 16,
+        "legacy_empty_reports": 11,
+        "empty_reports": 3,
+        "positive_reports": 7,
+        "positive_unique_owners": 6,
+        "selected_boxes": 6,
+        "correct_boxes": 5,
+        "targets": 105,
+        "correct_tracks": 4,
+        "tracks": 92,
+        "by_class": {
+          "car": {
+            "targets": 76,
+            "correct_boxes": 3,
+            "tracks": 67,
+            "correct_tracks": 2
+          },
+          "truck": {
+            "targets": 26,
+            "correct_boxes": 2,
+            "tracks": 22,
+            "correct_tracks": 2
+          },
+          "other_vehicle": {
+            "targets": 3,
+            "correct_boxes": 0,
+            "tracks": 3,
+            "correct_tracks": 0
+          }
+        }
+      },
+      "VisDrone2019 MOT": {
+        "images": 8,
+        "empty_images": 0,
+        "positive_images": 8,
+        "legacy_empty_reports": 0,
+        "empty_reports": 0,
+        "positive_reports": 6,
+        "positive_unique_owners": 4,
+        "selected_boxes": 4,
+        "correct_boxes": 2,
+        "targets": 51,
+        "correct_tracks": 1,
+        "tracks": 26,
+        "by_class": {
+          "car": {
+            "targets": 38,
+            "correct_boxes": 2,
+            "tracks": 19,
+            "correct_tracks": 1
+          },
+          "truck": {
+            "targets": 2,
+            "correct_boxes": 0,
+            "tracks": 1,
+            "correct_tracks": 0
+          },
+          "other_vehicle": {
+            "targets": 11,
+            "correct_boxes": 0,
+            "tracks": 6,
+            "correct_tracks": 0
+          }
+        }
+      }
+    }
+  },
+  "reproduction": {
+    "expected": {
+      "oldloc_oldcls": {
+        "bdd_empty": 0,
+        "bdd_positive": 7,
+        "bdd_boxes": 2,
+        "bdd_tracks": 2,
+        "uav_boxes": 1,
+        "uav_tracks": 1
+      },
+      "newloc_oldcls": {
+        "bdd_empty": 0,
+        "bdd_positive": 4,
+        "bdd_boxes": 3,
+        "bdd_tracks": 2,
+        "uav_boxes": 2,
+        "uav_tracks": 1
+      },
+      "oldloc_newcls": {
+        "bdd_empty": 3,
+        "bdd_positive": 7,
+        "bdd_boxes": 3,
+        "bdd_tracks": 2,
+        "uav_boxes": 2,
+        "uav_tracks": 2
+      },
+      "newloc_newcls": {
+        "bdd_empty": 3,
+        "bdd_positive": 7,
+        "bdd_boxes": 5,
+        "bdd_tracks": 4,
+        "uav_boxes": 2,
+        "uav_tracks": 1
+      }
+    },
+    "actual": {
+      "oldloc_oldcls": {
+        "bdd_empty": 0,
+        "bdd_positive": 7,
+        "bdd_boxes": 2,
+        "bdd_tracks": 2,
+        "uav_boxes": 1,
+        "uav_tracks": 1
+      },
+      "newloc_oldcls": {
+        "bdd_empty": 0,
+        "bdd_positive": 4,
+        "bdd_boxes": 3,
+        "bdd_tracks": 2,
+        "uav_boxes": 2,
+        "uav_tracks": 1
+      },
+      "oldloc_newcls": {
+        "bdd_empty": 3,
+        "bdd_positive": 7,
+        "bdd_boxes": 3,
+        "bdd_tracks": 2,
+        "uav_boxes": 2,
+        "uav_tracks": 2
+      },
+      "newloc_newcls": {
+        "bdd_empty": 3,
+        "bdd_positive": 7,
+        "bdd_boxes": 5,
+        "bdd_tracks": 4,
+        "uav_boxes": 2,
+        "uav_tracks": 1
+      }
+    },
+    "matches_day13_readme": true
+  },
+  "locator_changes": {
+    "oldloc_newcls->newloc_newcls": {
+      "BDD100K MOT 2020": {
+        "lost_qualified_images": [
+          "day13_002"
+        ],
+        "gained_qualified_images": [
+          "day13_003",
+          "day13_020"
+        ],
+        "changed_owner_images": [],
+        "gained_correct_boxes": [
+          {
+            "image_id": "day13_003",
+            "annotation_id": "00008637",
+            "class": "truck"
+          },
+          {
+            "image_id": "day13_020",
+            "annotation_id": "00047781",
+            "class": "truck"
+          }
+        ],
+        "lost_correct_boxes": [],
+        "gained_correct_tracks": [
+          {
+            "official_sequence_id": "006bb043-fe4bbaf6",
+            "annotation_id": "00008637",
+            "class": "truck"
+          },
+          {
+            "official_sequence_id": "02da8a10-630b1157",
+            "annotation_id": "00047781",
+            "class": "truck"
+          }
+        ],
+        "lost_correct_tracks": []
+      },
+      "VisDrone2019 MOT": {
+        "lost_qualified_images": [],
+        "gained_qualified_images": [],
+        "changed_owner_images": [],
+        "gained_correct_boxes": [
+          {
+            "image_id": "day13_032",
+            "annotation_id": "45",
+            "class": "car"
+          }
+        ],
+        "lost_correct_boxes": [
+          {
+            "image_id": "day13_034",
+            "annotation_id": "12",
+            "class": "car"
+          }
+        ],
+        "gained_correct_tracks": [],
+        "lost_correct_tracks": [
+          {
+            "official_sequence_id": "uav0000072_04488_v",
+            "annotation_id": "12",
+            "class": "car"
+          }
+        ]
+      }
+    },
+    "oldloc_oldcls->newloc_oldcls": {
+      "BDD100K MOT 2020": {
+        "lost_qualified_images": [
+          "day13_002"
+        ],
+        "gained_qualified_images": [
+          "day13_003",
+          "day13_020"
+        ],
+        "changed_owner_images": [],
+        "gained_correct_boxes": [
+          {
+            "image_id": "day13_019",
+            "annotation_id": "00063295",
+            "class": "car"
+          }
+        ],
+        "lost_correct_boxes": [],
+        "gained_correct_tracks": [],
+        "lost_correct_tracks": []
+      },
+      "VisDrone2019 MOT": {
+        "lost_qualified_images": [],
+        "gained_qualified_images": [],
+        "changed_owner_images": [],
+        "gained_correct_boxes": [
+          {
+            "image_id": "day13_032",
+            "annotation_id": "45",
+            "class": "car"
+          }
+        ],
+        "lost_correct_boxes": [],
+        "gained_correct_tracks": [],
+        "lost_correct_tracks": []
+      }
+    }
+  },
+  "train_boxes": {
+    "counts": {
+      "localized_car_truck_type_uncertain": 538,
+      "partial_vehicle": 129,
+      "pure_background": 39,
+      "localized_car_truck_type_clear": 69,
+      "localized_other_vehicle": 8
+    },
+    "iou_bands": {
+      "[0.5,1]": 615,
+      "[0.3,0.5)": 99,
+      "0": 39,
+      "(0,0.3)": 30
+    },
+    "old_background_redefinition": {
+      "boxes": 168,
+      "pure_background": 39,
+      "partial_vehicle": 129,
+      "road_small_reports": 123,
+      "road_small_reports_on_partial": 103,
+      "iou_0.3_to_0.5": 99,
+      "road_small_reports_iou_0.3_to_0.5": 82
+    }
+  },
+  "integer_rule": {
+    "selection": {
+      "fitting_data": "day12_train_selected_crops.csv only",
+      "frozen_sequence_used_for_fitting": false,
+      "acceptance_form": "confidence_percent >= C OR vehicle_margin >= M",
+      "type_form": "car if car_minus_truck >= T else truck",
+      "selection_order": [
+        "maximize qualified car/truck coverage with pure-background errors <= floor(5% of 39)",
+        "then fewest pure-background errors",
+        "then smallest C",
+        "then smallest M",
+        "type threshold maximizes accepted training type correctness, ties closest to zero"
+      ],
+      "pure_background_error_limit": 1,
+      "selected_rule": {
+        "confidence_percent_min": 68,
+        "vehicle_margin_min": 13,
+        "car_minus_truck_min": -15
+      },
+      "selected_search_row": {
+        "confidence_percent_min": 68,
+        "vehicle_margin_min": 13,
+        "pure_background_pass": 1,
+        "pure_background_total": 39,
+        "qualified_vehicle_pass": 357,
+        "qualified_vehicle_total": 607,
+        "partial_vehicle_pass": 37,
+        "partial_vehicle_total": 129,
+        "meets_pure_background_5pct": 1,
+        "meets_vehicle_90pct": 0
+      },
+      "selected_type_row": {
+        "car_minus_truck_min": -15,
+        "accepted_vehicle_boxes": 357,
+        "correct_type": 271
+      },
+      "feasible_acceptance_rules": 1188,
+      "rules_meeting_both_targets": 0,
+      "training_result": {
+        "pure_background_total": 39,
+        "pure_background_pass": 1,
+        "partial_vehicle_total": 129,
+        "partial_vehicle_pass": 37,
+        "qualified_vehicle_total": 607,
+        "qualified_vehicle_pass": 357,
+        "qualified_vehicle_coverage": 0.5881383855024712,
+        "accepted_type_correct": 271,
+        "accepted_type_accuracy": 0.7591036414565826,
+        "confusion": [
+          {
+            "true_label": 1,
+            "predicted_label": 1,
+            "count": 264
+          },
+          {
+            "true_label": 1,
+            "predicted_label": 9,
+            "count": 4
+          },
+          {
+            "true_label": 9,
+            "predicted_label": 1,
+            "count": 82
+          },
+          {
+            "true_label": 9,
+            "predicted_label": 9,
+            "count": 7
+          }
+        ],
+        "meets_pure_background_5pct": true,
+        "meets_vehicle_90pct": false
+      }
+    },
+    "frozen_results": {
+      "oldloc_integer": {
+        "BDD100K MOT 2020": {
+          "images": 30,
+          "empty_images": 14,
+          "positive_images": 16,
+          "legacy_empty_reports": 11,
+          "empty_reports": 0,
+          "positive_reports": 5,
+          "positive_unique_owners": 5,
+          "selected_boxes": 5,
+          "correct_boxes": 3,
+          "targets": 105,
+          "correct_tracks": 3,
+          "tracks": 92,
+          "by_class": {
+            "car": {
+              "targets": 76,
+              "correct_boxes": 3,
+              "tracks": 67,
+              "correct_tracks": 3
+            },
+            "truck": {
+              "targets": 26,
+              "correct_boxes": 0,
+              "tracks": 22,
+              "correct_tracks": 0
+            },
+            "other_vehicle": {
+              "targets": 3,
+              "correct_boxes": 0,
+              "tracks": 3,
+              "correct_tracks": 0
+            }
+          }
+        },
+        "VisDrone2019 MOT": {
+          "images": 8,
+          "empty_images": 0,
+          "positive_images": 8,
+          "legacy_empty_reports": 0,
+          "empty_reports": 0,
+          "positive_reports": 4,
+          "positive_unique_owners": 4,
+          "selected_boxes": 4,
+          "correct_boxes": 2,
+          "targets": 51,
+          "correct_tracks": 1,
+          "tracks": 26,
+          "by_class": {
+            "car": {
+              "targets": 38,
+              "correct_boxes": 2,
+              "tracks": 19,
+              "correct_tracks": 1
+            },
+            "truck": {
+              "targets": 2,
+              "correct_boxes": 0,
+              "tracks": 1,
+              "correct_tracks": 0
+            },
+            "other_vehicle": {
+              "targets": 11,
+              "correct_boxes": 0,
+              "tracks": 6,
+              "correct_tracks": 0
+            }
+          }
+        }
+      },
+      "newloc_integer": {
+        "BDD100K MOT 2020": {
+          "images": 30,
+          "empty_images": 14,
+          "positive_images": 16,
+          "legacy_empty_reports": 11,
+          "empty_reports": 0,
+          "positive_reports": 4,
+          "positive_unique_owners": 6,
+          "selected_boxes": 6,
+          "correct_boxes": 3,
+          "targets": 105,
+          "correct_tracks": 2,
+          "tracks": 92,
+          "by_class": {
+            "car": {
+              "targets": 76,
+              "correct_boxes": 3,
+              "tracks": 67,
+              "correct_tracks": 2
+            },
+            "truck": {
+              "targets": 26,
+              "correct_boxes": 0,
+              "tracks": 22,
+              "correct_tracks": 0
+            },
+            "other_vehicle": {
+              "targets": 3,
+              "correct_boxes": 0,
+              "tracks": 3,
+              "correct_tracks": 0
+            }
+          }
+        },
+        "VisDrone2019 MOT": {
+          "images": 8,
+          "empty_images": 0,
+          "positive_images": 8,
+          "legacy_empty_reports": 0,
+          "empty_reports": 0,
+          "positive_reports": 6,
+          "positive_unique_owners": 4,
+          "selected_boxes": 4,
+          "correct_boxes": 4,
+          "targets": 51,
+          "correct_tracks": 2,
+          "tracks": 26,
+          "by_class": {
+            "car": {
+              "targets": 38,
+              "correct_boxes": 4,
+              "tracks": 19,
+              "correct_tracks": 2
+            },
+            "truck": {
+              "targets": 2,
+              "correct_boxes": 0,
+              "tracks": 1,
+              "correct_tracks": 0
+            },
+            "other_vehicle": {
+              "targets": 11,
+              "correct_boxes": 0,
+              "tracks": 6,
+              "correct_tracks": 0
+            }
+          }
+        }
+      }
+    },
+    "extra_time": {
+      "scope": "integer feature comparisons only; no detector or classifier forward",
+      "rows_per_repeat": 76,
+      "repeats": 1000,
+      "median_total_ms": 0.32345,
+      "median_per_image_us": 4.255921052631579,
+      "min_total_ms": 0.3109,
+      "max_total_ms": 0.6252,
+      "platform": "Windows-10-10.0.26300-SP0",
+      "python": "3.11.9"
+    }
+  },
+  "comparison": [
+    {
+      "combo": "oldloc_oldcls",
+      "method": "正式定位＋正式分类",
+      "source": "BDD100K MOT 2020",
+      "empty_images": 14,
+      "empty_reports": 0,
+      "positive_images": 16,
+      "positive_reports": 7,
+      "correct_boxes": 2,
+      "targets": 105,
+      "correct_tracks": 2,
+      "tracks": 92,
+      "car_correct_tracks": 2,
+      "car_tracks": 67,
+      "truck_correct_tracks": 0,
+      "truck_tracks": 22
+    },
+    {
+      "combo": "newloc_oldcls",
+      "method": "修正定位＋正式分类",
+      "source": "BDD100K MOT 2020",
+      "empty_images": 14,
+      "empty_reports": 0,
+      "positive_images": 16,
+      "positive_reports": 4,
+      "correct_boxes": 3,
+      "targets": 105,
+      "correct_tracks": 2,
+      "tracks": 92,
+      "car_correct_tracks": 2,
+      "car_tracks": 67,
+      "truck_correct_tracks": 0,
+      "truck_tracks": 22
+    },
+    {
+      "combo": "oldloc_newcls",
+      "method": "正式定位＋道路分类",
+      "source": "BDD100K MOT 2020",
+      "empty_images": 14,
+      "empty_reports": 3,
+      "positive_images": 16,
+      "positive_reports": 7,
+      "correct_boxes": 3,
+      "targets": 105,
+      "correct_tracks": 2,
+      "tracks": 92,
+      "car_correct_tracks": 2,
+      "car_tracks": 67,
+      "truck_correct_tracks": 0,
+      "truck_tracks": 22
+    },
+    {
+      "combo": "newloc_newcls",
+      "method": "修正定位＋道路分类",
+      "source": "BDD100K MOT 2020",
+      "empty_images": 14,
+      "empty_reports": 3,
+      "positive_images": 16,
+      "positive_reports": 7,
+      "correct_boxes": 5,
+      "targets": 105,
+      "correct_tracks": 4,
+      "tracks": 92,
+      "car_correct_tracks": 2,
+      "car_tracks": 67,
+      "truck_correct_tracks": 2,
+      "truck_tracks": 22
+    },
+    {
+      "combo": "oldloc_integer",
+      "method": "正式定位＋整数规则",
+      "source": "BDD100K MOT 2020",
+      "empty_images": 14,
+      "empty_reports": 0,
+      "positive_images": 16,
+      "positive_reports": 5,
+      "correct_boxes": 3,
+      "targets": 105,
+      "correct_tracks": 3,
+      "tracks": 92,
+      "car_correct_tracks": 3,
+      "car_tracks": 67,
+      "truck_correct_tracks": 0,
+      "truck_tracks": 22
+    },
+    {
+      "combo": "newloc_integer",
+      "method": "修正定位＋整数规则",
+      "source": "BDD100K MOT 2020",
+      "empty_images": 14,
+      "empty_reports": 0,
+      "positive_images": 16,
+      "positive_reports": 4,
+      "correct_boxes": 3,
+      "targets": 105,
+      "correct_tracks": 2,
+      "tracks": 92,
+      "car_correct_tracks": 2,
+      "car_tracks": 67,
+      "truck_correct_tracks": 0,
+      "truck_tracks": 22
+    },
+    {
+      "combo": "oldloc_oldcls",
+      "method": "正式定位＋正式分类",
+      "source": "VisDrone2019 MOT",
+      "empty_images": 0,
+      "empty_reports": 0,
+      "positive_images": 8,
+      "positive_reports": 4,
+      "correct_boxes": 1,
+      "targets": 51,
+      "correct_tracks": 1,
+      "tracks": 26,
+      "car_correct_tracks": 1,
+      "car_tracks": 19,
+      "truck_correct_tracks": 0,
+      "truck_tracks": 1
+    },
+    {
+      "combo": "newloc_oldcls",
+      "method": "修正定位＋正式分类",
+      "source": "VisDrone2019 MOT",
+      "empty_images": 0,
+      "empty_reports": 0,
+      "positive_images": 8,
+      "positive_reports": 4,
+      "correct_boxes": 2,
+      "targets": 51,
+      "correct_tracks": 1,
+      "tracks": 26,
+      "car_correct_tracks": 1,
+      "car_tracks": 19,
+      "truck_correct_tracks": 0,
+      "truck_tracks": 1
+    },
+    {
+      "combo": "oldloc_newcls",
+      "method": "正式定位＋道路分类",
+      "source": "VisDrone2019 MOT",
+      "empty_images": 0,
+      "empty_reports": 0,
+      "positive_images": 8,
+      "positive_reports": 6,
+      "correct_boxes": 2,
+      "targets": 51,
+      "correct_tracks": 2,
+      "tracks": 26,
+      "car_correct_tracks": 2,
+      "car_tracks": 19,
+      "truck_correct_tracks": 0,
+      "truck_tracks": 1
+    },
+    {
+      "combo": "newloc_newcls",
+      "method": "修正定位＋道路分类",
+      "source": "VisDrone2019 MOT",
+      "empty_images": 0,
+      "empty_reports": 0,
+      "positive_images": 8,
+      "positive_reports": 6,
+      "correct_boxes": 2,
+      "targets": 51,
+      "correct_tracks": 1,
+      "tracks": 26,
+      "car_correct_tracks": 1,
+      "car_tracks": 19,
+      "truck_correct_tracks": 0,
+      "truck_tracks": 1
+    },
+    {
+      "combo": "oldloc_integer",
+      "method": "正式定位＋整数规则",
+      "source": "VisDrone2019 MOT",
+      "empty_images": 0,
+      "empty_reports": 0,
+      "positive_images": 8,
+      "positive_reports": 4,
+      "correct_boxes": 2,
+      "targets": 51,
+      "correct_tracks": 1,
+      "tracks": 26,
+      "car_correct_tracks": 1,
+      "car_tracks": 19,
+      "truck_correct_tracks": 0,
+      "truck_tracks": 1
+    },
+    {
+      "combo": "newloc_integer",
+      "method": "修正定位＋整数规则",
+      "source": "VisDrone2019 MOT",
+      "empty_images": 0,
+      "empty_reports": 0,
+      "positive_images": 8,
+      "positive_reports": 6,
+      "correct_boxes": 4,
+      "targets": 51,
+      "correct_tracks": 2,
+      "tracks": 26,
+      "car_correct_tracks": 2,
+      "car_tracks": 19,
+      "truck_correct_tracks": 0,
+      "truck_tracks": 1
+    }
+  ],
+  "adoption_decision": {
+    "retain_formal_model": true,
+    "adopt_integer_rule": false,
+    "clear_evidence_for_upgrade": false,
+    "reasons": [
+      "整数规则在训练纯背景上通过1/39，但定位合格车辆仅覆盖357/607，未达到预先要求的90%。",
+      "新定位整数规则在BDD有车图报车4/16，少于正式组合7/16；分对轨迹2/92，也少于道路分类4/92。",
+      "整数规则在冻结BDD上没有分对卡车轨迹；航拍没有夜间无车图，不能验证航拍误报。",
+      "正式定位整数规则虽在BDD分对3条轨迹，但有车图报车降到5/16，样本仅12个序列，不足以升级。"
+    ]
+  },
+  "input_sha256": {
+    "day13_per_image.csv": "4e90f111c798c2a51e81812ee06dded0c207bf5cf033f4df8061ba8b10bc6920",
+    "day13_per_target.csv": "5142b3396a21b4a90251f07faba4819c9e7622ee9684afc2871ed91ed2865c82",
+    "day13_annotations.csv": "1b5f34ef1f14d94a77ce131468048df8b03f70a660fa3b0c8a3342a30e450e15",
+    "day13_manifest.csv": "9973efedeb058fd092e92449aabbfe776ee2d2bbb4a60540d7cd37fdabfc8490",
+    "day12_train_selected_crops.csv": "1dc503bdc1fa368e22ee27a859efea3e25cb2d59c6232c517e04f5e9e86a2d80"
+  },
+  "artifacts": [
+    "per_image_unique.csv",
+    "per_target_unique.csv",
+    "predictions.csv",
+    "candidate_ious.csv",
+    "metrics_by_combo_source.csv",
+    "locator_changes.csv",
+    "train_box_categories.csv",
+    "train_box_summary.csv",
+    "rule_search.csv",
+    "type_threshold_search.csv",
+    "rule_selection.json",
+    "integer_rule_per_image.csv",
+    "integer_rule_per_target.csv",
+    "comparison.csv",
+    "summary.md"
+  ]
+}

@@ -1,0 +1,594 @@
+[
+  {
+    "rooms": {
+      "Edinburgh": 0,
+      "Idiap": 0,
+      "TNO": 0
+    },
+    "command": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "meeting_false_delta": 0,
+    "epoch": 1,
+    "mix": 0.25,
+    "rank": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "rooms": {
+      "Edinburgh": 0,
+      "Idiap": 0,
+      "TNO": 0
+    },
+    "command": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "meeting_false_delta": 0,
+    "epoch": 1,
+    "mix": 0.5,
+    "rank": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "rooms": {
+      "Edinburgh": 0,
+      "Idiap": 0,
+      "TNO": 0
+    },
+    "command": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "meeting_false_delta": 1,
+    "epoch": 1,
+    "mix": 0.75,
+    "rank": [
+      0,
+      0,
+      0,
+      0,
+      -1
+    ]
+  },
+  {
+    "rooms": {
+      "Edinburgh": 0,
+      "Idiap": 0,
+      "TNO": 0
+    },
+    "command": [
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        2,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "meeting_false_delta": 4,
+    "epoch": 1,
+    "mix": 1.0,
+    "rank": [
+      -2,
+      0,
+      0,
+      0,
+      -4
+    ]
+  },
+  {
+    "rooms": {
+      "Edinburgh": 0,
+      "Idiap": 0,
+      "TNO": 0
+    },
+    "command": [
+      [
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "meeting_false_delta": 0,
+    "epoch": 2,
+    "mix": 0.25,
+    "rank": [
+      -2,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "rooms": {
+      "Edinburgh": 0,
+      "Idiap": 0,
+      "TNO": 0
+    },
+    "command": [
+      [
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "meeting_false_delta": 0,
+    "epoch": 2,
+    "mix": 0.5,
+    "rank": [
+      -2,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "rooms": {
+      "Edinburgh": 0,
+      "Idiap": 0,
+      "TNO": 0
+    },
+    "command": [
+      [
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "meeting_false_delta": 1,
+    "epoch": 2,
+    "mix": 0.75,
+    "rank": [
+      -2,
+      0,
+      0,
+      0,
+      -1
+    ]
+  },
+  {
+    "rooms": {
+      "Edinburgh": 0,
+      "Idiap": 0,
+      "TNO": 0
+    },
+    "command": [
+      [
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "meeting_false_delta": 5,
+    "epoch": 2,
+    "mix": 1.0,
+    "rank": [
+      -1,
+      0,
+      0,
+      0,
+      -5
+    ]
+  },
+  {
+    "rooms": {
+      "Edinburgh": 0,
+      "Idiap": 0,
+      "TNO": 0
+    },
+    "command": [
+      [
+        -1,
+        0,
+        -1,
+        0
+      ],
+      [
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        -1,
+        -1,
+        0,
+        0
+      ]
+    ],
+    "meeting_false_delta": 0,
+    "epoch": 4,
+    "mix": 0.25,
+    "rank": [
+      -5,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "rooms": {
+      "Edinburgh": 0,
+      "Idiap": 0,
+      "TNO": 0
+    },
+    "command": [
+      [
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "meeting_false_delta": 0,
+    "epoch": 4,
+    "mix": 0.5,
+    "rank": [
+      -2,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "rooms": {
+      "Edinburgh": 0,
+      "Idiap": 0,
+      "TNO": 0
+    },
+    "command": [
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "meeting_false_delta": 3,
+    "epoch": 4,
+    "mix": 0.75,
+    "rank": [
+      -1,
+      0,
+      0,
+      0,
+      -3
+    ]
+  },
+  {
+    "rooms": {
+      "Edinburgh": 1,
+      "Idiap": 0,
+      "TNO": 0
+    },
+    "command": [
+      [
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "meeting_false_delta": 7,
+    "epoch": 4,
+    "mix": 1.0,
+    "rank": [
+      -1,
+      1,
+      0,
+      1,
+      -7
+    ]
+  },
+  {
+    "rooms": {
+      "Edinburgh": 0,
+      "Idiap": 0,
+      "TNO": 0
+    },
+    "command": [
+      [
+        -1,
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "meeting_false_delta": -1,
+    "epoch": 5,
+    "mix": 0.25,
+    "rank": [
+      -1,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "rooms": {
+      "Edinburgh": 0,
+      "Idiap": 0,
+      "TNO": 0
+    },
+    "command": [
+      [
+        -1,
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "meeting_false_delta": 0,
+    "epoch": 5,
+    "mix": 0.5,
+    "rank": [
+      -1,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "rooms": {
+      "Edinburgh": 0,
+      "Idiap": 0,
+      "TNO": 0
+    },
+    "command": [
+      [
+        -1,
+        1,
+        -1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "meeting_false_delta": 3,
+    "epoch": 5,
+    "mix": 0.75,
+    "rank": [
+      -1,
+      0,
+      0,
+      0,
+      -3
+    ]
+  },
+  {
+    "rooms": {
+      "Edinburgh": 1,
+      "Idiap": 0,
+      "TNO": 0
+    },
+    "command": [
+      [
+        -1,
+        1,
+        -1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "meeting_false_delta": 6,
+    "epoch": 5,
+    "mix": 1.0,
+    "rank": [
+      -1,
+      1,
+      0,
+      1,
+      -6
+    ]
+  }
+]

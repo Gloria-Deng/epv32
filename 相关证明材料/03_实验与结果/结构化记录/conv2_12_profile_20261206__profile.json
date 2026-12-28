@@ -1,0 +1,156 @@
+{
+  "method": "Icarus whole formal 20-VRF 5x3 firmware; active=idex_valid in conv2 ELF range; every active cycle assigned once by current EX instruction; stalls use ex_stall; LVB classification uses the RTL effective base (i_gpr1 before base_q is valid)",
+  "source": "E:\\codexproject\\epv32_20vrf_next10\\day10_rebuild12\\image10\\src",
+  "input": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\image_resolution_20261205\\image12.mem",
+  "input_sha256": "a780b433bbc7f19e3f787888528b7d55593d8cb3129c80ed10dea1791544b38a",
+  "firmware_bytes": 37096,
+  "firmware_sha256": "039b88bf0fa1ffd3e97e1c929685100d4d7c9b6552ab592a44adefb5fb658616",
+  "rtl_defs_sha256": "c9f35d358d50a4d1eeb1a8b7421afc210e414d33d373a903402cdbd15662868d",
+  "rtl_epv_sha256": "8e5de0e0f54753cf66ec3ec4ba23bb12fe6ed797610794825a090b1600f520af",
+  "rtl_note": "simulation copy only moves reg mrun above first use for Icarus; formal RTL otherwise unchanged",
+  "conv2_symbol": "at_cifar10_int8_op_conv2.constprop.0",
+  "addresses": {
+    "at_cifar10_int8_op_conv2.constprop.0": [
+      2147490940,
+      2147493140
+    ],
+    "at_cifar10_int8_w_conv2": [
+      2147513832,
+      2147516136
+    ],
+    "l1a": [
+      2147522300,
+      2147523916
+    ],
+    "l2a": [
+      2147521128,
+      2147522168
+    ],
+    "at_cifar10_int8_m_conv2": [
+      2147502060,
+      2147502124
+    ],
+    "at_cifar10_int8_b_conv2": [
+      2147502124,
+      2147502188
+    ],
+    "__stack_top": [
+      2147532288,
+      2147532288
+    ]
+  },
+  "stack_frame": {
+    "start": 2147530240,
+    "end": 2147532288,
+    "bytes": 96,
+    "linker_stack_top": 2147532288,
+    "allocation_instruction": "addi\tsp,sp,-96",
+    "note": "conservative 2048-byte window below current linker stack top; conv2 allocates 96 bytes locally; control data, not packed input"
+  },
+  "results": {
+    "conv1_cycles": 13123,
+    "conv2_cycles": 19231,
+    "pool_fc_cycles": 3847,
+    "first_score0": 3420861719,
+    "first_score1": 3367549388,
+    "first_score2": 9505,
+    "mirror_decision": 4097,
+    "mirror_cycles": 0,
+    "whole_image_cycles": 36612,
+    "final_score0": 3473431,
+    "final_score1": 4291559398,
+    "final_score2": 4290379724,
+    "final_score3": 4291362744,
+    "final_score4": 2424865
+  },
+  "counters": {
+    "weight_words": 2304,
+    "weight_events": 576,
+    "active_cycles": 19059,
+    "stall_cycles": 4815,
+    "commit_cycles": 14244
+  },
+  "categories": {
+    "weight_lvb": {
+      "instructions": 576,
+      "stall_cycles": 2880,
+      "cycles": 3456,
+      "issue_cycles": 576
+    },
+    "bias_multiplier_lvb": {
+      "instructions": 20,
+      "stall_cycles": 100,
+      "cycles": 120,
+      "issue_cycles": 20
+    },
+    "scalar_input_l1a": {
+      "instructions": 2304,
+      "stall_cycles": 1744,
+      "cycles": 4048,
+      "issue_cycles": 2304
+    },
+    "vmac4s": {
+      "instructions": 9216,
+      "stall_cycles": 0,
+      "cycles": 9216,
+      "issue_cycles": 9216
+    },
+    "requant_relu_writeback": {
+      "instructions": 512,
+      "stall_cycles": 0,
+      "cycles": 512,
+      "issue_cycles": 512
+    },
+    "other": {
+      "instructions": 1616,
+      "stall_cycles": 91,
+      "cycles": 1707,
+      "issue_cycles": 1616
+    }
+  },
+  "issues": {
+    "weight": 576,
+    "bias": 16,
+    "multiplier": 4,
+    "weight_words": 2304,
+    "bias_words": 64,
+    "multiplier_words": 16,
+    "vmac4s": 9216,
+    "input_lw": 2304,
+    "stack_lw": 160,
+    "output_sw": 256,
+    "stack_sw": 120,
+    "other_loads": 0,
+    "other_stores": 0,
+    "all_loads": 2464,
+    "all_stores": 376
+  },
+  "checks": {
+    "cycle_conservation": true,
+    "instruction_conservation": true,
+    "stall_conservation": true,
+    "cycle_csv_rows": true,
+    "csv_reclassification_matches": true,
+    "scalar_load_conservation": true,
+    "scalar_store_conservation": true,
+    "weight_lvb_words": true,
+    "bias_lvb_words": true,
+    "multiplier_lvb_words": true,
+    "weight_event_csv_count": true,
+    "input_event_csv_count": true,
+    "weight_event_csv_addresses": true,
+    "input_event_csv_addresses": true,
+    "weight_event_csv_cycles": true,
+    "weight_event_csv_stalls": true,
+    "input_event_csv_cycles": true,
+    "input_event_csv_stalls": true,
+    "active_equals_issue_plus_stall": true
+  },
+  "csv_instruction_intervals": 14244,
+  "counter_positions": "conv2_cycles is firmware epv_rd_cycle difference; active_cycles is idex_valid in conv2 ELF range; stalls are ex_stall; ex_commit is retired instruction count",
+  "board_reference": {
+    "conv2_cycles": 19227,
+    "source": "03_实验与结果/results/bench/conv1_12_vrf20_next/README.md line 11",
+    "status": "historical PYNQ-Z2 measurement, not measured in this run"
+  }
+}

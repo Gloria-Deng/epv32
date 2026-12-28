@@ -1,0 +1,1541 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.69 (git sha1 9f75ca1f9-dirty, Release, GNU E:/msys64/ucrt64/bin/g++.exe 16.2.0)
+
+-- Executing script file `flow/synth_epv.ys' --
+
+1. Executing Verilog-2005 frontend: rtl/epv32_epv.v
+Parsing Verilog input from `rtl/epv32_epv.v' to AST representation.
+Generating RTLIL representation for module `\epv32_tmac'.
+Generating RTLIL representation for module `\epv32_epv'.
+Warning: Replacing memory \vrf with list of registers. See rtl/epv32_epv.v:614
+Warning: Replacing memory \mac_word with list of registers. See rtl/epv32_epv.v:403, rtl/epv32_epv.v:398
+Successfully finished Verilog frontend.
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1. Analyzing design hierarchy..
+Top module:  \epv32_epv
+Used module:     \epv32_tmac
+
+2.2. Analyzing design hierarchy..
+Top module:  \epv32_epv
+Used module:     \epv32_tmac
+Removed 0 unused modules.
+
+3. Executing PROC pass (convert processes to netlists).
+
+3.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$rtl/epv32_epv.v:223$2604 in module epv32_epv.
+Marked 1 switch rules as full_case in process $proc$rtl/epv32_epv.v:152$2601 in module epv32_epv.
+Marked 1 switch rules as full_case in process $proc$rtl/epv32_epv.v:151$2598 in module epv32_epv.
+Marked 1 switch rules as full_case in process $proc$rtl/epv32_epv.v:150$2595 in module epv32_epv.
+Marked 2 switch rules as full_case in process $proc$rtl/epv32_epv.v:463$2582 in module epv32_epv.
+Marked 2 switch rules as full_case in process $proc$rtl/epv32_epv.v:463$2556 in module epv32_epv.
+Marked 2 switch rules as full_case in process $proc$rtl/epv32_epv.v:463$2530 in module epv32_epv.
+Marked 2 switch rules as full_case in process $proc$rtl/epv32_epv.v:463$2504 in module epv32_epv.
+Marked 2 switch rules as full_case in process $proc$rtl/epv32_epv.v:266$2281 in module epv32_epv.
+Marked 2 switch rules as full_case in process $proc$rtl/epv32_epv.v:265$2270 in module epv32_epv.
+Marked 2 switch rules as full_case in process $proc$rtl/epv32_epv.v:266$2251 in module epv32_epv.
+Marked 2 switch rules as full_case in process $proc$rtl/epv32_epv.v:265$2240 in module epv32_epv.
+Marked 2 switch rules as full_case in process $proc$rtl/epv32_epv.v:266$2221 in module epv32_epv.
+Marked 2 switch rules as full_case in process $proc$rtl/epv32_epv.v:265$2210 in module epv32_epv.
+Marked 2 switch rules as full_case in process $proc$rtl/epv32_epv.v:266$2191 in module epv32_epv.
+Marked 2 switch rules as full_case in process $proc$rtl/epv32_epv.v:265$2180 in module epv32_epv.
+Marked 2 switch rules as full_case in process $proc$rtl/epv32_epv.v:266$2161 in module epv32_epv.
+Marked 2 switch rules as full_case in process $proc$rtl/epv32_epv.v:265$2150 in module epv32_epv.
+Marked 2 switch rules as full_case in process $proc$rtl/epv32_epv.v:266$2131 in module epv32_epv.
+Marked 2 switch rules as full_case in process $proc$rtl/epv32_epv.v:265$2120 in module epv32_epv.
+Marked 2 switch rules as full_case in process $proc$rtl/epv32_epv.v:266$2101 in module epv32_epv.
+Marked 2 switch rules as full_case in process $proc$rtl/epv32_epv.v:265$2090 in module epv32_epv.
+Marked 2 switch rules as full_case in process $proc$rtl/epv32_epv.v:266$2071 in module epv32_epv.
+Marked 2 switch rules as full_case in process $proc$rtl/epv32_epv.v:265$2060 in module epv32_epv.
+Marked 2 switch rules as full_case in process $proc$rtl/epv32_epv.v:266$2041 in module epv32_epv.
+Marked 2 switch rules as full_case in process $proc$rtl/epv32_epv.v:265$2030 in module epv32_epv.
+Marked 2 switch rules as full_case in process $proc$rtl/epv32_epv.v:266$2011 in module epv32_epv.
+Marked 2 switch rules as full_case in process $proc$rtl/epv32_epv.v:265$2000 in module epv32_epv.
+Marked 2 switch rules as full_case in process $proc$rtl/epv32_epv.v:266$1981 in module epv32_epv.
+Marked 2 switch rules as full_case in process $proc$rtl/epv32_epv.v:265$1970 in module epv32_epv.
+Marked 2 switch rules as full_case in process $proc$rtl/epv32_epv.v:266$1951 in module epv32_epv.
+Marked 2 switch rules as full_case in process $proc$rtl/epv32_epv.v:265$1940 in module epv32_epv.
+Marked 2 switch rules as full_case in process $proc$rtl/epv32_epv.v:266$1921 in module epv32_epv.
+Marked 2 switch rules as full_case in process $proc$rtl/epv32_epv.v:265$1910 in module epv32_epv.
+Marked 2 switch rules as full_case in process $proc$rtl/epv32_epv.v:266$1891 in module epv32_epv.
+Marked 2 switch rules as full_case in process $proc$rtl/epv32_epv.v:265$1880 in module epv32_epv.
+Marked 2 switch rules as full_case in process $proc$rtl/epv32_epv.v:266$1861 in module epv32_epv.
+Marked 2 switch rules as full_case in process $proc$rtl/epv32_epv.v:265$1850 in module epv32_epv.
+Marked 2 switch rules as full_case in process $proc$rtl/epv32_epv.v:266$1831 in module epv32_epv.
+Marked 2 switch rules as full_case in process $proc$rtl/epv32_epv.v:265$1820 in module epv32_epv.
+Marked 7 switch rules as full_case in process $proc$rtl/epv32_epv.v:602$1765 in module epv32_epv.
+Marked 64 switch rules as full_case in process $proc$rtl/epv32_epv.v:396$800 in module epv32_epv.
+Marked 16 switch rules as full_case in process $proc$rtl/epv32_epv.v:362$748 in module epv32_epv.
+Removed a total of 0 dead cases.
+
+3.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 283 assignments to connections.
+
+3.4. Executing PROC_INIT pass (extract init attributes).
+
+3.5. Executing PROC_ARST pass (detect async resets in processes).
+Found async reset \rst_n in `\epv32_epv.$proc$rtl/epv32_epv.v:602$1765'.
+
+3.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~181 debug messages>
+
+3.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\epv32_epv.$proc$rtl/epv32_epv.v:223$2604'.
+     1/1: $1$mem2reg_rd$\vrf$rtl/epv32_epv.v:223$592_DATA[127:0]$2606
+Creating decoders for process `\epv32_epv.$proc$rtl/epv32_epv.v:152$2601'.
+     1/1: $1$mem2reg_rd$\vrf$rtl/epv32_epv.v:152$591_DATA[127:0]$2603
+Creating decoders for process `\epv32_epv.$proc$rtl/epv32_epv.v:151$2598'.
+     1/1: $1$mem2reg_rd$\vrf$rtl/epv32_epv.v:151$590_DATA[127:0]$2600
+Creating decoders for process `\epv32_epv.$proc$rtl/epv32_epv.v:150$2595'.
+     1/1: $1$mem2reg_rd$\vrf$rtl/epv32_epv.v:150$589_DATA[127:0]$2597
+Creating decoders for process `\epv32_epv.$proc$rtl/epv32_epv.v:463$2582'.
+     1/2: $2\sat8_64$func$rtl/epv32_epv.v:463$588.$result[7:0]$2589
+     2/2: $1\sat8_64$func$rtl/epv32_epv.v:463$588.$result[7:0]$2587
+Creating decoders for process `\epv32_epv.$proc$rtl/epv32_epv.v:463$2556'.
+     1/2: $2\sat8_64$func$rtl/epv32_epv.v:463$587.$result[7:0]$2563
+     2/2: $1\sat8_64$func$rtl/epv32_epv.v:463$587.$result[7:0]$2561
+Creating decoders for process `\epv32_epv.$proc$rtl/epv32_epv.v:463$2530'.
+     1/2: $2\sat8_64$func$rtl/epv32_epv.v:463$586.$result[7:0]$2537
+     2/2: $1\sat8_64$func$rtl/epv32_epv.v:463$586.$result[7:0]$2535
+Creating decoders for process `\epv32_epv.$proc$rtl/epv32_epv.v:463$2504'.
+     1/2: $2\sat8_64$func$rtl/epv32_epv.v:463$585.$result[7:0]$2511
+     2/2: $1\sat8_64$func$rtl/epv32_epv.v:463$585.$result[7:0]$2509
+Creating decoders for process `\epv32_epv.$proc$rtl/epv32_epv.v:266$2281'.
+     1/2: $2\sat8_9$func$rtl/epv32_epv.v:266$584.$result[7:0]$2291
+     2/2: $1\sat8_9$func$rtl/epv32_epv.v:266$584.$result[7:0]$2288
+Creating decoders for process `\epv32_epv.$proc$rtl/epv32_epv.v:265$2270'.
+     1/2: $2\sat8_9$func$rtl/epv32_epv.v:265$583.$result[7:0]$2280
+     2/2: $1\sat8_9$func$rtl/epv32_epv.v:265$583.$result[7:0]$2277
+Creating decoders for process `\epv32_epv.$proc$rtl/epv32_epv.v:266$2251'.
+     1/2: $2\sat8_9$func$rtl/epv32_epv.v:266$582.$result[7:0]$2261
+     2/2: $1\sat8_9$func$rtl/epv32_epv.v:266$582.$result[7:0]$2258
+Creating decoders for process `\epv32_epv.$proc$rtl/epv32_epv.v:265$2240'.
+     1/2: $2\sat8_9$func$rtl/epv32_epv.v:265$581.$result[7:0]$2250
+     2/2: $1\sat8_9$func$rtl/epv32_epv.v:265$581.$result[7:0]$2247
+Creating decoders for process `\epv32_epv.$proc$rtl/epv32_epv.v:266$2221'.
+     1/2: $2\sat8_9$func$rtl/epv32_epv.v:266$580.$result[7:0]$2231
+     2/2: $1\sat8_9$func$rtl/epv32_epv.v:266$580.$result[7:0]$2228
+Creating decoders for process `\epv32_epv.$proc$rtl/epv32_epv.v:265$2210'.
+     1/2: $2\sat8_9$func$rtl/epv32_epv.v:265$579.$result[7:0]$2220
+     2/2: $1\sat8_9$func$rtl/epv32_epv.v:265$579.$result[7:0]$2217
+Creating decoders for process `\epv32_epv.$proc$rtl/epv32_epv.v:266$2191'.
+     1/2: $2\sat8_9$func$rtl/epv32_epv.v:266$578.$result[7:0]$2201
+     2/2: $1\sat8_9$func$rtl/epv32_epv.v:266$578.$result[7:0]$2198
+Creating decoders for process `\epv32_epv.$proc$rtl/epv32_epv.v:265$2180'.
+     1/2: $2\sat8_9$func$rtl/epv32_epv.v:265$577.$result[7:0]$2190
+     2/2: $1\sat8_9$func$rtl/epv32_epv.v:265$577.$result[7:0]$2187
+Creating decoders for process `\epv32_epv.$proc$rtl/epv32_epv.v:266$2161'.
+     1/2: $2\sat8_9$func$rtl/epv32_epv.v:266$576.$result[7:0]$2171
+     2/2: $1\sat8_9$func$rtl/epv32_epv.v:266$576.$result[7:0]$2168
+Creating decoders for process `\epv32_epv.$proc$rtl/epv32_epv.v:265$2150'.
+     1/2: $2\sat8_9$func$rtl/epv32_epv.v:265$575.$result[7:0]$2160
+     2/2: $1\sat8_9$func$rtl/epv32_epv.v:265$575.$result[7:0]$2157
+Creating decoders for process `\epv32_epv.$proc$rtl/epv32_epv.v:266$2131'.
+     1/2: $2\sat8_9$func$rtl/epv32_epv.v:266$574.$result[7:0]$2141
+     2/2: $1\sat8_9$func$rtl/epv32_epv.v:266$574.$result[7:0]$2138
+Creating decoders for process `\epv32_epv.$proc$rtl/epv32_epv.v:265$2120'.
+     1/2: $2\sat8_9$func$rtl/epv32_epv.v:265$573.$result[7:0]$2130
+     2/2: $1\sat8_9$func$rtl/epv32_epv.v:265$573.$result[7:0]$2127
+Creating decoders for process `\epv32_epv.$proc$rtl/epv32_epv.v:266$2101'.
+     1/2: $2\sat8_9$func$rtl/epv32_epv.v:266$572.$result[7:0]$2111
+     2/2: $1\sat8_9$func$rtl/epv32_epv.v:266$572.$result[7:0]$2108
+Creating decoders for process `\epv32_epv.$proc$rtl/epv32_epv.v:265$2090'.
+     1/2: $2\sat8_9$func$rtl/epv32_epv.v:265$571.$result[7:0]$2100
+     2/2: $1\sat8_9$func$rtl/epv32_epv.v:265$571.$result[7:0]$2097
+Creating decoders for process `\epv32_epv.$proc$rtl/epv32_epv.v:266$2071'.
+     1/2: $2\sat8_9$func$rtl/epv32_epv.v:266$570.$result[7:0]$2081
+     2/2: $1\sat8_9$func$rtl/epv32_epv.v:266$570.$result[7:0]$2078
+Creating decoders for process `\epv32_epv.$proc$rtl/epv32_epv.v:265$2060'.
+     1/2: $2\sat8_9$func$rtl/epv32_epv.v:265$569.$result[7:0]$2070
+     2/2: $1\sat8_9$func$rtl/epv32_epv.v:265$569.$result[7:0]$2067
+Creating decoders for process `\epv32_epv.$proc$rtl/epv32_epv.v:266$2041'.
+     1/2: $2\sat8_9$func$rtl/epv32_epv.v:266$568.$result[7:0]$2051
+     2/2: $1\sat8_9$func$rtl/epv32_epv.v:266$568.$result[7:0]$2048
+Creating decoders for process `\epv32_epv.$proc$rtl/epv32_epv.v:265$2030'.
+     1/2: $2\sat8_9$func$rtl/epv32_epv.v:265$567.$result[7:0]$2040
+     2/2: $1\sat8_9$func$rtl/epv32_epv.v:265$567.$result[7:0]$2037
+Creating decoders for process `\epv32_epv.$proc$rtl/epv32_epv.v:266$2011'.
+     1/2: $2\sat8_9$func$rtl/epv32_epv.v:266$566.$result[7:0]$2021
+     2/2: $1\sat8_9$func$rtl/epv32_epv.v:266$566.$result[7:0]$2018
+Creating decoders for process `\epv32_epv.$proc$rtl/epv32_epv.v:265$2000'.
+     1/2: $2\sat8_9$func$rtl/epv32_epv.v:265$565.$result[7:0]$2010
+     2/2: $1\sat8_9$func$rtl/epv32_epv.v:265$565.$result[7:0]$2007
+Creating decoders for process `\epv32_epv.$proc$rtl/epv32_epv.v:266$1981'.
+     1/2: $2\sat8_9$func$rtl/epv32_epv.v:266$564.$result[7:0]$1991
+     2/2: $1\sat8_9$func$rtl/epv32_epv.v:266$564.$result[7:0]$1988
+Creating decoders for process `\epv32_epv.$proc$rtl/epv32_epv.v:265$1970'.
+     1/2: $2\sat8_9$func$rtl/epv32_epv.v:265$563.$result[7:0]$1980
+     2/2: $1\sat8_9$func$rtl/epv32_epv.v:265$563.$result[7:0]$1977
+Creating decoders for process `\epv32_epv.$proc$rtl/epv32_epv.v:266$1951'.
+     1/2: $2\sat8_9$func$rtl/epv32_epv.v:266$562.$result[7:0]$1961
+     2/2: $1\sat8_9$func$rtl/epv32_epv.v:266$562.$result[7:0]$1958
+Creating decoders for process `\epv32_epv.$proc$rtl/epv32_epv.v:265$1940'.
+     1/2: $2\sat8_9$func$rtl/epv32_epv.v:265$561.$result[7:0]$1950
+     2/2: $1\sat8_9$func$rtl/epv32_epv.v:265$561.$result[7:0]$1947
+Creating decoders for process `\epv32_epv.$proc$rtl/epv32_epv.v:266$1921'.
+     1/2: $2\sat8_9$func$rtl/epv32_epv.v:266$560.$result[7:0]$1931
+     2/2: $1\sat8_9$func$rtl/epv32_epv.v:266$560.$result[7:0]$1928
+Creating decoders for process `\epv32_epv.$proc$rtl/epv32_epv.v:265$1910'.
+     1/2: $2\sat8_9$func$rtl/epv32_epv.v:265$559.$result[7:0]$1920
+     2/2: $1\sat8_9$func$rtl/epv32_epv.v:265$559.$result[7:0]$1917
+Creating decoders for process `\epv32_epv.$proc$rtl/epv32_epv.v:266$1891'.
+     1/2: $2\sat8_9$func$rtl/epv32_epv.v:266$558.$result[7:0]$1901
+     2/2: $1\sat8_9$func$rtl/epv32_epv.v:266$558.$result[7:0]$1898
+Creating decoders for process `\epv32_epv.$proc$rtl/epv32_epv.v:265$1880'.
+     1/2: $2\sat8_9$func$rtl/epv32_epv.v:265$557.$result[7:0]$1890
+     2/2: $1\sat8_9$func$rtl/epv32_epv.v:265$557.$result[7:0]$1887
+Creating decoders for process `\epv32_epv.$proc$rtl/epv32_epv.v:266$1861'.
+     1/2: $2\sat8_9$func$rtl/epv32_epv.v:266$556.$result[7:0]$1871
+     2/2: $1\sat8_9$func$rtl/epv32_epv.v:266$556.$result[7:0]$1868
+Creating decoders for process `\epv32_epv.$proc$rtl/epv32_epv.v:265$1850'.
+     1/2: $2\sat8_9$func$rtl/epv32_epv.v:265$555.$result[7:0]$1860
+     2/2: $1\sat8_9$func$rtl/epv32_epv.v:265$555.$result[7:0]$1857
+Creating decoders for process `\epv32_epv.$proc$rtl/epv32_epv.v:266$1831'.
+     1/2: $2\sat8_9$func$rtl/epv32_epv.v:266$554.$result[7:0]$1841
+     2/2: $1\sat8_9$func$rtl/epv32_epv.v:266$554.$result[7:0]$1838
+Creating decoders for process `\epv32_epv.$proc$rtl/epv32_epv.v:265$1820'.
+     1/2: $2\sat8_9$func$rtl/epv32_epv.v:265$553.$result[7:0]$1830
+     2/2: $1\sat8_9$func$rtl/epv32_epv.v:265$553.$result[7:0]$1827
+Creating decoders for process `\epv32_epv.$proc$rtl/epv32_epv.v:602$1765'.
+     1/49: $3$mem2reg_wr$\vrf$rtl/epv32_epv.v:670$594_ADDR[4:0]$1813
+     2/49: $3$mem2reg_wr$\vrf$rtl/epv32_epv.v:670$594_DATA[127:0]$1814
+     3/49: $2$mem2reg_wr$\vrf$rtl/epv32_epv.v:669$593_ADDR[4:0]$1808
+     4/49: $2$mem2reg_wr$\vrf$rtl/epv32_epv.v:669$593_DATA[127:0]$1809
+     5/49: $2$mem2reg_wr$\vrf$rtl/epv32_epv.v:670$594_DATA[127:0]$1811
+     6/49: $2$mem2reg_wr$\vrf$rtl/epv32_epv.v:670$594_ADDR[4:0]$1810
+     7/49: $1$mem2reg_wr$\vrf$rtl/epv32_epv.v:670$594_DATA[127:0]$1774
+     8/49: $1$mem2reg_wr$\vrf$rtl/epv32_epv.v:670$594_ADDR[4:0]$1773
+     9/49: $1$mem2reg_wr$\vrf$rtl/epv32_epv.v:669$593_DATA[127:0]$1772
+    10/49: $1$mem2reg_wr$\vrf$rtl/epv32_epv.v:669$593_ADDR[4:0]$1771
+    11/49: $1\vi[31:0]
+    12/49: $0\vrf[19][127:0]
+    13/49: $0\vrf[18][127:0]
+    14/49: $0\vrf[17][127:0]
+    15/49: $0\vrf[16][127:0]
+    16/49: $0\vrf[15][127:0]
+    17/49: $0\vrf[14][127:0]
+    18/49: $0\vrf[13][127:0]
+    19/49: $0\vrf[12][127:0]
+    20/49: $0\vrf[11][127:0]
+    21/49: $0\vrf[10][127:0]
+    22/49: $0\vrf[9][127:0]
+    23/49: $0\vrf[8][127:0]
+    24/49: $0\vrf[7][127:0]
+    25/49: $0\vrf[6][127:0]
+    26/49: $0\vrf[5][127:0]
+    27/49: $0\vrf[4][127:0]
+    28/49: $0\vrf[3][127:0]
+    29/49: $0\vrf[2][127:0]
+    30/49: $0\vrf[1][127:0]
+    31/49: $0\vrf[0][127:0]
+    32/49: $0\base_valid[0:0]
+    33/49: $0\base_q[31:0]
+    34/49: $0\macc[127:0]
+    35/49: $0\wc[1:0]
+    36/49: $0\mac_acc[127:0]
+    37/49: $0\dot_acc[31:0]
+    38/49: $0\prof_traps[31:0]
+    39/49: $0\prof_stall_cycles[31:0]
+    40/49: $0\prof_total_lanes[31:0]
+    41/49: $0\prof_active_lanes[31:0]
+    42/49: $0\prof_mac_ops[31:0]
+    43/49: $0\prof_dot_ops[31:0]
+    44/49: $0\prof_mem_words[31:0]
+    45/49: $0\req_acc[127:0]
+    46/49: $0\calc_cnt[4:0]
+    47/49: $0\calc_run[0:0]
+    48/49: $0\mrun[0:0]
+    49/49: $0\o_vcfg[31:0]
+Creating decoders for process `\epv32_epv.$proc$rtl/epv32_epv.v:396$800'.
+     1/64: $16\mac_word[3][31:0]
+     2/64: $15\mac_word[3][31:0]
+     3/64: $14\mac_word[3][31:0]
+     4/64: $13\mac_word[3][31:0]
+     5/64: $12\mac_word[3][31:0]
+     6/64: $11\mac_word[3][31:0]
+     7/64: $10\mac_word[3][31:0]
+     8/64: $9\mac_word[3][31:0]
+     9/64: $8\mac_word[3][31:0]
+    10/64: $7\mac_word[3][31:0]
+    11/64: $6\mac_word[3][31:0]
+    12/64: $5\mac_word[3][31:0]
+    13/64: $4\mac_word[3][31:0]
+    14/64: $3\mac_word[3][31:0]
+    15/64: $2\mac_word[3][31:0]
+    16/64: $1\mac_word[3][31:0]
+    17/64: $16\mac_word[2][31:0]
+    18/64: $15\mac_word[2][31:0]
+    19/64: $14\mac_word[2][31:0]
+    20/64: $13\mac_word[2][31:0]
+    21/64: $12\mac_word[2][31:0]
+    22/64: $11\mac_word[2][31:0]
+    23/64: $10\mac_word[2][31:0]
+    24/64: $9\mac_word[2][31:0]
+    25/64: $8\mac_word[2][31:0]
+    26/64: $7\mac_word[2][31:0]
+    27/64: $6\mac_word[2][31:0]
+    28/64: $5\mac_word[2][31:0]
+    29/64: $4\mac_word[2][31:0]
+    30/64: $3\mac_word[2][31:0]
+    31/64: $2\mac_word[2][31:0]
+    32/64: $1\mac_word[2][31:0]
+    33/64: $16\mac_word[1][31:0]
+    34/64: $15\mac_word[1][31:0]
+    35/64: $14\mac_word[1][31:0]
+    36/64: $13\mac_word[1][31:0]
+    37/64: $12\mac_word[1][31:0]
+    38/64: $11\mac_word[1][31:0]
+    39/64: $10\mac_word[1][31:0]
+    40/64: $9\mac_word[1][31:0]
+    41/64: $8\mac_word[1][31:0]
+    42/64: $7\mac_word[1][31:0]
+    43/64: $6\mac_word[1][31:0]
+    44/64: $5\mac_word[1][31:0]
+    45/64: $4\mac_word[1][31:0]
+    46/64: $3\mac_word[1][31:0]
+    47/64: $2\mac_word[1][31:0]
+    48/64: $1\mac_word[1][31:0]
+    49/64: $16\mac_word[0][31:0]
+    50/64: $15\mac_word[0][31:0]
+    51/64: $14\mac_word[0][31:0]
+    52/64: $13\mac_word[0][31:0]
+    53/64: $12\mac_word[0][31:0]
+    54/64: $11\mac_word[0][31:0]
+    55/64: $10\mac_word[0][31:0]
+    56/64: $9\mac_word[0][31:0]
+    57/64: $8\mac_word[0][31:0]
+    58/64: $7\mac_word[0][31:0]
+    59/64: $6\mac_word[0][31:0]
+    60/64: $5\mac_word[0][31:0]
+    61/64: $4\mac_word[0][31:0]
+    62/64: $3\mac_word[0][31:0]
+    63/64: $2\mac_word[0][31:0]
+    64/64: $1\mac_word[0][31:0]
+Creating decoders for process `\epv32_epv.$proc$rtl/epv32_epv.v:382$781'.
+Creating decoders for process `\epv32_epv.$proc$rtl/epv32_epv.v:362$748'.
+     1/16: $16\batch_active[31:0]
+     2/16: $15\batch_active[31:0]
+     3/16: $14\batch_active[31:0]
+     4/16: $13\batch_active[31:0]
+     5/16: $12\batch_active[31:0]
+     6/16: $11\batch_active[31:0]
+     7/16: $10\batch_active[31:0]
+     8/16: $9\batch_active[31:0]
+     9/16: $8\batch_active[31:0]
+    10/16: $7\batch_active[31:0]
+    11/16: $6\batch_active[31:0]
+    12/16: $5\batch_active[31:0]
+    13/16: $4\batch_active[31:0]
+    14/16: $3\batch_active[31:0]
+    15/16: $2\batch_active[31:0]
+    16/16: $1\batch_active[31:0]
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:65$515'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:63$513'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:63$511'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:60$509'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:60$507'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:60$505'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:60$503'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$501'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$499'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$497'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$495'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$493'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$491'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$489'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$487'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$482'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$477'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$472'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$467'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$462'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$457'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$452'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$447'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$442'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$437'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$432'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$427'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$422'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$417'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$412'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$407'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:65$405'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:63$403'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:63$401'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:60$399'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:60$397'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:60$395'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:60$393'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$391'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$389'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$387'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$385'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$383'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$381'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$379'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$377'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$372'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$367'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$362'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$357'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$352'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$347'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$342'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$337'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$332'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$327'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$322'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$317'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$312'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$307'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$302'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$297'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:65$295'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:63$293'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:63$291'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:60$289'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:60$287'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:60$285'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:60$283'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$281'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$279'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$277'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$275'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$273'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$271'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$269'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$267'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$262'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$257'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$252'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$247'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$242'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$237'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$232'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$227'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$222'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$217'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$212'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$207'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$202'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$197'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$192'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$187'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:65$185'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:63$183'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:63$181'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:60$179'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:60$177'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:60$175'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:60$173'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$171'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$169'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$167'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$165'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$163'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$161'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$159'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$157'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$152'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$147'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$142'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$137'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$132'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$127'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$122'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$117'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$112'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$107'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$102'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$97'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$92'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$87'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$82'.
+Creating decoders for process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$77'.
+
+3.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\epv32_epv.$mem2reg_rd$\vrf$rtl/epv32_epv.v:223$592_DATA' from process `\epv32_epv.$proc$rtl/epv32_epv.v:223$2604'.
+No latch inferred for signal `\epv32_epv.$mem2reg_rd$\vrf$rtl/epv32_epv.v:152$591_DATA' from process `\epv32_epv.$proc$rtl/epv32_epv.v:152$2601'.
+No latch inferred for signal `\epv32_epv.$mem2reg_rd$\vrf$rtl/epv32_epv.v:151$590_DATA' from process `\epv32_epv.$proc$rtl/epv32_epv.v:151$2598'.
+No latch inferred for signal `\epv32_epv.$mem2reg_rd$\vrf$rtl/epv32_epv.v:150$589_DATA' from process `\epv32_epv.$proc$rtl/epv32_epv.v:150$2595'.
+No latch inferred for signal `\epv32_epv.\sat8_64$func$rtl/epv32_epv.v:463$552.$result' from process `\epv32_epv.$proc$rtl/epv32_epv.v:463$2582'.
+No latch inferred for signal `\epv32_epv.\sat8_64$func$rtl/epv32_epv.v:463$551.$result' from process `\epv32_epv.$proc$rtl/epv32_epv.v:463$2556'.
+No latch inferred for signal `\epv32_epv.\sat8_64$func$rtl/epv32_epv.v:463$550.$result' from process `\epv32_epv.$proc$rtl/epv32_epv.v:463$2530'.
+No latch inferred for signal `\epv32_epv.\sat8_64$func$rtl/epv32_epv.v:463$549.$result' from process `\epv32_epv.$proc$rtl/epv32_epv.v:463$2504'.
+No latch inferred for signal `\epv32_epv.\sat8_9$func$rtl/epv32_epv.v:266$548.$result' from process `\epv32_epv.$proc$rtl/epv32_epv.v:266$2281'.
+No latch inferred for signal `\epv32_epv.\sat8_9$func$rtl/epv32_epv.v:265$547.$result' from process `\epv32_epv.$proc$rtl/epv32_epv.v:265$2270'.
+No latch inferred for signal `\epv32_epv.\sat8_9$func$rtl/epv32_epv.v:266$546.$result' from process `\epv32_epv.$proc$rtl/epv32_epv.v:266$2251'.
+No latch inferred for signal `\epv32_epv.\sat8_9$func$rtl/epv32_epv.v:265$545.$result' from process `\epv32_epv.$proc$rtl/epv32_epv.v:265$2240'.
+No latch inferred for signal `\epv32_epv.\sat8_9$func$rtl/epv32_epv.v:266$544.$result' from process `\epv32_epv.$proc$rtl/epv32_epv.v:266$2221'.
+No latch inferred for signal `\epv32_epv.\sat8_9$func$rtl/epv32_epv.v:265$543.$result' from process `\epv32_epv.$proc$rtl/epv32_epv.v:265$2210'.
+No latch inferred for signal `\epv32_epv.\sat8_9$func$rtl/epv32_epv.v:266$542.$result' from process `\epv32_epv.$proc$rtl/epv32_epv.v:266$2191'.
+No latch inferred for signal `\epv32_epv.\sat8_9$func$rtl/epv32_epv.v:265$541.$result' from process `\epv32_epv.$proc$rtl/epv32_epv.v:265$2180'.
+No latch inferred for signal `\epv32_epv.\sat8_9$func$rtl/epv32_epv.v:266$540.$result' from process `\epv32_epv.$proc$rtl/epv32_epv.v:266$2161'.
+No latch inferred for signal `\epv32_epv.\sat8_9$func$rtl/epv32_epv.v:265$539.$result' from process `\epv32_epv.$proc$rtl/epv32_epv.v:265$2150'.
+No latch inferred for signal `\epv32_epv.\sat8_9$func$rtl/epv32_epv.v:266$538.$result' from process `\epv32_epv.$proc$rtl/epv32_epv.v:266$2131'.
+No latch inferred for signal `\epv32_epv.\sat8_9$func$rtl/epv32_epv.v:265$537.$result' from process `\epv32_epv.$proc$rtl/epv32_epv.v:265$2120'.
+No latch inferred for signal `\epv32_epv.\sat8_9$func$rtl/epv32_epv.v:266$536.$result' from process `\epv32_epv.$proc$rtl/epv32_epv.v:266$2101'.
+No latch inferred for signal `\epv32_epv.\sat8_9$func$rtl/epv32_epv.v:265$535.$result' from process `\epv32_epv.$proc$rtl/epv32_epv.v:265$2090'.
+No latch inferred for signal `\epv32_epv.\sat8_9$func$rtl/epv32_epv.v:266$534.$result' from process `\epv32_epv.$proc$rtl/epv32_epv.v:266$2071'.
+No latch inferred for signal `\epv32_epv.\sat8_9$func$rtl/epv32_epv.v:265$533.$result' from process `\epv32_epv.$proc$rtl/epv32_epv.v:265$2060'.
+No latch inferred for signal `\epv32_epv.\sat8_9$func$rtl/epv32_epv.v:266$532.$result' from process `\epv32_epv.$proc$rtl/epv32_epv.v:266$2041'.
+No latch inferred for signal `\epv32_epv.\sat8_9$func$rtl/epv32_epv.v:265$531.$result' from process `\epv32_epv.$proc$rtl/epv32_epv.v:265$2030'.
+No latch inferred for signal `\epv32_epv.\sat8_9$func$rtl/epv32_epv.v:266$530.$result' from process `\epv32_epv.$proc$rtl/epv32_epv.v:266$2011'.
+No latch inferred for signal `\epv32_epv.\sat8_9$func$rtl/epv32_epv.v:265$529.$result' from process `\epv32_epv.$proc$rtl/epv32_epv.v:265$2000'.
+No latch inferred for signal `\epv32_epv.\sat8_9$func$rtl/epv32_epv.v:266$528.$result' from process `\epv32_epv.$proc$rtl/epv32_epv.v:266$1981'.
+No latch inferred for signal `\epv32_epv.\sat8_9$func$rtl/epv32_epv.v:265$527.$result' from process `\epv32_epv.$proc$rtl/epv32_epv.v:265$1970'.
+No latch inferred for signal `\epv32_epv.\sat8_9$func$rtl/epv32_epv.v:266$526.$result' from process `\epv32_epv.$proc$rtl/epv32_epv.v:266$1951'.
+No latch inferred for signal `\epv32_epv.\sat8_9$func$rtl/epv32_epv.v:265$525.$result' from process `\epv32_epv.$proc$rtl/epv32_epv.v:265$1940'.
+No latch inferred for signal `\epv32_epv.\sat8_9$func$rtl/epv32_epv.v:266$524.$result' from process `\epv32_epv.$proc$rtl/epv32_epv.v:266$1921'.
+No latch inferred for signal `\epv32_epv.\sat8_9$func$rtl/epv32_epv.v:265$523.$result' from process `\epv32_epv.$proc$rtl/epv32_epv.v:265$1910'.
+No latch inferred for signal `\epv32_epv.\sat8_9$func$rtl/epv32_epv.v:266$522.$result' from process `\epv32_epv.$proc$rtl/epv32_epv.v:266$1891'.
+No latch inferred for signal `\epv32_epv.\sat8_9$func$rtl/epv32_epv.v:265$521.$result' from process `\epv32_epv.$proc$rtl/epv32_epv.v:265$1880'.
+No latch inferred for signal `\epv32_epv.\sat8_9$func$rtl/epv32_epv.v:266$520.$result' from process `\epv32_epv.$proc$rtl/epv32_epv.v:266$1861'.
+No latch inferred for signal `\epv32_epv.\sat8_9$func$rtl/epv32_epv.v:265$519.$result' from process `\epv32_epv.$proc$rtl/epv32_epv.v:265$1850'.
+No latch inferred for signal `\epv32_epv.\sat8_9$func$rtl/epv32_epv.v:266$518.$result' from process `\epv32_epv.$proc$rtl/epv32_epv.v:266$1831'.
+No latch inferred for signal `\epv32_epv.\sat8_9$func$rtl/epv32_epv.v:265$517.$result' from process `\epv32_epv.$proc$rtl/epv32_epv.v:265$1820'.
+No latch inferred for signal `\epv32_epv.\gm' from process `\epv32_epv.$proc$rtl/epv32_epv.v:396$800'.
+No latch inferred for signal `\epv32_epv.\li' from process `\epv32_epv.$proc$rtl/epv32_epv.v:396$800'.
+No latch inferred for signal `\epv32_epv.\mac_word[0]' from process `\epv32_epv.$proc$rtl/epv32_epv.v:396$800'.
+No latch inferred for signal `\epv32_epv.\mac_word[1]' from process `\epv32_epv.$proc$rtl/epv32_epv.v:396$800'.
+No latch inferred for signal `\epv32_epv.\mac_word[2]' from process `\epv32_epv.$proc$rtl/epv32_epv.v:396$800'.
+No latch inferred for signal `\epv32_epv.\mac_word[3]' from process `\epv32_epv.$proc$rtl/epv32_epv.v:396$800'.
+No latch inferred for signal `\epv32_epv.\dot_chunk' from process `\epv32_epv.$proc$rtl/epv32_epv.v:382$781'.
+No latch inferred for signal `\epv32_epv.\kd' from process `\epv32_epv.$proc$rtl/epv32_epv.v:382$781'.
+No latch inferred for signal `\epv32_epv.\batch_active' from process `\epv32_epv.$proc$rtl/epv32_epv.v:362$748'.
+No latch inferred for signal `\epv32_epv.\pl' from process `\epv32_epv.$proc$rtl/epv32_epv.v:362$748'.
+No latch inferred for signal `\epv32_tmac.\dot[3]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:65$515'.
+No latch inferred for signal `\epv32_tmac.\sum3[7]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:63$513'.
+No latch inferred for signal `\epv32_tmac.\sum3[6]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:63$511'.
+No latch inferred for signal `\epv32_tmac.\sum2[15]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:60$509'.
+No latch inferred for signal `\epv32_tmac.\sum2[14]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:60$507'.
+No latch inferred for signal `\epv32_tmac.\sum2[13]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:60$505'.
+No latch inferred for signal `\epv32_tmac.\sum2[12]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:60$503'.
+No latch inferred for signal `\epv32_tmac.\sum1[31]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$501'.
+No latch inferred for signal `\epv32_tmac.\sum1[30]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$499'.
+No latch inferred for signal `\epv32_tmac.\sum1[29]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$497'.
+No latch inferred for signal `\epv32_tmac.\sum1[28]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$495'.
+No latch inferred for signal `\epv32_tmac.\sum1[27]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$493'.
+No latch inferred for signal `\epv32_tmac.\sum1[26]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$491'.
+No latch inferred for signal `\epv32_tmac.\sum1[25]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$489'.
+No latch inferred for signal `\epv32_tmac.\sum1[24]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$487'.
+No latch inferred for signal `\epv32_tmac.\mac[63]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$482'.
+No latch inferred for signal `\epv32_tmac.\mac[62]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$477'.
+No latch inferred for signal `\epv32_tmac.\mac[61]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$472'.
+No latch inferred for signal `\epv32_tmac.\mac[60]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$467'.
+No latch inferred for signal `\epv32_tmac.\mac[59]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$462'.
+No latch inferred for signal `\epv32_tmac.\mac[58]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$457'.
+No latch inferred for signal `\epv32_tmac.\mac[57]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$452'.
+No latch inferred for signal `\epv32_tmac.\mac[56]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$447'.
+No latch inferred for signal `\epv32_tmac.\mac[55]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$442'.
+No latch inferred for signal `\epv32_tmac.\mac[54]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$437'.
+No latch inferred for signal `\epv32_tmac.\mac[53]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$432'.
+No latch inferred for signal `\epv32_tmac.\mac[52]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$427'.
+No latch inferred for signal `\epv32_tmac.\mac[51]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$422'.
+No latch inferred for signal `\epv32_tmac.\mac[50]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$417'.
+No latch inferred for signal `\epv32_tmac.\mac[49]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$412'.
+No latch inferred for signal `\epv32_tmac.\mac[48]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$407'.
+No latch inferred for signal `\epv32_tmac.\dot[2]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:65$405'.
+No latch inferred for signal `\epv32_tmac.\sum3[5]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:63$403'.
+No latch inferred for signal `\epv32_tmac.\sum3[4]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:63$401'.
+No latch inferred for signal `\epv32_tmac.\sum2[11]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:60$399'.
+No latch inferred for signal `\epv32_tmac.\sum2[10]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:60$397'.
+No latch inferred for signal `\epv32_tmac.\sum2[9]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:60$395'.
+No latch inferred for signal `\epv32_tmac.\sum2[8]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:60$393'.
+No latch inferred for signal `\epv32_tmac.\sum1[23]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$391'.
+No latch inferred for signal `\epv32_tmac.\sum1[22]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$389'.
+No latch inferred for signal `\epv32_tmac.\sum1[21]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$387'.
+No latch inferred for signal `\epv32_tmac.\sum1[20]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$385'.
+No latch inferred for signal `\epv32_tmac.\sum1[19]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$383'.
+No latch inferred for signal `\epv32_tmac.\sum1[18]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$381'.
+No latch inferred for signal `\epv32_tmac.\sum1[17]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$379'.
+No latch inferred for signal `\epv32_tmac.\sum1[16]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$377'.
+No latch inferred for signal `\epv32_tmac.\mac[47]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$372'.
+No latch inferred for signal `\epv32_tmac.\mac[46]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$367'.
+No latch inferred for signal `\epv32_tmac.\mac[45]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$362'.
+No latch inferred for signal `\epv32_tmac.\mac[44]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$357'.
+No latch inferred for signal `\epv32_tmac.\mac[43]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$352'.
+No latch inferred for signal `\epv32_tmac.\mac[42]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$347'.
+No latch inferred for signal `\epv32_tmac.\mac[41]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$342'.
+No latch inferred for signal `\epv32_tmac.\mac[40]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$337'.
+No latch inferred for signal `\epv32_tmac.\mac[39]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$332'.
+No latch inferred for signal `\epv32_tmac.\mac[38]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$327'.
+No latch inferred for signal `\epv32_tmac.\mac[37]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$322'.
+No latch inferred for signal `\epv32_tmac.\mac[36]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$317'.
+No latch inferred for signal `\epv32_tmac.\mac[35]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$312'.
+No latch inferred for signal `\epv32_tmac.\mac[34]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$307'.
+No latch inferred for signal `\epv32_tmac.\mac[33]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$302'.
+No latch inferred for signal `\epv32_tmac.\mac[32]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$297'.
+No latch inferred for signal `\epv32_tmac.\dot[1]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:65$295'.
+No latch inferred for signal `\epv32_tmac.\sum3[3]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:63$293'.
+No latch inferred for signal `\epv32_tmac.\sum3[2]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:63$291'.
+No latch inferred for signal `\epv32_tmac.\sum2[7]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:60$289'.
+No latch inferred for signal `\epv32_tmac.\sum2[6]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:60$287'.
+No latch inferred for signal `\epv32_tmac.\sum2[5]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:60$285'.
+No latch inferred for signal `\epv32_tmac.\sum2[4]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:60$283'.
+No latch inferred for signal `\epv32_tmac.\sum1[15]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$281'.
+No latch inferred for signal `\epv32_tmac.\sum1[14]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$279'.
+No latch inferred for signal `\epv32_tmac.\sum1[13]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$277'.
+No latch inferred for signal `\epv32_tmac.\sum1[12]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$275'.
+No latch inferred for signal `\epv32_tmac.\sum1[11]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$273'.
+No latch inferred for signal `\epv32_tmac.\sum1[10]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$271'.
+No latch inferred for signal `\epv32_tmac.\sum1[9]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$269'.
+No latch inferred for signal `\epv32_tmac.\sum1[8]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$267'.
+No latch inferred for signal `\epv32_tmac.\mac[31]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$262'.
+No latch inferred for signal `\epv32_tmac.\mac[30]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$257'.
+No latch inferred for signal `\epv32_tmac.\mac[29]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$252'.
+No latch inferred for signal `\epv32_tmac.\mac[28]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$247'.
+No latch inferred for signal `\epv32_tmac.\mac[27]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$242'.
+No latch inferred for signal `\epv32_tmac.\mac[26]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$237'.
+No latch inferred for signal `\epv32_tmac.\mac[25]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$232'.
+No latch inferred for signal `\epv32_tmac.\mac[24]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$227'.
+No latch inferred for signal `\epv32_tmac.\mac[23]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$222'.
+No latch inferred for signal `\epv32_tmac.\mac[22]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$217'.
+No latch inferred for signal `\epv32_tmac.\mac[21]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$212'.
+No latch inferred for signal `\epv32_tmac.\mac[20]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$207'.
+No latch inferred for signal `\epv32_tmac.\mac[19]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$202'.
+No latch inferred for signal `\epv32_tmac.\mac[18]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$197'.
+No latch inferred for signal `\epv32_tmac.\mac[17]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$192'.
+No latch inferred for signal `\epv32_tmac.\mac[16]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$187'.
+No latch inferred for signal `\epv32_tmac.\dot[0]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:65$185'.
+No latch inferred for signal `\epv32_tmac.\sum3[1]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:63$183'.
+No latch inferred for signal `\epv32_tmac.\sum3[0]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:63$181'.
+No latch inferred for signal `\epv32_tmac.\sum2[3]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:60$179'.
+No latch inferred for signal `\epv32_tmac.\sum2[2]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:60$177'.
+No latch inferred for signal `\epv32_tmac.\sum2[1]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:60$175'.
+No latch inferred for signal `\epv32_tmac.\sum2[0]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:60$173'.
+No latch inferred for signal `\epv32_tmac.\sum1[7]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$171'.
+No latch inferred for signal `\epv32_tmac.\sum1[6]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$169'.
+No latch inferred for signal `\epv32_tmac.\sum1[5]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$167'.
+No latch inferred for signal `\epv32_tmac.\sum1[4]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$165'.
+No latch inferred for signal `\epv32_tmac.\sum1[3]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$163'.
+No latch inferred for signal `\epv32_tmac.\sum1[2]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$161'.
+No latch inferred for signal `\epv32_tmac.\sum1[1]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$159'.
+No latch inferred for signal `\epv32_tmac.\sum1[0]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:57$157'.
+No latch inferred for signal `\epv32_tmac.\mac[15]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$152'.
+No latch inferred for signal `\epv32_tmac.\mac[14]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$147'.
+No latch inferred for signal `\epv32_tmac.\mac[13]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$142'.
+No latch inferred for signal `\epv32_tmac.\mac[12]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$137'.
+No latch inferred for signal `\epv32_tmac.\mac[11]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$132'.
+No latch inferred for signal `\epv32_tmac.\mac[10]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$127'.
+No latch inferred for signal `\epv32_tmac.\mac[9]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$122'.
+No latch inferred for signal `\epv32_tmac.\mac[8]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$117'.
+No latch inferred for signal `\epv32_tmac.\mac[7]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$112'.
+No latch inferred for signal `\epv32_tmac.\mac[6]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$107'.
+No latch inferred for signal `\epv32_tmac.\mac[5]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$102'.
+No latch inferred for signal `\epv32_tmac.\mac[4]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$97'.
+No latch inferred for signal `\epv32_tmac.\mac[3]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$92'.
+No latch inferred for signal `\epv32_tmac.\mac[2]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$87'.
+No latch inferred for signal `\epv32_tmac.\mac[1]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$82'.
+No latch inferred for signal `\epv32_tmac.\mac[0]' from process `\epv32_tmac.$proc$rtl/epv32_epv.v:52$77'.
+
+3.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\epv32_epv.\o_vcfg' using process `\epv32_epv.$proc$rtl/epv32_epv.v:602$1765'.
+  created $adff cell `$procdff$3959' with positive edge clock and positive level reset.
+Creating register for signal `\epv32_epv.\mrun' using process `\epv32_epv.$proc$rtl/epv32_epv.v:602$1765'.
+  created $adff cell `$procdff$3964' with positive edge clock and positive level reset.
+Creating register for signal `\epv32_epv.\calc_run' using process `\epv32_epv.$proc$rtl/epv32_epv.v:602$1765'.
+  created $adff cell `$procdff$3969' with positive edge clock and positive level reset.
+Creating register for signal `\epv32_epv.\calc_cnt' using process `\epv32_epv.$proc$rtl/epv32_epv.v:602$1765'.
+  created $adff cell `$procdff$3974' with positive edge clock and positive level reset.
+Creating register for signal `\epv32_epv.\req_acc' using process `\epv32_epv.$proc$rtl/epv32_epv.v:602$1765'.
+  created $adff cell `$procdff$3979' with positive edge clock and positive level reset.
+Creating register for signal `\epv32_epv.\prof_mem_words' using process `\epv32_epv.$proc$rtl/epv32_epv.v:602$1765'.
+  created $adff cell `$procdff$3984' with positive edge clock and positive level reset.
+Creating register for signal `\epv32_epv.\prof_dot_ops' using process `\epv32_epv.$proc$rtl/epv32_epv.v:602$1765'.
+  created $adff cell `$procdff$3989' with positive edge clock and positive level reset.
+Creating register for signal `\epv32_epv.\prof_mac_ops' using process `\epv32_epv.$proc$rtl/epv32_epv.v:602$1765'.
+  created $adff cell `$procdff$3994' with positive edge clock and positive level reset.
+Creating register for signal `\epv32_epv.\prof_active_lanes' using process `\epv32_epv.$proc$rtl/epv32_epv.v:602$1765'.
+  created $adff cell `$procdff$3999' with positive edge clock and positive level reset.
+Creating register for signal `\epv32_epv.\prof_total_lanes' using process `\epv32_epv.$proc$rtl/epv32_epv.v:602$1765'.
+  created $adff cell `$procdff$4004' with positive edge clock and positive level reset.
+Creating register for signal `\epv32_epv.\prof_stall_cycles' using process `\epv32_epv.$proc$rtl/epv32_epv.v:602$1765'.
+  created $adff cell `$procdff$4009' with positive edge clock and positive level reset.
+Creating register for signal `\epv32_epv.\prof_traps' using process `\epv32_epv.$proc$rtl/epv32_epv.v:602$1765'.
+  created $adff cell `$procdff$4014' with positive edge clock and positive level reset.
+Creating register for signal `\epv32_epv.\dot_acc' using process `\epv32_epv.$proc$rtl/epv32_epv.v:602$1765'.
+  created $adff cell `$procdff$4019' with positive edge clock and positive level reset.
+Creating register for signal `\epv32_epv.\mac_acc' using process `\epv32_epv.$proc$rtl/epv32_epv.v:602$1765'.
+  created $adff cell `$procdff$4024' with positive edge clock and positive level reset.
+Creating register for signal `\epv32_epv.\wc' using process `\epv32_epv.$proc$rtl/epv32_epv.v:602$1765'.
+  created $adff cell `$procdff$4029' with positive edge clock and positive level reset.
+Creating register for signal `\epv32_epv.\macc' using process `\epv32_epv.$proc$rtl/epv32_epv.v:602$1765'.
+  created $adff cell `$procdff$4034' with positive edge clock and positive level reset.
+Creating register for signal `\epv32_epv.\base_q' using process `\epv32_epv.$proc$rtl/epv32_epv.v:602$1765'.
+  created $dff cell `$procdff$4041' with positive edge clock.
+Creating register for signal `\epv32_epv.\base_valid' using process `\epv32_epv.$proc$rtl/epv32_epv.v:602$1765'.
+  created $adff cell `$procdff$4046' with positive edge clock and positive level reset.
+Creating register for signal `\epv32_epv.\vi' using process `\epv32_epv.$proc$rtl/epv32_epv.v:602$1765'.
+  created $adff cell `$procdff$4051' with positive edge clock and positive level reset.
+Creating register for signal `\epv32_epv.\vrf[0]' using process `\epv32_epv.$proc$rtl/epv32_epv.v:602$1765'.
+  created $adff cell `$procdff$4056' with positive edge clock and positive level reset.
+Creating register for signal `\epv32_epv.\vrf[1]' using process `\epv32_epv.$proc$rtl/epv32_epv.v:602$1765'.
+  created $adff cell `$procdff$4061' with positive edge clock and positive level reset.
+Creating register for signal `\epv32_epv.\vrf[2]' using process `\epv32_epv.$proc$rtl/epv32_epv.v:602$1765'.
+  created $adff cell `$procdff$4066' with positive edge clock and positive level reset.
+Creating register for signal `\epv32_epv.\vrf[3]' using process `\epv32_epv.$proc$rtl/epv32_epv.v:602$1765'.
+  created $adff cell `$procdff$4071' with positive edge clock and positive level reset.
+Creating register for signal `\epv32_epv.\vrf[4]' using process `\epv32_epv.$proc$rtl/epv32_epv.v:602$1765'.
+  created $adff cell `$procdff$4076' with positive edge clock and positive level reset.
+Creating register for signal `\epv32_epv.\vrf[5]' using process `\epv32_epv.$proc$rtl/epv32_epv.v:602$1765'.
+  created $adff cell `$procdff$4081' with positive edge clock and positive level reset.
+Creating register for signal `\epv32_epv.\vrf[6]' using process `\epv32_epv.$proc$rtl/epv32_epv.v:602$1765'.
+  created $adff cell `$procdff$4086' with positive edge clock and positive level reset.
+Creating register for signal `\epv32_epv.\vrf[7]' using process `\epv32_epv.$proc$rtl/epv32_epv.v:602$1765'.
+  created $adff cell `$procdff$4091' with positive edge clock and positive level reset.
+Creating register for signal `\epv32_epv.\vrf[8]' using process `\epv32_epv.$proc$rtl/epv32_epv.v:602$1765'.
+  created $adff cell `$procdff$4096' with positive edge clock and positive level reset.
+Creating register for signal `\epv32_epv.\vrf[9]' using process `\epv32_epv.$proc$rtl/epv32_epv.v:602$1765'.
+  created $adff cell `$procdff$4101' with positive edge clock and positive level reset.
+Creating register for signal `\epv32_epv.\vrf[10]' using process `\epv32_epv.$proc$rtl/epv32_epv.v:602$1765'.
+  created $adff cell `$procdff$4106' with positive edge clock and positive level reset.
+Creating register for signal `\epv32_epv.\vrf[11]' using process `\epv32_epv.$proc$rtl/epv32_epv.v:602$1765'.
+  created $adff cell `$procdff$4111' with positive edge clock and positive level reset.
+Creating register for signal `\epv32_epv.\vrf[12]' using process `\epv32_epv.$proc$rtl/epv32_epv.v:602$1765'.
+  created $adff cell `$procdff$4116' with positive edge clock and positive level reset.
+Creating register for signal `\epv32_epv.\vrf[13]' using process `\epv32_epv.$proc$rtl/epv32_epv.v:602$1765'.
+  created $adff cell `$procdff$4121' with positive edge clock and positive level reset.
+Creating register for signal `\epv32_epv.\vrf[14]' using process `\epv32_epv.$proc$rtl/epv32_epv.v:602$1765'.
+  created $adff cell `$procdff$4126' with positive edge clock and positive level reset.
+Creating register for signal `\epv32_epv.\vrf[15]' using process `\epv32_epv.$proc$rtl/epv32_epv.v:602$1765'.
+  created $adff cell `$procdff$4131' with positive edge clock and positive level reset.
+Creating register for signal `\epv32_epv.\vrf[16]' using process `\epv32_epv.$proc$rtl/epv32_epv.v:602$1765'.
+  created $adff cell `$procdff$4136' with positive edge clock and positive level reset.
+Creating register for signal `\epv32_epv.\vrf[17]' using process `\epv32_epv.$proc$rtl/epv32_epv.v:602$1765'.
+  created $adff cell `$procdff$4141' with positive edge clock and positive level reset.
+Creating register for signal `\epv32_epv.\vrf[18]' using process `\epv32_epv.$proc$rtl/epv32_epv.v:602$1765'.
+  created $adff cell `$procdff$4146' with positive edge clock and positive level reset.
+Creating register for signal `\epv32_epv.\vrf[19]' using process `\epv32_epv.$proc$rtl/epv32_epv.v:602$1765'.
+  created $adff cell `$procdff$4151' with positive edge clock and positive level reset.
+Creating register for signal `\epv32_epv.$mem2reg_wr$\vrf$rtl/epv32_epv.v:669$593_ADDR' using process `\epv32_epv.$proc$rtl/epv32_epv.v:602$1765'.
+  created $adff cell `$procdff$4156' with positive edge clock and positive level reset.
+Creating register for signal `\epv32_epv.$mem2reg_wr$\vrf$rtl/epv32_epv.v:669$593_DATA' using process `\epv32_epv.$proc$rtl/epv32_epv.v:602$1765'.
+  created $adff cell `$procdff$4161' with positive edge clock and positive level reset.
+Creating register for signal `\epv32_epv.$mem2reg_wr$\vrf$rtl/epv32_epv.v:670$594_ADDR' using process `\epv32_epv.$proc$rtl/epv32_epv.v:602$1765'.
+  created $adff cell `$procdff$4166' with positive edge clock and positive level reset.
+Creating register for signal `\epv32_epv.$mem2reg_wr$\vrf$rtl/epv32_epv.v:670$594_DATA' using process `\epv32_epv.$proc$rtl/epv32_epv.v:602$1765'.
+  created $adff cell `$procdff$4171' with positive edge clock and positive level reset.
+
+3.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 1 empty switch in `\epv32_epv.$proc$rtl/epv32_epv.v:223$2604'.
+Removing empty process `epv32_epv.$proc$rtl/epv32_epv.v:223$2604'.
+Found and cleaned up 1 empty switch in `\epv32_epv.$proc$rtl/epv32_epv.v:152$2601'.
+Removing empty process `epv32_epv.$proc$rtl/epv32_epv.v:152$2601'.
+Found and cleaned up 1 empty switch in `\epv32_epv.$proc$rtl/epv32_epv.v:151$2598'.
+Removing empty process `epv32_epv.$proc$rtl/epv32_epv.v:151$2598'.
+Found and cleaned up 1 empty switch in `\epv32_epv.$proc$rtl/epv32_epv.v:150$2595'.
+Removing empty process `epv32_epv.$proc$rtl/epv32_epv.v:150$2595'.
+Found and cleaned up 2 empty switches in `\epv32_epv.$proc$rtl/epv32_epv.v:463$2582'.
+Removing empty process `epv32_epv.$proc$rtl/epv32_epv.v:463$2582'.
+Found and cleaned up 2 empty switches in `\epv32_epv.$proc$rtl/epv32_epv.v:463$2556'.
+Removing empty process `epv32_epv.$proc$rtl/epv32_epv.v:463$2556'.
+Found and cleaned up 2 empty switches in `\epv32_epv.$proc$rtl/epv32_epv.v:463$2530'.
+Removing empty process `epv32_epv.$proc$rtl/epv32_epv.v:463$2530'.
+Found and cleaned up 2 empty switches in `\epv32_epv.$proc$rtl/epv32_epv.v:463$2504'.
+Removing empty process `epv32_epv.$proc$rtl/epv32_epv.v:463$2504'.
+Found and cleaned up 2 empty switches in `\epv32_epv.$proc$rtl/epv32_epv.v:266$2281'.
+Removing empty process `epv32_epv.$proc$rtl/epv32_epv.v:266$2281'.
+Found and cleaned up 2 empty switches in `\epv32_epv.$proc$rtl/epv32_epv.v:265$2270'.
+Removing empty process `epv32_epv.$proc$rtl/epv32_epv.v:265$2270'.
+Found and cleaned up 2 empty switches in `\epv32_epv.$proc$rtl/epv32_epv.v:266$2251'.
+Removing empty process `epv32_epv.$proc$rtl/epv32_epv.v:266$2251'.
+Found and cleaned up 2 empty switches in `\epv32_epv.$proc$rtl/epv32_epv.v:265$2240'.
+Removing empty process `epv32_epv.$proc$rtl/epv32_epv.v:265$2240'.
+Found and cleaned up 2 empty switches in `\epv32_epv.$proc$rtl/epv32_epv.v:266$2221'.
+Removing empty process `epv32_epv.$proc$rtl/epv32_epv.v:266$2221'.
+Found and cleaned up 2 empty switches in `\epv32_epv.$proc$rtl/epv32_epv.v:265$2210'.
+Removing empty process `epv32_epv.$proc$rtl/epv32_epv.v:265$2210'.
+Found and cleaned up 2 empty switches in `\epv32_epv.$proc$rtl/epv32_epv.v:266$2191'.
+Removing empty process `epv32_epv.$proc$rtl/epv32_epv.v:266$2191'.
+Found and cleaned up 2 empty switches in `\epv32_epv.$proc$rtl/epv32_epv.v:265$2180'.
+Removing empty process `epv32_epv.$proc$rtl/epv32_epv.v:265$2180'.
+Found and cleaned up 2 empty switches in `\epv32_epv.$proc$rtl/epv32_epv.v:266$2161'.
+Removing empty process `epv32_epv.$proc$rtl/epv32_epv.v:266$2161'.
+Found and cleaned up 2 empty switches in `\epv32_epv.$proc$rtl/epv32_epv.v:265$2150'.
+Removing empty process `epv32_epv.$proc$rtl/epv32_epv.v:265$2150'.
+Found and cleaned up 2 empty switches in `\epv32_epv.$proc$rtl/epv32_epv.v:266$2131'.
+Removing empty process `epv32_epv.$proc$rtl/epv32_epv.v:266$2131'.
+Found and cleaned up 2 empty switches in `\epv32_epv.$proc$rtl/epv32_epv.v:265$2120'.
+Removing empty process `epv32_epv.$proc$rtl/epv32_epv.v:265$2120'.
+Found and cleaned up 2 empty switches in `\epv32_epv.$proc$rtl/epv32_epv.v:266$2101'.
+Removing empty process `epv32_epv.$proc$rtl/epv32_epv.v:266$2101'.
+Found and cleaned up 2 empty switches in `\epv32_epv.$proc$rtl/epv32_epv.v:265$2090'.
+Removing empty process `epv32_epv.$proc$rtl/epv32_epv.v:265$2090'.
+Found and cleaned up 2 empty switches in `\epv32_epv.$proc$rtl/epv32_epv.v:266$2071'.
+Removing empty process `epv32_epv.$proc$rtl/epv32_epv.v:266$2071'.
+Found and cleaned up 2 empty switches in `\epv32_epv.$proc$rtl/epv32_epv.v:265$2060'.
+Removing empty process `epv32_epv.$proc$rtl/epv32_epv.v:265$2060'.
+Found and cleaned up 2 empty switches in `\epv32_epv.$proc$rtl/epv32_epv.v:266$2041'.
+Removing empty process `epv32_epv.$proc$rtl/epv32_epv.v:266$2041'.
+Found and cleaned up 2 empty switches in `\epv32_epv.$proc$rtl/epv32_epv.v:265$2030'.
+Removing empty process `epv32_epv.$proc$rtl/epv32_epv.v:265$2030'.
+Found and cleaned up 2 empty switches in `\epv32_epv.$proc$rtl/epv32_epv.v:266$2011'.
+Removing empty process `epv32_epv.$proc$rtl/epv32_epv.v:266$2011'.
+Found and cleaned up 2 empty switches in `\epv32_epv.$proc$rtl/epv32_epv.v:265$2000'.
+Removing empty process `epv32_epv.$proc$rtl/epv32_epv.v:265$2000'.
+Found and cleaned up 2 empty switches in `\epv32_epv.$proc$rtl/epv32_epv.v:266$1981'.
+Removing empty process `epv32_epv.$proc$rtl/epv32_epv.v:266$1981'.
+Found and cleaned up 2 empty switches in `\epv32_epv.$proc$rtl/epv32_epv.v:265$1970'.
+Removing empty process `epv32_epv.$proc$rtl/epv32_epv.v:265$1970'.
+Found and cleaned up 2 empty switches in `\epv32_epv.$proc$rtl/epv32_epv.v:266$1951'.
+Removing empty process `epv32_epv.$proc$rtl/epv32_epv.v:266$1951'.
+Found and cleaned up 2 empty switches in `\epv32_epv.$proc$rtl/epv32_epv.v:265$1940'.
+Removing empty process `epv32_epv.$proc$rtl/epv32_epv.v:265$1940'.
+Found and cleaned up 2 empty switches in `\epv32_epv.$proc$rtl/epv32_epv.v:266$1921'.
+Removing empty process `epv32_epv.$proc$rtl/epv32_epv.v:266$1921'.
+Found and cleaned up 2 empty switches in `\epv32_epv.$proc$rtl/epv32_epv.v:265$1910'.
+Removing empty process `epv32_epv.$proc$rtl/epv32_epv.v:265$1910'.
+Found and cleaned up 2 empty switches in `\epv32_epv.$proc$rtl/epv32_epv.v:266$1891'.
+Removing empty process `epv32_epv.$proc$rtl/epv32_epv.v:266$1891'.
+Found and cleaned up 2 empty switches in `\epv32_epv.$proc$rtl/epv32_epv.v:265$1880'.
+Removing empty process `epv32_epv.$proc$rtl/epv32_epv.v:265$1880'.
+Found and cleaned up 2 empty switches in `\epv32_epv.$proc$rtl/epv32_epv.v:266$1861'.
+Removing empty process `epv32_epv.$proc$rtl/epv32_epv.v:266$1861'.
+Found and cleaned up 2 empty switches in `\epv32_epv.$proc$rtl/epv32_epv.v:265$1850'.
+Removing empty process `epv32_epv.$proc$rtl/epv32_epv.v:265$1850'.
+Found and cleaned up 2 empty switches in `\epv32_epv.$proc$rtl/epv32_epv.v:266$1831'.
+Removing empty process `epv32_epv.$proc$rtl/epv32_epv.v:266$1831'.
+Found and cleaned up 2 empty switches in `\epv32_epv.$proc$rtl/epv32_epv.v:265$1820'.
+Removing empty process `epv32_epv.$proc$rtl/epv32_epv.v:265$1820'.
+Found and cleaned up 25 empty switches in `\epv32_epv.$proc$rtl/epv32_epv.v:602$1765'.
+Removing empty process `epv32_epv.$proc$rtl/epv32_epv.v:602$1765'.
+Found and cleaned up 64 empty switches in `\epv32_epv.$proc$rtl/epv32_epv.v:396$800'.
+Removing empty process `epv32_epv.$proc$rtl/epv32_epv.v:396$800'.
+Removing empty process `epv32_epv.$proc$rtl/epv32_epv.v:382$781'.
+Found and cleaned up 16 empty switches in `\epv32_epv.$proc$rtl/epv32_epv.v:362$748'.
+Removing empty process `epv32_epv.$proc$rtl/epv32_epv.v:362$748'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:65$515'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:63$513'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:63$511'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:60$509'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:60$507'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:60$505'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:60$503'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:57$501'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:57$499'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:57$497'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:57$495'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:57$493'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:57$491'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:57$489'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:57$487'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$482'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$477'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$472'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$467'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$462'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$457'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$452'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$447'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$442'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$437'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$432'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$427'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$422'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$417'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$412'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$407'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:65$405'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:63$403'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:63$401'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:60$399'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:60$397'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:60$395'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:60$393'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:57$391'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:57$389'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:57$387'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:57$385'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:57$383'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:57$381'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:57$379'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:57$377'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$372'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$367'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$362'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$357'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$352'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$347'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$342'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$337'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$332'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$327'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$322'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$317'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$312'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$307'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$302'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$297'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:65$295'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:63$293'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:63$291'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:60$289'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:60$287'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:60$285'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:60$283'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:57$281'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:57$279'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:57$277'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:57$275'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:57$273'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:57$271'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:57$269'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:57$267'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$262'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$257'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$252'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$247'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$242'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$237'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$232'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$227'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$222'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$217'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$212'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$207'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$202'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$197'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$192'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$187'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:65$185'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:63$183'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:63$181'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:60$179'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:60$177'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:60$175'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:60$173'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:57$171'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:57$169'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:57$167'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:57$165'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:57$163'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:57$161'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:57$159'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:57$157'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$152'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$147'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$142'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$137'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$132'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$127'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$122'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$117'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$112'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$107'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$102'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$97'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$92'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$87'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$82'.
+Removing empty process `epv32_tmac.$proc$rtl/epv32_epv.v:52$77'.
+Cleaned up 181 empty switches.
+
+3.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module epv32_epv.
+<suppressed ~247 debug messages>
+Optimizing module epv32_tmac.
+<suppressed ~64 debug messages>
+
+4. Executing OPT pass (performing simple optimizations).
+
+4.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module epv32_epv.
+<suppressed ~324 debug messages>
+Optimizing module epv32_tmac.
+
+4.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\epv32_epv'.
+Computing hashes of 2090 cells of `\epv32_epv'.
+Finding duplicate cells in `\epv32_epv'.
+Computing hashes of 1719 cells of `\epv32_epv'.
+Finding duplicate cells in `\epv32_epv'.
+Computing hashes of 1523 cells of `\epv32_epv'.
+Finding duplicate cells in `\epv32_epv'.
+Computing hashes of 1379 cells of `\epv32_epv'.
+Finding duplicate cells in `\epv32_epv'.
+Computing hashes of 1283 cells of `\epv32_epv'.
+Finding duplicate cells in `\epv32_epv'.
+<suppressed ~2421 debug messages>
+Finding identical cells in module `\epv32_tmac'.
+Computing hashes of 384 cells of `\epv32_tmac'.
+Finding duplicate cells in `\epv32_tmac'.
+Computing hashes of 336 cells of `\epv32_tmac'.
+Finding duplicate cells in `\epv32_tmac'.
+<suppressed ~144 debug messages>
+Removed a total of 855 cells.
+
+4.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \epv32_epv..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+      Replacing known input bits on port B of cell $procmux$3708: \mrun -> 1'1
+  Analyzing evaluation results.
+    dead port 1/2 on $mux $procmux$3041.
+    dead port 2/2 on $mux $procmux$3041.
+    dead port 1/2 on $mux $procmux$3038.
+    dead port 2/2 on $mux $procmux$3038.
+    dead port 1/2 on $mux $procmux$3035.
+    dead port 2/2 on $mux $procmux$3035.
+    dead port 1/2 on $mux $procmux$3032.
+    dead port 2/2 on $mux $procmux$3032.
+    dead port 1/2 on $mux $procmux$3029.
+    dead port 2/2 on $mux $procmux$3029.
+    dead port 1/2 on $mux $procmux$3026.
+    dead port 2/2 on $mux $procmux$3026.
+    dead port 1/2 on $mux $procmux$3023.
+    dead port 2/2 on $mux $procmux$3023.
+    dead port 1/2 on $mux $procmux$3020.
+    dead port 2/2 on $mux $procmux$3020.
+    dead port 1/2 on $mux $procmux$3014.
+    dead port 1/2 on $mux $procmux$3005.
+    dead port 1/2 on $mux $procmux$2996.
+    dead port 1/2 on $mux $procmux$2987.
+    dead port 1/2 on $mux $procmux$2978.
+    dead port 1/2 on $mux $procmux$2969.
+    dead port 1/2 on $mux $procmux$2960.
+    dead port 1/2 on $mux $procmux$2951.
+    dead port 1/2 on $mux $procmux$2942.
+    dead port 1/2 on $mux $procmux$2933.
+    dead port 1/2 on $mux $procmux$2924.
+    dead port 1/2 on $mux $procmux$2915.
+    dead port 1/2 on $mux $procmux$2906.
+    dead port 1/2 on $mux $procmux$2897.
+    dead port 1/2 on $mux $procmux$2888.
+    dead port 1/2 on $mux $procmux$2879.
+    dead port 1/2 on $mux $procmux$2870.
+    dead port 1/2 on $mux $procmux$2861.
+    dead port 1/2 on $mux $procmux$2852.
+    dead port 1/2 on $mux $procmux$2843.
+    dead port 1/2 on $mux $procmux$2834.
+    dead port 1/2 on $mux $procmux$2825.
+    dead port 1/2 on $mux $procmux$2816.
+    dead port 1/2 on $mux $procmux$2807.
+    dead port 1/2 on $mux $procmux$2798.
+    dead port 1/2 on $mux $procmux$2789.
+    dead port 1/2 on $mux $procmux$2780.
+    dead port 1/2 on $mux $procmux$2771.
+    dead port 1/2 on $mux $procmux$2762.
+    dead port 1/2 on $mux $procmux$2753.
+    dead port 1/2 on $mux $procmux$2744.
+    dead port 1/2 on $mux $procmux$2735.
+    dead port 1/2 on $mux $procmux$2726.
+    dead port 1/2 on $mux $procmux$2717.
+    dead port 1/2 on $mux $procmux$2708.
+    dead port 1/2 on $mux $procmux$2699.
+Running muxtree optimizer on module \epv32_tmac..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 52 multiplexer ports.
+<suppressed ~651 debug messages>
+
+4.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \epv32_epv.
+  Optimizing cells in module \epv32_epv.
+  Optimizing cells in module \epv32_tmac.
+Performed a total of 1 changes.
+
+4.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\epv32_epv'.
+Computing hashes of 1238 cells of `\epv32_epv'.
+Finding duplicate cells in `\epv32_epv'.
+Computing hashes of 1229 cells of `\epv32_epv'.
+Finding duplicate cells in `\epv32_epv'.
+<suppressed ~27 debug messages>
+Finding identical cells in module `\epv32_tmac'.
+Computing hashes of 336 cells of `\epv32_tmac'.
+Finding duplicate cells in `\epv32_tmac'.
+Removed a total of 9 cells.
+
+4.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $procdff$4126 ($adff) from module epv32_epv (D = $procmux$3131_Y, Q = \vrf[14]).
+Adding EN signal on $procdff$4096 ($adff) from module epv32_epv (D = $procmux$3293_Y, Q = \vrf[8]).
+Adding EN signal on $procdff$4146 ($adff) from module epv32_epv (D = $procmux$3063_Y, Q = \vrf[18]).
+Adding EN signal on $procdff$4091 ($adff) from module epv32_epv (D = $procmux$3327_Y, Q = \vrf[7]).
+Adding EN signal on $procdff$4106 ($adff) from module epv32_epv (D = $procmux$3231_Y, Q = \vrf[10]).
+Adding EN signal on $procdff$3979 ($adff) from module epv32_epv (D = $ternary$rtl/epv32_epv.v:642$1796_Y, Q = \req_acc).
+Adding EN signal on $procdff$4086 ($adff) from module epv32_epv (D = $procmux$3363_Y, Q = \vrf[6]).
+Adding EN signal on $procdff$4081 ($adff) from module epv32_epv (D = $procmux$3401_Y, Q = \vrf[5]).
+Adding EN signal on $procdff$4071 ($adff) from module epv32_epv (D = $procmux$3483_Y, Q = \vrf[3]).
+Adding EN signal on $procdff$4136 ($adff) from module epv32_epv (D = $procmux$3093_Y, Q = \vrf[16]).
+Adding EN signal on $procdff$4061 ($adff) from module epv32_epv (D = $procmux$3573_Y, Q = \vrf[1]).
+Handling D = Q on $procdff$4051 ($adff) from module epv32_epv (removing D path).
+Adding EN signal on $procdff$4041 ($dff) from module epv32_epv (D = \i_gpr1, Q = \base_q).
+Adding EN signal on $procdff$4029 ($adff) from module epv32_epv (D = $procmux$3640_Y, Q = \wc).
+Adding EN signal on $procdff$4121 ($adff) from module epv32_epv (D = $procmux$3153_Y, Q = \vrf[13]).
+Adding EN signal on $procdff$4024 ($adff) from module epv32_epv (D = { \mac_word[3] \mac_word[2] \mac_word[1] \mac_word[0] }, Q = \mac_acc).
+Adding EN signal on $procdff$4019 ($adff) from module epv32_epv (D = $add$rtl/epv32_epv.v:388$799_Y, Q = \dot_acc).
+Adding EN signal on $procdff$4116 ($adff) from module epv32_epv (D = $procmux$3177_Y, Q = \vrf[12]).
+Adding EN signal on $procdff$4009 ($adff) from module epv32_epv (D = $procmux$3664_Y, Q = \prof_stall_cycles).
+Adding EN signal on $procdff$3999 ($adff) from module epv32_epv (D = $procmux$3674_Y, Q = \prof_active_lanes).
+Adding EN signal on $procdff$4111 ($adff) from module epv32_epv (D = $procmux$3203_Y, Q = \vrf[11]).
+Adding EN signal on $procdff$3994 ($adff) from module epv32_epv (D = $procmux$3679_Y, Q = \prof_mac_ops).
+Adding EN signal on $procdff$4014 ($adff) from module epv32_epv (D = $procmux$3659_Y, Q = \prof_traps).
+Adding EN signal on $procdff$3984 ($adff) from module epv32_epv (D = $procmux$3689_Y, Q = \prof_mem_words).
+Adding EN signal on $procdff$4004 ($adff) from module epv32_epv (D = $procmux$3669_Y, Q = \prof_total_lanes).
+Adding EN signal on $procdff$3974 ($adff) from module epv32_epv (D = $procmux$3701_Y, Q = \calc_cnt).
+Adding EN signal on $procdff$4066 ($adff) from module epv32_epv (D = $procmux$3527_Y, Q = \vrf[2]).
+Adding EN signal on $procdff$3969 ($adff) from module epv32_epv (D = $procmux$3706_Y, Q = \calc_run).
+Adding EN signal on $procdff$4101 ($adff) from module epv32_epv (D = $procmux$3261_Y, Q = \vrf[9]).
+Adding EN signal on $procdff$4151 ($adff) from module epv32_epv (D = $procmux$3051_Y, Q = \vrf[19]).
+Adding EN signal on $procdff$3989 ($adff) from module epv32_epv (D = $procmux$3684_Y, Q = \prof_dot_ops).
+Adding EN signal on $procdff$4076 ($adff) from module epv32_epv (D = $procmux$3441_Y, Q = \vrf[4]).
+Adding EN signal on $procdff$4056 ($adff) from module epv32_epv (D = $procmux$3621_Y, Q = \vrf[0]).
+Adding EN signal on $procdff$4141 ($adff) from module epv32_epv (D = $procmux$3077_Y, Q = \vrf[17]).
+Adding EN signal on $procdff$4131 ($adff) from module epv32_epv (D = $procmux$3111_Y, Q = \vrf[15]).
+Adding EN signal on $procdff$4046 ($adff) from module epv32_epv (D = $procmux$3626_Y, Q = \base_valid).
+Adding EN signal on $procdff$4034 ($adff) from module epv32_epv (D = $procmux$3633_Y, Q = \macc).
+Setting constant 0-bit at position 0 on $procdff$4051 ($dlatch) from module epv32_epv.
+Setting constant 0-bit at position 1 on $procdff$4051 ($dlatch) from module epv32_epv.
+Setting constant 1-bit at position 2 on $procdff$4051 ($dlatch) from module epv32_epv.
+Setting constant 0-bit at position 3 on $procdff$4051 ($dlatch) from module epv32_epv.
+Setting constant 1-bit at position 4 on $procdff$4051 ($dlatch) from module epv32_epv.
+Setting constant 0-bit at position 5 on $procdff$4051 ($dlatch) from module epv32_epv.
+Setting constant 0-bit at position 6 on $procdff$4051 ($dlatch) from module epv32_epv.
+Setting constant 0-bit at position 7 on $procdff$4051 ($dlatch) from module epv32_epv.
+Setting constant 0-bit at position 8 on $procdff$4051 ($dlatch) from module epv32_epv.
+Setting constant 0-bit at position 9 on $procdff$4051 ($dlatch) from module epv32_epv.
+Setting constant 0-bit at position 10 on $procdff$4051 ($dlatch) from module epv32_epv.
+Setting constant 0-bit at position 11 on $procdff$4051 ($dlatch) from module epv32_epv.
+Setting constant 0-bit at position 12 on $procdff$4051 ($dlatch) from module epv32_epv.
+Setting constant 0-bit at position 13 on $procdff$4051 ($dlatch) from module epv32_epv.
+Setting constant 0-bit at position 14 on $procdff$4051 ($dlatch) from module epv32_epv.
+Setting constant 0-bit at position 15 on $procdff$4051 ($dlatch) from module epv32_epv.
+Setting constant 0-bit at position 16 on $procdff$4051 ($dlatch) from module epv32_epv.
+Setting constant 0-bit at position 17 on $procdff$4051 ($dlatch) from module epv32_epv.
+Setting constant 0-bit at position 18 on $procdff$4051 ($dlatch) from module epv32_epv.
+Setting constant 0-bit at position 19 on $procdff$4051 ($dlatch) from module epv32_epv.
+Setting constant 0-bit at position 20 on $procdff$4051 ($dlatch) from module epv32_epv.
+Setting constant 0-bit at position 21 on $procdff$4051 ($dlatch) from module epv32_epv.
+Setting constant 0-bit at position 22 on $procdff$4051 ($dlatch) from module epv32_epv.
+Setting constant 0-bit at position 23 on $procdff$4051 ($dlatch) from module epv32_epv.
+Setting constant 0-bit at position 24 on $procdff$4051 ($dlatch) from module epv32_epv.
+Setting constant 0-bit at position 25 on $procdff$4051 ($dlatch) from module epv32_epv.
+Setting constant 0-bit at position 26 on $procdff$4051 ($dlatch) from module epv32_epv.
+Setting constant 0-bit at position 27 on $procdff$4051 ($dlatch) from module epv32_epv.
+Setting constant 0-bit at position 28 on $procdff$4051 ($dlatch) from module epv32_epv.
+Setting constant 0-bit at position 29 on $procdff$4051 ($dlatch) from module epv32_epv.
+Setting constant 0-bit at position 30 on $procdff$4051 ($dlatch) from module epv32_epv.
+Setting constant 0-bit at position 31 on $procdff$4051 ($dlatch) from module epv32_epv.
+Setting constant 0-bit at position 0 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 1 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 2 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 3 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 4 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 5 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 6 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 7 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 8 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 9 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 10 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 11 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 12 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 13 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 14 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 15 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 16 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 17 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 18 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 19 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 20 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 21 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 22 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 23 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 24 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 25 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 26 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 27 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 28 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 29 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 30 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 31 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 32 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 33 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 34 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 35 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 36 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 37 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 38 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 39 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 40 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 41 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 42 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 43 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 44 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 45 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 46 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 47 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 48 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 49 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 50 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 51 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 52 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 53 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 54 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 55 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 56 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 57 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 58 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 59 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 60 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 61 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 62 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 63 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 64 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 65 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 66 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 67 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 68 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 69 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 70 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 71 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 72 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 73 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 74 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 75 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 76 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 77 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 78 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 79 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 80 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 81 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 82 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 83 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 84 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 85 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 86 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 87 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 88 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 89 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 90 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 91 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 92 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 93 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 94 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 95 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 96 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 97 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 98 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 99 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 100 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 101 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 102 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 103 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 104 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 105 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 106 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 107 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 108 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 109 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 110 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 111 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 112 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 113 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 114 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 115 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 116 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 117 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 118 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 119 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 120 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 121 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 122 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 123 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 124 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 125 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 126 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 127 on $procdff$4171 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 0 on $procdff$4166 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 1 on $procdff$4166 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 2 on $procdff$4166 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 3 on $procdff$4166 ($adff) from module epv32_epv.
+Setting constant 0-bit at position 4 on $procdff$4166 ($adff) from module epv32_epv.
+
+4.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \epv32_epv..
+Finding unused cells or wires in module \epv32_tmac..
+Removed 62 unused cells and 2451 unused wires.
+<suppressed ~105 debug messages>
+
+4.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module epv32_epv.
+<suppressed ~53 debug messages>
+Optimizing module epv32_tmac.
+
+4.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \epv32_epv..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \epv32_tmac..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~580 debug messages>
+
+4.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \epv32_epv.
+  Optimizing cells in module \epv32_tmac.
+Performed a total of 0 changes.
+
+4.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\epv32_epv'.
+Computing hashes of 1225 cells of `\epv32_epv'.
+Finding duplicate cells in `\epv32_epv'.
+Computing hashes of 1202 cells of `\epv32_epv'.
+Finding duplicate cells in `\epv32_epv'.
+<suppressed ~69 debug messages>
+Finding identical cells in module `\epv32_tmac'.
+Computing hashes of 336 cells of `\epv32_tmac'.
+Finding duplicate cells in `\epv32_tmac'.
+Removed a total of 23 cells.
+
+4.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \epv32_epv..
+Finding unused cells or wires in module \epv32_tmac..
+Removed 0 unused cells and 23 unused wires.
+<suppressed ~1 debug messages>
+
+4.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module epv32_epv.
+Optimizing module epv32_tmac.
+
+4.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \epv32_epv..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \epv32_tmac..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~580 debug messages>
+
+4.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \epv32_epv.
+  Optimizing cells in module \epv32_tmac.
+Performed a total of 0 changes.
+
+4.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\epv32_epv'.
+Computing hashes of 1202 cells of `\epv32_epv'.
+Finding duplicate cells in `\epv32_epv'.
+Finding identical cells in module `\epv32_tmac'.
+Computing hashes of 336 cells of `\epv32_tmac'.
+Finding duplicate cells in `\epv32_tmac'.
+Removed a total of 0 cells.
+
+4.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \epv32_epv..
+Finding unused cells or wires in module \epv32_tmac..
+
+4.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module epv32_epv.
+Optimizing module epv32_tmac.
+
+4.23. Finished fast OPT passes. (There is nothing left to do.)
+
+5. Executing MEMORY pass.
+
+5.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+5.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+5.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+5.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+5.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+5.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \epv32_epv..
+Finding unused cells or wires in module \epv32_tmac..
+
+5.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+5.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+5.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \epv32_epv..
+Finding unused cells or wires in module \epv32_tmac..
+
+5.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+6. Executing OPT pass (performing simple optimizations).
+
+6.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module epv32_epv.
+Optimizing module epv32_tmac.
+
+6.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\epv32_epv'.
+Computing hashes of 1202 cells of `\epv32_epv'.
+Finding duplicate cells in `\epv32_epv'.
+Finding identical cells in module `\epv32_tmac'.
+Computing hashes of 336 cells of `\epv32_tmac'.
+Finding duplicate cells in `\epv32_tmac'.
+Removed a total of 0 cells.
+
+6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \epv32_epv..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \epv32_tmac..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~580 debug messages>
+
+6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \epv32_epv.
+  Optimizing cells in module \epv32_tmac.
+Performed a total of 0 changes.
+
+6.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\epv32_epv'.
+Computing hashes of 1202 cells of `\epv32_epv'.
+Finding duplicate cells in `\epv32_epv'.
+Finding identical cells in module `\epv32_tmac'.
+Computing hashes of 336 cells of `\epv32_tmac'.
+Finding duplicate cells in `\epv32_tmac'.
+Removed a total of 0 cells.
+
+6.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \epv32_epv..
+Finding unused cells or wires in module \epv32_tmac..
+
+6.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module epv32_epv.
+Optimizing module epv32_tmac.
+
+6.9. Finished fast OPT passes. (There is nothing left to do.)
+
+7. Executing FLATTEN pass (flatten design).
+Deleting now unused module epv32_tmac.
+<suppressed ~1 debug messages>
+
+8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \epv32_epv..
+Removed 1 unused cells and 422 unused wires.
+<suppressed ~423 debug messages>
+
+9. Printing statistics.
+
+=== epv32_epv ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     1484 wires
+    30284 wire bits
+      403 public wires
+    10175 public wire bits
+       41 ports
+      795 port bits
+     1537 cells
+       56   $add_15
+        4   $add_19
+        1   $add_2
+       94   $add_32
+        8   $add_33
+        1   $add_5
+        8   $add_64
+       16   $add_9
+        1   $adff_1
+        1   $adff_32
+        2   $adffe_1
+       23   $adffe_128
+        1   $adffe_2
+        8   $adffe_32
+        1   $adffe_5
+        3   $and_1
+        1   $dffe_32
+       65   $eq_2
+        5   $eq_3
+       76   $eq_5
+       13   $eq_7
+       16   $ge_32
+        3   $ge_5
+        4   $gt_64
+       25   $gt_8
+       32   $gt_9
+      134   $logic_and_1
+       12   $logic_not_1
+       64   $logic_not_2
+        1   $logic_not_3
+        5   $logic_not_5
+       11   $logic_or_1
+       16   $lt_32
+        4   $lt_64
+       32   $lt_8
+       32   $lt_9
+       16   $mul_18
+       16   $mul_32
+        4   $mul_64
+        7   $mux_1
+       96   $mux_128
+      128   $mux_15
+        3   $mux_2
+       57   $mux_32
+        4   $mux_5
+        1   $mux_64
+      128   $mux_8
+       21   $ne_2
+       16   $neg_9
+        1   $not_1
+       62   $or_1
+        2   $or_128
+        3   $pmux_128_20
+        2   $reduce_and_2
+       23   $reduce_and_3
+       16   $reduce_bool_18
+       32   $reduce_bool_2
+        1   $reduce_bool_3
+        1   $reduce_bool_5
+       41   $shiftx_128
+       32   $shiftx_288
+        2   $shl_128
+        1   $shl_32
+        1   $shl_64
+        4   $sshr_33
+        4   $sshr_64
+       16   $sub_32
+        1   $sub_5
+       16   $sub_9
+
+Warnings: 2 unique messages, 2 total
+End of script. Logfile hash: 073a34c6b8
+Yosys 0.69 (git sha1 9f75ca1f9-dirty, Release, GNU E:/msys64/ucrt64/bin/g++.exe 16.2.0)
+Time spent: 3% 7x opt_expr (0 sec), 3% 7x opt_clean (0 sec), ...

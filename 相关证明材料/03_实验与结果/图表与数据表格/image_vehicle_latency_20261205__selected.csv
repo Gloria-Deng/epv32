@@ -1,0 +1,4 @@
+name,model,cars,trucks,correct,locator_mean_ms,locator_p50_ms,locator_p95_ms,full_count,minimum_confidence,minimum_side
+fixed,416_fp32,65,64,129,8.7431,8.6265,9.9243,0,0.0,0.0
+fixed,288_fp32,62,68,130,4.7397,4.6279,5.4607,0,0.0,0.0
+cascade,224_fp32,65,64,129,8.2523,11.6651,13.5066,122,0.55,0.14

@@ -1,0 +1,21 @@
+{
+  "weights": [
+    1,
+    7,
+    -2,
+    4
+  ],
+  "bias": 43,
+  "layout": "frication",
+  "shift": 4,
+  "residual_centre": 7,
+  "residual_shift": 1,
+  "margin_range": [
+    -24,
+    16
+  ],
+  "correction_range": [
+    0,
+    18
+  ]
+}

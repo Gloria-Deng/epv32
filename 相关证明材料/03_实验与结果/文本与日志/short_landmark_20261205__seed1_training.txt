@@ -1,0 +1,62 @@
+ES2013d.Array1-01 7591
+ES2013d.Mix-Headset 7591
+TS3010d.Mix-Headset 7679
+IN1008.Array1-01 13660
+IN1008.Mix-Headset 13659
+EN2006a.Mix-Headset 14098
+EN2006a.Array1-01 14098
+TS3010d.Array1-01 7679
+TS3008d.Array1-01 11177
+IS1008d.Mix-Headset 5920
+TS3008d.Mix-Headset 11177
+IS1008d.Array1-01 5920
+ES2015d.Mix-Headset 7723
+ES2015d.Array1-01 7723
+TS3005d.Mix-Headset 10685
+IS1007d.Array2-02 8113
+IS1007d.Mix-Headset 8113
+IB4004.Array1-01 9569
+IS1008c.Mix-Headset 6182
+TS3005d.Array1-01 10685
+ES2005b.Mix-Headset 9250
+IS1008c.Array1-01 6182
+TS3008b.Mix-Headset 9280
+TS3008b.Array1-01 9280
+TS3010b.Array1-01 8338
+Bns003.Mix-Headset 12025
+Btr001.Mix-Headset 15910
+Bsr001.Mix-Headset 13792
+Btr002.Mix-Headset 21272
+Bmr003.Mix-Headset 18495
+2 filter(s), epoch 1: 2.7961
+2 filter(s), epoch 2: 2.6928
+2 filter(s), epoch 3: 2.6720
+2 filter(s), epoch 4: 2.6591
+2 filter(s), epoch 5: 2.6557
+2 filter(s), epoch 6: 2.6514
+2 filter(s), epoch 7: 2.6521
+2 filter(s), epoch 8: 2.6552
+IS1006d.Mix-Headset 7353
+EN2009b.Array1-01 9894
+EN2009b.Mix-Headset 9894
+TS3004d.Mix-Headset 11000
+TS3004d.Array1-01 11000
+ES2014d.Array1-01 11642
+ES2014d.Mix-Headset 11642
+IS1006d.Array1-01 7353
+ES2016d.Mix-Headset 6090
+ES2016d.Array1-01 6090
+TS3012b.Array1-01 9826
+TS3012b.Mix-Headset 9826
+IS1003d.Mix-Headset 8399
+IS1003d.Array1-01 8399
+epv32_speech_events_validation 5788
+TS3009c.Array1-01 10317
+epv32_speech_events_validation_other 5817
+epv32_speech_noise_validation_vacuum 5796
+ES2012b.Array1-01 8955
+new development choice {'rank': (-24, -12, 0, 5, -12, 32), 'command': [[14, 0, 1, 6], [11, 5, 0, 6], [7, 2, 1, 4]], 'short_delta': 0, 'rooms': {'Edinburgh': [4, 4], 'Idiap': [0, 6], 'TNO': [1, 2]}, 'centre': 0, 'shift': 0, 'margins': (-40, 20), 'correction': (0, 22)}
+new development choice {'rank': (-24, -5, 0, 5, -5, 33), 'command': [[14, -1, 1, 6], [12, 5, 0, 6], [7, 2, 1, 4]], 'short_delta': 0, 'rooms': {'Edinburgh': [4, 0], 'Idiap': [0, 5], 'TNO': [1, 0]}, 'centre': 0, 'shift': 0, 'margins': (-40, 20), 'correction': (-8, 18)}
+new development choice {'rank': (0, 0, 0, 0, 6, 0), 'command': [[0, -1, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]], 'short_delta': 0, 'rooms': {'Edinburgh': [0, -5], 'Idiap': [0, 0], 'TNO': [0, -1]}, 'centre': 0, 'shift': 0, 'margins': (-40, 20), 'correction': (-10, 0)}
+new development choice {'rank': (0, 0, 0, 0, 6, 1), 'command': [[0, -1, 0, 0], [1, 0, 0, 0], [0, 0, 0, 0]], 'short_delta': 0, 'rooms': {'Edinburgh': [0, -5], 'Idiap': [0, 0], 'TNO': [0, -1]}, 'centre': 0, 'shift': 2, 'margins': (-40, 20), 'correction': (-8, 18)}
+new development choice {'rank': (0, 0, 0, 1, 0, 6), 'command': [[2, 0, 0, 1], [4, 0, 0, 1], [0, 0, 0, 0]], 'short_delta': 0, 'rooms': {'Edinburgh': [1, 0], 'Idiap': [0, 0], 'TNO': [0, 0]}, 'centre': 1, 'shift': 1, 'margins': (-40, 20), 'correction': (0, 22)}

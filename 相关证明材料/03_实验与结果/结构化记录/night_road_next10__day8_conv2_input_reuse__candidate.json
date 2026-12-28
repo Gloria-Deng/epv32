@@ -1,0 +1,204 @@
+{
+  "baseline_src": "E:\\codexproject\\epv32_enhanced_rebuild_20261207\\current12\\image10\\src",
+  "candidate_src": "E:\\codexproject\\epv32_day8_conv2_8x4_spill20\\src",
+  "baseline_c_sha256": "01cb4fd8b741583eca92b1a6809adc25018e79343cc79e8d7f61c4b10b07d507",
+  "candidate_c_sha256": "89319de8d45c188b31c11c8fa68a02babbe2f1a926cd040df8e6a39b0519119b",
+  "baseline_firmware_sha256": "153bf12aaab6a1409dc1f6ca0de80019ff5e49153257e0b70de5681998344a8b",
+  "candidate_firmware_sha256": "a0ae491000c14a52033b62769a1a315384ed83cce31d6b926d12e3c6dfcc6786",
+  "baseline_firmware_bytes": 37100,
+  "candidate_firmware_bytes": 39592,
+  "selection": "wide-8x4-bias-reuse",
+  "allocation": {
+    "spills": 158,
+    "reloads": 158,
+    "max_live": 19,
+    "spill_slots": 16,
+    "intervals": {
+      "bias_1": [
+        0,
+        2
+      ],
+      "m_3": [
+        1,
+        393
+      ],
+      "acc_4": [
+        2,
+        332
+      ],
+      "acc_5": [
+        3,
+        334
+      ],
+      "acc_6": [
+        4,
+        336
+      ],
+      "acc_7": [
+        5,
+        338
+      ],
+      "acc_8": [
+        6,
+        340
+      ],
+      "acc_9": [
+        7,
+        342
+      ],
+      "acc_10": [
+        8,
+        344
+      ],
+      "acc_11": [
+        9,
+        346
+      ],
+      "acc_12": [
+        10,
+        348
+      ],
+      "acc_13": [
+        11,
+        350
+      ],
+      "acc_14": [
+        12,
+        352
+      ],
+      "acc_15": [
+        13,
+        354
+      ],
+      "acc_16": [
+        14,
+        356
+      ],
+      "acc_17": [
+        15,
+        358
+      ],
+      "acc_18": [
+        16,
+        360
+      ],
+      "acc_19": [
+        17,
+        362
+      ],
+      "acc_20": [
+        18,
+        364
+      ],
+      "acc_21": [
+        19,
+        366
+      ],
+      "acc_22": [
+        20,
+        368
+      ],
+      "acc_23": [
+        21,
+        370
+      ],
+      "acc_24": [
+        22,
+        372
+      ],
+      "acc_25": [
+        23,
+        374
+      ],
+      "acc_26": [
+        24,
+        376
+      ],
+      "acc_27": [
+        25,
+        378
+      ],
+      "acc_28": [
+        26,
+        380
+      ],
+      "acc_29": [
+        27,
+        382
+      ],
+      "acc_30": [
+        28,
+        384
+      ],
+      "acc_31": [
+        29,
+        386
+      ],
+      "acc_32": [
+        30,
+        388
+      ],
+      "acc_33": [
+        31,
+        390
+      ],
+      "acc_34": [
+        32,
+        392
+      ],
+      "acc_35": [
+        33,
+        394
+      ],
+      "w_2": [
+        34,
+        330
+      ]
+    },
+    "fixed_assignments": {
+      "bias_1": 18,
+      "m_3": 17,
+      "acc_4": 18,
+      "acc_5": 0,
+      "acc_6": 1,
+      "acc_7": 2,
+      "acc_8": 3,
+      "acc_9": 4,
+      "acc_10": 5,
+      "acc_11": 6,
+      "acc_12": 7,
+      "acc_13": 8,
+      "acc_14": 9,
+      "acc_15": 10,
+      "acc_16": 11,
+      "acc_17": 12,
+      "acc_18": 13,
+      "acc_19": 14,
+      "acc_20": 15,
+      "acc_21": 16,
+      "acc_22": 16,
+      "acc_23": 16,
+      "acc_24": 16,
+      "acc_25": 16,
+      "acc_26": 16,
+      "acc_27": 16,
+      "acc_28": 16,
+      "acc_29": 16,
+      "acc_30": 16,
+      "acc_31": 16,
+      "acc_32": 16,
+      "acc_33": 16,
+      "acc_34": 16,
+      "acc_35": 16,
+      "w_2": 16
+    }
+  },
+  "physical_vrf_words": 20,
+  "configured_vrf_words": 19,
+  "candidate_conv2_static_input_loads": 60,
+  "candidate_conv2_static_weight_lvb": 9,
+  "candidate_conv2_static_vmac4s": 288,
+  "expected_dynamic_input_reads": 1920,
+  "expected_dynamic_weight_lvb": 288,
+  "only_conv2_changed": true
+}

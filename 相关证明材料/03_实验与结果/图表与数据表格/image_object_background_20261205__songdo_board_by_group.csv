@@ -1,0 +1,1529 @@
+model,source,group,view,label,photos,before,after,repaired,lost,old_cycles,new_cycles,conv2_cycles
+current_weights,Songdo Vision,0,current,1,2,0,0,0,0,49072,49072,28521
+current_weights,Songdo Vision,0,current,9,1,0,0,0,0,49077,49077,28521
+current_weights,Songdo Vision,0,current,all,3,0,0,0,0,49073.667,49073.667,28521
+current_weights,Songdo Vision,0,marked,1,2,0,2,2,0,49072,49082,28521
+current_weights,Songdo Vision,0,marked,9,1,0,0,0,0,49077,49085,28521
+current_weights,Songdo Vision,0,marked,all,3,0,2,2,0,49073.667,49083,28521
+current_weights,Songdo Vision,0,selected,1,2,0,1,1,0,49072,49078,28521
+current_weights,Songdo Vision,0,selected,9,1,0,0,0,0,49077,49077,28521
+current_weights,Songdo Vision,0,selected,all,3,0,1,1,0,49073.667,49077.667,28521
+current_weights,Songdo Vision,0,zoomed,1,2,0,1,1,0,49072,49078,28521
+current_weights,Songdo Vision,0,zoomed,9,1,0,0,0,0,49077,49081,28521
+current_weights,Songdo Vision,0,zoomed,all,3,0,1,1,0,49073.667,49079,28521
+current_weights,Songdo Vision,1,current,1,2,0,0,0,0,49078,49078,28521
+current_weights,Songdo Vision,1,current,all,2,0,0,0,0,49078,49078,28521
+current_weights,Songdo Vision,1,marked,1,2,0,1,1,0,49078,49081,28521
+current_weights,Songdo Vision,1,marked,all,2,0,1,1,0,49078,49081,28521
+current_weights,Songdo Vision,1,selected,1,2,0,0,0,0,49078,49078,28521
+current_weights,Songdo Vision,1,selected,all,2,0,0,0,0,49078,49078,28521
+current_weights,Songdo Vision,1,zoomed,1,2,0,0,0,0,49078,49077,28521
+current_weights,Songdo Vision,1,zoomed,all,2,0,0,0,0,49078,49077,28521
+current_weights,Songdo Vision,10,current,1,2,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,10,current,all,2,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,10,marked,1,2,0,1,1,0,49079,49079,28521
+current_weights,Songdo Vision,10,marked,all,2,0,1,1,0,49079,49079,28521
+current_weights,Songdo Vision,10,selected,1,2,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,10,selected,all,2,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,10,zoomed,1,2,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,10,zoomed,all,2,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,11,current,9,1,0,0,0,0,49083,49083,28521
+current_weights,Songdo Vision,11,current,all,1,0,0,0,0,49083,49083,28521
+current_weights,Songdo Vision,11,marked,9,1,0,1,1,0,49083,49077,28521
+current_weights,Songdo Vision,11,marked,all,1,0,1,1,0,49083,49077,28521
+current_weights,Songdo Vision,11,selected,9,1,0,0,0,0,49083,49083,28521
+current_weights,Songdo Vision,11,selected,all,1,0,0,0,0,49083,49083,28521
+current_weights,Songdo Vision,11,zoomed,9,1,0,0,0,0,49083,49081,28521
+current_weights,Songdo Vision,11,zoomed,all,1,0,0,0,0,49083,49081,28521
+current_weights,Songdo Vision,12,current,1,1,0,0,0,0,49077,49077,28521
+current_weights,Songdo Vision,12,current,all,1,0,0,0,0,49077,49077,28521
+current_weights,Songdo Vision,12,marked,1,1,0,1,1,0,49077,49083,28521
+current_weights,Songdo Vision,12,marked,all,1,0,1,1,0,49077,49083,28521
+current_weights,Songdo Vision,12,selected,1,1,0,0,0,0,49077,49077,28521
+current_weights,Songdo Vision,12,selected,all,1,0,0,0,0,49077,49077,28521
+current_weights,Songdo Vision,12,zoomed,1,1,0,1,1,0,49077,49083,28521
+current_weights,Songdo Vision,12,zoomed,all,1,0,1,1,0,49077,49083,28521
+current_weights,Songdo Vision,13,current,1,1,0,0,0,0,49075,49075,28521
+current_weights,Songdo Vision,13,current,all,1,0,0,0,0,49075,49075,28521
+current_weights,Songdo Vision,13,marked,1,1,0,1,1,0,49075,49083,28521
+current_weights,Songdo Vision,13,marked,all,1,0,1,1,0,49075,49083,28521
+current_weights,Songdo Vision,13,selected,1,1,0,0,0,0,49075,49075,28521
+current_weights,Songdo Vision,13,selected,all,1,0,0,0,0,49075,49075,28521
+current_weights,Songdo Vision,13,zoomed,1,1,0,0,0,0,49075,49079,28521
+current_weights,Songdo Vision,13,zoomed,all,1,0,0,0,0,49075,49079,28521
+current_weights,Songdo Vision,14,current,9,1,0,0,0,0,49083,49083,28521
+current_weights,Songdo Vision,14,current,all,1,0,0,0,0,49083,49083,28521
+current_weights,Songdo Vision,14,marked,9,1,0,0,0,0,49083,49079,28521
+current_weights,Songdo Vision,14,marked,all,1,0,0,0,0,49083,49079,28521
+current_weights,Songdo Vision,14,selected,9,1,0,0,0,0,49083,49083,28521
+current_weights,Songdo Vision,14,selected,all,1,0,0,0,0,49083,49083,28521
+current_weights,Songdo Vision,14,zoomed,9,1,0,1,1,0,49083,49075,28521
+current_weights,Songdo Vision,14,zoomed,all,1,0,1,1,0,49083,49075,28521
+current_weights,Songdo Vision,15,current,9,2,0,0,0,0,49085,49085,28521
+current_weights,Songdo Vision,15,current,all,2,0,0,0,0,49085,49085,28521
+current_weights,Songdo Vision,15,marked,9,2,0,0,0,0,49085,49083,28521
+current_weights,Songdo Vision,15,marked,all,2,0,0,0,0,49085,49083,28521
+current_weights,Songdo Vision,15,selected,9,2,0,0,0,0,49085,49084,28521
+current_weights,Songdo Vision,15,selected,all,2,0,0,0,0,49085,49084,28521
+current_weights,Songdo Vision,15,zoomed,9,2,0,0,0,0,49085,49081,28521
+current_weights,Songdo Vision,15,zoomed,all,2,0,0,0,0,49085,49081,28521
+current_weights,Songdo Vision,16,current,1,1,0,0,0,0,49077,49077,28521
+current_weights,Songdo Vision,16,current,all,1,0,0,0,0,49077,49077,28521
+current_weights,Songdo Vision,16,marked,1,1,0,1,1,0,49077,49073,28521
+current_weights,Songdo Vision,16,marked,all,1,0,1,1,0,49077,49073,28521
+current_weights,Songdo Vision,16,selected,1,1,0,0,0,0,49077,49077,28521
+current_weights,Songdo Vision,16,selected,all,1,0,0,0,0,49077,49077,28521
+current_weights,Songdo Vision,16,zoomed,1,1,0,0,0,0,49077,49081,28521
+current_weights,Songdo Vision,16,zoomed,all,1,0,0,0,0,49077,49081,28521
+current_weights,Songdo Vision,17,current,9,1,0,0,0,0,49077,49077,28521
+current_weights,Songdo Vision,17,current,all,1,0,0,0,0,49077,49077,28521
+current_weights,Songdo Vision,17,marked,9,1,0,0,0,0,49077,49079,28521
+current_weights,Songdo Vision,17,marked,all,1,0,0,0,0,49077,49079,28521
+current_weights,Songdo Vision,17,selected,9,1,0,0,0,0,49077,49077,28521
+current_weights,Songdo Vision,17,selected,all,1,0,0,0,0,49077,49077,28521
+current_weights,Songdo Vision,17,zoomed,9,1,0,0,0,0,49077,49079,28521
+current_weights,Songdo Vision,17,zoomed,all,1,0,0,0,0,49077,49079,28521
+current_weights,Songdo Vision,18,current,1,2,0,0,0,0,49074,49074,28521
+current_weights,Songdo Vision,18,current,all,2,0,0,0,0,49074,49074,28521
+current_weights,Songdo Vision,18,marked,1,2,0,1,1,0,49074,49079,28521
+current_weights,Songdo Vision,18,marked,all,2,0,1,1,0,49074,49079,28521
+current_weights,Songdo Vision,18,selected,1,2,0,0,0,0,49074,49074,28521
+current_weights,Songdo Vision,18,selected,all,2,0,0,0,0,49074,49074,28521
+current_weights,Songdo Vision,18,zoomed,1,2,0,0,0,0,49074,49077,28521
+current_weights,Songdo Vision,18,zoomed,all,2,0,0,0,0,49074,49077,28521
+current_weights,Songdo Vision,19,current,1,2,0,0,0,0,49075,49075,28521
+current_weights,Songdo Vision,19,current,all,2,0,0,0,0,49075,49075,28521
+current_weights,Songdo Vision,19,marked,1,2,0,0,0,0,49075,49075,28521
+current_weights,Songdo Vision,19,marked,all,2,0,0,0,0,49075,49075,28521
+current_weights,Songdo Vision,19,selected,1,2,0,0,0,0,49075,49074,28521
+current_weights,Songdo Vision,19,selected,all,2,0,0,0,0,49075,49074,28521
+current_weights,Songdo Vision,19,zoomed,1,2,0,0,0,0,49075,49073,28521
+current_weights,Songdo Vision,19,zoomed,all,2,0,0,0,0,49075,49073,28521
+current_weights,Songdo Vision,2,current,1,3,2,2,0,0,49082.333,49082.333,28521
+current_weights,Songdo Vision,2,current,all,3,2,2,0,0,49082.333,49082.333,28521
+current_weights,Songdo Vision,2,marked,1,3,2,2,1,1,49082.333,49081,28521
+current_weights,Songdo Vision,2,marked,all,3,2,2,1,1,49082.333,49081,28521
+current_weights,Songdo Vision,2,selected,1,3,2,1,0,1,49082.333,49081.667,28521
+current_weights,Songdo Vision,2,selected,all,3,2,1,0,1,49082.333,49081.667,28521
+current_weights,Songdo Vision,2,zoomed,1,3,2,1,0,1,49082.333,49081.667,28521
+current_weights,Songdo Vision,2,zoomed,all,3,2,1,0,1,49082.333,49081.667,28521
+current_weights,Songdo Vision,20,current,1,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,20,current,all,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,20,marked,1,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,20,marked,all,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,20,selected,1,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,20,selected,all,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,20,zoomed,1,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,20,zoomed,all,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,21,current,1,1,0,0,0,0,49077,49077,28521
+current_weights,Songdo Vision,21,current,9,2,0,0,0,0,49078,49078,28521
+current_weights,Songdo Vision,21,current,all,3,0,0,0,0,49077.667,49077.667,28521
+current_weights,Songdo Vision,21,marked,1,1,0,1,1,0,49077,49073,28521
+current_weights,Songdo Vision,21,marked,9,2,0,0,0,0,49078,49075,28521
+current_weights,Songdo Vision,21,marked,all,3,0,1,1,0,49077.667,49074.333,28521
+current_weights,Songdo Vision,21,selected,1,1,0,0,0,0,49077,49077,28521
+current_weights,Songdo Vision,21,selected,9,2,0,0,0,0,49078,49078,28521
+current_weights,Songdo Vision,21,selected,all,3,0,0,0,0,49077.667,49077.667,28521
+current_weights,Songdo Vision,21,zoomed,1,1,0,0,0,0,49077,49081,28521
+current_weights,Songdo Vision,21,zoomed,9,2,0,0,0,0,49078,49080,28521
+current_weights,Songdo Vision,21,zoomed,all,3,0,0,0,0,49077.667,49080.333,28521
+current_weights,Songdo Vision,22,current,1,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,22,current,all,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,22,marked,1,1,0,0,0,0,49079,49075,28521
+current_weights,Songdo Vision,22,marked,all,1,0,0,0,0,49079,49075,28521
+current_weights,Songdo Vision,22,selected,1,1,0,1,1,0,49079,49081,28521
+current_weights,Songdo Vision,22,selected,all,1,0,1,1,0,49079,49081,28521
+current_weights,Songdo Vision,22,zoomed,1,1,0,0,0,0,49079,49073,28521
+current_weights,Songdo Vision,22,zoomed,all,1,0,0,0,0,49079,49073,28521
+current_weights,Songdo Vision,23,current,1,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,23,current,all,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,23,marked,1,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,23,marked,all,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,23,selected,1,1,0,1,1,0,49079,49079,28521
+current_weights,Songdo Vision,23,selected,all,1,0,1,1,0,49079,49079,28521
+current_weights,Songdo Vision,23,zoomed,1,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,23,zoomed,all,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,24,current,1,1,0,0,0,0,49077,49077,28521
+current_weights,Songdo Vision,24,current,all,1,0,0,0,0,49077,49077,28521
+current_weights,Songdo Vision,24,marked,1,1,0,0,0,0,49077,49071,28521
+current_weights,Songdo Vision,24,marked,all,1,0,0,0,0,49077,49071,28521
+current_weights,Songdo Vision,24,selected,1,1,0,1,1,0,49077,49079,28521
+current_weights,Songdo Vision,24,selected,all,1,0,1,1,0,49077,49079,28521
+current_weights,Songdo Vision,24,zoomed,1,1,0,0,0,0,49077,49079,28521
+current_weights,Songdo Vision,24,zoomed,all,1,0,0,0,0,49077,49079,28521
+current_weights,Songdo Vision,25,current,1,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,25,current,all,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,25,marked,1,1,0,1,1,0,49079,49085,28521
+current_weights,Songdo Vision,25,marked,all,1,0,1,1,0,49079,49085,28521
+current_weights,Songdo Vision,25,selected,1,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,25,selected,all,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,25,zoomed,1,1,0,0,0,0,49079,49073,28521
+current_weights,Songdo Vision,25,zoomed,all,1,0,0,0,0,49079,49073,28521
+current_weights,Songdo Vision,26,current,1,1,0,0,0,0,49073,49073,28521
+current_weights,Songdo Vision,26,current,all,1,0,0,0,0,49073,49073,28521
+current_weights,Songdo Vision,26,marked,1,1,0,0,0,0,49073,49073,28521
+current_weights,Songdo Vision,26,marked,all,1,0,0,0,0,49073,49073,28521
+current_weights,Songdo Vision,26,selected,1,1,0,1,1,0,49073,49083,28521
+current_weights,Songdo Vision,26,selected,all,1,0,1,1,0,49073,49083,28521
+current_weights,Songdo Vision,26,zoomed,1,1,0,0,0,0,49073,49079,28521
+current_weights,Songdo Vision,26,zoomed,all,1,0,0,0,0,49073,49079,28521
+current_weights,Songdo Vision,28,current,1,5,2,2,0,0,49080.6,49080.6,28521
+current_weights,Songdo Vision,28,current,all,5,2,2,0,0,49080.6,49080.6,28521
+current_weights,Songdo Vision,28,marked,1,5,2,5,3,0,49080.6,49082.6,28521
+current_weights,Songdo Vision,28,marked,all,5,2,5,3,0,49080.6,49082.6,28521
+current_weights,Songdo Vision,28,selected,1,5,2,2,0,0,49080.6,49079,28521
+current_weights,Songdo Vision,28,selected,all,5,2,2,0,0,49080.6,49079,28521
+current_weights,Songdo Vision,28,zoomed,1,5,2,3,1,0,49080.6,49078.2,28521
+current_weights,Songdo Vision,28,zoomed,all,5,2,3,1,0,49080.6,49078.2,28521
+current_weights,Songdo Vision,29,current,1,1,1,1,0,0,49083,49083,28521
+current_weights,Songdo Vision,29,current,9,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,29,current,all,2,1,1,0,0,49081,49081,28521
+current_weights,Songdo Vision,29,marked,1,1,1,1,0,0,49083,49079,28521
+current_weights,Songdo Vision,29,marked,9,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,29,marked,all,2,1,1,0,0,49081,49079,28521
+current_weights,Songdo Vision,29,selected,1,1,1,0,0,1,49083,49085,28521
+current_weights,Songdo Vision,29,selected,9,1,0,0,0,0,49079,49083,28521
+current_weights,Songdo Vision,29,selected,all,2,1,0,0,1,49081,49084,28521
+current_weights,Songdo Vision,29,zoomed,1,1,1,0,0,1,49083,49079,28521
+current_weights,Songdo Vision,29,zoomed,9,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,29,zoomed,all,2,1,0,0,1,49081,49079,28521
+current_weights,Songdo Vision,3,current,1,2,0,0,0,0,49078,49078,28521
+current_weights,Songdo Vision,3,current,9,1,0,0,0,0,49083,49083,28521
+current_weights,Songdo Vision,3,current,all,3,0,0,0,0,49079.667,49079.667,28521
+current_weights,Songdo Vision,3,marked,1,2,0,2,2,0,49078,49082,28521
+current_weights,Songdo Vision,3,marked,9,1,0,0,0,0,49083,49083,28521
+current_weights,Songdo Vision,3,marked,all,3,0,2,2,0,49079.667,49082.333,28521
+current_weights,Songdo Vision,3,selected,1,2,0,0,0,0,49078,49078,28521
+current_weights,Songdo Vision,3,selected,9,1,0,0,0,0,49083,49083,28521
+current_weights,Songdo Vision,3,selected,all,3,0,0,0,0,49079.667,49079.667,28521
+current_weights,Songdo Vision,3,zoomed,1,2,0,0,0,0,49078,49079,28521
+current_weights,Songdo Vision,3,zoomed,9,1,0,0,0,0,49083,49081,28521
+current_weights,Songdo Vision,3,zoomed,all,3,0,0,0,0,49079.667,49079.667,28521
+current_weights,Songdo Vision,30,current,1,2,2,2,0,0,49084,49084,28521
+current_weights,Songdo Vision,30,current,all,2,2,2,0,0,49084,49084,28521
+current_weights,Songdo Vision,30,marked,1,2,2,1,0,1,49084,49080,28521
+current_weights,Songdo Vision,30,marked,all,2,2,1,0,1,49084,49080,28521
+current_weights,Songdo Vision,30,selected,1,2,2,1,0,1,49084,49080,28521
+current_weights,Songdo Vision,30,selected,all,2,2,1,0,1,49084,49080,28521
+current_weights,Songdo Vision,30,zoomed,1,2,2,2,0,0,49084,49083,28521
+current_weights,Songdo Vision,30,zoomed,all,2,2,2,0,0,49084,49083,28521
+current_weights,Songdo Vision,31,current,1,1,0,0,0,0,49083,49083,28521
+current_weights,Songdo Vision,31,current,all,1,0,0,0,0,49083,49083,28521
+current_weights,Songdo Vision,31,marked,1,1,0,0,0,0,49083,49073,28521
+current_weights,Songdo Vision,31,marked,all,1,0,0,0,0,49083,49073,28521
+current_weights,Songdo Vision,31,selected,1,1,0,1,1,0,49083,49083,28521
+current_weights,Songdo Vision,31,selected,all,1,0,1,1,0,49083,49083,28521
+current_weights,Songdo Vision,31,zoomed,1,1,0,0,0,0,49083,49079,28521
+current_weights,Songdo Vision,31,zoomed,all,1,0,0,0,0,49083,49079,28521
+current_weights,Songdo Vision,32,current,1,2,0,0,0,0,49075,49075,28521
+current_weights,Songdo Vision,32,current,all,2,0,0,0,0,49075,49075,28521
+current_weights,Songdo Vision,32,marked,1,2,0,1,1,0,49075,49078,28521
+current_weights,Songdo Vision,32,marked,all,2,0,1,1,0,49075,49078,28521
+current_weights,Songdo Vision,32,selected,1,2,0,0,0,0,49075,49075,28521
+current_weights,Songdo Vision,32,selected,all,2,0,0,0,0,49075,49075,28521
+current_weights,Songdo Vision,32,zoomed,1,2,0,0,0,0,49075,49078,28521
+current_weights,Songdo Vision,32,zoomed,all,2,0,0,0,0,49075,49078,28521
+current_weights,Songdo Vision,33,current,1,1,0,0,0,0,49075,49075,28521
+current_weights,Songdo Vision,33,current,all,1,0,0,0,0,49075,49075,28521
+current_weights,Songdo Vision,33,marked,1,1,0,0,0,0,49075,49073,28521
+current_weights,Songdo Vision,33,marked,all,1,0,0,0,0,49075,49073,28521
+current_weights,Songdo Vision,33,selected,1,1,0,0,0,0,49075,49075,28521
+current_weights,Songdo Vision,33,selected,all,1,0,0,0,0,49075,49075,28521
+current_weights,Songdo Vision,33,zoomed,1,1,0,1,1,0,49075,49073,28521
+current_weights,Songdo Vision,33,zoomed,all,1,0,1,1,0,49075,49073,28521
+current_weights,Songdo Vision,34,current,1,1,1,1,0,0,49081,49081,28521
+current_weights,Songdo Vision,34,current,all,1,1,1,0,0,49081,49081,28521
+current_weights,Songdo Vision,34,marked,1,1,1,0,0,1,49081,49073,28521
+current_weights,Songdo Vision,34,marked,all,1,1,0,0,1,49081,49073,28521
+current_weights,Songdo Vision,34,selected,1,1,1,1,0,0,49081,49081,28521
+current_weights,Songdo Vision,34,selected,all,1,1,1,0,0,49081,49081,28521
+current_weights,Songdo Vision,34,zoomed,1,1,1,0,0,1,49081,49073,28521
+current_weights,Songdo Vision,34,zoomed,all,1,1,0,0,1,49081,49073,28521
+current_weights,Songdo Vision,35,current,1,1,0,0,0,0,49073,49073,28521
+current_weights,Songdo Vision,35,current,all,1,0,0,0,0,49073,49073,28521
+current_weights,Songdo Vision,35,marked,1,1,0,0,0,0,49073,49079,28521
+current_weights,Songdo Vision,35,marked,all,1,0,0,0,0,49073,49079,28521
+current_weights,Songdo Vision,35,selected,1,1,0,0,0,0,49073,49073,28521
+current_weights,Songdo Vision,35,selected,all,1,0,0,0,0,49073,49073,28521
+current_weights,Songdo Vision,35,zoomed,1,1,0,0,0,0,49073,49079,28521
+current_weights,Songdo Vision,35,zoomed,all,1,0,0,0,0,49073,49079,28521
+current_weights,Songdo Vision,36,current,1,2,0,0,0,0,49075,49075,28521
+current_weights,Songdo Vision,36,current,all,2,0,0,0,0,49075,49075,28521
+current_weights,Songdo Vision,36,marked,1,2,0,2,2,0,49075,49081,28521
+current_weights,Songdo Vision,36,marked,all,2,0,2,2,0,49075,49081,28521
+current_weights,Songdo Vision,36,selected,1,2,0,0,0,0,49075,49075,28521
+current_weights,Songdo Vision,36,selected,all,2,0,0,0,0,49075,49075,28521
+current_weights,Songdo Vision,36,zoomed,1,2,0,1,1,0,49075,49078,28521
+current_weights,Songdo Vision,36,zoomed,all,2,0,1,1,0,49075,49078,28521
+current_weights,Songdo Vision,37,current,1,2,0,0,0,0,49076,49076,28521
+current_weights,Songdo Vision,37,current,all,2,0,0,0,0,49076,49076,28521
+current_weights,Songdo Vision,37,marked,1,2,0,2,2,0,49076,49080,28521
+current_weights,Songdo Vision,37,marked,all,2,0,2,2,0,49076,49080,28521
+current_weights,Songdo Vision,37,selected,1,2,0,1,1,0,49076,49076,28521
+current_weights,Songdo Vision,37,selected,all,2,0,1,1,0,49076,49076,28521
+current_weights,Songdo Vision,37,zoomed,1,2,0,0,0,0,49076,49072,28521
+current_weights,Songdo Vision,37,zoomed,all,2,0,0,0,0,49076,49072,28521
+current_weights,Songdo Vision,39,current,1,1,1,1,0,0,49085,49085,28521
+current_weights,Songdo Vision,39,current,9,1,0,0,0,0,49083,49083,28521
+current_weights,Songdo Vision,39,current,all,2,1,1,0,0,49084,49084,28521
+current_weights,Songdo Vision,39,marked,1,1,1,1,0,0,49085,49075,28521
+current_weights,Songdo Vision,39,marked,9,1,0,0,0,0,49083,49083,28521
+current_weights,Songdo Vision,39,marked,all,2,1,1,0,0,49084,49079,28521
+current_weights,Songdo Vision,39,selected,1,1,1,1,0,0,49085,49085,28521
+current_weights,Songdo Vision,39,selected,9,1,0,0,0,0,49083,49083,28521
+current_weights,Songdo Vision,39,selected,all,2,1,1,0,0,49084,49084,28521
+current_weights,Songdo Vision,39,zoomed,1,1,1,0,0,1,49085,49083,28521
+current_weights,Songdo Vision,39,zoomed,9,1,0,0,0,0,49083,49083,28521
+current_weights,Songdo Vision,39,zoomed,all,2,1,0,0,1,49084,49083,28521
+current_weights,Songdo Vision,4,current,9,1,0,0,0,0,49081,49081,28521
+current_weights,Songdo Vision,4,current,all,1,0,0,0,0,49081,49081,28521
+current_weights,Songdo Vision,4,marked,9,1,0,0,0,0,49081,49079,28521
+current_weights,Songdo Vision,4,marked,all,1,0,0,0,0,49081,49079,28521
+current_weights,Songdo Vision,4,selected,9,1,0,0,0,0,49081,49081,28521
+current_weights,Songdo Vision,4,selected,all,1,0,0,0,0,49081,49081,28521
+current_weights,Songdo Vision,4,zoomed,9,1,0,0,0,0,49081,49083,28521
+current_weights,Songdo Vision,4,zoomed,all,1,0,0,0,0,49081,49083,28521
+current_weights,Songdo Vision,40,current,1,1,1,1,0,0,49079,49079,28521
+current_weights,Songdo Vision,40,current,all,1,1,1,0,0,49079,49079,28521
+current_weights,Songdo Vision,40,marked,1,1,1,0,0,1,49079,49071,28521
+current_weights,Songdo Vision,40,marked,all,1,1,0,0,1,49079,49071,28521
+current_weights,Songdo Vision,40,selected,1,1,1,1,0,0,49079,49079,28521
+current_weights,Songdo Vision,40,selected,all,1,1,1,0,0,49079,49079,28521
+current_weights,Songdo Vision,40,zoomed,1,1,1,0,0,1,49079,49081,28521
+current_weights,Songdo Vision,40,zoomed,all,1,1,0,0,1,49079,49081,28521
+current_weights,Songdo Vision,41,current,1,1,1,1,0,0,49081,49081,28521
+current_weights,Songdo Vision,41,current,9,1,0,0,0,0,49081,49081,28521
+current_weights,Songdo Vision,41,current,all,2,1,1,0,0,49081,49081,28521
+current_weights,Songdo Vision,41,marked,1,1,1,1,0,0,49081,49083,28521
+current_weights,Songdo Vision,41,marked,9,1,0,0,0,0,49081,49083,28521
+current_weights,Songdo Vision,41,marked,all,2,1,1,0,0,49081,49083,28521
+current_weights,Songdo Vision,41,selected,1,1,1,0,0,1,49081,49075,28521
+current_weights,Songdo Vision,41,selected,9,1,0,0,0,0,49081,49081,28521
+current_weights,Songdo Vision,41,selected,all,2,1,0,0,1,49081,49078,28521
+current_weights,Songdo Vision,41,zoomed,1,1,1,0,0,1,49081,49075,28521
+current_weights,Songdo Vision,41,zoomed,9,1,0,1,1,0,49081,49073,28521
+current_weights,Songdo Vision,41,zoomed,all,2,1,1,1,1,49081,49074,28521
+current_weights,Songdo Vision,42,current,1,1,1,1,0,0,49081,49081,28521
+current_weights,Songdo Vision,42,current,9,1,0,0,0,0,49083,49083,28521
+current_weights,Songdo Vision,42,current,all,2,1,1,0,0,49082,49082,28521
+current_weights,Songdo Vision,42,marked,1,1,1,1,0,0,49081,49083,28521
+current_weights,Songdo Vision,42,marked,9,1,0,0,0,0,49083,49081,28521
+current_weights,Songdo Vision,42,marked,all,2,1,1,0,0,49082,49082,28521
+current_weights,Songdo Vision,42,selected,1,1,1,1,0,0,49081,49081,28521
+current_weights,Songdo Vision,42,selected,9,1,0,0,0,0,49083,49083,28521
+current_weights,Songdo Vision,42,selected,all,2,1,1,0,0,49082,49082,28521
+current_weights,Songdo Vision,42,zoomed,1,1,1,0,0,1,49081,49079,28521
+current_weights,Songdo Vision,42,zoomed,9,1,0,0,0,0,49083,49083,28521
+current_weights,Songdo Vision,42,zoomed,all,2,1,0,0,1,49082,49081,28521
+current_weights,Songdo Vision,43,current,1,2,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,43,current,9,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,43,current,all,3,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,43,marked,1,2,0,1,1,0,49079,49081,28521
+current_weights,Songdo Vision,43,marked,9,1,0,0,0,0,49079,49083,28521
+current_weights,Songdo Vision,43,marked,all,3,0,1,1,0,49079,49081.667,28521
+current_weights,Songdo Vision,43,selected,1,2,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,43,selected,9,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,43,selected,all,3,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,43,zoomed,1,2,0,0,0,0,49079,49077,28521
+current_weights,Songdo Vision,43,zoomed,9,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,43,zoomed,all,3,0,0,0,0,49079,49077.667,28521
+current_weights,Songdo Vision,44,current,1,1,1,1,0,0,49083,49083,28521
+current_weights,Songdo Vision,44,current,all,1,1,1,0,0,49083,49083,28521
+current_weights,Songdo Vision,44,marked,1,1,1,1,0,0,49083,49081,28521
+current_weights,Songdo Vision,44,marked,all,1,1,1,0,0,49083,49081,28521
+current_weights,Songdo Vision,44,selected,1,1,1,1,0,0,49083,49079,28521
+current_weights,Songdo Vision,44,selected,all,1,1,1,0,0,49083,49079,28521
+current_weights,Songdo Vision,44,zoomed,1,1,1,1,0,0,49083,49079,28521
+current_weights,Songdo Vision,44,zoomed,all,1,1,1,0,0,49083,49079,28521
+current_weights,Songdo Vision,46,current,9,1,0,0,0,0,49077,49077,28521
+current_weights,Songdo Vision,46,current,all,1,0,0,0,0,49077,49077,28521
+current_weights,Songdo Vision,46,marked,9,1,0,0,0,0,49077,49083,28521
+current_weights,Songdo Vision,46,marked,all,1,0,0,0,0,49077,49083,28521
+current_weights,Songdo Vision,46,selected,9,1,0,0,0,0,49077,49077,28521
+current_weights,Songdo Vision,46,selected,all,1,0,0,0,0,49077,49077,28521
+current_weights,Songdo Vision,46,zoomed,9,1,0,0,0,0,49077,49079,28521
+current_weights,Songdo Vision,46,zoomed,all,1,0,0,0,0,49077,49079,28521
+current_weights,Songdo Vision,47,current,1,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,47,current,9,1,0,0,0,0,49085,49085,28521
+current_weights,Songdo Vision,47,current,all,2,0,0,0,0,49082,49082,28521
+current_weights,Songdo Vision,47,marked,1,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,47,marked,9,1,0,0,0,0,49085,49083,28521
+current_weights,Songdo Vision,47,marked,all,2,0,0,0,0,49082,49081,28521
+current_weights,Songdo Vision,47,selected,1,1,0,1,1,0,49079,49081,28521
+current_weights,Songdo Vision,47,selected,9,1,0,1,1,0,49085,49077,28521
+current_weights,Songdo Vision,47,selected,all,2,0,2,2,0,49082,49079,28521
+current_weights,Songdo Vision,47,zoomed,1,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,47,zoomed,9,1,0,1,1,0,49085,49077,28521
+current_weights,Songdo Vision,47,zoomed,all,2,0,1,1,0,49082,49078,28521
+current_weights,Songdo Vision,48,current,1,2,0,0,0,0,49080,49080,28521
+current_weights,Songdo Vision,48,current,all,2,0,0,0,0,49080,49080,28521
+current_weights,Songdo Vision,48,marked,1,2,0,1,1,0,49080,49079,28521
+current_weights,Songdo Vision,48,marked,all,2,0,1,1,0,49080,49079,28521
+current_weights,Songdo Vision,48,selected,1,2,0,0,0,0,49080,49080,28521
+current_weights,Songdo Vision,48,selected,all,2,0,0,0,0,49080,49080,28521
+current_weights,Songdo Vision,48,zoomed,1,2,0,0,0,0,49080,49079,28521
+current_weights,Songdo Vision,48,zoomed,all,2,0,0,0,0,49080,49079,28521
+current_weights,Songdo Vision,49,current,9,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,49,current,all,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,49,marked,9,1,0,0,0,0,49079,49083,28521
+current_weights,Songdo Vision,49,marked,all,1,0,0,0,0,49079,49083,28521
+current_weights,Songdo Vision,49,selected,9,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,49,selected,all,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,49,zoomed,9,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,49,zoomed,all,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,50,current,1,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,50,current,all,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,50,marked,1,1,0,1,1,0,49079,49081,28521
+current_weights,Songdo Vision,50,marked,all,1,0,1,1,0,49079,49081,28521
+current_weights,Songdo Vision,50,selected,1,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,50,selected,all,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision,50,zoomed,1,1,0,0,0,0,49079,49077,28521
+current_weights,Songdo Vision,50,zoomed,all,1,0,0,0,0,49079,49077,28521
+current_weights,Songdo Vision,51,current,1,2,0,0,0,0,49077,49077,28521
+current_weights,Songdo Vision,51,current,all,2,0,0,0,0,49077,49077,28521
+current_weights,Songdo Vision,51,marked,1,2,0,1,1,0,49077,49080,28521
+current_weights,Songdo Vision,51,marked,all,2,0,1,1,0,49077,49080,28521
+current_weights,Songdo Vision,51,selected,1,2,0,0,0,0,49077,49081,28521
+current_weights,Songdo Vision,51,selected,all,2,0,0,0,0,49077,49081,28521
+current_weights,Songdo Vision,51,zoomed,1,2,0,1,1,0,49077,49081,28521
+current_weights,Songdo Vision,51,zoomed,all,2,0,1,1,0,49077,49081,28521
+current_weights,Songdo Vision,53,current,1,1,0,0,0,0,49077,49077,28521
+current_weights,Songdo Vision,53,current,9,2,1,1,0,0,49079,49079,28521
+current_weights,Songdo Vision,53,current,all,3,1,1,0,0,49078.333,49078.333,28521
+current_weights,Songdo Vision,53,marked,1,1,0,1,1,0,49077,49077,28521
+current_weights,Songdo Vision,53,marked,9,2,1,0,0,1,49079,49080,28521
+current_weights,Songdo Vision,53,marked,all,3,1,1,1,1,49078.333,49079,28521
+current_weights,Songdo Vision,53,selected,1,1,0,0,0,0,49077,49077,28521
+current_weights,Songdo Vision,53,selected,9,2,1,1,0,0,49079,49080,28521
+current_weights,Songdo Vision,53,selected,all,3,1,1,0,0,49078.333,49079,28521
+current_weights,Songdo Vision,53,zoomed,1,1,0,0,0,0,49077,49077,28521
+current_weights,Songdo Vision,53,zoomed,9,2,1,0,0,1,49079,49081,28521
+current_weights,Songdo Vision,53,zoomed,all,3,1,0,0,1,49078.333,49079.667,28521
+current_weights,Songdo Vision,6,current,1,1,1,1,0,0,49081,49081,28521
+current_weights,Songdo Vision,6,current,all,1,1,1,0,0,49081,49081,28521
+current_weights,Songdo Vision,6,marked,1,1,1,0,0,1,49081,49083,28521
+current_weights,Songdo Vision,6,marked,all,1,1,0,0,1,49081,49083,28521
+current_weights,Songdo Vision,6,selected,1,1,1,1,0,0,49081,49081,28521
+current_weights,Songdo Vision,6,selected,all,1,1,1,0,0,49081,49081,28521
+current_weights,Songdo Vision,6,zoomed,1,1,1,0,0,1,49081,49075,28521
+current_weights,Songdo Vision,6,zoomed,all,1,1,0,0,1,49081,49075,28521
+current_weights,Songdo Vision,7,current,1,2,1,1,0,0,49082,49082,28521
+current_weights,Songdo Vision,7,current,all,2,1,1,0,0,49082,49082,28521
+current_weights,Songdo Vision,7,marked,1,2,1,2,1,0,49082,49083,28521
+current_weights,Songdo Vision,7,marked,all,2,1,2,1,0,49082,49083,28521
+current_weights,Songdo Vision,7,selected,1,2,1,1,0,0,49082,49082,28521
+current_weights,Songdo Vision,7,selected,all,2,1,1,0,0,49082,49082,28521
+current_weights,Songdo Vision,7,zoomed,1,2,1,1,1,1,49082,49079,28521
+current_weights,Songdo Vision,7,zoomed,all,2,1,1,1,1,49082,49079,28521
+current_weights,Songdo Vision,8,current,1,2,1,1,0,0,49082,49082,28521
+current_weights,Songdo Vision,8,current,9,1,1,1,0,0,49075,49075,28521
+current_weights,Songdo Vision,8,current,all,3,2,2,0,0,49079.667,49079.667,28521
+current_weights,Songdo Vision,8,marked,1,2,1,2,1,0,49082,49081,28521
+current_weights,Songdo Vision,8,marked,9,1,1,0,0,1,49075,49079,28521
+current_weights,Songdo Vision,8,marked,all,3,2,2,1,1,49079.667,49080.333,28521
+current_weights,Songdo Vision,8,selected,1,2,1,1,0,0,49082,49082,28521
+current_weights,Songdo Vision,8,selected,9,1,1,0,0,1,49075,49083,28521
+current_weights,Songdo Vision,8,selected,all,3,2,1,0,1,49079.667,49082.333,28521
+current_weights,Songdo Vision,8,zoomed,1,2,1,1,0,0,49082,49081,28521
+current_weights,Songdo Vision,8,zoomed,9,1,1,0,0,1,49075,49081,28521
+current_weights,Songdo Vision,8,zoomed,all,3,2,1,0,1,49079.667,49081,28521
+current_weights,Songdo Vision,9,current,1,3,1,1,0,0,49083.667,49083.667,28521
+current_weights,Songdo Vision,9,current,all,3,1,1,0,0,49083.667,49083.667,28521
+current_weights,Songdo Vision,9,marked,1,3,1,1,0,0,49083.667,49083.667,28521
+current_weights,Songdo Vision,9,marked,all,3,1,1,0,0,49083.667,49083.667,28521
+current_weights,Songdo Vision,9,selected,1,3,1,1,0,0,49083.667,49083.667,28521
+current_weights,Songdo Vision,9,selected,all,3,1,1,0,0,49083.667,49083.667,28521
+current_weights,Songdo Vision,9,zoomed,1,3,1,0,0,1,49083.667,49079,28521
+current_weights,Songdo Vision,9,zoomed,all,3,1,0,0,1,49083.667,49079,28521
+current_weights,Songdo Vision,all,current,1,65,17,17,0,0,49078.846,49078.846,28521
+current_weights,Songdo Vision,all,current,9,21,2,2,0,0,49080.429,49080.429,28521
+current_weights,Songdo Vision,all,current,all,86,19,19,0,0,49079.233,49079.233,28521
+current_weights,Songdo Vision,all,marked,1,65,17,40,28,5,49078.846,49079.585,28521
+current_weights,Songdo Vision,all,marked,9,21,2,1,1,2,49080.429,49080.714,28521
+current_weights,Songdo Vision,all,marked,all,86,19,41,29,7,49079.233,49079.86,28521
+current_weights,Songdo Vision,all,selected,1,65,17,21,8,4,49078.846,49078.969,28521
+current_weights,Songdo Vision,all,selected,9,21,2,2,1,1,49080.429,49080.619,28521
+current_weights,Songdo Vision,all,selected,all,86,19,23,9,5,49079.233,49079.372,28521
+current_weights,Songdo Vision,all,zoomed,1,65,17,14,7,10,49078.846,49078.292,28521
+current_weights,Songdo Vision,all,zoomed,9,21,2,3,3,2,49080.429,49079.857,28521
+current_weights,Songdo Vision,all,zoomed,all,86,19,17,10,12,49079.233,49078.674,28521
+current_weights,Songdo Vision,bird,current,1,65,17,17,0,0,49078.846,49078.846,28521
+current_weights,Songdo Vision,bird,current,9,21,2,2,0,0,49080.429,49080.429,28521
+current_weights,Songdo Vision,bird,current,all,86,19,19,0,0,49079.233,49079.233,28521
+current_weights,Songdo Vision,bird,marked,1,65,17,40,28,5,49078.846,49079.585,28521
+current_weights,Songdo Vision,bird,marked,9,21,2,1,1,2,49080.429,49080.714,28521
+current_weights,Songdo Vision,bird,marked,all,86,19,41,29,7,49079.233,49079.86,28521
+current_weights,Songdo Vision,bird,selected,1,65,17,21,8,4,49078.846,49078.969,28521
+current_weights,Songdo Vision,bird,selected,9,21,2,2,1,1,49080.429,49080.619,28521
+current_weights,Songdo Vision,bird,selected,all,86,19,23,9,5,49079.233,49079.372,28521
+current_weights,Songdo Vision,bird,zoomed,1,65,17,14,7,10,49078.846,49078.292,28521
+current_weights,Songdo Vision,bird,zoomed,9,21,2,3,3,2,49080.429,49079.857,28521
+current_weights,Songdo Vision,bird,zoomed,all,86,19,17,10,12,49079.233,49078.674,28521
+current_weights,Songdo Vision truck crops,0,current,9,3,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision truck crops,0,current,all,3,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision truck crops,0,marked,9,3,0,0,0,0,49079,49078.333,28521
+current_weights,Songdo Vision truck crops,0,marked,all,3,0,0,0,0,49079,49078.333,28521
+current_weights,Songdo Vision truck crops,0,selected,9,3,0,0,0,0,49079,49081.667,28521
+current_weights,Songdo Vision truck crops,0,selected,all,3,0,0,0,0,49079,49081.667,28521
+current_weights,Songdo Vision truck crops,0,zoomed,9,3,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision truck crops,0,zoomed,all,3,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision truck crops,1,current,9,3,0,0,0,0,49079.667,49079.667,28521
+current_weights,Songdo Vision truck crops,1,current,all,3,0,0,0,0,49079.667,49079.667,28521
+current_weights,Songdo Vision truck crops,1,marked,9,3,0,0,0,0,49079.667,49081,28521
+current_weights,Songdo Vision truck crops,1,marked,all,3,0,0,0,0,49079.667,49081,28521
+current_weights,Songdo Vision truck crops,1,selected,9,3,0,0,0,0,49079.667,49080.333,28521
+current_weights,Songdo Vision truck crops,1,selected,all,3,0,0,0,0,49079.667,49080.333,28521
+current_weights,Songdo Vision truck crops,1,zoomed,9,3,0,0,0,0,49079.667,49079,28521
+current_weights,Songdo Vision truck crops,1,zoomed,all,3,0,0,0,0,49079.667,49079,28521
+current_weights,Songdo Vision truck crops,12,current,9,2,2,2,0,0,49075,49075,28521
+current_weights,Songdo Vision truck crops,12,current,all,2,2,2,0,0,49075,49075,28521
+current_weights,Songdo Vision truck crops,12,marked,9,2,2,2,0,0,49075,49075,28521
+current_weights,Songdo Vision truck crops,12,marked,all,2,2,2,0,0,49075,49075,28521
+current_weights,Songdo Vision truck crops,12,selected,9,2,2,2,0,0,49075,49075,28521
+current_weights,Songdo Vision truck crops,12,selected,all,2,2,2,0,0,49075,49075,28521
+current_weights,Songdo Vision truck crops,12,zoomed,9,2,2,0,0,2,49075,49082,28521
+current_weights,Songdo Vision truck crops,12,zoomed,all,2,2,0,0,2,49075,49082,28521
+current_weights,Songdo Vision truck crops,14,current,9,1,1,1,0,0,49073,49073,28521
+current_weights,Songdo Vision truck crops,14,current,all,1,1,1,0,0,49073,49073,28521
+current_weights,Songdo Vision truck crops,14,marked,9,1,1,0,0,1,49073,49079,28521
+current_weights,Songdo Vision truck crops,14,marked,all,1,1,0,0,1,49073,49079,28521
+current_weights,Songdo Vision truck crops,14,selected,9,1,1,1,0,0,49073,49073,28521
+current_weights,Songdo Vision truck crops,14,selected,all,1,1,1,0,0,49073,49073,28521
+current_weights,Songdo Vision truck crops,14,zoomed,9,1,1,0,0,1,49073,49079,28521
+current_weights,Songdo Vision truck crops,14,zoomed,all,1,1,0,0,1,49073,49079,28521
+current_weights,Songdo Vision truck crops,15,current,9,1,0,0,0,0,49083,49083,28521
+current_weights,Songdo Vision truck crops,15,current,all,1,0,0,0,0,49083,49083,28521
+current_weights,Songdo Vision truck crops,15,marked,9,1,0,0,0,0,49083,49085,28521
+current_weights,Songdo Vision truck crops,15,marked,all,1,0,0,0,0,49083,49085,28521
+current_weights,Songdo Vision truck crops,15,selected,9,1,0,0,0,0,49083,49083,28521
+current_weights,Songdo Vision truck crops,15,selected,all,1,0,0,0,0,49083,49083,28521
+current_weights,Songdo Vision truck crops,15,zoomed,9,1,0,0,0,0,49083,49081,28521
+current_weights,Songdo Vision truck crops,15,zoomed,all,1,0,0,0,0,49083,49081,28521
+current_weights,Songdo Vision truck crops,16,current,9,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision truck crops,16,current,all,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision truck crops,16,marked,9,1,0,1,1,0,49079,49075,28521
+current_weights,Songdo Vision truck crops,16,marked,all,1,0,1,1,0,49079,49075,28521
+current_weights,Songdo Vision truck crops,16,selected,9,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision truck crops,16,selected,all,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision truck crops,16,zoomed,9,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision truck crops,16,zoomed,all,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision truck crops,17,current,9,1,0,0,0,0,49073,49073,28521
+current_weights,Songdo Vision truck crops,17,current,all,1,0,0,0,0,49073,49073,28521
+current_weights,Songdo Vision truck crops,17,marked,9,1,0,1,1,0,49073,49073,28521
+current_weights,Songdo Vision truck crops,17,marked,all,1,0,1,1,0,49073,49073,28521
+current_weights,Songdo Vision truck crops,17,selected,9,1,0,0,0,0,49073,49073,28521
+current_weights,Songdo Vision truck crops,17,selected,all,1,0,0,0,0,49073,49073,28521
+current_weights,Songdo Vision truck crops,17,zoomed,9,1,0,1,1,0,49073,49075,28521
+current_weights,Songdo Vision truck crops,17,zoomed,all,1,0,1,1,0,49073,49075,28521
+current_weights,Songdo Vision truck crops,18,current,9,2,1,1,0,0,49074,49074,28521
+current_weights,Songdo Vision truck crops,18,current,all,2,1,1,0,0,49074,49074,28521
+current_weights,Songdo Vision truck crops,18,marked,9,2,1,1,0,0,49074,49076,28521
+current_weights,Songdo Vision truck crops,18,marked,all,2,1,1,0,0,49074,49076,28521
+current_weights,Songdo Vision truck crops,18,selected,9,2,1,0,0,1,49074,49079,28521
+current_weights,Songdo Vision truck crops,18,selected,all,2,1,0,0,1,49074,49079,28521
+current_weights,Songdo Vision truck crops,18,zoomed,9,2,1,0,0,1,49074,49082,28521
+current_weights,Songdo Vision truck crops,18,zoomed,all,2,1,0,0,1,49074,49082,28521
+current_weights,Songdo Vision truck crops,19,current,9,4,2,2,0,0,49075,49075,28521
+current_weights,Songdo Vision truck crops,19,current,all,4,2,2,0,0,49075,49075,28521
+current_weights,Songdo Vision truck crops,19,marked,9,4,2,2,1,1,49075,49076,28521
+current_weights,Songdo Vision truck crops,19,marked,all,4,2,2,1,1,49075,49076,28521
+current_weights,Songdo Vision truck crops,19,selected,9,4,2,2,0,0,49075,49075,28521
+current_weights,Songdo Vision truck crops,19,selected,all,4,2,2,0,0,49075,49075,28521
+current_weights,Songdo Vision truck crops,19,zoomed,9,4,2,1,0,1,49075,49078,28521
+current_weights,Songdo Vision truck crops,19,zoomed,all,4,2,1,0,1,49075,49078,28521
+current_weights,Songdo Vision truck crops,2,current,9,1,0,0,0,0,49081,49081,28521
+current_weights,Songdo Vision truck crops,2,current,all,1,0,0,0,0,49081,49081,28521
+current_weights,Songdo Vision truck crops,2,marked,9,1,0,0,0,0,49081,49081,28521
+current_weights,Songdo Vision truck crops,2,marked,all,1,0,0,0,0,49081,49081,28521
+current_weights,Songdo Vision truck crops,2,selected,9,1,0,0,0,0,49081,49081,28521
+current_weights,Songdo Vision truck crops,2,selected,all,1,0,0,0,0,49081,49081,28521
+current_weights,Songdo Vision truck crops,2,zoomed,9,1,0,0,0,0,49081,49083,28521
+current_weights,Songdo Vision truck crops,2,zoomed,all,1,0,0,0,0,49081,49083,28521
+current_weights,Songdo Vision truck crops,20,current,9,1,0,0,0,0,49077,49077,28521
+current_weights,Songdo Vision truck crops,20,current,all,1,0,0,0,0,49077,49077,28521
+current_weights,Songdo Vision truck crops,20,marked,9,1,0,1,1,0,49077,49071,28521
+current_weights,Songdo Vision truck crops,20,marked,all,1,0,1,1,0,49077,49071,28521
+current_weights,Songdo Vision truck crops,20,selected,9,1,0,0,0,0,49077,49077,28521
+current_weights,Songdo Vision truck crops,20,selected,all,1,0,0,0,0,49077,49077,28521
+current_weights,Songdo Vision truck crops,20,zoomed,9,1,0,0,0,0,49077,49081,28521
+current_weights,Songdo Vision truck crops,20,zoomed,all,1,0,0,0,0,49077,49081,28521
+current_weights,Songdo Vision truck crops,22,current,9,1,0,0,0,0,49085,49085,28521
+current_weights,Songdo Vision truck crops,22,current,all,1,0,0,0,0,49085,49085,28521
+current_weights,Songdo Vision truck crops,22,marked,9,1,0,0,0,0,49085,49083,28521
+current_weights,Songdo Vision truck crops,22,marked,all,1,0,0,0,0,49085,49083,28521
+current_weights,Songdo Vision truck crops,22,selected,9,1,0,0,0,0,49085,49081,28521
+current_weights,Songdo Vision truck crops,22,selected,all,1,0,0,0,0,49085,49081,28521
+current_weights,Songdo Vision truck crops,22,zoomed,9,1,0,0,0,0,49085,49081,28521
+current_weights,Songdo Vision truck crops,22,zoomed,all,1,0,0,0,0,49085,49081,28521
+current_weights,Songdo Vision truck crops,24,current,9,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision truck crops,24,current,all,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision truck crops,24,marked,9,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision truck crops,24,marked,all,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision truck crops,24,selected,9,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision truck crops,24,selected,all,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision truck crops,24,zoomed,9,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision truck crops,24,zoomed,all,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision truck crops,25,current,9,3,1,1,0,0,49079,49079,28521
+current_weights,Songdo Vision truck crops,25,current,all,3,1,1,0,0,49079,49079,28521
+current_weights,Songdo Vision truck crops,25,marked,9,3,1,0,0,1,49079,49080.333,28521
+current_weights,Songdo Vision truck crops,25,marked,all,3,1,0,0,1,49079,49080.333,28521
+current_weights,Songdo Vision truck crops,25,selected,9,3,1,1,0,0,49079,49079,28521
+current_weights,Songdo Vision truck crops,25,selected,all,3,1,1,0,0,49079,49079,28521
+current_weights,Songdo Vision truck crops,25,zoomed,9,3,1,0,0,1,49079,49079.667,28521
+current_weights,Songdo Vision truck crops,25,zoomed,all,3,1,0,0,1,49079,49079.667,28521
+current_weights,Songdo Vision truck crops,27,current,9,2,0,0,0,0,49080,49080,28521
+current_weights,Songdo Vision truck crops,27,current,all,2,0,0,0,0,49080,49080,28521
+current_weights,Songdo Vision truck crops,27,marked,9,2,0,0,0,0,49080,49079,28521
+current_weights,Songdo Vision truck crops,27,marked,all,2,0,0,0,0,49080,49079,28521
+current_weights,Songdo Vision truck crops,27,selected,9,2,0,0,0,0,49080,49081,28521
+current_weights,Songdo Vision truck crops,27,selected,all,2,0,0,0,0,49080,49081,28521
+current_weights,Songdo Vision truck crops,27,zoomed,9,2,0,0,0,0,49080,49082,28521
+current_weights,Songdo Vision truck crops,27,zoomed,all,2,0,0,0,0,49080,49082,28521
+current_weights,Songdo Vision truck crops,30,current,9,1,1,1,0,0,49073,49073,28521
+current_weights,Songdo Vision truck crops,30,current,all,1,1,1,0,0,49073,49073,28521
+current_weights,Songdo Vision truck crops,30,marked,9,1,1,0,0,1,49073,49081,28521
+current_weights,Songdo Vision truck crops,30,marked,all,1,1,0,0,1,49073,49081,28521
+current_weights,Songdo Vision truck crops,30,selected,9,1,1,1,0,0,49073,49073,28521
+current_weights,Songdo Vision truck crops,30,selected,all,1,1,1,0,0,49073,49073,28521
+current_weights,Songdo Vision truck crops,30,zoomed,9,1,1,1,0,0,49073,49073,28521
+current_weights,Songdo Vision truck crops,30,zoomed,all,1,1,1,0,0,49073,49073,28521
+current_weights,Songdo Vision truck crops,31,current,9,3,0,0,0,0,49083,49083,28521
+current_weights,Songdo Vision truck crops,31,current,all,3,0,0,0,0,49083,49083,28521
+current_weights,Songdo Vision truck crops,31,marked,9,3,0,0,0,0,49083,49081.667,28521
+current_weights,Songdo Vision truck crops,31,marked,all,3,0,0,0,0,49083,49081.667,28521
+current_weights,Songdo Vision truck crops,31,selected,9,3,0,2,2,0,49083,49075.667,28521
+current_weights,Songdo Vision truck crops,31,selected,all,3,0,2,2,0,49083,49075.667,28521
+current_weights,Songdo Vision truck crops,31,zoomed,9,3,0,1,1,0,49083,49079,28521
+current_weights,Songdo Vision truck crops,31,zoomed,all,3,0,1,1,0,49083,49079,28521
+current_weights,Songdo Vision truck crops,34,current,9,3,0,0,0,0,49079.667,49079.667,28521
+current_weights,Songdo Vision truck crops,34,current,all,3,0,0,0,0,49079.667,49079.667,28521
+current_weights,Songdo Vision truck crops,34,marked,9,3,0,1,1,0,49079.667,49076.333,28521
+current_weights,Songdo Vision truck crops,34,marked,all,3,0,1,1,0,49079.667,49076.333,28521
+current_weights,Songdo Vision truck crops,34,selected,9,3,0,0,0,0,49079.667,49079.667,28521
+current_weights,Songdo Vision truck crops,34,selected,all,3,0,0,0,0,49079.667,49079.667,28521
+current_weights,Songdo Vision truck crops,34,zoomed,9,3,0,0,0,0,49079.667,49079,28521
+current_weights,Songdo Vision truck crops,34,zoomed,all,3,0,0,0,0,49079.667,49079,28521
+current_weights,Songdo Vision truck crops,35,current,9,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision truck crops,35,current,all,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision truck crops,35,marked,9,1,0,0,0,0,49079,49075,28521
+current_weights,Songdo Vision truck crops,35,marked,all,1,0,0,0,0,49079,49075,28521
+current_weights,Songdo Vision truck crops,35,selected,9,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision truck crops,35,selected,all,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision truck crops,35,zoomed,9,1,0,0,0,0,49079,49081,28521
+current_weights,Songdo Vision truck crops,35,zoomed,all,1,0,0,0,0,49079,49081,28521
+current_weights,Songdo Vision truck crops,37,current,9,1,1,1,0,0,49075,49075,28521
+current_weights,Songdo Vision truck crops,37,current,all,1,1,1,0,0,49075,49075,28521
+current_weights,Songdo Vision truck crops,37,marked,9,1,1,0,0,1,49075,49081,28521
+current_weights,Songdo Vision truck crops,37,marked,all,1,1,0,0,1,49075,49081,28521
+current_weights,Songdo Vision truck crops,37,selected,9,1,1,1,0,0,49075,49075,28521
+current_weights,Songdo Vision truck crops,37,selected,all,1,1,1,0,0,49075,49075,28521
+current_weights,Songdo Vision truck crops,37,zoomed,9,1,1,1,0,0,49075,49071,28521
+current_weights,Songdo Vision truck crops,37,zoomed,all,1,1,1,0,0,49075,49071,28521
+current_weights,Songdo Vision truck crops,38,current,9,3,1,1,0,0,49078.333,49078.333,28521
+current_weights,Songdo Vision truck crops,38,current,all,3,1,1,0,0,49078.333,49078.333,28521
+current_weights,Songdo Vision truck crops,38,marked,9,3,1,1,1,1,49078.333,49079.667,28521
+current_weights,Songdo Vision truck crops,38,marked,all,3,1,1,1,1,49078.333,49079.667,28521
+current_weights,Songdo Vision truck crops,38,selected,9,3,1,0,0,1,49078.333,49083,28521
+current_weights,Songdo Vision truck crops,38,selected,all,3,1,0,0,1,49078.333,49083,28521
+current_weights,Songdo Vision truck crops,38,zoomed,9,3,1,0,0,1,49078.333,49079.667,28521
+current_weights,Songdo Vision truck crops,38,zoomed,all,3,1,0,0,1,49078.333,49079.667,28521
+current_weights,Songdo Vision truck crops,39,current,9,1,1,1,0,0,49071,49071,28521
+current_weights,Songdo Vision truck crops,39,current,all,1,1,1,0,0,49071,49071,28521
+current_weights,Songdo Vision truck crops,39,marked,9,1,1,0,0,1,49071,49081,28521
+current_weights,Songdo Vision truck crops,39,marked,all,1,1,0,0,1,49071,49081,28521
+current_weights,Songdo Vision truck crops,39,selected,9,1,1,1,0,0,49071,49071,28521
+current_weights,Songdo Vision truck crops,39,selected,all,1,1,1,0,0,49071,49071,28521
+current_weights,Songdo Vision truck crops,39,zoomed,9,1,1,0,0,1,49071,49077,28521
+current_weights,Songdo Vision truck crops,39,zoomed,all,1,1,0,0,1,49071,49077,28521
+current_weights,Songdo Vision truck crops,4,current,9,3,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision truck crops,4,current,all,3,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision truck crops,4,marked,9,3,0,1,1,0,49079,49076.333,28521
+current_weights,Songdo Vision truck crops,4,marked,all,3,0,1,1,0,49079,49076.333,28521
+current_weights,Songdo Vision truck crops,4,selected,9,3,0,0,0,0,49079,49080.333,28521
+current_weights,Songdo Vision truck crops,4,selected,all,3,0,0,0,0,49079,49080.333,28521
+current_weights,Songdo Vision truck crops,4,zoomed,9,3,0,0,0,0,49079,49078.333,28521
+current_weights,Songdo Vision truck crops,4,zoomed,all,3,0,0,0,0,49079,49078.333,28521
+current_weights,Songdo Vision truck crops,40,current,9,1,0,0,0,0,49083,49083,28521
+current_weights,Songdo Vision truck crops,40,current,all,1,0,0,0,0,49083,49083,28521
+current_weights,Songdo Vision truck crops,40,marked,9,1,0,0,0,0,49083,49083,28521
+current_weights,Songdo Vision truck crops,40,marked,all,1,0,0,0,0,49083,49083,28521
+current_weights,Songdo Vision truck crops,40,selected,9,1,0,0,0,0,49083,49083,28521
+current_weights,Songdo Vision truck crops,40,selected,all,1,0,0,0,0,49083,49083,28521
+current_weights,Songdo Vision truck crops,40,zoomed,9,1,0,0,0,0,49083,49083,28521
+current_weights,Songdo Vision truck crops,40,zoomed,all,1,0,0,0,0,49083,49083,28521
+current_weights,Songdo Vision truck crops,41,current,9,1,1,1,0,0,49073,49073,28521
+current_weights,Songdo Vision truck crops,41,current,all,1,1,1,0,0,49073,49073,28521
+current_weights,Songdo Vision truck crops,41,marked,9,1,1,0,0,1,49073,49079,28521
+current_weights,Songdo Vision truck crops,41,marked,all,1,1,0,0,1,49073,49079,28521
+current_weights,Songdo Vision truck crops,41,selected,9,1,1,0,0,1,49073,49083,28521
+current_weights,Songdo Vision truck crops,41,selected,all,1,1,0,0,1,49073,49083,28521
+current_weights,Songdo Vision truck crops,41,zoomed,9,1,1,0,0,1,49073,49079,28521
+current_weights,Songdo Vision truck crops,41,zoomed,all,1,1,0,0,1,49073,49079,28521
+current_weights,Songdo Vision truck crops,42,current,9,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision truck crops,42,current,all,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision truck crops,42,marked,9,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision truck crops,42,marked,all,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision truck crops,42,selected,9,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision truck crops,42,selected,all,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision truck crops,42,zoomed,9,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision truck crops,42,zoomed,all,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision truck crops,43,current,9,1,0,0,0,0,49075,49075,28521
+current_weights,Songdo Vision truck crops,43,current,all,1,0,0,0,0,49075,49075,28521
+current_weights,Songdo Vision truck crops,43,marked,9,1,0,0,0,0,49075,49077,28521
+current_weights,Songdo Vision truck crops,43,marked,all,1,0,0,0,0,49075,49077,28521
+current_weights,Songdo Vision truck crops,43,selected,9,1,0,0,0,0,49075,49081,28521
+current_weights,Songdo Vision truck crops,43,selected,all,1,0,0,0,0,49075,49081,28521
+current_weights,Songdo Vision truck crops,43,zoomed,9,1,0,0,0,0,49075,49077,28521
+current_weights,Songdo Vision truck crops,43,zoomed,all,1,0,0,0,0,49075,49077,28521
+current_weights,Songdo Vision truck crops,44,current,9,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision truck crops,44,current,all,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision truck crops,44,marked,9,1,0,0,0,0,49079,49083,28521
+current_weights,Songdo Vision truck crops,44,marked,all,1,0,0,0,0,49079,49083,28521
+current_weights,Songdo Vision truck crops,44,selected,9,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision truck crops,44,selected,all,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision truck crops,44,zoomed,9,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision truck crops,44,zoomed,all,1,0,0,0,0,49079,49079,28521
+current_weights,Songdo Vision truck crops,48,current,9,1,0,0,0,0,49081,49081,28521
+current_weights,Songdo Vision truck crops,48,current,all,1,0,0,0,0,49081,49081,28521
+current_weights,Songdo Vision truck crops,48,marked,9,1,0,0,0,0,49081,49077,28521
+current_weights,Songdo Vision truck crops,48,marked,all,1,0,0,0,0,49081,49077,28521
+current_weights,Songdo Vision truck crops,48,selected,9,1,0,1,1,0,49081,49075,28521
+current_weights,Songdo Vision truck crops,48,selected,all,1,0,1,1,0,49081,49075,28521
+current_weights,Songdo Vision truck crops,48,zoomed,9,1,0,1,1,0,49081,49073,28521
+current_weights,Songdo Vision truck crops,48,zoomed,all,1,0,1,1,0,49081,49073,28521
+current_weights,Songdo Vision truck crops,49,current,9,3,1,1,0,0,49080.333,49080.333,28521
+current_weights,Songdo Vision truck crops,49,current,all,3,1,1,0,0,49080.333,49080.333,28521
+current_weights,Songdo Vision truck crops,49,marked,9,3,1,1,0,0,49080.333,49079,28521
+current_weights,Songdo Vision truck crops,49,marked,all,3,1,1,0,0,49080.333,49079,28521
+current_weights,Songdo Vision truck crops,49,selected,9,3,1,0,0,1,49080.333,49081,28521
+current_weights,Songdo Vision truck crops,49,selected,all,3,1,0,0,1,49080.333,49081,28521
+current_weights,Songdo Vision truck crops,49,zoomed,9,3,1,0,0,1,49080.333,49080.333,28521
+current_weights,Songdo Vision truck crops,49,zoomed,all,3,1,0,0,1,49080.333,49080.333,28521
+current_weights,Songdo Vision truck crops,5,current,9,1,0,0,0,0,49083,49083,28521
+current_weights,Songdo Vision truck crops,5,current,all,1,0,0,0,0,49083,49083,28521
+current_weights,Songdo Vision truck crops,5,marked,9,1,0,0,0,0,49083,49083,28521
+current_weights,Songdo Vision truck crops,5,marked,all,1,0,0,0,0,49083,49083,28521
+current_weights,Songdo Vision truck crops,5,selected,9,1,0,0,0,0,49083,49083,28521
+current_weights,Songdo Vision truck crops,5,selected,all,1,0,0,0,0,49083,49083,28521
+current_weights,Songdo Vision truck crops,5,zoomed,9,1,0,0,0,0,49083,49083,28521
+current_weights,Songdo Vision truck crops,5,zoomed,all,1,0,0,0,0,49083,49083,28521
+current_weights,Songdo Vision truck crops,50,current,9,2,0,0,0,0,49081,49081,28521
+current_weights,Songdo Vision truck crops,50,current,all,2,0,0,0,0,49081,49081,28521
+current_weights,Songdo Vision truck crops,50,marked,9,2,0,0,0,0,49081,49078,28521
+current_weights,Songdo Vision truck crops,50,marked,all,2,0,0,0,0,49081,49078,28521
+current_weights,Songdo Vision truck crops,50,selected,9,2,0,1,1,0,49081,49076,28521
+current_weights,Songdo Vision truck crops,50,selected,all,2,0,1,1,0,49081,49076,28521
+current_weights,Songdo Vision truck crops,50,zoomed,9,2,0,1,1,0,49081,49076,28521
+current_weights,Songdo Vision truck crops,50,zoomed,all,2,0,1,1,0,49081,49076,28521
+current_weights,Songdo Vision truck crops,51,current,9,2,1,1,0,0,49074,49074,28521
+current_weights,Songdo Vision truck crops,51,current,all,2,1,1,0,0,49074,49074,28521
+current_weights,Songdo Vision truck crops,51,marked,9,2,1,1,0,0,49074,49071,28521
+current_weights,Songdo Vision truck crops,51,marked,all,2,1,1,0,0,49074,49071,28521
+current_weights,Songdo Vision truck crops,51,selected,9,2,1,0,0,1,49074,49080,28521
+current_weights,Songdo Vision truck crops,51,selected,all,2,1,0,0,1,49074,49080,28521
+current_weights,Songdo Vision truck crops,51,zoomed,9,2,1,0,0,1,49074,49078,28521
+current_weights,Songdo Vision truck crops,51,zoomed,all,2,1,0,0,1,49074,49078,28521
+current_weights,Songdo Vision truck crops,52,current,9,3,1,1,0,0,49079.667,49079.667,28521
+current_weights,Songdo Vision truck crops,52,current,all,3,1,1,0,0,49079.667,49079.667,28521
+current_weights,Songdo Vision truck crops,52,marked,9,3,1,0,0,1,49079.667,49081.667,28521
+current_weights,Songdo Vision truck crops,52,marked,all,3,1,0,0,1,49079.667,49081.667,28521
+current_weights,Songdo Vision truck crops,52,selected,9,3,1,1,0,0,49079.667,49079.667,28521
+current_weights,Songdo Vision truck crops,52,selected,all,3,1,1,0,0,49079.667,49079.667,28521
+current_weights,Songdo Vision truck crops,52,zoomed,9,3,1,1,0,0,49079.667,49080.333,28521
+current_weights,Songdo Vision truck crops,52,zoomed,all,3,1,1,0,0,49079.667,49080.333,28521
+current_weights,Songdo Vision truck crops,7,current,9,3,1,1,0,0,49079.667,49079.667,28521
+current_weights,Songdo Vision truck crops,7,current,all,3,1,1,0,0,49079.667,49079.667,28521
+current_weights,Songdo Vision truck crops,7,marked,9,3,1,0,0,1,49079.667,49083,28521
+current_weights,Songdo Vision truck crops,7,marked,all,3,1,0,0,1,49079.667,49083,28521
+current_weights,Songdo Vision truck crops,7,selected,9,3,1,0,0,1,49079.667,49080.333,28521
+current_weights,Songdo Vision truck crops,7,selected,all,3,1,0,0,1,49079.667,49080.333,28521
+current_weights,Songdo Vision truck crops,7,zoomed,9,3,1,0,0,1,49079.667,49083,28521
+current_weights,Songdo Vision truck crops,7,zoomed,all,3,1,0,0,1,49079.667,49083,28521
+current_weights,Songdo Vision truck crops,9,current,9,2,1,1,0,0,49080,49080,28521
+current_weights,Songdo Vision truck crops,9,current,all,2,1,1,0,0,49080,49080,28521
+current_weights,Songdo Vision truck crops,9,marked,9,2,1,1,0,0,49080,49080,28521
+current_weights,Songdo Vision truck crops,9,marked,all,2,1,1,0,0,49080,49080,28521
+current_weights,Songdo Vision truck crops,9,selected,9,2,1,1,0,0,49080,49077,28521
+current_weights,Songdo Vision truck crops,9,selected,all,2,1,1,0,0,49080,49077,28521
+current_weights,Songdo Vision truck crops,9,zoomed,9,2,1,1,1,1,49080,49078,28521
+current_weights,Songdo Vision truck crops,9,zoomed,all,2,1,1,1,1,49080,49078,28521
+current_weights,Songdo Vision truck crops,all,current,9,65,17,17,0,0,49078.477,49078.477,28521
+current_weights,Songdo Vision truck crops,all,current,all,65,17,17,0,0,49078.477,49078.477,28521
+current_weights,Songdo Vision truck crops,all,marked,9,65,17,14,7,10,49078.477,49078.754,28521
+current_weights,Songdo Vision truck crops,all,marked,all,65,17,14,7,10,49078.477,49078.754,28521
+current_weights,Songdo Vision truck crops,all,selected,9,65,17,15,4,6,49078.477,49078.846,28521
+current_weights,Songdo Vision truck crops,all,selected,all,65,17,15,4,6,49078.477,49078.846,28521
+current_weights,Songdo Vision truck crops,all,zoomed,9,65,17,9,5,13,49078.477,49079.277,28521
+current_weights,Songdo Vision truck crops,all,zoomed,all,65,17,9,5,13,49078.477,49079.277,28521
+current_weights,Songdo Vision truck crops,bird,current,9,65,17,17,0,0,49078.477,49078.477,28521
+current_weights,Songdo Vision truck crops,bird,current,all,65,17,17,0,0,49078.477,49078.477,28521
+current_weights,Songdo Vision truck crops,bird,marked,9,65,17,14,7,10,49078.477,49078.754,28521
+current_weights,Songdo Vision truck crops,bird,marked,all,65,17,14,7,10,49078.477,49078.754,28521
+current_weights,Songdo Vision truck crops,bird,selected,9,65,17,15,4,6,49078.477,49078.846,28521
+current_weights,Songdo Vision truck crops,bird,selected,all,65,17,15,4,6,49078.477,49078.846,28521
+current_weights,Songdo Vision truck crops,bird,zoomed,9,65,17,9,5,13,49078.477,49079.277,28521
+current_weights,Songdo Vision truck crops,bird,zoomed,all,65,17,9,5,13,49078.477,49079.277,28521
+aerial,Songdo Vision,0,current,1,2,0,0,0,0,49072,49074,28521
+aerial,Songdo Vision,0,current,9,1,0,0,0,0,49077,49079,28521
+aerial,Songdo Vision,0,current,all,3,0,0,0,0,49073.667,49075.667,28521
+aerial,Songdo Vision,0,marked,1,2,0,2,2,0,49072,49081,28521
+aerial,Songdo Vision,0,marked,9,1,0,0,0,0,49077,49081,28521
+aerial,Songdo Vision,0,marked,all,3,0,2,2,0,49073.667,49081,28521
+aerial,Songdo Vision,0,selected,1,2,0,1,1,0,49072,49078,28521
+aerial,Songdo Vision,0,selected,9,1,0,0,0,0,49077,49079,28521
+aerial,Songdo Vision,0,selected,all,3,0,1,1,0,49073.667,49078.333,28521
+aerial,Songdo Vision,0,zoomed,1,2,0,1,1,0,49072,49072,28521
+aerial,Songdo Vision,0,zoomed,9,1,0,0,0,0,49077,49079,28521
+aerial,Songdo Vision,0,zoomed,all,3,0,1,1,0,49073.667,49074.333,28521
+aerial,Songdo Vision,1,current,1,2,0,1,1,0,49078,49072,28521
+aerial,Songdo Vision,1,current,all,2,0,1,1,0,49078,49072,28521
+aerial,Songdo Vision,1,marked,1,2,0,2,2,0,49078,49080,28521
+aerial,Songdo Vision,1,marked,all,2,0,2,2,0,49078,49080,28521
+aerial,Songdo Vision,1,selected,1,2,0,1,1,0,49078,49072,28521
+aerial,Songdo Vision,1,selected,all,2,0,1,1,0,49078,49072,28521
+aerial,Songdo Vision,1,zoomed,1,2,0,0,0,0,49078,49071,28521
+aerial,Songdo Vision,1,zoomed,all,2,0,0,0,0,49078,49071,28521
+aerial,Songdo Vision,10,current,1,2,0,1,1,0,49079,49077,28521
+aerial,Songdo Vision,10,current,all,2,0,1,1,0,49079,49077,28521
+aerial,Songdo Vision,10,marked,1,2,0,1,1,0,49079,49079,28521
+aerial,Songdo Vision,10,marked,all,2,0,1,1,0,49079,49079,28521
+aerial,Songdo Vision,10,selected,1,2,0,1,1,0,49079,49077,28521
+aerial,Songdo Vision,10,selected,all,2,0,1,1,0,49079,49077,28521
+aerial,Songdo Vision,10,zoomed,1,2,0,1,1,0,49079,49073,28521
+aerial,Songdo Vision,10,zoomed,all,2,0,1,1,0,49079,49073,28521
+aerial,Songdo Vision,11,current,9,1,0,0,0,0,49083,49081,28521
+aerial,Songdo Vision,11,current,all,1,0,0,0,0,49083,49081,28521
+aerial,Songdo Vision,11,marked,9,1,0,0,0,0,49083,49083,28521
+aerial,Songdo Vision,11,marked,all,1,0,0,0,0,49083,49083,28521
+aerial,Songdo Vision,11,selected,9,1,0,0,0,0,49083,49081,28521
+aerial,Songdo Vision,11,selected,all,1,0,0,0,0,49083,49081,28521
+aerial,Songdo Vision,11,zoomed,9,1,0,1,1,0,49083,49075,28521
+aerial,Songdo Vision,11,zoomed,all,1,0,1,1,0,49083,49075,28521
+aerial,Songdo Vision,12,current,1,1,0,0,0,0,49077,49077,28521
+aerial,Songdo Vision,12,current,all,1,0,0,0,0,49077,49077,28521
+aerial,Songdo Vision,12,marked,1,1,0,1,1,0,49077,49083,28521
+aerial,Songdo Vision,12,marked,all,1,0,1,1,0,49077,49083,28521
+aerial,Songdo Vision,12,selected,1,1,0,0,0,0,49077,49077,28521
+aerial,Songdo Vision,12,selected,all,1,0,0,0,0,49077,49077,28521
+aerial,Songdo Vision,12,zoomed,1,1,0,0,0,0,49077,49077,28521
+aerial,Songdo Vision,12,zoomed,all,1,0,0,0,0,49077,49077,28521
+aerial,Songdo Vision,13,current,1,1,0,0,0,0,49075,49077,28521
+aerial,Songdo Vision,13,current,all,1,0,0,0,0,49075,49077,28521
+aerial,Songdo Vision,13,marked,1,1,0,1,1,0,49075,49083,28521
+aerial,Songdo Vision,13,marked,all,1,0,1,1,0,49075,49083,28521
+aerial,Songdo Vision,13,selected,1,1,0,0,0,0,49075,49077,28521
+aerial,Songdo Vision,13,selected,all,1,0,0,0,0,49075,49077,28521
+aerial,Songdo Vision,13,zoomed,1,1,0,0,0,0,49075,49071,28521
+aerial,Songdo Vision,13,zoomed,all,1,0,0,0,0,49075,49071,28521
+aerial,Songdo Vision,14,current,9,1,0,1,1,0,49083,49077,28521
+aerial,Songdo Vision,14,current,all,1,0,1,1,0,49083,49077,28521
+aerial,Songdo Vision,14,marked,9,1,0,0,0,0,49083,49079,28521
+aerial,Songdo Vision,14,marked,all,1,0,0,0,0,49083,49079,28521
+aerial,Songdo Vision,14,selected,9,1,0,1,1,0,49083,49077,28521
+aerial,Songdo Vision,14,selected,all,1,0,1,1,0,49083,49077,28521
+aerial,Songdo Vision,14,zoomed,9,1,0,0,0,0,49083,49083,28521
+aerial,Songdo Vision,14,zoomed,all,1,0,0,0,0,49083,49083,28521
+aerial,Songdo Vision,15,current,9,2,0,1,1,0,49085,49077,28521
+aerial,Songdo Vision,15,current,all,2,0,1,1,0,49085,49077,28521
+aerial,Songdo Vision,15,marked,9,2,0,0,0,0,49085,49081,28521
+aerial,Songdo Vision,15,marked,all,2,0,0,0,0,49085,49081,28521
+aerial,Songdo Vision,15,selected,9,2,0,0,0,0,49085,49080,28521
+aerial,Songdo Vision,15,selected,all,2,0,0,0,0,49085,49080,28521
+aerial,Songdo Vision,15,zoomed,9,2,0,1,1,0,49085,49074,28521
+aerial,Songdo Vision,15,zoomed,all,2,0,1,1,0,49085,49074,28521
+aerial,Songdo Vision,16,current,1,1,0,0,0,0,49077,49073,28521
+aerial,Songdo Vision,16,current,all,1,0,0,0,0,49077,49073,28521
+aerial,Songdo Vision,16,marked,1,1,0,1,1,0,49077,49079,28521
+aerial,Songdo Vision,16,marked,all,1,0,1,1,0,49077,49079,28521
+aerial,Songdo Vision,16,selected,1,1,0,0,0,0,49077,49073,28521
+aerial,Songdo Vision,16,selected,all,1,0,0,0,0,49077,49073,28521
+aerial,Songdo Vision,16,zoomed,1,1,0,1,1,0,49077,49073,28521
+aerial,Songdo Vision,16,zoomed,all,1,0,1,1,0,49077,49073,28521
+aerial,Songdo Vision,17,current,9,1,0,1,1,0,49077,49073,28521
+aerial,Songdo Vision,17,current,all,1,0,1,1,0,49077,49073,28521
+aerial,Songdo Vision,17,marked,9,1,0,1,1,0,49077,49071,28521
+aerial,Songdo Vision,17,marked,all,1,0,1,1,0,49077,49071,28521
+aerial,Songdo Vision,17,selected,9,1,0,1,1,0,49077,49073,28521
+aerial,Songdo Vision,17,selected,all,1,0,1,1,0,49077,49073,28521
+aerial,Songdo Vision,17,zoomed,9,1,0,1,1,0,49077,49073,28521
+aerial,Songdo Vision,17,zoomed,all,1,0,1,1,0,49077,49073,28521
+aerial,Songdo Vision,18,current,1,2,0,0,0,0,49074,49072,28521
+aerial,Songdo Vision,18,current,all,2,0,0,0,0,49074,49072,28521
+aerial,Songdo Vision,18,marked,1,2,0,2,2,0,49074,49080,28521
+aerial,Songdo Vision,18,marked,all,2,0,2,2,0,49074,49080,28521
+aerial,Songdo Vision,18,selected,1,2,0,0,0,0,49074,49072,28521
+aerial,Songdo Vision,18,selected,all,2,0,0,0,0,49074,49072,28521
+aerial,Songdo Vision,18,zoomed,1,2,0,0,0,0,49074,49073,28521
+aerial,Songdo Vision,18,zoomed,all,2,0,0,0,0,49074,49073,28521
+aerial,Songdo Vision,19,current,1,2,0,0,0,0,49075,49071,28521
+aerial,Songdo Vision,19,current,all,2,0,0,0,0,49075,49071,28521
+aerial,Songdo Vision,19,marked,1,2,0,0,0,0,49075,49073,28521
+aerial,Songdo Vision,19,marked,all,2,0,0,0,0,49075,49073,28521
+aerial,Songdo Vision,19,selected,1,2,0,0,0,0,49075,49071,28521
+aerial,Songdo Vision,19,selected,all,2,0,0,0,0,49075,49071,28521
+aerial,Songdo Vision,19,zoomed,1,2,0,0,0,0,49075,49072,28521
+aerial,Songdo Vision,19,zoomed,all,2,0,0,0,0,49075,49072,28521
+aerial,Songdo Vision,2,current,1,3,2,1,0,1,49082.333,49077,28521
+aerial,Songdo Vision,2,current,all,3,2,1,0,1,49082.333,49077,28521
+aerial,Songdo Vision,2,marked,1,3,2,3,1,0,49082.333,49079,28521
+aerial,Songdo Vision,2,marked,all,3,2,3,1,0,49082.333,49079,28521
+aerial,Songdo Vision,2,selected,1,3,2,1,0,1,49082.333,49076.333,28521
+aerial,Songdo Vision,2,selected,all,3,2,1,0,1,49082.333,49076.333,28521
+aerial,Songdo Vision,2,zoomed,1,3,2,1,0,1,49082.333,49077,28521
+aerial,Songdo Vision,2,zoomed,all,3,2,1,0,1,49082.333,49077,28521
+aerial,Songdo Vision,20,current,1,1,0,0,0,0,49079,49073,28521
+aerial,Songdo Vision,20,current,all,1,0,0,0,0,49079,49073,28521
+aerial,Songdo Vision,20,marked,1,1,0,0,0,0,49079,49071,28521
+aerial,Songdo Vision,20,marked,all,1,0,0,0,0,49079,49071,28521
+aerial,Songdo Vision,20,selected,1,1,0,0,0,0,49079,49073,28521
+aerial,Songdo Vision,20,selected,all,1,0,0,0,0,49079,49073,28521
+aerial,Songdo Vision,20,zoomed,1,1,0,0,0,0,49079,49075,28521
+aerial,Songdo Vision,20,zoomed,all,1,0,0,0,0,49079,49075,28521
+aerial,Songdo Vision,21,current,1,1,0,0,0,0,49077,49073,28521
+aerial,Songdo Vision,21,current,9,2,0,2,2,0,49078,49073,28521
+aerial,Songdo Vision,21,current,all,3,0,2,2,0,49077.667,49073,28521
+aerial,Songdo Vision,21,marked,1,1,0,0,0,0,49077,49073,28521
+aerial,Songdo Vision,21,marked,9,2,0,1,1,0,49078,49073,28521
+aerial,Songdo Vision,21,marked,all,3,0,1,1,0,49077.667,49073,28521
+aerial,Songdo Vision,21,selected,1,1,0,0,0,0,49077,49073,28521
+aerial,Songdo Vision,21,selected,9,2,0,2,2,0,49078,49073,28521
+aerial,Songdo Vision,21,selected,all,3,0,2,2,0,49077.667,49073,28521
+aerial,Songdo Vision,21,zoomed,1,1,0,1,1,0,49077,49079,28521
+aerial,Songdo Vision,21,zoomed,9,2,0,2,2,0,49078,49073,28521
+aerial,Songdo Vision,21,zoomed,all,3,0,3,3,0,49077.667,49075,28521
+aerial,Songdo Vision,22,current,1,1,0,0,0,0,49079,49073,28521
+aerial,Songdo Vision,22,current,all,1,0,0,0,0,49079,49073,28521
+aerial,Songdo Vision,22,marked,1,1,0,0,0,0,49079,49075,28521
+aerial,Songdo Vision,22,marked,all,1,0,0,0,0,49079,49075,28521
+aerial,Songdo Vision,22,selected,1,1,0,1,1,0,49079,49083,28521
+aerial,Songdo Vision,22,selected,all,1,0,1,1,0,49079,49083,28521
+aerial,Songdo Vision,22,zoomed,1,1,0,0,0,0,49079,49073,28521
+aerial,Songdo Vision,22,zoomed,all,1,0,0,0,0,49079,49073,28521
+aerial,Songdo Vision,23,current,1,1,0,0,0,0,49079,49073,28521
+aerial,Songdo Vision,23,current,all,1,0,0,0,0,49079,49073,28521
+aerial,Songdo Vision,23,marked,1,1,0,1,1,0,49079,49079,28521
+aerial,Songdo Vision,23,marked,all,1,0,1,1,0,49079,49079,28521
+aerial,Songdo Vision,23,selected,1,1,0,1,1,0,49079,49083,28521
+aerial,Songdo Vision,23,selected,all,1,0,1,1,0,49079,49083,28521
+aerial,Songdo Vision,23,zoomed,1,1,0,0,0,0,49079,49073,28521
+aerial,Songdo Vision,23,zoomed,all,1,0,0,0,0,49079,49073,28521
+aerial,Songdo Vision,24,current,1,1,0,0,0,0,49077,49073,28521
+aerial,Songdo Vision,24,current,all,1,0,0,0,0,49077,49073,28521
+aerial,Songdo Vision,24,marked,1,1,0,0,0,0,49077,49075,28521
+aerial,Songdo Vision,24,marked,all,1,0,0,0,0,49077,49075,28521
+aerial,Songdo Vision,24,selected,1,1,0,1,1,0,49077,49075,28521
+aerial,Songdo Vision,24,selected,all,1,0,1,1,0,49077,49075,28521
+aerial,Songdo Vision,24,zoomed,1,1,0,0,0,0,49077,49073,28521
+aerial,Songdo Vision,24,zoomed,all,1,0,0,0,0,49077,49073,28521
+aerial,Songdo Vision,25,current,1,1,0,0,0,0,49079,49071,28521
+aerial,Songdo Vision,25,current,all,1,0,0,0,0,49079,49071,28521
+aerial,Songdo Vision,25,marked,1,1,0,1,1,0,49079,49083,28521
+aerial,Songdo Vision,25,marked,all,1,0,1,1,0,49079,49083,28521
+aerial,Songdo Vision,25,selected,1,1,0,1,1,0,49079,49079,28521
+aerial,Songdo Vision,25,selected,all,1,0,1,1,0,49079,49079,28521
+aerial,Songdo Vision,25,zoomed,1,1,0,0,0,0,49079,49073,28521
+aerial,Songdo Vision,25,zoomed,all,1,0,0,0,0,49079,49073,28521
+aerial,Songdo Vision,26,current,1,1,0,0,0,0,49073,49073,28521
+aerial,Songdo Vision,26,current,all,1,0,0,0,0,49073,49073,28521
+aerial,Songdo Vision,26,marked,1,1,0,0,0,0,49073,49071,28521
+aerial,Songdo Vision,26,marked,all,1,0,0,0,0,49073,49071,28521
+aerial,Songdo Vision,26,selected,1,1,0,1,1,0,49073,49083,28521
+aerial,Songdo Vision,26,selected,all,1,0,1,1,0,49073,49083,28521
+aerial,Songdo Vision,26,zoomed,1,1,0,0,0,0,49073,49073,28521
+aerial,Songdo Vision,26,zoomed,all,1,0,0,0,0,49073,49073,28521
+aerial,Songdo Vision,28,current,1,5,2,0,0,2,49080.6,49075,28521
+aerial,Songdo Vision,28,current,all,5,2,0,0,2,49080.6,49075,28521
+aerial,Songdo Vision,28,marked,1,5,2,5,3,0,49080.6,49081,28521
+aerial,Songdo Vision,28,marked,all,5,2,5,3,0,49080.6,49081,28521
+aerial,Songdo Vision,28,selected,1,5,2,2,1,1,49080.6,49077,28521
+aerial,Songdo Vision,28,selected,all,5,2,2,1,1,49080.6,49077,28521
+aerial,Songdo Vision,28,zoomed,1,5,2,2,1,1,49080.6,49076.6,28521
+aerial,Songdo Vision,28,zoomed,all,5,2,2,1,1,49080.6,49076.6,28521
+aerial,Songdo Vision,29,current,1,1,1,1,0,0,49083,49081,28521
+aerial,Songdo Vision,29,current,9,1,0,1,1,0,49079,49073,28521
+aerial,Songdo Vision,29,current,all,2,1,2,1,0,49081,49077,28521
+aerial,Songdo Vision,29,marked,1,1,1,1,0,0,49083,49079,28521
+aerial,Songdo Vision,29,marked,9,1,0,0,0,0,49079,49073,28521
+aerial,Songdo Vision,29,marked,all,2,1,1,0,0,49081,49076,28521
+aerial,Songdo Vision,29,selected,1,1,1,1,0,0,49083,49083,28521
+aerial,Songdo Vision,29,selected,9,1,0,0,0,0,49079,49083,28521
+aerial,Songdo Vision,29,selected,all,2,1,1,0,0,49081,49083,28521
+aerial,Songdo Vision,29,zoomed,1,1,1,0,0,1,49083,49079,28521
+aerial,Songdo Vision,29,zoomed,9,1,0,1,1,0,49079,49071,28521
+aerial,Songdo Vision,29,zoomed,all,2,1,1,1,1,49081,49075,28521
+aerial,Songdo Vision,3,current,1,2,0,1,1,0,49078,49074,28521
+aerial,Songdo Vision,3,current,9,1,0,0,0,0,49083,49081,28521
+aerial,Songdo Vision,3,current,all,3,0,1,1,0,49079.667,49076.333,28521
+aerial,Songdo Vision,3,marked,1,2,0,2,2,0,49078,49081,28521
+aerial,Songdo Vision,3,marked,9,1,0,0,0,0,49083,49083,28521
+aerial,Songdo Vision,3,marked,all,3,0,2,2,0,49079.667,49081.667,28521
+aerial,Songdo Vision,3,selected,1,2,0,1,1,0,49078,49074,28521
+aerial,Songdo Vision,3,selected,9,1,0,0,0,0,49083,49081,28521
+aerial,Songdo Vision,3,selected,all,3,0,1,1,0,49079.667,49076.333,28521
+aerial,Songdo Vision,3,zoomed,1,2,0,1,1,0,49078,49077,28521
+aerial,Songdo Vision,3,zoomed,9,1,0,0,0,0,49083,49081,28521
+aerial,Songdo Vision,3,zoomed,all,3,0,1,1,0,49079.667,49078.333,28521
+aerial,Songdo Vision,30,current,1,2,2,2,0,0,49084,49079,28521
+aerial,Songdo Vision,30,current,all,2,2,2,0,0,49084,49079,28521
+aerial,Songdo Vision,30,marked,1,2,2,1,0,1,49084,49079,28521
+aerial,Songdo Vision,30,marked,all,2,2,1,0,1,49084,49079,28521
+aerial,Songdo Vision,30,selected,1,2,2,1,0,1,49084,49079,28521
+aerial,Songdo Vision,30,selected,all,2,2,1,0,1,49084,49079,28521
+aerial,Songdo Vision,30,zoomed,1,2,2,2,0,0,49084,49082,28521
+aerial,Songdo Vision,30,zoomed,all,2,2,2,0,0,49084,49082,28521
+aerial,Songdo Vision,31,current,1,1,0,0,0,0,49083,49073,28521
+aerial,Songdo Vision,31,current,all,1,0,0,0,0,49083,49073,28521
+aerial,Songdo Vision,31,marked,1,1,0,0,0,0,49083,49073,28521
+aerial,Songdo Vision,31,marked,all,1,0,0,0,0,49083,49073,28521
+aerial,Songdo Vision,31,selected,1,1,0,1,1,0,49083,49083,28521
+aerial,Songdo Vision,31,selected,all,1,0,1,1,0,49083,49083,28521
+aerial,Songdo Vision,31,zoomed,1,1,0,0,0,0,49083,49073,28521
+aerial,Songdo Vision,31,zoomed,all,1,0,0,0,0,49083,49073,28521
+aerial,Songdo Vision,32,current,1,2,0,0,0,0,49075,49072,28521
+aerial,Songdo Vision,32,current,all,2,0,0,0,0,49075,49072,28521
+aerial,Songdo Vision,32,marked,1,2,0,2,2,0,49075,49079,28521
+aerial,Songdo Vision,32,marked,all,2,0,2,2,0,49075,49079,28521
+aerial,Songdo Vision,32,selected,1,2,0,1,1,0,49075,49077,28521
+aerial,Songdo Vision,32,selected,all,2,0,1,1,0,49075,49077,28521
+aerial,Songdo Vision,32,zoomed,1,2,0,0,0,0,49075,49074,28521
+aerial,Songdo Vision,32,zoomed,all,2,0,0,0,0,49075,49074,28521
+aerial,Songdo Vision,33,current,1,1,0,0,0,0,49075,49073,28521
+aerial,Songdo Vision,33,current,all,1,0,0,0,0,49075,49073,28521
+aerial,Songdo Vision,33,marked,1,1,0,0,0,0,49075,49073,28521
+aerial,Songdo Vision,33,marked,all,1,0,0,0,0,49075,49073,28521
+aerial,Songdo Vision,33,selected,1,1,0,0,0,0,49075,49073,28521
+aerial,Songdo Vision,33,selected,all,1,0,0,0,0,49075,49073,28521
+aerial,Songdo Vision,33,zoomed,1,1,0,0,0,0,49075,49075,28521
+aerial,Songdo Vision,33,zoomed,all,1,0,0,0,0,49075,49075,28521
+aerial,Songdo Vision,34,current,1,1,1,0,0,1,49081,49073,28521
+aerial,Songdo Vision,34,current,all,1,1,0,0,1,49081,49073,28521
+aerial,Songdo Vision,34,marked,1,1,1,0,0,1,49081,49073,28521
+aerial,Songdo Vision,34,marked,all,1,1,0,0,1,49081,49073,28521
+aerial,Songdo Vision,34,selected,1,1,1,0,0,1,49081,49073,28521
+aerial,Songdo Vision,34,selected,all,1,1,0,0,1,49081,49073,28521
+aerial,Songdo Vision,34,zoomed,1,1,1,0,0,1,49081,49073,28521
+aerial,Songdo Vision,34,zoomed,all,1,1,0,0,1,49081,49073,28521
+aerial,Songdo Vision,35,current,1,1,0,0,0,0,49073,49073,28521
+aerial,Songdo Vision,35,current,all,1,0,0,0,0,49073,49073,28521
+aerial,Songdo Vision,35,marked,1,1,0,1,1,0,49073,49079,28521
+aerial,Songdo Vision,35,marked,all,1,0,1,1,0,49073,49079,28521
+aerial,Songdo Vision,35,selected,1,1,0,0,0,0,49073,49073,28521
+aerial,Songdo Vision,35,selected,all,1,0,0,0,0,49073,49073,28521
+aerial,Songdo Vision,35,zoomed,1,1,0,0,0,0,49073,49073,28521
+aerial,Songdo Vision,35,zoomed,all,1,0,0,0,0,49073,49073,28521
+aerial,Songdo Vision,36,current,1,2,0,0,0,0,49075,49077,28521
+aerial,Songdo Vision,36,current,all,2,0,0,0,0,49075,49077,28521
+aerial,Songdo Vision,36,marked,1,2,0,2,2,0,49075,49082,28521
+aerial,Songdo Vision,36,marked,all,2,0,2,2,0,49075,49082,28521
+aerial,Songdo Vision,36,selected,1,2,0,0,0,0,49075,49077,28521
+aerial,Songdo Vision,36,selected,all,2,0,0,0,0,49075,49077,28521
+aerial,Songdo Vision,36,zoomed,1,2,0,1,1,0,49075,49079,28521
+aerial,Songdo Vision,36,zoomed,all,2,0,1,1,0,49075,49079,28521
+aerial,Songdo Vision,37,current,1,2,0,0,0,0,49076,49073,28521
+aerial,Songdo Vision,37,current,all,2,0,0,0,0,49076,49073,28521
+aerial,Songdo Vision,37,marked,1,2,0,2,2,0,49076,49082,28521
+aerial,Songdo Vision,37,marked,all,2,0,2,2,0,49076,49082,28521
+aerial,Songdo Vision,37,selected,1,2,0,1,1,0,49076,49079,28521
+aerial,Songdo Vision,37,selected,all,2,0,1,1,0,49076,49079,28521
+aerial,Songdo Vision,37,zoomed,1,2,0,0,0,0,49076,49073,28521
+aerial,Songdo Vision,37,zoomed,all,2,0,0,0,0,49076,49073,28521
+aerial,Songdo Vision,39,current,1,1,1,0,0,1,49085,49075,28521
+aerial,Songdo Vision,39,current,9,1,0,0,0,0,49083,49081,28521
+aerial,Songdo Vision,39,current,all,2,1,0,0,1,49084,49078,28521
+aerial,Songdo Vision,39,marked,1,1,1,0,0,1,49085,49071,28521
+aerial,Songdo Vision,39,marked,9,1,0,0,0,0,49083,49083,28521
+aerial,Songdo Vision,39,marked,all,2,1,0,0,1,49084,49077,28521
+aerial,Songdo Vision,39,selected,1,1,1,0,0,1,49085,49075,28521
+aerial,Songdo Vision,39,selected,9,1,0,0,0,0,49083,49081,28521
+aerial,Songdo Vision,39,selected,all,2,1,0,0,1,49084,49078,28521
+aerial,Songdo Vision,39,zoomed,1,1,1,1,0,0,49085,49081,28521
+aerial,Songdo Vision,39,zoomed,9,1,0,0,0,0,49083,49081,28521
+aerial,Songdo Vision,39,zoomed,all,2,1,1,0,0,49084,49081,28521
+aerial,Songdo Vision,4,current,9,1,0,0,0,0,49081,49081,28521
+aerial,Songdo Vision,4,current,all,1,0,0,0,0,49081,49081,28521
+aerial,Songdo Vision,4,marked,9,1,0,1,1,0,49081,49077,28521
+aerial,Songdo Vision,4,marked,all,1,0,1,1,0,49081,49077,28521
+aerial,Songdo Vision,4,selected,9,1,0,0,0,0,49081,49079,28521
+aerial,Songdo Vision,4,selected,all,1,0,0,0,0,49081,49079,28521
+aerial,Songdo Vision,4,zoomed,9,1,0,0,0,0,49081,49079,28521
+aerial,Songdo Vision,4,zoomed,all,1,0,0,0,0,49081,49079,28521
+aerial,Songdo Vision,40,current,1,1,1,0,0,1,49079,49071,28521
+aerial,Songdo Vision,40,current,all,1,1,0,0,1,49079,49071,28521
+aerial,Songdo Vision,40,marked,1,1,1,0,0,1,49079,49071,28521
+aerial,Songdo Vision,40,marked,all,1,1,0,0,1,49079,49071,28521
+aerial,Songdo Vision,40,selected,1,1,1,0,0,1,49079,49071,28521
+aerial,Songdo Vision,40,selected,all,1,1,0,0,1,49079,49071,28521
+aerial,Songdo Vision,40,zoomed,1,1,1,0,0,1,49079,49073,28521
+aerial,Songdo Vision,40,zoomed,all,1,1,0,0,1,49079,49073,28521
+aerial,Songdo Vision,41,current,1,1,1,1,0,0,49081,49083,28521
+aerial,Songdo Vision,41,current,9,1,0,1,1,0,49081,49075,28521
+aerial,Songdo Vision,41,current,all,2,1,2,1,0,49081,49079,28521
+aerial,Songdo Vision,41,marked,1,1,1,1,0,0,49081,49083,28521
+aerial,Songdo Vision,41,marked,9,1,0,0,0,0,49081,49081,28521
+aerial,Songdo Vision,41,marked,all,2,1,1,0,0,49081,49082,28521
+aerial,Songdo Vision,41,selected,1,1,1,1,0,0,49081,49079,28521
+aerial,Songdo Vision,41,selected,9,1,0,1,1,0,49081,49075,28521
+aerial,Songdo Vision,41,selected,all,2,1,2,1,0,49081,49077,28521
+aerial,Songdo Vision,41,zoomed,1,1,1,1,0,0,49081,49079,28521
+aerial,Songdo Vision,41,zoomed,9,1,0,1,1,0,49081,49075,28521
+aerial,Songdo Vision,41,zoomed,all,2,1,2,1,0,49081,49077,28521
+aerial,Songdo Vision,42,current,1,1,1,0,0,1,49081,49075,28521
+aerial,Songdo Vision,42,current,9,1,0,0,0,0,49083,49079,28521
+aerial,Songdo Vision,42,current,all,2,1,0,0,1,49082,49077,28521
+aerial,Songdo Vision,42,marked,1,1,1,1,0,0,49081,49083,28521
+aerial,Songdo Vision,42,marked,9,1,0,0,0,0,49083,49075,28521
+aerial,Songdo Vision,42,marked,all,2,1,1,0,0,49082,49079,28521
+aerial,Songdo Vision,42,selected,1,1,1,0,0,1,49081,49075,28521
+aerial,Songdo Vision,42,selected,9,1,0,0,0,0,49083,49079,28521
+aerial,Songdo Vision,42,selected,all,2,1,0,0,1,49082,49077,28521
+aerial,Songdo Vision,42,zoomed,1,1,1,0,0,1,49081,49073,28521
+aerial,Songdo Vision,42,zoomed,9,1,0,0,0,0,49083,49075,28521
+aerial,Songdo Vision,42,zoomed,all,2,1,0,0,1,49082,49074,28521
+aerial,Songdo Vision,43,current,1,2,0,0,0,0,49079,49075,28521
+aerial,Songdo Vision,43,current,9,1,0,1,1,0,49079,49075,28521
+aerial,Songdo Vision,43,current,all,3,0,1,1,0,49079,49075,28521
+aerial,Songdo Vision,43,marked,1,2,0,1,1,0,49079,49077,28521
+aerial,Songdo Vision,43,marked,9,1,0,0,0,0,49079,49081,28521
+aerial,Songdo Vision,43,marked,all,3,0,1,1,0,49079,49078.333,28521
+aerial,Songdo Vision,43,selected,1,2,0,0,0,0,49079,49075,28521
+aerial,Songdo Vision,43,selected,9,1,0,1,1,0,49079,49075,28521
+aerial,Songdo Vision,43,selected,all,3,0,1,1,0,49079,49075,28521
+aerial,Songdo Vision,43,zoomed,1,2,0,0,0,0,49079,49076,28521
+aerial,Songdo Vision,43,zoomed,9,1,0,1,1,0,49079,49075,28521
+aerial,Songdo Vision,43,zoomed,all,3,0,1,1,0,49079,49075.667,28521
+aerial,Songdo Vision,44,current,1,1,1,1,0,0,49083,49083,28521
+aerial,Songdo Vision,44,current,all,1,1,1,0,0,49083,49083,28521
+aerial,Songdo Vision,44,marked,1,1,1,1,0,0,49083,49081,28521
+aerial,Songdo Vision,44,marked,all,1,1,1,0,0,49083,49081,28521
+aerial,Songdo Vision,44,selected,1,1,1,1,0,0,49083,49081,28521
+aerial,Songdo Vision,44,selected,all,1,1,1,0,0,49083,49081,28521
+aerial,Songdo Vision,44,zoomed,1,1,1,1,0,0,49083,49077,28521
+aerial,Songdo Vision,44,zoomed,all,1,1,1,0,0,49083,49077,28521
+aerial,Songdo Vision,46,current,9,1,0,1,1,0,49077,49069,28521
+aerial,Songdo Vision,46,current,all,1,0,1,1,0,49077,49069,28521
+aerial,Songdo Vision,46,marked,9,1,0,0,0,0,49077,49083,28521
+aerial,Songdo Vision,46,marked,all,1,0,0,0,0,49077,49083,28521
+aerial,Songdo Vision,46,selected,9,1,0,1,1,0,49077,49069,28521
+aerial,Songdo Vision,46,selected,all,1,0,1,1,0,49077,49069,28521
+aerial,Songdo Vision,46,zoomed,9,1,0,1,1,0,49077,49071,28521
+aerial,Songdo Vision,46,zoomed,all,1,0,1,1,0,49077,49071,28521
+aerial,Songdo Vision,47,current,1,1,0,0,0,0,49079,49071,28521
+aerial,Songdo Vision,47,current,9,1,0,0,0,0,49085,49079,28521
+aerial,Songdo Vision,47,current,all,2,0,0,0,0,49082,49075,28521
+aerial,Songdo Vision,47,marked,1,1,0,1,1,0,49079,49079,28521
+aerial,Songdo Vision,47,marked,9,1,0,0,0,0,49085,49083,28521
+aerial,Songdo Vision,47,marked,all,2,0,1,1,0,49082,49081,28521
+aerial,Songdo Vision,47,selected,1,1,0,1,1,0,49079,49077,28521
+aerial,Songdo Vision,47,selected,9,1,0,1,1,0,49085,49075,28521
+aerial,Songdo Vision,47,selected,all,2,0,2,2,0,49082,49076,28521
+aerial,Songdo Vision,47,zoomed,1,1,0,0,0,0,49079,49073,28521
+aerial,Songdo Vision,47,zoomed,9,1,0,1,1,0,49085,49075,28521
+aerial,Songdo Vision,47,zoomed,all,2,0,1,1,0,49082,49074,28521
+aerial,Songdo Vision,48,current,1,2,0,0,0,0,49080,49074,28521
+aerial,Songdo Vision,48,current,all,2,0,0,0,0,49080,49074,28521
+aerial,Songdo Vision,48,marked,1,2,0,2,2,0,49080,49077,28521
+aerial,Songdo Vision,48,marked,all,2,0,2,2,0,49080,49077,28521
+aerial,Songdo Vision,48,selected,1,2,0,0,0,0,49080,49074,28521
+aerial,Songdo Vision,48,selected,all,2,0,0,0,0,49080,49074,28521
+aerial,Songdo Vision,48,zoomed,1,2,0,0,0,0,49080,49073,28521
+aerial,Songdo Vision,48,zoomed,all,2,0,0,0,0,49080,49073,28521
+aerial,Songdo Vision,49,current,9,1,0,1,1,0,49079,49071,28521
+aerial,Songdo Vision,49,current,all,1,0,1,1,0,49079,49071,28521
+aerial,Songdo Vision,49,marked,9,1,0,0,0,0,49079,49083,28521
+aerial,Songdo Vision,49,marked,all,1,0,0,0,0,49079,49083,28521
+aerial,Songdo Vision,49,selected,9,1,0,1,1,0,49079,49071,28521
+aerial,Songdo Vision,49,selected,all,1,0,1,1,0,49079,49071,28521
+aerial,Songdo Vision,49,zoomed,9,1,0,1,1,0,49079,49071,28521
+aerial,Songdo Vision,49,zoomed,all,1,0,1,1,0,49079,49071,28521
+aerial,Songdo Vision,50,current,1,1,0,0,0,0,49079,49071,28521
+aerial,Songdo Vision,50,current,all,1,0,0,0,0,49079,49071,28521
+aerial,Songdo Vision,50,marked,1,1,0,1,1,0,49079,49081,28521
+aerial,Songdo Vision,50,marked,all,1,0,1,1,0,49079,49081,28521
+aerial,Songdo Vision,50,selected,1,1,0,0,0,0,49079,49071,28521
+aerial,Songdo Vision,50,selected,all,1,0,0,0,0,49079,49071,28521
+aerial,Songdo Vision,50,zoomed,1,1,0,0,0,0,49079,49073,28521
+aerial,Songdo Vision,50,zoomed,all,1,0,0,0,0,49079,49073,28521
+aerial,Songdo Vision,51,current,1,2,0,0,0,0,49077,49073,28521
+aerial,Songdo Vision,51,current,all,2,0,0,0,0,49077,49073,28521
+aerial,Songdo Vision,51,marked,1,2,0,1,1,0,49077,49080,28521
+aerial,Songdo Vision,51,marked,all,2,0,1,1,0,49077,49080,28521
+aerial,Songdo Vision,51,selected,1,2,0,1,1,0,49077,49078,28521
+aerial,Songdo Vision,51,selected,all,2,0,1,1,0,49077,49078,28521
+aerial,Songdo Vision,51,zoomed,1,2,0,2,2,0,49077,49079,28521
+aerial,Songdo Vision,51,zoomed,all,2,0,2,2,0,49077,49079,28521
+aerial,Songdo Vision,53,current,1,1,0,0,0,0,49077,49071,28521
+aerial,Songdo Vision,53,current,9,2,1,2,1,0,49079,49076,28521
+aerial,Songdo Vision,53,current,all,3,1,2,1,0,49078.333,49074.333,28521
+aerial,Songdo Vision,53,marked,1,1,0,0,0,0,49077,49075,28521
+aerial,Songdo Vision,53,marked,9,2,1,1,0,0,49079,49078,28521
+aerial,Songdo Vision,53,marked,all,3,1,1,0,0,49078.333,49077,28521
+aerial,Songdo Vision,53,selected,1,1,0,0,0,0,49077,49071,28521
+aerial,Songdo Vision,53,selected,9,2,1,2,1,0,49079,49076,28521
+aerial,Songdo Vision,53,selected,all,3,1,2,1,0,49078.333,49074.333,28521
+aerial,Songdo Vision,53,zoomed,1,1,0,0,0,0,49077,49079,28521
+aerial,Songdo Vision,53,zoomed,9,2,1,1,1,1,49079,49077,28521
+aerial,Songdo Vision,53,zoomed,all,3,1,1,1,1,49078.333,49077.667,28521
+aerial,Songdo Vision,6,current,1,1,1,1,0,0,49081,49081,28521
+aerial,Songdo Vision,6,current,all,1,1,1,0,0,49081,49081,28521
+aerial,Songdo Vision,6,marked,1,1,1,1,0,0,49081,49081,28521
+aerial,Songdo Vision,6,marked,all,1,1,1,0,0,49081,49081,28521
+aerial,Songdo Vision,6,selected,1,1,1,1,0,0,49081,49081,28521
+aerial,Songdo Vision,6,selected,all,1,1,1,0,0,49081,49081,28521
+aerial,Songdo Vision,6,zoomed,1,1,1,0,0,1,49081,49075,28521
+aerial,Songdo Vision,6,zoomed,all,1,1,0,0,1,49081,49075,28521
+aerial,Songdo Vision,7,current,1,2,1,2,1,0,49082,49083,28521
+aerial,Songdo Vision,7,current,all,2,1,2,1,0,49082,49083,28521
+aerial,Songdo Vision,7,marked,1,2,1,2,1,0,49082,49082,28521
+aerial,Songdo Vision,7,marked,all,2,1,2,1,0,49082,49082,28521
+aerial,Songdo Vision,7,selected,1,2,1,2,1,0,49082,49082,28521
+aerial,Songdo Vision,7,selected,all,2,1,2,1,0,49082,49082,28521
+aerial,Songdo Vision,7,zoomed,1,2,1,1,1,1,49082,49079,28521
+aerial,Songdo Vision,7,zoomed,all,2,1,1,1,1,49082,49079,28521
+aerial,Songdo Vision,8,current,1,2,1,1,0,0,49082,49078,28521
+aerial,Songdo Vision,8,current,9,1,1,1,0,0,49075,49075,28521
+aerial,Songdo Vision,8,current,all,3,2,2,0,0,49079.667,49077,28521
+aerial,Songdo Vision,8,marked,1,2,1,2,1,0,49082,49081,28521
+aerial,Songdo Vision,8,marked,9,1,1,0,0,1,49075,49075,28521
+aerial,Songdo Vision,8,marked,all,3,2,2,1,1,49079.667,49079,28521
+aerial,Songdo Vision,8,selected,1,2,1,1,0,0,49082,49078,28521
+aerial,Songdo Vision,8,selected,9,1,1,0,0,1,49075,49083,28521
+aerial,Songdo Vision,8,selected,all,3,2,1,0,1,49079.667,49079.667,28521
+aerial,Songdo Vision,8,zoomed,1,2,1,1,0,0,49082,49078,28521
+aerial,Songdo Vision,8,zoomed,9,1,1,1,0,0,49075,49075,28521
+aerial,Songdo Vision,8,zoomed,all,3,2,2,0,0,49079.667,49077,28521
+aerial,Songdo Vision,9,current,1,3,1,1,0,0,49083.667,49080.333,28521
+aerial,Songdo Vision,9,current,all,3,1,1,0,0,49083.667,49080.333,28521
+aerial,Songdo Vision,9,marked,1,3,1,1,0,0,49083.667,49083.667,28521
+aerial,Songdo Vision,9,marked,all,3,1,1,0,0,49083.667,49083.667,28521
+aerial,Songdo Vision,9,selected,1,3,1,1,0,0,49083.667,49080.333,28521
+aerial,Songdo Vision,9,selected,all,3,1,1,0,0,49083.667,49080.333,28521
+aerial,Songdo Vision,9,zoomed,1,3,1,1,1,1,49083.667,49075.667,28521
+aerial,Songdo Vision,9,zoomed,all,3,1,1,1,1,49083.667,49075.667,28521
+aerial,Songdo Vision,all,current,1,65,17,14,4,7,49078.846,49075.154,28521
+aerial,Songdo Vision,all,current,9,21,2,13,11,0,49080.429,49076.238,28521
+aerial,Songdo Vision,all,current,all,86,19,27,15,7,49079.233,49075.419,28521
+aerial,Songdo Vision,all,marked,1,65,17,46,33,4,49078.846,49078.969,28521
+aerial,Songdo Vision,all,marked,9,21,2,4,3,1,49080.429,49078.81,28521
+aerial,Songdo Vision,all,marked,all,86,19,50,36,5,49079.233,49078.93,28521
+aerial,Songdo Vision,all,selected,1,65,17,26,16,7,49078.846,49076.662,28521
+aerial,Songdo Vision,all,selected,9,21,2,11,10,1,49080.429,49077.095,28521
+aerial,Songdo Vision,all,selected,all,86,19,37,26,8,49079.233,49076.767,28521
+aerial,Songdo Vision,all,zoomed,1,65,17,19,11,9,49078.846,49075.369,28521
+aerial,Songdo Vision,all,zoomed,9,21,2,13,12,1,49080.429,49075.571,28521
+aerial,Songdo Vision,all,zoomed,all,86,19,32,23,10,49079.233,49075.419,28521
+aerial,Songdo Vision,bird,current,1,65,17,14,4,7,49078.846,49075.154,28521
+aerial,Songdo Vision,bird,current,9,21,2,13,11,0,49080.429,49076.238,28521
+aerial,Songdo Vision,bird,current,all,86,19,27,15,7,49079.233,49075.419,28521
+aerial,Songdo Vision,bird,marked,1,65,17,46,33,4,49078.846,49078.969,28521
+aerial,Songdo Vision,bird,marked,9,21,2,4,3,1,49080.429,49078.81,28521
+aerial,Songdo Vision,bird,marked,all,86,19,50,36,5,49079.233,49078.93,28521
+aerial,Songdo Vision,bird,selected,1,65,17,26,16,7,49078.846,49076.662,28521
+aerial,Songdo Vision,bird,selected,9,21,2,11,10,1,49080.429,49077.095,28521
+aerial,Songdo Vision,bird,selected,all,86,19,37,26,8,49079.233,49076.767,28521
+aerial,Songdo Vision,bird,zoomed,1,65,17,19,11,9,49078.846,49075.369,28521
+aerial,Songdo Vision,bird,zoomed,9,21,2,13,12,1,49080.429,49075.571,28521
+aerial,Songdo Vision,bird,zoomed,all,86,19,32,23,10,49079.233,49075.419,28521
+aerial,Songdo Vision truck crops,0,current,9,3,0,3,3,0,49079,49073,28521
+aerial,Songdo Vision truck crops,0,current,all,3,0,3,3,0,49079,49073,28521
+aerial,Songdo Vision truck crops,0,marked,9,3,0,2,2,0,49079,49076.333,28521
+aerial,Songdo Vision truck crops,0,marked,all,3,0,2,2,0,49079,49076.333,28521
+aerial,Songdo Vision truck crops,0,selected,9,3,0,2,2,0,49079,49077.667,28521
+aerial,Songdo Vision truck crops,0,selected,all,3,0,2,2,0,49079,49077.667,28521
+aerial,Songdo Vision truck crops,0,zoomed,9,3,0,3,3,0,49079,49073,28521
+aerial,Songdo Vision truck crops,0,zoomed,all,3,0,3,3,0,49079,49073,28521
+aerial,Songdo Vision truck crops,1,current,9,3,0,3,3,0,49079.667,49073.667,28521
+aerial,Songdo Vision truck crops,1,current,all,3,0,3,3,0,49079.667,49073.667,28521
+aerial,Songdo Vision truck crops,1,marked,9,3,0,1,1,0,49079.667,49079.667,28521
+aerial,Songdo Vision truck crops,1,marked,all,3,0,1,1,0,49079.667,49079.667,28521
+aerial,Songdo Vision truck crops,1,selected,9,3,0,1,1,0,49079.667,49078.333,28521
+aerial,Songdo Vision truck crops,1,selected,all,3,0,1,1,0,49079.667,49078.333,28521
+aerial,Songdo Vision truck crops,1,zoomed,9,3,0,2,2,0,49079.667,49075,28521
+aerial,Songdo Vision truck crops,1,zoomed,all,3,0,2,2,0,49079.667,49075,28521
+aerial,Songdo Vision truck crops,12,current,9,2,2,2,0,0,49075,49075,28521
+aerial,Songdo Vision truck crops,12,current,all,2,2,2,0,0,49075,49075,28521
+aerial,Songdo Vision truck crops,12,marked,9,2,2,2,0,0,49075,49075,28521
+aerial,Songdo Vision truck crops,12,marked,all,2,2,2,0,0,49075,49075,28521
+aerial,Songdo Vision truck crops,12,selected,9,2,2,2,0,0,49075,49075,28521
+aerial,Songdo Vision truck crops,12,selected,all,2,2,2,0,0,49075,49075,28521
+aerial,Songdo Vision truck crops,12,zoomed,9,2,2,2,0,0,49075,49075,28521
+aerial,Songdo Vision truck crops,12,zoomed,all,2,2,2,0,0,49075,49075,28521
+aerial,Songdo Vision truck crops,14,current,9,1,1,1,0,0,49073,49073,28521
+aerial,Songdo Vision truck crops,14,current,all,1,1,1,0,0,49073,49073,28521
+aerial,Songdo Vision truck crops,14,marked,9,1,1,0,0,1,49073,49083,28521
+aerial,Songdo Vision truck crops,14,marked,all,1,1,0,0,1,49073,49083,28521
+aerial,Songdo Vision truck crops,14,selected,9,1,1,1,0,0,49073,49073,28521
+aerial,Songdo Vision truck crops,14,selected,all,1,1,1,0,0,49073,49073,28521
+aerial,Songdo Vision truck crops,14,zoomed,9,1,1,1,0,0,49073,49073,28521
+aerial,Songdo Vision truck crops,14,zoomed,all,1,1,1,0,0,49073,49073,28521
+aerial,Songdo Vision truck crops,15,current,9,1,0,0,0,0,49083,49083,28521
+aerial,Songdo Vision truck crops,15,current,all,1,0,0,0,0,49083,49083,28521
+aerial,Songdo Vision truck crops,15,marked,9,1,0,0,0,0,49083,49081,28521
+aerial,Songdo Vision truck crops,15,marked,all,1,0,0,0,0,49083,49081,28521
+aerial,Songdo Vision truck crops,15,selected,9,1,0,0,0,0,49083,49083,28521
+aerial,Songdo Vision truck crops,15,selected,all,1,0,0,0,0,49083,49083,28521
+aerial,Songdo Vision truck crops,15,zoomed,9,1,0,1,1,0,49083,49077,28521
+aerial,Songdo Vision truck crops,15,zoomed,all,1,0,1,1,0,49083,49077,28521
+aerial,Songdo Vision truck crops,16,current,9,1,0,0,0,0,49079,49081,28521
+aerial,Songdo Vision truck crops,16,current,all,1,0,0,0,0,49079,49081,28521
+aerial,Songdo Vision truck crops,16,marked,9,1,0,1,1,0,49079,49075,28521
+aerial,Songdo Vision truck crops,16,marked,all,1,0,1,1,0,49079,49075,28521
+aerial,Songdo Vision truck crops,16,selected,9,1,0,0,0,0,49079,49081,28521
+aerial,Songdo Vision truck crops,16,selected,all,1,0,0,0,0,49079,49081,28521
+aerial,Songdo Vision truck crops,16,zoomed,9,1,0,0,0,0,49079,49081,28521
+aerial,Songdo Vision truck crops,16,zoomed,all,1,0,0,0,0,49079,49081,28521
+aerial,Songdo Vision truck crops,17,current,9,1,0,1,1,0,49073,49073,28521
+aerial,Songdo Vision truck crops,17,current,all,1,0,1,1,0,49073,49073,28521
+aerial,Songdo Vision truck crops,17,marked,9,1,0,1,1,0,49073,49073,28521
+aerial,Songdo Vision truck crops,17,marked,all,1,0,1,1,0,49073,49073,28521
+aerial,Songdo Vision truck crops,17,selected,9,1,0,1,1,0,49073,49073,28521
+aerial,Songdo Vision truck crops,17,selected,all,1,0,1,1,0,49073,49073,28521
+aerial,Songdo Vision truck crops,17,zoomed,9,1,0,1,1,0,49073,49073,28521
+aerial,Songdo Vision truck crops,17,zoomed,all,1,0,1,1,0,49073,49073,28521
+aerial,Songdo Vision truck crops,18,current,9,2,1,2,1,0,49074,49073,28521
+aerial,Songdo Vision truck crops,18,current,all,2,1,2,1,0,49074,49073,28521
+aerial,Songdo Vision truck crops,18,marked,9,2,1,1,0,0,49074,49076,28521
+aerial,Songdo Vision truck crops,18,marked,all,2,1,1,0,0,49074,49076,28521
+aerial,Songdo Vision truck crops,18,selected,9,2,1,1,1,1,49074,49077,28521
+aerial,Songdo Vision truck crops,18,selected,all,2,1,1,1,1,49074,49077,28521
+aerial,Songdo Vision truck crops,18,zoomed,9,2,1,1,1,1,49074,49077,28521
+aerial,Songdo Vision truck crops,18,zoomed,all,2,1,1,1,1,49074,49077,28521
+aerial,Songdo Vision truck crops,19,current,9,4,2,4,2,0,49075,49073,28521
+aerial,Songdo Vision truck crops,19,current,all,4,2,4,2,0,49075,49073,28521
+aerial,Songdo Vision truck crops,19,marked,9,4,2,1,1,2,49075,49076,28521
+aerial,Songdo Vision truck crops,19,marked,all,4,2,1,1,2,49075,49076,28521
+aerial,Songdo Vision truck crops,19,selected,9,4,2,4,2,0,49075,49073,28521
+aerial,Songdo Vision truck crops,19,selected,all,4,2,4,2,0,49075,49073,28521
+aerial,Songdo Vision truck crops,19,zoomed,9,4,2,4,2,0,49075,49074.5,28521
+aerial,Songdo Vision truck crops,19,zoomed,all,4,2,4,2,0,49075,49074.5,28521
+aerial,Songdo Vision truck crops,2,current,9,1,0,0,0,0,49081,49081,28521
+aerial,Songdo Vision truck crops,2,current,all,1,0,0,0,0,49081,49081,28521
+aerial,Songdo Vision truck crops,2,marked,9,1,0,0,0,0,49081,49081,28521
+aerial,Songdo Vision truck crops,2,marked,all,1,0,0,0,0,49081,49081,28521
+aerial,Songdo Vision truck crops,2,selected,9,1,0,0,0,0,49081,49081,28521
+aerial,Songdo Vision truck crops,2,selected,all,1,0,0,0,0,49081,49081,28521
+aerial,Songdo Vision truck crops,2,zoomed,9,1,0,0,0,0,49081,49083,28521
+aerial,Songdo Vision truck crops,2,zoomed,all,1,0,0,0,0,49081,49083,28521
+aerial,Songdo Vision truck crops,20,current,9,1,0,1,1,0,49077,49073,28521
+aerial,Songdo Vision truck crops,20,current,all,1,0,1,1,0,49077,49073,28521
+aerial,Songdo Vision truck crops,20,marked,9,1,0,1,1,0,49077,49071,28521
+aerial,Songdo Vision truck crops,20,marked,all,1,0,1,1,0,49077,49071,28521
+aerial,Songdo Vision truck crops,20,selected,9,1,0,1,1,0,49077,49073,28521
+aerial,Songdo Vision truck crops,20,selected,all,1,0,1,1,0,49077,49073,28521
+aerial,Songdo Vision truck crops,20,zoomed,9,1,0,0,0,0,49077,49083,28521
+aerial,Songdo Vision truck crops,20,zoomed,all,1,0,0,0,0,49077,49083,28521
+aerial,Songdo Vision truck crops,22,current,9,1,0,0,0,0,49085,49083,28521
+aerial,Songdo Vision truck crops,22,current,all,1,0,0,0,0,49085,49083,28521
+aerial,Songdo Vision truck crops,22,marked,9,1,0,0,0,0,49085,49083,28521
+aerial,Songdo Vision truck crops,22,marked,all,1,0,0,0,0,49085,49083,28521
+aerial,Songdo Vision truck crops,22,selected,9,1,0,1,1,0,49085,49073,28521
+aerial,Songdo Vision truck crops,22,selected,all,1,0,1,1,0,49085,49073,28521
+aerial,Songdo Vision truck crops,22,zoomed,9,1,0,1,1,0,49085,49073,28521
+aerial,Songdo Vision truck crops,22,zoomed,all,1,0,1,1,0,49085,49073,28521
+aerial,Songdo Vision truck crops,24,current,9,1,0,1,1,0,49079,49073,28521
+aerial,Songdo Vision truck crops,24,current,all,1,0,1,1,0,49079,49073,28521
+aerial,Songdo Vision truck crops,24,marked,9,1,0,1,1,0,49079,49073,28521
+aerial,Songdo Vision truck crops,24,marked,all,1,0,1,1,0,49079,49073,28521
+aerial,Songdo Vision truck crops,24,selected,9,1,0,1,1,0,49079,49073,28521
+aerial,Songdo Vision truck crops,24,selected,all,1,0,1,1,0,49079,49073,28521
+aerial,Songdo Vision truck crops,24,zoomed,9,1,0,0,0,0,49079,49079,28521
+aerial,Songdo Vision truck crops,24,zoomed,all,1,0,0,0,0,49079,49079,28521
+aerial,Songdo Vision truck crops,25,current,9,3,1,1,0,0,49079,49079,28521
+aerial,Songdo Vision truck crops,25,current,all,3,1,1,0,0,49079,49079,28521
+aerial,Songdo Vision truck crops,25,marked,9,3,1,0,0,1,49079,49078.333,28521
+aerial,Songdo Vision truck crops,25,marked,all,3,1,0,0,1,49079,49078.333,28521
+aerial,Songdo Vision truck crops,25,selected,9,3,1,1,0,0,49079,49079,28521
+aerial,Songdo Vision truck crops,25,selected,all,3,1,1,0,0,49079,49079,28521
+aerial,Songdo Vision truck crops,25,zoomed,9,3,1,1,0,0,49079,49078.333,28521
+aerial,Songdo Vision truck crops,25,zoomed,all,3,1,1,0,0,49079,49078.333,28521
+aerial,Songdo Vision truck crops,27,current,9,2,0,1,1,0,49080,49079,28521
+aerial,Songdo Vision truck crops,27,current,all,2,0,1,1,0,49080,49079,28521
+aerial,Songdo Vision truck crops,27,marked,9,2,0,1,1,0,49080,49079,28521
+aerial,Songdo Vision truck crops,27,marked,all,2,0,1,1,0,49080,49079,28521
+aerial,Songdo Vision truck crops,27,selected,9,2,0,1,1,0,49080,49079,28521
+aerial,Songdo Vision truck crops,27,selected,all,2,0,1,1,0,49080,49079,28521
+aerial,Songdo Vision truck crops,27,zoomed,9,2,0,1,1,0,49080,49079,28521
+aerial,Songdo Vision truck crops,27,zoomed,all,2,0,1,1,0,49080,49079,28521
+aerial,Songdo Vision truck crops,30,current,9,1,1,1,0,0,49073,49073,28521
+aerial,Songdo Vision truck crops,30,current,all,1,1,1,0,0,49073,49073,28521
+aerial,Songdo Vision truck crops,30,marked,9,1,1,1,0,0,49073,49075,28521
+aerial,Songdo Vision truck crops,30,marked,all,1,1,1,0,0,49073,49075,28521
+aerial,Songdo Vision truck crops,30,selected,9,1,1,1,0,0,49073,49073,28521
+aerial,Songdo Vision truck crops,30,selected,all,1,1,1,0,0,49073,49073,28521
+aerial,Songdo Vision truck crops,30,zoomed,9,1,1,1,0,0,49073,49073,28521
+aerial,Songdo Vision truck crops,30,zoomed,all,1,1,1,0,0,49073,49073,28521
+aerial,Songdo Vision truck crops,31,current,9,3,0,1,1,0,49083,49077.667,28521
+aerial,Songdo Vision truck crops,31,current,all,3,0,1,1,0,49083,49077.667,28521
+aerial,Songdo Vision truck crops,31,marked,9,3,0,0,0,0,49083,49081.667,28521
+aerial,Songdo Vision truck crops,31,marked,all,3,0,0,0,0,49083,49081.667,28521
+aerial,Songdo Vision truck crops,31,selected,9,3,0,1,1,0,49083,49079.667,28521
+aerial,Songdo Vision truck crops,31,selected,all,3,0,1,1,0,49083,49079.667,28521
+aerial,Songdo Vision truck crops,31,zoomed,9,3,0,2,2,0,49083,49077.667,28521
+aerial,Songdo Vision truck crops,31,zoomed,all,3,0,2,2,0,49083,49077.667,28521
+aerial,Songdo Vision truck crops,34,current,9,3,0,3,3,0,49079.667,49075.667,28521
+aerial,Songdo Vision truck crops,34,current,all,3,0,3,3,0,49079.667,49075.667,28521
+aerial,Songdo Vision truck crops,34,marked,9,3,0,3,3,0,49079.667,49073.667,28521
+aerial,Songdo Vision truck crops,34,marked,all,3,0,3,3,0,49079.667,49073.667,28521
+aerial,Songdo Vision truck crops,34,selected,9,3,0,3,3,0,49079.667,49075.667,28521
+aerial,Songdo Vision truck crops,34,selected,all,3,0,3,3,0,49079.667,49075.667,28521
+aerial,Songdo Vision truck crops,34,zoomed,9,3,0,1,1,0,49079.667,49077,28521
+aerial,Songdo Vision truck crops,34,zoomed,all,3,0,1,1,0,49079.667,49077,28521
+aerial,Songdo Vision truck crops,35,current,9,1,0,1,1,0,49079,49075,28521
+aerial,Songdo Vision truck crops,35,current,all,1,0,1,1,0,49079,49075,28521
+aerial,Songdo Vision truck crops,35,marked,9,1,0,0,0,0,49079,49083,28521
+aerial,Songdo Vision truck crops,35,marked,all,1,0,0,0,0,49079,49083,28521
+aerial,Songdo Vision truck crops,35,selected,9,1,0,1,1,0,49079,49075,28521
+aerial,Songdo Vision truck crops,35,selected,all,1,0,1,1,0,49079,49075,28521
+aerial,Songdo Vision truck crops,35,zoomed,9,1,0,1,1,0,49079,49075,28521
+aerial,Songdo Vision truck crops,35,zoomed,all,1,0,1,1,0,49079,49075,28521
+aerial,Songdo Vision truck crops,37,current,9,1,1,1,0,0,49075,49075,28521
+aerial,Songdo Vision truck crops,37,current,all,1,1,1,0,0,49075,49075,28521
+aerial,Songdo Vision truck crops,37,marked,9,1,1,0,0,1,49075,49081,28521
+aerial,Songdo Vision truck crops,37,marked,all,1,1,0,0,1,49075,49081,28521
+aerial,Songdo Vision truck crops,37,selected,9,1,1,1,0,0,49075,49075,28521
+aerial,Songdo Vision truck crops,37,selected,all,1,1,1,0,0,49075,49075,28521
+aerial,Songdo Vision truck crops,37,zoomed,9,1,1,1,0,0,49075,49071,28521
+aerial,Songdo Vision truck crops,37,zoomed,all,1,1,1,0,0,49075,49071,28521
+aerial,Songdo Vision truck crops,38,current,9,3,1,3,2,0,49078.333,49075,28521
+aerial,Songdo Vision truck crops,38,current,all,3,1,3,2,0,49078.333,49075,28521
+aerial,Songdo Vision truck crops,38,marked,9,3,1,1,1,1,49078.333,49080.333,28521
+aerial,Songdo Vision truck crops,38,marked,all,3,1,1,1,1,49078.333,49080.333,28521
+aerial,Songdo Vision truck crops,38,selected,9,3,1,1,1,1,49078.333,49079.667,28521
+aerial,Songdo Vision truck crops,38,selected,all,3,1,1,1,1,49078.333,49079.667,28521
+aerial,Songdo Vision truck crops,38,zoomed,9,3,1,3,2,0,49078.333,49073,28521
+aerial,Songdo Vision truck crops,38,zoomed,all,3,1,3,2,0,49078.333,49073,28521
+aerial,Songdo Vision truck crops,39,current,9,1,1,1,0,0,49071,49073,28521
+aerial,Songdo Vision truck crops,39,current,all,1,1,1,0,0,49071,49073,28521
+aerial,Songdo Vision truck crops,39,marked,9,1,1,0,0,1,49071,49081,28521
+aerial,Songdo Vision truck crops,39,marked,all,1,1,0,0,1,49071,49081,28521
+aerial,Songdo Vision truck crops,39,selected,9,1,1,1,0,0,49071,49073,28521
+aerial,Songdo Vision truck crops,39,selected,all,1,1,1,0,0,49071,49073,28521
+aerial,Songdo Vision truck crops,39,zoomed,9,1,1,1,0,0,49071,49073,28521
+aerial,Songdo Vision truck crops,39,zoomed,all,1,1,1,0,0,49071,49073,28521
+aerial,Songdo Vision truck crops,4,current,9,3,0,1,1,0,49079,49075.667,28521
+aerial,Songdo Vision truck crops,4,current,all,3,0,1,1,0,49079,49075.667,28521
+aerial,Songdo Vision truck crops,4,marked,9,3,0,1,1,0,49079,49077,28521
+aerial,Songdo Vision truck crops,4,marked,all,3,0,1,1,0,49079,49077,28521
+aerial,Songdo Vision truck crops,4,selected,9,3,0,0,0,0,49079,49081,28521
+aerial,Songdo Vision truck crops,4,selected,all,3,0,0,0,0,49079,49081,28521
+aerial,Songdo Vision truck crops,4,zoomed,9,3,0,2,2,0,49079,49074.333,28521
+aerial,Songdo Vision truck crops,4,zoomed,all,3,0,2,2,0,49079,49074.333,28521
+aerial,Songdo Vision truck crops,40,current,9,1,0,0,0,0,49083,49081,28521
+aerial,Songdo Vision truck crops,40,current,all,1,0,0,0,0,49083,49081,28521
+aerial,Songdo Vision truck crops,40,marked,9,1,0,0,0,0,49083,49081,28521
+aerial,Songdo Vision truck crops,40,marked,all,1,0,0,0,0,49083,49081,28521
+aerial,Songdo Vision truck crops,40,selected,9,1,0,0,0,0,49083,49081,28521
+aerial,Songdo Vision truck crops,40,selected,all,1,0,0,0,0,49083,49081,28521
+aerial,Songdo Vision truck crops,40,zoomed,9,1,0,0,0,0,49083,49083,28521
+aerial,Songdo Vision truck crops,40,zoomed,all,1,0,0,0,0,49083,49083,28521
+aerial,Songdo Vision truck crops,41,current,9,1,1,1,0,0,49073,49073,28521
+aerial,Songdo Vision truck crops,41,current,all,1,1,1,0,0,49073,49073,28521
+aerial,Songdo Vision truck crops,41,marked,9,1,1,0,0,1,49073,49069,28521
+aerial,Songdo Vision truck crops,41,marked,all,1,1,0,0,1,49073,49069,28521
+aerial,Songdo Vision truck crops,41,selected,9,1,1,0,0,1,49073,49083,28521
+aerial,Songdo Vision truck crops,41,selected,all,1,1,0,0,1,49073,49083,28521
+aerial,Songdo Vision truck crops,41,zoomed,9,1,1,1,0,0,49073,49071,28521
+aerial,Songdo Vision truck crops,41,zoomed,all,1,1,1,0,0,49073,49071,28521
+aerial,Songdo Vision truck crops,42,current,9,1,0,1,1,0,49079,49073,28521
+aerial,Songdo Vision truck crops,42,current,all,1,0,1,1,0,49079,49073,28521
+aerial,Songdo Vision truck crops,42,marked,9,1,0,0,0,0,49079,49077,28521
+aerial,Songdo Vision truck crops,42,marked,all,1,0,0,0,0,49079,49077,28521
+aerial,Songdo Vision truck crops,42,selected,9,1,0,1,1,0,49079,49073,28521
+aerial,Songdo Vision truck crops,42,selected,all,1,0,1,1,0,49079,49073,28521
+aerial,Songdo Vision truck crops,42,zoomed,9,1,0,1,1,0,49079,49075,28521
+aerial,Songdo Vision truck crops,42,zoomed,all,1,0,1,1,0,49079,49075,28521
+aerial,Songdo Vision truck crops,43,current,9,1,0,1,1,0,49075,49071,28521
+aerial,Songdo Vision truck crops,43,current,all,1,0,1,1,0,49075,49071,28521
+aerial,Songdo Vision truck crops,43,marked,9,1,0,0,0,0,49075,49077,28521
+aerial,Songdo Vision truck crops,43,marked,all,1,0,0,0,0,49075,49077,28521
+aerial,Songdo Vision truck crops,43,selected,9,1,0,0,0,0,49075,49079,28521
+aerial,Songdo Vision truck crops,43,selected,all,1,0,0,0,0,49075,49079,28521
+aerial,Songdo Vision truck crops,43,zoomed,9,1,0,1,1,0,49075,49073,28521
+aerial,Songdo Vision truck crops,43,zoomed,all,1,0,1,1,0,49075,49073,28521
+aerial,Songdo Vision truck crops,44,current,9,1,0,1,1,0,49079,49073,28521
+aerial,Songdo Vision truck crops,44,current,all,1,0,1,1,0,49079,49073,28521
+aerial,Songdo Vision truck crops,44,marked,9,1,0,0,0,0,49079,49083,28521
+aerial,Songdo Vision truck crops,44,marked,all,1,0,0,0,0,49079,49083,28521
+aerial,Songdo Vision truck crops,44,selected,9,1,0,1,1,0,49079,49073,28521
+aerial,Songdo Vision truck crops,44,selected,all,1,0,1,1,0,49079,49073,28521
+aerial,Songdo Vision truck crops,44,zoomed,9,1,0,1,1,0,49079,49073,28521
+aerial,Songdo Vision truck crops,44,zoomed,all,1,0,1,1,0,49079,49073,28521
+aerial,Songdo Vision truck crops,48,current,9,1,0,1,1,0,49081,49075,28521
+aerial,Songdo Vision truck crops,48,current,all,1,0,1,1,0,49081,49075,28521
+aerial,Songdo Vision truck crops,48,marked,9,1,0,1,1,0,49081,49075,28521
+aerial,Songdo Vision truck crops,48,marked,all,1,0,1,1,0,49081,49075,28521
+aerial,Songdo Vision truck crops,48,selected,9,1,0,1,1,0,49081,49075,28521
+aerial,Songdo Vision truck crops,48,selected,all,1,0,1,1,0,49081,49075,28521
+aerial,Songdo Vision truck crops,48,zoomed,9,1,0,1,1,0,49081,49073,28521
+aerial,Songdo Vision truck crops,48,zoomed,all,1,0,1,1,0,49081,49073,28521
+aerial,Songdo Vision truck crops,49,current,9,3,1,2,1,0,49080.333,49077.667,28521
+aerial,Songdo Vision truck crops,49,current,all,3,1,2,1,0,49080.333,49077.667,28521
+aerial,Songdo Vision truck crops,49,marked,9,3,1,2,1,0,49080.333,49077,28521
+aerial,Songdo Vision truck crops,49,marked,all,3,1,2,1,0,49080.333,49077,28521
+aerial,Songdo Vision truck crops,49,selected,9,3,1,1,1,1,49080.333,49079.667,28521
+aerial,Songdo Vision truck crops,49,selected,all,3,1,1,1,1,49080.333,49079.667,28521
+aerial,Songdo Vision truck crops,49,zoomed,9,3,1,1,1,1,49080.333,49079.667,28521
+aerial,Songdo Vision truck crops,49,zoomed,all,3,1,1,1,1,49080.333,49079.667,28521
+aerial,Songdo Vision truck crops,5,current,9,1,0,0,0,0,49083,49075,28521
+aerial,Songdo Vision truck crops,5,current,all,1,0,0,0,0,49083,49075,28521
+aerial,Songdo Vision truck crops,5,marked,9,1,0,0,0,0,49083,49081,28521
+aerial,Songdo Vision truck crops,5,marked,all,1,0,0,0,0,49083,49081,28521
+aerial,Songdo Vision truck crops,5,selected,9,1,0,0,0,0,49083,49075,28521
+aerial,Songdo Vision truck crops,5,selected,all,1,0,0,0,0,49083,49075,28521
+aerial,Songdo Vision truck crops,5,zoomed,9,1,0,1,1,0,49083,49075,28521
+aerial,Songdo Vision truck crops,5,zoomed,all,1,0,1,1,0,49083,49075,28521
+aerial,Songdo Vision truck crops,50,current,9,2,0,1,1,0,49081,49076,28521
+aerial,Songdo Vision truck crops,50,current,all,2,0,1,1,0,49081,49076,28521
+aerial,Songdo Vision truck crops,50,marked,9,2,0,1,1,0,49081,49075,28521
+aerial,Songdo Vision truck crops,50,marked,all,2,0,1,1,0,49081,49075,28521
+aerial,Songdo Vision truck crops,50,selected,9,2,0,2,2,0,49081,49073,28521
+aerial,Songdo Vision truck crops,50,selected,all,2,0,2,2,0,49081,49073,28521
+aerial,Songdo Vision truck crops,50,zoomed,9,2,0,2,2,0,49081,49073,28521
+aerial,Songdo Vision truck crops,50,zoomed,all,2,0,2,2,0,49081,49073,28521
+aerial,Songdo Vision truck crops,51,current,9,2,1,2,1,0,49074,49072,28521
+aerial,Songdo Vision truck crops,51,current,all,2,1,2,1,0,49074,49072,28521
+aerial,Songdo Vision truck crops,51,marked,9,2,1,2,1,0,49074,49070,28521
+aerial,Songdo Vision truck crops,51,marked,all,2,1,2,1,0,49074,49070,28521
+aerial,Songdo Vision truck crops,51,selected,9,2,1,1,1,1,49074,49078,28521
+aerial,Songdo Vision truck crops,51,selected,all,2,1,1,1,1,49074,49078,28521
+aerial,Songdo Vision truck crops,51,zoomed,9,2,1,2,1,0,49074,49072,28521
+aerial,Songdo Vision truck crops,51,zoomed,all,2,1,2,1,0,49074,49072,28521
+aerial,Songdo Vision truck crops,52,current,9,3,1,2,1,0,49079.667,49077.667,28521
+aerial,Songdo Vision truck crops,52,current,all,3,1,2,1,0,49079.667,49077.667,28521
+aerial,Songdo Vision truck crops,52,marked,9,3,1,1,1,1,49079.667,49078.333,28521
+aerial,Songdo Vision truck crops,52,marked,all,3,1,1,1,1,49079.667,49078.333,28521
+aerial,Songdo Vision truck crops,52,selected,9,3,1,2,1,0,49079.667,49077,28521
+aerial,Songdo Vision truck crops,52,selected,all,3,1,2,1,0,49079.667,49077,28521
+aerial,Songdo Vision truck crops,52,zoomed,9,3,1,2,1,0,49079.667,49077,28521
+aerial,Songdo Vision truck crops,52,zoomed,all,3,1,2,1,0,49079.667,49077,28521
+aerial,Songdo Vision truck crops,7,current,9,3,1,0,0,1,49079.667,49081,28521
+aerial,Songdo Vision truck crops,7,current,all,3,1,0,0,1,49079.667,49081,28521
+aerial,Songdo Vision truck crops,7,marked,9,3,1,0,0,1,49079.667,49082.333,28521
+aerial,Songdo Vision truck crops,7,marked,all,3,1,0,0,1,49079.667,49082.333,28521
+aerial,Songdo Vision truck crops,7,selected,9,3,1,1,1,1,49079.667,49080.333,28521
+aerial,Songdo Vision truck crops,7,selected,all,3,1,1,1,1,49079.667,49080.333,28521
+aerial,Songdo Vision truck crops,7,zoomed,9,3,1,2,1,0,49079.667,49079,28521
+aerial,Songdo Vision truck crops,7,zoomed,all,3,1,2,1,0,49079.667,49079,28521
+aerial,Songdo Vision truck crops,9,current,9,2,1,1,0,0,49080,49076,28521
+aerial,Songdo Vision truck crops,9,current,all,2,1,1,0,0,49080,49076,28521
+aerial,Songdo Vision truck crops,9,marked,9,2,1,1,0,0,49080,49080,28521
+aerial,Songdo Vision truck crops,9,marked,all,2,1,1,0,0,49080,49080,28521
+aerial,Songdo Vision truck crops,9,selected,9,2,1,1,0,0,49080,49078,28521
+aerial,Songdo Vision truck crops,9,selected,all,2,1,1,0,0,49080,49078,28521
+aerial,Songdo Vision truck crops,9,zoomed,9,2,1,1,1,1,49080,49079,28521
+aerial,Songdo Vision truck crops,9,zoomed,all,2,1,1,1,1,49080,49079,28521
+aerial,Songdo Vision truck crops,all,current,9,65,17,45,29,1,49078.477,49075.831,28521
+aerial,Songdo Vision truck crops,all,current,all,65,17,45,29,1,49078.477,49075.831,28521
+aerial,Songdo Vision truck crops,all,marked,9,65,17,26,19,10,49078.477,49077.708,28521
+aerial,Songdo Vision truck crops,all,marked,all,65,17,26,19,10,49078.477,49077.708,28521
+aerial,Songdo Vision truck crops,all,selected,9,65,17,37,26,6,49078.477,49077.246,28521
+aerial,Songdo Vision truck crops,all,selected,all,65,17,37,26,6,49078.477,49077.246,28521
+aerial,Songdo Vision truck crops,all,zoomed,9,65,17,46,32,3,49078.477,49075.954,28521
+aerial,Songdo Vision truck crops,all,zoomed,all,65,17,46,32,3,49078.477,49075.954,28521
+aerial,Songdo Vision truck crops,bird,current,9,65,17,45,29,1,49078.477,49075.831,28521
+aerial,Songdo Vision truck crops,bird,current,all,65,17,45,29,1,49078.477,49075.831,28521
+aerial,Songdo Vision truck crops,bird,marked,9,65,17,26,19,10,49078.477,49077.708,28521
+aerial,Songdo Vision truck crops,bird,marked,all,65,17,26,19,10,49078.477,49077.708,28521
+aerial,Songdo Vision truck crops,bird,selected,9,65,17,37,26,6,49078.477,49077.246,28521
+aerial,Songdo Vision truck crops,bird,selected,all,65,17,37,26,6,49078.477,49077.246,28521
+aerial,Songdo Vision truck crops,bird,zoomed,9,65,17,46,32,3,49078.477,49075.954,28521
+aerial,Songdo Vision truck crops,bird,zoomed,all,65,17,46,32,3,49078.477,49075.954,28521

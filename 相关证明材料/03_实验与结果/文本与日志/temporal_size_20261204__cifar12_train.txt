@@ -1,0 +1,21 @@
+Released model INT8 validation: 2169/4000
+BN_FOLD_MAX_ABS_DEV 7.105e-15
+init1_joint epoch 1: float 2461, INT8 2450
+WROTE cifar_int8.h 213382 bytes
+BN_FOLD_MAX_ABS_DEV 7.105e-15
+init1_joint epoch 4: float 2484, INT8 2467
+WROTE cifar_int8.h 213375 bytes
+BN_FOLD_MAX_ABS_DEV 5.773e-15
+init1_joint epoch 8: float 2515, INT8 2489
+WROTE cifar_int8.h 213384 bytes
+BN_FOLD_MAX_ABS_DEV 8.438e-15
+init2_joint epoch 1: float 2439, INT8 2431
+WROTE cifar_int8.h 213336 bytes
+BN_FOLD_MAX_ABS_DEV 7.550e-15
+init2_joint epoch 4: float 2459, INT8 2446
+WROTE cifar_int8.h 213314 bytes
+BN_FOLD_MAX_ABS_DEV 6.217e-15
+init2_joint epoch 8: float 2476, INT8 2463
+WROTE cifar_int8.h 213307 bytes
+init1_joint: epoch 8, float 2515/4000, INT8 2489/4000
+init2_joint: epoch 8, float 2476/4000, INT8 2463/4000

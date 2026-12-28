@@ -1,0 +1,5 @@
+start,treatment,epoch,fraction,ordering,air,air_truck,car,truck,confirmed_truck,auto_car,auto_truck,false_truck,false_confirmed,car_n,truck_n,negative_n,road,road_n,road_car,road_car_n,road_truck,road_truck_n,cifar,cifar_n,cifar_car,cifar_car_n,cifar_truck,cifar_truck_n
+night_truck,jittered,2,0.4,0.012104486798189087,91,26,65,26,26,71,12,18,10,169,93,77,140,240,60,120,80,120,752,2000,109,200,116,200
+night_truck,localized,2,0.7,0.0032582160206206003,91,26,65,26,26,74,12,20,11,169,93,77,139,240,63,120,76,120,747,2000,108,200,115,200
+small_ordinary_plain_extra_side,jittered,4,0.7,0.023206335712633423,89,26,63,26,26,67,12,16,8,169,93,77,137,240,66,120,71,120,779,2000,111,200,115,200
+small_ordinary_plain_extra_side,localized,4,0.4,0.02367604965829541,90,25,65,25,25,73,12,14,9,169,93,77,139,240,73,120,66,120,776,2000,119,200,108,200

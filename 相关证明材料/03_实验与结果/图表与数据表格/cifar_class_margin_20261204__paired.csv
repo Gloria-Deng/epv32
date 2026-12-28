@@ -1,0 +1,4 @@
+split,net_correct,gain_pp,ci95_lower_pp,ci95_upper_pp
+calibration,24,1.172,0.396,1.948
+validation,-3,-0.075,-0.623,0.473
+test,-28,-0.280,-0.629,0.069

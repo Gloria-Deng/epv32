@@ -1,0 +1,10 @@
+source_id,url,content,status,accessed_at,notes
+github_repo,https://github.com/bsfsf/DroneVehicle-Night,official repository,verified,2026-12-07,Only README.md; no release assets.
+github_readme,https://raw.githubusercontent.com/bsfsf/DroneVehicle-Night/main/README.md,dataset overview and download links,verified,2026-12-07,"Claims 17,238 RGB-IR pairs and OBB labels."
+baidu,https://pan.baidu.com/s/1Oe7g_4c5XHPeuFsqphmumg,README download link,page_reachable_not_used,2026-12-07,Extraction code 4av6; download not completed.
+google_drive,https://drive.google.com/file/d/1kjbTMPQSJsbf_XD5Hi1T1A7F8ukaugHx/view?usp=sharing,README download link,unreachable,2026-12-07,Connection timed out in this environment.
+scidb_detail,https://www.scidb.cn/detail?dataSetId=19bef4848c2c4a7d8bdb63896670f96c,author-published V2 dataset page,verified,2026-12-07,"CC BY-NC-SA 4.0; 2 files; 8,325,771,875 bytes."
+doi,https://doi.org/10.57760/sciencedb.32435,dataset DOI,verified,2026-12-07,DataCite metadata verified.
+file_list_api,https://www.scidb.cn/api/gin-sdb-filetree/getAllUrl?dataSetId=19bef4848c2c4a7d8bdb63896670f96c&version=V2,two ZIP download URLs,verified,2026-12-07,Used HTTP Range to inspect ZIP without full download.
+zip_download,https://download.scidb.cn/download?fileId=ebd355692c0b926eadc7e70a112a062e&path=/V2/DroneVehicle-night.zip&fileName=DroneVehicle-night.zip,DroneVehicle-night.zip,range_read_and_selected_members_downloaded,2026-12-07,"8,325,770,544 bytes; selected RGB and IR members downloaded."
+trafficnight_reference,https://github.com/AIMSPolyU/TrafficNight,target viewpoint reference,verified,2026-12-07,README describes vertical aerial footage; used only as viewpoint reference.

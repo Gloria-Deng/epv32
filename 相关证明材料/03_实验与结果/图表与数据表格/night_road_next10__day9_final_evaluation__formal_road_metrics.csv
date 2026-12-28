@@ -1,0 +1,9 @@
+dimension,group,targets,with_suitable_candidate,selected,selected_and_correct,selected_another,returned_full_image,known_box_correct
+source,mio,108,47,32,10,14,36,29
+source,traffic,74,9,5,0,16,44,0
+date,unknown,108,47,32,10,14,36,29
+date,2023-10-27,15,0,0,0,0,15,0
+date,2023-11-01,59,9,5,0,16,29,0
+class,car,98,43,30,8,12,42,20
+class,truck,84,13,7,2,18,38,9
+overall,all,182,56,37,10,30,80,29

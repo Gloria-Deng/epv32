@@ -1,0 +1,392 @@
+{
+  "all_passed": true,
+  "checks": {
+    "current12_resident_32_rows": true,
+    "current12_resident_single_pass": true,
+    "current12_resident_correct": true,
+    "current12_resident_ordinary": true,
+    "current12_resident_selection_logged": true,
+    "current12_resident_reference_verified": true,
+    "current12_independent_32_rows": true,
+    "current12_independent_single_pass": true,
+    "current12_independent_correct": true,
+    "current12_independent_ordinary": true,
+    "current12_independent_selection_logged": true,
+    "current12_independent_reference_verified": true,
+    "current10_resident_32_rows": true,
+    "current10_resident_single_pass": true,
+    "current10_resident_correct": true,
+    "current10_resident_ordinary": true,
+    "current10_resident_selection_logged": true,
+    "current10_resident_reference_verified": true,
+    "road_single_located": true,
+    "keyword_switch": true,
+    "road_max_three": true,
+    "road_max_three_single_pass": true
+  },
+  "configs": {
+    "current12_resident": {
+      "rows": 32,
+      "correct": 26,
+      "ordinary": {
+        "input": "deer_test26.png",
+        "model": "image10",
+        "label": "deer",
+        "passes": 1,
+        "cycles": 34784,
+        "scores": [
+          -46,
+          -30,
+          -25,
+          -1,
+          8,
+          -14,
+          -1,
+          -18,
+          -52,
+          -30
+        ],
+        "elapsed_ms": 60.152,
+        "prepare_ms": 38.943,
+        "board_request_ms": 21.209,
+        "axi_upload_ms": 0.336917,
+        "arm_wait_ms": 1.235347,
+        "axi_read_ms": 0.129853
+      },
+      "mean_cycles": 34783.25
+    },
+    "current12_independent": {
+      "rows": 32,
+      "correct": 26,
+      "ordinary": {
+        "input": "deer_test26.png",
+        "model": "image10",
+        "label": "deer",
+        "passes": 1,
+        "cycles": 34774,
+        "scores": [
+          -46,
+          -30,
+          -25,
+          -1,
+          8,
+          -14,
+          -1,
+          -18,
+          -52,
+          -30
+        ],
+        "elapsed_ms": 93.531,
+        "prepare_ms": 73.043,
+        "board_request_ms": 20.488,
+        "axi_upload_ms": 0.293834,
+        "arm_wait_ms": 1.36688,
+        "axi_read_ms": 0.129169
+      },
+      "mean_cycles": 34773.25
+    },
+    "current10_resident": {
+      "rows": 32,
+      "correct": 25,
+      "ordinary": {
+        "input": "deer_test26.png",
+        "model": "image10",
+        "label": "deer",
+        "passes": 1,
+        "cycles": 21295,
+        "scores": [
+          -44,
+          -47,
+          -13,
+          1,
+          19,
+          -10,
+          -1,
+          2,
+          -56,
+          -29
+        ],
+        "elapsed_ms": 26.268,
+        "prepare_ms": 13.822,
+        "board_request_ms": 12.446,
+        "axi_upload_ms": 0.234689,
+        "arm_wait_ms": 0.902191,
+        "axi_read_ms": 0.127071
+      },
+      "mean_cycles": 21296.4375
+    }
+  },
+  "road_keyword": {
+    "road": {
+      "input": "00967_NAT2021_test_N01008_0_t0000.jpg",
+      "model": "image10",
+      "label": "automobile",
+      "passes": 1,
+      "cycles": 34788,
+      "scores": [
+        6,
+        29,
+        -9,
+        -25,
+        -19,
+        -36,
+        -22,
+        -34,
+        10,
+        3
+      ],
+      "elapsed_ms": 47.636,
+      "prepare_ms": 34.247,
+      "board_request_ms": 13.389,
+      "road_read_decode_ms": 16.126,
+      "road_input_prepare_ms": 4.423,
+      "road_locate_ms": 12.192,
+      "road_crop_ms": 1.071,
+      "road_quantize_ms": 0.147,
+      "road_prepare_ms": 33.959,
+      "axi_upload_ms": 0.286954,
+      "arm_wait_ms": 1.392806,
+      "axi_read_ms": 0.129471,
+      "road": {
+        "status": "car",
+        "vehicle_type": "����",
+        "located": true,
+        "vehicle_confirmed": true,
+        "meets_current_standard": true,
+        "report_vehicle": true,
+        "selected_box": [
+          0.5047149262290735,
+          0.5316905358892221,
+          0.04880448359709523,
+          0.05124178647994995,
+          0.7523879408836365
+        ],
+        "selected_box_pixels": [
+          625.8251327899786,
+          364.37014270745794,
+          35.139228189908636,
+          36.89408626556394
+        ]
+      },
+      "road_status": "car",
+      "road_vehicle_type": "����",
+      "road_reported_vehicle": true,
+      "road_located": true
+    },
+    "keyword": {
+      "input": "demo_replay.wav",
+      "model": "kws",
+      "label": "silence",
+      "passes": 1,
+      "cycles": 39196,
+      "scores": [
+        -1,
+        -9,
+        -5,
+        -6,
+        -4,
+        -2,
+        -1,
+        -7,
+        -7,
+        -3,
+        13,
+        -6
+      ],
+      "elapsed_ms": 21.122,
+      "prepare_ms": 14.88,
+      "board_request_ms": 6.242,
+      "road_read_decode_ms": 16.126,
+      "road_input_prepare_ms": 4.423,
+      "road_locate_ms": 12.192,
+      "road_crop_ms": 1.071,
+      "road_quantize_ms": 0.147,
+      "road_prepare_ms": 33.959,
+      "axi_upload_ms": 0.273883,
+      "arm_wait_ms": 1.375268,
+      "axi_read_ms": 0.093409
+    }
+  },
+  "road_max_three": {
+    "objects": [
+      {
+        "input": "00967_NAT2021_test_N01008_0_t0000.jpg",
+        "model": "image10",
+        "object_index": 0,
+        "object_count": 3,
+        "label": "automobile",
+        "passes": 1,
+        "cycles": 34790,
+        "scores": [
+          -3,
+          5,
+          -12,
+          -8,
+          -21,
+          -24,
+          -29,
+          -34,
+          -7,
+          -8
+        ],
+        "prepare_ms": 40.694,
+        "board_request_ms": 13.367,
+        "elapsed_ms": 54.063,
+        "road": {
+          "status": "car",
+          "vehicle_type": "����",
+          "located": true,
+          "vehicle_confirmed": true,
+          "meets_current_standard": true,
+          "report_vehicle": true,
+          "selected_box": [
+            0.6410204720497131,
+            0.7134104103308457,
+            0.13432931679945734,
+            0.060035843482384325
+          ],
+          "selected_box_pixels": [
+            693.1761858279888,
+            492.0425917845506,
+            96.71710809560932,
+            43.225807307316586
+          ]
+        },
+        "road_status": "car",
+        "road_vehicle_type": "����",
+        "road_reported_vehicle": true,
+        "road_located": true,
+        "road_read_decode_ms": 15.536,
+        "road_input_prepare_ms": 5.06,
+        "road_locate_ms": 16.093,
+        "road_crop_ms": 3.35,
+        "road_quantize_ms": 0.259,
+        "road_prepare_ms": 40.298,
+        "axi_upload_ms": 0.342339,
+        "arm_wait_ms": 1.23523,
+        "axi_read_ms": 0.133336
+      },
+      {
+        "input": "00967_NAT2021_test_N01008_0_t0000.jpg",
+        "model": "image10",
+        "object_index": 1,
+        "object_count": 3,
+        "label": "automobile",
+        "passes": 1,
+        "cycles": 34788,
+        "scores": [
+          6,
+          29,
+          -9,
+          -25,
+          -19,
+          -36,
+          -22,
+          -34,
+          10,
+          3
+        ],
+        "prepare_ms": 40.694,
+        "board_request_ms": 6.325,
+        "elapsed_ms": 60.555,
+        "road": {
+          "status": "car",
+          "vehicle_type": "����",
+          "located": true,
+          "vehicle_confirmed": true,
+          "meets_current_standard": true,
+          "report_vehicle": true,
+          "selected_box": [
+            0.5047149262290735,
+            0.5316905358892221,
+            0.04880448359709523,
+            0.05124178647994995
+          ],
+          "selected_box_pixels": [
+            625.8251327899786,
+            364.37014270745794,
+            35.139228189908636,
+            36.89408626556394
+          ]
+        },
+        "road_status": "car",
+        "road_vehicle_type": "����",
+        "road_reported_vehicle": true,
+        "road_located": true,
+        "road_read_decode_ms": 15.536,
+        "road_input_prepare_ms": 5.06,
+        "road_locate_ms": 16.093,
+        "road_crop_ms": 3.35,
+        "road_quantize_ms": 0.259,
+        "road_prepare_ms": 40.298,
+        "axi_upload_ms": 0.269901,
+        "arm_wait_ms": 1.228905,
+        "axi_read_ms": 0.109502
+      },
+      {
+        "input": "00967_NAT2021_test_N01008_0_t0000.jpg",
+        "model": "image10",
+        "object_index": 2,
+        "object_count": 3,
+        "label": "dog",
+        "passes": 1,
+        "cycles": 34784,
+        "scores": [
+          -45,
+          -31,
+          -13,
+          -5,
+          -21,
+          3,
+          -40,
+          -8,
+          -56,
+          -20
+        ],
+        "prepare_ms": 40.694,
+        "board_request_ms": 6.104,
+        "elapsed_ms": 66.901,
+        "road": {
+          "status": "vehicle_unconfirmed",
+          "vehicle_type": "����δȷ��",
+          "located": true,
+          "vehicle_confirmed": false,
+          "meets_current_standard": true,
+          "report_vehicle": false,
+          "selected_box": [
+            0.3422782463293809,
+            0.7540043645638687,
+            0.062899059515733,
+            0.09780020787165712
+          ],
+          "selected_box_pixels": [
+            503.79667593149037,
+            507.6750676521889,
+            45.287322851327815,
+            70.41614966759312
+          ]
+        },
+        "road_status": "vehicle_unconfirmed",
+        "road_vehicle_type": "����δȷ��",
+        "road_reported_vehicle": false,
+        "road_located": true,
+        "road_read_decode_ms": 15.536,
+        "road_input_prepare_ms": 5.06,
+        "road_locate_ms": 16.093,
+        "road_crop_ms": 3.35,
+        "road_quantize_ms": 0.259,
+        "road_prepare_ms": 40.298,
+        "axi_upload_ms": 0.266117,
+        "arm_wait_ms": 1.226529,
+        "axi_read_ms": 0.108985
+      }
+    ],
+    "aggregate": {
+      "input": "00967_NAT2021_test_N01008_0_t0000.jpg",
+      "model": "image10",
+      "object_count": 3,
+      "classification_calls": 3,
+      "whole_request_ms": 67.571
+    }
+  }
+}

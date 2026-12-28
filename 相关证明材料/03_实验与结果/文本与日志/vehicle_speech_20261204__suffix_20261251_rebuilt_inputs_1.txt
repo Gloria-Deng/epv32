@@ -1,0 +1,21 @@
+KWS_HOP_MS=250
+KWS_INPUT_MS=1000
+KWS_PROGRAM=kws_events
+KWS_NOISE_REDUCTION=1
+KWS_TIMING_SOURCE=pynq_arm
+KWS_TRIGGER_DEVICE=epv32
+KWS_WINDOW step=0 end_ms=1000 cycles=39014 host_ms=3000.278 predicted=yes trigger=1 scores=-9 -5 1 -4 -18 -17 -3 -10 -13 27 -39 2 keyword_id=1 core_request_id=1
+KWS_WINDOW step=1 end_ms=1250 cycles=39020 host_ms=63.524 predicted=yes trigger=0 scores=-12 -10 5 -7 -22 -22 -2 -19 -20 37 -50 2 keyword_id=2 core_request_id=2
+KWS_WINDOW step=2 end_ms=1500 cycles=39020 host_ms=18.487 predicted=yes trigger=0 scores=-10 -14 2 -14 -6 -12 -4 -12 -10 32 -46 -1 keyword_id=3 core_request_id=3
+KWS_WINDOW step=3 end_ms=1750 cycles=39022 host_ms=17.678 predicted=yes trigger=0 scores=-7 -12 -1 -12 -7 -6 -1 -6 -5 8 -31 0 keyword_id=4 core_request_id=4
+KWS_WINDOW step=4 end_ms=2000 cycles=39018 host_ms=17.931 predicted=yes trigger=0 scores=-4 -6 -5 -9 0 0 -4 -4 -1 6 -26 0 keyword_id=5 core_request_id=5
+KWS_WINDOW step=5 end_ms=2250 cycles=39014 host_ms=62.301 predicted=yes trigger=0 scores=3 -4 -4 7 -25 -22 -8 -10 -25 20 -62 3 keyword_id=6 core_request_id=6
+KWS_WINDOW step=6 end_ms=2500 cycles=39016 host_ms=18.686 predicted=yes trigger=1 scores=-10 -7 2 -1 -25 -26 -5 -15 -20 34 -47 -3 keyword_id=7 core_request_id=7
+KWS_WINDOW step=7 end_ms=2750 cycles=39020 host_ms=18.708 predicted=yes trigger=0 scores=-10 -9 2 -8 -15 -18 -4 -12 -12 30 -41 2 keyword_id=8 core_request_id=8
+KWS_WINDOW step=8 end_ms=3000 cycles=39020 host_ms=18.060 predicted=yes trigger=0 scores=-17 -12 9 -10 -21 -27 -4 -20 -18 39 -65 1 keyword_id=9 core_request_id=9
+KWS_WINDOW step=9 end_ms=3250 cycles=39022 host_ms=61.330 predicted=yes trigger=0 scores=-7 -6 -2 -8 0 -2 -5 -6 -6 20 -33 2 keyword_id=10 core_request_id=10
+KWS_WINDOW step=10 end_ms=3500 cycles=39020 host_ms=17.757 predicted=yes trigger=0 scores=-5 -10 -6 -11 -3 -2 -4 -4 -4 7 -25 1 keyword_id=11 core_request_id=11
+KWS_WINDOW step=11 end_ms=3750 cycles=39016 host_ms=18.079 predicted=yes trigger=0 scores=-4 -5 -5 -7 -6 -1 -2 -9 -9 10 -33 5 keyword_id=12 core_request_id=12
+KWS_WINDOW step=12 end_ms=4000 cycles=39016 host_ms=18.274 predicted=yes trigger=1 scores=-12 -9 3 -4 -23 -26 -8 -16 -21 33 -53 1 keyword_id=13 core_request_id=13
+KWS_WINDOW step=13 end_ms=4250 cycles=39016 host_ms=35.838 predicted=yes trigger=0 scores=-9 -10 1 -6 -21 -19 -2 -11 -14 29 -42 3 keyword_id=14 core_request_id=14
+EPV32_PYNQ_OK

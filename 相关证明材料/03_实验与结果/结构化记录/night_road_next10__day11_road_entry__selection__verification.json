@@ -1,0 +1,9 @@
+{
+  "target_checks": 364,
+  "target_metrics_matches": 364,
+  "frame_checks": 152,
+  "chosen_index_matches": 152,
+  "frame_scores_matches": 152,
+  "lost_night_targets": 22,
+  "passed": true
+}

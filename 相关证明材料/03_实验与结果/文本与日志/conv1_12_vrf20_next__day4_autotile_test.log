@@ -1,0 +1,121 @@
+$ python -B -m pytest tools/autotile/tests -q -p no:cacheprovider
+..........................FF.........FF.                                 [100%]
+================================== FAILURES ===================================
+________ test_legacy_three_by_four_conv2_source_remains_byte_identical ________
+
+    def test_legacy_three_by_four_conv2_source_remains_byte_identical():
+        import hashlib
+        from dataclasses import replace
+        from tools.autotile.ir import validate_graph
+    
+        model = load_model(ROOT / "results/bench/image_cifar102_adaptation_20261205/vehicle_selected/cifar_int8.h", ROOT)
+        graph = model.graph
+        first = graph.layers[0]
+        compact = replace(first, input_shape=(12, 12, 3), weights=[
+            value for start in range(0, len(first.weights), 16) for value in first.weights[start:start + 3]])
+        graph = validate_graph(replace(graph, input_shape=(12, 12, 3), layers=[compact, *graph.layers[1:]]))
+        plan = {name: TileConfig(**cfg) for name, cfg in search(graph)["selected"].items()}
+        arrays = weight_arrays(graph, plan)
+        code = generate_broadcast_relu_c(
+            graph, plan, arrays, "autotile_cifar10_int8_weights.h", prepack_rgb=True,
+            rowwise_conv2=True, unroll_conv2=True, convolution="auto",
+            wide_conv2_tile="four-cols", fuse_conv2_requant_relu=True)
+>       assert hashlib.sha256(code.encode("utf-8")).hexdigest() == \
+            "87beca44f0f4d2be1121965cc4d674c28f96a3562e2ffc927f56170e17150563"
+E       AssertionError: assert '5a6aad8c2a92...b8ba556db02a1' == '87beca44f0f4...6170e17150563'
+E         
+E         - 87beca44f0f4d2be1121965cc4d674c28f96a3562e2ffc927f56170e17150563
+E         + 5a6aad8c2a9210161e65a49ff65f8fae8ff8578ea72fedadd58b8ba556db02a1
+
+tools\autotile\tests\test_autotile.py:586: AssertionError
+____________ test_twelve_pixel_four_rows_default_is_byte_identical ____________
+
+    def test_twelve_pixel_four_rows_default_is_byte_identical():
+        import hashlib
+        from dataclasses import replace
+        from tools.autotile.ir import validate_graph
+    
+        model = load_model(ROOT / "results/bench/image_cifar102_adaptation_20261205/vehicle_selected/cifar_int8.h", ROOT)
+        graph = model.graph
+        first = graph.layers[0]
+        compact = replace(first, input_shape=(12, 12, 3), weights=[
+            value for start in range(0, len(first.weights), 16) for value in first.weights[start:start + 3]])
+        graph = validate_graph(replace(graph, input_shape=(12, 12, 3), layers=[compact, *graph.layers[1:]]))
+        plan = {name: TileConfig(**cfg) for name, cfg in search(graph)["selected"].items()}
+        arrays = weight_arrays(graph, plan)
+        code = generate_broadcast_relu_c(
+            graph, plan, arrays, "autotile_cifar10_int8_weights.h", prepack_rgb=True, rowwise_conv2=True,
+            unroll_conv2=True, convolution="auto", wide_conv2_tile="four-rows",
+            fuse_conv2_requant_relu=True)
+>       assert hashlib.sha256(code.encode("utf-8")).hexdigest() == \
+            "73bdab59f7dc49ca6b95a143fe8f1b7b6db634ca745d0eebd050be1a837abf0e"
+E       AssertionError: assert '8999d9168371...3b0dc449b5673' == '73bdab59f7dc...0be1a837abf0e'
+E         
+E         - 73bdab59f7dc49ca6b95a143fe8f1b7b6db634ca745d0eebd050be1a837abf0e
+E         + 8999d9168371d3a6cee3bae014a564f275827e2b7ea7acb32a03b0dc449b5673
+
+tools\autotile\tests\test_autotile.py:607: AssertionError
+_ test_explicit_twelve_pixel_conv1_tiles_cover_ten_by_ten[tile0-rows0-cols0] __
+
+tile = (5, 2), rows = [2, 2, 2, 2, 2], cols = [5, 5]
+
+    @pytest.mark.parametrize("tile,rows,cols", [((5, 2), [2, 2, 2, 2, 2], [5, 5]),
+                                                 ((5, 3), [3, 3, 3, 1], [5, 5])])
+    def test_explicit_twelve_pixel_conv1_tiles_cover_ten_by_ten(tile, rows, cols):
+        import hashlib
+        from dataclasses import replace
+        from tools.autotile.codegen import LayerEmitter
+        from tools.autotile.ir import validate_graph
+    
+        model = load_model(ROOT / "results/bench/image_cifar102_adaptation_20261205/vehicle_selected/cifar_int8.h", ROOT)
+        graph = model.graph
+        first = graph.layers[0]
+>       compact = replace(first, input_shape=(12, 12, 3), weights=[
+            value for start in range(0, len(first.weights), 16) for value in first[start:start + 3]])
+
+tools\autotile\tests\test_autotile.py:752: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+.0 = <range_iterator object at 0x000001B0C45C8F10>
+
+    compact = replace(first, input_shape=(12, 12, 3), weights=[
+>       value for start in range(0, len(first.weights), 16) for value in first[start:start + 3]])
+                                                                         ^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: 'Layer' object is not subscriptable
+
+tools\autotile\tests\test_autotile.py:753: TypeError
+_ test_explicit_twelve_pixel_conv1_tiles_cover_ten_by_ten[tile1-rows1-cols1] __
+
+tile = (5, 3), rows = [3, 3, 3, 1], cols = [5, 5]
+
+    @pytest.mark.parametrize("tile,rows,cols", [((5, 2), [2, 2, 2, 2, 2], [5, 5]),
+                                                 ((5, 3), [3, 3, 3, 1], [5, 5])])
+    def test_explicit_twelve_pixel_conv1_tiles_cover_ten_by_ten(tile, rows, cols):
+        import hashlib
+        from dataclasses import replace
+        from tools.autotile.codegen import LayerEmitter
+        from tools.autotile.ir import validate_graph
+    
+        model = load_model(ROOT / "results/bench/image_cifar102_adaptation_20261205/vehicle_selected/cifar_int8.h", ROOT)
+        graph = model.graph
+        first = graph.layers[0]
+>       compact = replace(first, input_shape=(12, 12, 3), weights=[
+            value for start in range(0, len(first.weights), 16) for value in first[start:start + 3]])
+
+tools\autotile\tests\test_autotile.py:752: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+.0 = <range_iterator object at 0x000001B0C4507810>
+
+    compact = replace(first, input_shape=(12, 12, 3), weights=[
+>       value for start in range(0, len(first.weights), 16) for value in first[start:start + 3]])
+                                                                         ^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: 'Layer' object is not subscriptable
+
+tools\autotile\tests\test_autotile.py:753: TypeError
+=========================== short test summary info ===========================
+FAILED tools/autotile/tests/test_autotile.py::test_legacy_three_by_four_conv2_source_remains_byte_identical
+FAILED tools/autotile/tests/test_autotile.py::test_twelve_pixel_four_rows_default_is_byte_identical
+FAILED tools/autotile/tests/test_autotile.py::test_explicit_twelve_pixel_conv1_tiles_cover_ten_by_ten[tile0-rows0-cols0]
+FAILED tools/autotile/tests/test_autotile.py::test_explicit_twelve_pixel_conv1_tiles_cover_ten_by_ten[tile1-rows1-cols1]
+4 failed, 36 passed in 6.88s

@@ -1,0 +1,295 @@
+{
+  "default_api": "unchanged",
+  "archived_raw_candidates": [
+    {
+      "image_id": "nat2021_N01001_0000",
+      "archived_present": true,
+      "fresh_count": 30,
+      "archived_count": 30,
+      "count_equal": true,
+      "boxes_equal": true
+    },
+    {
+      "image_id": "nat2021_N01001_0002",
+      "archived_present": true,
+      "fresh_count": 14,
+      "archived_count": 14,
+      "count_equal": true,
+      "boxes_equal": true
+    },
+    {
+      "image_id": "nat2021_N01006_0000",
+      "archived_present": false,
+      "fresh_count": 0,
+      "archived_count": 0,
+      "count_equal": true,
+      "boxes_equal": true
+    },
+    {
+      "image_id": "nat2021_N01006_0002",
+      "archived_present": false,
+      "fresh_count": 0,
+      "archived_count": 0,
+      "count_equal": true,
+      "boxes_equal": true
+    },
+    {
+      "image_id": "nat2021_N01008_0000",
+      "archived_present": true,
+      "fresh_count": 138,
+      "archived_count": 138,
+      "count_equal": true,
+      "boxes_equal": true
+    },
+    {
+      "image_id": "nat2021_N01008_0002",
+      "archived_present": true,
+      "fresh_count": 82,
+      "archived_count": 82,
+      "count_equal": true,
+      "boxes_equal": true
+    },
+    {
+      "image_id": "nat2021_N04013_0000",
+      "archived_present": false,
+      "fresh_count": 0,
+      "archived_count": 0,
+      "count_equal": true,
+      "boxes_equal": true
+    },
+    {
+      "image_id": "nat2021_N04013_0002",
+      "archived_present": false,
+      "fresh_count": 0,
+      "archived_count": 0,
+      "count_equal": true,
+      "boxes_equal": true
+    },
+    {
+      "image_id": "nat2021_N04013_0004",
+      "archived_present": false,
+      "fresh_count": 0,
+      "archived_count": 0,
+      "count_equal": true,
+      "boxes_equal": true
+    },
+    {
+      "image_id": "nat2021_N05005_0000",
+      "archived_present": false,
+      "fresh_count": 22,
+      "archived_count": 0,
+      "count_equal": true,
+      "boxes_equal": true
+    },
+    {
+      "image_id": "nat2021_N05005_0002",
+      "archived_present": false,
+      "fresh_count": 1,
+      "archived_count": 0,
+      "count_equal": true,
+      "boxes_equal": true
+    },
+    {
+      "image_id": "nat2021_N05005_0004",
+      "archived_present": false,
+      "fresh_count": 8,
+      "archived_count": 0,
+      "count_equal": true,
+      "boxes_equal": true
+    }
+  ],
+  "previous_single_results": [
+    {
+      "config": "production_night",
+      "image_id": "nat2021_N01001_0000",
+      "selection_equal_archived": true,
+      "scores_equal_archived": true,
+      "prepare_objects_max1_pixels_equal": true,
+      "prepare_objects_max1_scores_equal": true
+    },
+    {
+      "config": "normal_aerial",
+      "image_id": "nat2021_N01001_0000",
+      "selection_equal_archived": true,
+      "scores_equal_archived": true,
+      "prepare_objects_max1_pixels_equal": true,
+      "prepare_objects_max1_scores_equal": true
+    },
+    {
+      "config": "production_night",
+      "image_id": "nat2021_N01001_0002",
+      "selection_equal_archived": true,
+      "scores_equal_archived": true,
+      "prepare_objects_max1_pixels_equal": true,
+      "prepare_objects_max1_scores_equal": true
+    },
+    {
+      "config": "normal_aerial",
+      "image_id": "nat2021_N01001_0002",
+      "selection_equal_archived": true,
+      "scores_equal_archived": true,
+      "prepare_objects_max1_pixels_equal": true,
+      "prepare_objects_max1_scores_equal": true
+    },
+    {
+      "config": "production_night",
+      "image_id": "nat2021_N01006_0000",
+      "selection_equal_archived": true,
+      "scores_equal_archived": true,
+      "prepare_objects_max1_pixels_equal": true,
+      "prepare_objects_max1_scores_equal": true
+    },
+    {
+      "config": "normal_aerial",
+      "image_id": "nat2021_N01006_0000",
+      "selection_equal_archived": true,
+      "scores_equal_archived": true,
+      "prepare_objects_max1_pixels_equal": true,
+      "prepare_objects_max1_scores_equal": true
+    },
+    {
+      "config": "production_night",
+      "image_id": "nat2021_N01006_0002",
+      "selection_equal_archived": true,
+      "scores_equal_archived": true,
+      "prepare_objects_max1_pixels_equal": true,
+      "prepare_objects_max1_scores_equal": true
+    },
+    {
+      "config": "normal_aerial",
+      "image_id": "nat2021_N01006_0002",
+      "selection_equal_archived": true,
+      "scores_equal_archived": true,
+      "prepare_objects_max1_pixels_equal": true,
+      "prepare_objects_max1_scores_equal": true
+    },
+    {
+      "config": "production_night",
+      "image_id": "nat2021_N01008_0000",
+      "selection_equal_archived": true,
+      "scores_equal_archived": true,
+      "prepare_objects_max1_pixels_equal": true,
+      "prepare_objects_max1_scores_equal": true
+    },
+    {
+      "config": "normal_aerial",
+      "image_id": "nat2021_N01008_0000",
+      "selection_equal_archived": true,
+      "scores_equal_archived": true,
+      "prepare_objects_max1_pixels_equal": true,
+      "prepare_objects_max1_scores_equal": true
+    },
+    {
+      "config": "production_night",
+      "image_id": "nat2021_N01008_0002",
+      "selection_equal_archived": true,
+      "scores_equal_archived": true,
+      "prepare_objects_max1_pixels_equal": true,
+      "prepare_objects_max1_scores_equal": true
+    },
+    {
+      "config": "normal_aerial",
+      "image_id": "nat2021_N01008_0002",
+      "selection_equal_archived": true,
+      "scores_equal_archived": true,
+      "prepare_objects_max1_pixels_equal": true,
+      "prepare_objects_max1_scores_equal": true
+    },
+    {
+      "config": "production_night",
+      "image_id": "nat2021_N04013_0000",
+      "selection_equal_archived": true,
+      "scores_equal_archived": true,
+      "prepare_objects_max1_pixels_equal": true,
+      "prepare_objects_max1_scores_equal": true
+    },
+    {
+      "config": "normal_aerial",
+      "image_id": "nat2021_N04013_0000",
+      "selection_equal_archived": true,
+      "scores_equal_archived": true,
+      "prepare_objects_max1_pixels_equal": true,
+      "prepare_objects_max1_scores_equal": true
+    },
+    {
+      "config": "production_night",
+      "image_id": "nat2021_N04013_0002",
+      "selection_equal_archived": true,
+      "scores_equal_archived": true,
+      "prepare_objects_max1_pixels_equal": true,
+      "prepare_objects_max1_scores_equal": true
+    },
+    {
+      "config": "normal_aerial",
+      "image_id": "nat2021_N04013_0002",
+      "selection_equal_archived": true,
+      "scores_equal_archived": true,
+      "prepare_objects_max1_pixels_equal": true,
+      "prepare_objects_max1_scores_equal": true
+    },
+    {
+      "config": "production_night",
+      "image_id": "nat2021_N04013_0004",
+      "selection_equal_archived": true,
+      "scores_equal_archived": true,
+      "prepare_objects_max1_pixels_equal": true,
+      "prepare_objects_max1_scores_equal": true
+    },
+    {
+      "config": "normal_aerial",
+      "image_id": "nat2021_N04013_0004",
+      "selection_equal_archived": true,
+      "scores_equal_archived": true,
+      "prepare_objects_max1_pixels_equal": true,
+      "prepare_objects_max1_scores_equal": true
+    },
+    {
+      "config": "production_night",
+      "image_id": "nat2021_N05005_0000",
+      "selection_equal_archived": true,
+      "scores_equal_archived": true,
+      "prepare_objects_max1_pixels_equal": true,
+      "prepare_objects_max1_scores_equal": true
+    },
+    {
+      "config": "normal_aerial",
+      "image_id": "nat2021_N05005_0000",
+      "selection_equal_archived": true,
+      "scores_equal_archived": true,
+      "prepare_objects_max1_pixels_equal": true,
+      "prepare_objects_max1_scores_equal": true
+    },
+    {
+      "config": "production_night",
+      "image_id": "nat2021_N05005_0002",
+      "selection_equal_archived": true,
+      "scores_equal_archived": true,
+      "prepare_objects_max1_pixels_equal": true,
+      "prepare_objects_max1_scores_equal": true
+    },
+    {
+      "config": "normal_aerial",
+      "image_id": "nat2021_N05005_0002",
+      "selection_equal_archived": true,
+      "scores_equal_archived": true,
+      "prepare_objects_max1_pixels_equal": true,
+      "prepare_objects_max1_scores_equal": true
+    },
+    {
+      "config": "production_night",
+      "image_id": "nat2021_N05005_0004",
+      "selection_equal_archived": true,
+      "scores_equal_archived": true,
+      "prepare_objects_max1_pixels_equal": true,
+      "prepare_objects_max1_scores_equal": true
+    },
+    {
+      "config": "normal_aerial",
+      "image_id": "nat2021_N05005_0004",
+      "selection_equal_archived": true,
+      "scores_equal_archived": true,
+      "prepare_objects_max1_pixels_equal": true,
+      "prepare_objects_max1_scores_equal": true
+    }
+  ]
+}

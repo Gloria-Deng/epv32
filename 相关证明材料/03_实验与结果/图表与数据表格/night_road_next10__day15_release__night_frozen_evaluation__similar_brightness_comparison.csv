@@ -1,0 +1,7 @@
+config,max_objects,reference_negative_mean_luma,images,image_mean_luma,annotations,matched,correct,additional_correct_vs_single,correct_vehicle_frames,classification_calls
+production_night,1,19.0775,day15_N09001_1000;day15_N09001_2000,day15_N09001_2000:15.893;day15_N09001_1000:14.255,8,1,1,0,1,2
+production_night,2,19.0775,day15_N09001_1000;day15_N09001_2000,day15_N09001_2000:15.893;day15_N09001_1000:14.255,8,2,2,1,1,3
+production_night,3,19.0775,day15_N09001_1000;day15_N09001_2000,day15_N09001_2000:15.893;day15_N09001_1000:14.255,8,3,3,2,1,4
+normal_aerial,1,19.0775,day15_N09001_1000;day15_N09001_2000,day15_N09001_2000:15.893;day15_N09001_1000:14.255,8,1,1,0,1,2
+normal_aerial,2,19.0775,day15_N09001_1000;day15_N09001_2000,day15_N09001_2000:15.893;day15_N09001_1000:14.255,8,2,2,1,1,3
+normal_aerial,3,19.0775,day15_N09001_1000;day15_N09001_2000,day15_N09001_2000:15.893;day15_N09001_1000:14.255,8,3,3,2,1,4

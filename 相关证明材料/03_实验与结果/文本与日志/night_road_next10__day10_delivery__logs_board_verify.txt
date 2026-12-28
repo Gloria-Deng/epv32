@@ -1,0 +1,276 @@
+{
+  "status": "pass",
+  "image": {
+    "prediction": "deer",
+    "cycles": 36512,
+    "scores": [
+      -46,
+      -30,
+      -25,
+      -1,
+      8,
+      -14,
+      -1,
+      -18,
+      -52,
+      -30
+    ],
+    "reference_prediction": "deer",
+    "reference_cycles": 36512,
+    "reference_scores": [
+      -46,
+      -30,
+      -25,
+      -1,
+      8,
+      -14,
+      -1,
+      -18,
+      -52,
+      -30
+    ],
+    "score_differences": 0,
+    "prediction_difference": 0,
+    "cycle_difference": 0
+  },
+  "road": {
+    "cases": 7,
+    "manual": 6,
+    "auto": 1,
+    "score_differences": 0,
+    "prediction_differences": 0,
+    "results": [
+      {
+        "road_target_id": "R237",
+        "mode": "manual",
+        "photo": "E:\\codexproject\\epv32_night_vehicle_20261205\\traffic\\photos\\DJI_20231031222339_0249_V.JPG",
+        "score_differences": 0,
+        "prediction_difference": 0,
+        "board_scores": [
+          -28,
+          -8,
+          -24,
+          -9,
+          -25,
+          -18,
+          -51,
+          -30,
+          -29,
+          -13
+        ],
+        "reference_scores": [
+          -28,
+          -8,
+          -24,
+          -9,
+          -25,
+          -18,
+          -51,
+          -30,
+          -29,
+          -13
+        ],
+        "board_cycles": 36514,
+        "passes": 1
+      },
+      {
+        "road_target_id": "R115",
+        "mode": "manual",
+        "photo": "E:\\codexproject\\epv32_night_vehicle_20261205\\traffic\\photos\\DJI_20231028204833_0040_V.JPG",
+        "score_differences": 0,
+        "prediction_difference": 0,
+        "board_scores": [
+          -22,
+          -7,
+          -23,
+          -34,
+          -24,
+          -40,
+          -63,
+          -10,
+          -35,
+          2
+        ],
+        "reference_scores": [
+          -22,
+          -7,
+          -23,
+          -34,
+          -24,
+          -40,
+          -63,
+          -10,
+          -35,
+          2
+        ],
+        "board_cycles": 36508,
+        "passes": 1
+      },
+      {
+        "road_target_id": "R122",
+        "mode": "manual",
+        "photo": "E:\\codexproject\\epv32_night_vehicle_20261205\\traffic\\photos\\DJI_20231028205057_0112_V.JPG",
+        "score_differences": 0,
+        "prediction_difference": 0,
+        "board_scores": [
+          -31,
+          -29,
+          -12,
+          -14,
+          -29,
+          -20,
+          -23,
+          -23,
+          -46,
+          -33
+        ],
+        "reference_scores": [
+          -31,
+          -29,
+          -12,
+          -14,
+          -29,
+          -20,
+          -23,
+          -23,
+          -46,
+          -33
+        ],
+        "board_cycles": 36514,
+        "passes": 1
+      },
+      {
+        "road_target_id": "R114",
+        "mode": "manual",
+        "photo": "E:\\codexproject\\epv32_night_vehicle_20261205\\traffic\\photos\\DJI_20231028204833_0040_V.JPG",
+        "score_differences": 0,
+        "prediction_difference": 0,
+        "board_scores": [
+          -37,
+          -27,
+          -16,
+          -9,
+          -13,
+          -14,
+          -31,
+          -6,
+          -62,
+          -17
+        ],
+        "reference_scores": [
+          -37,
+          -27,
+          -16,
+          -9,
+          -13,
+          -14,
+          -31,
+          -6,
+          -62,
+          -17
+        ],
+        "board_cycles": 36510,
+        "passes": 1
+      },
+      {
+        "road_target_id": "R235",
+        "mode": "manual",
+        "photo": "E:\\codexproject\\epv32_night_vehicle_20261205\\traffic\\photos\\DJI_20231031222315_0237_V.JPG",
+        "score_differences": 0,
+        "prediction_difference": 0,
+        "board_scores": [
+          -25,
+          -21,
+          -21,
+          -3,
+          -20,
+          -16,
+          -51,
+          -26,
+          -19,
+          -21
+        ],
+        "reference_scores": [
+          -25,
+          -21,
+          -21,
+          -3,
+          -20,
+          -16,
+          -51,
+          -26,
+          -19,
+          -21
+        ],
+        "board_cycles": 36510,
+        "passes": 1
+      },
+      {
+        "road_target_id": "R109",
+        "mode": "manual",
+        "photo": "E:\\codexproject\\epv32_night_vehicle_20261205\\traffic\\photos\\DJI_20231028204721_0004_V.JPG",
+        "score_differences": 0,
+        "prediction_difference": 0,
+        "board_scores": [
+          -37,
+          -41,
+          -8,
+          -14,
+          -11,
+          -14,
+          -27,
+          -12,
+          -57,
+          -38
+        ],
+        "reference_scores": [
+          -37,
+          -41,
+          -8,
+          -14,
+          -11,
+          -14,
+          -27,
+          -12,
+          -57,
+          -38
+        ],
+        "board_cycles": 36512,
+        "passes": 1
+      },
+      {
+        "road_target_id": "R237",
+        "mode": "auto",
+        "photo": "E:\\codexproject\\epv32_night_vehicle_20261205\\traffic\\photos\\DJI_20231031222339_0249_V.JPG",
+        "score_differences": 0,
+        "prediction_difference": 0,
+        "board_scores": [
+          -22,
+          -2,
+          -26,
+          -20,
+          -28,
+          -27,
+          -55,
+          -34,
+          -19,
+          -4
+        ],
+        "reference_scores": [
+          -22,
+          -2,
+          -26,
+          -20,
+          -28,
+          -27,
+          -55,
+          -34,
+          -19,
+          -4
+        ],
+        "board_cycles": 36512,
+        "passes": 1
+      }
+    ]
+  }
+}

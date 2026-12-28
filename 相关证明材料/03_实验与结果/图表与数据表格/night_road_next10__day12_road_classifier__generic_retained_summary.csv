@@ -1,0 +1,9 @@
+dataset,samples,correct,accuracy,source
+cifar10,10000,5975,0.5975,day11_road_head/generic_per_sample.csv
+cifar101,2000,948,0.474,day11_road_head/generic_per_sample.csv
+cifar102,2000,985,0.4925,day11_road_head/generic_per_sample.csv
+stl10,7200,3846,0.5341666666666667,day11_road_head/generic_per_sample.csv
+coco,269,104,0.38661710037174724,day11_road_head/generic_per_sample.csv
+open_images_test,512,218,0.42578125,day11_road_head/generic_per_sample.csv
+open_images_validation,384,197,0.5130208333333334,day11_road_head/generic_per_sample.csv
+cinic10_imagenet,1280,590,0.4609375,day11_road_head/generic_per_sample.csv

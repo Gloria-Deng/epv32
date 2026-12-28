@@ -1,0 +1,143 @@
+{
+  "current": {
+    "target_clips": 192,
+    "target_hits": 68,
+    "negative_seconds": 1968.694,
+    "negative_triggers": 6,
+    "negative_triggers_per_hour": 10.971740656496134,
+    "mixed_unmatched_triggers": 0,
+    "median_detection_from_clip_start_ms": 393.0,
+    "p95_detection_from_clip_start_ms": 879.3,
+    "median_detection_from_clip_end_ms": 30.5,
+    "target_groups": {
+      "clean/single": {
+        "hits": 12,
+        "targets": 32
+      },
+      "clean/pair_first": {
+        "hits": 12,
+        "targets": 32
+      },
+      "clean/pair_second": {
+        "hits": 16,
+        "targets": 32
+      },
+      "mixed/single": {
+        "hits": 8,
+        "targets": 32
+      },
+      "mixed/pair_first": {
+        "hits": 10,
+        "targets": 32
+      },
+      "mixed/pair_second": {
+        "hits": 10,
+        "targets": 32
+      }
+    },
+    "negative_groups": {
+      "clean": {
+        "seconds": 981.176,
+        "triggers": 5
+      },
+      "mixed": {
+        "seconds": 987.518,
+        "triggers": 1
+      }
+    }
+  },
+  "20261251": {
+    "target_clips": 192,
+    "target_hits": 87,
+    "negative_seconds": 1968.694,
+    "negative_triggers": 29,
+    "negative_triggers_per_hour": 53.030079839731314,
+    "mixed_unmatched_triggers": 4,
+    "median_detection_from_clip_start_ms": 436.0,
+    "p95_detection_from_clip_start_ms": 1019.6,
+    "median_detection_from_clip_end_ms": 62.0,
+    "target_groups": {
+      "clean/single": {
+        "hits": 26,
+        "targets": 32
+      },
+      "clean/pair_first": {
+        "hits": 15,
+        "targets": 32
+      },
+      "clean/pair_second": {
+        "hits": 14,
+        "targets": 32
+      },
+      "mixed/single": {
+        "hits": 7,
+        "targets": 32
+      },
+      "mixed/pair_first": {
+        "hits": 16,
+        "targets": 32
+      },
+      "mixed/pair_second": {
+        "hits": 9,
+        "targets": 32
+      }
+    },
+    "negative_groups": {
+      "clean": {
+        "seconds": 981.176,
+        "triggers": 26
+      },
+      "mixed": {
+        "seconds": 987.518,
+        "triggers": 3
+      }
+    }
+  },
+  "20261252": {
+    "target_clips": 192,
+    "target_hits": 88,
+    "negative_seconds": 1968.694,
+    "negative_triggers": 18,
+    "negative_triggers_per_hour": 32.9152219694884,
+    "mixed_unmatched_triggers": 3,
+    "median_detection_from_clip_start_ms": 427.0,
+    "p95_detection_from_clip_start_ms": 996.4999999999995,
+    "median_detection_from_clip_end_ms": 39.0,
+    "target_groups": {
+      "clean/single": {
+        "hits": 21,
+        "targets": 32
+      },
+      "clean/pair_first": {
+        "hits": 15,
+        "targets": 32
+      },
+      "clean/pair_second": {
+        "hits": 17,
+        "targets": 32
+      },
+      "mixed/single": {
+        "hits": 10,
+        "targets": 32
+      },
+      "mixed/pair_first": {
+        "hits": 16,
+        "targets": 32
+      },
+      "mixed/pair_second": {
+        "hits": 9,
+        "targets": 32
+      }
+    },
+    "negative_groups": {
+      "clean": {
+        "seconds": 981.176,
+        "triggers": 14
+      },
+      "mixed": {
+        "seconds": 987.518,
+        "triggers": 4
+      }
+    }
+  }
+}

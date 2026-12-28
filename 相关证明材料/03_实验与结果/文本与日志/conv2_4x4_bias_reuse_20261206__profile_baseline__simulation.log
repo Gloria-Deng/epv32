@@ -1,0 +1,6 @@
+$ vvp D:\Desktop\全国RISC-V高水平创新及应用大赛-高校赛道\01_项目源库_整合版\results\bench\conv2_4x4_bias_reuse_20261206\profile_baseline\conv2_profile.vvp +entry=80001c7c +end=80002514 +weights=800075e8 +weights_end=80007ee8 +activations=800096fc +activations_end=80009d4c +multipliers=800047ec +multipliers_end=8000482c +bias=8000482c +bias_end=8000486c +output=80009268 +output_end=80009678 +stack_start=8000b600 +stack_end=8000be00 +frame_bytes=96 +event_csv=active_cycles.csv
+RESULTS 13123 19231 3847 3420861719 3367549388 9505 4097 0 36612 3473431 4291559398 4290379724 4291362744 2424865 weight_words=2304 weight_events=576 active_cycles=19059 stall_cycles=4815 commit_cycles=14244
+CATEGORIES 576,2880,3456 20,100,120 2304,1744,4048 9216,0,9216 512,0,512 1616,91,1707
+ISSUES weight=576 bias=16 multiplier=4 weight_words=2304 bias_words=64 multiplier_words=16 vmac4s=9216 input_lw=2304 stack_lw=160 output_sw=256 stack_sw=120 other_loads=0 other_stores=0 all_loads=2464 all_stores=376
+STACK 2147530240 2147532288 96
+D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\results\bench\conv2_4x4_bias_reuse_20261206\profile_baseline\conv2_profile_bench.v:177: $finish called at 515620000 (1ps)

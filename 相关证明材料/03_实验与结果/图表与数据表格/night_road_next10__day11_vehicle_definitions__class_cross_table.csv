@@ -1,0 +1,23 @@
+split,source,source_class,original_class_name,yolox_channel,broad_label,explicit_label,samples,photos
+train,mio,articulated_truck,truck,7,9,9,361,303
+train,mio,car,car,0,1,1,1855,707
+train,mio,motorized_vehicle,other_vehicle,7,9,,256,175
+train,mio,pickup_truck,other_vehicle,7,9,,173,116
+train,mio,single_unit_truck,truck,7,9,9,174,160
+train,mio,work_van,other_vehicle,7,9,,46,42
+train,traffic,Car,car,0,1,1,1101,97
+train,traffic,Empty Semi-Trailers,other_vehicle,7,9,,114,55
+train,traffic,Semi-Trailers,other_vehicle,7,9,,181,58
+train,traffic,Tractor,other_vehicle,7,9,,243,78
+train,traffic,Trucks,truck,7,9,9,128,61
+dev,mio,articulated_truck,truck,7,9,9,50,41
+dev,mio,car,car,0,1,1,232,89
+dev,mio,motorized_vehicle,other_vehicle,7,9,,42,26
+dev,mio,pickup_truck,other_vehicle,7,9,,21,16
+dev,mio,single_unit_truck,truck,7,9,9,20,20
+dev,mio,work_van,other_vehicle,7,9,,9,9
+dev,traffic,Car,car,0,1,1,497,44
+dev,traffic,Empty Semi-Trailers,other_vehicle,7,9,,93,39
+dev,traffic,Semi-Trailers,other_vehicle,7,9,,91,39
+dev,traffic,Tractor,other_vehicle,7,9,,172,42
+dev,traffic,Trucks,truck,7,9,9,78,37

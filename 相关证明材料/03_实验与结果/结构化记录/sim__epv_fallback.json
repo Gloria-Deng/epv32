@@ -1,0 +1,38 @@
+{
+  "verdict": "PASS",
+  "same_elf": true,
+  "mismatches": 0,
+  "instructions_covered": 18,
+  "output_bytes": 256,
+  "firmware_bytes": 11216,
+  "configuration": "synchronous BRAM board RTL simulation with instruction and ternary-dot checks before convolution",
+  "native": {
+    "traps": 0,
+    "instructions": {},
+    "conv_output_hex": "c4e9657f7fd5a38095d7507f321dae8080fc5568271283b0806b7f97eff7807f496e80800e339e7f7f4e808681a6f17f7fdb80d380807f754a80d10a45807580c4e9657f7fd5a38095d7507f321dae8080fc5568271283b0806b7f97eff7807f496e80800e339e7f7f4e808681a6f17f7fdb80d380807f754a80d10a45807580c4e9657f7fd5a38095d7507f321dae8080fc5568271283b0806b7f97eff7807f496e80800e339e7f7f4e808681a6f17f7fdb80d380807f754a80d10a45807580c4e9657f7fd5a38095d7507f321dae8080fc5568271283b0806b7f97eff7807f496e80800e339e7f7f4e808681a6f17f7fdb80d380807f754a80d10a45807580"
+  },
+  "software": {
+    "traps": 7093,
+    "instructions": {
+      "LVB": 3817,
+      "SVB": 340,
+      "MVX": 1,
+      "XMV": 1,
+      "CFG": 273,
+      "CFGR": 3,
+      "VDOT8": 2305,
+      "VMAC4": 1,
+      "VADD8": 2,
+      "VREQ4": 68,
+      "VMAX8": 1,
+      "VRELU8": 1,
+      "VSRA4": 1,
+      "VZERO": 1,
+      "VPOOL2": 1,
+      "VSUB8": 1,
+      "VMIN8": 1,
+      "VDOT2T": 275
+    },
+    "conv_output_hex": "c4e9657f7fd5a38095d7507f321dae8080fc5568271283b0806b7f97eff7807f496e80800e339e7f7f4e808681a6f17f7fdb80d380807f754a80d10a45807580c4e9657f7fd5a38095d7507f321dae8080fc5568271283b0806b7f97eff7807f496e80800e339e7f7f4e808681a6f17f7fdb80d380807f754a80d10a45807580c4e9657f7fd5a38095d7507f321dae8080fc5568271283b0806b7f97eff7807f496e80800e339e7f7f4e808681a6f17f7fdb80d380807f754a80d10a45807580c4e9657f7fd5a38095d7507f321dae8080fc5568271283b0806b7f97eff7807f496e80800e339e7f7f4e808681a6f17f7fdb80d380807f754a80d10a45807580"
+  }
+}

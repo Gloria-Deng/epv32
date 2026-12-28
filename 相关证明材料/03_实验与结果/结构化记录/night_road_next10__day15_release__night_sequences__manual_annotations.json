@@ -1,0 +1,76 @@
+{
+  "annotation_policy": "第一人按1280×720整帧原图和前后文手工给出；定位器框只作线索。框覆盖可辨识车辆，无法确认的边界标 uncertain，第二人复核前全部为 candidate。",
+  "reviewer": "night-sequences",
+  "images": {
+    "day15_N02044_0000": [
+      [360, 318, 423, 360, "car", "certain"],
+      [585, 263, 620, 302, "car", "uncertain"],
+      [618, 250, 657, 290, "car", "uncertain"],
+      [627, 344, 689, 388, "car", "certain"],
+      [562, 524, 593, 576, "car", "certain"]
+    ],
+    "day15_N02044_2000": [
+      [503, 331, 550, 374, "car", "certain"],
+      [416, 443, 452, 477, "car", "certain"],
+      [532, 518, 590, 552, "car", "certain"],
+      [658, 580, 716, 615, "car", "certain"],
+      [360, 576, 476, 636, "bus", "uncertain"],
+      [797, 425, 850, 469, "car", "certain"],
+      [816, 470, 868, 517, "car", "certain"],
+      [638, 365, 667, 402, "car", "uncertain"],
+      [888, 382, 915, 414, "car", "uncertain"]
+    ],
+    "day15_N08003_0000": [
+      [395, 355, 445, 400, "truck", "uncertain"],
+      [500, 405, 535, 435, "car", "uncertain"],
+      [565, 445, 600, 475, "car", "uncertain"],
+      [650, 495, 685, 525, "car", "uncertain"],
+      [755, 545, 790, 575, "car", "uncertain"],
+      [850, 595, 890, 625, "car", "uncertain"]
+    ],
+    "day15_N08003_2000": [
+      [400, 350, 460, 405, "truck", "uncertain"],
+      [500, 405, 535, 435, "car", "uncertain"],
+      [565, 445, 600, 475, "car", "uncertain"],
+      [650, 495, 685, 525, "car", "uncertain"],
+      [755, 545, 790, 575, "car", "uncertain"],
+      [850, 595, 890, 625, "car", "uncertain"]
+    ],
+    "day15_N08019_0000": [
+      [420, 508, 490, 542, "car", "certain"],
+      [608, 567, 632, 598, "car", "certain"],
+      [735, 515, 758, 540, "car", "uncertain"],
+      [810, 495, 835, 520, "car", "uncertain"],
+      [930, 470, 950, 488, "car", "uncertain"]
+    ],
+    "day15_N08019_1000": [
+      [400, 532, 477, 574, "car", "certain"],
+      [690, 515, 715, 540, "car", "uncertain"],
+      [800, 495, 825, 520, "car", "uncertain"],
+      [595, 475, 612, 492, "car", "uncertain"]
+    ],
+    "day15_N09001_1000": [
+      [620, 154, 650, 200, "car", "certain"],
+      [672, 108, 712, 148, "car", "certain"],
+      [730, 168, 770, 220, "car", "certain"],
+      [735, 285, 802, 357, "car", "certain"],
+      [432, 262, 487, 325, "car", "uncertain"]
+    ],
+    "day15_N09001_2000": [
+      [738, 194, 796, 308, "car", "uncertain"],
+      [90, 500, 160, 555, "car", "uncertain"],
+      [180, 520, 250, 575, "car", "uncertain"],
+      [890, 520, 960, 580, "car", "uncertain"]
+    ],
+    "day15_N02054_1000": [
+      [612, 418, 666, 505, "car", "certain"],
+      [765, 515, 820, 568, "car", "certain"],
+      [875, 575, 930, 628, "car", "certain"],
+      [545, 595, 600, 648, "car", "uncertain"]
+    ],
+    "day15_N02054_3000": [
+      [690, 510, 735, 555, "car", "uncertain"],
+      [790, 560, 845, 610, "car", "certain"]
+    ]
+  }
+}

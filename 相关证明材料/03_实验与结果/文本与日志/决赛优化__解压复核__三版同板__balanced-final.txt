@@ -1,0 +1,7 @@
+final 30.30303 True {'image': 8, 'image10': 12}
+{'sample': 31, 'label': None, 'clock_mhz': 30.30303, 'scores': [-7, -12, -17, 10, -15, 8, -21, -36, 1, -28], 'prediction': 3, 'autotile_cycles': 10643, 'autotile_layers': [3716, 4925, 2002], 'axi_upload_ms': 0.204868, 'arm_wait_ms': 0.942874, 'axi_read_ms': 0.136794, 'image_id': 1, 'core_request_id': 1, 'inference_count': 2, 'margin': 2, 'mirror_cycles': 10643, 'image_cycles': 22466, 'final_scores': [-20, -35, -22, 15, -37, 12, -44, -70, -5, -57], 'hardware_live': True}
+final 2048
+final 4096
+final 6144
+final 8192
+final 10000

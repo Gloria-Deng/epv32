@@ -1,0 +1,10 @@
+{
+  "wbuf36": {
+    "returncode": 0,
+    "log": "results\\bench\\night_road_next10\\day14_resident_weight_buffer\\logs\\lint_production_wbuf36.txt"
+  },
+  "top": {
+    "returncode": 0,
+    "log": "results\\bench\\night_road_next10\\day14_resident_weight_buffer\\logs\\lint_production_top.txt"
+  }
+}

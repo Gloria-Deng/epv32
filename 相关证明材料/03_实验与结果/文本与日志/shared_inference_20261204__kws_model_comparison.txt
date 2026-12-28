@@ -1,0 +1,9 @@
+released, unmixed: 5783/10102
+released, running_tap: 5191/10102
+{"model": "released", "target_clips": 64, "target_hits": 36, "negative_triggers": 8, "negative_triggers_per_hour": 27.87996127783156, "mixed_unmatched_triggers": 0, "median_detection_from_clip_start_ms": 1000.0}
+clean, unmixed: 7352/10102
+clean, running_tap: 6283/10102
+{"model": "clean", "target_clips": 64, "target_hits": 36, "negative_triggers": 5, "negative_triggers_per_hour": 17.424975798644724, "mixed_unmatched_triggers": 0, "median_detection_from_clip_start_ms": 1250.0}
+mixed, unmixed: 6399/10102
+mixed, running_tap: 5405/10102
+{"model": "mixed", "target_clips": 64, "target_hits": 7, "negative_triggers": 0, "negative_triggers_per_hour": 0.0, "mixed_unmatched_triggers": 0, "median_detection_from_clip_start_ms": 1250.0}

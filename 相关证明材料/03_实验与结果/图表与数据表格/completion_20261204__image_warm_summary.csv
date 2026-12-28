@@ -1,0 +1,5 @@
+start,variant,epoch,float_correct,int8_correct
+1,control,8,2439,2436
+1,centre,4,2433,2434
+2,control,8,2430,2404
+2,centre,8,2444,2432

@@ -1,0 +1,28 @@
+=== epv_selftest ===
+VERDICT=PASS code=0 cycles=4680 retired=3356 uart='EPV-SELFTEST begin\r\nEPV-SELFTEST fails=0\r\n'
+RESULT=results\sim\epv_selftest.json
+=== vrf20_selftest ===
+VERDICT=PASS code=0 cycles=3690 retired=2665 uart='VRF20-SELFTEST begin\r\nVRF20-SELFTEST fails=0\r\n'
+RESULT=results\sim\epv_vrf20_selftest.json
+=== iss_compare_epv ===
+epv_selftest   R=2343  /2343   AGREE  S=176   /176    AGREE  EPV退休=56     不同指令=17/20 设备读豁免=80 {'UART': 80}
+epv_vmac4s_selftest R=388   /388    AGREE  S=66    /66     AGREE  EPV退休=4      不同指令=3/20 设备读豁免=51 {'UART': 51}
+epv_directed   R=6225  /6225   AGREE  S=434   /434    AGREE  EPV退休=112    不同指令=17/20 设备读豁免=0 {}
+epv_mem_traps  R=349   /349    AGREE  S=33    /33     AGREE  EPV退休=9      不同指令=3/20 设备读豁免=0 {}
+epv_bisect     R=4523  /4523   AGREE  S=564   /564    AGREE  EPV退休=20     不同指令=5/20 设备读豁免=824 {'UART': 824}
+nn_bench       R=575879/575879 AGREE  S=14830 /14830  AGREE  EPV退休=10882  不同指令=6/20 设备读豁免=301 {'UART': 301}
+nn_net         R=3751110/3751110 AGREE  S=32151 /32151  AGREE  EPV退休=19092  不同指令=7/20 设备读豁免=857 {'UART': 857}
+tmac_directed  R=299773/299773 AGREE  S=11875 /11875  AGREE  EPV退休=1595   不同指令=4/20 设备读豁免=0 {}
+ISCO epv: R=7/7 S=7/7 E=7/7 T=7/7 B=7/7 complete=7/7  EPV=19/20 trap_contract=True all_agree=True -> results/isco_probe/epv.json
+=== encoding ===
+三方表条目: RTL=20  ISS=20  编译产物中 custom 字=20 (去重 20), VRF=20
+ENCODING_GATE_OK: 20 条 EPV 编码在 RTL 表 / 头文件机器码 / 黄金 ISS 三方一致
+=== rv32ui ===
+COMPLIANCE rv32ui: 42/42 PASS  all_pass=True  -> results\compliance\rv32ui.json
+=== rv32um ===
+COMPLIANCE rv32um: 8/8 PASS  all_pass=True  -> results\compliance\rv32um.json
+=== rv32mi ===
+COMPLIANCE rv32mi: 16/16 PASS  all_pass=True  -> results\compliance\rv32mi.json
+=== lint ===
+LINT_CORE_RC=0
+LINT_NOEPV_RC=0

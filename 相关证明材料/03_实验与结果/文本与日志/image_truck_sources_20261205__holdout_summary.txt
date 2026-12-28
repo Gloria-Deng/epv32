@@ -1,0 +1,1 @@
+[{'label': 'automobile', 'images': 256, 'baseline_correct': 96, 'candidate_correct': 146, 'corrected': 50, 'regressed': 0}, {'label': 'truck', 'images': 256, 'baseline_correct': 102, 'candidate_correct': 94, 'corrected': 15, 'regressed': 23}, {'label': 'all', 'images': 512, 'baseline_correct': 198, 'candidate_correct': 240, 'corrected': 65, 'regressed': 23}]

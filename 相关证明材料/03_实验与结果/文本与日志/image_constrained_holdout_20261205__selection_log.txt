@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\tools\select_cifar_constrained.py", line 124, in <module>
+    main()
+  File "D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\tools\select_cifar_constrained.py", line 72, in main
+    row = dict(start=path.name, candidate="original", alpha=0.,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: dict() got multiple values for keyword argument 'candidate'

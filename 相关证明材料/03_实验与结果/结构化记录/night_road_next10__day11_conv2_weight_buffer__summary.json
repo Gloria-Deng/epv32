@@ -1,0 +1,224 @@
+{
+  "result": "DEFER",
+  "decision": {
+    "result": "DEFER",
+    "decision": "暂缓",
+    "reason": "Icarus收益真实且正确性通过，但当前Vivado实现把36×128b数据阵列落成4,608个数据触发器。候选比同约束基线增加1,419 LUT（9.99%）和4,673 FF（83.06%），BRAM不减少；整图仅减少1,728周期（4.73%）。WHS余量从0.098 ns降到0.081 ns。面积代价与收益不相称，且尚未上板，因此暂缓接入。",
+    "cycle_overhead": {
+      "address_selection": 0,
+      "fill": 0,
+      "group_change": 0,
+      "note": "三项均复用原LVB首拍和完成拍，不增加周期；否决来自资源和保持余量，不是来自静态读取估算。"
+    },
+    "conditions_to_reopen": [
+      "强制或改写为真正的分布式RAM/BRAM，使4,608 bit数据不再成为FF，再重跑同约束Vivado。",
+      "在30.303 MHz下同时确认WNS/WHS不劣于基线，并保留至少当前基线的保持余量。",
+      "上板重跑23,645张和333个固定输入，核实1,728周期收益在实际板端的比例。",
+      "复核替换固件和运行时SVB重载权重的板端行为。"
+    ],
+    "formal_integration": false,
+    "board_tested": false
+  },
+  "candidate": "compile-time 36 x 128-bit group-local transparent LVB weight buffer",
+  "formal_boundary": {
+    "formal_rtl_modified": false,
+    "formal_tools_modified": false,
+    "formal_sw_modified": false,
+    "formal_firmware_modified": false,
+    "physical_vrf_words": 20,
+    "accumulators": 16,
+    "conv2_tile": [
+      4,
+      4
+    ],
+    "firmware_sha256": "153bf12aaab6a1409dc1f6ca0de80019ff5e49153257e0b70de5681998344a8b",
+    "firmware_bytes": 37100,
+    "input_sha256": "a780b433bbc7f19e3f787888528b7d55593d8cb3129c80ed10dea1791544b38a",
+    "formal_epv_sha256": "e4470daecb3faf0f21395e933f06415edafb7f20c162856f0e3b3afb8f05a7dd",
+    "formal_core_sha256": "69bba15e3f58daab8a0ab24c28062a7c6c6448b57a1e0e001d03e52e535ba1b9",
+    "formal_codegen_sha256": "4c10b027bb1a2cda15e626fdaefe404cdbc8de4b53ce4ea0ebf7c4bcfaf1e2e6"
+  },
+  "read_reuse": {
+    "weight_lvb": 576,
+    "unique_addresses": 144,
+    "capacity": 36,
+    "hits": 432,
+    "misses": 144,
+    "original_hit_wait_cycles": 2160,
+    "access_pattern": {
+      "address_remainders_mod_16": [
+        12
+      ],
+      "unique_addresses": 144,
+      "groups": 4,
+      "addresses_per_group": [
+        36
+      ],
+      "reads_per_address_histogram": {
+        "4": 144
+      }
+    }
+  },
+  "measurements": {
+    "conv2_cycles": {
+      "baseline": 19123,
+      "candidate": 17395,
+      "delta": -1728
+    },
+    "whole_image_cycles": {
+      "baseline": 36504,
+      "candidate": 34776,
+      "delta": -1728
+    },
+    "conv2_active_cycles": {
+      "baseline": 18967,
+      "candidate": 17239,
+      "delta": -1728
+    },
+    "conv2_stall_cycles": {
+      "baseline": 4743,
+      "candidate": 3015,
+      "delta": -1728
+    },
+    "weight_memory_words": {
+      "baseline": 2304,
+      "candidate": 576,
+      "delta": -1728
+    },
+    "weight_lvb_instructions": {
+      "baseline": 576,
+      "candidate": 576,
+      "delta": 0
+    },
+    "hit_event_cycles": 2,
+    "hit_event_stalls": 1,
+    "miss_event_cycles": 6,
+    "miss_event_stalls": 5,
+    "address_selection_extra_cycles": 0,
+    "fill_extra_cycles": 0,
+    "group_change_extra_cycles": 0
+  },
+  "correctness": {
+    "l1a": {
+      "words": 404,
+      "bytes": 1616,
+      "equal": true,
+      "mismatches": 0
+    },
+    "l2a": {
+      "words": 260,
+      "bytes": 1040,
+      "equal": true,
+      "mismatches": 0
+    },
+    "final_ten_signed_scores_equal": true,
+    "first_pass_and_mirror_equal": true,
+    "scores": [
+      [
+        0,
+        23,
+        23,
+        0
+      ],
+      [
+        1,
+        53,
+        53,
+        0
+      ],
+      [
+        2,
+        -26,
+        -26,
+        0
+      ],
+      [
+        3,
+        -53,
+        -53,
+        0
+      ],
+      [
+        4,
+        -52,
+        -52,
+        0
+      ],
+      [
+        5,
+        -71,
+        -71,
+        0
+      ],
+      [
+        6,
+        -72,
+        -72,
+        0
+      ],
+      [
+        7,
+        -56,
+        -56,
+        0
+      ],
+      [
+        8,
+        33,
+        33,
+        0
+      ],
+      [
+        9,
+        37,
+        37,
+        0
+      ]
+    ],
+    "directed_epv_test": "logs_wbuf36_epv_test.txt"
+  },
+  "vivado": {
+    "baseline": {
+      "slice_luts": 14211,
+      "slice_registers": 5626,
+      "block_ram_tiles": 13,
+      "clock_period_ns": 33.0,
+      "clock_mhz": 30.303,
+      "wns_ns": 1.932,
+      "whs_ns": 0.098,
+      "max_frequency_mhz": 32.18745976567529,
+      "setup_slack_pct": 5.8545454545454545,
+      "tool_version": "Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026",
+      "device": "7z020-clg400"
+    },
+    "candidate": {
+      "slice_luts": 15630,
+      "slice_registers": 10299,
+      "block_ram_tiles": 13,
+      "clock_period_ns": 33.0,
+      "clock_mhz": 30.303,
+      "wns_ns": 1.97,
+      "whs_ns": 0.081,
+      "max_frequency_mhz": 32.22687721559781,
+      "setup_slack_pct": 5.96969696969697,
+      "tool_version": "Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026",
+      "device": "7z020-clg400"
+    },
+    "delta_candidate_minus_baseline": {
+      "slice_luts": 1419,
+      "slice_registers": 4673,
+      "block_ram_tiles": 0,
+      "wns_ns": 0.038000000000000034,
+      "whs_ns": -0.017,
+      "max_frequency_mhz": 0.03941744992251728
+    }
+  },
+  "time_comparison": {
+    "constrained_clock_mhz": 30.303,
+    "baseline_us_at_constraint": 1204.6332046332045,
+    "candidate_us_at_constraint": 1147.6091476091476,
+    "baseline_us_at_own_fmax": 1134.106272,
+    "candidate_us_at_own_fmax": 1079.09928,
+    "note": "Cycle counts come from Icarus; Fmax comes from routed Vivado. No board timing was measured."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "selected_for_day6": true,
+  "coordinate_schema": "corrected",
+  "variant": "pixel_training_1p24",
+  "reason": "Best ten-class result with corrected JSON boxes: 34/333 overall and 10/225 at night. It preserves the vehicle interior aspect ratio and uses the training-consistent 1.24x context.",
+  "correct": 34,
+  "night_correct": 10,
+  "night_binary_correct": 86,
+  "input_npz": "corrected_pixel_training_1p24_views.npz",
+  "notes": [
+    "The aspect-preserve-exact variant is not selected: 10/333 overall and 1/225 at night.",
+    "The old aerial_region 28/333 used legacy TrafficNight pixel boxes and drops to 20/333 with corrected boxes.",
+    "Day 6 must use corrected JSON boxes, not historical_* or the old validation normalized values."
+  ]
+}

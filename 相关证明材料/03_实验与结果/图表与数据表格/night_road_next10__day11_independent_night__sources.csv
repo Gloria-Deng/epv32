@@ -1,0 +1,12 @@
+source,asset,url,use,verified
+BDD100K,100K images ZIP,http://128.32.162.150/bdd100k/bdd100k_images_100k.zip,53 candidate JPEGs via HTTP Range; five added candidates fetched from the Kaggle mirror,2026-12-07
+BDD100K,legacy per-image labels ZIP,http://128.32.162.150/bdd100k/bdd100k_labels.zip,night/scene and no-vehicle-label screening,2026-12-07
+BDD100K,Detection 2020 documentation,https://github.com/bdd100k/bdd100k/blob/master/doc/source/download.rst,identifies det_val.json as revised labels,2026-12-07
+BDD100K,Detection 2020 det_val.json,https://www.kaggle.com/datasets/andreaperini/bdd100k,bdd100k_det_20_labels_trainval/bdd100k/labels/det_20/det_val.json; 65897652 bytes; SHA-256 1a1b42ff519fce67b03daf41c0122c81bc31452e333b7ccb956a0a5fd72ac04c; exact 58 candidates reproduced,2026-12-07
+BDD100K,official current download location,https://dl.cv.ethz.ch/bdd100k/data/,TLS unreachable from this machine; no metadata retrieved,2026-12-07
+UAVDT,official project,https://sites.google.com/view/daweidu/projects/uavdt,new unused night sequences and camera attributes,2026-12-07
+UAVDT,attribute archive,E:/codexproject/epv32_aerial_vehicle_20261205/uavdt-attributes.zip,night and camera view,2026-12-07
+UAVDT,official annotations,G:/我的云端硬盘/CIE高校/01_复现数据/公开图像原始包/epv32_aerial_vehicle_20261205/uavdt-annotations.zip,GT whole boxes,2026-12-07
+TrafficNight,official project,https://github.com/AIMSPolyU/TrafficNight,reference aerial viewpoint only; no new images taken from it,2026-12-07
+DroneVehicle-Night,public project,https://github.com/bsfsf/DroneVehicle-Night,official README and release links,2026-12-07
+DroneVehicle-Night,ScienceDB V2 data package,https://doi.org/10.57760/sciencedb.32435,HTTP Range scan of 17238 RGB labels; 25 empty-label candidates and 26 context frames downloaded; 18 no-vehicle images confirmed,2026-12-07

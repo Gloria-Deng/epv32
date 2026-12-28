@@ -1,0 +1,766 @@
+
+E:\codexproject\epv32_vrf26_work\results\bench\image_conv2_vrf26_20261206\candidate\firmware.elf:     file format elf32-littleriscv
+
+
+Disassembly of section .text.init:
+
+Disassembly of section .text:
+
+80001c7c <at_cifar10_int8_op_conv2.constprop.0>:
+80001c7c:	f9010113          	addi	sp,sp,-112
+80001c80:	000107b7          	lui	a5,0x10
+80001c84:	06812623          	sw	s0,108(sp)
+80001c88:	06912423          	sw	s1,104(sp)
+80001c8c:	07212223          	sw	s2,100(sp)
+80001c90:	07312023          	sw	s3,96(sp)
+80001c94:	05412e23          	sw	s4,92(sp)
+80001c98:	05512c23          	sw	s5,88(sp)
+80001c9c:	05612a23          	sw	s6,84(sp)
+80001ca0:	05712823          	sw	s7,80(sp)
+80001ca4:	05812623          	sw	s8,76(sp)
+80001ca8:	05912423          	sw	s9,72(sp)
+80001cac:	05a12223          	sw	s10,68(sp)
+80001cb0:	05b12023          	sw	s11,64(sp)
+80001cb4:	00678793          	addi	a5,a5,6 # 10006 <__host_feature_bytes+0xfe06>
+80001cb8:	0007c00b          	.insn	4, 0x0007c00b
+80001cbc:	800097b7          	lui	a5,0x80009
+80001cc0:	800096b7          	lui	a3,0x80009
+80001cc4:	12878793          	addi	a5,a5,296 # 80009128 <acc_stage>
+80001cc8:	6cc68693          	addi	a3,a3,1740 # 800096cc <l1a>
+80001ccc:	80004737          	lui	a4,0x80004
+80001cd0:	26870713          	addi	a4,a4,616 # 80004268 <cif_quad_wf>
+80001cd4:	80007637          	lui	a2,0x80007
+80001cd8:	02d12e23          	sw	a3,60(sp)
+80001cdc:	11078693          	addi	a3,a5,272
+80001ce0:	5b478793          	addi	a5,a5,1460
+80001ce4:	5b460813          	addi	a6,a2,1460 # 800075b4 <at_cifar10_int8_w_conv2>
+80001ce8:	55070893          	addi	a7,a4,1360
+80001cec:	59070513          	addi	a0,a4,1424
+80001cf0:	00f12c23          	sw	a5,24(sp)
+80001cf4:	00000313          	li	t1,0
+80001cf8:	00068613          	mv	a2,a3
+80001cfc:	0198800b          	.insn	4, 0x0198800b
+80001d00:	03c12583          	lw	a1,60(sp)
+80001d04:	01812783          	lw	a5,24(sp)
+80001d08:	00060693          	mv	a3,a2
+80001d0c:	02612623          	sw	t1,44(sp)
+80001d10:	00f12a23          	sw	a5,20(sp)
+80001d14:	02c12823          	sw	a2,48(sp)
+80001d18:	03112a23          	sw	a7,52(sp)
+80001d1c:	02b12c23          	sw	a1,56(sp)
+80001d20:	0005000b          	.insn	4, 0x0005000b
+80001d24:	0a0000ab          	.insn	4, 0x0a0000ab
+80001d28:	0a00012b          	.insn	4, 0x0a00012b
+80001d2c:	0a0001ab          	.insn	4, 0x0a0001ab
+80001d30:	0a00022b          	.insn	4, 0x0a00022b
+80001d34:	0a0002ab          	.insn	4, 0x0a0002ab
+80001d38:	0a00032b          	.insn	4, 0x0a00032b
+80001d3c:	0a0003ab          	.insn	4, 0x0a0003ab
+80001d40:	0a00042b          	.insn	4, 0x0a00042b
+80001d44:	0a0004ab          	.insn	4, 0x0a0004ab
+80001d48:	0a00052b          	.insn	4, 0x0a00052b
+80001d4c:	0a0005ab          	.insn	4, 0x0a0005ab
+80001d50:	0a00062b          	.insn	4, 0x0a00062b
+80001d54:	0a0006ab          	.insn	4, 0x0a0006ab
+80001d58:	0a00072b          	.insn	4, 0x0a00072b
+80001d5c:	0a0007ab          	.insn	4, 0x0a0007ab
+80001d60:	0a00082b          	.insn	4, 0x0a00082b
+80001d64:	0a0008ab          	.insn	4, 0x0a0008ab
+80001d68:	0a00092b          	.insn	4, 0x0a00092b
+80001d6c:	0a0009ab          	.insn	4, 0x0a0009ab
+80001d70:	0a000a2b          	.insn	4, 0x0a000a2b
+80001d74:	0a000aab          	.insn	4, 0x0a000aab
+80001d78:	0a000b2b          	.insn	4, 0x0a000b2b
+80001d7c:	0a000bab          	.insn	4, 0x0a000bab
+80001d80:	00080493          	mv	s1,a6
+80001d84:	00058913          	mv	s2,a1
+80001d88:	00a12e23          	sw	a0,28(sp)
+80001d8c:	03012023          	sw	a6,32(sp)
+80001d90:	02b12223          	sw	a1,36(sp)
+80001d94:	02d12423          	sw	a3,40(sp)
+80001d98:	0a092783          	lw	a5,160(s2)
+80001d9c:	00092f83          	lw	t6,0(s2)
+80001da0:	01092c03          	lw	s8,16(s2)
+80001da4:	00f12423          	sw	a5,8(sp)
+80001da8:	14092783          	lw	a5,320(s2)
+80001dac:	02092f03          	lw	t5,32(s2)
+80001db0:	03092e83          	lw	t4,48(s2)
+80001db4:	00f12023          	sw	a5,0(sp)
+80001db8:	04092e03          	lw	t3,64(s2)
+80001dbc:	05092303          	lw	t1,80(s2)
+80001dc0:	06092883          	lw	a7,96(s2)
+80001dc4:	07092803          	lw	a6,112(s2)
+80001dc8:	0b092d03          	lw	s10,176(s2)
+80001dcc:	0c092b03          	lw	s6,192(s2)
+80001dd0:	0d092a83          	lw	s5,208(s2)
+80001dd4:	0e092a03          	lw	s4,224(s2)
+80001dd8:	0f092983          	lw	s3,240(s2)
+80001ddc:	10092403          	lw	s0,256(s2)
+80001de0:	11092383          	lw	t2,272(s2)
+80001de4:	15092283          	lw	t0,336(s2)
+80001de8:	16092503          	lw	a0,352(s2)
+80001dec:	17092583          	lw	a1,368(s2)
+80001df0:	18092603          	lw	a2,384(s2)
+80001df4:	19092683          	lw	a3,400(s2)
+80001df8:	1a092703          	lw	a4,416(s2)
+80001dfc:	1b092783          	lw	a5,432(s2)
+80001e00:	0184800b          	.insn	4, 0x0184800b
+80001e04:	1b8f802b          	.insn	4, 0x1b8f802b
+80001e08:	1b8c00ab          	.insn	4, 0x1b8c00ab
+80001e0c:	1b8f012b          	.insn	4, 0x1b8f012b
+80001e10:	1b8e81ab          	.insn	4, 0x1b8e81ab
+80001e14:	1b8e022b          	.insn	4, 0x1b8e022b
+80001e18:	1b8302ab          	.insn	4, 0x1b8302ab
+80001e1c:	1b88832b          	.insn	4, 0x1b88832b
+80001e20:	1b8803ab          	.insn	4, 0x1b8803ab
+80001e24:	00812f83          	lw	t6,8(sp)
+80001e28:	1b8f842b          	.insn	4, 0x1b8f842b
+80001e2c:	1b8d04ab          	.insn	4, 0x1b8d04ab
+80001e30:	1b8b052b          	.insn	4, 0x1b8b052b
+80001e34:	1b8a85ab          	.insn	4, 0x1b8a85ab
+80001e38:	1b8a062b          	.insn	4, 0x1b8a062b
+80001e3c:	1b8986ab          	.insn	4, 0x1b8986ab
+80001e40:	1b84072b          	.insn	4, 0x1b84072b
+80001e44:	1b8387ab          	.insn	4, 0x1b8387ab
+80001e48:	00012f83          	lw	t6,0(sp)
+80001e4c:	1b8f882b          	.insn	4, 0x1b8f882b
+80001e50:	1b8288ab          	.insn	4, 0x1b8288ab
+80001e54:	1b85092b          	.insn	4, 0x1b85092b
+80001e58:	1b8589ab          	.insn	4, 0x1b8589ab
+80001e5c:	1b860a2b          	.insn	4, 0x1b860a2b
+80001e60:	1b868aab          	.insn	4, 0x1b868aab
+80001e64:	1b870b2b          	.insn	4, 0x1b870b2b
+80001e68:	1b878bab          	.insn	4, 0x1b878bab
+80001e6c:	08092b83          	lw	s7,128(s2)
+80001e70:	12092c83          	lw	s9,288(s2)
+80001e74:	1c092f83          	lw	t6,448(s2)
+80001e78:	04048d93          	addi	s11,s1,64
+80001e7c:	018d800b          	.insn	4, 0x018d800b
+80001e80:	1b8c002b          	.insn	4, 0x1b8c002b
+80001e84:	1b8f00ab          	.insn	4, 0x1b8f00ab
+80001e88:	1b8e812b          	.insn	4, 0x1b8e812b
+80001e8c:	1b8e01ab          	.insn	4, 0x1b8e01ab
+80001e90:	1b83022b          	.insn	4, 0x1b83022b
+80001e94:	1b8882ab          	.insn	4, 0x1b8882ab
+80001e98:	1b88032b          	.insn	4, 0x1b88032b
+80001e9c:	1b8b83ab          	.insn	4, 0x1b8b83ab
+80001ea0:	1b8d042b          	.insn	4, 0x1b8d042b
+80001ea4:	1b8b04ab          	.insn	4, 0x1b8b04ab
+80001ea8:	1b8a852b          	.insn	4, 0x1b8a852b
+80001eac:	1b8a05ab          	.insn	4, 0x1b8a05ab
+80001eb0:	1b89862b          	.insn	4, 0x1b89862b
+80001eb4:	1b8406ab          	.insn	4, 0x1b8406ab
+80001eb8:	1b83872b          	.insn	4, 0x1b83872b
+80001ebc:	1b8c87ab          	.insn	4, 0x1b8c87ab
+80001ec0:	1b82882b          	.insn	4, 0x1b82882b
+80001ec4:	1b8508ab          	.insn	4, 0x1b8508ab
+80001ec8:	1b85892b          	.insn	4, 0x1b85892b
+80001ecc:	1b8609ab          	.insn	4, 0x1b8609ab
+80001ed0:	1b868a2b          	.insn	4, 0x1b868a2b
+80001ed4:	1b870aab          	.insn	4, 0x1b870aab
+80001ed8:	1b878b2b          	.insn	4, 0x1b878b2b
+80001edc:	1b8f8bab          	.insn	4, 0x1b8f8bab
+80001ee0:	13092d83          	lw	s11,304(s2)
+80001ee4:	09092c03          	lw	s8,144(s2)
+80001ee8:	01b12623          	sw	s11,12(sp)
+80001eec:	1d092d83          	lw	s11,464(s2)
+80001ef0:	01b12223          	sw	s11,4(sp)
+80001ef4:	08048d93          	addi	s11,s1,128
+80001ef8:	018d800b          	.insn	4, 0x018d800b
+80001efc:	1b8f002b          	.insn	4, 0x1b8f002b
+80001f00:	1b8e80ab          	.insn	4, 0x1b8e80ab
+80001f04:	1b8e012b          	.insn	4, 0x1b8e012b
+80001f08:	1b8301ab          	.insn	4, 0x1b8301ab
+80001f0c:	1b88822b          	.insn	4, 0x1b88822b
+80001f10:	1b8802ab          	.insn	4, 0x1b8802ab
+80001f14:	1b8b832b          	.insn	4, 0x1b8b832b
+80001f18:	1b8c03ab          	.insn	4, 0x1b8c03ab
+80001f1c:	1b8b042b          	.insn	4, 0x1b8b042b
+80001f20:	1b8a84ab          	.insn	4, 0x1b8a84ab
+80001f24:	1b8a052b          	.insn	4, 0x1b8a052b
+80001f28:	1b8985ab          	.insn	4, 0x1b8985ab
+80001f2c:	1b84062b          	.insn	4, 0x1b84062b
+80001f30:	1b8386ab          	.insn	4, 0x1b8386ab
+80001f34:	1b8c872b          	.insn	4, 0x1b8c872b
+80001f38:	00c12803          	lw	a6,12(sp)
+80001f3c:	1b8807ab          	.insn	4, 0x1b8807ab
+80001f40:	1b85082b          	.insn	4, 0x1b85082b
+80001f44:	1b8588ab          	.insn	4, 0x1b8588ab
+80001f48:	1b86092b          	.insn	4, 0x1b86092b
+80001f4c:	1b8689ab          	.insn	4, 0x1b8689ab
+80001f50:	1b870a2b          	.insn	4, 0x1b870a2b
+80001f54:	1b878aab          	.insn	4, 0x1b878aab
+80001f58:	1b8f8b2b          	.insn	4, 0x1b8f8b2b
+80001f5c:	00412803          	lw	a6,4(sp)
+80001f60:	1b880bab          	.insn	4, 0x1b880bab
+80001f64:	1e092803          	lw	a6,480(s2)
+80001f68:	1f092c03          	lw	s8,496(s2)
+80001f6c:	20092f03          	lw	t5,512(s2)
+80001f70:	01012823          	sw	a6,16(sp)
+80001f74:	21092e83          	lw	t4,528(s2)
+80001f78:	22092e03          	lw	t3,544(s2)
+80001f7c:	23092303          	lw	t1,560(s2)
+80001f80:	24092883          	lw	a7,576(s2)
+80001f84:	25092803          	lw	a6,592(s2)
+80001f88:	0c048b93          	addi	s7,s1,192
+80001f8c:	018b800b          	.insn	4, 0x018b800b
+80001f90:	00812b83          	lw	s7,8(sp)
+80001f94:	1b8b802b          	.insn	4, 0x1b8b802b
+80001f98:	1b8d00ab          	.insn	4, 0x1b8d00ab
+80001f9c:	1b8b012b          	.insn	4, 0x1b8b012b
+80001fa0:	1b8a81ab          	.insn	4, 0x1b8a81ab
+80001fa4:	1b8a022b          	.insn	4, 0x1b8a022b
+80001fa8:	1b8982ab          	.insn	4, 0x1b8982ab
+80001fac:	1b84032b          	.insn	4, 0x1b84032b
+80001fb0:	1b8383ab          	.insn	4, 0x1b8383ab
+80001fb4:	00012b83          	lw	s7,0(sp)
+80001fb8:	1b8b842b          	.insn	4, 0x1b8b842b
+80001fbc:	1b8284ab          	.insn	4, 0x1b8284ab
+80001fc0:	1b85052b          	.insn	4, 0x1b85052b
+80001fc4:	1b8585ab          	.insn	4, 0x1b8585ab
+80001fc8:	1b86062b          	.insn	4, 0x1b86062b
+80001fcc:	1b8686ab          	.insn	4, 0x1b8686ab
+80001fd0:	1b87072b          	.insn	4, 0x1b87072b
+80001fd4:	1b8787ab          	.insn	4, 0x1b8787ab
+80001fd8:	01012b83          	lw	s7,16(sp)
+80001fdc:	1b8b882b          	.insn	4, 0x1b8b882b
+80001fe0:	1b8c08ab          	.insn	4, 0x1b8c08ab
+80001fe4:	1b8f092b          	.insn	4, 0x1b8f092b
+80001fe8:	1b8e89ab          	.insn	4, 0x1b8e89ab
+80001fec:	1b8e0a2b          	.insn	4, 0x1b8e0a2b
+80001ff0:	1b830aab          	.insn	4, 0x1b830aab
+80001ff4:	1b888b2b          	.insn	4, 0x1b888b2b
+80001ff8:	1b880bab          	.insn	4, 0x1b880bab
+80001ffc:	26092b83          	lw	s7,608(s2)
+80002000:	10048d93          	addi	s11,s1,256
+80002004:	018d800b          	.insn	4, 0x018d800b
+80002008:	1b8d002b          	.insn	4, 0x1b8d002b
+8000200c:	1b8b00ab          	.insn	4, 0x1b8b00ab
+80002010:	1b8a812b          	.insn	4, 0x1b8a812b
+80002014:	1b8a01ab          	.insn	4, 0x1b8a01ab
+80002018:	1b89822b          	.insn	4, 0x1b89822b
+8000201c:	1b8402ab          	.insn	4, 0x1b8402ab
+80002020:	1b83832b          	.insn	4, 0x1b83832b
+80002024:	1b8c83ab          	.insn	4, 0x1b8c83ab
+80002028:	1b82842b          	.insn	4, 0x1b82842b
+8000202c:	1b8504ab          	.insn	4, 0x1b8504ab
+80002030:	1b85852b          	.insn	4, 0x1b85852b
+80002034:	1b8605ab          	.insn	4, 0x1b8605ab
+80002038:	1b86862b          	.insn	4, 0x1b86862b
+8000203c:	1b8706ab          	.insn	4, 0x1b8706ab
+80002040:	1b87872b          	.insn	4, 0x1b87872b
+80002044:	1b8f87ab          	.insn	4, 0x1b8f87ab
+80002048:	1b8c082b          	.insn	4, 0x1b8c082b
+8000204c:	1b8f08ab          	.insn	4, 0x1b8f08ab
+80002050:	1b8e892b          	.insn	4, 0x1b8e892b
+80002054:	1b8e09ab          	.insn	4, 0x1b8e09ab
+80002058:	1b830a2b          	.insn	4, 0x1b830a2b
+8000205c:	1b888aab          	.insn	4, 0x1b888aab
+80002060:	1b880b2b          	.insn	4, 0x1b880b2b
+80002064:	1b8b8bab          	.insn	4, 0x1b8b8bab
+80002068:	27092d03          	lw	s10,624(s2)
+8000206c:	01a12423          	sw	s10,8(sp)
+80002070:	14048d13          	addi	s10,s1,320
+80002074:	018d000b          	.insn	4, 0x018d000b
+80002078:	1b8b002b          	.insn	4, 0x1b8b002b
+8000207c:	1b8a80ab          	.insn	4, 0x1b8a80ab
+80002080:	1b8a012b          	.insn	4, 0x1b8a012b
+80002084:	1b8981ab          	.insn	4, 0x1b8981ab
+80002088:	1b84022b          	.insn	4, 0x1b84022b
+8000208c:	1b8382ab          	.insn	4, 0x1b8382ab
+80002090:	1b8c832b          	.insn	4, 0x1b8c832b
+80002094:	00c12383          	lw	t2,12(sp)
+80002098:	1b8383ab          	.insn	4, 0x1b8383ab
+8000209c:	1b85042b          	.insn	4, 0x1b85042b
+800020a0:	1b8584ab          	.insn	4, 0x1b8584ab
+800020a4:	1b86052b          	.insn	4, 0x1b86052b
+800020a8:	1b8685ab          	.insn	4, 0x1b8685ab
+800020ac:	1b87062b          	.insn	4, 0x1b87062b
+800020b0:	1b8786ab          	.insn	4, 0x1b8786ab
+800020b4:	1b8f872b          	.insn	4, 0x1b8f872b
+800020b8:	00412383          	lw	t2,4(sp)
+800020bc:	1b8387ab          	.insn	4, 0x1b8387ab
+800020c0:	1b8f082b          	.insn	4, 0x1b8f082b
+800020c4:	1b8e88ab          	.insn	4, 0x1b8e88ab
+800020c8:	1b8e092b          	.insn	4, 0x1b8e092b
+800020cc:	1b8309ab          	.insn	4, 0x1b8309ab
+800020d0:	1b888a2b          	.insn	4, 0x1b888a2b
+800020d4:	1b880aab          	.insn	4, 0x1b880aab
+800020d8:	1b8b8b2b          	.insn	4, 0x1b8b8b2b
+800020dc:	00812383          	lw	t2,8(sp)
+800020e0:	1b838bab          	.insn	4, 0x1b838bab
+800020e4:	28092c83          	lw	s9,640(s2)
+800020e8:	29092d03          	lw	s10,656(s2)
+800020ec:	2a092b03          	lw	s6,672(s2)
+800020f0:	2b092a83          	lw	s5,688(s2)
+800020f4:	2c092a03          	lw	s4,704(s2)
+800020f8:	2d092983          	lw	s3,720(s2)
+800020fc:	2e092403          	lw	s0,736(s2)
+80002100:	2f092383          	lw	t2,752(s2)
+80002104:	18048d93          	addi	s11,s1,384
+80002108:	018d800b          	.insn	4, 0x018d800b
+8000210c:	00012d83          	lw	s11,0(sp)
+80002110:	1b8d802b          	.insn	4, 0x1b8d802b
+80002114:	1b8280ab          	.insn	4, 0x1b8280ab
+80002118:	1b85012b          	.insn	4, 0x1b85012b
+8000211c:	1b8581ab          	.insn	4, 0x1b8581ab
+80002120:	1b86022b          	.insn	4, 0x1b86022b
+80002124:	1b8682ab          	.insn	4, 0x1b8682ab
+80002128:	1b87032b          	.insn	4, 0x1b87032b
+8000212c:	1b8783ab          	.insn	4, 0x1b8783ab
+80002130:	01012d83          	lw	s11,16(sp)
+80002134:	1b8d842b          	.insn	4, 0x1b8d842b
+80002138:	1b8c04ab          	.insn	4, 0x1b8c04ab
+8000213c:	1b8f052b          	.insn	4, 0x1b8f052b
+80002140:	1b8e85ab          	.insn	4, 0x1b8e85ab
+80002144:	1b8e062b          	.insn	4, 0x1b8e062b
+80002148:	1b8306ab          	.insn	4, 0x1b8306ab
+8000214c:	1b88872b          	.insn	4, 0x1b88872b
+80002150:	1b8807ab          	.insn	4, 0x1b8807ab
+80002154:	1b8c882b          	.insn	4, 0x1b8c882b
+80002158:	1b8d08ab          	.insn	4, 0x1b8d08ab
+8000215c:	1b8b092b          	.insn	4, 0x1b8b092b
+80002160:	1b8a89ab          	.insn	4, 0x1b8a89ab
+80002164:	1b8a0a2b          	.insn	4, 0x1b8a0a2b
+80002168:	1b898aab          	.insn	4, 0x1b898aab
+8000216c:	1b840b2b          	.insn	4, 0x1b840b2b
+80002170:	1b838bab          	.insn	4, 0x1b838bab
+80002174:	30092c83          	lw	s9,768(s2)
+80002178:	1c048d93          	addi	s11,s1,448
+8000217c:	018d800b          	.insn	4, 0x018d800b
+80002180:	1b82802b          	.insn	4, 0x1b82802b
+80002184:	1b8500ab          	.insn	4, 0x1b8500ab
+80002188:	1b85812b          	.insn	4, 0x1b85812b
+8000218c:	1b8601ab          	.insn	4, 0x1b8601ab
+80002190:	1b86822b          	.insn	4, 0x1b86822b
+80002194:	1b8702ab          	.insn	4, 0x1b8702ab
+80002198:	1b87832b          	.insn	4, 0x1b87832b
+8000219c:	1b8f83ab          	.insn	4, 0x1b8f83ab
+800021a0:	1b8c042b          	.insn	4, 0x1b8c042b
+800021a4:	1b8f04ab          	.insn	4, 0x1b8f04ab
+800021a8:	1b8e852b          	.insn	4, 0x1b8e852b
+800021ac:	1b8e05ab          	.insn	4, 0x1b8e05ab
+800021b0:	1b83062b          	.insn	4, 0x1b83062b
+800021b4:	1b8886ab          	.insn	4, 0x1b8886ab
+800021b8:	1b88072b          	.insn	4, 0x1b88072b
+800021bc:	1b8b87ab          	.insn	4, 0x1b8b87ab
+800021c0:	1b8d082b          	.insn	4, 0x1b8d082b
+800021c4:	1b8b08ab          	.insn	4, 0x1b8b08ab
+800021c8:	1b8a892b          	.insn	4, 0x1b8a892b
+800021cc:	1b8a09ab          	.insn	4, 0x1b8a09ab
+800021d0:	1b898a2b          	.insn	4, 0x1b898a2b
+800021d4:	1b840aab          	.insn	4, 0x1b840aab
+800021d8:	1b838b2b          	.insn	4, 0x1b838b2b
+800021dc:	1b8c8bab          	.insn	4, 0x1b8c8bab
+800021e0:	31092283          	lw	t0,784(s2)
+800021e4:	20048c13          	addi	s8,s1,512
+800021e8:	018c000b          	.insn	4, 0x018c000b
+800021ec:	1b85002b          	.insn	4, 0x1b85002b
+800021f0:	1b8580ab          	.insn	4, 0x1b8580ab
+800021f4:	1b86012b          	.insn	4, 0x1b86012b
+800021f8:	1b8681ab          	.insn	4, 0x1b8681ab
+800021fc:	1b87022b          	.insn	4, 0x1b87022b
+80002200:	1b8782ab          	.insn	4, 0x1b8782ab
+80002204:	1b8f832b          	.insn	4, 0x1b8f832b
+80002208:	00412783          	lw	a5,4(sp)
+8000220c:	1b8783ab          	.insn	4, 0x1b8783ab
+80002210:	1b8f042b          	.insn	4, 0x1b8f042b
+80002214:	1b8e84ab          	.insn	4, 0x1b8e84ab
+80002218:	1b8e052b          	.insn	4, 0x1b8e052b
+8000221c:	1b8305ab          	.insn	4, 0x1b8305ab
+80002220:	1b88862b          	.insn	4, 0x1b88862b
+80002224:	1b8806ab          	.insn	4, 0x1b8806ab
+80002228:	1b8b872b          	.insn	4, 0x1b8b872b
+8000222c:	00812783          	lw	a5,8(sp)
+80002230:	1b8787ab          	.insn	4, 0x1b8787ab
+80002234:	1b8b082b          	.insn	4, 0x1b8b082b
+80002238:	1b8a88ab          	.insn	4, 0x1b8a88ab
+8000223c:	1b8a092b          	.insn	4, 0x1b8a092b
+80002240:	1b8989ab          	.insn	4, 0x1b8989ab
+80002244:	1b840a2b          	.insn	4, 0x1b840a2b
+80002248:	1b838aab          	.insn	4, 0x1b838aab
+8000224c:	1b8c8b2b          	.insn	4, 0x1b8c8b2b
+80002250:	1b828bab          	.insn	4, 0x1b828bab
+80002254:	01412783          	lw	a5,20(sp)
+80002258:	00490913          	addi	s2,s2,4
+8000225c:	01048493          	addi	s1,s1,16
+80002260:	b3279ce3          	bne	a5,s2,80001d98 <at_cifar10_int8_op_conv2.constprop.0+0x11c>
+80002264:	01c12503          	lw	a0,28(sp)
+80002268:	02012803          	lw	a6,32(sp)
+8000226c:	02412583          	lw	a1,36(sp)
+80002270:	02812683          	lw	a3,40(sp)
+80002274:	1d90002b          	.insn	4, 0x1d90002b
+80002278:	0000388b          	.insn	4, 0x388b
+8000227c:	0116a023          	sw	a7,0(a3)
+80002280:	1d9080ab          	.insn	4, 0x1d9080ab
+80002284:	0010388b          	.insn	4, 0x0010388b
+80002288:	0116a823          	sw	a7,16(a3)
+8000228c:	1d91012b          	.insn	4, 0x1d91012b
+80002290:	0020388b          	.insn	4, 0x0020388b
+80002294:	0316a023          	sw	a7,32(a3)
+80002298:	1d9181ab          	.insn	4, 0x1d9181ab
+8000229c:	0030388b          	.insn	4, 0x0030388b
+800022a0:	0316a823          	sw	a7,48(a3)
+800022a4:	1d92022b          	.insn	4, 0x1d92022b
+800022a8:	0040388b          	.insn	4, 0x0040388b
+800022ac:	0516a023          	sw	a7,64(a3)
+800022b0:	1d9282ab          	.insn	4, 0x1d9282ab
+800022b4:	0050388b          	.insn	4, 0x0050388b
+800022b8:	0516a823          	sw	a7,80(a3)
+800022bc:	1d93032b          	.insn	4, 0x1d93032b
+800022c0:	0060388b          	.insn	4, 0x0060388b
+800022c4:	0716a023          	sw	a7,96(a3)
+800022c8:	1d9383ab          	.insn	4, 0x1d9383ab
+800022cc:	0070388b          	.insn	4, 0x0070388b
+800022d0:	0716a823          	sw	a7,112(a3)
+800022d4:	1d94042b          	.insn	4, 0x1d94042b
+800022d8:	0080388b          	.insn	4, 0x0080388b
+800022dc:	0916a023          	sw	a7,128(a3)
+800022e0:	1d9484ab          	.insn	4, 0x1d9484ab
+800022e4:	0090388b          	.insn	4, 0x0090388b
+800022e8:	0916a823          	sw	a7,144(a3)
+800022ec:	1d95052b          	.insn	4, 0x1d95052b
+800022f0:	00a0388b          	.insn	4, 0x00a0388b
+800022f4:	0b16a023          	sw	a7,160(a3)
+800022f8:	1d9585ab          	.insn	4, 0x1d9585ab
+800022fc:	00b0388b          	.insn	4, 0x00b0388b
+80002300:	0b16a823          	sw	a7,176(a3)
+80002304:	1d96062b          	.insn	4, 0x1d96062b
+80002308:	00c0388b          	.insn	4, 0x00c0388b
+8000230c:	0d16a023          	sw	a7,192(a3)
+80002310:	1d9686ab          	.insn	4, 0x1d9686ab
+80002314:	00d0388b          	.insn	4, 0x00d0388b
+80002318:	0d16a823          	sw	a7,208(a3)
+8000231c:	1d97072b          	.insn	4, 0x1d97072b
+80002320:	00e0388b          	.insn	4, 0x00e0388b
+80002324:	0f16a023          	sw	a7,224(a3)
+80002328:	1d9787ab          	.insn	4, 0x1d9787ab
+8000232c:	00f0388b          	.insn	4, 0x00f0388b
+80002330:	0f16a823          	sw	a7,240(a3)
+80002334:	1d98082b          	.insn	4, 0x1d98082b
+80002338:	0100388b          	.insn	4, 0x0100388b
+8000233c:	1116a023          	sw	a7,256(a3)
+80002340:	1d9888ab          	.insn	4, 0x1d9888ab
+80002344:	0110388b          	.insn	4, 0x0110388b
+80002348:	1116a823          	sw	a7,272(a3)
+8000234c:	1d99092b          	.insn	4, 0x1d99092b
+80002350:	0120388b          	.insn	4, 0x0120388b
+80002354:	1316a023          	sw	a7,288(a3)
+80002358:	1d9989ab          	.insn	4, 0x1d9989ab
+8000235c:	0130388b          	.insn	4, 0x0130388b
+80002360:	1316a823          	sw	a7,304(a3)
+80002364:	1d9a0a2b          	.insn	4, 0x1d9a0a2b
+80002368:	0140388b          	.insn	4, 0x0140388b
+8000236c:	1516a023          	sw	a7,320(a3)
+80002370:	1d9a8aab          	.insn	4, 0x1d9a8aab
+80002374:	0150388b          	.insn	4, 0x0150388b
+80002378:	1516a823          	sw	a7,336(a3)
+8000237c:	1d9b0b2b          	.insn	4, 0x1d9b0b2b
+80002380:	0160388b          	.insn	4, 0x0160388b
+80002384:	1716a023          	sw	a7,352(a3)
+80002388:	1d9b8bab          	.insn	4, 0x1d9b8bab
+8000238c:	0170388b          	.insn	4, 0x0170388b
+80002390:	01412783          	lw	a5,20(sp)
+80002394:	1716a823          	sw	a7,368(a3)
+80002398:	1e058593          	addi	a1,a1,480
+8000239c:	1e078793          	addi	a5,a5,480
+800023a0:	00f12a23          	sw	a5,20(sp)
+800023a4:	8000a7b7          	lui	a5,0x8000a
+800023a8:	a8c78793          	addi	a5,a5,-1396 # 80009a8c <l1a+0x3c0>
+800023ac:	18068693          	addi	a3,a3,384
+800023b0:	96b798e3          	bne	a5,a1,80001d20 <at_cifar10_int8_op_conv2.constprop.0+0xa4>
+800023b4:	02c12303          	lw	t1,44(sp)
+800023b8:	03012603          	lw	a2,48(sp)
+800023bc:	03412883          	lw	a7,52(sp)
+800023c0:	03812703          	lw	a4,56(sp)
+800023c4:	0005000b          	.insn	4, 0x0005000b
+800023c8:	0a0000ab          	.insn	4, 0x0a0000ab
+800023cc:	0a00012b          	.insn	4, 0x0a00012b
+800023d0:	0a0001ab          	.insn	4, 0x0a0001ab
+800023d4:	0a00022b          	.insn	4, 0x0a00022b
+800023d8:	0a0002ab          	.insn	4, 0x0a0002ab
+800023dc:	0a00032b          	.insn	4, 0x0a00032b
+800023e0:	0a0003ab          	.insn	4, 0x0a0003ab
+800023e4:	0a00042b          	.insn	4, 0x0a00042b
+800023e8:	0a0004ab          	.insn	4, 0x0a0004ab
+800023ec:	0a00052b          	.insn	4, 0x0a00052b
+800023f0:	0a0005ab          	.insn	4, 0x0a0005ab
+800023f4:	0a00062b          	.insn	4, 0x0a00062b
+800023f8:	0a0006ab          	.insn	4, 0x0a0006ab
+800023fc:	0a00072b          	.insn	4, 0x0a00072b
+80002400:	0a0007ab          	.insn	4, 0x0a0007ab
+80002404:	00080793          	mv	a5,a6
+80002408:	3c072a83          	lw	s5,960(a4)
+8000240c:	3d072c03          	lw	s8,976(a4)
+80002410:	3e072f83          	lw	t6,992(a4)
+80002414:	3f072f03          	lw	t5,1008(a4)
+80002418:	40072e83          	lw	t4,1024(a4)
+8000241c:	41072e03          	lw	t3,1040(a4)
+80002420:	42072583          	lw	a1,1056(a4)
+80002424:	43072683          	lw	a3,1072(a4)
+80002428:	46072a03          	lw	s4,1120(a4)
+8000242c:	47072b83          	lw	s7,1136(a4)
+80002430:	48072983          	lw	s3,1152(a4)
+80002434:	49072903          	lw	s2,1168(a4)
+80002438:	4a072483          	lw	s1,1184(a4)
+8000243c:	4b072403          	lw	s0,1200(a4)
+80002440:	4c072383          	lw	t2,1216(a4)
+80002444:	4d072283          	lw	t0,1232(a4)
+80002448:	0187800b          	.insn	4, 0x0187800b
+8000244c:	1b8a802b          	.insn	4, 0x1b8a802b
+80002450:	1b8c00ab          	.insn	4, 0x1b8c00ab
+80002454:	1b8f812b          	.insn	4, 0x1b8f812b
+80002458:	1b8f01ab          	.insn	4, 0x1b8f01ab
+8000245c:	1b8e822b          	.insn	4, 0x1b8e822b
+80002460:	1b8e02ab          	.insn	4, 0x1b8e02ab
+80002464:	1b85832b          	.insn	4, 0x1b85832b
+80002468:	1b8683ab          	.insn	4, 0x1b8683ab
+8000246c:	1b8a042b          	.insn	4, 0x1b8a042b
+80002470:	1b8b84ab          	.insn	4, 0x1b8b84ab
+80002474:	1b89852b          	.insn	4, 0x1b89852b
+80002478:	1b8905ab          	.insn	4, 0x1b8905ab
+8000247c:	1b84862b          	.insn	4, 0x1b84862b
+80002480:	1b8406ab          	.insn	4, 0x1b8406ab
+80002484:	1b83872b          	.insn	4, 0x1b83872b
+80002488:	1b8287ab          	.insn	4, 0x1b8287ab
+8000248c:	44072a83          	lw	s5,1088(a4)
+80002490:	4e072b03          	lw	s6,1248(a4)
+80002494:	04078c93          	addi	s9,a5,64
+80002498:	018c800b          	.insn	4, 0x018c800b
+8000249c:	1b8c002b          	.insn	4, 0x1b8c002b
+800024a0:	1b8f80ab          	.insn	4, 0x1b8f80ab
+800024a4:	1b8f012b          	.insn	4, 0x1b8f012b
+800024a8:	1b8e81ab          	.insn	4, 0x1b8e81ab
+800024ac:	1b8e022b          	.insn	4, 0x1b8e022b
+800024b0:	1b8582ab          	.insn	4, 0x1b8582ab
+800024b4:	1b86832b          	.insn	4, 0x1b86832b
+800024b8:	1b8a83ab          	.insn	4, 0x1b8a83ab
+800024bc:	1b8b842b          	.insn	4, 0x1b8b842b
+800024c0:	1b8984ab          	.insn	4, 0x1b8984ab
+800024c4:	1b89052b          	.insn	4, 0x1b89052b
+800024c8:	1b8485ab          	.insn	4, 0x1b8485ab
+800024cc:	1b84062b          	.insn	4, 0x1b84062b
+800024d0:	1b8386ab          	.insn	4, 0x1b8386ab
+800024d4:	1b82872b          	.insn	4, 0x1b82872b
+800024d8:	1b8b07ab          	.insn	4, 0x1b8b07ab
+800024dc:	45072c03          	lw	s8,1104(a4)
+800024e0:	4f072c83          	lw	s9,1264(a4)
+800024e4:	08078d13          	addi	s10,a5,128
+800024e8:	018d000b          	.insn	4, 0x018d000b
+800024ec:	1b8f802b          	.insn	4, 0x1b8f802b
+800024f0:	1b8f00ab          	.insn	4, 0x1b8f00ab
+800024f4:	1b8e812b          	.insn	4, 0x1b8e812b
+800024f8:	1b8e01ab          	.insn	4, 0x1b8e01ab
+800024fc:	1b85822b          	.insn	4, 0x1b85822b
+80002500:	1b8682ab          	.insn	4, 0x1b8682ab
+80002504:	1b8a832b          	.insn	4, 0x1b8a832b
+80002508:	1b8c03ab          	.insn	4, 0x1b8c03ab
+8000250c:	1b89842b          	.insn	4, 0x1b89842b
+80002510:	1b8904ab          	.insn	4, 0x1b8904ab
+80002514:	1b84852b          	.insn	4, 0x1b84852b
+80002518:	1b8405ab          	.insn	4, 0x1b8405ab
+8000251c:	1b83862b          	.insn	4, 0x1b83862b
+80002520:	1b8286ab          	.insn	4, 0x1b8286ab
+80002524:	1b8b072b          	.insn	4, 0x1b8b072b
+80002528:	1b8c87ab          	.insn	4, 0x1b8c87ab
+8000252c:	50072c03          	lw	s8,1280(a4)
+80002530:	51072a83          	lw	s5,1296(a4)
+80002534:	52072f83          	lw	t6,1312(a4)
+80002538:	53072f03          	lw	t5,1328(a4)
+8000253c:	54072e83          	lw	t4,1344(a4)
+80002540:	55072e03          	lw	t3,1360(a4)
+80002544:	56072583          	lw	a1,1376(a4)
+80002548:	57072683          	lw	a3,1392(a4)
+8000254c:	0c078d13          	addi	s10,a5,192
+80002550:	018d000b          	.insn	4, 0x018d000b
+80002554:	1b8a002b          	.insn	4, 0x1b8a002b
+80002558:	1b8b80ab          	.insn	4, 0x1b8b80ab
+8000255c:	1b89812b          	.insn	4, 0x1b89812b
+80002560:	1b8901ab          	.insn	4, 0x1b8901ab
+80002564:	1b84822b          	.insn	4, 0x1b84822b
+80002568:	1b8402ab          	.insn	4, 0x1b8402ab
+8000256c:	1b83832b          	.insn	4, 0x1b83832b
+80002570:	1b8283ab          	.insn	4, 0x1b8283ab
+80002574:	1b8c042b          	.insn	4, 0x1b8c042b
+80002578:	1b8a84ab          	.insn	4, 0x1b8a84ab
+8000257c:	1b8f852b          	.insn	4, 0x1b8f852b
+80002580:	1b8f05ab          	.insn	4, 0x1b8f05ab
+80002584:	1b8e862b          	.insn	4, 0x1b8e862b
+80002588:	1b8e06ab          	.insn	4, 0x1b8e06ab
+8000258c:	1b85872b          	.insn	4, 0x1b85872b
+80002590:	1b8687ab          	.insn	4, 0x1b8687ab
+80002594:	58072a03          	lw	s4,1408(a4)
+80002598:	10078d13          	addi	s10,a5,256
+8000259c:	018d000b          	.insn	4, 0x018d000b
+800025a0:	1b8b802b          	.insn	4, 0x1b8b802b
+800025a4:	1b8980ab          	.insn	4, 0x1b8980ab
+800025a8:	1b89012b          	.insn	4, 0x1b89012b
+800025ac:	1b8481ab          	.insn	4, 0x1b8481ab
+800025b0:	1b84022b          	.insn	4, 0x1b84022b
+800025b4:	1b8382ab          	.insn	4, 0x1b8382ab
+800025b8:	1b82832b          	.insn	4, 0x1b82832b
+800025bc:	1b8b03ab          	.insn	4, 0x1b8b03ab
+800025c0:	1b8a842b          	.insn	4, 0x1b8a842b
+800025c4:	1b8f84ab          	.insn	4, 0x1b8f84ab
+800025c8:	1b8f052b          	.insn	4, 0x1b8f052b
+800025cc:	1b8e85ab          	.insn	4, 0x1b8e85ab
+800025d0:	1b8e062b          	.insn	4, 0x1b8e062b
+800025d4:	1b8586ab          	.insn	4, 0x1b8586ab
+800025d8:	1b86872b          	.insn	4, 0x1b86872b
+800025dc:	1b8a07ab          	.insn	4, 0x1b8a07ab
+800025e0:	59072b83          	lw	s7,1424(a4)
+800025e4:	14078d13          	addi	s10,a5,320
+800025e8:	018d000b          	.insn	4, 0x018d000b
+800025ec:	1b89802b          	.insn	4, 0x1b89802b
+800025f0:	1b8900ab          	.insn	4, 0x1b8900ab
+800025f4:	1b84812b          	.insn	4, 0x1b84812b
+800025f8:	1b8401ab          	.insn	4, 0x1b8401ab
+800025fc:	1b83822b          	.insn	4, 0x1b83822b
+80002600:	1b8282ab          	.insn	4, 0x1b8282ab
+80002604:	1b8b032b          	.insn	4, 0x1b8b032b
+80002608:	1b8c83ab          	.insn	4, 0x1b8c83ab
+8000260c:	1b8f842b          	.insn	4, 0x1b8f842b
+80002610:	1b8f04ab          	.insn	4, 0x1b8f04ab
+80002614:	1b8e852b          	.insn	4, 0x1b8e852b
+80002618:	1b8e05ab          	.insn	4, 0x1b8e05ab
+8000261c:	1b85862b          	.insn	4, 0x1b85862b
+80002620:	1b8686ab          	.insn	4, 0x1b8686ab
+80002624:	1b8a072b          	.insn	4, 0x1b8a072b
+80002628:	1b8b87ab          	.insn	4, 0x1b8b87ab
+8000262c:	5a072b03          	lw	s6,1440(a4)
+80002630:	5b072c83          	lw	s9,1456(a4)
+80002634:	5c072983          	lw	s3,1472(a4)
+80002638:	5d072903          	lw	s2,1488(a4)
+8000263c:	5e072483          	lw	s1,1504(a4)
+80002640:	5f072403          	lw	s0,1520(a4)
+80002644:	60072383          	lw	t2,1536(a4)
+80002648:	61072283          	lw	t0,1552(a4)
+8000264c:	18078d13          	addi	s10,a5,384
+80002650:	018d000b          	.insn	4, 0x018d000b
+80002654:	1b8c002b          	.insn	4, 0x1b8c002b
+80002658:	1b8a80ab          	.insn	4, 0x1b8a80ab
+8000265c:	1b8f812b          	.insn	4, 0x1b8f812b
+80002660:	1b8f01ab          	.insn	4, 0x1b8f01ab
+80002664:	1b8e822b          	.insn	4, 0x1b8e822b
+80002668:	1b8e02ab          	.insn	4, 0x1b8e02ab
+8000266c:	1b85832b          	.insn	4, 0x1b85832b
+80002670:	1b8683ab          	.insn	4, 0x1b8683ab
+80002674:	1b8b042b          	.insn	4, 0x1b8b042b
+80002678:	1b8c84ab          	.insn	4, 0x1b8c84ab
+8000267c:	1b89852b          	.insn	4, 0x1b89852b
+80002680:	1b8905ab          	.insn	4, 0x1b8905ab
+80002684:	1b84862b          	.insn	4, 0x1b84862b
+80002688:	1b8406ab          	.insn	4, 0x1b8406ab
+8000268c:	1b83872b          	.insn	4, 0x1b83872b
+80002690:	1b8287ab          	.insn	4, 0x1b8287ab
+80002694:	62072b03          	lw	s6,1568(a4)
+80002698:	1c078c13          	addi	s8,a5,448
+8000269c:	018c000b          	.insn	4, 0x018c000b
+800026a0:	1b8a802b          	.insn	4, 0x1b8a802b
+800026a4:	1b8f80ab          	.insn	4, 0x1b8f80ab
+800026a8:	1b8f012b          	.insn	4, 0x1b8f012b
+800026ac:	1b8e81ab          	.insn	4, 0x1b8e81ab
+800026b0:	1b8e022b          	.insn	4, 0x1b8e022b
+800026b4:	1b8582ab          	.insn	4, 0x1b8582ab
+800026b8:	1b86832b          	.insn	4, 0x1b86832b
+800026bc:	1b8a03ab          	.insn	4, 0x1b8a03ab
+800026c0:	1b8c842b          	.insn	4, 0x1b8c842b
+800026c4:	1b8984ab          	.insn	4, 0x1b8984ab
+800026c8:	1b89052b          	.insn	4, 0x1b89052b
+800026cc:	1b8485ab          	.insn	4, 0x1b8485ab
+800026d0:	1b84062b          	.insn	4, 0x1b84062b
+800026d4:	1b8386ab          	.insn	4, 0x1b8386ab
+800026d8:	1b82872b          	.insn	4, 0x1b82872b
+800026dc:	1b8b07ab          	.insn	4, 0x1b8b07ab
+800026e0:	63072a83          	lw	s5,1584(a4)
+800026e4:	20078c13          	addi	s8,a5,512
+800026e8:	018c000b          	.insn	4, 0x018c000b
+800026ec:	1b8f802b          	.insn	4, 0x1b8f802b
+800026f0:	1b8f00ab          	.insn	4, 0x1b8f00ab
+800026f4:	1b8e812b          	.insn	4, 0x1b8e812b
+800026f8:	1b8e01ab          	.insn	4, 0x1b8e01ab
+800026fc:	1b85822b          	.insn	4, 0x1b85822b
+80002700:	1b8682ab          	.insn	4, 0x1b8682ab
+80002704:	1b8a032b          	.insn	4, 0x1b8a032b
+80002708:	1b8b83ab          	.insn	4, 0x1b8b83ab
+8000270c:	1b89842b          	.insn	4, 0x1b89842b
+80002710:	1b8904ab          	.insn	4, 0x1b8904ab
+80002714:	1b84852b          	.insn	4, 0x1b84852b
+80002718:	1b8405ab          	.insn	4, 0x1b8405ab
+8000271c:	1b83862b          	.insn	4, 0x1b83862b
+80002720:	1b8286ab          	.insn	4, 0x1b8286ab
+80002724:	1b8b072b          	.insn	4, 0x1b8b072b
+80002728:	1b8a87ab          	.insn	4, 0x1b8a87ab
+8000272c:	01812683          	lw	a3,24(sp)
+80002730:	00470713          	addi	a4,a4,4
+80002734:	01078793          	addi	a5,a5,16
+80002738:	cce698e3          	bne	a3,a4,80002408 <at_cifar10_int8_op_conv2.constprop.0+0x78c>
+8000273c:	1d90002b          	.insn	4, 0x1d90002b
+80002740:	0000378b          	.insn	4, 0x378b
+80002744:	30f62023          	sw	a5,768(a2)
+80002748:	1d9080ab          	.insn	4, 0x1d9080ab
+8000274c:	0010378b          	.insn	4, 0x0010378b
+80002750:	30f62823          	sw	a5,784(a2)
+80002754:	1d91012b          	.insn	4, 0x1d91012b
+80002758:	0020378b          	.insn	4, 0x0020378b
+8000275c:	32f62023          	sw	a5,800(a2)
+80002760:	1d9181ab          	.insn	4, 0x1d9181ab
+80002764:	0030378b          	.insn	4, 0x0030378b
+80002768:	32f62823          	sw	a5,816(a2)
+8000276c:	1d92022b          	.insn	4, 0x1d92022b
+80002770:	0040378b          	.insn	4, 0x0040378b
+80002774:	34f62023          	sw	a5,832(a2)
+80002778:	1d9282ab          	.insn	4, 0x1d9282ab
+8000277c:	0050378b          	.insn	4, 0x0050378b
+80002780:	34f62823          	sw	a5,848(a2)
+80002784:	1d93032b          	.insn	4, 0x1d93032b
+80002788:	0060378b          	.insn	4, 0x0060378b
+8000278c:	36f62023          	sw	a5,864(a2)
+80002790:	1d9383ab          	.insn	4, 0x1d9383ab
+80002794:	0070378b          	.insn	4, 0x0070378b
+80002798:	36f62823          	sw	a5,880(a2)
+8000279c:	1d94042b          	.insn	4, 0x1d94042b
+800027a0:	0080378b          	.insn	4, 0x0080378b
+800027a4:	38f62023          	sw	a5,896(a2)
+800027a8:	1d9484ab          	.insn	4, 0x1d9484ab
+800027ac:	0090378b          	.insn	4, 0x0090378b
+800027b0:	38f62823          	sw	a5,912(a2)
+800027b4:	1d95052b          	.insn	4, 0x1d95052b
+800027b8:	00a0378b          	.insn	4, 0x00a0378b
+800027bc:	3af62023          	sw	a5,928(a2)
+800027c0:	1d9585ab          	.insn	4, 0x1d9585ab
+800027c4:	00b0378b          	.insn	4, 0x00b0378b
+800027c8:	3af62823          	sw	a5,944(a2)
+800027cc:	1d96062b          	.insn	4, 0x1d96062b
+800027d0:	00c0378b          	.insn	4, 0x00c0378b
+800027d4:	3cf62023          	sw	a5,960(a2)
+800027d8:	1d9686ab          	.insn	4, 0x1d9686ab
+800027dc:	00d0378b          	.insn	4, 0x00d0378b
+800027e0:	3cf62823          	sw	a5,976(a2)
+800027e4:	1d97072b          	.insn	4, 0x1d97072b
+800027e8:	00e0378b          	.insn	4, 0x00e0378b
+800027ec:	3ef62023          	sw	a5,992(a2)
+800027f0:	1d9787ab          	.insn	4, 0x1d9787ab
+800027f4:	00f0378b          	.insn	4, 0x00f0378b
+800027f8:	3ef62823          	sw	a5,1008(a2)
+800027fc:	00430313          	addi	t1,t1,4
+80002800:	01000793          	li	a5,16
+80002804:	01088893          	addi	a7,a7,16
+80002808:	00460613          	addi	a2,a2,4
+8000280c:	24080813          	addi	a6,a6,576
+80002810:	01050513          	addi	a0,a0,16
+80002814:	cef31463          	bne	t1,a5,80001cfc <at_cifar10_int8_op_conv2.constprop.0+0x80>
+80002818:	06c12403          	lw	s0,108(sp)
+8000281c:	06812483          	lw	s1,104(sp)
+80002820:	06412903          	lw	s2,100(sp)
+80002824:	06012983          	lw	s3,96(sp)
+80002828:	05c12a03          	lw	s4,92(sp)
+8000282c:	05812a83          	lw	s5,88(sp)
+80002830:	05412b03          	lw	s6,84(sp)
+80002834:	05012b83          	lw	s7,80(sp)
+80002838:	04c12c03          	lw	s8,76(sp)
+8000283c:	04812c83          	lw	s9,72(sp)
+80002840:	04412d03          	lw	s10,68(sp)
+80002844:	04012d83          	lw	s11,64(sp)
+80002848:	07010113          	addi	sp,sp,112
+8000284c:	00008067          	ret

@@ -1,0 +1,24 @@
+{
+  "samples": 63,
+  "model_samples": 24,
+  "random_samples": 32,
+  "constant_samples": 5,
+  "alternating_extreme_samples": 2,
+  "bytes_per_sample": 1024,
+  "compared_bytes": 64512,
+  "mismatches": 0,
+  "exit_code": 0,
+  "tile_name": "4x4",
+  "selections": {
+    "conv1": "wide_rgb-tiled",
+    "conv2": "wide-4x4"
+  },
+  "register_model": {
+    "accumulators": "v0..v15",
+    "weights": "v16",
+    "multiplier": "v17",
+    "words": 18
+  },
+  "method": "independent naive Python logical conv2 -> native 18-register byte-lane EPV instruction model",
+  "model_sample_inputs": "independent naive Python conv1+ReLU from compact RGB model inputs"
+}

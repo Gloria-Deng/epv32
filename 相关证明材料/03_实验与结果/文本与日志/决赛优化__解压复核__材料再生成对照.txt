@@ -1,0 +1,26 @@
+Original
+figures 5 ['处理器结构.png', '单遍周期.png', '镜像取舍.png', '同图等待.png', '连续三帧.png']
+sz [('32', 139)]
+b [('0', 139)]
+rFonts [('仿宋', 114), ('黑体', 25)]
+spacing [(('560', 'exact'), 135), (('240', 'auto'), 5)]
+slide count, notes/comments 14 []
+Office 5 3 14 [79, 18, 28, 38, 37, 42, 60, 19, 31, 21, 37, 18, 30, 28]
+Rebuilt
+figures 5 ['处理器结构.png', '单遍周期.png', '镜像取舍.png', '同图等待.png', '连续三帧.png']
+sz [('32', 139)]
+b [('0', 139)]
+rFonts [('仿宋', 114), ('黑体', 25)]
+spacing [(('560', 'exact'), 135), (('240', 'auto'), 5)]
+slide count, notes/comments 14 []
+Office 5 3 14 [79, 18, 28, 38, 37, 42, 60, 19, 31, 21, 37, 18, 30, 28]
+参赛项目设计报告.pdf pages 14 visual differences [] size Rect(0.0, 0.0, 595.3200073242188, 841.9199829101562)
+答辩PPT.pdf pages 14 visual differences [] size Rect(0.0, 0.0, 960.0, 540.0)
+handoff 1 Rect(0.0, 0.0, 594.9599609375, 841.9199829101562)
+答辩/演示视频.mp4 8003809 8003809 True
+答辩/演示旁白.srt 8643 8643 True
+答辩/24张样图周期挑战.html 94804 94804 True
+experience/video.csv 1751 1751 True
+experience/三次取框.html 7456 7456 True
+参赛项目设计报告.docx content differences []
+答辩PPT.pptx content differences []

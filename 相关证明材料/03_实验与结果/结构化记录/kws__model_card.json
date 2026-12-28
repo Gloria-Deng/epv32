@@ -1,0 +1,198 @@
+{
+  "schema": "epv32.kws.model_card.v1",
+  "created_utc": "2026-12-02T08:28:49+00:00",
+  "name": "EPV32 KWS 1D DS-CNN INT8",
+  "weights": "deterministic-xorshift32-untrained",
+  "intended_use": "offline prerecorded-command functional demonstration on EPV32 simulation",
+  "out_of_scope": [
+    "real-time microphone",
+    "speaker verification",
+    "full Speech Commands accuracy claim"
+  ],
+  "training_done": false,
+  "full_evaluation_done": false,
+  "dataset": {
+    "name": "Speech Commands v0.02",
+    "url": "https://storage.googleapis.com/download.tensorflow.org/data/speech_commands_v0.02.tar.gz",
+    "test_set_url": "https://storage.googleapis.com/download.tensorflow.org/data/speech_commands_test_set_v0.02.tar.gz",
+    "mini_sample_url": "https://storage.googleapis.com/download.tensorflow.org/data/mini_speech_commands.zip",
+    "paper": "https://arxiv.org/abs/1804.03209",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Speech Commands by Pete Warden / Google Brain, licensed CC BY 4.0; source and license links recorded in this manifest.",
+    "split_reference_url": "https://raw.githubusercontent.com/tensorflow/datasets/master/tensorflow_datasets/datasets/speech_commands/speech_commands_dataset_builder.py",
+    "canonical_split": "validation_list.txt / testing_list.txt; train is the remainder",
+    "smoke_split": "functional-smoke-only; mini derived subset, not canonical validation_list/testing_list membership"
+  },
+  "preprocessing": {
+    "clip_samples": 16000,
+    "frame_length": 400,
+    "frame_hop": 480,
+    "frames": 32,
+    "window": "periodic Hamming",
+    "fft": 512,
+    "mel_bins": 16,
+    "mel_low_hz": 20,
+    "mel_high_hz": 4000,
+    "filter_response_hz": [
+      62.5,
+      2125
+    ],
+    "filter_response_note": "The feature calculation uses the nominal mel edges directly on the FFT Hz grid. Using a true 4 kHz upper edge requires retraining the released models.",
+    "log_floor": 1e-06,
+    "normalization": "(ln(mel_energy)-clip_mean)/2, clip[-4,4]",
+    "input_scale": 0.031496062992125984,
+    "input_zero_point": 0
+  },
+  "prerecorded_frontend": {
+    "microphone": false,
+    "host": "02_验证与工具/tools/kws_replay.py",
+    "firmware": "01_设计源码/sw/kws/kws_replay.c",
+    "protocol": "KWS1|u16le length|u8 label|512 int8|CRC16-CCITT",
+    "feedback": "UART class/target event; optional external USB-UART DTR/RTS LED adapter",
+    "on_chip_gpio_led": false
+  },
+  "architecture": "Conv1d(16->16,k3) + DW/PW(16,k3/1) + DW/PW(16,k3/1) + global avg + FC(16->12)",
+  "input_shape": [
+    32,
+    16
+  ],
+  "classes": [
+    "down",
+    "go",
+    "left",
+    "no",
+    "off",
+    "on",
+    "right",
+    "stop",
+    "up",
+    "yes",
+    "silence",
+    "unknown"
+  ],
+  "target_class": "yes",
+  "parameters": 1660,
+  "int8_weight_bytes": 1568,
+  "quantization": {
+    "input_scale": 0.031496062992125984,
+    "activation_scales": {
+      "input": 0.031496062992125984,
+      "conv1": 0.05170355294485921,
+      "dw1": 0.012126468943481558,
+      "pw1": 0.0011453628560087728,
+      "dw2": 0.0004353328948674963,
+      "pw2": 0.0003238411521966147,
+      "fc": 0.0003523571189527944
+    },
+    "shifts": {
+      "conv1_shift": 10,
+      "dw1_shift": 7,
+      "pw1_shift": 6,
+      "dw2_shift": 7,
+      "pw2_shift": 9,
+      "fc_shift": 9
+    },
+    "weight_layout": "conv/pw/fc [OC,(K),C]; depthwise [K,C]",
+    "multiplier_location": "quant.json and 01_设计源码/sw/kws/kws_int8.c"
+  },
+  "smoke_metrics": {
+    "scope": "16-clip deterministic-model functional smoke only; not trained; not a quality benchmark",
+    "samples": 16,
+    "top1_hits": 2,
+    "top1_small_sample": 0.125,
+    "target_class": "yes",
+    "target_samples": 2,
+    "target_hits": 0,
+    "misses": 2,
+    "miss_rate": 1.0,
+    "non_target_command_samples": 14,
+    "non_target_command_false_triggers": 0,
+    "non_target_command_false_trigger_rate": 0.0,
+    "false_alarm_rate": null,
+    "false_alarm_rate_reason": "no silence/background/unknown clips in the 16-WAV mini subset",
+    "full_test_top1": null,
+    "full_training_done": false,
+    "full_evaluation_done": false,
+    "predictions": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ]
+  },
+  "limitations": [
+    "Weights are deterministic and untrained.",
+    "The 16 mini WAVs are not the official v0.02 split and were not used for remote training.",
+    "No silence/background/unknown smoke audio: acoustic false-alarm rate is null.",
+    "Use the 16 clips to compare numerical outputs. Official-set accuracy requires a trained checkpoint."
+  ],
+  "artifacts": {
+    "03_实验与结果/results/bench/kws/weights.bin": {
+      "bytes": 1568,
+      "sha256": "17f981b8e6a4b800c04b11a090b5ae0084799d1f0fbb95a700737c62be01e1d5"
+    },
+    "03_实验与结果/results/bench/kws/quant.json": {
+      "bytes": 31228,
+      "sha256": "46fc16e607745035fcbee2119159786bb70ab1b8ce2e3e05bcc368e07d61769b"
+    },
+    "03_实验与结果/results/bench/kws/samples.bin": {
+      "bytes": 8192,
+      "sha256": "302f7959122b170cec86f37da2fd89c36401ece49745c682e864acad38b57615"
+    },
+    "03_实验与结果/results/bench/kws/layer_outputs.npz": {
+      "bytes": 16254,
+      "sha256": "e9cdfae9449acdde9f2b4cee34286423e66cf62093c46873ffc53c6b3a2f6a0a"
+    },
+    "03_实验与结果/results/bench/kws/autotile.json": {
+      "bytes": 7163,
+      "sha256": "1503d4b060d77419eb259b1ea6f05630267c45ce8585c7ddd95cf1b7fdbc43a5"
+    },
+    "01_设计源码/sw/kws/kws_int8.h": {
+      "bytes": 1366,
+      "sha256": "1aa5ec7ab5a9782004ce01939c58d5171ca07c3242cb4e93cd2bccd38e72ed84"
+    },
+    "01_设计源码/sw/kws/kws_int8.c": {
+      "bytes": 49466,
+      "sha256": "97387deff6b539a97cc6bfe61d81e8540edb0fad8a8ff043105d51b8d90ae022"
+    },
+    "03_实验与结果/results/bench/kws/benchmark.json": {
+      "bytes": 28485,
+      "sha256": "0899decd03b734f95563918e59fbb5a6b72a3785076a537fcb844a6ec90f2d53"
+    },
+    "03_实验与结果/results/bench/kws/autotile_check.json": {
+      "bytes": 507,
+      "sha256": "1443595eaf84c19e79dfe9a3fe77efe7bfe684d6620566e7507909090fd3284e"
+    },
+    "03_实验与结果/results/bench/kws/vmac_accumulator_probe.json": {
+      "bytes": 1192,
+      "sha256": "87bf95e9ffd46cb150ddcf247dae72a131259ff3d67a3998e8342470767e2e78"
+    }
+  },
+  "benchmark": {
+    "gate": "PASS",
+    "nsamp": 16,
+    "ref_cycles": 14649152,
+    "epv_cycles": 3038464,
+    "speedup": 4.821,
+    "bit_exact_ref_vs_epv": true,
+    "top1_small_sample": 0.125,
+    "miss_rate": 1.0,
+    "non_target_command_false_trigger_rate": 0.0,
+    "false_alarm_rate": null,
+    "full_test_top1": null,
+    "latency_ms": null
+  }
+}

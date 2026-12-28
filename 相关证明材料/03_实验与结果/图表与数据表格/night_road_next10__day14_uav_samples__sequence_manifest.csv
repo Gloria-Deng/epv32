@@ -1,0 +1,6 @@
+official_sequence_id,source,frames,vehicle_images,no_vehicle_images,manual_boxes,clips,frame_numbers,sequence_identity_basis
+N01001,NAT2021-test,2,2,0,6,00941_NAT2021_test_N01001_0.mp4,0|48,official NAT2021 test sequence ID preserved in mirror filename
+N01006,NAT2021-test,2,2,0,8,00959_NAT2021_test_N01006_1.mp4,0|48,official NAT2021 test sequence ID preserved in mirror filename
+N01008,NAT2021-test,2,2,0,10,00967_NAT2021_test_N01008_0.mp4,0|48,official NAT2021 test sequence ID preserved in mirror filename
+N04013,NAT2021-test,3,0,3,0,01166_NAT2021_test_N04013_0.mp4,0|48|96,official NAT2021 test sequence ID preserved in mirror filename
+N05005,NAT2021-test,3,0,3,0,01288_NAT2021_test_N05005_3.mp4,0|48|96,official NAT2021 test sequence ID preserved in mirror filename

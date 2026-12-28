@@ -1,0 +1,227 @@
+prepared 1/241 frames
+prepared 40/241 frames
+prepared 80/241 frames
+prepared 120/241 frames
+prepared 160/241 frames
+prepared 200/241 frames
+prepared 240/241 frames
+classified legacy_pixel/exact_bbox
+classified legacy_pixel/pixel_training_1p24
+classified legacy_pixel/aerial_region
+classified legacy_pixel/aspect_preserve_exact
+classified corrected/exact_bbox
+classified corrected/pixel_training_1p24
+classified corrected/aerial_region
+classified corrected/aspect_preserve_exact
+{
+  "targets": 333,
+  "frames": 241,
+  "schemas": {
+    "legacy_pixel": {
+      "exact_bbox": {
+        "correct": 15,
+        "total": 333,
+        "accuracy": 0.04504504504504504,
+        "correct_by_source": {
+          "mio": 15
+        },
+        "correct_by_class": {
+          "truck": 6,
+          "automobile": 9
+        },
+        "car_as_truck": 11,
+        "truck_as_car": 18,
+        "other_eight": 289,
+        "night_correct": 0,
+        "binary_correct": 149,
+        "night_binary_correct": 86,
+        "majority_car_correct": 187,
+        "night_majority_car_correct": 133
+      },
+      "pixel_training_1p24": {
+        "correct": 27,
+        "total": 333,
+        "accuracy": 0.08108108108108109,
+        "correct_by_source": {
+          "mio": 24,
+          "traffic": 3
+        },
+        "correct_by_class": {
+          "truck": 8,
+          "automobile": 19
+        },
+        "car_as_truck": 7,
+        "truck_as_car": 10,
+        "other_eight": 289,
+        "night_correct": 3,
+        "binary_correct": 163,
+        "night_binary_correct": 96,
+        "majority_car_correct": 187,
+        "night_majority_car_correct": 133
+      },
+      "aerial_region": {
+        "correct": 28,
+        "total": 333,
+        "accuracy": 0.08408408408408409,
+        "correct_by_source": {
+          "mio": 18,
+          "traffic": 10
+        },
+        "correct_by_class": {
+          "truck": 15,
+          "automobile": 13
+        },
+        "car_as_truck": 5,
+        "truck_as_car": 13,
+        "other_eight": 287,
+        "night_correct": 10,
+        "binary_correct": 151,
+        "night_binary_correct": 86,
+        "majority_car_correct": 187,
+        "night_majority_car_correct": 133
+      },
+      "aspect_preserve_exact": {
+        "correct": 9,
+        "total": 333,
+        "accuracy": 0.02702702702702703,
+        "correct_by_source": {
+          "mio": 9
+        },
+        "correct_by_class": {
+          "truck": 2,
+          "automobile": 7
+        },
+        "car_as_truck": 4,
+        "truck_as_car": 14,
+        "other_eight": 306,
+        "night_correct": 0,
+        "binary_correct": 144,
+        "night_binary_correct": 86,
+        "majority_car_correct": 187,
+        "night_majority_car_correct": 133
+      }
+    },
+    "corrected": {
+      "exact_bbox": {
+        "correct": 20,
+        "total": 333,
+        "accuracy": 0.06006006006006006,
+        "correct_by_source": {
+          "mio": 15,
+          "traffic": 5
+        },
+        "correct_by_class": {
+          "truck": 7,
+          "automobile": 13
+        },
+        "car_as_truck": 17,
+        "truck_as_car": 19,
+        "other_eight": 277,
+        "night_correct": 5,
+        "binary_correct": 147,
+        "night_binary_correct": 84,
+        "majority_car_correct": 187,
+        "night_majority_car_correct": 133
+      },
+      "pixel_training_1p24": {
+        "correct": 34,
+        "total": 333,
+        "accuracy": 0.1021021021021021,
+        "correct_by_source": {
+          "mio": 24,
+          "traffic": 10
+        },
+        "correct_by_class": {
+          "truck": 13,
+          "automobile": 21
+        },
+        "car_as_truck": 5,
+        "truck_as_car": 12,
+        "other_eight": 282,
+        "night_correct": 10,
+        "binary_correct": 153,
+        "night_binary_correct": 86,
+        "majority_car_correct": 187,
+        "night_majority_car_correct": 133
+      },
+      "aerial_region": {
+        "correct": 20,
+        "total": 333,
+        "accuracy": 0.06006006006006006,
+        "correct_by_source": {
+          "mio": 18,
+          "traffic": 2
+        },
+        "correct_by_class": {
+          "truck": 10,
+          "automobile": 10
+        },
+        "car_as_truck": 5,
+        "truck_as_car": 11,
+        "other_eight": 297,
+        "night_correct": 2,
+        "binary_correct": 166,
+        "night_binary_correct": 101,
+        "majority_car_correct": 187,
+        "night_majority_car_correct": 133
+      },
+      "aspect_preserve_exact": {
+        "correct": 10,
+        "total": 333,
+        "accuracy": 0.03003003003003003,
+        "correct_by_source": {
+          "mio": 9,
+          "traffic": 1
+        },
+        "correct_by_class": {
+          "truck": 2,
+          "automobile": 8
+        },
+        "car_as_truck": 4,
+        "truck_as_car": 18,
+        "other_eight": 301,
+        "night_correct": 1,
+        "binary_correct": 143,
+        "night_binary_correct": 85,
+        "majority_car_correct": 187,
+        "night_majority_car_correct": 133
+      }
+    }
+  },
+  "archived_checks": {
+    "exact_bbox": {
+      "rgb_equal": true,
+      "int8_equal": true,
+      "scores_equal": true,
+      "predictions_equal": true
+    },
+    "pixel_training_1p24": {
+      "rgb_equal": true,
+      "int8_equal": true,
+      "scores_equal": true,
+      "predictions_equal": true
+    },
+    "aerial_region": {
+      "rgb_equal": true,
+      "int8_equal": true,
+      "scores_equal": true,
+      "predictions_equal": true
+    }
+  },
+  "model_cifar_int8_sha256": "442c23ab4becdb48a8fe67fa1dd6f38236621e5b6a9566e91544c2428916ef7c",
+  "model_head_sha256": "34a1d15126f28038933597bda0d6f56a2700427c6bb1f87e8270552f34d1c38a",
+  "road333_index_sha256": "582562d6e52f5ac0f49addaee1e6dffab4f3ad59070b9d3af4cd0a4fa7fd7157",
+  "day1_targets_sha256": "3571684b831597e578d39fc44a1d998e88ddf8964e259b459ba889e9fdc5f9e9",
+  "method": {
+    "exact_bbox": "Direct Lanczos resize of the exact floating-point box to 32x32; non-square boxes are stretched.",
+    "pixel_training_1p24": "Existing 1.24x rectangular crop, aspect-preserving interior size and 3px blended context.",
+    "aerial_region": "Existing training-marked square framing path.",
+    "aspect_preserve_exact": "Exact box resized with Lanczos to fit 32x32 without distortion, then edge-padded to 32x32.",
+    "quantization": "quantized_pixels(area_pixels(...,12)); checked against network a0."
+  },
+  "limitations": [
+    "MIO capture time is unknown.",
+    "Manual-box classification does not measure automatic localization or no-vehicle false triggers.",
+    "Legacy TrafficNight boxes are the old pixelized convention; corrected boxes match the source JSON objects."
+  ]
+}

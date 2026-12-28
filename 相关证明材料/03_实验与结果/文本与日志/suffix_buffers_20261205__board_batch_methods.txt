@@ -1,0 +1,5 @@
+NumPy=1.21.5 layout=frication_fast batch=8
+reference windows 512 input_fft_bands_describe_ms [1.50339, 2.78596, 2.87357, 0.44969] mean_ms 7.61263 p95_ms 7.83257 spectrum_levels_bytes_different [0, 0, 0]
+columns windows 512 input_fft_bands_describe_ms [1.13391, 2.02076, 2.78351, 0.45074] mean_ms 6.38891 p95_ms 6.52174 spectrum_levels_bytes_different [0, 0, 0]
+rows windows 512 input_fft_bands_describe_ms [1.11674, 2.01165, 2.7411, 0.44795] mean_ms 6.31743 p95_ms 6.43487 spectrum_levels_bytes_different [0, 0, 0]
+copy windows 512 input_fft_bands_describe_ms [1.12939, 2.02582, 2.9802, 0.44587] mean_ms 6.58127 p95_ms 6.79764 spectrum_levels_bytes_different [0, 0, 0]

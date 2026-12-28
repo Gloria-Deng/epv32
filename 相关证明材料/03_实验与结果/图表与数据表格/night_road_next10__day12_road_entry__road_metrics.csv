@@ -1,0 +1,5 @@
+combo,name,dev_night_correct,dev_mio_correct,dev_annotated_frames,dev_legacy_reported_frames,dev_reported_frames,dev_missed_frames,dev_additional_missed_frames,dev_unlocated_frames,bdd_legacy_false_positive,bdd_false_positive,bdd_unlocated,drone_legacy_false_positive,drone_false_positive,drone_unlocated,uavdt_correct,uavdt_reported_frames,final_legacy_false_positive,final_false_positive
+oldloc_oldcls,正式定位＋正式分类,0,10,152,40,36,116,4,63,1,1,12,15,0,18,1,2,16,1
+newloc_oldcls,修正定位＋正式分类,0,14,152,36,36,116,0,23,2,2,11,15,0,18,2,3,17,2
+oldloc_newcls,正式定位＋道路分类,2,21,152,80,71,81,9,63,13,3,12,10,0,18,2,3,23,3
+newloc_newcls,修正定位＋道路分类,2,34,152,83,79,73,4,23,13,4,11,10,0,18,2,3,23,4

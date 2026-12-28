@@ -1,0 +1,18 @@
+{
+  "candidate_counts_by_split": {
+    "train": {
+      "videos": 551,
+      "keyframe_truck": 0,
+      "keyframe_no_vehicle": 551
+    },
+    "val": {
+      "videos": 66,
+      "keyframe_truck": 0,
+      "keyframe_no_vehicle": 66
+    }
+  },
+  "mot_labels_selected": 146,
+  "mot_labels_downloaded": 146,
+  "with_truck_and_official_no_vehicle_frame": 0,
+  "with_truck_and_official_completely_empty_frame": 0
+}

@@ -1,0 +1,3 @@
+Simulator rebuilt from released RTL: True
+cifar 24 cases, 0 mismatches
+kws 3 cases, 0 mismatches

@@ -1,0 +1,125 @@
+{
+  "selected": "meeting",
+  "caps": {
+    "Mix-Headset": 23,
+    "Array1-01": 25
+  },
+  "current": {
+    "Mix-Headset": {
+      "targets": 65,
+      "hits": 4,
+      "false_triggers": 23,
+      "negative_seconds": 5866.901,
+      "false_per_hour": 14.113072642609787,
+      "p95_delay_ms": 512.5
+    },
+    "Array1-01": {
+      "targets": 65,
+      "hits": 1,
+      "false_triggers": 25,
+      "negative_seconds": 5867.151,
+      "false_per_hour": 15.339642698815831,
+      "p95_delay_ms": 210.0
+    }
+  },
+  "candidates": {
+    "meeting": {
+      "seed": 20261241,
+      "initialization": "continuous_noise_20261204",
+      "rule": {
+        "weak_margin": 110,
+        "strong_margin": 110,
+        "confirm_windows": 2,
+        "rearm_windows": 1,
+        "holdoff_windows": 3
+      },
+      "devices": {
+        "Mix-Headset": {
+          "targets": 65,
+          "hits": 3,
+          "false_triggers": 11,
+          "negative_seconds": 5866.901,
+          "false_per_hour": 6.749730394291637,
+          "p95_delay_ms": 521.0
+        },
+        "Array1-01": {
+          "targets": 65,
+          "hits": 1,
+          "false_triggers": 5,
+          "negative_seconds": 5867.151,
+          "false_per_hour": 3.0679285397631664,
+          "p95_delay_ms": 320.0
+        }
+      },
+      "epoch_losses": [
+        1.4373125511667002,
+        1.2528672775496608,
+        1.191807360752769,
+        1.1646763766589372,
+        1.147778606609158,
+        1.1119423745119053,
+        1.0893516929253289,
+        1.0662984102964401,
+        1.0544355090545572,
+        1.044494317277618,
+        1.0139262744266053,
+        1.0015149142431177,
+        0.9866340918385464,
+        0.9752007081456806,
+        0.949353155558524,
+        0.9526613759605781,
+        0.9372736043904139,
+        0.9173116360021674
+      ]
+    },
+    "commands": {
+      "seed": 20261241,
+      "initialization": "wuzhen_50487971_pool2",
+      "rule": {
+        "weak_margin": 58,
+        "strong_margin": 74,
+        "confirm_windows": 2,
+        "rearm_windows": 1,
+        "holdoff_windows": 3
+      },
+      "devices": {
+        "Mix-Headset": {
+          "targets": 65,
+          "hits": 2,
+          "false_triggers": 13,
+          "negative_seconds": 5866.901,
+          "false_per_hour": 7.976954102344663,
+          "p95_delay_ms": 620.5
+        },
+        "Array1-01": {
+          "targets": 65,
+          "hits": 1,
+          "false_triggers": 10,
+          "negative_seconds": 5867.151,
+          "false_per_hour": 6.135857079526333,
+          "p95_delay_ms": 630.0
+        }
+      },
+      "epoch_losses": [
+        1.49507667577785,
+        1.2600625623827395,
+        1.208542414981386,
+        1.173350374335828,
+        1.1434394331729931,
+        1.0996596443912257,
+        1.065872566855472,
+        1.0362406777946844,
+        1.0284703312360721,
+        1.0118020815045938,
+        0.9841176527349845,
+        0.9710874032715092,
+        0.9542766981150793,
+        0.9470899895481442,
+        0.9246986077531524,
+        0.9296405253850896,
+        0.9191685127823249,
+        0.8961528112059054
+      ]
+    }
+  }
+}

@@ -1,0 +1,4 @@
+Original 10x10 firmware
+Conv2 cycles=31651 weight_words=10368 other_words=864 vector_words=11232 VMAC4=5184 vector_busy=14040 LVB_busy=14040 VMAC4_busy=0
+Final 10x10 firmware
+Conv2 cycles=23830 weight_words=3456 other_words=192 vector_words=3648 VMAC4=5184 vector_busy=4560 LVB_busy=4560 VMAC4_busy=0

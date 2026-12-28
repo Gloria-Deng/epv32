@@ -1,0 +1,4 @@
+target,published,rebuilt,file_equal,inputs,same_scores,same_cycles
+resident,results/pynq_z2/image_night12_wbuf36_resident_30mhz/epv32_pynq.bit,results/finals/hardware/bitstream/resident/epv32_pynq.bit,False,32,32,32
+independent,results/pynq_z2/image_night12_wbuf36_independent_30mhz/epv32_pynq.bit,results/finals/hardware/bitstream/independent/epv32_pynq.bit,False,32,32,32
+current10_resident,results/pynq_z2/image10_wbuf36_resident_30mhz/epv32_pynq.bit,results/finals/hardware/bitstream/current10_resident/epv32_pynq.bit,False,32,32,32

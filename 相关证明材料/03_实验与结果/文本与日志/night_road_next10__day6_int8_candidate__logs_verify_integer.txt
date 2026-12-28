@@ -1,0 +1,22 @@
+{
+  "status": "pass",
+  "checks": {
+    "base_retained_counts": true,
+    "base_night_10": true,
+    "base_mio_24": true,
+    "ordinary_night_73": true,
+    "ordinary_mio_58": true,
+    "teacher_night_20": true,
+    "teacher_mio_47": true,
+    "summary_recomputes": true,
+    "ordinary_retained_regressions": true,
+    "teacher_retained_regressions": true,
+    "ordinary_board_expected_scores": true,
+    "teacher_board_expected_scores": true,
+    "matched_budget": true,
+    "candidate_files": true
+  },
+  "failed_checks": [],
+  "summary_mismatches": [],
+  "decision": "Neither candidate is adopted because each has at least one retained-source regression."
+}

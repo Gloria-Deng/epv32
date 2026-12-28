@@ -1,0 +1,18 @@
+--- rtl/epv32_epv.v
++++ ab_8x3/rtl_icarus_compat/epv32_epv.v
+@@ -210,6 +210,7 @@
+    * 立即数。改用 R 型的原因: 本机 GAS 对 ".insn i" 的 simm12 操作数会填进
+    * 别的东西 (实测 epv_lvb(0,0,bs) 编出 0x0004800b, imm=72 而不是 0),
+    * 而 ".insn r" 的六个字段逐位核对正确。 */
++  reg          mrun;
+   wire [4:0]   mv_n    = i_rs2f;
+   wire [127:0] svb_src = vrf[mv_n];
+   wire         mem_start_raw = i_valid && is_mem && !o_illegal && !mrun;
+@@ -463,7 +464,6 @@
+ 
+   reg  [1:0]   wc;
+   reg  [127:0] macc;
+-  reg          mrun;
+   /* 立即数必须按 I 型语义符号扩展: 零扩展会让负偏移 (如 lw 的 -10) 算成
+    * rs1+4086, 静默读到别处去。 */
+   /* 基址同样需要快照: LVB/SVB 的 4 次总线访问跨多拍, 而这期间 rs1 的前递源

@@ -1,0 +1,6 @@
+image.bin: 28496 bytes identical
+image10.bin: 31396 bytes identical
+kws.bin: 21644 bytes identical
+kws_events.bin: 25789 bytes identical
+resident.bin: 21316 bytes identical
+FPGA configuration: 4045516 bytes identical

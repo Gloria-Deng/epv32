@@ -1,0 +1,21 @@
+{
+  "layout": "ending",
+  "residual_shift": 4,
+  "residual_centre": -32,
+  "weights": [
+    22,
+    -101,
+    116,
+    86
+  ],
+  "bias": 193,
+  "shift": 7,
+  "correction_range": [
+    -6,
+    6
+  ],
+  "margin_range": [
+    -6,
+    24
+  ]
+}

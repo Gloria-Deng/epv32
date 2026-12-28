@@ -1,0 +1,7 @@
+item,cycles,status
+Icarus firmware epv_rd_cycle conv2 window,19231,measured in this run
+Icarus EX-active classified cycles,19059,measured in this run
+firmware window minus EX-active window,172,derived; outside idex_valid conv2 range
+historical PYNQ-Z2 conv2,19227,not measured in this run
+board minus Icarus firmware window,-4,derived; unresolved counter-window difference
+board minus EX-active window,168,derived; not assigned to any category

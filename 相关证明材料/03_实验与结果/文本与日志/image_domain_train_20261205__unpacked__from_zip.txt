@@ -1,0 +1,17 @@
+EPV32 FCLK0=30.303 MHz
+Firmware image10: ARM 5.679 ms, computer 13.350 ms (switch and result)
+{"input": "car.jpg", "model": "image10", "label": "automobile", "passes": 1, "cycles": 50170, "scores": [-34, 14, -40, -26, -29, -40, -26, -23, -30, 14], "elapsed_ms": 27.054}
+Firmware kws: ARM 0.121 ms, computer 5.799 ms (switch and result)
+{"input": "00f0204f_nohash_0.wav", "model": "kws", "label": "no", "passes": 1, "cycles": 39196, "scores": [-5, -6, -2, -1, -15, -14, -3, -7, -10, -1, -28, -2], "elapsed_ms": 10.777}
+Firmware image10: ARM 0.128 ms, computer 6.311 ms (switch and result)
+{"input": "truck.jpg", "model": "image10", "label": "truck", "passes": 1, "cycles": 50170, "scores": [-42, 7, -38, -4, -24, -13, -41, -17, -24, 18], "elapsed_ms": 11.96}
+{"input": "car.jpg", "model": "image10", "label": "automobile", "passes": 1, "cycles": 50170, "scores": [-34, 14, -40, -26, -29, -40, -26, -23, -30, 14], "elapsed_ms": 11.884}
+Speech profile: official
+{"windows": 25, "triggers": 1, "feature_device": "pynq_arm", "classification_device": "epv32", "trigger_device": "epv32", "program": "kws_events", "clock_mhz": 30.30303, "window_compute_ms": 268.06038699578494, "feature_compute_ms": 198.44384501629975, "board_elapsed_ms": 273.4632369974861, "feature_fft_frames": 646, "inference_cycles": 970350, "event_cycles": 45801, "model": "kws_events", "wav_uploads": 1, "wav_upload_bytes": 224044, "wav_upload_ms": 29.866900062188506, "ssh_execution_and_results_ms": 477.5264000054449, "reference_device": "computer", "reference_windows_compared": 25, "reference_scores_compared": 300, "reference_triggers_compared": 25, "reference_elapsed_ms": 18.39890005066991}
+Accuracy 144/292 (49.32%)
+Class       images  first  final  corrected  regressed  most common final error
+automobile    180     85     85          0          0  truck (73)
+truck         112     59     59          0          0  automobile (43)
+Firmware mean 50174.84 cycles (1.6558 ms), p95 50180 cycles
+1 pass(es): 292 images, 50174 median firmware cycles, 50.263 ms median reply, 94.121 ms p95
+292 requests at 30.303 MHz, elapsed 0.973 s (300.08 images/s), queue size 32

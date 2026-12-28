@@ -1,0 +1,153 @@
+{
+  "result": "ADOPTED_BOARD_VERIFIED",
+  "candidate": "12x12 conv2 4x4, v18 bias reuse, nineteen configured VRF words",
+  "formal_baseline": {
+    "conv1_tile": [
+      5,
+      3
+    ],
+    "conv2_tile": [
+      4,
+      4
+    ],
+    "bias_reuse": false,
+    "firmware_bytes": 37096,
+    "firmware_sha256": "039b88bf0fa1ffd3e97e1c929685100d4d7c9b6552ab592a44adefb5fb658616"
+  },
+  "measurements": {
+    "conv2_cycles": {
+      "baseline": 19231,
+      "candidate": 19123,
+      "delta": -108
+    },
+    "whole_image_cycles": {
+      "baseline": 36612,
+      "candidate": 36504,
+      "delta": -108
+    },
+    "conv1_cycles": {
+      "baseline": 13123,
+      "candidate": 13123,
+      "delta": 0
+    },
+    "pool_fc_cycles": {
+      "baseline": 3847,
+      "candidate": 3847,
+      "delta": 0
+    },
+    "bias_lvb": {
+      "baseline": 16,
+      "candidate": 4,
+      "delta": -12
+    },
+    "weight_lvb": {
+      "baseline": 576,
+      "candidate": 576,
+      "delta": 0
+    },
+    "firmware_bytes": {
+      "baseline": 37096,
+      "candidate": 37100,
+      "delta": 4
+    }
+  },
+  "correctness": {
+    "ten_scores_equal": true,
+    "mirror_decision_equal": true,
+    "independent_naive_samples": 63,
+    "independent_naive_bytes": 64512,
+    "independent_naive_mismatches": 0
+  },
+  "registers": {
+    "accumulators": "v0..v15",
+    "weight": "v16",
+    "multiplier": "v17",
+    "bias": "v18",
+    "configured_vrf_words": 19,
+    "allocator_max_live": 18,
+    "spills": 0,
+    "reloads": 0,
+    "note": "Real peak liveness is 18 because bias dies before the first weight load; v18 is still pinned and used."
+  },
+  "profile": {
+    "active_cycle_delta": -92,
+    "commit_instruction_delta": -20,
+    "stall_cycle_delta": -72,
+    "category_delta": {
+      "weight_lvb": {
+        "instructions": 0,
+        "stall_cycles": 0,
+        "cycles": 0
+      },
+      "bias_multiplier_lvb": {
+        "instructions": -12,
+        "stall_cycles": -60,
+        "cycles": -72
+      },
+      "scalar_input_l1a": {
+        "instructions": 0,
+        "stall_cycles": 0,
+        "cycles": 0
+      },
+      "vmac4s": {
+        "instructions": 0,
+        "stall_cycles": 0,
+        "cycles": 0
+      },
+      "requant_relu_writeback": {
+        "instructions": 0,
+        "stall_cycles": 0,
+        "cycles": 0
+      },
+      "other": {
+        "instructions": -8,
+        "stall_cycles": -12,
+        "cycles": -20
+      }
+    },
+    "note": "Firmware conv2 counter delta is -108; conv2 ELF active-window delta is -92. Bias/multiplier LVB category saves 72 cycles; compiler secondary effects save 20 active cycles."
+  },
+  "scope": {
+    "formal_source_modified": true,
+    "formal_firmware_modified": true,
+    "rtl_logic_modified": false,
+    "pynq_used": true,
+    "experimental_codegen_diff": "codegen_minimal.diff",
+    "integrated_files": [
+      "02_验证与工具/tools/autotile/codegen.py",
+      "02_验证与工具/flow/pynq_z2/build.py",
+      "02_验证与工具/tools/autotile/tests/test_autotile.py",
+      "02_验证与工具/tools/run_shared_inference.py"
+    ],
+    "formal_overlay": "03_实验与结果/results/pynq_z2/image_night12_conv2_bias_reuse_30mhz",
+    "legacy_12x12_five_programs_byte_identical": true,
+    "image10_five_programs_byte_identical": true,
+    "autotile_tests_passed": 40
+  },
+  "recommendation": "Adopted as the default 12x12 conv2 after zero-difference PYNQ tests on 23,645 and 333 inputs; every image saves 92 cycles. Delivery ZIP and shared front-page text were not rebuilt in this step.",
+  "board_verification": {
+    "clock_mhz": 30.30303,
+    "rows_23645": 23645,
+    "rows_333": 333,
+    "score_and_decision_mismatches": 0,
+    "accuracy_23645": 12863,
+    "accuracy_333": 13,
+    "conv2_cycles": {
+      "old": 19227,
+      "new": 19135,
+      "delta": -92
+    },
+    "whole_image_cycles": {
+      "mean_old": 36603.58,
+      "mean_new": 36511.58,
+      "p95_old": 36608,
+      "p95_new": 36516,
+      "delta_every_row": -92
+    },
+    "firmware": {
+      "image_bytes": 37100,
+      "resident_bytes": 23940,
+      "available_stack_bytes": 17580
+    }
+  }
+}

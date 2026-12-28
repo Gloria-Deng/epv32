@@ -1,0 +1,106 @@
+{
+  "candidate": "12x12 conv1 wide_rgb-5x2-opt-in",
+  "formal": "12x12 conv1 wide_rgb-tiled 2x3",
+  "board_run": false,
+  "byte_check": {
+    "samples": 45,
+    "sample_kinds": {
+      "real_photo": 24,
+      "road_crop": 12,
+      "edge_chroma": 4,
+      "saturation": 5
+    },
+    "conv1_bytes_per_sample": 1600,
+    "compared_conv1_bytes": 72000,
+    "compared_final_scores": 450,
+    "mismatch_groups": 0,
+    "first_difference": null,
+    "static_checks_all_pass": true,
+    "report": "day4_byte_check/byte_check.json",
+    "log": "day4_byte_check_run.log"
+  },
+  "icarus_ab": {
+    "same_bench": true,
+    "same_image12_mem": true,
+    "same_formal_20vrf_rtl": true,
+    "all_ten_final_scores_equal": true,
+    "mirror_decision_equal": true,
+    "counter_conservation_all_pass": true,
+    "original12": {
+      "conv1_cycles": 16304,
+      "conv2_cycles": 19231,
+      "whole_image_cycles": 39793,
+      "weight_lvb_issues": 720,
+      "scalar_loads": 1920,
+      "host_input_byte_loads": 432,
+      "packed_rgb_loads": 1488,
+      "output_stores": 400,
+      "stack_stores": 192,
+      "image_firmware_bytes": 36216,
+      "resident_firmware_bytes": 23056,
+      "available_stack_bytes": 18468
+    },
+    "day4_5x2": {
+      "conv1_cycles": 13543,
+      "conv2_cycles": 19231,
+      "whole_image_cycles": 37032,
+      "weight_lvb_issues": 360,
+      "scalar_loads": 1716,
+      "host_input_byte_loads": 432,
+      "packed_rgb_loads": 1284,
+      "output_stores": 400,
+      "stack_stores": 200,
+      "image_firmware_bytes": 36268,
+      "resident_firmware_bytes": 23108,
+      "available_stack_bytes": 18412
+    },
+    "delta_candidate_minus_formal": {
+      "conv1_cycles": -2761,
+      "conv2_cycles": 0,
+      "whole_image_cycles": -2761,
+      "whole_image_percent": -6.9384,
+      "weight_lvb_issues": -360,
+      "scalar_loads": -204,
+      "host_input_byte_loads": 0,
+      "packed_rgb_loads": -204,
+      "output_stores": 0,
+      "stack_stores": 8,
+      "image_firmware_bytes": 52,
+      "resident_firmware_bytes": 52,
+      "available_stack_bytes": -56
+    },
+    "report": "day4_ab/day4_ab_metrics.json",
+    "log": "day4_ab_run.log"
+  },
+  "autotile_tests": {
+    "command": "python -B -m pytest 02_验证与工具/tools/autotile/tests -q -p no:cacheprovider",
+    "passed": 36,
+    "failed": 4,
+    "failures": [
+      {
+        "test": "test_legacy_three_by_four_conv2_source_remains_byte_identical",
+        "kind": "hash_mismatch",
+        "expected": "87beca44f0f4d2be1121965cc4d674c28f96a3562e2ffc927f56170e17150563",
+        "actual": "5a6aad8c2a9210161e65a49ff65f8fae8ff8578ea72fedadd58b8ba556db02a1"
+      },
+      {
+        "test": "test_twelve_pixel_four_rows_default_is_byte_identical",
+        "kind": "hash_mismatch",
+        "expected": "73bdab59f7dc49ca6b95a143fe8f1b7b6db634ca745d0eebd050be1a837abf0e",
+        "actual": "8999d9168371d3a6cee3bae014a564f275827e2b7ea7acb32a03b0dc449b5673"
+      },
+      {
+        "test": "test_explicit_twelve_pixel_conv1_tiles_cover_ten_by_ten[tile0-rows0-cols0]",
+        "kind": "test_code_error",
+        "error": "TypeError: Layer object is not subscriptable at test_autotile.py:753; first[start:start+3] should use first.weights"
+      },
+      {
+        "test": "test_explicit_twelve_pixel_conv1_tiles_cover_ten_by_ten[tile1-rows1-cols0]",
+        "kind": "test_code_error",
+        "error": "TypeError: Layer object is not subscriptable at test_autotile.py:753; first[start:start+3] should use first.weights"
+      }
+    ],
+    "log": "day4_autotile_test.log"
+  },
+  "recommendation": "5x2 is correct and has a clear simulated whole-image gain with small memory cost; suitable as a board A/B candidate or control, but not a priority if a better validated candidate already exists."
+}

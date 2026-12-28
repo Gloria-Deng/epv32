@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "D:\Desktop\全国RISC-V高水平创新及应用大赛-高校赛道\01_项目源库_整合版\results\bench\night_road_next10\day14_resident_weight_buffer\run_resident_sim.py", line 217, in <module>
+    main()
+  File "D:\Desktop\全国RISC-V高水平创新及应用大赛-高校赛道\01_项目源库_整合版\results\bench\night_road_next10\day14_resident_weight_buffer\run_resident_sim.py", line 191, in main
+    formal = run("formal", False, cases)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Desktop\全国RISC-V高水平创新及应用大赛-高校赛道\01_项目源库_整合版\results\bench\night_road_next10\day14_resident_weight_buffer\run_resident_sim.py", line 174, in run
+    raise RuntimeError(proc.stdout[-3000:] + proc.stderr)
+RuntimeError: TIMEOUT name=image10_original pc=0000000c rst=1 axi=1 request=80001368 tag_in=80000001 tag_out=00000000 control=801b0000 read=00000000 ifid=00000004 idex=00000000
+FATAL: E:\codexproject\day14_resident_weight_buffer\sim\formal\resident_tb.v:57: timeout image10_original
+       Time: 402630000  Scope: resident_tb
+

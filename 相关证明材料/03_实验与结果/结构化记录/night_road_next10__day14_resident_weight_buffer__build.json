@@ -1,0 +1,87 @@
+{
+  "status": "built",
+  "targets": {
+    "resident": {
+      "status": "built",
+      "target": "resident",
+      "ranges": [
+        {
+          "base": "0x80002F3C",
+          "end_exclusive": "0x8000383C",
+          "bytes": 2304
+        },
+        {
+          "base": "0x8000384C",
+          "end_exclusive": "0x8000414C",
+          "bytes": 2304
+        }
+      ],
+      "design": "shared",
+      "clock_period_ns": 33.0,
+      "wns_ns": 1.366,
+      "whs_ns": 0.027,
+      "max_frequency_mhz": 31.611557185306946,
+      "slice_luts": 14787,
+      "slice_registers": 5702,
+      "block_ram_tiles": 13,
+      "lut_as_distributed_ram": 260,
+      "resident_bytes": 23980,
+      "resident_sha256": "45484de946d7dd446bd3f30f1aac90055c8a1f969883f586cd9a13aed5831c18",
+      "bit_sha256": "dc018c22fc70651717891f252b38668ca230218ef7d2063ec2255dff9505236f",
+      "work": "E:\\codexproject\\day14_resident_weight_buffer\\vivado_resident"
+    },
+    "independent": {
+      "status": "built",
+      "target": "independent",
+      "ranges": [
+        {
+          "base": "0x800075EC",
+          "end_exclusive": "0x80007EEC",
+          "bytes": 2304
+        }
+      ],
+      "design": "shared",
+      "clock_period_ns": 33.0,
+      "wns_ns": 1.068,
+      "whs_ns": 0.021,
+      "max_frequency_mhz": 31.316547663785546,
+      "slice_luts": 14806,
+      "slice_registers": 5705,
+      "block_ram_tiles": 13,
+      "lut_as_distributed_ram": 260,
+      "resident_bytes": 23980,
+      "resident_sha256": "45484de946d7dd446bd3f30f1aac90055c8a1f969883f586cd9a13aed5831c18",
+      "bit_sha256": "33d843c18bd1123c9e46159df6122f71002f27bf907c88610a8484356c6d0f07",
+      "work": "E:\\codexproject\\day14_resident_weight_buffer\\vivado_independent"
+    },
+    "current10_resident": {
+      "status": "built",
+      "target": "current10_resident",
+      "ranges": [
+        {
+          "base": "0x80002BAC",
+          "end_exclusive": "0x800034AC",
+          "bytes": 2304
+        },
+        {
+          "base": "0x800034BC",
+          "end_exclusive": "0x80003DBC",
+          "bytes": 2304
+        }
+      ],
+      "design": "shared",
+      "clock_period_ns": 33.0,
+      "wns_ns": 1.627,
+      "whs_ns": 0.075,
+      "max_frequency_mhz": 31.874541803461575,
+      "slice_luts": 14801,
+      "slice_registers": 5702,
+      "block_ram_tiles": 13,
+      "lut_as_distributed_ram": 260,
+      "resident_bytes": 23068,
+      "resident_sha256": "cc7913dca2ae60bda36c66dcf8a054e4ff1cb59c5d2ce743dbc4d558bbb02e14",
+      "bit_sha256": "e33cc68e5a1f1025610161c8e2695903e020c1530aec77bdfb24095914fc6d1c",
+      "work": "E:\\codexproject\\day14_resident_weight_buffer\\vivado_current10_resident"
+    }
+  }
+}

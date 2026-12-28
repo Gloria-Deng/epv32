@@ -1,0 +1,2 @@
+candidate 1853 True 0
+vehicle_selected 1853 True 0

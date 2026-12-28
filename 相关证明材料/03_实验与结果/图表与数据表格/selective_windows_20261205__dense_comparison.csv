@@ -1,0 +1,8 @@
+﻿recording,room,hits,short_hits,false_triggers,mixed_hits,extra_triggers
+IB4010.Array1-01,Idiap,2,1,10,,
+IB4003.Array1-01,Idiap,0,0,10,,
+EN2001d.Array1-01,Edinburgh,1,0,18,,
+ES2011a.Array1-01,Edinburgh,0,0,1,,
+TS3012c.Array1-01,TNO,0,0,4,,
+TS3012d.Array1-01,TNO,0,0,0,,
+epv32_speech_events_test,mixed,87,,14,36,0

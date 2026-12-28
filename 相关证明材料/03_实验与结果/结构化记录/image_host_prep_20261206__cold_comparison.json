@@ -1,0 +1,46 @@
+{
+  "photo": "E:\\codexproject\\epv32_night_vehicle_20261205\\traffic\\photos\\DJI_20231031220350_0017_V.JPG",
+  "photo_bytes": 608470,
+  "road_box": [
+    1376.685,
+    811.0,
+    154.641,
+    54.0
+  ],
+  "samples_per_implementation": 61,
+  "cold_cache_per_sample": true,
+  "warmup_pairs": 5,
+  "cache_init_ms": 0.0003998866304755211,
+  "cache_hits": 0,
+  "cache_misses": 66,
+  "int8_shape": [
+    12,
+    12,
+    3
+  ],
+  "int8_sha256": "658eefc392c56d31678f405620ae192693ade0043158cab7d1888a4a3bc232a3",
+  "all_samples_byte_equal_to_baseline": true,
+  "implementations": {
+    "baseline": {
+      "n": 61,
+      "median_ms": 64.56050009001046,
+      "p95_ms": 67.32030003331602,
+      "min_ms": 56.77199992351234,
+      "max_ms": 68.06780002079904
+    },
+    "current": {
+      "n": 61,
+      "median_ms": 63.279900001361966,
+      "p95_ms": 65.48240000847727,
+      "min_ms": 48.41749998740852,
+      "max_ms": 68.96270008292049
+    }
+  },
+  "median_saved_ms": 1.280600088648498,
+  "median_saved_percent": 1.9835659371644907,
+  "paired_current_minus_baseline_ms": {
+    "n": 61,
+    "median": -1.118800020776689,
+    "p95": 1.699900021776557
+  }
+}

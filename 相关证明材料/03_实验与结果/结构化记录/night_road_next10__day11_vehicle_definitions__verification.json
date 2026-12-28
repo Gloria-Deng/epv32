@@ -1,0 +1,88 @@
+{
+  "checks": {
+    "data_checks_all_true": true,
+    "duplicate_exclusion_count_13": true,
+    "all_duplicate_exclusions_are_mio_train": true,
+    "same_initial_model": true,
+    "same_seed_epochs_steps": true,
+    "same_source_draws": true,
+    "same_source_loss_weights": true,
+    "same_trainable_parameters": true,
+    "automobile_rows_unchanged": true,
+    "broad_training_samples_4632": true,
+    "explicit_training_samples_3619": true,
+    "actual_training_draws_match_configured_ratios": true,
+    "two_sources_real_photo_to_classification_input": true,
+    "base_road333_34": true,
+    "base_mio_holdout_24": true,
+    "base_night_10": true,
+    "eight_retained_sources_evaluated": true,
+    "explicit_not_worse_than_broad_on_each_retained_total": true,
+    "explicit_still_regresses_each_retained_source_vs_base": true,
+    "train_and_dev_cross_tables_present": true,
+    "both_new_models_present": true
+  },
+  "all_passed": true,
+  "real_photo_provenance": [
+    {
+      "source": "mio",
+      "split": "train",
+      "sample_id": "MIO_train_00000045_A01",
+      "source_class": "car",
+      "rgb_equal": true,
+      "classification_shape": [
+        1,
+        3,
+        12,
+        12
+      ],
+      "classification_dtype": "torch.float32",
+      "original_photo": "00000045.jpg"
+    },
+    {
+      "source": "mio",
+      "split": "dev",
+      "sample_id": "MIO_dev_00003515_A01",
+      "source_class": "car",
+      "rgb_equal": true,
+      "classification_shape": [
+        1,
+        3,
+        12,
+        12
+      ],
+      "classification_dtype": "torch.float32",
+      "original_photo": "00003515.jpg"
+    },
+    {
+      "source": "traffic",
+      "split": "train",
+      "sample_id": "TN_train_DJI_20231026224713_0002_V_J004",
+      "source_class": "Car",
+      "rgb_equal": true,
+      "classification_shape": [
+        1,
+        3,
+        12,
+        12
+      ],
+      "classification_dtype": "torch.float32",
+      "original_photo": "DJI_20231026224713_0002_V.JPG"
+    },
+    {
+      "source": "traffic",
+      "split": "dev",
+      "sample_id": "TN_dev_DJI_20231027222445_0014_V_J001",
+      "source_class": "Car",
+      "rgb_equal": true,
+      "classification_shape": [
+        1,
+        3,
+        12,
+        12
+      ],
+      "classification_dtype": "torch.float32",
+      "original_photo": "DJI_20231027222445_0014_V.JPG"
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "formal_header": "results\\bench\\cifar10x10_20261204\\cifar_int8.h",
+  "formal_header_sha256": "dac2024f4c8cf2d644b47e57834fad217cea00e5463a31bd5c297708eb307779",
+  "conv2": {
+    "input_shape": [
+      8,
+      8,
+      16
+    ],
+    "output_shape": [
+      6,
+      6,
+      16
+    ],
+    "kernel": [
+      3,
+      3
+    ],
+    "stride": [
+      1,
+      1
+    ],
+    "channels_in": 16,
+    "channels_out": 16,
+    "lane_pack": "vmac16",
+    "tile_width": 2,
+    "tile_height": 3,
+    "spatial_blocks": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "packed_weight_bytes": 2304,
+    "unique_weight_words": 576,
+    "unique_weight_lvb_events": 144,
+    "current_weight_words": 3456,
+    "current_weight_lvb_events": 864,
+    "repeat_count_per_word": [
+      6
+    ],
+    "repeat_stride_vectors": 36,
+    "repeat_stride_words": 144,
+    "hottest_pattern": "Each (oc_group,q,tap) 16-byte vector is read once in each of six (y,x) blocks: x=0,2,4 at y=0, then x=0,2,4 at y=3."
+  },
+  "addresses": {
+    "at_cifar10_int8_w_conv2": {
+      "start": 2147508384,
+      "end": 2147510688,
+      "size": 2304,
+      "kind": "r"
+    },
+    "at_cifar10_int8_b_conv2": {
+      "start": 2147499844,
+      "end": 2147499908,
+      "size": 64,
+      "kind": "r"
+    },
+    "at_cifar10_int8_m_conv2": {
+      "start": 2147499780,
+      "end": 2147499844,
+      "size": 64,
+      "kind": "r"
+    },
+    "l1a": {
+      "start": 2147516260,
+      "end": 2147517300,
+      "size": 1040,
+      "kind": "B"
+    },
+    "l2a": {
+      "start": 2147515668,
+      "end": 2147516260,
+      "size": 592,
+      "kind": "B"
+    }
+  },
+  "measurements": [
+    {
+      "conv2_cycles": 15678,
+      "weight_words": 3456,
+      "other_words": 112,
+      "vector_words": 3568,
+      "vmac4": 5184,
+      "vector_busy": 4460,
+      "lvb_busy": 4460,
+      "vmac4_busy": 0,
+      "activation_reads": 1920,
+      "scalar_other_reads": 10,
+      "multiplier_words": 16,
+      "pc_active_cycles": 15670,
+      "weight_vectors": 864,
+      "firmware_conv2_cycles": 15678,
+      "weight_lvb_events": 864,
+      "other_lvb_events": 28,
+      "total_lvb_events": 892,
+      "weight_stall_cycles": 4320,
+      "other_stall_cycles": 140,
+      "name": "fused_unpaired",
+      "firmware": "results\\bench\\image_conv2_weight_trace_20261205\\firmware\\fused_unpaired_bundle\\image10\\src",
+      "firmware_sha256": "8a7b3b56459e87b54ff3bd7fae8aa5da3d0cd453c6cca740a4b8d8435d5b94a0",
+      "elf_sha256": "a4b75f8d7dee47f899d630814ff5d21bc16cf93c93d6f8f29ae6320828814465",
+      "conv2_symbol": "at_cifar10_int8_op_conv2.constprop.0",
+      "conv2_bytes": 708,
+      "weight_start": 2147508016,
+      "weight_end": 2147510320,
+      "activation_start": 2147515892,
+      "activation_end": 2147516932,
+      "multiplier_start": 2147499412,
+      "multiplier_end": 2147499476
+    },
+    {
+      "conv2_cycles": 15438,
+      "weight_words": 3456,
+      "other_words": 112,
+      "vector_words": 3568,
+      "vmac4": 5184,
+      "vector_busy": 4460,
+      "lvb_busy": 4460,
+      "vmac4_busy": 0,
+      "activation_reads": 1920,
+      "scalar_other_reads": 10,
+      "multiplier_words": 16,
+      "pc_active_cycles": 15430,
+      "weight_vectors": 864,
+      "firmware_conv2_cycles": 15438,
+      "weight_lvb_events": 864,
+      "other_lvb_events": 28,
+      "total_lvb_events": 892,
+      "weight_stall_cycles": 4320,
+      "other_stall_cycles": 140,
+      "name": "current",
+      "firmware": "results\\bench\\image_conv2_weight_trace_20261205\\firmware\\current_bundle\\image10\\src",
+      "firmware_sha256": "766d469174c2382c1e0d9aee1f0be31f95e676283d2e75a850f4f32fb20c962a",
+      "elf_sha256": "524405fb4ff311dddfd2d193cd3aec13b63fc7b1c0076509c46c14488f2dfb36",
+      "conv2_symbol": "at_cifar10_int8_op_conv2.constprop.0",
+      "conv2_bytes": 1076,
+      "weight_start": 2147508384,
+      "weight_end": 2147510688,
+      "activation_start": 2147516260,
+      "activation_end": 2147517300,
+      "multiplier_start": 2147499780,
+      "multiplier_end": 2147499844
+    }
+  ],
+  "candidate": {
+    "name": "oc_q_tap_block_pixel_weight_stationary",
+    "loop_order": "oc_group -> q -> tap -> spatial_block -> pixel",
+    "spatial_blocks": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "current_loop_order": "oc_group -> spatial_block -> q -> tap -> pixel",
+    "current_weight_words": 3456,
+    "current_weight_lvb_events": 864,
+    "unique_weight_words": 576,
+    "unique_weight_lvb_events": 144,
+    "candidate_weight_words": 576,
+    "candidate_weight_lvb_events": 144,
+    "saved_weight_words": 2880,
+    "saved_weight_lvb_events": 720,
+    "weight_wait_saved_upper_cycles": 3600,
+    "candidate_total_vector_stall_cycles": 860,
+    "current_activation_reads_measured": 1920,
+    "candidate_activation_reads_if_no_cross_tap_reuse": 20736,
+    "extra_activation_reads_if_no_cross_tap_reuse": 18816,
+    "net_cycle_upper_bound_after_extra_scalar_loads": -15216,
+    "registers": {
+      "v0_v5": "six pixel accumulators",
+      "v6": "one shared weight vector",
+      "v7": "multiplier",
+      "vector_spills": 0
+    },
+    "main_cost": "Without a scalar/vector activation cache, q->tap->block reloads input words that the current tile reuses across taps: +18,816 scalar activation loads against at most 3,600 saved wait cycles, so the software-only candidate is rejected without simulation (net upper bound -15,216 cycles)."
+  },
+  "code_and_registers": {
+    "current_conv2_bytes": 1076,
+    "vector_registers": {
+      "v0_v5": "six accumulators",
+      "v6": "weight",
+      "v7": "multiplier"
+    },
+    "max_live_vector_registers": 7,
+    "declared_spill_array_bytes": 32,
+    "generated_conv2_svb_count": 0,
+    "note": "at_spill[32] is declared by the generic emitter but the current conv2 body contains no SVB."
+  },
+  "cycle_accounting": {
+    "existing_counter_15438_scope": "host/total testbench window",
+    "firmware_15405_scope": "epv_rd_cycle around the conv2 call",
+    "difference_cycles": 33,
+    "epv_stall_cycles": 4460,
+    "weight_stall_cycles": 4320,
+    "other_stall_cycles": 140,
+    "stall_formula": "5 cycles per LVB; 892 LVB * 5 = 4460",
+    "prefetch_feasible_on_current_rtl": false,
+    "prefetch_reason": "The core freezes fetch/EX/MEM while idex_is_epv && epv_busy; VMAC4S cannot issue during LVB."
+  }
+}

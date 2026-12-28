@@ -1,0 +1,464 @@
+[
+  {
+    "path": "test/00941_NAT2021_test_N01001_0.mp4",
+    "size": 3288213,
+    "sha256": "0eebefbd34e4a5d12e6ec99480ce87fba8f57d012192b4ff0b71781abdd464b4",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The drone climbed slightly and moved forward steadily while maintaining its altitude and camera position, capturing a nighttime cityscape framed by illuminated buildings, and ultimately reached a position further along the road but still centered between the structures.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/00941_NAT2021_test_N01001_0.mp4"
+  },
+  {
+    "path": "test/00942_NAT2021_test_N01001_1.mp4",
+    "size": 4020515,
+    "sha256": "c11ace03d9bfb147446a57e5c7a4ac65deba8fc1bf0483cea6872296cc740f4b",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The drone moved steadily forward along a city street at night, maintaining its altitude and forward-facing camera orientation, finally pausing near a brightly lit building in the distance.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/00942_NAT2021_test_N01001_1.mp4"
+  },
+  {
+    "path": "test/00943_NAT2021_test_N01001_2.mp4",
+    "size": 6847124,
+    "sha256": "eda19ad7991a853aeec3c9f1eff0f7e53f31e6037d2e1d8cd1faf233599d4431",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The drone moved forward steadily, capturing an illuminated urban street scene at night while maintaining its altitude and orientation.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/00943_NAT2021_test_N01001_2.mp4"
+  },
+  {
+    "path": "test/00958_NAT2021_test_N01006_0.mp4",
+    "size": 2036061,
+    "sha256": "08a458e816826025dd178749401c8489e0b58c2400ed7fa9d4cae201947f9bf7",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The video appears to show the drone moving downward, with the camera gimbal angled downward to capture a nighttime view of a road; the tracking of any specific target is not very obvious.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/00958_NAT2021_test_N01006_0.mp4"
+  },
+  {
+    "path": "test/00959_NAT2021_test_N01006_1.mp4",
+    "size": 1761497,
+    "sha256": "18cbb26d0620b515c0ee9b8ca2b14f1b3c2ca4573ddbb2cb4aa3a56c29e9bb34",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The video shows the drone adjusting its camera gimbal to track the large green vehicle with headlights as it moves down a straight road.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/00959_NAT2021_test_N01006_1.mp4"
+  },
+  {
+    "path": "test/00960_NAT2021_test_N01006_2.mp4",
+    "size": 3292189,
+    "sha256": "2c9025a86aecd62accbdb2b88f781c9b61ba3799fc39b2e031d033c83cbc1b75",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The drone appears to be tracking a bus moving forward along a road, its motion primarily matching the bus' movement, accompanied by forward movements and adjustments of camera gimbal angles to maintain focus on the target.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/00960_NAT2021_test_N01006_2.mp4"
+  },
+  {
+    "path": "test/00961_NAT2021_test_N01006_3.mp4",
+    "size": 4552228,
+    "sha256": "c230e53dff1bbc61a2634057dae26dc5ab7ae1356592785de03680e6be753ce5",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The drone moves forward above the bus and descended slightly, hovering over the road with a downward-facing camera capturing vehicles moving primarily in the forward direction along the road, while the gimbal angle remains fixed.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/00961_NAT2021_test_N01006_3.mp4"
+  },
+  {
+    "path": "test/00962_NAT2021_test_N01006_4.mp4",
+    "size": 4320153,
+    "sha256": "63f2c3ede778333f440db6e7cf9390e4ed0c06ba54898e216f082a3beb3dd622",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The drone moves forward in the air with its camera tracking the bus in the center, capturing a top-down view of illuminated vehicles on a road.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/00962_NAT2021_test_N01006_4.mp4"
+  },
+  {
+    "path": "test/00967_NAT2021_test_N01008_0.mp4",
+    "size": 4463742,
+    "sha256": "d3a125ff0da94292c604ce76e17a563a9418846be01719d76d5d2de72192a39e",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The drone remains stationary in midair with its camera gimbal tilted slightly upward, capturing traffic moving up and down the street while maintaining its fixed position throughout the video.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/00967_NAT2021_test_N01008_0.mp4"
+  },
+  {
+    "path": "test/00968_NAT2021_test_N01008_1.mp4",
+    "size": 4133637,
+    "sha256": "9efab3446a43826f027a6a6fdf0b473ceb94819f0b66673448a231278029270e",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The video shows the drone maintaining a stationary hover position while facing a street scene at night before it climbs up steadily, with the camera gimbal angle held steady while no specific target tracking .",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/00968_NAT2021_test_N01008_1.mp4"
+  },
+  {
+    "path": "test/00969_NAT2021_test_N01008_2.mp4",
+    "size": 3916518,
+    "sha256": "696c4845b3e78bf57fdd4505a5cea003cec669f2e1aeac8d66cbef9d078b9a15",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The video shows the drone moving upwards above a city street at night, while the camera gimbal remains fixed in a forward-facing angle, capturing the view of illuminated buildings and vehicles on the street.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/00969_NAT2021_test_N01008_2.mp4"
+  },
+  {
+    "path": "test/00970_NAT2021_test_N01008_3.mp4",
+    "size": 3917328,
+    "sha256": "5e21a1507755029eba94f5a8d4f7b1215143d91bb58911120875afe8ec584b69",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The video does not show any clearly tracked target, but the drone moves upward above a road with buildings lit on the left side and a riverside on the right, while maintaining the camera angle unchanged throughout.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/00970_NAT2021_test_N01008_3.mp4"
+  },
+  {
+    "path": "test/00971_NAT2021_test_N01008_4.mp4",
+    "size": 3944593,
+    "sha256": "4a3d29e509293dd934d1bcda74468261123d67b7d56fbbf6f869c39c6b038f07",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The video does not reveal any clear tracked target, but the drone moves upward steadily, while its camera gimbal stays steady at the current angle capturing the night cityscape.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/00971_NAT2021_test_N01008_4.mp4"
+  },
+  {
+    "path": "test/00993_NAT2021_test_N02008_0.mp4",
+    "size": 4629453,
+    "sha256": "ae154da967df5afffc3c413fcd829bd8128d9ba7dad766b5ef59bceea010b363",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The drone appears to move forward while maintaining a consistent altitude, capturing a straight view of a dimly lit urban road at night; and then tilts down its camera slightly.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/00993_NAT2021_test_N02008_0.mp4"
+  },
+  {
+    "path": "test/01063_NAT2021_test_N02044_0.mp4",
+    "size": 5540568,
+    "sha256": "27e508aadd15b7249c7940c11854ae199d852c1d10108373b44fe426f3a9f1bc",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The video shows the drone moving forward while the camera gimbal tilts slightly downward to adjust its angle, capturing an illuminated urban intersection; no clear target tracking is observed, and the drone's final position remains above the intersection.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01063_NAT2021_test_N02044_0.mp4"
+  },
+  {
+    "path": "test/01064_NAT2021_test_N02044_1.mp4",
+    "size": 3238001,
+    "sha256": "c9abc3f102691682f4c2365a79ef467ebbf933225f3c75c7c855c20f538baff5",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The drone moves forward while its camera captures footage with minimal gimbal adjustments, showing several vehicles moving along a road and no clear indication of tracking a specific target.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01064_NAT2021_test_N02044_1.mp4"
+  },
+  {
+    "path": "test/01313_NAT2021_test_N08003_0.mp4",
+    "size": 3394965,
+    "sha256": "a28d4609dc30ad499a29240bbe5bd9ae47cc3be92fe337012a9725dde2ba45b1",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The video shows the drone descending slightly while the camera gimbal angle tilts down gradually, capturing vehicles progressing along a brightly lit bridge at night; no specific target tracking is apparent.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01313_NAT2021_test_N08003_0.mp4"
+  },
+  {
+    "path": "test/01314_NAT2021_test_N08003_1.mp4",
+    "size": 3618372,
+    "sha256": "e3f766cf1067b86e1426a3102fb5718d596ff43f60db9c8e38366ff812bd1aee",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The video shows a drone capturing footage of a brightly-lit roadway at night, while rotating slowly clockwise, with no evident tracking of a specific target and the camera gimbal angle remaining fixed to consistently point downward.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01314_NAT2021_test_N08003_1.mp4"
+  },
+  {
+    "path": "test/01315_NAT2021_test_N08003_2.mp4",
+    "size": 3447449,
+    "sha256": "733ddff06e3ec4bb425ede75fe723e9688a26b9a6c9c8552a082e9fec985875e",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The video captures a drone flying forward along a decorated road while subtly rotating to adjust its angle and follow the movement of several vehicles traveling along the road, with the camera gimbal slightly tilted downward and upward to capture the motion.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01315_NAT2021_test_N08003_2.mp4"
+  },
+  {
+    "path": "test/01316_NAT2021_test_N08003_3.mp4",
+    "size": 2974756,
+    "sha256": "40388d8146d3de38a53744ee615f46a924854727f32fdc0deba20e27cd72bcdd",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The video shows the drone moving steadily forward and downward along a brightly lit road at night, with vehicles traveling in both directions, but there is no clear indication of a specific target being tracked.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01316_NAT2021_test_N08003_3.mp4"
+  },
+  {
+    "path": "test/01354_NAT2021_test_N08019_0.mp4",
+    "size": 4158653,
+    "sha256": "274779e7a3a9757a89d48ca6d872a652eee124f6f7b1548e60b600f7f2cd9943",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The drone moves forward while capturing a night view of a brightly lit urban intersection, and the video does not show any obvious target being tracked or significant movements of the drone or camera gimbal adjustments.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01354_NAT2021_test_N08019_0.mp4"
+  },
+  {
+    "path": "test/01375_NAT2021_test_N09001_0.mp4",
+    "size": 4631755,
+    "sha256": "f4b040b73a3034a498d931cef8f8bb5c32dcf242f993c635252b9bc0a14c7362",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. Based on the video frames, the drone moves forward along the street, while maintaining a stable altitude; the camera remains fixed at a downward angle.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01375_NAT2021_test_N09001_0.mp4"
+  },
+  {
+    "path": "test/01376_NAT2021_test_N09001_1.mp4",
+    "size": 2680715,
+    "sha256": "f5543317b5bff3a951ed8c5e5cd44f3d077d758b913a52072e4d55a63df5f589",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The drone moved forward while the camera tilting down and capture a car moving forward along the road, adjusting the gimbal angle to follow its motion.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01376_NAT2021_test_N09001_1.mp4"
+  },
+  {
+    "path": "test/01011_NAT2021_test_N02020_0.mp4",
+    "size": 8581228,
+    "sha256": "8e0db499092528d97548de88ac542dd8a97ff201975e50295d6f00a0f27064b7",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The drone moves slightly upward, and its camera remains stable, capturing a stationary scene of illuminated buildings and a plaza at night.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01011_NAT2021_test_N02020_0.mp4"
+  },
+  {
+    "path": "test/01012_NAT2021_test_N02020_1.mp4",
+    "size": 8844923,
+    "sha256": "c7d723e8552b4ccf98bd44b16030dda66b0b28ec2e3c40029806f7ad21f9653a",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The drone appears to hover steadily in place and then climb slightly, while the camera gimbal remains fixed to center the view on a brightly-lit urban area with symmetrical buildings and a central pathway.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01012_NAT2021_test_N02020_1.mp4"
+  },
+  {
+    "path": "test/01013_NAT2021_test_N02021_0.mp4",
+    "size": 4387917,
+    "sha256": "c0959a191eb3cde1e439f8ef186f194519b9b688f4b3765d27f1d7b2bca8376d",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The video shows the drone moving gradually forward and downward, rotating to the right to capture a scene of illuminated streets and landscaping lights, with no clear evidence of a specific tracked target or noticeable changes in the camera gimbal angle.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01013_NAT2021_test_N02021_0.mp4"
+  },
+  {
+    "path": "test/01014_NAT2021_test_N02021_1.mp4",
+    "size": 3413781,
+    "sha256": "70faa2e2e59168e987c8f1ad4db94a24c36a3a1ab75a2dee2a454bad336224f5",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The drone tilts its camera down and up, and climbs slightly while capturing a scene with illuminated trees and moving vehicles on a nearby road; there appears to be no clear tracking of a specific target as the camera angle remains constant.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01014_NAT2021_test_N02021_1.mp4"
+  },
+  {
+    "path": "test/01015_NAT2021_test_N02021_2.mp4",
+    "size": 3973664,
+    "sha256": "fcde8a7072caf1a5bd316c33bd32d6029b0140686daa9fcd0bc7e660aae597e9",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The video captures the drone rotating rightward, with its camera gimbal slightly adjusting upward to capture a broader view of a bridge lit with blue lights and surrounding city traffic at night.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01015_NAT2021_test_N02021_2.mp4"
+  },
+  {
+    "path": "test/01016_NAT2021_test_N02021_3.mp4",
+    "size": 2965339,
+    "sha256": "dbe4ec4df228c1710daa1da5b5f9c54bfc5ec28931dacffd809663e3fd21d6ba",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The video captures the drone moving forward while its camera remains fixed angle, focusing on a road with illuminated vehicles, but no specific target tracking is clearly discernible.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01016_NAT2021_test_N02021_3.mp4"
+  },
+  {
+    "path": "test/01017_NAT2021_test_N02021_4.mp4",
+    "size": 2514655,
+    "sha256": "e8b277eefea0961b96637abd6df5554987ca2bd08457ceb566ef06c6e77d286a",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The video shows the drone moving steadily forward, maintaining altitude, while capturing footage of a brightly lit road at night with no obvious indication of a tracked target, and the camera gimbal angle remains fixed throughout the motion.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01017_NAT2021_test_N02021_4.mp4"
+  },
+  {
+    "path": "test/01018_NAT2021_test_N02021_5.mp4",
+    "size": 2398942,
+    "sha256": "0f0ec1f440ff44b449c19d5de52e3bec511cd54e6c4f5f0fe8cc8465e535bb61",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The video does not clearly show a specific target being tracked; the drone appears to steadily move forward while capturing footage of a road and surroundings at night, with no noticeable changes in the camera gimbal angle.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01018_NAT2021_test_N02021_5.mp4"
+  },
+  {
+    "path": "test/01166_NAT2021_test_N04013_0.mp4",
+    "size": 2099790,
+    "sha256": "7d9542004437729249b39ada2fd68fade1d6adb04b3697af0166031ccd7d4efc",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The drone adjusta the camera gimbal angle downward, following two individuals walking on a pathway.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01166_NAT2021_test_N04013_0.mp4"
+  },
+  {
+    "path": "test/01167_NAT2021_test_N04013_1.mp4",
+    "size": 1719646,
+    "sha256": "36556a507078f7c299cab6781f685165b07c52e1a9d026d97d5a1d620cbb0493",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The video shows the drone initially hovering and following a group of individuals moving forward along a pathway, with the camera gimbal adjusting to keep the target within the frame; after some tracking, the drone moves away and rotates to an area where the pathway is only partially visible before reaching a darkened final position.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01167_NAT2021_test_N04013_1.mp4"
+  },
+  {
+    "path": "test/01168_NAT2021_test_N04013_2.mp4",
+    "size": 1233399,
+    "sha256": "4ecc408ac05e33665372812f74e18a8e5b0381c0205b9d2afb053abae5d0574b",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The video captures a drone that rotates leftward in place while its camera gimbal adjusts upward, with no clear indication of tracking or target movement and ending in a fixed position overlooking a dimly lit scene.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01168_NAT2021_test_N04013_2.mp4"
+  },
+  {
+    "path": "test/01169_NAT2021_test_N04013_3.mp4",
+    "size": 1458138,
+    "sha256": "aa0cf9b5c1d1c8e23de976fd9a3a7a3617bf20e8b75844523010028290b566ea",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The drone moves upward and forward, capturing a broader view of the scene, ending in a stationary overhead position overlooking a lit pathway and surrounding trees.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01169_NAT2021_test_N04013_3.mp4"
+  },
+  {
+    "path": "test/01182_NAT2021_test_N04017_0.mp4",
+    "size": 3701050,
+    "sha256": "c95f960c7a9e9747aef61d9d9cf960f20d7ee6d3a2b70076437712ac7632db7a",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The video does not strongly indicate the drone is tracking a target; instead, the drone climbs and rotates leftward slightly, capturing a static view of a park and adjacent streets, while the camera gimbal holds steady with no significant angle change.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01182_NAT2021_test_N04017_0.mp4"
+  },
+  {
+    "path": "test/01183_NAT2021_test_N04017_1.mp4",
+    "size": 4089610,
+    "sha256": "b67e14745cd81022170a18aeac179076e86efbb6d6556d08cac053c71e808d7d",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The video shows the drone moves forward and turns right slightly while its camera gimbal gradually adjusts to follow two pedestrians walking diagonally away from the camera's center, from the bottom-right towards the center, keeping them in the frame as they move.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01183_NAT2021_test_N04017_1.mp4"
+  },
+  {
+    "path": "test/01285_NAT2021_test_N05005_0.mp4",
+    "size": 2716038,
+    "sha256": "969c67b383f50889f69bd75cf947d16e8e2ba45756d5c39b3e8dc4b98a55f716",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. Based on the video, the drone appears to move backward while the camera gimbal adjusts slightly to keep a faintly visible blue light target centered in the frame, with no significant tracking movement.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01285_NAT2021_test_N05005_0.mp4"
+  },
+  {
+    "path": "test/01286_NAT2021_test_N05005_1.mp4",
+    "size": 2956539,
+    "sha256": "8ec753458de840e8ebc846d6083308166a0121e36103d42ab50d87bbe64316a6",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The video shows a night scene of illuminated buildings and a faint blinking light high up in the center of the frame which could be a potential target, but the tracking is unclear; the drone appears to move backward, and the camera gimbal angle remains unchanged.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01286_NAT2021_test_N05005_1.mp4"
+  },
+  {
+    "path": "test/01287_NAT2021_test_N05005_2.mp4",
+    "size": 2815622,
+    "sha256": "6b6bf0773065c51fd531c74ad91822228def8ba8ef77941289a477d8307230a1",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The video shows the drone moves backward, with its camera gimbal slightly adjusting angles upward to keep the focus on a faintly visible illuminated object in the center of the frame, likely a tall structure or tower.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01287_NAT2021_test_N05005_2.mp4"
+  },
+  {
+    "path": "test/01288_NAT2021_test_N05005_3.mp4",
+    "size": 2813271,
+    "sha256": "886d65f57fb04840c63a45d4cd4ca240b9bf2f6712b56ca0f93fac52920639b1",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The drone moves backward while the camera gimbal remains stable and captures a cityscape at night, with no clear indication of tracking a moving target in the video.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01288_NAT2021_test_N05005_3.mp4"
+  },
+  {
+    "path": "test/01289_NAT2021_test_N05005_4.mp4",
+    "size": 2985857,
+    "sha256": "9a157b34bf52057f4bff5bf8b9860be4891de79db8a3effea405b68878060e37",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The video shows the drone moving backward while capturing a nighttime cityscape with illuminated buildings and a bridge, but the target tracking is not very obvious as the camera appears static without noticeable gimbal movements.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01289_NAT2021_test_N05005_4.mp4"
+  },
+  {
+    "path": "test/01290_NAT2021_test_N05005_5.mp4",
+    "size": 2729500,
+    "sha256": "7d5d5dcce36193bec659648035563126d496f67371f90d6d99ebdd0b40626165",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The video shows a nighttime urban scene with illuminated buildings and a lit bridge, and the drone moves backward with minor camera gimbal adjustments while no clear tracking of a specific target is evident.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01290_NAT2021_test_N05005_5.mp4"
+  },
+  {
+    "path": "test/01295_NAT2021_test_N05007_0.mp4",
+    "size": 2634889,
+    "sha256": "4fd1b9a37d71ada236bc4e0575720d4bcc98706b3f31c1ab5bb20ce2cfd8bc5d",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The drone moves upward, while its camera gimbal is mostly steady, capturing an aerial nighttime view of illuminated structures and landscape features; no clear target tracking is discernible in the video.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01295_NAT2021_test_N05007_0.mp4"
+  },
+  {
+    "path": "test/01296_NAT2021_test_N05007_1.mp4",
+    "size": 2719074,
+    "sha256": "dde520bbc0c52f482094f48a21cb8bd2aa73e4847ccc773ece195e83fba020da",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The video does not clearly show an obvious target being tracked; the drone moves upward and rotates to the left and tilts down the camera, with occasional adjustments in position, and ends in a stationary overhead view of a dark, illuminated urban scene.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01296_NAT2021_test_N05007_1.mp4"
+  },
+  {
+    "path": "test/01297_NAT2021_test_N05007_2.mp4",
+    "size": 2587123,
+    "sha256": "e2f56cedb7e305ec219fac3fd99a44e856affed95dc269fe942c34c108a73bae",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The video appears to show the drone moving upward capturing a bird's-eye view of an urban area at night with no discernible tracking of any specific target, and the camera angle remains unchanged throughout the footage.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01297_NAT2021_test_N05007_2.mp4"
+  },
+  {
+    "path": "test/01298_NAT2021_test_N05007_3.mp4",
+    "size": 2662575,
+    "sha256": "fdf48e37deadd89e82a3a571292118abdd6d3c5c66a8f63ac6b472b5496aa8aa",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The video captures a static aerial view with the drone moving upward, while the camera remains oriented downward to capture the scene of a dimly lit area surrounded by buildings.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01298_NAT2021_test_N05007_3.mp4"
+  },
+  {
+    "path": "test/01019_NAT2021_test_N02022_0.mp4",
+    "size": 6386825,
+    "sha256": "59612a51fdeadb61cbe24f2dd495708e07593fdea444dcc7dc0e611aef8c4054",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The video captures the drone moving forward while maintaining a fixed altitude, with the camera gimbal pointing ahead to continuously focus on a cityscape featuring illuminated buildings, roads, and moving vehicles, and no obvious specific target tracking is apparent.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01019_NAT2021_test_N02022_0.mp4"
+  },
+  {
+    "path": "test/01020_NAT2021_test_N02022_1.mp4",
+    "size": 5975642,
+    "sha256": "46cb2f1021cbff98bf1bd1ca5b86c6be910f7a9eeca19dcd2fdc186cee7bd429",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The video captures the drone steadily moving forward while maintaining a fixed height, with the camera pointing forward to continuously capture a broader view of the lit-up buildings and roads ahead, ultimately reaching a position providing an expansive perspective of the cityscape.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01020_NAT2021_test_N02022_1.mp4"
+  },
+  {
+    "path": "test/01021_NAT2021_test_N02024_0.mp4",
+    "size": 5123168,
+    "sha256": "af2e21d7e5894a6b39f563f70b21ce663878f7e3ee0e8e962df37320e9b6e24a",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The drone moves forward while maintaining a stationary height, the camera gimbal gradually tilts downward to provide a more focused view of the street, eventually settling on a position that captures the road and surrounding urban area at a closer angle.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01021_NAT2021_test_N02024_0.mp4"
+  },
+  {
+    "path": "test/01022_NAT2021_test_N02024_1.mp4",
+    "size": 5221367,
+    "sha256": "ebbac61dd4ce51063f030d9e097d19406409ec379f797f2ae3e87b6f41049100",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The video shows the drone moving forward while the camera gimbal angle tilts downward slightly, capturing traffic flow along a road with no obvious tracking of a specific target.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01022_NAT2021_test_N02024_1.mp4"
+  },
+  {
+    "path": "test/01079_NAT2021_test_N02054_0.mp4",
+    "size": 2009219,
+    "sha256": "e91d92920cfe9b5f1c25c6d9d5cc3a1ff481d1aa7ba4fd4d32d552c83f5a0d58",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The drone appears to track a moving car heading straight along a road, with the drone moving forward along the road and adjusting the camera gimbal angle slightly downward to keep the car in view as it moves forward.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01079_NAT2021_test_N02054_0.mp4"
+  },
+  {
+    "path": "test/01080_NAT2021_test_N02054_1.mp4",
+    "size": 1701058,
+    "sha256": "96a6772d2db2a130cee2a5a866a0afd45301681a840a18c65585df57e6a69c2c",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The drone tracks a moving car heading forward down a road, maintaining its altitude while gradually moving forward to keep pace, with minimal adjustments to the camera gimbal angle to stay focused on the target.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01080_NAT2021_test_N02054_1.mp4"
+  },
+  {
+    "path": "test/01081_NAT2021_test_N02054_2.mp4",
+    "size": 1583667,
+    "sha256": "d7f4bce835aaa254c5a3c7ddf310fb18f928c20f4f82f2411b674f279800c576",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The drone tracks a car moving forward along a road, maintaining its position above the car while the camera gimbal angle adjusts dynamically to keep the vehicle centered in the frame.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01081_NAT2021_test_N02054_2.mp4"
+  },
+  {
+    "path": "test/01082_NAT2021_test_N02054_3.mp4",
+    "size": 2197627,
+    "sha256": "6bfc522ac2630ae4f8b8308a7fc7ddf13ef18c1f8ec4f944455eddd9eb053f72",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The drone maintains a forward motion while steadily tracking a white car moving along a road; the camera gimbal adjusts to keep the car centered in the frame as the drone ascends slightly, providing a broader view of the surrounding area and cityscape.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01082_NAT2021_test_N02054_3.mp4"
+  },
+  {
+    "path": "test/01083_NAT2021_test_N02054_4.mp4",
+    "size": 3396010,
+    "sha256": "e51ea7f2ad03aaadc04c3a28d04eab94935a1626b5c69618c1f5a9fc545feecd",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The drone stays in place for a while and moves forward slightly along a riverside road while maintaining a high altitude with its camera gimbal angled downward, capturing traffic movement including cars and motorcycles heading in the same direction.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01083_NAT2021_test_N02054_4.mp4"
+  },
+  {
+    "path": "test/01084_NAT2021_test_N02054_5.mp4",
+    "size": 3836328,
+    "sha256": "6f842aa97b96b5cc2b015c295b6f452345be79695e2ecd3834a266d352e97d9b",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The drone advances forward along a road next to a river while maintaining a steady altitude, capturing a nighttime urban scene, and ultimately reaching a position overlooking a brightly lit bridge.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01084_NAT2021_test_N02054_5.mp4"
+  },
+  {
+    "path": "test/01331_NAT2021_test_N08008_0.mp4",
+    "size": 3551688,
+    "sha256": "009a88af72c55ad7ddcddb014e8ea0236104f687d533795b2659d1385a1e21e7",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The drone moves forward and rightward above a road while maintaining a top-down view, and the camera gimbal stays fixed at a downward angle without significant adjustments; there is no clear indication from the video that the drone is tracking a specific target.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01331_NAT2021_test_N08008_0.mp4"
+  },
+  {
+    "path": "test/01332_NAT2021_test_N08008_1.mp4",
+    "size": 2341312,
+    "sha256": "ffd876ec58aaca7890e8a2398c15a5df68b75a94b7c8c8deb0812df28be86a33",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The video shows the drone moving forward and downward, capturing a top-down view of a car driving down a street as the camera gimbal remains steady and angled downward, suggesting the drone may be following or tracking the car's motion along the road.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01332_NAT2021_test_N08008_1.mp4"
+  },
+  {
+    "path": "test/01337_NAT2021_test_N08011_0.mp4",
+    "size": 5362203,
+    "sha256": "f77434cb7f506a52ad5adccba72f688ed5404aa1e594a88ce660cad0285c235c",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The drone moves forward while capturing an aerial view of a road with moving vehicles, showing no evident tracking of a specific target and a consistent angle of the camera gimbal.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01337_NAT2021_test_N08011_0.mp4"
+  },
+  {
+    "path": "test/01338_NAT2021_test_N08011_1.mp4",
+    "size": 4690047,
+    "sha256": "d2cd2a40fd45888b959413193398155bf5ede2612e3a2f60959be8d3052e3032",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The drone appears to move forward while its camera gimbal tracks objects, potentially a vehicle moving forward along a road; the camera slightly adjusts its angle to maintain focus.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01338_NAT2021_test_N08011_1.mp4"
+  },
+  {
+    "path": "test/01339_NAT2021_test_N08011_2.mp4",
+    "size": 3730660,
+    "sha256": "f5a52b8c69c432e9cf556c859bbcad27a36a4cb22f81464382930e634c0048b3",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The video shows the drone moving forward along the road while maintaining a consistent altitude, with its camera angled downward to capture a nighttime aerial view of a road; the tracking of a specific target is not distinctly obvious.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01339_NAT2021_test_N08011_2.mp4"
+  },
+  {
+    "path": "test/01387_NAT2021_test_N09006_0.mp4",
+    "size": 1587750,
+    "sha256": "cdd9bc51ccac2a9de1f17bfbe5fd499c5b853d004b8411b115257273a7344085",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The drone advances forward along a path at a steady pace, maintaining its altitude and position while the gimbal angle remains fixed, capturing a dimly lit scene where the tracking of any specific target is not very obvious.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01387_NAT2021_test_N09006_0.mp4"
+  },
+  {
+    "path": "test/01388_NAT2021_test_N09006_1.mp4",
+    "size": 1595617,
+    "sha256": "b937339eefba70672262e3c19477a427ebfdfa33cd34029f86b416e942923c51",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The video appears to show the drone flying forward along a path near a riverbank with lit structures in the distance, capturing faint lights from vehicles below without clear evidence of tracking a specific target.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01388_NAT2021_test_N09006_1.mp4"
+  },
+  {
+    "path": "test/01389_NAT2021_test_N09006_2.mp4",
+    "size": 1242462,
+    "sha256": "06c9081aafc3083edc649b9b38937be109a184e16d6c5542ef0c8c8635096cec",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The video shows the drone moving forward while maintaining a slightly downward camera gimbal angle to capture the scene of illuminated objects along a dark road, though no specific tracking target or its motion is clearly discernible.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01389_NAT2021_test_N09006_2.mp4"
+  },
+  {
+    "path": "test/01390_NAT2021_test_N09006_3.mp4",
+    "size": 953891,
+    "sha256": "6641b1caacb84fe0cc76bd9557dface46d4f7c0cddd79986e019ca3f29857e96",
+    "description": "The video is egocentric/first-person perspective, captured from a camera mounted on a drone. The drone appears to moving forward above a road at night while slightly adjusting its camera gimbal maintains a downward angle capturing a mostly static scene with illuminated vehicles moving along the road.",
+    "url": "https://hf-mirror.com/datasets/flora67/AirScape-Dataset/resolve/main/test/01390_NAT2021_test_N09006_3.mp4"
+  }
+]

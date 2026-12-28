@@ -1,0 +1,10 @@
+split,method,images,correct,mirrors,mean_cycles,mean_ms,fixed_vs_uniform,broken_vs_uniform
+calibration,original,2048,1244,0,52203.000,1.722699,51,75
+calibration,uniform_3,2048,1268,458,64168.474,2.117560,0,0
+calibration,per_class,2048,1292,417,63097.329,2.082212,45,21
+validation,original,4000,2440,0,52203.000,1.722699,109,145
+validation,uniform_3,4000,2476,913,64415.516,2.125712,0,0
+validation,per_class,4000,2473,792,62796.990,2.072301,61,64
+test,original,10000,5943,0,52203.000,1.722699,257,386
+test,uniform_3,10000,6072,2245,64214.872,2.119091,0,0
+test,per_class,10000,6044,1970,62743.485,2.070535,145,173

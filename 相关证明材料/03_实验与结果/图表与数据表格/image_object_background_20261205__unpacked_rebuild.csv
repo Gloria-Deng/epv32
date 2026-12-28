@@ -1,0 +1,17 @@
+configuration,file,bytes,identical
+image_pet_background_30mhz,image.bin,28496,1
+image_pet_background_30mhz,image10.bin,35704,1
+image_pet_background_30mhz,kws.bin,21644,1
+image_pet_background_30mhz,kws_events.bin,25789,1
+image_pet_background_30mhz,resident.bin,22576,1
+image_pet_background_30mhz,cifar_input.txt,6,1
+image_pet_background_30mhz,cifar_input10.txt,7,1
+image_pet_background_30mhz,resident_memory.txt,183,1
+image_aerial_vehicle_30mhz,image.bin,28496,1
+image_aerial_vehicle_30mhz,image10.bin,35704,1
+image_aerial_vehicle_30mhz,kws.bin,21644,1
+image_aerial_vehicle_30mhz,kws_events.bin,25789,1
+image_aerial_vehicle_30mhz,resident.bin,22576,1
+image_aerial_vehicle_30mhz,cifar_input.txt,6,1
+image_aerial_vehicle_30mhz,cifar_input10.txt,7,1
+image_aerial_vehicle_30mhz,resident_memory.txt,183,1

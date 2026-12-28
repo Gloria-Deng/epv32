@@ -1,0 +1,4 @@
+imageset,comparison,images,old_correct,new_correct,corrected,regressed
+CIFAR-10,"conv1, threshold 8",10000,6136,6136,0,0
+CIFAR-10,threshold 8 to 10,10000,6136,6140,18,14
+CIFAR-10.1 v6,threshold 8 to 10,2000,966,966,2,2

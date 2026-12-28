@@ -1,0 +1,9 @@
+category,subset,images,crop,resize,pad
+car,all,400,19,15,14
+car,wide_or_tall,113,10,8,4
+cat,all,197,47,45,35
+cat,wide_or_tall,61,13,13,9
+dog,all,447,9,13,10
+dog,wide_or_tall,105,1,2,4
+truck,all,224,78,80,53
+truck,wide_or_tall,89,30,38,22

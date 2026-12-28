@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-08",
+  "scope": "task-1 path forwarding, rebuild source checks, board comparison wiring, external release verification",
+  "passed": [
+    {
+      "command": "python -X utf8 -B 03_实验与结果/results/bench/night_road_next10/day15_release/verify_release.py",
+      "result": "all_passed=true; 28 packaged default checks passed, including frozen night and request output/score checks"
+    },
+    {
+      "command": "python -X utf8 -B 03_实验与结果/results/bench/night_road_next10/day15_release/bitstream_rebuild/verify_rebuild.py --output-root 03_实验与结果/results/bench/night_road_next10/day15_release/bitstream_rebuild",
+      "result": "all_checks_passed=true"
+    },
+    {
+      "command": "python -X utf8 -B 03_实验与结果/results/bench/night_road_next10/day15_release/bitstream_rebuild/rebuild_bitstreams.py --prepare-only --base E:/codexproject/pathfix_validate_20261208/legal-source/base --firmware E:/codexproject/pathfix_validate_20261208/legal-source/current12 --current10 E:/codexproject/pathfix_validate_20261208/legal-source/current10 --board-files E:/codexproject/pathfix_validate_20261208/legal-source/board_files --output-root E:/codexproject/pathfix_validate_20261208/legal-output",
+      "result": "status=prepared; files=88; all selected source paths are legal E:/codexproject inputs"
+    },
+    {
+      "command": "python -X utf8 -B 03_实验与结果/results/bench/night_road_next10/day15_release/bitstream_rebuild/verify_rebuild.py --output-root E:/codexproject/pathfix_validate_20261208/legal-output",
+      "result": "all_checks_passed=true using copied work files and bitstreams with the legal E: prepared inputs"
+    },
+    {
+      "command": "PowerShell mock-Python invocation of run_measurement.ps1, run_eight_sources.ps1 and run_validate_board.ps1 from E:/codexproject/pathfix_validate_20261208/src",
+      "result": "clean src directory had no src child; all wrappers found the script-relative resolver; explicit CredentialPath/DataRoot/Workspace/OutputDirectory/WorkRoot and repeated --config values were forwarded unchanged; only environment-presence booleans were recorded"
+    },
+    {
+      "command": "PowerShell mock inference invocation of entry_validation/run_board_entries.ps1",
+      "result": "UTF-8 log preserved 汽车 and 未定位; three CSV outputs each had 32 rows; board_validation_summary.json all_passed=true"
+    },
+    {
+      "command": "Python import test of short_workspace_drive/release_created_mapping",
+      "result": "pre-existing subst mapping preserved; mapping created by the call released; Windows => output and GBK path decoding handled"
+    },
+    {
+      "command": "python -X utf8 -B 03_实验与结果/results/bench/night_road_next10/day15_release/bitstream_rebuild/validate_board.py --data E:/codexproject/pathfix_validate_20261208/wrong-matrix.npz --out E:/codexproject/pathfix_validate_20261208/wrong-matrix-out",
+      "result": "expected exit 1 before board connection: comparison images differ from the labelled reference matrix"
+    },
+    {
+      "command": "python -X utf8 -B 03_实验与结果/results/bench/night_road_next10/day15_release/verify_release.py --rebuild E:/codexproject/pathfix_validate_20261208/host-only-rebuild --out E:/codexproject/pathfix_validate_20261208/host-only-rebuild/verification.json",
+      "result": "all_passed=true; only current host outputs counted; track, board and bitstream items explicitly marked historical_reference_not_executed_in_this_rebuild"
+    },
+    {
+      "command": "python -X utf8 -B 03_实验与结果/results/bench/night_road_next10/day15_release/verify_release.py --rebuild E:/codexproject/pathfix_validate_20261208/mock-rebuild --out E:/codexproject/pathfix_validate_20261208/mock-rebuild/verification_new_outputs.json",
+      "result": "all_passed=true; frozen night, request score equality, output validation, 96 board rows and built/loaded bit SHA checks accepted from current external paths"
+    },
+    {
+      "command": "python -X utf8 -B 03_实验与结果/results/bench/night_road_next10/day15_release/request_optimization/validate_outputs.py --out E:/codexproject/pathfix_validate_20261208/request-output-validation",
+      "result": "all_passed=true; Chinese status preserved; single and three multi-object selected boxes each contain five values"
+    },
+    {
+      "command": "PowerShell parser and Python compile checks",
+      "result": "five modified PowerShell scripts parsed; five modified Python scripts compiled"
+    }
+  ],
+  "negative_checks": [
+    {
+      "case": "known legacy source path",
+      "result": "verify_rebuild returned exit 1 and reported E:/codexproject/day14_current10/shared/resident.bin exactly"
+    },
+    {
+      "case": "requested board result missing",
+      "result": "verify_release --rebuild returned exit 1 for bitstream_board_all_passed, bitstream_board_96_compared, bitstream_loaded_sha_matches_build and bitstream_board_96_rows_identical"
+    },
+    {
+      "case": "dummy archive startup",
+      "result": "expected partial failure after archive verification; nonexistent Unpack and Rebuild directories plus rebuild_run.json were created before the first build command"
+    }
+  ],
+  "not_verified": [
+    "No real PYNQ-Z2 connection was made by task-1.",
+    "No new Vivado bitstream build or Verilator simulation was run by task-1; existing build/work/bitstream files were used for host verification.",
+    "The actual 96-image board comparison and remote loaded-bit SHA readback remain for the lead's final -RunBitstreams -RunBoard execution.",
+    "The full clean archive rebuild was not completed by task-1; only the startup path and individual host/wrapper stages were executed."
+  ]
+}

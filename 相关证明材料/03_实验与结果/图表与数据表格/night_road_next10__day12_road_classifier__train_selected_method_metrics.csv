@@ -1,0 +1,9 @@
+view,subset,method,boxes,reported_vehicle,report_rate
+train_actual_selected,background,formal_ten,168,63,0.375
+train_actual_selected,background,road_small,168,123,0.7321428571428571
+train_actual_selected,background,old_vehicle_head,168,168,1.0
+train_actual_selected,background,always_car,168,168,1.0
+train_actual_selected,foreground_car_truck,formal_ten,607,262,0.4316309719934102
+train_actual_selected,foreground_car_truck,road_small,607,494,0.8138385502471169
+train_actual_selected,foreground_car_truck,old_vehicle_head,607,607,1.0
+train_actual_selected,foreground_car_truck,always_car,607,607,1.0

@@ -1,0 +1,7 @@
+Matched resolution epoch 1 [3154, 2601]
+Matched resolution epoch 2 [3161, 2679]
+Matched resolution epoch 3 [3161, 2706]
+cifar10-test 10000 7903 6714
+cifar10.1_v6_data 2000 1330 1105
+cifar102_test 2000 1268 1023
+stl10-test-cifar9 7200 4446 3775

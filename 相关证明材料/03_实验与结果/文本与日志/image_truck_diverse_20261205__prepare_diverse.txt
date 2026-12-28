@@ -1,0 +1,74 @@
+{
+  "audit": "E:\\codexproject\\epv32_diverse_truck_sources_20261205\\audit.json",
+  "manifest": "E:\\codexproject\\epv32_diverse_truck_sources_20261205\\manifest.json",
+  "mio": {
+    "dev": {
+      "class_counts": {
+        "1": 54,
+        "9": 54
+      },
+      "total": 108
+    },
+    "holdout": {
+      "class_counts": {
+        "1": 54,
+        "9": 54
+      },
+      "total": 108
+    },
+    "train": {
+      "class_counts": {
+        "1": 432,
+        "9": 432
+      },
+      "total": 864
+    }
+  },
+  "out": "E:\\codexproject\\epv32_diverse_truck_sources_20261205",
+  "status": "passed",
+  "traffic": {
+    "dev": {
+      "class_counts": {
+        "1": 44,
+        "9": 30
+      },
+      "date_counts": {
+        "2023-10-27": 15,
+        "2023-11-01": 59
+      },
+      "source_counts": {
+        "TrafficNight": 74
+      },
+      "total": 74
+    },
+    "holdout": {
+      "class_counts": {
+        "1": 133,
+        "9": 92
+      },
+      "date_counts": {
+        "2023-10-28": 80,
+        "2023-10-31": 70,
+        "2023-11-02": 75
+      },
+      "source_counts": {
+        "TrafficNight": 225
+      },
+      "total": 225
+    },
+    "train": {
+      "class_counts": {
+        "1": 95,
+        "9": 43
+      },
+      "date_counts": {
+        "2023-10-26": 41,
+        "2023-10-29": 97
+      },
+      "source_counts": {
+        "TrafficNight": 138
+      },
+      "total": 138
+    }
+  }
+}

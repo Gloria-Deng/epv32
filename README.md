@@ -6,6 +6,23 @@
 
 # EPV32 — RISC-V SoC for INT8 inference
 
+## University competition finals
+
+The Wuhan University team ran image classification and keyword recognition on a PYNQ-Z2. The finals design uses [20 EPV instructions](相关证明材料/01_设计源码/处理器RTL/epv32_defs.vh) and the [AutoTile compiler](相关证明材料/02_验证与工具/编译器AutoTile). The original project remains in the top-level `rtl/`, `sw/`, and related directories.
+
+[Design report (PDF)](技术文档/参赛项目设计报告.pdf) · [Word source](技术文档/参赛项目设计报告.docx) · [Demo video](演示视频/端侧神经网络加速芯片_演示视频.mp4) · [Slides](答辩材料/答辩PPT.pptx) · [Talk script](答辩材料/讲稿.md) · [Supporting files](相关证明材料/README.md)
+
+The team changed the tiling of both convolution layers and the memory layout of mirrored images. Each mode ran on the same 10,000 CIFAR-10 images with the hardware held constant. The number of correct predictions stayed the same within each mode.
+
+| Mode and board results | Original mean cycles/image | Optimized mean cycles/image | Reduction | Correct predictions |
+| --- | ---: | ---: | ---: | ---: |
+| [Quick](相关证明材料/03_实验与结果/图表与数据表格/finals__conv1__comparison.csv) | 33,496.92 | 13,332.60 | 60.20% | 5,848 / 10,000 |
+| [Balanced](相关证明材料/03_实验与结果/图表与数据表格/finals__conv1__comparison_balanced.csv) | 43,085.00 | 17,151.80 | 60.19% | 5,908 / 10,000 |
+
+See the [experiment notes](相关证明材料/03_实验与结果/说明与报告/finals__conv1__README.md) for the weight reuse analysis and the [path map](相关证明材料/目录映射.tsv) for renamed files. The full datasets and prepared input archives are distributed separately. See the [data notes](相关证明材料/04_数据与参考/数据说明) and [recovery tools](相关证明材料/04_数据与参考/数据恢复工具).
+
+## Original project · December 4 build
+
 I built EPV32 to see what a small instruction extension could do for INT8 convolution. The core is a five-stage, in-order RV32IM + Zicsr design in SystemVerilog. Its EPV unit adds 18 instructions for loading tiles, broadcasting values, computing dot products, and accumulating results. They use the RISC-V custom opcode space, so the same SoC can also run the plain C implementation.
 
 ## PYNQ-Z2 deployment

@@ -1,0 +1,7 @@
+mode,samples,hits,primary_hits,truck_hits,median_host_ms
+published,79,20,13,2,30.138
+marked,79,79,36,10,2.131
+inner,79,22,14,2,54.547
+agree,79,19,11,2,84.845
+recover,79,20,11,3,88.64
+strong,79,20,11,3,88.509

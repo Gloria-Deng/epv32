@@ -1,0 +1,1 @@
+targets=333 old_rule_selected=20 geometric_selected=20

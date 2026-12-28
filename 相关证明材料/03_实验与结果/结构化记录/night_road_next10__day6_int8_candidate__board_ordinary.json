@@ -1,0 +1,10 @@
+{
+  "input": "results\\bench\\night_road_next10\\day6_int8_candidate\\board_inputs_ordinary.npz",
+  "rows": 48,
+  "clock_mhz": 30.30303,
+  "score_differences": 0,
+  "prediction_differences": 0,
+  "mean_conv1_cycles": 13124.0,
+  "mean_image_cycles": 36510.5,
+  "p95_image_cycles": 36516.0
+}

@@ -1,0 +1,120 @@
+{
+  "method": "naive Python integer conv1/conv2 -> independent native byte-lane EPV model; final ten scores from the unchanged quadrant head",
+  "model": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\image_cifar102_adaptation_20261205\\vehicle_selected",
+  "model_header_sha256": "442c23ab4becdb48a8fe67fa1dd6f38236621e5b6a9566e91544c2428916ef7c",
+  "candidate_source": "E:\\codexproject\\epv32_20vrf_next10\\day6_5x3\\image10\\src",
+  "candidate_c_sha256": "2fc4d89ea97a5af18223a128ca9d38c3d16f8c58e113297657d4f5b6c4339e4c",
+  "formal_source": "E:\\codexproject\\epv32_20vrf_next10\\original12\\image10\\src",
+  "formal_c_sha256": "5a6294622d6a2bd2df75402f92a07df6414991d81efe385fdf1c4255d6d4756e",
+  "candidate_weights_sha256": "f94eacc75afb0c350faccbbd665b4c16b1ed95fc0be77a72dc2813342d2ee86c",
+  "weights_identical": true,
+  "only_conv1_changed": true,
+  "selections": {
+    "conv1": "wide_rgb-5x3-opt-in",
+    "conv2": "wide-4x4"
+  },
+  "formal_selections": {
+    "conv1": "wide_rgb-tiled",
+    "conv2": "wide-4x4"
+  },
+  "allocation": {
+    "spills": 0,
+    "reloads": 0,
+    "max_live": 12,
+    "spill_slots": 0,
+    "intervals": {
+      "m_2": [
+        0,
+        137
+      ],
+      "acc_3": [
+        1,
+        112
+      ],
+      "acc_4": [
+        2,
+        115
+      ],
+      "acc_5": [
+        3,
+        118
+      ],
+      "acc_6": [
+        4,
+        121
+      ],
+      "acc_7": [
+        5,
+        124
+      ],
+      "acc_8": [
+        6,
+        127
+      ],
+      "acc_9": [
+        7,
+        130
+      ],
+      "acc_10": [
+        8,
+        133
+      ],
+      "acc_11": [
+        9,
+        136
+      ],
+      "acc_12": [
+        10,
+        139
+      ],
+      "w_1": [
+        11,
+        109
+      ]
+    },
+    "fixed_assignments": {
+      "m_2": 19,
+      "acc_3": 0,
+      "acc_4": 1,
+      "acc_5": 2,
+      "acc_6": 3,
+      "acc_7": 4,
+      "acc_8": 5,
+      "acc_9": 6,
+      "acc_10": 7,
+      "acc_11": 8,
+      "acc_12": 9,
+      "w_1": 18
+    }
+  },
+  "static_conv1_weight_lvb": 18,
+  "static_conv1_multiplier_lvb": 1,
+  "samples": 45,
+  "sample_kinds": {
+    "edge_chroma": 4,
+    "real_photo": 24,
+    "road_crop": 12,
+    "saturation": 5
+  },
+  "conv1_bytes_per_sample": 1600,
+  "compared_conv1_bytes": 72000,
+  "compared_final_scores": 450,
+  "first_differences": {
+    "candidate_conv1_vs_naive": null,
+    "formal_conv1_vs_naive": null,
+    "candidate_conv1_vs_formal": null,
+    "candidate_conv2_vs_naive": null,
+    "formal_conv2_vs_naive": null,
+    "candidate_conv2_vs_formal": null
+  },
+  "first_score_differences": {
+    "candidate_scores_vs_naive": null,
+    "formal_scores_vs_naive": null,
+    "candidate_scores_vs_formal": null
+  },
+  "mismatch_groups": 0,
+  "road_source": "E:\\codexproject\\epv32_diverse_truck_sources_20261205\\diverse_holdout_combined.npz",
+  "road_source_sha256": "fddabfbfe5b5cbc56c175c90ee9de32aec02cfe59de68c666d871e4b1a601108",
+  "input_sha256": "816b1dacc0b6dc84468a8a35ad3a55e85f08264025640876f7ea2c9aba840b49",
+  "native_return_code": 0
+}

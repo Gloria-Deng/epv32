@@ -1,0 +1,17 @@
+﻿model,room,hits,targets,false_triggers,short_hits,short_targets,negative_seconds,false_per_hour,mixed_hits,mixed_targets,extra_in_targets
+reference,Idiap,0,62,7,0,17,4409.516,5.714912929219444,,,
+reference,Edinburgh,2,28,23,0,5,6418.442,12.90032690176214,,,
+reference,TNO,0,18,1,0,3,4061.6820000000002,0.8863323125739533,,,
+reference,mixed,68,192,6,,,,,28,96,0
+landmark_initial1,Idiap,0,62,7,0,17,4409.516,5.714912929219444,,,
+landmark_initial1,Edinburgh,2,28,23,0,5,6418.442,12.90032690176214,,,
+landmark_initial1,TNO,0,18,1,0,3,4061.6820000000002,0.8863323125739533,,,
+landmark_initial1,mixed,70,192,6,,,,,29,96,0
+landmark_initial2,Idiap,0,62,6,0,17,4409.516,4.898496796473808,,,
+landmark_initial2,Edinburgh,2,28,21,0,5,6418.442,11.778559345087173,,,
+landmark_initial2,TNO,0,18,0,0,3,4061.6820000000002,0.0,,,
+landmark_initial2,mixed,69,192,6,,,,,28,96,0
+frication_retrained,Idiap,1,62,4,0,17,4409.516,3.265664530982539,,,
+frication_retrained,Edinburgh,2,28,14,0,5,6418.442,7.8523728967247814,,,
+frication_retrained,TNO,0,18,0,0,3,4061.6820000000002,0.0,,,
+frication_retrained,mixed,72,192,6,,,,,29,96,0

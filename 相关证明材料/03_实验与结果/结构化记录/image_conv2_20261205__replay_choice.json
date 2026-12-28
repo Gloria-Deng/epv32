@@ -1,0 +1,13 @@
+{
+  "candidate": "start2/mixed-source",
+  "gain": 0.5,
+  "numerator": 34921,
+  "cifar_correct": 2536,
+  "stl_correct": 463,
+  "rank": [
+    0.0105,
+    0.028277777777777777,
+    0.0105,
+    -0.5
+  ]
+}

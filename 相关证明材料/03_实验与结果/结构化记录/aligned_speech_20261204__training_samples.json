@@ -1,0 +1,114 @@
+[
+  {
+    "meeting": "IN1008",
+    "microphone": "Mix-Headset",
+    "speakers": [
+      "MIO018",
+      "MIO099",
+      "MIO100",
+      "MIO101"
+    ],
+    "targets": 79,
+    "positive_windows": 127,
+    "background_windows": 3297,
+    "near_word_windows": 547
+  },
+  {
+    "meeting": "IN1008",
+    "microphone": "Array1-01",
+    "speakers": [
+      "MIO018",
+      "MIO099",
+      "MIO100",
+      "MIO101"
+    ],
+    "targets": 79,
+    "positive_windows": 127,
+    "background_windows": 3391,
+    "near_word_windows": 547
+  },
+  {
+    "meeting": "EN2006a",
+    "microphone": "Mix-Headset",
+    "speakers": [
+      "FEE087",
+      "FEE088",
+      "MEE089",
+      "MEO086"
+    ],
+    "targets": 47,
+    "positive_windows": 81,
+    "background_windows": 3604,
+    "near_word_windows": 959
+  },
+  {
+    "meeting": "EN2006a",
+    "microphone": "Array1-01",
+    "speakers": [
+      "FEE087",
+      "FEE088",
+      "MEE089",
+      "MEO086"
+    ],
+    "targets": 47,
+    "positive_windows": 81,
+    "background_windows": 3649,
+    "near_word_windows": 959
+  },
+  {
+    "meeting": "IS1008d",
+    "microphone": "Mix-Headset",
+    "speakers": [
+      "FIE038",
+      "FIE073",
+      "MIE085",
+      "MIO086"
+    ],
+    "targets": 48,
+    "positive_windows": 75,
+    "background_windows": 2811,
+    "near_word_windows": 170
+  },
+  {
+    "meeting": "IS1008d",
+    "microphone": "Array1-01",
+    "speakers": [
+      "FIE038",
+      "FIE073",
+      "MIE085",
+      "MIO086"
+    ],
+    "targets": 48,
+    "positive_windows": 75,
+    "background_windows": 2829,
+    "near_word_windows": 170
+  },
+  {
+    "meeting": "TS3008d",
+    "microphone": "Mix-Headset",
+    "speakers": [
+      "MTD029PM",
+      "MTD030ID",
+      "MTD031UID",
+      "MTD032ME"
+    ],
+    "targets": 81,
+    "positive_windows": 138,
+    "background_windows": 3443,
+    "near_word_windows": 711
+  },
+  {
+    "meeting": "TS3008d",
+    "microphone": "Array1-01",
+    "speakers": [
+      "MTD029PM",
+      "MTD030ID",
+      "MTD031UID",
+      "MTD032ME"
+    ],
+    "targets": 81,
+    "positive_windows": 138,
+    "background_windows": 3442,
+    "near_word_windows": 711
+  }
+]

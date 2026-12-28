@@ -1,0 +1,11 @@
+view,subset,method,targets,correct,covered,coverage,car_targets,car_correct,truck_targets,truck_correct,car_as_truck,truck_as_car,other_eight,fallback_other
+detector_auto,all,gated_road_small,78,33,46,0.5897435897435898,54,24,24,9,3,10,0,32
+detector_auto,night,gated_road_small,20,2,3,0.15,18,2,2,0,0,1,0,17
+detector_auto,mio,gated_road_small,58,31,43,0.7413793103448276,36,22,22,9,3,9,0,15
+detector_auto,car,gated_road_small,54,24,27,0.5,54,24,0,0,3,0,0,27
+detector_auto,truck,gated_road_small,24,9,19,0.7916666666666666,0,0,24,9,0,10,0,5
+detector_auto,all,gated_old_vehicle_head,78,43,70,0.8974358974358975,54,34,24,9,13,14,0,8
+detector_auto,night,gated_old_vehicle_head,20,11,15,0.75,18,11,2,0,2,2,0,5
+detector_auto,mio,gated_old_vehicle_head,58,32,55,0.9482758620689655,36,23,22,9,11,12,0,3
+detector_auto,car,gated_old_vehicle_head,54,34,47,0.8703703703703703,54,34,0,0,13,0,0,7
+detector_auto,truck,gated_old_vehicle_head,24,9,23,0.9583333333333334,0,0,24,9,0,14,0,1

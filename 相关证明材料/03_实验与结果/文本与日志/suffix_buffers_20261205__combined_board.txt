@@ -1,0 +1,9 @@
+EPV32 FCLK0=30.303 MHz
+Firmware image10: ARM 5.331 ms, computer 12.512 ms (switch and result)
+{"input": "deer_test26.png", "model": "image10", "label": "deer", "passes": 1, "cycles": 33712, "scores": [-44, -47, -13, 1, 19, -10, -1, 2, -56, -29], "elapsed_ms": 19.373}
+Firmware kws: ARM 0.111 ms, computer 6.851 ms (switch and result)
+{"input": "004ae714_nohash_0.wav", "model": "kws", "label": "yes", "passes": 1, "cycles": 39196, "scores": [-9, -8, 0, -4, -14, -17, -5, -8, -9, 2, -19, -3], "elapsed_ms": 9.857}
+Firmware image10: ARM 0.146 ms, computer 7.088 ms (switch and result)
+{"input": "deer_test26.png", "model": "image10", "label": "deer", "passes": 1, "cycles": 33712, "scores": [-44, -47, -13, 1, 19, -10, -1, 2, -56, -29], "elapsed_ms": 7.527}
+Speech profile: official
+{"windows": 1, "triggers": 0, "feature_device": "pynq_arm", "classification_device": "epv32", "trigger_device": "epv32", "program": "kws_events", "clock_mhz": 30.30303, "window_compute_ms": 13.857144003850408, "feature_compute_ms": 9.193293008138426, "board_elapsed_ms": 14.426597001147456, "feature_fft_frames": 32, "inference_cycles": 38814, "event_cycles": 1856, "model": "kws_events", "wav_uploads": 1, "wav_upload_bytes": 32044, "wav_upload_ms": 13.924900093115866, "ssh_execution_and_results_ms": 197.04100000672042, "reference_device": "computer", "reference_windows_compared": 1, "reference_scores_compared": 12, "reference_triggers_compared": 1, "reference_elapsed_ms": 8.499399991706014}

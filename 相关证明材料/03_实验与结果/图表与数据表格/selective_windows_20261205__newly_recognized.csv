@@ -1,0 +1,2 @@
+﻿meeting,room,speaker,start_ms,end_ms,short,joined,overlaps,previous,following,before_ms,after_ms,trigger_ms
+IB4010,Idiap,MIO095,941680,942220,False,True,True,updated,yes,1900,0,942250

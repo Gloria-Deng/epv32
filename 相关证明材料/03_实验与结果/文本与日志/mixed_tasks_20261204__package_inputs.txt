@@ -1,0 +1,7 @@
+EPV32 FCLK0=30.303 MHz
+Firmware image: ARM 5.964 ms, computer 9.593 ms
+{"input": "deer_test26.png", "model": "image", "label": "deer", "passes": 2, "cycles": 56520, "scores": [-49, -54, -10, -6, 27, -17, 0, -1, -110, -44], "elapsed_ms": 30.335}
+Firmware kws: ARM 4.070 ms, computer 6.777 ms
+{"input": "004ae714_nohash_0.wav", "model": "kws", "label": "yes", "passes": 1, "cycles": 38814, "scores": [-9, -8, 0, -4, -14, -17, -5, -8, -9, 2, -19, -3], "elapsed_ms": 19.919}
+Firmware image: ARM 5.545 ms, computer 8.092 ms
+{"input": "deer_test26.png", "model": "image", "label": "deer", "passes": 2, "cycles": 56520, "scores": [-49, -54, -10, -6, 27, -17, 0, -1, -110, -44], "elapsed_ms": 14.63}

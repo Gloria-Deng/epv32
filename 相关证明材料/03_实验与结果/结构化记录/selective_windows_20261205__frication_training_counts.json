@@ -1,0 +1,202 @@
+[
+  {
+    "meeting": "IN1008",
+    "microphone": "Mix-Headset",
+    "positives": 156,
+    "added_short_windows": 90,
+    "near_negatives": 287,
+    "windows": 1169
+  },
+  {
+    "meeting": "IN1008",
+    "microphone": "Array1-01",
+    "positives": 156,
+    "added_short_windows": 90,
+    "near_negatives": 287,
+    "windows": 1189
+  },
+  {
+    "meeting": "EN2006a",
+    "microphone": "Mix-Headset",
+    "positives": 92,
+    "added_short_windows": 25,
+    "near_negatives": 543,
+    "windows": 1310
+  },
+  {
+    "meeting": "EN2006a",
+    "microphone": "Array1-01",
+    "positives": 92,
+    "added_short_windows": 25,
+    "near_negatives": 543,
+    "windows": 1314
+  },
+  {
+    "meeting": "ES2013d",
+    "microphone": "Mix-Headset",
+    "positives": 34,
+    "added_short_windows": 15,
+    "near_negatives": 165,
+    "windows": 919
+  },
+  {
+    "meeting": "ES2013d",
+    "microphone": "Array1-01",
+    "positives": 34,
+    "added_short_windows": 15,
+    "near_negatives": 165,
+    "windows": 930
+  },
+  {
+    "meeting": "TS3010d",
+    "microphone": "Mix-Headset",
+    "positives": 68,
+    "added_short_windows": 45,
+    "near_negatives": 160,
+    "windows": 975
+  },
+  {
+    "meeting": "TS3010d",
+    "microphone": "Array1-01",
+    "positives": 68,
+    "added_short_windows": 45,
+    "near_negatives": 160,
+    "windows": 982
+  },
+  {
+    "meeting": "TS3008d",
+    "microphone": "Mix-Headset",
+    "positives": 156,
+    "added_short_windows": 70,
+    "near_negatives": 434,
+    "windows": 1302
+  },
+  {
+    "meeting": "TS3008d",
+    "microphone": "Array1-01",
+    "positives": 156,
+    "added_short_windows": 70,
+    "near_negatives": 434,
+    "windows": 1314
+  },
+  {
+    "meeting": "ES2015d",
+    "microphone": "Mix-Headset",
+    "positives": 16,
+    "added_short_windows": 0,
+    "near_negatives": 528,
+    "windows": 1168
+  },
+  {
+    "meeting": "ES2015d",
+    "microphone": "Array1-01",
+    "positives": 16,
+    "added_short_windows": 0,
+    "near_negatives": 528,
+    "windows": 1179
+  },
+  {
+    "meeting": "TS3005d",
+    "microphone": "Mix-Headset",
+    "positives": 24,
+    "added_short_windows": 15,
+    "near_negatives": 744,
+    "windows": 1452
+  },
+  {
+    "meeting": "TS3005d",
+    "microphone": "Array1-01",
+    "positives": 24,
+    "added_short_windows": 15,
+    "near_negatives": 744,
+    "windows": 1453
+  },
+  {
+    "meeting": "IS1007d",
+    "microphone": "Mix-Headset",
+    "positives": 14,
+    "added_short_windows": 0,
+    "near_negatives": 298,
+    "windows": 1019
+  },
+  {
+    "meeting": "IS1007d",
+    "microphone": "Array2-02",
+    "positives": 14,
+    "added_short_windows": 0,
+    "near_negatives": 298,
+    "windows": 1021
+  },
+  {
+    "meeting": "ES2005b",
+    "microphone": "Mix-Headset",
+    "positives": 14,
+    "added_short_windows": 0,
+    "near_negatives": 234,
+    "windows": 967
+  },
+  {
+    "meeting": "TS3008b",
+    "microphone": "Mix-Headset",
+    "positives": 74,
+    "added_short_windows": 60,
+    "near_negatives": 378,
+    "windows": 1152
+  },
+  {
+    "meeting": "TS3008b",
+    "microphone": "Array1-01",
+    "positives": 74,
+    "added_short_windows": 60,
+    "near_negatives": 378,
+    "windows": 1158
+  },
+  {
+    "meeting": "TS3010b",
+    "microphone": "Array1-01",
+    "positives": 36,
+    "added_short_windows": 40,
+    "near_negatives": 81,
+    "windows": 882
+  },
+  {
+    "meeting": "Btr001",
+    "microphone": "Mix-Headset",
+    "positives": 55,
+    "added_short_windows": 25,
+    "near_negatives": 792,
+    "windows": 1505
+  },
+  {
+    "meeting": "Btr002",
+    "microphone": "Mix-Headset",
+    "positives": 95,
+    "added_short_windows": 42,
+    "near_negatives": 1077,
+    "windows": 1845
+  },
+  {
+    "meeting": "Bns003",
+    "microphone": "Mix-Headset",
+    "positives": 27,
+    "added_short_windows": 40,
+    "near_negatives": 215,
+    "windows": 989
+  },
+  {
+    "meeting": "Bsr001",
+    "microphone": "Mix-Headset",
+    "positives": 35,
+    "added_short_windows": 34,
+    "near_negatives": 755,
+    "windows": 1471
+  },
+  {
+    "meeting": "Bmr003",
+    "microphone": "Mix-Headset",
+    "positives": 36,
+    "added_short_windows": 25,
+    "near_negatives": 572,
+    "windows": 1331
+  }
+]

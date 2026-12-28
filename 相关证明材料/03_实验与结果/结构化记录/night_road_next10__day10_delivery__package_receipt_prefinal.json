@@ -1,0 +1,138 @@
+{
+  "status": "PASS",
+  "zip": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\02_正式提交\\端侧神经网络加速芯片_高校赛道_未来十天研发复核版_20261207.zip",
+  "zip_bytes": 338380577,
+  "zip_sha256": "d367d7573150f068f5c4dd5ebf1cca37f283a9fa3a7a1ec339a6d9d95c3860f8",
+  "members": 5310,
+  "zip_crc_test": "PASS",
+  "forbidden_members": [],
+  "source_files_compared": 5308,
+  "source_differences": [],
+  "unpack": "E:\\codexproject\\epv32_next10_final_unpack_verify",
+  "firmware_rebuilds": {
+    "current12": {
+      "image.bin": {
+        "rebuilt_sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42",
+        "packaged_sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42",
+        "equal": true
+      },
+      "image10.bin": {
+        "rebuilt_sha256": "153bf12aaab6a1409dc1f6ca0de80019ff5e49153257e0b70de5681998344a8b",
+        "packaged_sha256": "153bf12aaab6a1409dc1f6ca0de80019ff5e49153257e0b70de5681998344a8b",
+        "equal": true
+      },
+      "resident.bin": {
+        "rebuilt_sha256": "59bdc5463267546f8aaacebcc7003153d0d993f921f1568a856ef25cfa808ba0",
+        "packaged_sha256": "59bdc5463267546f8aaacebcc7003153d0d993f921f1568a856ef25cfa808ba0",
+        "equal": true
+      },
+      "kws.bin": {
+        "rebuilt_sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a",
+        "packaged_sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a",
+        "equal": true
+      },
+      "kws_events.bin": {
+        "rebuilt_sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf",
+        "packaged_sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf",
+        "equal": true
+      }
+    },
+    "legacy12": {
+      "image.bin": {
+        "rebuilt_sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42",
+        "packaged_sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42",
+        "equal": true
+      },
+      "image10.bin": {
+        "rebuilt_sha256": "b877f7f67428fbaa126c26894f890eee8070d43882b63fbd8012c2bde4f3caa1",
+        "packaged_sha256": "b877f7f67428fbaa126c26894f890eee8070d43882b63fbd8012c2bde4f3caa1",
+        "equal": true
+      },
+      "resident.bin": {
+        "rebuilt_sha256": "7013fe1deeb13118ea168be29ee5a005023194de6ec00ffb034e84fcb01792ca",
+        "packaged_sha256": "7013fe1deeb13118ea168be29ee5a005023194de6ec00ffb034e84fcb01792ca",
+        "equal": true
+      },
+      "kws.bin": {
+        "rebuilt_sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a",
+        "packaged_sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a",
+        "equal": true
+      },
+      "kws_events.bin": {
+        "rebuilt_sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf",
+        "packaged_sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf",
+        "equal": true
+      }
+    },
+    "current10": {
+      "image.bin": {
+        "rebuilt_sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42",
+        "packaged_sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42",
+        "equal": true
+      },
+      "image10.bin": {
+        "rebuilt_sha256": "ee686aed385a7df6024efa4b3c34a0d069601b6fc16d3f38196471b386591ba5",
+        "packaged_sha256": "ee686aed385a7df6024efa4b3c34a0d069601b6fc16d3f38196471b386591ba5",
+        "equal": true
+      },
+      "resident.bin": {
+        "rebuilt_sha256": "2431fa6fdd8ce4581ce081df8c3268b1b434ece54d5a4c96d2433b3be0bc4427",
+        "packaged_sha256": "2431fa6fdd8ce4581ce081df8c3268b1b434ece54d5a4c96d2433b3be0bc4427",
+        "equal": true
+      },
+      "kws.bin": {
+        "rebuilt_sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a",
+        "packaged_sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a",
+        "equal": true
+      },
+      "kws_events.bin": {
+        "rebuilt_sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf",
+        "packaged_sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf",
+        "equal": true
+      }
+    },
+    "preceding5x3": {
+      "image.bin": {
+        "rebuilt_sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42",
+        "packaged_sha256": "0093a4b43668f4105628010bf5cd7c8573eb2f1e97203de510346506f0afda42",
+        "equal": true
+      },
+      "image10.bin": {
+        "rebuilt_sha256": "039b88bf0fa1ffd3e97e1c929685100d4d7c9b6552ab592a44adefb5fb658616",
+        "packaged_sha256": "039b88bf0fa1ffd3e97e1c929685100d4d7c9b6552ab592a44adefb5fb658616",
+        "equal": true
+      },
+      "resident.bin": {
+        "rebuilt_sha256": "f4e22f67f65b52eb54d55a7856325d43e39d75b6291e35d0a604c1b0612693b9",
+        "packaged_sha256": "f4e22f67f65b52eb54d55a7856325d43e39d75b6291e35d0a604c1b0612693b9",
+        "equal": true
+      },
+      "kws.bin": {
+        "rebuilt_sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a",
+        "packaged_sha256": "f636b976c2bf373113c12d8215759764b250050663c9b8914006c45d0491d84a",
+        "equal": true
+      },
+      "kws_events.bin": {
+        "rebuilt_sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf",
+        "packaged_sha256": "681429e4555ec0ee6635d34fbfc7945475c85d1ec048cc99eb1776d7735215cf",
+        "equal": true
+      }
+    }
+  },
+  "board_entries": {
+    "image": {
+      "path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day10_delivery\\board\\image.log",
+      "sha256": "12c868811d0be583c16245073802032413b20acb130d749692e0da20c8da0403",
+      "text": "EPV32 FCLK0=30.303 MHz\nFirmware image10: ARM 5.898 ms, computer 13.333 ms (switch and result)\n{\"input\": \"deer_test26.png\", \"model\": \"image10\", \"label\": \"deer\", \"passes\": 1, \"cycles\": 36512, \"scores\": [-46, -30, -25, -1, 8, -14, -1, -18, -52, -30], \"elapsed_ms\": 37.971}\n"
+    },
+    "road": {
+      "path": "D:\\Desktop\\全国RISC-V高水平创新及应用大赛-高校赛道\\01_项目源库_整合版\\results\\bench\\night_road_next10\\day10_delivery\\board_verification.json",
+      "sha256": "22d1812ae6aa050c6fad5d170a16545a12db1fbb60417af1ed790fad1c29c2b7",
+      "text": "{\n  \"status\": \"pass\",\n  \"image\": {\n    \"prediction\": \"deer\",\n    \"cycles\": 36512,\n    \"scores\": [\n      -46,\n      -30,\n      -25,\n      -1,\n      8,\n      -14,\n      -1,\n      -18,\n      -52,\n      -30\n    ],\n    \"reference_prediction\": \"deer\",\n    \"reference_cycles\": 36512,\n    \"reference_scores\": [\n      -46,\n      -30,\n      -25,\n      -1,\n      8,\n      -14,\n      -1,\n      -18,\n      -52,\n      -30\n    ],\n    \"score_differences\": 0,\n    \"prediction_difference\": 0,\n    \"cycle_difference\": 0\n  },\n  \"road\": {\n    \"cases\": 7,\n    \"manual\": 6,\n    \"auto\": 1,\n    \"score_differences\": 0,\n    \"prediction_differences\": 0,\n    \"results\": [\n      {\n        \"road_target_id\": \"R237\",\n        \"mode\": \"manual\",\n        \"photo\": \"E:\\\\codexproject\\\\epv32_night_vehicle_20261205\\\\traffic\\\\photos\\\\DJI_20231031222339_0249_V.JPG\",\n        \"score_differences\": 0,\n        \"prediction_difference\": 0,\n        \"board_scores\": [\n          -28,\n          -8,\n          -24,\n          -9,\n          -25,\n          -18,\n          -51,\n          -30,\n          -29,\n          -13\n        ],\n        \"reference_scores\": [\n          -28,\n          -8,\n          -24,\n          -9,\n          -25,\n          -18,\n          -51,\n          -30,\n          -29,\n          -13\n        ],\n        \"board_cycles\": 36514,\n        \"passes\": 1\n      },\n      {\n        \"road_target_id\": \"R115\",\n        \"mode\": \"manual\",\n        \"photo\": \"E:\\\\codexproject\\\\epv32_night_vehicle_20261205\\\\traffic\\\\photos\\\\DJI_20231028204833_0040_V.JPG\",\n        \"score_differences\": 0,\n        \"prediction_difference\": 0,\n        \"board_scores\": [\n          -22,\n          -7,\n          -23,\n          -34,\n          -24,\n          -40,\n          -63,\n          -10,\n          -35,\n          2\n        ],\n        \"reference_scores\": [\n          -22,\n          -7,\n          -23,\n          -34,\n          -24,\n          -40,\n          -63,\n          -10,\n          -35,\n          2\n        ],\n        \"board_cycles\": 36508,\n        \"passes\": 1\n      },\n      {\n        \"road_target_id\": \"R122\",\n        \"mode\": \"manual\",\n        \"photo\": \"E:\\\\codexproject\\\\epv32_night_vehicle_20261205\\\\traffic\\\\photos\\\\DJI_20231028205057_0112_V.JPG\",\n        \"score_differences\": 0,\n        \"prediction_difference\": 0,\n        \"board_scores\": [\n          -31,\n          -29,\n          -12,\n          -14,\n          -29,\n          -20,\n          -23,\n          -23,\n          -46,\n          -33\n        ],\n        \"reference_scores\": [\n          -31,\n          -29,\n          -12,\n          -14,\n          -29,\n          -20,\n          -23,\n          -23,\n          -46,\n          -33\n        ],\n        \"board_cycles\": 36514,\n        \"passes\": 1\n      },\n      {\n        \"road_target_id\": \"R114\",\n        \"mode\": \"manual\",\n        \"photo\": \"E:\\\\codexproject\\\\epv32_night_vehicle_20261205\\\\traffic\\\\photos\\\\DJI_20231028204833_0040_V.JPG\",\n        \"score_differences\": 0,\n        \"prediction_difference\": 0,\n        \"board_scores\": [\n          -37,\n          -27,\n          -16,\n          -9,\n          -13,\n          -14,\n          -31,\n          -6,\n          -62,\n          -17\n        ],\n        \"reference_scores\": [\n          -37,\n          -27,\n          -16,\n          -9,\n          -13,\n          -14,\n          -31,\n          -6,\n          -62,\n          -17\n        ],\n        \"board_cycles\": 36510,\n        \"passes\": 1\n      },\n      {\n        \"road_target_id\": \"R235\",\n        \"mode\": \"manual\",\n        \"photo\": \"E:\\\\codexproject\\\\epv32_night_vehicle_20261205\\\\traffic\\\\photos\\\\DJI_20231031222315_0237_V.JPG\",\n        \"score_differences\": 0,\n        \"prediction_difference\": 0,\n        \"board_scores\": [\n          -25,\n          -21,\n          -21,\n          -3,\n          -20,\n          -16,\n          -51,\n          -26,\n          -19,\n          -21\n        ],\n        \"reference_scores\": [\n          -25,\n          -21,\n          -21,\n          -3,\n          -20,\n          -16,\n          -51,\n          -26,\n          -19,\n          -21\n        ],\n        \"board_cycles\": 36510,\n        \"passes\": 1\n      },\n      {\n        \"road_target_id\": \"R109\",\n        \"mode\": \"manual\",\n        \"photo\": \"E:\\\\codexproject\\\\epv32_night_vehicle_20261205\\\\traffic\\\\photos\\\\DJI_20231028204721_0004_V.JPG\",\n        \"score_differences\": 0,\n        \"prediction_difference\": 0,\n        \"board_scores\": [\n          -37,\n          -41,\n          -8,\n          -14,\n          -11,\n          -14,\n          -27,\n          -12,\n          -57,\n          -38\n        ],\n        \"reference_scores\": [\n          -37,\n          -41,\n          -8,\n          -14,\n          -11,\n          -14,\n          -27,\n          -12,\n          -57,\n          -38\n        ],\n        \"board_cycles\": 36512,\n        \"passes\": 1\n      },\n      {\n        \"road_target_id\": \"R237\",\n        \"mode\": \"auto\",\n        \"photo\": \"E:\\\\codexproject\\\\epv32_night_vehicle_20261205\\\\traffic\\\\photos\\\\DJI_20231031222339_0249_V.JPG\",\n        \"score_differences\": 0,\n        \"prediction_difference\": 0,\n        \"board_scores\": [\n          -22,\n          -2,\n          -26,\n          -20,\n          -28,\n          -27,\n          -55,\n          -34,\n          -19,\n          -4\n        ],\n        \"reference_scores\": [\n          -22,\n          -2,\n          -26,\n          -20,\n          -28,\n          -27,\n          -55,\n          -34,\n          -19,\n          -4\n        ],\n        \"board_cycles\": 36512,\n        \"passes\": 1\n      }\n    ]\n  }\n}\n"
+    }
+  },
+  "notes": [
+    "Package README.md and 研发计划.md are generated by the packaging script and are excluded from source identity comparison.",
+    "All five programs are compared for current 12x12, legacy 12x12 and current 10x10."
+  ]
+}

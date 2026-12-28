@@ -1,0 +1,1573 @@
+partition,photo,group,road_and_time,label,area
+training,3043475a-d1e03009.jpg,3043475a,city street / dawn/dusk,9,0.20315700822247235
+training,4de8f51c-a2bab03b.jpg,4de8f51c,city street / dawn/dusk,9,0.041420278544538294
+training,a635b203-ddc23637.jpg,a635b203,city street / daytime,9,0.15658177411780405
+training,43038968-8f4ca181.jpg,43038968,city street / daytime,9,0.06032802904706072
+training,427a5e9c-d7c7f6a6.jpg,427a5e9c,city street / night,9,0.1538536739886399
+training,3405c849-204564e5.jpg,3405c849,city street / night,9,0.02744719282153486
+training,366d352a-3278a837.jpg,366d352a,highway / dawn/dusk,9,0.12453978085353179
+training,11efd6f3-d6f1bb31.jpg,11efd6f3,highway / dawn/dusk,9,0.019577610253915193
+training,73ccec16-dfd2e17d.jpg,73ccec16,highway / daytime,9,0.09005850394199999
+training,6a16466b-2fa01090.jpg,6a16466b,highway / daytime,9,0.025877205929353823
+training,24d41f7d-4f1e3504.jpg,24d41f7d,highway / night,9,0.08723018247219061
+training,69cc9ace-45fa6388.jpg,69cc9ace,highway / night,9,0.04746837437209849
+training,90e87fbb-9f79f6af.jpg,90e87fbb,residential / dawn/dusk,9,0.22352525178604526
+training,0fa2d114-8fc825a3.jpg,0fa2d114,residential / dawn/dusk,9,0.02937964958262822
+training,2b563809-7e2f6f8a.jpg,2b563809,residential / daytime,9,0.17356729913436164
+training,76054497-fcbbddfe.jpg,76054497,residential / daytime,9,0.03333247371746366
+training,73918e2c-fb0fae79.jpg,73918e2c,residential / night,9,0.1448998620575678
+training,6878b2a7-b3a6ac22.jpg,6878b2a7,residential / night,9,0.03464996682949429
+training,7f392721-c5b87ec7.jpg,7f392721,city street / dawn/dusk,9,0.12258150029889898
+training,5d202f60-9daa4bc9.jpg,5d202f60,city street / dawn/dusk,9,0.056255744433555015
+training,0f01f75e-a7bc5a3b.jpg,0f01f75e,city street / daytime,9,0.12168440239589125
+training,a284eb0e-006fa89d.jpg,a284eb0e,city street / daytime,9,0.0634058059919022
+training,7c013dd7-3166eeb6.jpg,7c013dd7,city street / night,9,0.24802125075990636
+training,9e2f454b-29708a40.jpg,9e2f454b,city street / night,9,0.01846480275
+training,09ae119b-ba122e1a.jpg,09ae119b,highway / dawn/dusk,9,0.19287571086272168
+training,3dbc9917-edfc33d6.jpg,3dbc9917,highway / dawn/dusk,9,0.03408807804645313
+training,034d18b7-c6a28282.jpg,034d18b7,highway / daytime,9,0.2203305084506244
+training,7f4ac354-777de900.jpg,7f4ac354,highway / daytime,9,0.029822561228083404
+training,49fe1b44-0b286a20.jpg,49fe1b44,highway / night,9,0.07834363505446439
+training,8e6e9810-b1569ea1.jpg,8e6e9810,highway / night,9,0.025369062704181943
+training,06cefa8d-bc1fd9ab.jpg,06cefa8d,residential / dawn/dusk,9,0.23305523192943914
+training,04ea18eb-e83bbeab.jpg,04ea18eb,residential / dawn/dusk,9,0.008883442899514735
+training,862d2f13-f3512d48.jpg,862d2f13,residential / daytime,9,0.1024501579157988
+training,4b81df76-f1ed52a9.jpg,4b81df76,residential / daytime,9,0.043113593230798
+training,aefd1f1c-88a2696f.jpg,aefd1f1c,residential / night,9,0.18764256117183217
+training,4e44536c-dde87376.jpg,4e44536c,residential / night,9,0.00960203751302542
+training,8085e5b7-40141ed9.jpg,8085e5b7,city street / dawn/dusk,9,0.2810170725030264
+training,8a56deb7-7b34ec3a.jpg,8a56deb7,city street / dawn/dusk,9,0.019095862212127755
+training,689da8a1-24718893.jpg,689da8a1,city street / daytime,9,0.2675983030272946
+training,3f49ec0a-383c4a11.jpg,3f49ec0a,city street / daytime,9,0.029746944125936346
+training,81f5cf7d-62a34cae.jpg,81f5cf7d,city street / night,9,0.5595468654158487
+training,47095345-6d756cad.jpg,47095345,city street / night,9,0.032071373190202604
+training,abeb1a69-110f63e0.jpg,abeb1a69,highway / dawn/dusk,9,0.08901337660167481
+training,58c04710-edfa0cb6.jpg,58c04710,highway / dawn/dusk,9,0.03347607143208802
+training,3f2df351-0993b68b.jpg,3f2df351,highway / daytime,9,0.10950029848272742
+training,7b158072-389a6dbc.jpg,7b158072,highway / daytime,9,0.019028657584717616
+training,802a33b5-1efa61cf.jpg,802a33b5,highway / night,9,0.08255837243975818
+training,6ba14960-dedfedda.jpg,6ba14960,highway / night,9,0.025333205656319618
+training,7429f9d9-1c22c04b.jpg,7429f9d9,residential / dawn/dusk,9,0.03663297202974832
+training,3d46ebc7-f4a0b946.jpg,3d46ebc7,residential / daytime,9,0.12194807449550035
+training,6c00b93a-88519c21.jpg,6c00b93a,residential / daytime,9,0.048059069973959104
+training,5e8c0abe-0578dbd0.jpg,5e8c0abe,residential / night,9,0.1969078441500806
+training,3211d2d8-e6b8a776.jpg,3211d2d8,residential / night,9,0.037915485855814196
+training,9e4a1e38-59775ffb.jpg,9e4a1e38,city street / dawn/dusk,9,0.19286546654219366
+training,aa3660c3-14951c98.jpg,aa3660c3,city street / dawn/dusk,9,0.028203887683461236
+training,117f391d-7acfb916.jpg,117f391d,city street / daytime,9,0.13652502835218533
+training,34ca1600-75c59dd0.jpg,34ca1600,city street / daytime,9,0.012908917721360328
+training,76dd879c-8120583c.jpg,76dd879c,city street / night,9,0.20600065983105528
+training,91d46242-1f77dc7b.jpg,91d46242,city street / night,9,0.04325006158992291
+training,8b6bb672-cce8aed0.jpg,8b6bb672,highway / dawn/dusk,9,0.08771021786861946
+training,5144bd14-342c7638.jpg,5144bd14,highway / dawn/dusk,9,0.0639093801750321
+training,4554dd26-4ee600a0.jpg,4554dd26,highway / daytime,9,0.08322384331620337
+training,9e47bdb2-61962074.jpg,9e47bdb2,highway / daytime,9,0.01822441133320233
+training,09f7f7d3-c41672e4.jpg,09f7f7d3,highway / night,9,0.11882036622074268
+training,88a84290-7bf0cd1e.jpg,88a84290,highway / night,9,0.05383842782554567
+training,2ca5dca6-06c07267.jpg,2ca5dca6,residential / daytime,9,0.2685054909376264
+training,ac9f8e99-bc6b1318.jpg,ac9f8e99,residential / daytime,9,0.01864680987362078
+training,80a23935-ed8b0f6d.jpg,80a23935,residential / night,9,0.12968845572756502
+training,9e81beaf-d2fcab76.jpg,9e81beaf,residential / night,9,0.03712301562135752
+training,a34d5f75-a779548e.jpg,a34d5f75,city street / dawn/dusk,9,0.12153901744282877
+training,859d7596-cf0640f6.jpg,859d7596,city street / dawn/dusk,9,0.027578799475788854
+training,6e75b675-87b85789.jpg,6e75b675,city street / daytime,9,0.09643769245864435
+training,6b67b12a-fe66f3d3.jpg,6b67b12a,city street / daytime,9,0.02741535996668463
+training,92bc4347-7d943ba4.jpg,92bc4347,city street / night,9,0.40260207281076177
+training,3c2b84de-080fcf55.jpg,3c2b84de,city street / night,9,0.019631924998775394
+training,1e323799-c7bb51e7.jpg,1e323799,highway / dawn/dusk,9,0.12780915171552892
+training,7de3660e-5cf24de9.jpg,7de3660e,highway / dawn/dusk,9,0.039812813261911405
+training,7bf913e2-14bf51ce.jpg,7bf913e2,highway / daytime,9,0.11285614859814797
+training,39e7b768-e27d525c.jpg,39e7b768,highway / daytime,9,0.06621795238712327
+training,742b90ba-0063ed84.jpg,742b90ba,highway / night,9,0.15238016201179044
+training,4b8bca4b-b8e3d74d.jpg,4b8bca4b,highway / night,9,0.05014218742990815
+training,099ddbb4-57099da2.jpg,099ddbb4,residential / daytime,9,0.08112675241427104
+training,6133e384-1179a53f.jpg,6133e384,residential / daytime,9,0.03974411295052565
+training,1c8f05f4-fa79f9f5.jpg,1c8f05f4,residential / night,9,0.032152904547582385
+training,2b7ed155-b9fc6ae3.jpg,2b7ed155,city street / dawn/dusk,9,0.07633414568266293
+training,4f71d482-20e8244c.jpg,4f71d482,city street / dawn/dusk,9,0.026894494361991813
+training,90207c24-686032ad.jpg,90207c24,city street / daytime,9,0.20462733085935653
+training,6269a99b-5367ec76.jpg,6269a99b,city street / daytime,9,0.052009627086641516
+training,5823b731-26e0d5d7.jpg,5823b731,city street / night,9,0.10319406862761674
+training,1f5c7112-478a5fd8.jpg,1f5c7112,city street / night,9,0.026533804484059835
+training,66222e66-db07c7cc.jpg,66222e66,highway / dawn/dusk,9,0.18432726599400337
+training,84a5edea-7ad40412.jpg,84a5edea,highway / dawn/dusk,9,0.0680370105432219
+training,144ddd02-544178b8.jpg,144ddd02,highway / daytime,9,0.1059984472894273
+training,733b6040-de2c82f7.jpg,733b6040,highway / daytime,9,0.01655944809180594
+training,49638c46-31db206e.jpg,49638c46,highway / night,9,0.0889115214122649
+training,73918596-3d3fc147.jpg,73918596,highway / night,9,0.06590432326652315
+training,9364a3b8-3c016d0a.jpg,9364a3b8,residential / daytime,9,0.0840892401465239
+training,42d96d42-28391e56.jpg,42d96d42,residential / daytime,9,0.0261891689728202
+training,99cd070d-58d36ca4.jpg,99cd070d,residential / night,9,0.06601985897644067
+training,7882980a-ad3c696d.jpg,7882980a,city street / dawn/dusk,9,0.10369008702548042
+training,a5c48331-ea30f108.jpg,a5c48331,city street / dawn/dusk,9,0.011747158724776538
+training,8655d0f6-d96cc1fe.jpg,8655d0f6,city street / daytime,9,0.21427704941416367
+training,0dc7161b-554004b6.jpg,0dc7161b,city street / daytime,9,0.038383517512284686
+training,0c5cdb09-de949a07.jpg,0c5cdb09,city street / night,9,0.09615434497840125
+training,6da9a557-6ba99b37.jpg,6da9a557,city street / night,9,0.04438470516929138
+training,8377c17d-0a48aafd.jpg,8377c17d,highway / dawn/dusk,9,0.13210253861021445
+training,8c40a8ab-6b0f13fa.jpg,8c40a8ab,highway / dawn/dusk,9,0.014831522558600777
+training,29adce0d-9ba19f6f.jpg,29adce0d,highway / daytime,9,0.28754065485100133
+training,9d78daa0-9685c5af.jpg,9d78daa0,highway / daytime,9,0.040419365021857674
+training,b08d6507-8ebe79a3.jpg,b08d6507,highway / night,9,0.16920082668989497
+training,74adb447-4bcdd64c.jpg,74adb447,highway / night,9,0.024640722671075643
+training,91f20f10-7f59ca4a.jpg,91f20f10,residential / daytime,9,0.2173099108782097
+training,a8810481-bdfcc317.jpg,a8810481,residential / daytime,9,0.06186907898684212
+training,a1855337-f03f70cf.jpg,a1855337,city street / dawn/dusk,9,0.12284986510214568
+training,6bf1a64a-00ead052.jpg,6bf1a64a,city street / dawn/dusk,9,0.01980878916863117
+training,3cfdf1e3-6529c41f.jpg,3cfdf1e3,city street / daytime,9,0.10929164660310833
+training,4d97e3fb-537b9098.jpg,4d97e3fb,city street / daytime,9,0.023635530434898706
+training,9b4bb133-e2218755.jpg,9b4bb133,city street / night,9,0.08027606197780142
+training,18a8b596-3afb5f0b.jpg,18a8b596,city street / night,9,0.021334543171556943
+training,3998ebd0-700db4d7.jpg,3998ebd0,highway / dawn/dusk,9,0.09904752519200062
+training,a94b0840-f96871eb.jpg,a94b0840,highway / dawn/dusk,9,0.05125381261873872
+training,995a271a-9dc43816.jpg,995a271a,highway / daytime,9,0.1429317313340794
+training,6032f7e2-a7062c48.jpg,6032f7e2,highway / daytime,9,0.058537329789014464
+training,9800919c-c427fe2d.jpg,9800919c,highway / night,9,0.13896999111901165
+training,65a4fce5-ef9cff48.jpg,65a4fce5,highway / night,9,0.021158116039858132
+training,3103aaf8-9b46f263.jpg,3103aaf8,residential / daytime,9,0.2761862805970226
+training,6e6a45ef-445e1be9.jpg,6e6a45ef,residential / daytime,9,0.03664036461407717
+training,45d5f8ee-11c7c99c.jpg,45d5f8ee,city street / dawn/dusk,9,0.3282421034292787
+training,651d2a13-5e4706f1.jpg,651d2a13,city street / dawn/dusk,9,0.04866676292969342
+training,7098c3d9-e0d9058d.jpg,7098c3d9,city street / daytime,9,0.161711126246593
+training,988cd8e2-7fc82fdf.jpg,988cd8e2,city street / daytime,9,0.06993162265191089
+training,426f2ee7-2649de86.jpg,426f2ee7,city street / night,9,0.310701840160918
+training,20e480d4-e1f0d03a.jpg,20e480d4,city street / night,9,0.03943470854429998
+training,21b736f0-f4c6b024.jpg,21b736f0,highway / dawn/dusk,9,0.014655741868496289
+training,053bc093-b2c08f56.jpg,053bc093,highway / daytime,9,0.13903593637098996
+training,0924b40b-6ec1c8e8.jpg,0924b40b,highway / daytime,9,0.041289053209635954
+training,74e8f1f7-7072cf2e.jpg,74e8f1f7,highway / night,9,0.15410780152010073
+training,7d6eb8b3-17cd49ef.jpg,7d6eb8b3,highway / night,9,0.027548179944674452
+training,072fda2b-74f21f7b.jpg,072fda2b,residential / daytime,9,0.1734404749677619
+training,aa89a0bb-3402df22.jpg,aa89a0bb,residential / daytime,9,0.07144134183130366
+training,2af0dba0-f21d87a5.jpg,2af0dba0,city street / dawn/dusk,9,0.16553970887968503
+training,6500741d-abdde48d.jpg,6500741d,city street / dawn/dusk,9,0.055201582577734214
+training,603a5d3d-cfc7fb04.jpg,603a5d3d,city street / daytime,9,0.1693650017188299
+training,1e7e8a40-df41b12d.jpg,1e7e8a40,city street / daytime,9,0.05223393215306626
+training,69f06623-b7d231c7.jpg,69f06623,city street / night,9,0.10030262234718694
+training,70fcb951-122516ce.jpg,70fcb951,city street / night,9,0.03234846062401849
+training,487bcf97-e17c0125.jpg,487bcf97,highway / dawn/dusk,9,0.020390597259124007
+training,1797ecb1-d3260b6f.jpg,1797ecb1,highway / daytime,9,0.10995345651585754
+training,583d3e3f-e03f3e26.jpg,583d3e3f,highway / daytime,9,0.06511282250537195
+training,3682f59f-54361188.jpg,3682f59f,highway / night,9,0.14283300367454624
+training,55f813fb-8d7815f0.jpg,55f813fb,highway / night,9,0.027863841385920633
+training,afb1c4e7-4fbf7ea7.jpg,afb1c4e7,residential / daytime,9,0.08011497272289948
+training,31a7695c-0769b113.jpg,31a7695c,residential / daytime,9,0.014170993309887824
+training,9c85be94-e32f5f56.jpg,9c85be94,city street / dawn/dusk,9,0.21912218927844496
+training,2ee2ddea-eec61a74.jpg,2ee2ddea,city street / dawn/dusk,9,0.036055321704375184
+training,1b3da699-c4d289dd.jpg,1b3da699,city street / daytime,9,0.11772647734205124
+training,5053fbf3-2ec3e666.jpg,5053fbf3,city street / daytime,9,0.0516860039415174
+training,9b98d3d9-604f6d84.jpg,9b98d3d9,city street / night,9,0.0859667324992596
+training,423f7032-26289d9a.jpg,423f7032,city street / night,9,0.04326446940937085
+training,47d8d209-73c6e46e.jpg,47d8d209,highway / dawn/dusk,9,0.018787819175830205
+training,924a51e5-a5d3cfac.jpg,924a51e5,highway / daytime,9,0.13077322070372885
+training,8e3b268a-34de0b60.jpg,8e3b268a,highway / daytime,9,0.040239815830733994
+training,6cdcd971-e13d9475.jpg,6cdcd971,highway / night,9,0.15129828707872084
+training,7b0b665d-01c94d6a.jpg,7b0b665d,highway / night,9,0.03427729678387025
+training,7c571acd-eb555c7c.jpg,7c571acd,residential / daytime,9,0.11008642727686414
+training,5373febc-d527dd4f.jpg,5373febc,residential / daytime,9,0.04632073131061025
+training,1c909dd0-a1772a27.jpg,1c909dd0,city street / dawn/dusk,9,0.08636732881637628
+training,a67c0c9a-7f219266.jpg,a67c0c9a,city street / dawn/dusk,9,0.020253834542948896
+training,84c188a4-e0cda085.jpg,84c188a4,city street / daytime,9,0.15828618106994688
+training,070b3ecd-62821dec.jpg,070b3ecd,city street / daytime,9,0.016083962672533366
+training,3b21332d-488800d2.jpg,3b21332d,city street / night,9,0.15201761246752032
+training,af7d8bc5-9560e283.jpg,af7d8bc5,city street / night,9,0.058180715288459736
+training,44ab2984-683ae10b.jpg,44ab2984,highway / dawn/dusk,9,0.016766930414438108
+training,44ff5ec6-035b1d7e.jpg,44ff5ec6,highway / daytime,9,0.3331154915857457
+training,7d679f80-03c4ffde.jpg,7d679f80,highway / daytime,9,0.03173876189285859
+training,0070bc56-7d01076a.jpg,0070bc56,highway / night,9,0.08737090952318723
+training,6cefba3c-bac5b0e1.jpg,6cefba3c,highway / night,9,0.05035216358067159
+training,8a83fa13-16fb28cd.jpg,8a83fa13,residential / daytime,9,0.12772315658089448
+training,0ddab3e2-64a846bc.jpg,0ddab3e2,residential / daytime,9,0.06667237883977827
+training,9e63770c-07d136d7.jpg,9e63770c,city street / dawn/dusk,9,0.13618542719519933
+training,632e28f7-011ea21c.jpg,632e28f7,city street / dawn/dusk,9,0.013958034978117291
+training,56b41396-e089cb6d.jpg,56b41396,city street / daytime,9,0.12597585552110643
+training,2e12ad0d-16a21ab5.jpg,2e12ad0d,city street / daytime,9,0.07415271706067542
+training,9c259df0-0a36da45.jpg,9c259df0,city street / night,9,0.1979135089661324
+training,7a4a4071-6cd28ffe.jpg,7a4a4071,city street / night,9,0.030917742713275676
+training,2af58da3-c04e01b3.jpg,2af58da3,highway / dawn/dusk,9,0.05144729190108519
+training,9ccd71f3-92393bac.jpg,9ccd71f3,highway / daytime,9,0.07504937211376322
+training,b01e39e0-d115b4da.jpg,b01e39e0,highway / daytime,9,0.011645491761073237
+training,2fcbca14-a0ce7d4a.jpg,2fcbca14,highway / night,9,0.13707097123317383
+training,8cf52734-be934ceb.jpg,8cf52734,highway / night,9,0.050504374958634496
+training,2c6d83c6-ea3c3d75.jpg,2c6d83c6,residential / daytime,9,0.10109634800580032
+training,68611f3d-ddf55361.jpg,68611f3d,residential / daytime,9,0.05666829146510988
+training,614bf472-23b23200.jpg,614bf472,city street / dawn/dusk,9,0.15896714393167347
+training,8f12b06a-57e0b028.jpg,8f12b06a,city street / dawn/dusk,9,0.0445934450814009
+training,500b4d31-2d66e2c7.jpg,500b4d31,city street / daytime,9,0.11334304474127865
+training,2a98dfd3-10e113ee.jpg,2a98dfd3,city street / daytime,9,0.03095123345115508
+training,994376dd-272987fb.jpg,994376dd,city street / night,9,0.11713210669607653
+training,a2b4f504-e2543740.jpg,a2b4f504,city street / night,9,0.012280704934895829
+training,143da8e5-a2f14972.jpg,143da8e5,highway / dawn/dusk,9,0.03829959377749883
+training,79f0e729-577fe873.jpg,79f0e729,highway / daytime,9,0.1020213344245943
+training,82e78a4c-034f7e79.jpg,82e78a4c,highway / daytime,9,0.03948578994254407
+training,2988ffb9-b58d6d1a.jpg,2988ffb9,highway / night,9,0.10071268028367739
+training,64031cc7-7862b439.jpg,64031cc7,highway / night,9,0.012392455735746249
+training,0b35752b-1ebd3944.jpg,0b35752b,residential / daytime,9,0.14405253680019797
+training,a02e533a-50934f69.jpg,a02e533a,residential / daytime,9,0.015920283099133112
+training,a9aeaa19-5ec9b151.jpg,a9aeaa19,city street / dawn/dusk,9,0.12863322048427261
+training,5250cae5-21b5c9c7.jpg,5250cae5,city street / dawn/dusk,9,0.037929348894276654
+training,161386ee-a7326d9c.jpg,161386ee,city street / daytime,9,0.21186102908063234
+training,8cf1ef7b-64398304.jpg,8cf1ef7b,city street / daytime,9,0.04119107919455757
+training,65f4f404-a31cc190.jpg,65f4f404,city street / night,9,0.08261868066828382
+training,b0c6d7c2-892d9d60.jpg,b0c6d7c2,city street / night,9,0.04074950975275701
+training,430d994f-9bcb431a.jpg,430d994f,highway / dawn/dusk,9,0.03765828311275974
+training,8a4fbffe-47866ce9.jpg,8a4fbffe,highway / daytime,9,0.13946100370334072
+training,6830879e-c291b0e5.jpg,6830879e,highway / daytime,9,0.021250167986647927
+training,10c8a79c-88e7c263.jpg,10c8a79c,highway / night,9,0.16729535078003105
+training,01aa2961-e390a466.jpg,01aa2961,highway / night,9,0.054934562564204016
+training,0cfcbb80-015af547.jpg,0cfcbb80,residential / daytime,9,0.10956736569474135
+training,033ae54d-46760e92.jpg,033ae54d,residential / daytime,9,0.043122419056127785
+training,525e514a-c3bc06fb.jpg,525e514a,city street / dawn/dusk,9,0.14219237168014087
+training,66337f4c-6bf6ba69.jpg,66337f4c,city street / dawn/dusk,9,0.016061523388443955
+training,a9c8091c-c67ba906.jpg,a9c8091c,city street / daytime,9,0.10095141110255172
+training,3b146563-f38cccb3.jpg,3b146563,city street / daytime,9,0.046892592465393845
+training,746ed20b-7febafcd.jpg,746ed20b,city street / night,9,0.22946013309255675
+training,453569ca-986bc168.jpg,453569ca,city street / night,9,0.031355925066063474
+training,11513e3d-63279d59.jpg,11513e3d,highway / dawn/dusk,9,0.01566710225562066
+training,208e26b1-9fb36dd4.jpg,208e26b1,highway / daytime,9,0.1644101745020307
+training,57a84356-6646bdb9.jpg,57a84356,highway / daytime,9,0.03724643465149141
+training,25b6de3a-699de156.jpg,25b6de3a,highway / night,9,0.046934216071200435
+training,1ac0178c-d567d290.jpg,1ac0178c,residential / daytime,9,0.16779657135064094
+training,4a592fc2-5695e16a.jpg,4a592fc2,residential / daytime,9,0.04993093400441207
+training,0d2bc446-a829d9a5.jpg,0d2bc446,city street / dawn/dusk,9,0.07998667505571938
+training,38e08499-240a71cd.jpg,38e08499,city street / dawn/dusk,9,0.00994167674801401
+training,0e280165-84b9023a.jpg,0e280165,city street / daytime,9,0.13469019770528912
+training,95783f1d-a5a00a34.jpg,95783f1d,city street / daytime,9,0.05037884715339808
+training,0f08e0e9-79b87900.jpg,0f08e0e9,city street / night,9,0.11205093588560425
+training,79bb5311-1819cfb5.jpg,79bb5311,city street / night,9,0.07468072356897469
+training,2fd09da8-79710b55.jpg,2fd09da8,highway / dawn/dusk,9,0.05210757296424353
+training,806938f0-d5ce4e24.jpg,806938f0,highway / daytime,9,0.09755064482899971
+training,4006cd57-66781d8d.jpg,4006cd57,highway / daytime,9,0.047217567470420656
+training,5cd0b3df-5a97fd98.jpg,5cd0b3df,highway / night,9,0.02156330554246018
+training,6133bdb7-2b6264d9.jpg,6133bdb7,residential / daytime,9,0.08878353306251037
+training,25df72b2-6a6fe32d.jpg,25df72b2,residential / daytime,9,0.010512242840665736
+training,a79fd55c-9c8e3332.jpg,a79fd55c,city street / dawn/dusk,9,0.27981812101402354
+training,1a3f8afb-1a0fb3b3.jpg,1a3f8afb,city street / dawn/dusk,9,0.03159114317709821
+training,0d947257-57a1b059.jpg,0d947257,city street / daytime,9,0.10739396703061176
+training,60a578a9-2721826d.jpg,60a578a9,city street / daytime,9,0.024299982875003012
+training,0ff62277-a4d3e100.jpg,0ff62277,city street / night,9,0.1513104785603993
+training,8aee5862-8b6452a1.jpg,8aee5862,city street / night,9,0.05509635961265639
+training,3b9b1d98-a4b2265d.jpg,3b9b1d98,highway / dawn/dusk,9,0.008388106134253451
+training,3db106ad-7fcce50e.jpg,3db106ad,highway / daytime,9,0.16878323090572842
+training,2dd96c44-235df866.jpg,2dd96c44,highway / daytime,9,0.04761994158531658
+training,905ca4a6-2a9d364f.jpg,905ca4a6,highway / night,9,0.03717256314136081
+training,27ea4793-4022ab8c.jpg,27ea4793,residential / daytime,9,0.09242562522838425
+training,889b5c6e-ca42c701.jpg,889b5c6e,residential / daytime,9,0.01894958421414038
+training,75d30b47-b5f03a3c.jpg,75d30b47,city street / dawn/dusk,9,0.29411829410667756
+training,a4475895-a88dfa65.jpg,a4475895,city street / dawn/dusk,9,0.031659678895786574
+training,889ef2cf-0ad26d85.jpg,889ef2cf,city street / daytime,9,0.09256518018233553
+training,662a04d2-84409ce8.jpg,662a04d2,city street / daytime,9,0.018863599867836173
+training,66d46816-a6f0072d.jpg,66d46816,city street / night,9,0.3227995875815443
+training,8d70383b-d0f7b10d.jpg,8d70383b,city street / night,9,0.035901537513025175
+training,5d9b82e2-054dfbc3.jpg,5d9b82e2,highway / dawn/dusk,9,0.018361844523297696
+training,051aadb7-e953bc4d.jpg,051aadb7,highway / daytime,9,0.10265191210063954
+training,6b7b5007-88e9c2ce.jpg,6b7b5007,highway / daytime,9,0.06921385074652878
+training,239f9f7e-72d0091b.jpg,239f9f7e,highway / night,9,0.02780185854955141
+training,3d317eb1-4a9f2f5c.jpg,3d317eb1,residential / daytime,9,0.10493330166792623
+training,482df546-9fe276d8.jpg,482df546,residential / daytime,9,0.02886249247447925
+training,7eb83c30-ba632426.jpg,7eb83c30,city street / dawn/dusk,9,0.03840407089447946
+training,5d9dee36-52b1a4be.jpg,5d9dee36,city street / daytime,9,0.126087729203713
+training,a12f1d14-1c6a524a.jpg,a12f1d14,city street / daytime,9,0.041779775078125615
+training,918b8100-d0eeb93c.jpg,918b8100,city street / night,9,0.12306757299439651
+training,750ed5c1-7849544e.jpg,750ed5c1,city street / night,9,0.02797982788974507
+training,8c7f4c12-6f4b4729.jpg,8c7f4c12,highway / dawn/dusk,9,0.03404228682102086
+training,2a014c4d-73c8745c.jpg,2a014c4d,highway / daytime,9,0.08753598296758575
+training,0b4225f9-bfb10f88.jpg,0b4225f9,highway / daytime,9,0.03167786276606483
+training,6e7758c2-124cf864.jpg,6e7758c2,highway / night,9,0.01408529059977117
+training,579ed96c-3f253b05.jpg,579ed96c,residential / daytime,9,0.21277498807305492
+training,6aba9b04-08875530.jpg,6aba9b04,residential / daytime,9,0.036097443643795975
+training,4a4ffe3f-37dcadfa.jpg,4a4ffe3f,city street / dawn/dusk,9,0.05560633247031874
+training,8837add6-7b422bf6.jpg,8837add6,city street / daytime,9,0.0975617338588667
+training,35d30d8b-6d902d60.jpg,35d30d8b,city street / daytime,9,0.017199672118265882
+training,4a1c88d9-161fef81.jpg,4a1c88d9,city street / night,9,0.08063996742521799
+training,5050a2ca-9c083e1a.jpg,5050a2ca,city street / night,9,0.023369708487406476
+training,8d669aa7-3638e15b.jpg,8d669aa7,highway / dawn/dusk,9,0.04092482811182178
+training,150a973a-6772fd20.jpg,150a973a,highway / daytime,9,0.07645745253164196
+training,0a800f65-b171d7ac.jpg,0a800f65,highway / daytime,9,0.008247269114616032
+training,1d288c57-918d5ae6.jpg,1d288c57,highway / night,9,0.03778009151704555
+training,0c0f3d8e-44d6a26d.jpg,0c0f3d8e,residential / daytime,9,0.1588991073593945
+training,9da1aebb-2d915e43.jpg,9da1aebb,residential / daytime,9,0.05492963147765957
+training,9bc2e679-3595edfa.jpg,9bc2e679,city street / dawn/dusk,9,0.012253302036874147
+training,58f4b807-a144f0b0.jpg,58f4b807,city street / daytime,9,0.08372870544298129
+training,ac14a783-77254a6d.jpg,ac14a783,city street / daytime,9,0.042486228940979254
+training,33632610-09ebcf30.jpg,33632610,city street / night,9,0.08949358185016981
+training,23522638-d661eb06.jpg,23522638,city street / night,9,0.017216953686631828
+training,151e1bed-93aadbf5.jpg,151e1bed,highway / dawn/dusk,9,0.015407767286103814
+training,4a955cb1-9a948893.jpg,4a955cb1,highway / daytime,9,0.10639881817653195
+training,8e4a88d3-f82585e2.jpg,8e4a88d3,highway / daytime,9,0.07237884701479108
+training,525ebd01-b999ffda.jpg,525ebd01,highway / night,9,0.060148164107358335
+training,22ac9919-f71641d1.jpg,22ac9919,residential / daytime,9,0.18863444609981084
+training,4d0c0875-57b6f5be.jpg,4d0c0875,residential / daytime,9,0.018297735241584862
+training,6ac1b1fd-aead6b83.jpg,6ac1b1fd,city street / dawn/dusk,9,0.07018644559253812
+training,b1a9fe35-e87e16c5.jpg,b1a9fe35,city street / daytime,9,0.2168954603851807
+training,79af1561-38424997.jpg,79af1561,city street / daytime,9,0.037111849786786395
+training,62443f8e-295f07a3.jpg,62443f8e,city street / night,9,0.41559001374145865
+training,1730bba6-14ebc955.jpg,1730bba6,city street / night,9,0.01750802004451563
+training,75e31754-d3cfad98.jpg,75e31754,highway / dawn/dusk,9,0.055300743351569
+training,168a2c99-c74274d0.jpg,168a2c99,highway / daytime,9,0.08305652699222635
+training,9a6e54ef-9c9067fa.jpg,9a6e54ef,highway / daytime,9,0.028059541673735797
+training,acba56c2-212ae1c6.jpg,acba56c2,highway / night,9,0.022706183227676924
+training,022da1b8-ab52d480.jpg,022da1b8,residential / daytime,9,0.19562036375897873
+training,3a6c8132-db2798fa.jpg,3a6c8132,residential / daytime,9,0.013049990968751557
+training,ac7c5810-cabd5945.jpg,ac7c5810,city street / dawn/dusk,9,0.044610540554563705
+training,0e48b61d-831f1846.jpg,0e48b61d,city street / daytime,9,0.12275246945643503
+training,a64a2875-9159bbd0.jpg,a64a2875,city street / daytime,9,0.06070360148439595
+training,a5f49541-a4da9df0.jpg,a5f49541,city street / night,9,0.10595535979175509
+training,489d6d40-6a7d2376.jpg,489d6d40,city street / night,9,0.055696443895379165
+training,14bdf1b4-de55061c.jpg,14bdf1b4,highway / daytime,9,0.11868884793440274
+training,1dcbf95d-e384c4ed.jpg,1dcbf95d,highway / daytime,9,0.038245131505975374
+training,56238ddd-d35f5a4b.jpg,56238ddd,highway / night,9,0.047596108702297586
+training,57c53979-87449bb5.jpg,57c53979,residential / daytime,9,0.17013133263786526
+training,1cc77c32-f18a71c4.jpg,1cc77c32,residential / daytime,9,0.023350765333336052
+training,1212a7d8-dd81185b.jpg,1212a7d8,city street / dawn/dusk,9,0.015459057585397687
+training,0c50b9d0-7159e7d7.jpg,0c50b9d0,city street / daytime,9,0.22365546806301706
+training,35960c67-8bfad248.jpg,35960c67,city street / daytime,9,0.040748235771899656
+training,57e60ba3-5a6a63a8.jpg,57e60ba3,city street / night,9,0.4173710408450681
+training,87e5565e-84db40c9.jpg,87e5565e,city street / night,9,0.009063708186853273
+training,4363f749-a7043ded.jpg,4363f749,highway / daytime,9,0.1428921698471274
+training,a39c56b0-26aef6a5.jpg,a39c56b0,highway / daytime,9,0.024116180499265862
+training,30c92c79-7610bd92.jpg,30c92c79,highway / night,9,0.01565293679118223
+training,2a54b3d9-4f3729c7.jpg,2a54b3d9,residential / daytime,9,0.09211600049597532
+training,73084cf8-1f870867.jpg,73084cf8,residential / daytime,9,0.019649128132799995
+training,4c758b61-dca297c8.jpg,4c758b61,city street / daytime,9,0.1870758697891791
+training,a1140112-1ab46c09.jpg,a1140112,city street / daytime,9,0.013996562812506599
+training,4c7d19d4-b91e6ea2.jpg,4c7d19d4,city street / night,9,0.10202675920614043
+training,1b0131b0-786edb07.jpg,1b0131b0,city street / night,9,0.06239122568960139
+training,7f256885-9eafcd92.jpg,7f256885,highway / daytime,9,0.12620901202730078
+training,1bf4bbc2-0f1f4a3b.jpg,1bf4bbc2,highway / daytime,9,0.03885893339540873
+training,07418c4e-954f0046.jpg,07418c4e,highway / night,9,0.008349597825524828
+training,13641cf0-1d18ac5e.jpg,13641cf0,residential / daytime,9,0.3917839104328959
+training,4524d988-7f903d26.jpg,4524d988,residential / daytime,9,0.06509459399746464
+training,09cf9690-a8ecf92e.jpg,09cf9690,city street / daytime,9,0.07609005468203203
+training,881a4fa1-b1903240.jpg,881a4fa1,city street / daytime,9,0.041595778339251384
+training,57cb7bb1-4a321ac8.jpg,57cb7bb1,city street / night,9,0.2618207118081997
+training,7a36bb02-28cab4c2.jpg,7a36bb02,city street / night,9,0.022280242968760425
+training,1c22af9e-47800ae3.jpg,1c22af9e,highway / daytime,9,0.15835955179283134
+training,62433c1c-d8ae0dd9.jpg,62433c1c,highway / daytime,9,0.04393893849426106
+training,a0dca814-a3effebc.jpg,a0dca814,highway / night,9,0.010718073876986164
+training,910c7ab1-fd4fbdd2.jpg,910c7ab1,residential / daytime,9,0.09411778599474324
+training,4df09649-71399612.jpg,4df09649,residential / daytime,9,0.06117179058596662
+training,8ad2994f-d2ee70c1.jpg,8ad2994f,city street / daytime,9,0.17945414262145107
+training,b1937cf3-186eb8c4.jpg,b1937cf3,city street / night,9,0.20516964859040368
+training,6a8cbdd4-c470042e.jpg,6a8cbdd4,city street / night,9,0.0510150631502524
+training,58e60c7e-a4dde9c0.jpg,58e60c7e,highway / daytime,9,0.0794932974743704
+training,568edf27-56604a8c.jpg,568edf27,highway / daytime,9,0.009547851829715999
+training,128f37e9-ad6c75d3.jpg,128f37e9,highway / night,9,0.020783277666662145
+training,0dca3d7c-931b1cb4.jpg,0dca3d7c,residential / daytime,9,0.07607588869891058
+training,b1415b53-2635aac5.jpg,b1415b53,residential / daytime,9,0.04300142020529453
+training,18368c9a-7f3ef9a4.jpg,18368c9a,city street / daytime,9,0.4016156399175858
+training,8b813bab-01e6cb3b.jpg,8b813bab,city street / daytime,9,0.014337564615655374
+training,45e49be7-f426b2a9.jpg,45e49be7,city street / night,9,0.198593816524703
+training,56cdb439-a48e50c3.jpg,56cdb439,city street / night,9,0.016071059526869293
+training,a110e9ed-932eb4c4.jpg,a110e9ed,highway / daytime,9,0.09527953570421673
+training,82f55d27-6468eef7.jpg,82f55d27,highway / daytime,9,0.06070352537659153
+training,6665a006-d0380d60.jpg,6665a006,highway / night,9,0.013214345813382654
+training,8a949c01-99047919.jpg,8a949c01,residential / daytime,9,0.13249726585180052
+training,48b39087-6b7f88c3.jpg,48b39087,residential / daytime,9,0.01576111030091144
+training,0e8c2d15-a9c15545.jpg,0e8c2d15,city street / daytime,9,0.17954691708724999
+training,8fc4b3e0-3613484b.jpg,8fc4b3e0,city street / daytime,9,0.05369596835535454
+training,485d42ab-eb89dc53.jpg,485d42ab,city street / night,9,0.11062000244998131
+training,aed200fd-fab8b267.jpg,aed200fd,city street / night,9,0.025675936904108226
+training,893c1b9f-ede0fd94.jpg,893c1b9f,highway / daytime,9,0.17199528446390241
+training,07ea0f81-a6e62756.jpg,07ea0f81,highway / daytime,9,0.04993223109861697
+training,280aa239-b6133655.jpg,280aa239,highway / night,9,0.056214785519433874
+training,19eb4414-de67930b.jpg,19eb4414,residential / daytime,9,0.07846006062276044
+training,8f3f91f0-87bd69b7.jpg,8f3f91f0,residential / daytime,9,0.02154339686222233
+training,00225f53-4200bde2.jpg,00225f53,city street / daytime,9,0.12567536002502855
+training,aeea6418-f9a2679c.jpg,aeea6418,city street / daytime,9,0.05198117317145264
+training,025022b5-e92fb84b.jpg,025022b5,city street / night,9,0.1049728909486185
+training,8e724539-b4923bcf.jpg,8e724539,city street / night,9,0.017757675364306533
+training,a44648e1-60bb8f48.jpg,a44648e1,highway / daytime,9,0.091001791072095
+training,661281ca-d55c914e.jpg,661281ca,highway / daytime,9,0.06334176365433601
+training,4de2a637-4c6ad7a7.jpg,4de2a637,highway / night,9,0.008956154243989737
+training,3b98cd83-654372c2.jpg,3b98cd83,residential / daytime,9,0.13169724070900923
+training,6162f3fc-0ec3effc.jpg,6162f3fc,residential / daytime,9,0.0327047978173473
+training,0d5b19b3-fd1646ea.jpg,0d5b19b3,city street / daytime,9,0.1338186552187668
+training,2be70cc7-6a882451.jpg,2be70cc7,city street / daytime,9,0.039974785954558216
+training,27e8cc5a-99a1c069.jpg,27e8cc5a,city street / night,9,0.08989351627640793
+training,5f9b9613-150b0e32.jpg,5f9b9613,city street / night,9,0.03775179769941666
+training,194058b0-ac0616a6.jpg,194058b0,highway / daytime,9,0.19267408198694164
+training,7925ee46-0c6d18f4.jpg,7925ee46,highway / daytime,9,0.019995646195542147
+training,60ec4b9d-ca090ddb.jpg,60ec4b9d,highway / night,9,0.06503832366179474
+training,3c610203-1e201134.jpg,3c610203,residential / daytime,9,0.1512288820080646
+training,71cbab29-cf5a565e.jpg,71cbab29,residential / daytime,9,0.04499043176142828
+training,965001f9-c22ecd1b.jpg,965001f9,city street / daytime,9,0.0960107103412908
+training,572d01f8-9325a0ce.jpg,572d01f8,city street / daytime,9,0.04395043224024478
+training,8325e799-bb0b7712.jpg,8325e799,city street / night,9,0.11852046289626522
+training,a2c68a13-7b44405c.jpg,a2c68a13,city street / night,9,0.036129719278941395
+training,6ddaea19-269f0a05.jpg,6ddaea19,highway / daytime,9,0.1693061936134309
+training,4ec1bd82-1b51a6b7.jpg,4ec1bd82,highway / daytime,9,0.027369068567703107
+training,69adb03a-2086a651.jpg,69adb03a,highway / night,9,0.03350334670133113
+training,59cde7c7-7f5e4b86.jpg,59cde7c7,residential / daytime,9,0.09143432508552818
+training,a8e536bd-79c19e47.jpg,a8e536bd,residential / daytime,9,0.027145988077347232
+training,6c03a466-c7ce551f.jpg,6c03a466,city street / daytime,9,0.13224480678428613
+training,6e3854b3-4a282f8b.jpg,6e3854b3,city street / daytime,9,0.044375712776652
+training,1849005d-7c03e737.jpg,1849005d,city street / night,9,0.11656190069619651
+training,b104ea50-c763daf0.jpg,b104ea50,city street / night,9,0.0340209328937868
+training,9349d497-95fd868b.jpg,9349d497,highway / daytime,9,0.1574707677325647
+training,01bc8687-63878241.jpg,01bc8687,highway / daytime,9,0.02457977035855264
+training,0b911643-f1e8be8a.jpg,0b911643,highway / night,9,0.0227642630711263
+training,91cae03b-9917e133.jpg,91cae03b,residential / daytime,9,0.05714110858899587
+training,073dc97d-7a3e1436.jpg,073dc97d,city street / daytime,9,0.09812542936870466
+training,662ae5ef-af9e5da9.jpg,662ae5ef,city street / daytime,9,0.05545054303229748
+training,532a3238-e69e1928.jpg,532a3238,city street / night,9,0.19354587580087312
+training,af6bc565-2cbd6b1f.jpg,af6bc565,city street / night,9,0.05098747834637851
+training,2e3e1281-8ba88bd9.jpg,2e3e1281,highway / daytime,9,0.09348253737960156
+training,88dbf01a-b1c774a4.jpg,88dbf01a,highway / daytime,9,0.06403040972573494
+training,466dcc6e-4104e6c3.jpg,466dcc6e,highway / night,9,0.014149825772820588
+training,8371d9bc-ee1f3935.jpg,8371d9bc,residential / daytime,9,0.04610406210614191
+training,4a021d46-a75662a3.jpg,4a021d46,city street / daytime,9,0.09218518046104573
+training,3e6f167b-665226d8.jpg,3e6f167b,city street / daytime,9,0.04495599256838083
+training,975ecd45-759420cb.jpg,975ecd45,city street / night,9,0.43956737303012633
+training,99f8b03f-90de8926.jpg,99f8b03f,city street / night,9,0.024386473269527947
+training,06ab90be-453ee4a0.jpg,06ab90be,highway / daytime,9,0.10948685769955974
+training,350212c5-f7f2096c.jpg,350212c5,highway / daytime,9,0.07385633524612446
+training,8727af13-4f094597.jpg,8727af13,highway / night,9,0.024298920634125115
+training,8f06ace8-f77f1bc4.jpg,8f06ace8,residential / daytime,9,0.017066808488647573
+training,70f3d2cf-50ba4b97.jpg,70f3d2cf,city street / daytime,9,0.14113762305412753
+training,34e988be-7fce436d.jpg,34e988be,city street / daytime,9,0.02857682333111492
+training,a0c569fe-a9741696.jpg,a0c569fe,city street / night,9,0.10660069838121099
+training,5fe327ae-47fe1b74.jpg,5fe327ae,city street / night,9,0.027034591972126033
+training,39cb3808-71e2a508.jpg,39cb3808,highway / daytime,9,0.08081913124030171
+training,8dd64983-04ef33a4.jpg,8dd64983,highway / daytime,9,0.05901177365761374
+training,9b530f44-2b74657a.jpg,9b530f44,highway / night,9,0.049630668850935075
+training,4f3f9efb-6e508b89.jpg,4f3f9efb,residential / daytime,9,0.05879728744277749
+training,21609974-001c4260.jpg,21609974,city street / daytime,9,0.08810729821754221
+training,14d7f440-023142b7.jpg,14d7f440,city street / daytime,9,0.06140751024349662
+training,0dcd165f-81255c47.jpg,0dcd165f,city street / night,9,0.138870605466163
+training,1b5bb8ed-ddd33124.jpg,1b5bb8ed,city street / night,9,0.013640344731028889
+training,2bf39287-acea0d62.jpg,2bf39287,highway / daytime,9,0.08029151088192789
+training,5e74e9e4-8329bdf9.jpg,5e74e9e4,highway / daytime,9,0.01699496262042363
+training,a6afca87-c4092388.jpg,a6afca87,highway / night,9,0.03525646317859506
+training,ab361ee3-8169f919.jpg,ab361ee3,residential / daytime,9,0.05222069079941109
+training,87b2227d-b195407a.jpg,87b2227d,city street / daytime,9,0.2212368789258855
+training,7836253d-85d18303.jpg,7836253d,city street / daytime,9,0.03369658132589067
+training,3f24a21e-53ff6a01.jpg,3f24a21e,city street / night,9,0.11766063302984701
+training,4e66a482-09da169d.jpg,4e66a482,city street / night,9,0.012715804140583218
+training,3144b325-c1f560ec.jpg,3144b325,highway / daytime,9,0.0751079279752966
+training,72785640-54227308.jpg,72785640,highway / daytime,9,0.027765838390491113
+training,24e0b338-d813ae68.jpg,24e0b338,highway / night,9,0.011705204438039277
+training,18b57f39-4f41ecba.jpg,18b57f39,residential / daytime,9,0.024820997004282565
+training,4e15edbf-c434f60e.jpg,4e15edbf,city street / daytime,9,0.08170735208101412
+training,a4d9504b-2b4d4093.jpg,a4d9504b,city street / daytime,9,0.06828512997978281
+training,8309180a-d573d2f1.jpg,8309180a,city street / night,9,0.09470935048579605
+training,0cb98c04-4b4c989e.jpg,0cb98c04,city street / night,9,0.05105889039064871
+training,24179c38-b8325990.jpg,24179c38,highway / daytime,9,0.14159842198741787
+training,5421c2eb-a88e5254.jpg,5421c2eb,highway / daytime,9,0.0324651423848042
+training,a98a050a-ce85721c.jpg,a98a050a,highway / night,9,0.015454777607739842
+training,670814f1-3ec85131.jpg,670814f1,residential / daytime,9,0.015926622304027523
+training,a3e8ca14-4af4e43e.jpg,a3e8ca14,city street / daytime,9,0.1444953720671426
+training,08b02c82-e4123d8d.jpg,08b02c82,city street / daytime,9,0.015044178256841149
+training,39738e7c-7092b63e.jpg,39738e7c,city street / night,9,0.11472454449125455
+training,3cdbef52-89664f08.jpg,3cdbef52,city street / night,9,0.03214021109848354
+training,70da5af9-03ceaa7a.jpg,70da5af9,highway / daytime,9,0.09823419695959885
+training,6ba5f3cb-12e97c29.jpg,6ba5f3cb,highway / daytime,9,0.017817378166232942
+training,604b30b4-6e0e4bc4.jpg,604b30b4,highway / night,9,0.04613345865874623
+training,79f5b2e9-bb644534.jpg,79f5b2e9,city street / daytime,9,0.19980090320620633
+training,9f3b4bb1-871601c9.jpg,9f3b4bb1,city street / daytime,9,0.05325280796432619
+training,0e939805-b2355831.jpg,0e939805,city street / night,9,0.10509878969651636
+training,841a4d33-2274b0af.jpg,841a4d33,city street / night,9,0.029433012793851854
+training,9e85ed5c-2d9c1741.jpg,9e85ed5c,highway / daytime,9,0.14664834095711787
+training,9ae6e52f-ebf552e5.jpg,9ae6e52f,highway / daytime,9,0.011865218193364894
+training,874c666b-51da2483.jpg,874c666b,highway / night,9,0.05671077497458001
+training,00c12bd0-bb46e479.jpg,00c12bd0,city street / daytime,9,0.116015465677138
+training,677c16e9-258413c5.jpg,677c16e9,city street / daytime,9,0.04507422127455123
+training,49a2200b-0d19cb0c.jpg,49a2200b,city street / night,9,0.07846874437141091
+training,33af9f8a-95ded9ab.jpg,33af9f8a,city street / night,9,0.04473224052510705
+training,6b9c7070-5bdcde63.jpg,6b9c7070,highway / daytime,9,0.14280387504835082
+training,0ab5e3f4-f18c2028.jpg,0ab5e3f4,highway / daytime,9,0.055858876085086336
+training,86c26dfb-fecc338f.jpg,86c26dfb,highway / night,9,0.055012566915273925
+training,836e9e5b-093dac45.jpg,836e9e5b,city street / daytime,9,0.13954126955958557
+training,a3f23cd7-36e554a9.jpg,a3f23cd7,city street / daytime,9,0.01422440309102926
+training,a2319601-c5ec1f7a.jpg,a2319601,city street / night,9,0.21092329082730055
+training,5a707cae-0e32f08e.jpg,5a707cae,city street / night,9,0.0688083327913527
+training,17c6e3c7-1ca1803d.jpg,17c6e3c7,highway / daytime,9,0.12603933098917078
+training,56188d0a-e6e63c48.jpg,56188d0a,highway / daytime,9,0.03207538205834083
+training,5b49ed76-6065810d.jpg,5b49ed76,highway / night,9,0.011057902723086478
+training,75ae7100-4e5b91c9.jpg,75ae7100,city street / daytime,9,0.17160063933056913
+training,a822c459-40b89de7.jpg,a822c459,city street / daytime,9,0.054094129705040656
+training,4a27deb1-35f57f31.jpg,4a27deb1,city street / night,9,0.3152282099871132
+training,91950405-01b6f281.jpg,91950405,city street / night,9,0.04840524200561952
+training,aa88fa0c-ca70bfe1.jpg,aa88fa0c,highway / daytime,9,0.14863942854528286
+training,209f828f-97b77405.jpg,209f828f,highway / daytime,9,0.053769117471567825
+training,769f2be1-9e7fd2e7.jpg,769f2be1,highway / night,9,0.04785094670135056
+training,45e8120d-4bfe8531.jpg,45e8120d,city street / daytime,9,0.21074478481902598
+training,21f2ef7f-941510cb.jpg,21f2ef7f,city street / daytime,9,0.023186613359386155
+training,834a9ebc-d9bec6a6.jpg,834a9ebc,city street / night,9,0.4030206303316561
+training,9d62e33f-c8da1404.jpg,9d62e33f,city street / night,9,0.025635830159252204
+training,62ce1fd4-bd22f535.jpg,62ce1fd4,highway / daytime,9,0.049023991172052354
+training,51871623-6e9f07e9.jpg,51871623,highway / night,9,0.056318990395604125
+training,0a1fca63-8fb09c39.jpg,0a1fca63,city street / daytime,9,0.15401853985975525
+training,a3f2a0ac-99be5616.jpg,a3f2a0ac,city street / daytime,9,0.01076368468200241
+training,72ab637b-0099c076.jpg,72ab637b,city street / night,9,0.009999329483392763
+training,67901492-13596e7b.jpg,67901492,highway / daytime,9,0.1277105599729873
+training,9573ac6b-824a4db4.jpg,9573ac6b,highway / daytime,9,0.05860596259561568
+training,66541365-5d056a78.jpg,66541365,highway / night,9,0.06353697517681459
+training,665f3ba3-7bc7c3ea.jpg,665f3ba3,city street / daytime,9,0.14243687213760928
+training,063b9c10-308a37ed.jpg,063b9c10,city street / daytime,9,0.01785000311284736
+training,5eccc35e-0405cae3.jpg,5eccc35e,city street / night,9,0.22910041749435203
+training,776fe06b-1b5b39ac.jpg,776fe06b,city street / night,9,0.07137258199222159
+training,03d2cdb0-54dbfe5c.jpg,03d2cdb0,highway / daytime,9,0.3525241403767522
+training,4d4a590b-4332c5ab.jpg,4d4a590b,highway / daytime,9,0.01989585099089579
+training,4331550a-9e23e129.jpg,4331550a,highway / night,9,0.05634858570672838
+training,131b0945-138fa77c.jpg,131b0945,city street / daytime,9,0.39655857783692655
+training,29feb9ac-70ab4833.jpg,29feb9ac,city street / daytime,9,0.03203258374783586
+training,494ccbdd-06b1160e.jpg,494ccbdd,city street / night,9,0.19159558739171395
+training,9fc137cd-7781b316.jpg,9fc137cd,city street / night,9,0.028110516560429948
+training,107ae30b-068e06bd.jpg,107ae30b,highway / daytime,9,0.18090820963975066
+training,9869c466-f2f9c184.jpg,9869c466,highway / daytime,9,0.018822400769545323
+training,39964421-47b5e1db.jpg,39964421,highway / night,9,0.009372106448372008
+training,8432e615-a46d75b0.jpg,8432e615,city street / daytime,9,0.28423477859782276
+training,8906e156-e2ed8a98.jpg,8906e156,city street / daytime,9,0.02050186491381358
+training,69703cb9-a839d556.jpg,69703cb9,city street / dawn/dusk,1,0.1400233783743012
+training,a2b2605f-482ffda0.jpg,a2b2605f,city street / dawn/dusk,1,0.021491234304017483
+training,722d5a2e-8625124d.jpg,722d5a2e,city street / daytime,1,0.20587614235167806
+training,60ae1f84-7f7febe6.jpg,60ae1f84,city street / daytime,1,0.05510100059453371
+training,3e498656-b97bf318.jpg,3e498656,city street / night,1,0.08675023726275571
+training,39eb7a29-4673ce93.jpg,39eb7a29,city street / night,1,0.046829366690985356
+training,9c59583c-b467ba42.jpg,9c59583c,city street / undefined,1,0.08442432189131632
+training,7aca5bc0-23859d6f.jpg,7aca5bc0,city street / undefined,1,0.05110948443587205
+training,672a571a-25c238cb.jpg,672a571a,highway / dawn/dusk,1,0.10699546586852725
+training,aeaadb1c-9b45f2e2.jpg,aeaadb1c,highway / dawn/dusk,1,0.024914706855388137
+training,9192185e-6cedb545.jpg,9192185e,highway / daytime,1,0.07613264928820988
+training,9c32697f-68178d54.jpg,9c32697f,highway / daytime,1,0.0170670661324913
+training,932f09ad-1eff038a.jpg,932f09ad,highway / night,1,0.09099386569863219
+training,928420f1-bc079c33.jpg,928420f1,highway / night,1,0.05940085361049643
+training,ab82af06-265491cb.jpg,ab82af06,highway / undefined,1,0.023090949763908197
+training,72871fd6-4f5b0ef0.jpg,72871fd6,residential / dawn/dusk,1,0.08594530130045418
+training,6a244000-35192ce0.jpg,6a244000,residential / dawn/dusk,1,0.018593714216207386
+training,8e720571-e291e830.jpg,8e720571,residential / daytime,1,0.09178704052998324
+training,3fa77b6e-a133cf30.jpg,3fa77b6e,residential / daytime,1,0.030676396226357035
+training,49e4aa79-c1bdc545.jpg,49e4aa79,residential / night,1,0.09203491312991616
+training,129833be-f2be8e39.jpg,129833be,residential / night,1,0.06028318177008764
+training,58262849-aa0740e2.jpg,58262849,residential / undefined,1,0.07035737994412426
+training,4ead46a0-e03102ac.jpg,4ead46a0,city street / dawn/dusk,1,0.09606462473902978
+training,78f5ea10-3b438287.jpg,78f5ea10,city street / dawn/dusk,1,0.04654112380225661
+training,77855169-def86a6e.jpg,77855169,city street / daytime,1,0.20486205538558003
+training,7eafa8e5-5f32d6ee.jpg,7eafa8e5,city street / daytime,1,0.05605091441197498
+training,7d596ea9-e17c1b84.jpg,7d596ea9,city street / night,1,0.19107987481530944
+training,461e450f-8def9f7e.jpg,461e450f,city street / night,1,0.019192593214613408
+training,9d7388ef-a7b21ebf.jpg,9d7388ef,city street / undefined,1,0.027483212858195473
+training,66d06446-e45f9e25.jpg,66d06446,highway / dawn/dusk,1,0.08535725630607259
+training,37c6f422-94227171.jpg,37c6f422,highway / dawn/dusk,1,0.03094338527202854
+training,24f6fc60-a5adc1e0.jpg,24f6fc60,highway / daytime,1,0.12359411287848471
+training,43126e0d-cce96832.jpg,43126e0d,highway / daytime,1,0.012682591175383817
+training,9f87db6e-ce3ee3ff.jpg,9f87db6e,highway / night,1,0.1381805904662379
+training,7cb86f99-b9a31445.jpg,7cb86f99,highway / night,1,0.00974896574827998
+training,0256f56a-35c8e2fe.jpg,0256f56a,highway / undefined,1,0.03406925141895495
+training,65e22c1f-df216499.jpg,65e22c1f,residential / dawn/dusk,1,0.08553285420455697
+training,3187900a-92347068.jpg,3187900a,residential / dawn/dusk,1,0.026717356101332086
+training,3ef5b726-ab10bec4.jpg,3ef5b726,residential / daytime,1,0.12040162200160665
+training,838ed237-8e1d6a14.jpg,838ed237,residential / daytime,1,0.013839023253350293
+training,718c55f5-28c4cb4c.jpg,718c55f5,residential / night,1,0.10321250397005419
+training,0679098c-e06aecae.jpg,0679098c,residential / night,1,0.02037961074219706
+training,2cf04965-a6c5f3ea.jpg,2cf04965,residential / undefined,1,0.056414086725067585
+training,1d77f306-06420a8f.jpg,1d77f306,city street / dawn/dusk,1,0.08814523494700528
+training,8dcf546a-9ee34066.jpg,8dcf546a,city street / dawn/dusk,1,0.02460252498408998
+training,8f8969a5-c377e461.jpg,8f8969a5,city street / daytime,1,0.1568186321778084
+training,3f6c60ae-57508591.jpg,3f6c60ae,city street / daytime,1,0.038787107151550385
+training,6d58f563-b8378dbc.jpg,6d58f563,city street / night,1,0.34834447628915166
+training,b1037b5b-1d3be4f5.jpg,b1037b5b,city street / night,1,0.0495003121041378
+training,ad9f7908-42ec36fe.jpg,ad9f7908,highway / dawn/dusk,1,0.0975759286012958
+training,39d86fbf-c02b93b4.jpg,39d86fbf,highway / dawn/dusk,1,0.041545397429539666
+training,5fe6182b-629d89b6.jpg,5fe6182b,highway / daytime,1,0.26802755322226063
+training,94217757-cf20a281.jpg,94217757,highway / daytime,1,0.030294816683846943
+training,846f71b9-eda0c389.jpg,846f71b9,highway / night,1,0.09246006489427579
+training,00d15d58-9197cde5.jpg,00d15d58,highway / night,1,0.05655461201505751
+training,28c713e1-f968c3c7.jpg,28c713e1,highway / undefined,1,0.018815448240447452
+training,7962678c-0f256e7d.jpg,7962678c,residential / dawn/dusk,1,0.09793343587907694
+training,0793f9bb-6d2220bb.jpg,0793f9bb,residential / dawn/dusk,1,0.04403328759525356
+training,8f9841ea-9aef81ac.jpg,8f9841ea,residential / daytime,1,0.18857471511353024
+training,60994578-e50da2c4.jpg,60994578,residential / daytime,1,0.039036377866400025
+training,0b8d1c37-f2105bb2.jpg,0b8d1c37,residential / night,1,0.08724471009545376
+training,4cdc5320-e289bc5c.jpg,4cdc5320,residential / night,1,0.04366033891176994
+training,8689c2d9-4e879240.jpg,8689c2d9,city street / dawn/dusk,1,0.21707565610771754
+training,51046fc1-f4f5bb98.jpg,51046fc1,city street / dawn/dusk,1,0.01756306623135099
+training,763550b7-a8fe4837.jpg,763550b7,city street / daytime,1,0.08463388910682673
+training,137a0efc-93435d06.jpg,137a0efc,city street / daytime,1,0.033572368988486846
+training,8ad6b8d6-c3c450de.jpg,8ad6b8d6,city street / night,1,0.07574286179860291
+training,9fc3ff9d-aef2d3be.jpg,9fc3ff9d,city street / night,1,0.03006625600233049
+training,7f496767-033368b8.jpg,7f496767,highway / dawn/dusk,1,0.11502004299508066
+training,5e1e5afc-9d713b43.jpg,5e1e5afc,highway / dawn/dusk,1,0.013645227692275004
+training,390321b6-6626cb9e.jpg,390321b6,highway / daytime,1,0.08778672253427945
+training,0a0379a5-3870b241.jpg,0a0379a5,highway / daytime,1,0.015984700933267655
+training,0cf9d4de-78eaad14.jpg,0cf9d4de,highway / night,1,0.13547583277990985
+training,896b4e9f-7f21e3a7.jpg,896b4e9f,highway / night,1,0.008858830442782272
+training,53b7efe2-048960a0.jpg,53b7efe2,residential / dawn/dusk,1,0.11107071172361017
+training,4c20d417-11283b6d.jpg,4c20d417,residential / dawn/dusk,1,0.05154019084433146
+training,5de4c788-84dbc745.jpg,5de4c788,residential / daytime,1,0.08908262102380787
+training,1ca4cd3f-12ab88b7.jpg,1ca4cd3f,residential / daytime,1,0.03793977236525529
+training,1c71bc03-a6290c25.jpg,1c71bc03,residential / night,1,0.1666768119364725
+training,a7ecf098-6628a2c7.jpg,a7ecf098,residential / night,1,0.011112063149189616
+training,3c90ec71-edb4d611.jpg,3c90ec71,city street / dawn/dusk,1,0.08879995214730327
+training,79b8819b-69359edd.jpg,79b8819b,city street / dawn/dusk,1,0.030218805249028268
+training,70e00c27-497c8033.jpg,70e00c27,city street / daytime,1,0.31659337033360535
+training,a19ed07f-27f4925e.jpg,a19ed07f,city street / daytime,1,0.03846904653101846
+training,2dac651d-ae522dc2.jpg,2dac651d,city street / night,1,0.11506377405163082
+training,47fd0051-633fe790.jpg,47fd0051,city street / night,1,0.04011154542143944
+training,78506740-7753d38d.jpg,78506740,highway / dawn/dusk,1,0.12186767181536286
+training,4844b08d-8d9e230c.jpg,4844b08d,highway / dawn/dusk,1,0.008582826357415854
+training,771fbb7a-bd044abe.jpg,771fbb7a,highway / daytime,1,0.20837190958991453
+training,99f9267f-89507c52.jpg,99f9267f,highway / daytime,1,0.008184206609765382
+training,548645a1-28732887.jpg,548645a1,highway / night,1,0.12431670821485344
+training,55fd2725-b083b3f8.jpg,55fd2725,highway / night,1,0.0526687948034312
+training,623db460-56cc3842.jpg,623db460,residential / dawn/dusk,1,0.18449982174760776
+training,9df3d257-91d3a462.jpg,9df3d257,residential / dawn/dusk,1,0.008501558572555959
+training,925b0130-fd148eb1.jpg,925b0130,residential / daytime,1,0.1534399318243116
+training,15fd9008-70488ece.jpg,15fd9008,residential / daytime,1,0.016325209747812895
+training,0b652e29-01ae617c.jpg,0b652e29,residential / night,1,0.09689927966801534
+training,524c80fc-e580408f.jpg,524c80fc,residential / night,1,0.015343548528669359
+training,951e0c06-1a6ea430.jpg,951e0c06,city street / dawn/dusk,1,0.16842153439879431
+training,0a9d03d6-02ea8201.jpg,0a9d03d6,city street / dawn/dusk,1,0.015722028157073912
+training,19b38db9-aaabfd94.jpg,19b38db9,city street / daytime,1,0.10121413658939245
+training,06d501fd-31889467.jpg,06d501fd,city street / daytime,1,0.05645504906787394
+training,1b709695-29e0e1c2.jpg,1b709695,city street / night,1,0.08552783977056357
+training,9f03b9b1-7e38375e.jpg,9f03b9b1,city street / night,1,0.03187092708382048
+training,240e19da-5b6f0696.jpg,240e19da,highway / dawn/dusk,1,0.10569404063288151
+training,91c64dc4-cf902cfa.jpg,91c64dc4,highway / dawn/dusk,1,0.016165154035604735
+training,3b5c97eb-9d985c5f.jpg,3b5c97eb,highway / daytime,1,0.24519921402707331
+training,11a93b51-496acae5.jpg,11a93b51,highway / daytime,1,0.042636788684460004
+training,57baa689-37205adc.jpg,57baa689,highway / night,1,0.07662663071583553
+training,a883e4cf-0ad9a08e.jpg,a883e4cf,highway / night,1,0.010248051033188725
+training,23827978-c5b24754.jpg,23827978,residential / dawn/dusk,1,0.24242699781548974
+training,1c9ca565-f26e93c0.jpg,1c9ca565,residential / dawn/dusk,1,0.013825173382134202
+training,399974c0-3628dd3b.jpg,399974c0,residential / daytime,1,0.11498378685712415
+training,a10eb23f-9409a53e.jpg,a10eb23f,residential / daytime,1,0.028068029511611643
+training,8767263c-2bc6c55d.jpg,8767263c,residential / night,1,0.20941345977926473
+training,2d26fd71-9b77c46d.jpg,2d26fd71,residential / night,1,0.053150955845743836
+training,a9000110-abf53858.jpg,a9000110,city street / dawn/dusk,1,0.08923083469730753
+training,626dafea-8feade20.jpg,626dafea,city street / dawn/dusk,1,0.07194079043585526
+training,47e0d7e0-2766582e.jpg,47e0d7e0,city street / daytime,1,0.17394294423074344
+training,97d63751-e46125d7.jpg,97d63751,city street / daytime,1,0.023650121399230437
+training,90c02206-9c7ec816.jpg,90c02206,city street / night,1,0.07604176551435891
+training,06b5f7e9-f3b3df2c.jpg,06b5f7e9,city street / night,1,0.021300385432066
+training,9afd7f8d-740dfb00.jpg,9afd7f8d,highway / dawn/dusk,1,0.1118286453046694
+training,26ed798f-29b663c7.jpg,26ed798f,highway / dawn/dusk,1,0.06523588529049046
+training,7eca133d-58810265.jpg,7eca133d,highway / daytime,1,0.21822942643285387
+training,9904ee9b-0b45379e.jpg,9904ee9b,highway / daytime,1,0.03253906925756755
+training,05391f8a-f5bcb964.jpg,05391f8a,highway / night,1,0.08063719053327757
+training,09e2ff07-1eac3342.jpg,09e2ff07,highway / night,1,0.06058641250909686
+training,9dbd32ed-75954bfb.jpg,9dbd32ed,residential / dawn/dusk,1,0.17375353001302302
+training,1d31658e-a8cfe93f.jpg,1d31658e,residential / dawn/dusk,1,0.01097477198342906
+training,736adb96-2aea7d0a.jpg,736adb96,residential / daytime,1,0.10231506179548988
+training,6e631f87-7d308e09.jpg,6e631f87,residential / daytime,1,0.016013384160345007
+training,a94953f9-23b3e340.jpg,a94953f9,residential / night,1,0.1035014405880814
+training,6e7b4826-7f002c7c.jpg,6e7b4826,residential / night,1,0.05030095568128049
+training,1c71863d-894a6b30.jpg,1c71863d,city street / dawn/dusk,1,0.22676066488991392
+training,84082729-ef76f9ca.jpg,84082729,city street / dawn/dusk,1,0.05966276987654602
+training,94304aa9-59d1ee2c.jpg,94304aa9,city street / daytime,1,0.08452735603517593
+training,68228869-a791094c.jpg,68228869,city street / daytime,1,0.07238042942834491
+training,7130b984-b69fe920.jpg,7130b984,city street / night,1,0.09360075234034786
+training,a6ef6e69-03014658.jpg,a6ef6e69,city street / night,1,0.04587813549261958
+training,94ffb874-55ade12f.jpg,94ffb874,highway / dawn/dusk,1,0.1992452411846825
+training,5530c67a-0480280b.jpg,5530c67a,highway / dawn/dusk,1,0.011793670283845765
+training,4cb31f6d-9431c0da.jpg,4cb31f6d,highway / daytime,1,0.21827670681119352
+training,608d944f-747999e4.jpg,608d944f,highway / daytime,1,0.0264983222739338
+training,3698dbb4-2087fbd9.jpg,3698dbb4,highway / night,1,0.08953080349313951
+training,4e3c2864-68cefa52.jpg,4e3c2864,highway / night,1,0.026784631240246957
+training,84aaacab-08c72da8.jpg,84aaacab,residential / dawn/dusk,1,0.07534833466049429
+training,119aab84-ad1aacd8.jpg,119aab84,residential / daytime,1,0.1779489568766361
+training,2624862f-eb5a1af1.jpg,2624862f,residential / daytime,1,0.01585866501961906
+training,21a3c710-7c19a638.jpg,21a3c710,residential / night,1,0.10506467936421413
+training,af19251c-11050322.jpg,af19251c,residential / night,1,0.0548212365240741
+training,28cec421-7e06bea7.jpg,28cec421,city street / dawn/dusk,1,0.12267022396824279
+training,5adb12f3-ae157dcb.jpg,5adb12f3,city street / dawn/dusk,1,0.014128723550331752
+training,61c60acf-4dbea0d5.jpg,61c60acf,city street / daytime,1,0.07959817004785012
+training,7a8fca25-1de08b31.jpg,7a8fca25,city street / daytime,1,0.07012403823367377
+training,2f26b25d-f8d5150d.jpg,2f26b25d,city street / night,1,0.1179080006121388
+training,3c9313ed-3e81eff9.jpg,3c9313ed,city street / night,1,0.011763285524852458
+training,08d9fe6e-626b6900.jpg,08d9fe6e,highway / dawn/dusk,1,0.25090438023368666
+training,94ea1da6-89169e87.jpg,94ea1da6,highway / dawn/dusk,1,0.010564687437898141
+training,80ed17ad-53c30e66.jpg,80ed17ad,highway / daytime,1,0.12998411007105995
+training,8907bd78-bbafe8b0.jpg,8907bd78,highway / daytime,1,0.06541528382187742
+training,79515725-84c93f52.jpg,79515725,highway / night,1,0.07743222904491397
+training,ae8327a0-2c38a5f5.jpg,ae8327a0,highway / night,1,0.008405239910120748
+training,77007211-f5fe4162.jpg,77007211,residential / dawn/dusk,1,0.16977792018405943
+training,18a4668b-57334122.jpg,18a4668b,residential / dawn/dusk,1,0.026567079670195042
+training,aa112c7d-0b2b92de.jpg,aa112c7d,residential / daytime,1,0.0838968162708436
+training,0e33c3bd-0157ee1f.jpg,0e33c3bd,residential / daytime,1,0.0471169040833779
+training,10e661f2-09e149da.jpg,10e661f2,residential / night,1,0.10451612682693597
+training,73e6f5ba-bcc7e54f.jpg,73e6f5ba,residential / night,1,0.017160993584012414
+training,0618efae-31440ca6.jpg,0618efae,city street / dawn/dusk,1,0.09334564100348253
+training,a69cc4a5-6f82f327.jpg,a69cc4a5,city street / dawn/dusk,1,0.01433713894857416
+training,4090d703-dbe987ae.jpg,4090d703,city street / daytime,1,0.08500341501784003
+training,8ba6e51d-023f1c05.jpg,8ba6e51d,city street / daytime,1,0.023578953759359998
+training,54be9082-49bcb9e4.jpg,54be9082,city street / night,1,0.1819553158366748
+training,3daef2c8-d7f67637.jpg,3daef2c8,city street / night,1,0.07357710632063583
+training,1da3214f-44cad225.jpg,1da3214f,highway / dawn/dusk,1,0.1172592959623857
+training,18c89af2-9f69c77a.jpg,18c89af2,highway / dawn/dusk,1,0.033007128112480716
+training,1a2d0dc2-e3596e7a.jpg,1a2d0dc2,highway / daytime,1,0.07882957602098462
+training,99869f9a-dda02d32.jpg,99869f9a,highway / daytime,1,0.014373000929212522
+training,17901aa7-13476f85.jpg,17901aa7,highway / night,1,0.07972373599420657
+training,3a7640bc-8599bf78.jpg,3a7640bc,highway / night,1,0.04145201296068497
+training,10a05690-af4e45e0.jpg,10a05690,residential / dawn/dusk,1,0.14278472340530107
+training,05f8b8b5-eb186af1.jpg,05f8b8b5,residential / dawn/dusk,1,0.03230950201946222
+training,b11c57ab-395c5012.jpg,b11c57ab,residential / daytime,1,0.1305884084999537
+training,a5d6aa8f-af2aac1f.jpg,a5d6aa8f,residential / daytime,1,0.018271836302469677
+training,b03d087b-7ef76904.jpg,b03d087b,residential / night,1,0.16599620562089534
+training,1a8d12f7-0e6ac920.jpg,1a8d12f7,residential / night,1,0.05427996233095521
+training,12029549-fb425865.jpg,12029549,city street / dawn/dusk,1,0.08624026023298069
+training,08b99c7c-e3815fd5.jpg,08b99c7c,city street / dawn/dusk,1,0.028641317555352402
+training,90815641-69575eff.jpg,90815641,city street / daytime,1,0.07558886383867712
+training,79b0b8e6-b96616c6.jpg,79b0b8e6,city street / daytime,1,0.04422022309737861
+training,217aebc4-a1ce296a.jpg,217aebc4,city street / night,1,0.08762965472000164
+training,89914e6c-49ac403e.jpg,89914e6c,city street / night,1,0.03423394878036293
+training,a379731e-5244566c.jpg,a379731e,highway / dawn/dusk,1,0.11201532247326884
+training,983c1a88-cb9d0223.jpg,983c1a88,highway / dawn/dusk,1,0.04698189552086124
+training,20a8f0f8-2bd78b81.jpg,20a8f0f8,highway / daytime,1,0.21902777463722234
+training,ae6efa29-eeb94ba4.jpg,ae6efa29,highway / daytime,1,0.008816320687179989
+training,944337a0-788894a5.jpg,944337a0,highway / night,1,0.07718979686855644
+training,a7bc16b1-02201c37.jpg,a7bc16b1,highway / night,1,0.0148196570607769
+training,966dc7f9-9017c5ee.jpg,966dc7f9,residential / dawn/dusk,1,0.1598664312713105
+training,2d89f625-b1182a52.jpg,2d89f625,residential / dawn/dusk,1,0.05660545096458279
+training,6a678cd4-38d0ac13.jpg,6a678cd4,residential / daytime,1,0.11378043599845682
+training,352752be-eb1c77e7.jpg,352752be,residential / daytime,1,0.04366643264915266
+training,a93d8c59-15ea2d5b.jpg,a93d8c59,residential / night,1,0.15600129391590065
+training,03370efc-c690f4d8.jpg,03370efc,residential / night,1,0.012115373143131429
+training,6674a434-9e7a1c24.jpg,6674a434,city street / dawn/dusk,1,0.07743390793401084
+training,2118f761-ba07ef5a.jpg,2118f761,city street / dawn/dusk,1,0.009871268390152028
+training,0d96212e-cd0b8749.jpg,0d96212e,city street / daytime,1,0.10581545543071044
+training,a7709054-15cf61bc.jpg,a7709054,city street / daytime,1,0.03525716265842013
+training,aba0f73b-97637e83.jpg,aba0f73b,city street / night,1,0.20811392693253458
+training,71cf580c-6272ac8c.jpg,71cf580c,city street / night,1,0.02692609523769842
+training,9ff2206f-feb99f09.jpg,9ff2206f,highway / dawn/dusk,1,0.08998368608266916
+training,6c78b9a1-121ed74a.jpg,6c78b9a1,highway / dawn/dusk,1,0.008964841545139022
+training,7435519e-6b890a4f.jpg,7435519e,highway / daytime,1,0.07790957725120874
+training,90c20e16-98efe886.jpg,90c20e16,highway / daytime,1,0.017128546127283182
+training,04f07b6f-47d754d6.jpg,04f07b6f,highway / night,1,0.09855056706014269
+training,5a34c6db-b07ef925.jpg,5a34c6db,highway / night,1,0.014486683443507906
+training,76c7bdb4-b83a8cad.jpg,76c7bdb4,residential / dawn/dusk,1,0.07641432201931245
+training,a85df27e-1125427e.jpg,a85df27e,residential / dawn/dusk,1,0.022799578709942366
+training,17256035-80f07f89.jpg,17256035,residential / daytime,1,0.09586068300296009
+training,9ee28716-a47eba56.jpg,9ee28716,residential / daytime,1,0.03369658100817553
+training,4f992c45-5de29e14.jpg,4f992c45,residential / night,1,0.08921225162084463
+training,5a580a40-fba08d44.jpg,5a580a40,residential / night,1,0.07209719398099658
+training,58c2aaf0-262b2e4b.jpg,58c2aaf0,city street / dawn/dusk,1,0.08582507731774885
+training,3c79d50a-785b6869.jpg,3c79d50a,city street / dawn/dusk,1,0.032142463429190304
+training,9d21af01-0a8c3bf9.jpg,9d21af01,city street / daytime,1,0.19753043858683708
+training,63a80825-dcfd9ff5.jpg,63a80825,city street / night,1,0.0882099156478636
+training,3ac06079-0c1f435c.jpg,3ac06079,city street / night,1,0.023952509657904023
+training,165a8caf-70c9141a.jpg,165a8caf,highway / dawn/dusk,1,0.09457682677886901
+training,29a4be29-6c78bc33.jpg,29a4be29,highway / dawn/dusk,1,0.012357717350082459
+training,8ee48b61-419058e8.jpg,8ee48b61,highway / daytime,1,0.10207056392830384
+training,2af0bd8f-42d98937.jpg,2af0bd8f,highway / daytime,1,0.047759689865554525
+training,ad1003a4-415e91a9.jpg,ad1003a4,highway / night,1,0.10405889801613077
+training,258d6a58-da81ffe2.jpg,258d6a58,highway / night,1,0.0272689206960925
+training,0062ab5a-54bb129b.jpg,0062ab5a,residential / dawn/dusk,1,0.1074839627569043
+training,2f2499f9-e487ba5a.jpg,2f2499f9,residential / dawn/dusk,1,0.07456167382461049
+training,4618f5db-3c81afd9.jpg,4618f5db,residential / daytime,1,0.1578276637690316
+training,3e8726da-b9dd198c.jpg,3e8726da,residential / daytime,1,0.05484367460940092
+training,80315de0-47f97ea4.jpg,80315de0,residential / night,1,0.09132633246577158
+training,376f4ad2-c843713c.jpg,376f4ad2,residential / night,1,0.055273022008403394
+training,6b2e0562-b24c7046.jpg,6b2e0562,city street / dawn/dusk,1,0.12226543610675186
+training,893b4eb1-c7ba488f.jpg,893b4eb1,city street / dawn/dusk,1,0.014642293631986176
+training,11d93bf5-4681646e.jpg,11d93bf5,city street / daytime,1,0.07789598921710646
+training,2f9b296d-1d8c27bd.jpg,2f9b296d,city street / daytime,1,0.02369096465437239
+training,ae7516c1-7561bcb3.jpg,ae7516c1,city street / night,1,0.08589208556178407
+training,26b66cb8-d7cc1930.jpg,26b66cb8,city street / night,1,0.025987244802919075
+training,51a7aee1-af03e199.jpg,51a7aee1,highway / dawn/dusk,1,0.08797839520837455
+training,872d241a-97ad1d8a.jpg,872d241a,highway / dawn/dusk,1,0.05850892898809861
+training,0a48c5ed-38e5a6e1.jpg,0a48c5ed,highway / daytime,1,0.26568613530840024
+training,06bc1bb2-7c45c9a1.jpg,06bc1bb2,highway / daytime,1,0.026696815973872766
+training,0ecb74d4-cccfc8db.jpg,0ecb74d4,highway / night,1,0.12629714942618728
+training,721523fc-c119e261.jpg,721523fc,highway / night,1,0.049314559093204154
+training,9e737143-b237098f.jpg,9e737143,residential / dawn/dusk,1,0.3132074833595048
+training,5d7e2a7b-cddd628a.jpg,5d7e2a7b,residential / dawn/dusk,1,0.05209281138993277
+training,08d0f0fe-55165a5e.jpg,08d0f0fe,residential / daytime,1,0.20244164532823986
+training,2ad075e2-bdcd7967.jpg,2ad075e2,residential / daytime,1,0.04773379462300303
+training,30b13eff-a4d1e869.jpg,30b13eff,residential / night,1,0.09494583613284507
+training,8f0d6f88-ad54b437.jpg,8f0d6f88,residential / night,1,0.03203878105547644
+training,44a972b7-2fbf4966.jpg,44a972b7,city street / dawn/dusk,1,0.0843749222769384
+training,3bca457e-5731cf56.jpg,3bca457e,city street / dawn/dusk,1,0.06821043174696295
+training,5af2dd27-533f1f81.jpg,5af2dd27,city street / daytime,1,0.12299182833735364
+training,3662219d-176386e2.jpg,3662219d,city street / daytime,1,0.011215935204020677
+training,399b7e14-ec470597.jpg,399b7e14,city street / night,1,0.14156209808358977
+training,40b68dde-22e3e5ad.jpg,40b68dde,city street / night,1,0.04588661290033069
+training,01f7bbd1-2f36d7a2.jpg,01f7bbd1,highway / dawn/dusk,1,0.10543408912665808
+training,2197e924-ac6ab3cc.jpg,2197e924,highway / dawn/dusk,1,0.008723068642484504
+training,b12992c7-905a389e.jpg,b12992c7,highway / daytime,1,0.09477088311792516
+training,8efe1c05-ff2d6fa1.jpg,8efe1c05,highway / daytime,1,0.04044758883195435
+training,54f98a28-7341436f.jpg,54f98a28,highway / night,1,0.17027425189252415
+training,00e5e793-f94de032.jpg,00e5e793,highway / night,1,0.03488823169434734
+training,27b3b7a0-7586c958.jpg,27b3b7a0,residential / dawn/dusk,1,0.13107353425248774
+training,38f8c2d4-77a81f04.jpg,38f8c2d4,residential / dawn/dusk,1,0.021966093262712684
+training,7e9d975a-fd2e45c3.jpg,7e9d975a,residential / daytime,1,0.08262684355133262
+training,6684274d-f6b194d1.jpg,6684274d,residential / daytime,1,0.03466797582757417
+training,ac40d096-23f1dfc2.jpg,ac40d096,residential / night,1,0.0819620903961787
+training,3e179207-3c3e752e.jpg,3e179207,residential / night,1,0.027968059567807402
+training,ad5e7495-4c974b45.jpg,ad5e7495,city street / dawn/dusk,1,0.11123998234583404
+training,1ebd3fb2-e62a2db9.jpg,1ebd3fb2,city street / dawn/dusk,1,0.011144485635298743
+training,a760d6a7-01547e76.jpg,a760d6a7,city street / daytime,1,0.09341340895305492
+training,7e567f70-f3fc488e.jpg,7e567f70,city street / daytime,1,0.029513859563085994
+training,1155e4cc-cc2870eb.jpg,1155e4cc,city street / night,1,0.12243147219406826
+training,9a4c314c-89e3dcd9.jpg,9a4c314c,city street / night,1,0.012961018212878764
+training,046a12bc-bf9686c9.jpg,046a12bc,highway / dawn/dusk,1,0.13257134089131636
+training,9b252f93-225c8b05.jpg,9b252f93,highway / dawn/dusk,1,0.025627331780800615
+training,48e1c637-329ca859.jpg,48e1c637,highway / daytime,1,0.07957438592595631
+training,1d945696-f5b8510a.jpg,1d945696,highway / daytime,1,0.012778897869000615
+training,3f6b3a31-1f88af65.jpg,3f6b3a31,highway / night,1,0.09649710229633392
+training,14968e59-818025f2.jpg,14968e59,highway / night,1,0.01674590206136599
+training,ae4894e7-c940908f.jpg,ae4894e7,residential / dawn/dusk,1,0.09880726494107013
+training,09ae20d2-a1ae95fe.jpg,09ae20d2,residential / dawn/dusk,1,0.01102797176964369
+training,0947dc75-93c99898.jpg,0947dc75,residential / daytime,1,0.2015390305254499
+training,2a6eb4e6-57c4e468.jpg,2a6eb4e6,residential / daytime,1,0.049351574497905545
+training,163bef52-0fa632f5.jpg,163bef52,residential / night,1,0.2700097111054741
+training,2be2d6ef-760c1105.jpg,2be2d6ef,residential / night,1,0.040427262286856454
+training,a4447131-c100669e.jpg,a4447131,city street / dawn/dusk,1,0.0924753438584762
+training,0f9fbe4b-081bb395.jpg,0f9fbe4b,city street / dawn/dusk,1,0.012509122390747108
+training,957e6dd4-a28fe3d4.jpg,957e6dd4,city street / daytime,1,0.1422389624858831
+training,a979e98f-617f54f6.jpg,a979e98f,city street / night,1,0.08036488003258986
+training,917457b1-58824a4d.jpg,917457b1,city street / night,1,0.02960811371420663
+training,29a37546-5dbabb8f.jpg,29a37546,highway / dawn/dusk,1,0.07724114262079834
+training,6ce727b7-8fe979ec.jpg,6ce727b7,highway / dawn/dusk,1,0.025881289619055774
+training,0a2387c5-e749100d.jpg,0a2387c5,highway / daytime,1,0.12671688356650185
+training,5aa2ffad-34915e9d.jpg,5aa2ffad,highway / daytime,1,0.024084718243498112
+training,acd2ea60-d98db43a.jpg,acd2ea60,highway / night,1,0.07987248876997415
+training,a7a09e09-d2279ac2.jpg,a7a09e09,highway / night,1,0.053824431470682624
+training,04dd75bb-9507acc4.jpg,04dd75bb,residential / dawn/dusk,1,0.0877172795770429
+training,5e42e2e3-08c8686b.jpg,5e42e2e3,residential / dawn/dusk,1,0.025437614830283103
+training,23a23be3-7cc2075a.jpg,23a23be3,residential / daytime,1,0.154049233292596
+training,297c00ba-5839ed02.jpg,297c00ba,residential / daytime,1,0.04099590227551178
+training,a9ae76f8-00a27f7e.jpg,a9ae76f8,residential / night,1,0.07879131274588054
+training,11ed30c6-fe7e28c3.jpg,11ed30c6,residential / night,1,0.033873192845736956
+training,686f9670-74bf8ddd.jpg,686f9670,city street / dawn/dusk,1,0.16658093575994978
+training,0984a31a-de1e3bc2.jpg,0984a31a,city street / dawn/dusk,1,0.026739205134023076
+training,236e681e-3fe83ea1.jpg,236e681e,city street / daytime,1,0.07721766016542744
+training,09cdd188-3e298702.jpg,09cdd188,city street / daytime,1,0.04468851364438375
+training,89255e44-34c745ac.jpg,89255e44,city street / night,1,0.16744514076023453
+training,47daf222-1db6861d.jpg,47daf222,city street / night,1,0.009887681656905758
+training,01c9256f-b4754064.jpg,01c9256f,highway / dawn/dusk,1,0.11436520624132118
+training,95347766-2ae8cc76.jpg,95347766,highway / dawn/dusk,1,0.03432884544393168
+training,4106dbae-a428956a.jpg,4106dbae,highway / daytime,1,0.11494307425801588
+training,425111c0-c34d42de.jpg,425111c0,highway / daytime,1,0.022140035296721785
+training,48e2de8e-7d0021d2.jpg,48e2de8e,highway / night,1,0.1425287101865787
+training,2c4dd3b4-362489e6.jpg,2c4dd3b4,highway / night,1,0.023677704327260823
+training,7b409e25-4223e811.jpg,7b409e25,residential / dawn/dusk,1,0.12817915121747425
+training,87cd2329-e1838a65.jpg,87cd2329,residential / dawn/dusk,1,0.024412476886472214
+training,444450f8-eb43a58c.jpg,444450f8,residential / daytime,1,0.3120662223341312
+training,6a88fda6-27cf55f5.jpg,6a88fda6,residential / daytime,1,0.03571050170451556
+training,63bd962f-32fb9268.jpg,63bd962f,residential / night,1,0.20686871427661338
+training,265e8ad7-6818a1fc.jpg,265e8ad7,residential / night,1,0.05246970984460917
+training,69d7e3f4-889bc209.jpg,69d7e3f4,city street / dawn/dusk,1,0.08382556950199194
+training,3aa4de96-dd252b0e.jpg,3aa4de96,city street / dawn/dusk,1,0.02642177458286974
+training,102982b4-85844c11.jpg,102982b4,city street / daytime,1,0.011976888196609681
+training,66029444-4a9cf3d3.jpg,66029444,city street / night,1,0.11983746686706769
+training,6ed66a6d-00e8f32f.jpg,6ed66a6d,city street / night,1,0.02136198339355488
+training,64b3eb25-eac03b0f.jpg,64b3eb25,highway / dawn/dusk,1,0.07631527189957334
+training,55541ea8-cab338d1.jpg,55541ea8,highway / dawn/dusk,1,0.01522966959817636
+training,26382c2e-68a4500f.jpg,26382c2e,highway / daytime,1,0.10862055743635733
+training,0dde25de-acfadd73.jpg,0dde25de,highway / daytime,1,0.036514868723524045
+training,59b63eea-28081c87.jpg,59b63eea,highway / night,1,0.10271412162666158
+training,786a9875-0f4327cb.jpg,786a9875,highway / night,1,0.04627435057619364
+training,773c53f2-e09fe365.jpg,773c53f2,residential / dawn/dusk,1,0.044145301787009227
+training,03c239e4-9d278671.jpg,03c239e4,residential / daytime,1,0.22084544625015182
+training,23a6f214-679fac59.jpg,23a6f214,residential / daytime,1,0.03442496706957555
+training,4ebdc7bc-f76696b8.jpg,4ebdc7bc,residential / night,1,0.1870280375012936
+training,5b1b0c34-216cd6a5.jpg,5b1b0c34,residential / night,1,0.024594324276395553
+training,13962709-d20aa46a.jpg,13962709,city street / dawn/dusk,1,0.09457705541292775
+training,6cf2d9eb-7c6bd71d.jpg,6cf2d9eb,city street / dawn/dusk,1,0.027885587462623745
+training,18665f86-b0015d0b.jpg,18665f86,city street / daytime,1,0.17009024265972295
+training,1abddd47-92116c54.jpg,1abddd47,city street / daytime,1,0.026130945315767685
+training,428357e0-5a3b76b0.jpg,428357e0,city street / night,1,0.1399942525309903
+training,3649d17d-57367a0b.jpg,3649d17d,city street / night,1,0.036916984686201526
+training,24bd65ac-d2ea11cf.jpg,24bd65ac,highway / dawn/dusk,1,0.0975071159890153
+training,81309cc1-7100ef95.jpg,81309cc1,highway / dawn/dusk,1,0.027512058199854906
+training,999d99fa-6bd7c5a8.jpg,999d99fa,highway / daytime,1,0.1904473082469589
+training,4bcb7188-992b2325.jpg,4bcb7188,highway / daytime,1,0.04327831057955009
+training,1e8bc3d5-980ad0e2.jpg,1e8bc3d5,highway / night,1,0.2577991822204185
+training,6c0ce671-30580ffb.jpg,6c0ce671,highway / night,1,0.02557472277311847
+training,a8a26a0d-6dc0a820.jpg,a8a26a0d,residential / dawn/dusk,1,0.20782636168430835
+training,5ee342bd-2a3c3a0f.jpg,5ee342bd,residential / dawn/dusk,1,0.0432963537379785
+training,198a70bf-bd9284ec.jpg,198a70bf,residential / daytime,1,0.08271868219334685
+training,9608e62f-b627cdf4.jpg,9608e62f,residential / daytime,1,0.06785135996312351
+training,5f79f1c3-c9e3ac97.jpg,5f79f1c3,residential / night,1,0.14849920823101387
+training,5c2c14e7-282b5938.jpg,5c2c14e7,residential / night,1,0.06798732375294377
+training,4a0d84c6-dbe2daa0.jpg,4a0d84c6,city street / dawn/dusk,1,0.19196063736004995
+training,74e4c6c9-365138c8.jpg,74e4c6c9,city street / dawn/dusk,1,0.06568964941161108
+training,2a026305-4fe6b1b2.jpg,2a026305,city street / daytime,1,0.10669382616647671
+training,9ce6c6e8-1388d635.jpg,9ce6c6e8,city street / daytime,1,0.029432331949884146
+training,16a98dc3-14e12bce.jpg,16a98dc3,city street / night,1,0.09814749637022127
+training,69124ffd-a0375e70.jpg,69124ffd,city street / night,1,0.0433061085724733
+training,53266bd8-5415e511.jpg,53266bd8,highway / dawn/dusk,1,0.16839897418125105
+training,7e2dea94-32b4bc88.jpg,7e2dea94,highway / dawn/dusk,1,0.026270576622962855
+training,6e300f5e-b0436627.jpg,6e300f5e,highway / daytime,1,0.0947114648325593
+training,5b6f17ca-0a770577.jpg,5b6f17ca,highway / daytime,1,0.062224894559182814
+training,0e5fc339-929b1def.jpg,0e5fc339,highway / night,1,0.0874833068257085
+training,574ce652-0a30baf3.jpg,574ce652,highway / night,1,0.022812562127417783
+training,76116b8c-65a04467.jpg,76116b8c,residential / dawn/dusk,1,0.03956439103993053
+training,3820baf8-35ba08a1.jpg,3820baf8,residential / daytime,1,0.22459687718283838
+training,83c0d9de-f5d9f81c.jpg,83c0d9de,residential / daytime,1,0.013544703983347981
+training,1cc8e0a4-efd96998.jpg,1cc8e0a4,residential / night,1,0.2875444055203491
+training,9806cedb-66110b3f.jpg,9806cedb,residential / night,1,0.0700355116078551
+training,85ebbf3c-75262efc.jpg,85ebbf3c,city street / dawn/dusk,1,0.09821763844080164
+training,178e47e1-43ee6db4.jpg,178e47e1,city street / dawn/dusk,1,0.01347399936988303
+training,50d13970-bbe1e7bb.jpg,50d13970,city street / daytime,1,0.11585180966502227
+training,a5a69ca2-cba3c58d.jpg,a5a69ca2,city street / daytime,1,0.01691894115885443
+training,8fc12f78-404e5303.jpg,8fc12f78,city street / night,1,0.13649818101393946
+training,616ddb9e-f26a1e66.jpg,616ddb9e,city street / night,1,0.042744408159035165
+training,73971c8a-97de1960.jpg,73971c8a,highway / dawn/dusk,1,0.010415982042120044
+training,26291d5e-68be35d8.jpg,26291d5e,highway / daytime,1,0.08130953666820383
+training,2e3061c1-0a3c4317.jpg,2e3061c1,highway / daytime,1,0.06633166751632914
+training,1f07428e-5858bb94.jpg,1f07428e,highway / night,1,0.016564709932442127
+training,0a342bb9-bfc9eccd.jpg,0a342bb9,residential / dawn/dusk,1,0.09131090902999149
+training,a417003d-53bcfae1.jpg,a417003d,residential / dawn/dusk,1,0.050970883114765234
+training,328a2d8a-2833146e.jpg,328a2d8a,residential / daytime,1,0.07870607294986601
+training,3c702b7b-9efd858e.jpg,3c702b7b,residential / daytime,1,0.036318298476668634
+training,a75f21aa-afc0475c.jpg,a75f21aa,residential / night,1,0.07875866080493467
+training,59ead98d-498f8fb2.jpg,59ead98d,residential / night,1,0.06174904954690544
+training,1f44d8f2-d8226ba4.jpg,1f44d8f2,city street / dawn/dusk,1,0.18241856967744619
+training,ae10dc17-17f510a9.jpg,ae10dc17,city street / daytime,1,0.20902996744540223
+training,0b4f2e43-b0341387.jpg,0b4f2e43,city street / daytime,1,0.010573730368901623
+training,37eac3cc-dc48e058.jpg,37eac3cc,city street / night,1,0.1601098050175896
+training,6d1fc330-9dde2948.jpg,6d1fc330,city street / night,1,0.031917978691263206
+training,58538d31-dfeccce4.jpg,58538d31,highway / dawn/dusk,1,0.09185967460733249
+training,7b75315d-3f6a5bfd.jpg,7b75315d,highway / dawn/dusk,1,0.017709936640633344
+training,9d2354a2-59c8fbfa.jpg,9d2354a2,highway / daytime,1,0.08257695680287691
+training,0d4c18ab-ec5404b2.jpg,0d4c18ab,highway / daytime,1,0.013893470924606044
+training,504ddb09-cffcf445.jpg,504ddb09,highway / night,1,0.016396863611981147
+training,9cd29414-19c2e7f2.jpg,9cd29414,residential / dawn/dusk,1,0.1633158112034869
+training,14e111e7-722385a8.jpg,14e111e7,residential / dawn/dusk,1,0.033418286952002406
+training,68be5b8f-21c2824b.jpg,68be5b8f,residential / daytime,1,0.17361500016626638
+training,a8cf6a2e-61a5c053.jpg,a8cf6a2e,residential / daytime,1,0.014824215234375217
+training,2903b6c3-f7f5cd55.jpg,2903b6c3,residential / night,1,0.0837811728568779
+training,360525fb-8cf30f9c.jpg,360525fb,residential / night,1,0.014151362300676968
+training,25fe28aa-a93bbe3f.jpg,25fe28aa,city street / dawn/dusk,1,0.08775955284731124
+training,762ce7c6-2d77b586.jpg,762ce7c6,city street / dawn/dusk,1,0.06253917619391544
+training,2a7a4866-18b0208f.jpg,2a7a4866,city street / daytime,1,0.2884684982800961
+training,0337fd00-e231ff51.jpg,0337fd00,city street / daytime,1,0.02271922050675695
+training,92d15831-cc202079.jpg,92d15831,city street / night,1,0.08347550711109092
+training,9f20d1b9-5a0846cd.jpg,9f20d1b9,city street / night,1,0.02689451277344068
+training,95d75669-14ee15f1.jpg,95d75669,highway / dawn/dusk,1,0.08099969167505501
+training,396529be-f57c6a0e.jpg,396529be,highway / daytime,1,0.09169229070458716
+training,90f36f7c-b1415d4e.jpg,90f36f7c,highway / night,1,0.08014900645929916
+training,468c1477-7fead2b4.jpg,468c1477,highway / night,1,0.04090925043981639
+training,4b4cb9b0-3efa6143.jpg,4b4cb9b0,residential / dawn/dusk,1,0.11229996044041438
+training,a58339d8-d86d8cb7.jpg,a58339d8,residential / dawn/dusk,1,0.039368100431735185
+training,1f4b8e7d-a12884e9.jpg,1f4b8e7d,residential / daytime,1,0.09211160932032045
+training,2a9017bf-764909c4.jpg,2a9017bf,residential / daytime,1,0.05672335210235362
+training,6ab2d608-9b623620.jpg,6ab2d608,residential / night,1,0.09796363964643211
+training,964ea831-2a5599e3.jpg,964ea831,residential / night,1,0.020465518802890274
+training,076399f2-fb3e745b.jpg,076399f2,city street / dawn/dusk,1,0.12471939378667773
+training,5e645694-2c40039c.jpg,5e645694,city street / dawn/dusk,1,0.01732087908817114
+training,a5627b20-81436d7e.jpg,a5627b20,city street / daytime,1,0.17803764340544825
+training,111bc173-ec4906c6.jpg,111bc173,city street / daytime,1,0.026100014021425092
+training,169900a5-54f03e2e.jpg,169900a5,city street / night,1,0.15363342058007773
+training,4429785c-1d2c37bd.jpg,4429785c,city street / night,1,0.009954549401393661
+training,32a77bc9-cc9f106a.jpg,32a77bc9,highway / dawn/dusk,1,0.14043668480557583
+training,a166713c-472c9a4d.jpg,a166713c,highway / dawn/dusk,1,0.05288972075305347
+training,07e83a3a-9fe8ae90.jpg,07e83a3a,highway / daytime,1,0.1052191465320975
+training,040aae19-9d710ac9.jpg,040aae19,highway / daytime,1,0.05883170541995025
+training,87ffcb7b-815fc1a7.jpg,87ffcb7b,highway / night,1,0.08448171267749885
+training,19b65c59-c6d2e82f.jpg,19b65c59,highway / night,1,0.010019517571619254
+training,3e62804c-69932ff8.jpg,3e62804c,residential / dawn/dusk,1,0.07671281674192498
+training,2906c323-7d512c7a.jpg,2906c323,residential / dawn/dusk,1,0.008209361904697248
+training,0315cc1f-d0c40c17.jpg,0315cc1f,residential / daytime,1,0.13305275742959574
+training,af81a0fb-417b208d.jpg,af81a0fb,residential / daytime,1,0.031043005468726494
+training,6ef3d937-7fdfcec0.jpg,6ef3d937,residential / night,1,0.10421306083247675
+training,63e01c66-dee2259c.jpg,63e01c66,residential / night,1,0.016396216232057864
+training,54f36f5c-411da325.jpg,54f36f5c,city street / dawn/dusk,1,0.09326623164923838
+training,0d344d5f-75decb67.jpg,0d344d5f,city street / dawn/dusk,1,0.01741564772477808
+training,3be85fbd-719aba49.jpg,3be85fbd,city street / daytime,1,0.09011091920650578
+training,16d4fc6c-e77c5d9d.jpg,16d4fc6c,city street / daytime,1,0.07499041655751872
+training,7f89830d-9e6402a2.jpg,7f89830d,city street / night,1,0.11518108636551476
+training,05b3562f-c43ed7e9.jpg,05b3562f,city street / night,1,0.038759712109393475
+training,55a7d305-9eb95415.jpg,55a7d305,highway / dawn/dusk,1,0.09989216523870956
+training,6c1b2672-1deb8c11.jpg,6c1b2672,highway / dawn/dusk,1,0.009538311953143927
+training,78445717-4a709480.jpg,78445717,highway / daytime,1,0.1376598463569802
+training,94f14a47-89400b25.jpg,94f14a47,highway / daytime,1,0.016688209433601674
+training,064f187c-cab9e30b.jpg,064f187c,highway / night,1,0.1058252388029873
+training,97d51d54-d0aab30c.jpg,97d51d54,highway / night,1,0.016253645017822546
+training,948fbe10-ede1e6ee.jpg,948fbe10,residential / dawn/dusk,1,0.023145944414709515
+training,a97dec22-2a7194ee.jpg,a97dec22,residential / daytime,1,0.10293942792317867
+training,493ea3c1-4002987d.jpg,493ea3c1,residential / daytime,1,0.02229895921344431
+training,2c0673b0-e05b6671.jpg,2c0673b0,residential / night,1,0.10197203362031994
+training,40ab6fb0-3b681200.jpg,40ab6fb0,city street / dawn/dusk,1,0.09036271883990908
+training,31c82271-a98ffc7f.jpg,31c82271,city street / dawn/dusk,1,0.020578303127204146
+training,020fb8c8-9a194dc3.jpg,020fb8c8,city street / daytime,1,0.13670523282676075
+training,8834f841-9ed07e0d.jpg,8834f841,city street / daytime,1,0.027070275410168952
+training,288ce3a7-b75381e2.jpg,288ce3a7,city street / night,1,0.1359545914527078
+training,47f88727-c9328590.jpg,47f88727,city street / night,1,0.013352530736534838
+training,71048668-319315f8.jpg,71048668,highway / dawn/dusk,1,0.07689875564121831
+training,9927d69b-e426b8ff.jpg,9927d69b,highway / dawn/dusk,1,0.03164132689261603
+training,adcf7c4f-b1e1fb3c.jpg,adcf7c4f,highway / daytime,1,0.11587491922918078
+training,33f0dc72-3251add9.jpg,33f0dc72,highway / daytime,1,0.06482699410634409
+training,532dbe03-161a5040.jpg,532dbe03,highway / night,1,0.10926161317876994
+training,9fa89842-b1fcbbd2.jpg,9fa89842,highway / night,1,0.013181309668080494
+training,7dacf578-50ff65b3.jpg,7dacf578,residential / dawn/dusk,1,0.014444728130876133
+training,21e9efcf-d90a257a.jpg,21e9efcf,residential / daytime,1,0.18273635755880765
+training,598a3503-81a87096.jpg,598a3503,residential / daytime,1,0.03292457822707311
+training,605434f1-d6fa9870.jpg,605434f1,residential / night,1,0.1034910693164547
+training,59ecdd99-b6b5b6eb.jpg,59ecdd99,residential / night,1,0.03556881643881201
+training,10739276-9131b28a.jpg,10739276,city street / dawn/dusk,1,0.21720439076800552
+training,03b8bba0-023c23ad.jpg,03b8bba0,city street / dawn/dusk,1,0.015783475968579954
+training,690da475-20995c73.jpg,690da475,city street / daytime,1,0.07720121897916468
+training,8328744a-84996339.jpg,8328744a,city street / daytime,1,0.027136004021039904
+training,04488604-7db829ee.jpg,04488604,city street / night,1,0.09552170076103833
+training,a26b0b12-ac8b580b.jpg,a26b0b12,city street / night,1,0.015106902159894318
+training,6c9422d6-d9597577.jpg,6c9422d6,highway / dawn/dusk,1,0.2591203455435622
+training,38f03fdc-21406d54.jpg,38f03fdc,highway / dawn/dusk,1,0.02338961198814661
+training,a671d8c2-efb15c78.jpg,a671d8c2,highway / daytime,1,0.17893407944344442
+training,59db890a-7c1bbaac.jpg,59db890a,highway / daytime,1,0.01767197868945313
+training,72555863-4b1208e8.jpg,72555863,highway / night,1,0.015349867539179267
+training,4991afc4-e02d03b7.jpg,4991afc4,residential / dawn/dusk,1,0.031724969696313
+training,00c50078-6298b9c1.jpg,00c50078,residential / daytime,1,0.10703316774107124
+training,3acdd755-1e52afe9.jpg,3acdd755,residential / daytime,1,0.019425145431713958
+training,495f6312-7a7184b0.jpg,495f6312,residential / night,1,0.07607588938072926
+training,0a14abcb-e1a9d5d9.jpg,0a14abcb,residential / night,1,0.02739613560636722
+training,b11496d7-b715fa1c.jpg,b11496d7,city street / dawn/dusk,1,0.09288317749084964
+training,2fb64dcd-60c93711.jpg,2fb64dcd,city street / dawn/dusk,1,0.008181056910980344
+training,8b61001f-50d311b2.jpg,8b61001f,city street / daytime,1,0.11672969398066269
+training,8fff488f-6c6885cd.jpg,8fff488f,city street / daytime,1,0.06639602565555026
+training,0a8aa157-cbfd9075.jpg,0a8aa157,city street / night,1,0.2599078226268772
+training,4b7d3d7b-9f795c4d.jpg,4b7d3d7b,city street / night,1,0.030492769336488798
+training,315dd013-bfb8c030.jpg,315dd013,highway / dawn/dusk,1,0.12441999503912125
+training,6ffe565d-25fe460c.jpg,6ffe565d,highway / daytime,1,0.1120409669706642
+training,4d91bc98-b24cbe4a.jpg,4d91bc98,highway / daytime,1,0.011027971740760494
+training,3ad30390-a1c94b8f.jpg,3ad30390,highway / night,1,0.17214819480791996
+training,24de3c82-eddc0e50.jpg,24de3c82,highway / night,1,0.04556245543979145
+training,8af412f8-165d3529.jpg,8af412f8,residential / dawn/dusk,1,0.04550620272081148
+training,22722330-147a7907.jpg,22722330,residential / daytime,1,0.10516321962407751
+training,2b1d6009-40465746.jpg,2b1d6009,residential / daytime,1,0.026875887680480687
+training,7fca4d75-31551191.jpg,7fca4d75,residential / night,1,0.16250556763444665
+training,1b7e35a0-51157a3c.jpg,1b7e35a0,residential / night,1,0.027081261321627574
+training,43407e86-b7a933e4.jpg,43407e86,city street / dawn/dusk,1,0.1683477594726887
+training,1e797842-3c47cec5.jpg,1e797842,city street / dawn/dusk,1,0.022113901183101844
+training,8f8a184f-55b9f6ea.jpg,8f8a184f,city street / daytime,1,0.164254169656676
+training,9e96121b-8ba87ee6.jpg,9e96121b,city street / daytime,1,0.055897710171073554
+training,26750c68-e94e2d8c.jpg,26750c68,city street / night,1,0.07608579173463587
+training,af3bc82b-3c1ef53e.jpg,af3bc82b,city street / night,1,0.035474523825355
+training,5cf0b01a-96b278aa.jpg,5cf0b01a,highway / dawn/dusk,1,0.083492230636282
+training,9685fffe-8a512938.jpg,9685fffe,highway / dawn/dusk,1,0.010327134521489058
+training,56280dc2-254ead25.jpg,56280dc2,highway / daytime,1,0.08280922353759698
+development,9ca4b957-0eac3e5e.jpg,9ca4b957,city street / dawn/dusk,9,0.14412045615058197
+development,785ff8ca-1f668d5b.jpg,785ff8ca,city street / dawn/dusk,9,0.0682484098110443
+development,7c7fa34f-064bd37a.jpg,7c7fa34f,city street / daytime,9,0.13142376980800463
+development,a6da91c7-034d37cb.jpg,a6da91c7,city street / daytime,9,0.02684239358607667
+development,6f34fdeb-14e24db4.jpg,6f34fdeb,city street / night,9,0.19723178398446858
+development,95757484-d7f5bfdc.jpg,95757484,city street / night,9,0.0085034062304728
+development,3eda9a21-a06f8df5.jpg,3eda9a21,highway / dawn/dusk,9,0.2150037995750477
+development,8e584f20-9f9e51dc.jpg,8e584f20,highway / dawn/dusk,9,0.00853636529297273
+development,69e207eb-98665d90.jpg,69e207eb,highway / daytime,9,0.11944464384864492
+development,8ce85c91-97bbfb0e.jpg,8ce85c91,highway / daytime,9,0.010021879690710426
+development,5f1006e5-47c8e024.jpg,5f1006e5,highway / night,9,0.11467264463564249
+development,3de29262-a21c75e5.jpg,3de29262,highway / night,9,0.02344415762142208
+development,35f4dc75-88229f04.jpg,35f4dc75,residential / daytime,9,0.07912667950539713
+development,2e1bf3c6-0b1a005d.jpg,2e1bf3c6,residential / daytime,9,0.029579889134915008
+development,8b52c142-316c3c64.jpg,8b52c142,residential / night,9,0.08202930535485702
+development,3d1d2328-28c17530.jpg,3d1d2328,residential / night,9,0.06366973383099808
+development,968d63e0-4fcbf6eb.jpg,968d63e0,city street / dawn/dusk,9,0.1227812560903325
+development,5c7888e9-f3442d2d.jpg,5c7888e9,city street / dawn/dusk,9,0.03715983950789831
+development,50cb34ee-6e16e753.jpg,50cb34ee,city street / daytime,9,0.081688135438184
+development,2890344b-4377e24b.jpg,2890344b,city street / daytime,9,0.04954778906685732
+development,5cbc97e4-387de72f.jpg,5cbc97e4,city street / night,9,0.16874995645833615
+development,8b9ab0e7-69f15194.jpg,8b9ab0e7,city street / night,9,0.052611202802572435
+development,7429a7c2-6e6cb9f2.jpg,7429a7c2,highway / dawn/dusk,9,0.014650285269336863
+development,1ea051e1-196a437d.jpg,1ea051e1,highway / daytime,9,0.08657863432350084
+development,0b7ed7b9-7cf25a7b.jpg,0b7ed7b9,highway / daytime,9,0.016754127119148712
+development,0c6aa2c3-54382033.jpg,0c6aa2c3,highway / night,9,0.22141173365233338
+development,a8e4e022-c15cea31.jpg,a8e4e022,highway / night,9,0.04002483331829433
+development,9ef9bc6b-87c733d4.jpg,9ef9bc6b,residential / daytime,9,0.07560423445097113
+development,427d77d7-e6035ca2.jpg,427d77d7,residential / daytime,9,0.011958828561081944
+development,788ca250-17e7a686.jpg,788ca250,residential / night,9,0.1503971320866596
+development,7cad253f-114aa20d.jpg,7cad253f,residential / night,9,0.02481612134690334
+development,885cfcf9-a504fcab.jpg,885cfcf9,city street / dawn/dusk,9,0.00973556785391418
+development,a004af50-372b3e78.jpg,a004af50,city street / daytime,9,0.2608511768786347
+development,7fe89c56-368b6289.jpg,7fe89c56,city street / daytime,9,0.04839298936689051
+development,3c90d181-dba2ed8d.jpg,3c90d181,city street / night,9,0.24798305757824213
+development,985cceef-042438d1.jpg,985cceef,city street / night,9,0.045653217986979806
+development,a5e87b5a-49118d2d.jpg,a5e87b5a,highway / dawn/dusk,9,0.017648698409707935
+development,98378ac5-edf20a9b.jpg,98378ac5,highway / daytime,9,0.1491925948822938
+development,4fecc765-abc52c81.jpg,4fecc765,highway / daytime,9,0.0627759149317566
+development,9888a4bf-1390205d.jpg,9888a4bf,highway / night,9,0.0856022681517432
+development,0032419c-7d20b300.jpg,0032419c,highway / night,9,0.014847566903025055
+development,579611ab-d5abe5d3.jpg,579611ab,residential / daytime,9,0.16194901120937205
+development,74225f2a-f3eb8af1.jpg,74225f2a,residential / daytime,9,0.023469792114124994
+development,0a0c3694-9572f64f.jpg,0a0c3694,city street / dawn/dusk,9,0.017078836621983843
+development,abdc28f1-befed638.jpg,abdc28f1,city street / daytime,9,0.07622902985011984
+development,3eb46f2b-d653ca61.jpg,3eb46f2b,city street / daytime,9,0.07053224279166993
+development,ae5b08ed-15bc6917.jpg,ae5b08ed,city street / night,9,0.18396698723725272
+development,52ddd3f7-8eff9dbd.jpg,52ddd3f7,city street / night,9,0.051020437382836806
+development,a79d4bf6-579a114c.jpg,a79d4bf6,highway / dawn/dusk,9,0.03528746131638437
+development,5d843dbb-22c16180.jpg,5d843dbb,highway / daytime,9,0.19649703595922288
+development,ac8fbda7-884e8caf.jpg,ac8fbda7,highway / daytime,9,0.015191289193617867
+development,0bdf6421-f3bb4d89.jpg,0bdf6421,highway / night,9,0.2515865062960865
+development,84f99ceb-0ebe36a9.jpg,84f99ceb,highway / night,9,0.01792904675470605
+development,a38f5639-ac724196.jpg,a38f5639,residential / daytime,9,0.13991485812158264
+development,2addf4ad-9d72112e.jpg,2addf4ad,residential / daytime,9,0.061823015814207474
+development,55664cde-d1ce5b29.jpg,55664cde,city street / dawn/dusk,9,0.06117040618797799
+development,7f870c22-956835f2.jpg,7f870c22,city street / daytime,9,0.2023205860395599
+development,3c08ec50-a93c2246.jpg,3c08ec50,city street / daytime,9,0.008426369316447961
+development,023a07ea-89f817c3.jpg,023a07ea,city street / night,9,0.1981051956120733
+development,2eaa3322-aec372d9.jpg,2eaa3322,city street / night,9,0.025429192233895517
+development,89a890e0-407cf59a.jpg,89a890e0,highway / dawn/dusk,9,0.00826874469270918
+development,0b4892bd-444faa63.jpg,0b4892bd,highway / daytime,9,0.11297202915178976
+development,09f81455-e194d277.jpg,09f81455,highway / daytime,9,0.05833833157055298
+development,75e804c4-a463d79b.jpg,75e804c4,highway / night,9,0.1213877886694831
+development,29a6a14c-8b3392f1.jpg,29a6a14c,highway / night,9,0.057202735822157284
+development,8f1da177-1b558e18.jpg,8f1da177,residential / daytime,9,0.12719740648445693
+development,7092a0d7-60045863.jpg,7092a0d7,residential / daytime,9,0.010531529304331627
+development,456ccd07-75cb5b78.jpg,456ccd07,city street / dawn/dusk,9,0.012650739195969669
+development,6fe7bbf0-a47314ad.jpg,6fe7bbf0,city street / daytime,9,0.1053123264742672
+development,3e2733ad-79b07aed.jpg,3e2733ad,city street / daytime,9,0.03340798491536314
+development,8d8f9091-07c0cc69.jpg,8d8f9091,city street / night,9,0.08863128473881696
+development,15d325ee-982062e2.jpg,15d325ee,city street / night,9,0.06023246114586178
+development,61562713-1385d274.jpg,61562713,highway / dawn/dusk,9,0.029943196549493026
+development,81b1d682-72463d17.jpg,81b1d682,highway / daytime,9,0.10084615281065289
+development,5205acf1-810561ed.jpg,5205acf1,highway / daytime,9,0.06772867796447472
+development,40f3f7b8-fba3b874.jpg,40f3f7b8,highway / night,9,0.14107693456603942
+development,7ee14fc2-e446c078.jpg,7ee14fc2,highway / night,9,0.04523975494995137
+development,16c7c44a-a2a9adaa.jpg,16c7c44a,residential / daytime,9,0.02166371797997016
+development,0e5ec65d-55885a2d.jpg,0e5ec65d,city street / daytime,9,0.08098453867756061
+development,92a1d174-a0c1fb79.jpg,92a1d174,city street / daytime,9,0.012262481931925123
+development,86778486-ef6e5804.jpg,86778486,city street / night,9,0.16570128296595626
+development,59c326d9-19fad880.jpg,59c326d9,city street / night,9,0.010479236863461796
+development,40328742-3fd9bec6.jpg,40328742,highway / daytime,9,0.015211245660101234
+development,03f8899f-c2b15739.jpg,03f8899f,highway / night,9,0.06380850659182666
+development,a0463b9b-6afafad6.jpg,a0463b9b,residential / daytime,9,0.05060880926876703
+development,626ec015-61ac91c1.jpg,626ec015,city street / daytime,9,0.212219519958593
+development,000f157f-30b30f5e.jpg,000f157f,city street / night,9,0.17568198707693317
+development,9a7ea68a-5c6fc0ec.jpg,9a7ea68a,city street / night,9,0.044719015995880566
+development,1008a17e-5dfe3438.jpg,1008a17e,highway / daytime,9,0.14432708092848145
+development,1e57ae90-806bc767.jpg,1e57ae90,highway / daytime,9,0.03217346132255251
+development,27404f90-bf441a16.jpg,27404f90,highway / night,9,0.04023545539559931
+development,301e99f5-f1a9d13c.jpg,301e99f5,city street / daytime,9,0.09326623164923832
+development,4012903a-ef0ce742.jpg,4012903a,city street / daytime,9,0.0713941613922356
+development,3b4eb529-0162de43.jpg,3b4eb529,city street / night,9,0.15786584316174987
+development,31bb208d-4e7c0439.jpg,31bb208d,city street / night,9,0.016953367527514196
+development,2126ed81-8aafecc2.jpg,2126ed81,highway / daytime,9,0.14894477764180086
+development,026c7465-d54954fa.jpg,026c7465,highway / daytime,9,0.027944185069486698
+development,6f37a960-e9043940.jpg,6f37a960,highway / night,9,0.010992095961167039
+development,2dc84d69-4e4bb161.jpg,2dc84d69,city street / daytime,9,0.0817276774921974
+development,5c2eb2a4-6aac0882.jpg,5c2eb2a4,city street / daytime,9,0.06649660004138687
+development,9e36e706-3aaaa39f.jpg,9e36e706,city street / night,9,0.2116403343230165
+development,4143c79d-a15ba9ca.jpg,4143c79d,city street / night,9,0.05737548125457712
+development,b181ca92-2c85d674.jpg,b181ca92,highway / daytime,9,0.18574115921166373
+development,6f9da311-5d8452a6.jpg,6f9da311,highway / daytime,9,0.013344452319739478
+development,09967f9e-417e536e.jpg,09967f9e,highway / night,9,0.046484463290469215
+development,36b3dc77-043e3b58.jpg,36b3dc77,city street / daytime,9,0.11285079859158918
+development,764e54eb-fa8e4f45.jpg,764e54eb,city street / daytime,9,0.015468784518629585
+development,647e8e1c-28501f57.jpg,647e8e1c,city street / night,9,0.07557901988878331
+development,98216e09-55c5c775.jpg,98216e09,city street / night,9,0.03325046755473854
+development,1f621be0-10c21b1a.jpg,1f621be0,highway / daytime,9,0.3213087306429704
+development,b1aecf5b-e4bf748d.jpg,b1aecf5b,highway / daytime,9,0.05081482887816417
+development,2bf869ec-05b666b4.jpg,2bf869ec,highway / night,9,0.016795360679754838
+development,6a6d4934-5e68dd83.jpg,6a6d4934,city street / daytime,9,0.10886601498854813
+development,3aad1e23-55ff9233.jpg,3aad1e23,city street / daytime,9,0.045745660740936785
+development,05d45cf1-f9c00c3e.jpg,05d45cf1,city street / night,9,0.21596430033688102
+development,0778f573-ec85d34b.jpg,0778f573,city street / night,9,0.04133432253109946
+development,8be98902-42ead8ac.jpg,8be98902,highway / daytime,9,0.12691774299174347
+development,b1c29a43-f7533464.jpg,b1c29a43,highway / daytime,9,0.056400275551449996
+development,9e95990d-c282f4f6.jpg,9e95990d,highway / night,9,0.010523769093865055
+development,42480e1c-808bbc89.jpg,42480e1c,city street / daytime,9,0.11181138099140259
+development,7614f658-c303ec60.jpg,7614f658,city street / dawn/dusk,1,0.22961126343301638
+development,3b35fed6-0033806d.jpg,3b35fed6,city street / dawn/dusk,1,0.06063939325262084
+development,7e2425de-0ab7b4e0.jpg,7e2425de,city street / daytime,1,0.08209451553510806
+development,88a45b78-84214d6a.jpg,88a45b78,city street / daytime,1,0.024311526820820703
+development,2cc8d8ff-a2784224.jpg,2cc8d8ff,city street / night,1,0.10859009153528015
+development,78f159be-bcd1c4c8.jpg,78f159be,city street / night,1,0.06067578061580333
+development,28919ce9-99ce3426.jpg,28919ce9,city street / undefined,1,0.08417072429111841
+development,3c38af0c-0ea93e9a.jpg,3c38af0c,highway / dawn/dusk,1,0.0796698602359881
+development,5946c0d1-f5d44c8f.jpg,5946c0d1,highway / dawn/dusk,1,0.010401924973450558
+development,ae9263fb-0a7273c1.jpg,ae9263fb,highway / daytime,1,0.12283257449059568
+development,3ed0e937-5902fd3e.jpg,3ed0e937,highway / daytime,1,0.010194176745797897
+development,853b6101-29dbe9d9.jpg,853b6101,highway / night,1,0.10365753051820639
+development,958b3e44-0816103e.jpg,958b3e44,highway / night,1,0.00949936461597685
+development,a0c622d7-5c9b47f9.jpg,a0c622d7,highway / undefined,1,0.017947483750137976
+development,a9671dd9-1c4e2778.jpg,a9671dd9,residential / dawn/dusk,1,0.23559143253088108
+development,6b5dcdcf-20689278.jpg,6b5dcdcf,residential / dawn/dusk,1,0.026307667258169142
+development,641ae97b-8bc8e3b9.jpg,641ae97b,residential / daytime,1,0.12067099871847647
+development,50c3ae15-59c858b6.jpg,50c3ae15,residential / daytime,1,0.010958847135421905
+development,1591c029-4e2841aa.jpg,1591c029,residential / night,1,0.20832034409691974
+development,09d9403c-f3d80edf.jpg,09d9403c,residential / night,1,0.033109006839684006
+development,5ec4866b-c67b48c7.jpg,5ec4866b,residential / undefined,1,0.00806852245492581
+development,739da56e-90202988.jpg,739da56e,city street / dawn/dusk,1,0.08506846443967353
+development,7ab81744-f6046a6a.jpg,7ab81744,city street / dawn/dusk,1,0.01674150258707417
+development,4c4c11bb-b113c941.jpg,4c4c11bb,city street / daytime,1,0.17383923536960483
+development,8c640d7d-a3fd54a3.jpg,8c640d7d,city street / daytime,1,0.013940141124697833
+development,56fba34f-cb9cfd4a.jpg,56fba34f,city street / night,1,0.11467763486176238
+development,239eef90-6dba9f60.jpg,239eef90,city street / night,1,0.013222225806029981
+development,5c1d97fd-ec6708a8.jpg,5c1d97fd,highway / dawn/dusk,1,0.0885979289841869
+development,88360352-f079dd5b.jpg,88360352,highway / dawn/dusk,1,0.015297995205995462
+development,87ca2979-d5158824.jpg,87ca2979,highway / daytime,1,0.08558644050825444
+development,3e7ed6ad-87ee042e.jpg,3e7ed6ad,highway / daytime,1,0.04522314876707685
+development,2a668ad9-e350c39e.jpg,2a668ad9,highway / night,1,0.10046510172610079
+development,420933eb-0e0e5636.jpg,420933eb,residential / dawn/dusk,1,0.07551998338196915
+development,08b7e1dc-3728a8ce.jpg,08b7e1dc,residential / dawn/dusk,1,0.05716877850811466
+development,3c68d944-1176a0a0.jpg,3c68d944,residential / daytime,1,0.1322998737513458
+development,39c2de15-bb9efbff.jpg,39c2de15,residential / daytime,1,0.029461164170830185
+development,854b2039-863791bc.jpg,854b2039,residential / night,1,0.08089222238936143
+development,2a5426eb-f3bb20d1.jpg,2a5426eb,residential / night,1,0.06967263536183389
+development,9d562bf8-ee020086.jpg,9d562bf8,city street / dawn/dusk,1,0.12434078250124553
+development,26cee5ad-76ef4a0d.jpg,26cee5ad,city street / dawn/dusk,1,0.02095378799059838
+development,536bb09d-06ff1305.jpg,536bb09d,city street / daytime,1,0.08486287186716064
+development,1abefa71-57f4e3d8.jpg,1abefa71,city street / daytime,1,0.03460358862891685
+development,770da829-cc228b81.jpg,770da829,city street / night,1,0.09249645180722167
+development,955a346d-3d4c6721.jpg,955a346d,city street / night,1,0.0695790094211546
+development,1624683c-59695631.jpg,1624683c,highway / dawn/dusk,1,0.023125104602976558
+development,70cc96e1-12663754.jpg,70cc96e1,highway / daytime,1,0.14910624021491428
+development,4edf0832-f5d483a4.jpg,4edf0832,highway / daytime,1,0.024279970050827875
+development,6561de80-c014a14d.jpg,6561de80,highway / night,1,0.12924519853730715
+development,0111523e-64c5acff.jpg,0111523e,highway / night,1,0.04344979008103628
+development,6c1c7398-c9f8ef46.jpg,6c1c7398,residential / dawn/dusk,1,0.10078843538090722
+development,0d058b4e-428f7a07.jpg,0d058b4e,residential / dawn/dusk,1,0.047168546858076525
+development,778f9c5e-fd98940a.jpg,778f9c5e,residential / daytime,1,0.19179837831756813
+development,b06ef369-cfdbd767.jpg,b06ef369,residential / daytime,1,0.04599255846811339
+development,0fc4a683-42d61e17.jpg,0fc4a683,residential / night,1,0.09880214127697323
+development,7c0ed1b8-cc3b2e88.jpg,7c0ed1b8,residential / night,1,0.04524331292189087
+development,0f1de9c3-e103c6b4.jpg,0f1de9c3,city street / dawn/dusk,1,0.1526256894293882
+development,a394d8b4-4c258e48.jpg,a394d8b4,city street / dawn/dusk,1,0.06136954464195601
+development,2d5aa536-8ae7b333.jpg,2d5aa536,city street / daytime,1,0.2049460380862546
+development,43bef9b7-2f655efe.jpg,43bef9b7,city street / daytime,1,0.05720915102193362
+development,77cc3d21-cfa2a954.jpg,77cc3d21,city street / night,1,0.0099337261204025
+development,95c23d07-40a1aa5a.jpg,95c23d07,highway / dawn/dusk,1,0.12550763976568446
+development,1a065e0a-ab69e54b.jpg,1a065e0a,highway / dawn/dusk,1,0.024846134551823093
+development,42704c8f-aa716718.jpg,42704c8f,highway / daytime,1,0.09418224364403052
+development,73bd6aac-8aab8494.jpg,73bd6aac,highway / daytime,1,0.047882279785538794
+development,3e46c470-47279481.jpg,3e46c470,highway / night,1,0.2688696966636261
+development,0749c9f8-591e1b5f.jpg,0749c9f8,highway / night,1,0.03212397990886891
+development,03626025-dbda4490.jpg,03626025,residential / dawn/dusk,1,0.09175476639810722
+development,298185ad-cab56198.jpg,298185ad,residential / dawn/dusk,1,0.03422815806809328
+development,26a3aaa7-d86aa1c5.jpg,26a3aaa7,residential / daytime,1,0.07541757634426949
+development,a2dc5fb1-fe93dc17.jpg,a2dc5fb1,residential / daytime,1,0.051985510906256215
+development,38cb5ce8-9d0f6927.jpg,38cb5ce8,residential / night,1,0.10445321615315518
+development,885601b9-d6111bb9.jpg,885601b9,residential / night,1,0.015920802894088475
+development,5c515515-c363b860.jpg,5c515515,city street / dawn/dusk,1,0.14400119551844826
+development,2f211ce7-01d0add4.jpg,2f211ce7,city street / dawn/dusk,1,0.00938973837720786
+development,09a7207a-38c16aec.jpg,09a7207a,city street / daytime,1,0.11369100341152064
+development,95b2cdab-60e42d61.jpg,95b2cdab,city street / daytime,1,0.044569775922810626
+development,43afdc54-c1ab7a51.jpg,43afdc54,city street / night,1,0.13268619683572289
+development,537f8cf5-2f1b5a22.jpg,537f8cf5,city street / night,1,0.02037903132576862
+development,9acb569b-3b0d475a.jpg,9acb569b,highway / dawn/dusk,1,0.08376361046570788
+development,1527851b-1eef42c5.jpg,1527851b,highway / dawn/dusk,1,0.009550666264837887
+development,7914f676-8a3016c6.jpg,7914f676,highway / daytime,1,0.3876919377142559
+development,a350556f-36537a77.jpg,a350556f,highway / daytime,1,0.012326643238938086
+development,6a339ded-3e76b215.jpg,6a339ded,highway / night,1,0.21896940000638274
+development,46004038-05a987fd.jpg,46004038,highway / night,1,0.019419688301828216
+development,a87ad477-37d56b14.jpg,a87ad477,residential / dawn/dusk,1,0.16357128350077965
+development,64303526-14d9ce48.jpg,64303526,residential / dawn/dusk,1,0.05835915846389497
+development,b0525554-9dd69a81.jpg,b0525554,residential / daytime,1,0.08188675834642742
+development,50218a94-4726124d.jpg,50218a94,residential / daytime,1,0.017264406496970572
+development,a16b72db-4f64c901.jpg,a16b72db,residential / night,1,0.09126283725341987
+development,61873b33-be93f3b0.jpg,61873b33,residential / night,1,0.014109681012096996
+development,7bf27bac-98f25bc7.jpg,7bf27bac,city street / dawn/dusk,1,0.10753962531996844
+development,10b29d06-9a296ff4.jpg,10b29d06,city street / dawn/dusk,1,0.028540774584096734
+development,3a69ad3b-a6d70210.jpg,3a69ad3b,city street / daytime,1,0.14003081058554298
+development,0922ff6e-43026f6b.jpg,0922ff6e,city street / daytime,1,0.024562932051746145
+development,286347dd-9dd6531d.jpg,286347dd,city street / night,1,0.09103582060023128
+development,039f729b-0fb582da.jpg,039f729b,city street / night,1,0.06133287142574828
+development,6b5a7c41-929029b9.jpg,6b5a7c41,highway / dawn/dusk,1,0.12399152940435502
+development,171d1ca6-12f7de21.jpg,171d1ca6,highway / dawn/dusk,1,0.03336478216284777
+development,ad11f402-4f0ce9f9.jpg,ad11f402,highway / daytime,1,0.09468004563806559
+development,096c4347-3c64a7b4.jpg,096c4347,highway / daytime,1,0.03632137493723321
+development,94ee2ecf-30824cd8.jpg,94ee2ecf,highway / night,1,0.2129371628484981
+development,06687ca4-d3f8f800.jpg,06687ca4,highway / night,1,0.01955280795267986
+development,6be300d3-a57d92ca.jpg,6be300d3,residential / dawn/dusk,1,0.1682874761997383
+development,4a129740-24965190.jpg,4a129740,residential / dawn/dusk,1,0.019272477557235653
+development,56ea88a1-19172cdc.jpg,56ea88a1,residential / daytime,1,0.1522355152900646
+development,619fdccd-d1ee571e.jpg,619fdccd,residential / daytime,1,0.031079294856705904
+development,1f921abe-33932af5.jpg,1f921abe,residential / night,1,0.081112184735313
+development,84c59ad5-2c38ee92.jpg,84c59ad5,residential / night,1,0.01938570099060055
+development,65d38155-aadd23b4.jpg,65d38155,city street / dawn/dusk,1,0.31849598694655906
+development,66e1650a-ba4f4841.jpg,66e1650a,city street / dawn/dusk,1,0.05429293995983693
+development,48fd0ad8-8fb9651f.jpg,48fd0ad8,city street / daytime,1,0.3324005008121885
+development,413166b2-a5307d98.jpg,413166b2,city street / daytime,1,0.06237298044137982
+development,066557f7-f2fe2ec0.jpg,066557f7,city street / night,1,0.19940180834635693
+development,350b3fb5-d5b52750.jpg,350b3fb5,city street / night,1,0.025784110678767503
+development,4fa3fa01-1385b720.jpg,4fa3fa01,highway / dawn/dusk,1,0.30059857719685573
+development,87c416b9-ff343999.jpg,87c416b9,highway / dawn/dusk,1,0.008483695420959335
+development,a988a266-5b4ca5f8.jpg,a988a266,highway / daytime,1,0.08413934135153385
+development,800e31d4-1d636552.jpg,800e31d4,highway / daytime,1,0.011812488684256441
+development,a88221be-ac4e37ca.jpg,a88221be,highway / night,1,0.07646025236698858
+development,75482b33-55281965.jpg,75482b33,highway / night,1,0.05539029013680741
+holdout,c9197398-2fea0795.jpg,c9197398,city street / daytime,9,0.10950566516161878
+holdout,b94a9ed0-08112e6a.jpg,b94a9ed0,city street / daytime,9,0.052035302733436366
+holdout,b8c1f257-22c2b2cc.jpg,b8c1f257,city street / night,9,0.3141836555440575
+holdout,bf183e49-9965b6a6.jpg,bf183e49,city street / night,9,0.06839925304304309
+holdout,c76fbaa1-990ee15a.jpg,c76fbaa1,highway / daytime,9,0.10444471424906684
+holdout,c4aa9a10-9e10483d.jpg,c4aa9a10,highway / daytime,9,0.02907878858282536
+holdout,c3968de8-21d6c364.jpg,c3968de8,highway / night,9,0.008828541431026501
+holdout,b2edfbf5-544c4e6e.jpg,b2edfbf5,residential / daytime,9,0.22557097925140845
+holdout,b2f4a409-5ddff11a.jpg,b2f4a409,residential / daytime,9,0.018518666251281644
+holdout,b6db6674-74fe17d1.jpg,b6db6674,city street / daytime,9,0.116478448416277
+holdout,c0fb59eb-895d806d.jpg,c0fb59eb,city street / daytime,9,0.048998863648443594
+holdout,c76e42a3-dac435c3.jpg,c76e42a3,city street / night,9,0.14061170460469236
+holdout,c8e79c93-00e1d82a.jpg,c8e79c93,city street / night,9,0.05153158164346269
+holdout,ba5516aa-14ba6efa.jpg,ba5516aa,highway / daytime,9,0.30778946293632403
+holdout,c38bdba6-cb18e83a.jpg,c38bdba6,highway / daytime,9,0.019693383662415447
+holdout,b46efeed-4e09d4a1.jpg,b46efeed,highway / night,9,0.03950070482732497
+holdout,c5a4ccc0-87c6df6e.jpg,c5a4ccc0,city street / daytime,9,0.08746039024886161
+holdout,c1d63428-737aac1d.jpg,c1d63428,city street / daytime,9,0.013781236673106477
+holdout,b997ec7a-af29d0ca.jpg,b997ec7a,city street / night,9,0.13719733588174723
+holdout,b38e631d-e2d95e18.jpg,b38e631d,city street / night,9,0.06801070022005498
+holdout,c897cc2b-4104fbc7.jpg,c897cc2b,highway / daytime,9,0.1036009315560387
+holdout,c1fa7950-56a78519.jpg,c1fa7950,highway / daytime,9,0.04204564475609754
+holdout,c6148dad-32f6f2b2.jpg,c6148dad,city street / daytime,9,0.10185410831710519
+holdout,c350632d-75a312d1.jpg,c350632d,city street / daytime,9,0.020814001753706343
+holdout,c003e0c6-ed98cc51.jpg,c003e0c6,city street / night,9,0.2521890490532636
+holdout,c5568343-87284a3a.jpg,c5568343,city street / night,9,0.03029688999280795
+holdout,bc4712a2-b5a5966b.jpg,bc4712a2,highway / daytime,9,0.06098823128027477
+holdout,b43eb946-c0cad251.jpg,b43eb946,city street / daytime,9,0.1627959758925967
+holdout,c4a19ba6-0d09788f.jpg,c4a19ba6,city street / daytime,9,0.040537052816977046
+holdout,b6b9069a-4908df6a.jpg,b6b9069a,city street / night,9,0.16821745612242348
+holdout,c1059f09-10ccdbd4.jpg,c1059f09,city street / night,9,0.023055421871841852
+holdout,bb5d0b6a-99b062c6.jpg,bb5d0b6a,highway / daytime,9,0.013192608577985774
+holdout,ba893ca0-7ad6a523.jpg,ba893ca0,city street / daytime,9,0.27032426155662903
+holdout,bc3edef9-98053500.jpg,bc3edef9,city street / daytime,9,0.0373489220439329
+holdout,c75e23fe-fbadb3fa.jpg,c75e23fe,city street / night,9,0.013111306245232096
+holdout,b1df722f-57d21f3f.jpg,b1df722f,highway / daytime,9,0.01301420165877932
+holdout,c53986c1-9107e7a9.jpg,c53986c1,city street / daytime,9,0.20157137721038235
+holdout,b4f4e648-58e39e89.jpg,b4f4e648,city street / daytime,9,0.03949268336707226
+holdout,c690ecdd-50b666c1.jpg,c690ecdd,city street / night,9,0.1758507697200465
+holdout,c6ed0e98-491efc53.jpg,c6ed0e98,city street / night,9,0.041890811588561436
+holdout,bda1cdfa-5da26736.jpg,bda1cdfa,highway / daytime,9,0.047744095880271786
+holdout,c9a3a466-84e613da.jpg,c9a3a466,city street / daytime,9,0.2626684061560104
+holdout,b85f5cc9-44db10f1.jpg,b85f5cc9,city street / daytime,9,0.05355170542166925
+holdout,c76141d9-21508c56.jpg,c76141d9,city street / night,9,0.12884887725351243
+holdout,ca1a87ef-783b4ceb.jpg,ca1a87ef,city street / night,9,0.015376956711478283
+holdout,c4130097-887da34f.jpg,c4130097,highway / daytime,9,0.013341787619793282
+holdout,be93769c-354d1d72.jpg,be93769c,city street / daytime,9,0.08292393459147104
+holdout,c8f61b8f-81c16429.jpg,c8f61b8f,city street / daytime,9,0.010143423004928475
+holdout,b9d11a21-9cc4a8bb.jpg,b9d11a21,city street / night,9,0.07273732765988081
+holdout,b3eafc22-1064ce9e.jpg,b3eafc22,highway / daytime,9,0.03218392563755957
+holdout,bdabbd46-59d2ac28.jpg,bdabbd46,city street / daytime,9,0.4196493843778761
+holdout,b31c98f7-a342fff6.jpg,b31c98f7,city street / daytime,9,0.04364330031896302
+holdout,ca098890-0947e76a.jpg,ca098890,city street / night,9,0.01584590532678323
+holdout,c3a94f80-27e0d36a.jpg,c3a94f80,highway / daytime,9,0.05183147131235271
+holdout,c49c1308-71384f70.jpg,c49c1308,city street / daytime,9,0.07842643799720617
+holdout,b84da41b-fe80f694.jpg,b84da41b,city street / daytime,9,0.0602941345770699
+holdout,c1675e95-6e450bc4.jpg,c1675e95,city street / night,9,0.01640764498288185
+holdout,c58a9085-abc0c295.jpg,c58a9085,highway / daytime,9,0.018944566496410544
+holdout,b415973a-b39bd6de.jpg,b415973a,city street / daytime,9,0.2926642435309432
+holdout,bc140c47-7caca472.jpg,bc140c47,city street / daytime,9,0.029093563122480303
+holdout,b8ab4367-297944fb.jpg,b8ab4367,city street / night,9,0.054501921586935335
+holdout,b61a8404-29009d48.jpg,b61a8404,highway / daytime,9,0.020468178011878838
+holdout,c0da399b-afffb28c.jpg,c0da399b,city street / daytime,9,0.13916200214116686
+holdout,c59500f0-d3272eb4.jpg,c59500f0,city street / daytime,9,0.03064030193238882
+holdout,bd1493ce-17a1f286.jpg,bd1493ce,highway / daytime,9,0.05891438701888506
+holdout,bac391de-5885bad6.jpg,bac391de,city street / daytime,9,0.09711900691410853
+holdout,b24071b8-b3ee1196.jpg,b24071b8,city street / daytime,9,0.06659930146047048
+holdout,b77f3729-fcbf9b93.jpg,b77f3729,highway / daytime,9,0.021650428629167502
+holdout,c6da617f-f5c8afd5.jpg,c6da617f,city street / daytime,9,0.1717378447095939
+holdout,bb69d2b0-fc67c3d9.jpg,bb69d2b0,city street / daytime,9,0.07378262213935893
+holdout,b4aa2f44-0c91b13d.jpg,b4aa2f44,highway / daytime,9,0.024363264190107158
+holdout,b9f22148-bb552f30.jpg,b9f22148,city street / daytime,9,0.11215806628181262
+holdout,bea74140-801c009e.jpg,bea74140,city street / daytime,9,0.01881823673683509
+holdout,bf76fa8e-889c317d.jpg,bf76fa8e,highway / daytime,9,0.020429327454621546
+holdout,b41d71c1-47e43030.jpg,b41d71c1,city street / daytime,9,0.09604798546666726
+holdout,b3d6c39a-07f81865.jpg,b3d6c39a,city street / daytime,9,0.017359831677158606
+holdout,c53941d4-889b2e48.jpg,c53941d4,highway / daytime,9,0.020454625679022478
+holdout,b709801c-c2f5bc24.jpg,b709801c,city street / daytime,9,0.14656734484035575
+holdout,c2b0aeff-8116fb32.jpg,c2b0aeff,city street / daytime,9,0.011276724974938054
+holdout,bc7a0adc-b360c4b1.jpg,bc7a0adc,highway / daytime,9,0.07361980819411977
+holdout,c84feccd-b5e6cf53.jpg,c84feccd,city street / daytime,9,0.12295891347250659
+holdout,c0945c0c-e16c694a.jpg,c0945c0c,city street / daytime,9,0.02907154374599788
+holdout,b7a9b166-01d09e6b.jpg,b7a9b166,city street / daytime,9,0.10837166777628182
+holdout,bce62e5c-19d7f2ce.jpg,bce62e5c,city street / daytime,9,0.06082253255071885
+holdout,c02d0ae3-bce5af86.jpg,c02d0ae3,city street / daytime,9,0.13424514904582832
+holdout,c25f97e6-3fe484e6.jpg,c25f97e6,city street / daytime,9,0.049759568464539765
+holdout,bd026bc5-9418706c.jpg,bd026bc5,city street / daytime,9,0.14508679705829852
+holdout,b9586e5c-33b83562.jpg,b9586e5c,city street / daytime,9,0.021310239395261107
+holdout,bf8463c9-7f1810d4.jpg,bf8463c9,city street / daytime,9,0.1819425390386322
+holdout,c90b5398-8d49f2f2.jpg,c90b5398,city street / daytime,9,0.0558684760457759
+holdout,b487a2fa-b74b81bc.jpg,b487a2fa,city street / daytime,9,0.18782333296809675
+holdout,b270d8e4-0f565398.jpg,b270d8e4,city street / daytime,9,0.06355378521876352
+holdout,b2ddae9c-9aafceae.jpg,b2ddae9c,city street / daytime,9,0.3087775335328571
+holdout,c6f6368c-082957c9.jpg,c6f6368c,city street / daytime,9,0.02533597469397294
+holdout,c4c4db55-82c87232.jpg,c4c4db55,city street / daytime,9,0.42881747158704314
+holdout,c1d2a1ff-3fe5e395.jpg,c1d2a1ff,city street / daytime,9,0.07415157146574693
+holdout,b5c324dc-68f1aa1d.jpg,b5c324dc,city street / daytime,9,0.25595498778056147
+holdout,bb99539a-4fd21cfa.jpg,bb99539a,city street / daytime,9,0.057514942437243775
+holdout,c1d28a8a-6ce21619.jpg,c1d28a8a,city street / daytime,9,0.21978171172165215
+holdout,b7b554e4-753c2c08.jpg,b7b554e4,city street / daytime,9,0.055848354136150906
+holdout,c0a7fac6-3b412647.jpg,c0a7fac6,city street / daytime,9,0.11651304253444737
+holdout,c61c91ec-1c678f63.jpg,c61c91ec,city street / daytime,9,0.044101376775010415
+holdout,bf97082f-7b5ec66c.jpg,bf97082f,city street / daytime,9,0.07934514746710794
+holdout,c7796b42-3936bdf3.jpg,c7796b42,city street / daytime,9,0.06960509699756388
+holdout,b5b17442-2f6d4b97.jpg,b5b17442,city street / daytime,9,0.45708017237455256
+holdout,b3563bcf-1962e18d.jpg,b3563bcf,city street / daytime,9,0.05141581692686129
+holdout,bd0a1433-99c735e8.jpg,bd0a1433,city street / daytime,9,0.08704340742311122
+holdout,b26cfcdc-7b00747d.jpg,b26cfcdc,city street / daytime,9,0.01678526418926479
+holdout,b71bf87d-894c1a21.jpg,b71bf87d,city street / daytime,9,0.1719126162670096
+holdout,c718a581-814b4e2d.jpg,c718a581,city street / daytime,9,0.04213926211710423
+holdout,be83fbfa-53a6b842.jpg,be83fbfa,city street / daytime,9,0.06746746760349312
+holdout,ba0a9afb-ba786259.jpg,ba0a9afb,city street / daytime,9,0.058087697533792934
+holdout,c0c8efe2-2efe6ba7.jpg,c0c8efe2,city street / dawn/dusk,1,0.10507257684484379
+holdout,bdf19076-c53d74c5.jpg,bdf19076,city street / dawn/dusk,1,0.015257801359377049
+holdout,ca56690a-05ed80e9.jpg,ca56690a,city street / daytime,1,0.3002066155298664
+holdout,bffbaf67-67882851.jpg,bffbaf67,city street / daytime,1,0.009262870599212922
+holdout,b6579e76-9da25188.jpg,b6579e76,city street / night,1,0.18764117813350611
+holdout,beb53c44-1aa54ed7.jpg,beb53c44,city street / night,1,0.014613840343977516
+holdout,b975a665-43da0ef1.jpg,b975a665,highway / dawn/dusk,1,0.23228213129521777
+holdout,bdd2e58a-f9784bf8.jpg,bdd2e58a,highway / dawn/dusk,1,0.017504523665306793
+holdout,bd204fcd-75ab6967.jpg,bd204fcd,highway / daytime,1,0.08079591777029321
+holdout,c0e7271a-a3c8d55f.jpg,c0e7271a,highway / daytime,1,0.017900329628403624
+holdout,b5bfa85b-f1387252.jpg,b5bfa85b,highway / night,1,0.1053715805135456
+holdout,c614250f-8197deb8.jpg,c614250f,highway / night,1,0.04514600166767658
+holdout,b7bcc17a-3d51ea5e.jpg,b7bcc17a,residential / dawn/dusk,1,0.016424538102221185
+holdout,be926190-5293afb9.jpg,be926190,residential / daytime,1,0.13167702508210227
+holdout,c0726425-0b2f4892.jpg,c0726425,residential / daytime,1,0.03243907909751645
+holdout,bd57e60e-d36607eb.jpg,bd57e60e,residential / night,1,0.09681888282631303
+holdout,c6b748e6-e281f93f.jpg,c6b748e6,residential / night,1,0.01163992666409196
+holdout,b783536b-93708b03.jpg,b783536b,city street / dawn/dusk,1,0.14554909941270003
+holdout,b3b4c0fe-2683b31e.jpg,b3b4c0fe,city street / dawn/dusk,1,0.07050580989584197
+holdout,bc2e185c-229fdd44.jpg,bc2e185c,city street / daytime,1,0.086567636758229
+holdout,c4c5ba90-bb1f87c2.jpg,c4c5ba90,city street / daytime,1,0.02227356064265584
+holdout,c97fc7da-4bca948f.jpg,c97fc7da,city street / night,1,0.13259381119797975
+holdout,b9c66ce6-57fa7e69.jpg,b9c66ce6,city street / night,1,0.016202589554920172
+holdout,bfd74a4a-94602dce.jpg,bfd74a4a,highway / dawn/dusk,1,0.10381621856982805
+holdout,bc7b78f1-bdbc2b5a.jpg,bc7b78f1,highway / dawn/dusk,1,0.03141629639373183
+holdout,b2b2f563-ec318c61.jpg,b2b2f563,highway / daytime,1,0.19097716242101567
+holdout,bb9a3460-97d249c3.jpg,bb9a3460,highway / daytime,1,0.017237475370885498
+holdout,c2021f20-5b9772ba.jpg,c2021f20,highway / night,1,0.0967637334600814
+holdout,c5f0cacd-3c4333b4.jpg,c5f0cacd,highway / night,1,0.04814662875659441
+holdout,c4ab81ac-d0b2d9d3.jpg,c4ab81ac,residential / dawn/dusk,1,0.09374345838439074
+holdout,ca309fd3-f767659b.jpg,ca309fd3,residential / dawn/dusk,1,0.02452216864128598
+holdout,bb7fd291-bf28c0b5.jpg,bb7fd291,residential / daytime,1,0.13740799595941328
+holdout,c60deb3c-d8219cc9.jpg,c60deb3c,residential / daytime,1,0.009189976609491316
+holdout,b821ab2e-089c3379.jpg,b821ab2e,residential / night,1,0.09525950362774893
+holdout,b81b8523-024d30e0.jpg,b81b8523,residential / night,1,0.023290983606781824
+holdout,c98232a2-4e9128ce.jpg,c98232a2,city street / dawn/dusk,1,0.12714602969880603
+holdout,b61f19ba-48885e8c.jpg,b61f19ba,city street / dawn/dusk,1,0.06429048586640063
+holdout,c4adecb8-62235513.jpg,c4adecb8,city street / daytime,1,0.20447843783910957
+holdout,ca24a6cf-59fe35d2.jpg,ca24a6cf,city street / daytime,1,0.0748277783691757
+holdout,c13b9590-54527388.jpg,c13b9590,city street / night,1,0.10940656519410175
+holdout,bdeec3db-2a9088a9.jpg,bdeec3db,city street / night,1,0.01620245427423824
+holdout,c3a18207-504667c7.jpg,c3a18207,highway / dawn/dusk,1,0.33688049819832505
+holdout,b3a1e72b-f46924ca.jpg,b3a1e72b,highway / dawn/dusk,1,0.029068884000470422
+holdout,b4ad971b-6ca3cd79.jpg,b4ad971b,highway / daytime,1,0.08360664957861637
+holdout,b3386c15-1c922cea.jpg,b3386c15,highway / daytime,1,0.013047263463535418
+holdout,c06defbe-fff19cfc.jpg,c06defbe,highway / night,1,0.07554868723574767
+holdout,b2331b83-648e56ca.jpg,b2331b83,highway / night,1,0.015186738343732319
+holdout,c6352da9-dbb06c04.jpg,c6352da9,residential / dawn/dusk,1,0.08211978069689231
+holdout,c566026b-2879276d.jpg,c566026b,residential / dawn/dusk,1,0.06831816527543765
+holdout,c56f2163-005261fc.jpg,c56f2163,residential / daytime,1,0.09266403594638303
+holdout,bbe95ad4-1df76d9d.jpg,bbe95ad4,residential / daytime,1,0.0319779857518158
+holdout,c748c1a1-b41ff490.jpg,c748c1a1,residential / night,1,0.12316663821276705
+holdout,ba9ac2e8-67f85af0.jpg,ba9ac2e8,residential / night,1,0.014931242926504534
+holdout,b5e6efc0-d83e76ab.jpg,b5e6efc0,city street / dawn/dusk,1,0.10729020851134852
+holdout,b3c094d3-75cda540.jpg,b3c094d3,city street / dawn/dusk,1,0.07189801120137783
+holdout,b213e4eb-09c01a17.jpg,b213e4eb,city street / daytime,1,0.0862441486035013
+holdout,b2da7e9c-6fe28d5e.jpg,b2da7e9c,city street / daytime,1,0.014337087038393767
+holdout,c3f50821-a7ea98ab.jpg,c3f50821,city street / night,1,0.24706158631027145
+holdout,c00fffc0-bd41df0c.jpg,c00fffc0,city street / night,1,0.011184141512337929
+holdout,c680eea3-5a7f9086.jpg,c680eea3,highway / dawn/dusk,1,0.15180887381192032
+holdout,b4253085-22b9e610.jpg,b4253085,highway / dawn/dusk,1,0.04178264898125774
+holdout,b242929f-3051abca.jpg,b242929f,highway / daytime,1,0.08356271505289445
+holdout,c9dedfc8-b23ac57e.jpg,c9dedfc8,highway / daytime,1,0.05003250282092375
+holdout,c8bf003e-c4202676.jpg,c8bf003e,highway / night,1,0.22430353821647203
+holdout,b81771ca-32f6b949.jpg,b81771ca,highway / night,1,0.00977930970794908
+holdout,b2036451-aa924fd1.jpg,b2036451,residential / dawn/dusk,1,0.0874519294349165
+holdout,b8bf322e-36122f48.jpg,b8bf322e,residential / dawn/dusk,1,0.019620134081096762
+holdout,bfaa6e54-0aeb77a6.jpg,bfaa6e54,residential / daytime,1,0.4532622302881705
+holdout,b5a72f23-72643897.jpg,b5a72f23,residential / daytime,1,0.013184895815358439
+holdout,b3e08585-1fcf0877.jpg,b3e08585,residential / night,1,0.08568423896232645
+holdout,b5465c6e-dd8af9d0.jpg,b5465c6e,residential / night,1,0.015376933905991813
+holdout,b2576c8c-2924c365.jpg,b2576c8c,city street / dawn/dusk,1,0.09157491251132482
+holdout,c46ae02f-e7635cbf.jpg,c46ae02f,city street / dawn/dusk,1,0.06538001597156906
+holdout,be651ed5-5ee1f563.jpg,be651ed5,city street / daytime,1,0.31167273208773144
+holdout,b42df626-e358ca4a.jpg,b42df626,city street / daytime,1,0.045478964508178024
+holdout,bde48e24-e9aba0dc.jpg,bde48e24,city street / night,1,0.11104965272466134
+holdout,c42e0040-72f94280.jpg,c42e0040,city street / night,1,0.016494147104486757
+holdout,bd3bd3ab-cfd5b40e.jpg,bd3bd3ab,highway / dawn/dusk,1,0.13242329989123797
+holdout,bcb111bb-fed9e9ca.jpg,bcb111bb,highway / dawn/dusk,1,0.01903684376448771
+holdout,be819732-9cff62ba.jpg,be819732,highway / daytime,1,0.07999350702053405
+holdout,b7f452e4-1e8b6f3a.jpg,b7f452e4,highway / daytime,1,0.010864451544758782
+holdout,c2c8b275-cd37b639.jpg,c2c8b275,highway / night,1,0.14416666392359564
+holdout,b510fa10-390f3d97.jpg,b510fa10,highway / night,1,0.011522686168814775
+holdout,c417a291-7802692d.jpg,c417a291,residential / dawn/dusk,1,0.08248780240210117
+holdout,c793b29d-cdc60db3.jpg,c793b29d,residential / dawn/dusk,1,0.024263726929975228
+holdout,bed001a8-6cd3d8be.jpg,bed001a8,residential / daytime,1,0.1011329521318578
+holdout,bdaa85ab-e9df4c81.jpg,bdaa85ab,residential / daytime,1,0.01897029969531466
+holdout,c0fc4716-6f3d5d3d.jpg,c0fc4716,residential / night,1,0.17803327144187994
+holdout,c138a567-c79aac4f.jpg,c138a567,residential / night,1,0.01983337076022117
+holdout,b21c86ac-71205084.jpg,b21c86ac,city street / dawn/dusk,1,0.26445822215913267
+holdout,b462d8a3-a32ccc75.jpg,b462d8a3,city street / dawn/dusk,1,0.023403596708768903
+holdout,bbe207fc-bee772a7.jpg,bbe207fc,city street / daytime,1,0.16223796748608718
+holdout,c1a2f331-c407620f.jpg,c1a2f331,city street / daytime,1,0.019370661266789643
+holdout,c6e3fc7e-9262d8ed.jpg,c6e3fc7e,city street / night,1,0.17252291190842145
+holdout,c5b6c311-9841604a.jpg,c5b6c311,city street / night,1,0.04145723012261745
+holdout,b9fa66d8-a5fce3c5.jpg,b9fa66d8,highway / dawn/dusk,1,0.012720442598335666
+holdout,c723ad21-efed33e5.jpg,c723ad21,highway / daytime,1,0.0959973283732889
+holdout,c1f9f357-ab0da339.jpg,c1f9f357,highway / daytime,1,0.054623947942734424
+holdout,ca0eb18c-772780e0.jpg,ca0eb18c,highway / night,1,0.07628281212315448
+holdout,be278041-2173a980.jpg,be278041,highway / night,1,0.014237406530125457
+holdout,c5ae7bf8-25901c98.jpg,c5ae7bf8,residential / daytime,1,0.08591767553983327
+holdout,b8c21917-b001727c.jpg,b8c21917,residential / daytime,1,0.03588380399727325
+holdout,bd14a97d-cb209ed9.jpg,bd14a97d,residential / night,1,0.10211085102134115
+holdout,ba0a827b-06f3b51a.jpg,ba0a827b,residential / night,1,0.05389853111377554
+holdout,bf165ce1-a936b909.jpg,bf165ce1,city street / dawn/dusk,1,0.10374375340174209
+holdout,bd5a0062-f462f63f.jpg,bd5a0062,city street / dawn/dusk,1,0.020847704123271457
+holdout,c121b93f-b2ee73d4.jpg,c121b93f,city street / daytime,1,0.06861195360762917
+holdout,c7429cad-6e71e583.jpg,c7429cad,city street / night,1,0.10876497158135463
+holdout,b54d9c61-9647a82e.jpg,b54d9c61,city street / night,1,0.01478663728985974
+holdout,b7b89e71-e92f6983.jpg,b7b89e71,highway / dawn/dusk,1,0.02805449296606814
+holdout,b5046f1e-0674657f.jpg,b5046f1e,highway / daytime,1,0.08509775281477004
+holdout,b69191ad-9c9cfe44.jpg,b69191ad,highway / daytime,1,0.011644197145768132
+holdout,b4d18d1a-030f0601.jpg,b4d18d1a,highway / night,1,0.07808548787896048
+holdout,c69d1519-f8c8bbe8.jpg,c69d1519,highway / night,1,0.07090101901362499
+holdout,b99aea27-68a2c988.jpg,b99aea27,residential / dawn/dusk,1,0.05551827010672072
+holdout,c1fbed4d-18be096c.jpg,c1fbed4d,residential / daytime,1,0.12106672994244781
+holdout,bd0829be-8ed71976.jpg,bd0829be,residential / daytime,1,0.03966355005166902
+holdout,b5191523-9c2c4c83.jpg,b5191523,residential / night,1,0.2518114355847386
+holdout,b3c672a8-b7b886ae.jpg,b3c672a8,residential / night,1,0.03358077520692096
+holdout,ca095e13-ac7f314a.jpg,ca095e13,city street / dawn/dusk,1,0.14551153948353646
+holdout,b415cc29-7371aa85.jpg,b415cc29,city street / dawn/dusk,1,0.0612761608789352
+holdout,be3294d0-a580161f.jpg,be3294d0,city street / daytime,1,0.09035869941130084
+holdout,ba9baf3d-415342a2.jpg,ba9baf3d,city street / daytime,1,0.021374630272921618
+holdout,c0bbcd5e-e207560d.jpg,c0bbcd5e,city street / night,1,0.12027815416021366
+holdout,b5b023a6-de26d2b2.jpg,b5b023a6,city street / night,1,0.06912835069280092
+holdout,c8ef6dea-8a327e57.jpg,c8ef6dea,highway / dawn/dusk,1,0.009219486063243503
+holdout,b843ef1b-f173bd21.jpg,b843ef1b,highway / daytime,1,0.08886646507535273
+holdout,c6bf8d8a-b5474262.jpg,c6bf8d8a,highway / daytime,1,0.04423069985523856
+holdout,bbcf6d54-4923f0f0.jpg,bbcf6d54,highway / night,1,0.08398753199451629
+holdout,b7c8c7f6-54290bbc.jpg,b7c8c7f6,highway / night,1,0.00862704483725312
+holdout,b86413b9-c5b79892.jpg,b86413b9,residential / dawn/dusk,1,0.04244197166451532
+holdout,c703904e-4aae94cd.jpg,c703904e,residential / daytime,1,0.1694783274675721
+holdout,be47d849-da84aa8a.jpg,be47d849,residential / daytime,1,0.04574049329072221
+holdout,b5780de7-94313c5f.jpg,b5780de7,residential / night,1,0.09762250771449331
+holdout,c66cd6fa-73c96046.jpg,c66cd6fa,residential / night,1,0.02661186324961516
+holdout,bff4bb8b-8a96fd04.jpg,bff4bb8b,city street / dawn/dusk,1,0.1101026093559357
+holdout,bae16c60-e19bbf7a.jpg,bae16c60,city street / dawn/dusk,1,0.039868279470318575
+holdout,b3ea802a-c689de9a.jpg,b3ea802a,city street / daytime,1,0.07993430574080264
+holdout,b690989d-07e39c92.jpg,b690989d,city street / daytime,1,0.013753288701907177
+holdout,b4b09f5b-11633a17.jpg,b4b09f5b,city street / night,1,0.1062383346976744
+holdout,c2f57401-4dbd1948.jpg,c2f57401,city street / night,1,0.031964440730080645
+holdout,b757ae91-a9093726.jpg,b757ae91,highway / dawn/dusk,1,0.013262397635872886
+holdout,b8b15e54-f8461121.jpg,b8b15e54,highway / daytime,1,0.07875623297420363
+holdout,c3593016-43a3f33f.jpg,c3593016,highway / daytime,1,0.0334345945673446
+holdout,b83ec6be-c9cddfb2.jpg,b83ec6be,highway / night,1,0.04782878487350498
+holdout,c723a926-c9bf868b.jpg,c723a926,residential / dawn/dusk,1,0.015590326479354221
+holdout,c7d72934-2162b615.jpg,c7d72934,residential / daytime,1,0.15126731761687612
+holdout,c85ca3b9-72a968aa.jpg,c85ca3b9,residential / daytime,1,0.05728530389444075
+holdout,b5479087-69c9f292.jpg,b5479087,residential / night,1,0.08780061543831588
+holdout,c08493f0-0afee671.jpg,c08493f0,residential / night,1,0.043303804887514716
+holdout,bf622d4e-cfdc02ae.jpg,bf622d4e,city street / dawn/dusk,1,0.08126950539150982
+holdout,c327ace4-9dfe6490.jpg,c327ace4,city street / daytime,1,0.14403082103611675
+holdout,b47262a4-b17e0871.jpg,b47262a4,city street / daytime,1,0.05886324113424419
+holdout,c2216e26-f9faa96a.jpg,c2216e26,city street / night,1,0.10414973723904508
+holdout,bb185003-ebc11af9.jpg,bb185003,city street / night,1,0.026570531107588176
+holdout,ba5c759c-2bfd1d3c.jpg,ba5c759c,highway / dawn/dusk,1,0.029539398317841015
+holdout,b2db41a2-721e0f4e.jpg,b2db41a2,highway / daytime,1,0.21222577211833457
+holdout,bb34331a-41c530d0.jpg,bb34331a,highway / daytime,1,0.009211366061045025
+holdout,b2cf78ec-6043f571.jpg,b2cf78ec,highway / night,1,0.09510267023780535
+holdout,b6741a2c-5fd7704c.jpg,b6741a2c,highway / night,1,0.018600489221140472
+holdout,bb0475d9-dda53a5a.jpg,bb0475d9,residential / dawn/dusk,1,0.0432944928438797
+holdout,bab692c9-3cd892ff.jpg,bab692c9,residential / daytime,1,0.1885875405226961
+holdout,bbb46ace-1e415c05.jpg,bbb46ace,residential / daytime,1,0.024428519532150934
+holdout,c39375fb-4de2d085.jpg,c39375fb,residential / night,1,0.08602673130845587
+holdout,bf7355b8-f5de162f.jpg,bf7355b8,residential / night,1,0.026966244154177376
+holdout,bfa23f26-588ee4a8.jpg,bfa23f26,city street / dawn/dusk,1,0.10014314651629869
+holdout,b6decb24-fffc40f7.jpg,b6decb24,city street / dawn/dusk,1,0.019595189502418526
+holdout,c911f50f-e7958776.jpg,c911f50f,city street / daytime,1,0.08770401549740811
+holdout,b486e8ba-a96e55e5.jpg,b486e8ba,city street / daytime,1,0.03261041991696465
+holdout,b1ca8418-84a133a0.jpg,b1ca8418,city street / night,1,0.10433894358051223
+holdout,b63368bc-17582ebd.jpg,b63368bc,city street / night,1,0.040172663764529326
+holdout,c1c8cf02-3ada98f8.jpg,c1c8cf02,highway / dawn/dusk,1,0.008012698631696104
+holdout,c5bd516c-decd0287.jpg,c5bd516c,highway / daytime,1,0.1151810385631763
+holdout,c5588233-76a1ecf3.jpg,c5588233,highway / daytime,1,0.04231094471284277
+holdout,c43df889-173cde62.jpg,c43df889,highway / night,1,0.07547338164841381
+holdout,c65d48bf-be0f479e.jpg,c65d48bf,highway / night,1,0.008656579473616392
+holdout,b2ae0446-4b0bfda7.jpg,b2ae0446,residential / dawn/dusk,1,0.017087491942400505
+holdout,c82d1b73-4138f567.jpg,c82d1b73,residential / daytime,1,0.08787752695493288
+holdout,c1f5ccf1-3db75c28.jpg,c1f5ccf1,residential / night,1,0.09873170478444697
+holdout,c877c1e3-d9eaa422.jpg,c877c1e3,residential / night,1,0.042938209475009426

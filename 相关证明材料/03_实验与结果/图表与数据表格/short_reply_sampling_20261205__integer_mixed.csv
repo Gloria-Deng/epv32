@@ -1,0 +1,6 @@
+model,target_hits,targets,mixed_hits,false_triggers,extra_triggers
+official,68,192,28,6,0
+original/20261205,64,192,27,6,0
+original/20261206,68,192,29,5,0
+short-reply/20261205,63,192,28,5,1
+short-reply/20261206,67,192,28,3,1

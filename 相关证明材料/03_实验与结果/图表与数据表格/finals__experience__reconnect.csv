@@ -1,0 +1,7 @@
+﻿step,status,live,reconnect,elapsed_ms,scores,cycles,written
+initial,200,True,True,21950.97,,,28480
+board,200,True,,177.419,"[-21, -23, -24, 11, -25, -3, -30, -45, 7, -32]",34784,0
+fallback,200,False,,43.886,"[-21, -23, -24, 11, -25, -3, -30, -45, 7, -32]",,
+strict,503,,,1.984,,,
+reconnect,200,True,True,28224.976,,,28480
+board again,200,True,,10.862,"[-21, -23, -24, 11, -25, -3, -30, -45, 7, -32]",34784,0

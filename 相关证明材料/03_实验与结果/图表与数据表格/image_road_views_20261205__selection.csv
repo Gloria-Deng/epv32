@@ -1,0 +1,2 @@
+center,mode,scales,bias,lift,photos,outdoor_car,outdoor_truck,retained_car,retained_truck,selection_score
+0.58,detail,0.58/0.72,0.08,0.015,210,31,19,34,34,0.1791158536585366

@@ -1,0 +1,2 @@
+Two fresh WAV files: both triggered at 4000 and 7250 ms, 29 windows each.
+Long 48 kHz stereo: 478 window scores and trigger decisions matched the published configuration.

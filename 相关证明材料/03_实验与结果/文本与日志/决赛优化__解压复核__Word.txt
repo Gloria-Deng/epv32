@@ -1,0 +1,2 @@
+DOCX_COVER_LINES n=2 centered=True
+WROTE results/finals/答辩/参赛项目设计报告.docx  标题=23 正文=50 表格=3 代码块=0 图=5

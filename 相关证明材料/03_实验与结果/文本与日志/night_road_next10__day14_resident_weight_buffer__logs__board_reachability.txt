@@ -1,0 +1,14 @@
+Test-NetConnection 192.168.2.99 -Port 22
+
+ComputerName     : 192.168.2.99
+RemoteAddress    : 192.168.2.99
+RemotePort       : 22
+TcpTestSucceeded : True
+PingSucceeded    : False
+
+
+credential_file=present
+
+SSH login: OK
+
+SSH uname: Linux pynq 6.6.10-xilinx-v2024.1-g3c0eca68c652 #1 SMP PREEMPT Sat Apr 27 05:22:24 UTC 2024 armv7l armv7l armv7l GNU/Linux

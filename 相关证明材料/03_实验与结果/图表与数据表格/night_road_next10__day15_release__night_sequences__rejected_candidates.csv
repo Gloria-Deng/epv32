@@ -1,0 +1,9 @@
+official_sequence_id,reviewed_seconds,decision,reason
+N02022,0;0.5,reject_no_vehicle,1280×720原图可见多辆汽车，小联系图漏看。
+N08011,0;0.5,reject_no_vehicle,1280×720原图可见至少4辆汽车。
+N02026,0;2,reject_no_vehicle,桥面原图可见车辆灯光和可辨识汽车。
+N03008,0;2,reject_no_vehicle,道路原图可见多辆汽车。
+N02020,0;2,reject_no_vehicle,广场边缘和路口可见停放/行驶车辆。
+N04010,0;2,reject_no_vehicle,停车场原图可见停放车辆。
+N04037,0;2,reject_no_vehicle,停车场原图可见停放车辆。
+N08019,0;1,use_vehicle_only,道路中有可辨识汽车，不作负样本。

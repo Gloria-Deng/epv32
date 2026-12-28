@@ -1,0 +1,26 @@
+sequence_id,official_sequence_name,split,candidate_file_id,capture_date,camera_model,sequence_basis,reviewed_frames,confirmed_no_vehicle,confirmed_vehicle,pending,official_boxes,complete_no_vehicle_sequence,candidate_use,file_ids
+dvn_test_00218_visual,unknown,test,00218,unknown,unknown,single candidate only; sequence boundary unresolved,1,0,1,0,0,no,exclude,00218
+dvn_test_00241_visual,unknown,test,00241,unknown,unknown,single candidate only; sequence boundary unresolved,1,0,1,0,0,no,exclude,00241
+dvn_test_00510_visual,unknown,test,00510,unknown,unknown,single candidate only; sequence boundary unresolved,1,0,1,0,0,no,exclude,00510
+dvn_test_05942_visual,unknown,test,05942,unknown,unknown,visual continuity with adjacent downloaded frame(s); official sequence ID not published,2,1,1,0,121,no,final_eval_only,05942|05943
+dvn_test_06074_visual,unknown,test,06074,unknown,unknown,visual continuity with adjacent downloaded frame(s); official sequence ID not published,2,1,1,0,42,no,final_eval_only,06074|06075
+dvn_test_06489_visual,unknown,test,06489,unknown,unknown,visual continuity with adjacent downloaded frame(s); official sequence ID not published,3,1,2,0,31,no,final_eval_only,06488|06489|06490
+dvn_test_07060_visual,unknown,test,07060,unknown,unknown,visual continuity with adjacent downloaded frame(s); official sequence ID not published,3,1,1,1,60,no,final_eval_only,07059|07060|07061
+dvn_test_07245_visual,unknown,test,07245,unknown,unknown,single candidate only; sequence boundary unresolved,1,0,1,0,0,no,exclude,07245
+dvn_test_07339_visual,unknown,test,07339,unknown,unknown,visual continuity with adjacent downloaded frame(s); official sequence ID not published,2,1,1,0,120,no,final_eval_only,07338|07339
+dvn_test_07972_visual,unknown,test,07972,unknown,unknown,visual continuity with adjacent downloaded frame(s); official sequence ID not published,2,1,0,1,32,unknown,final_eval_only,07972|07973
+dvn_test_08369_visual,unknown,test,08369,unknown,unknown,single candidate only; sequence boundary unresolved,1,0,0,1,0,unknown,exclude,08369
+dvn_train_00810_visual,unknown,train,00810,unknown,unknown,visual continuity with adjacent downloaded frame(s); official sequence ID not published,3,1,2,0,4,no,final_eval_only,00809|00810|00811
+dvn_train_08059_visual,unknown,train,08059,unknown,unknown,single candidate only; sequence boundary unresolved,1,0,1,0,0,no,exclude,08059
+dvn_train_09630_visual,unknown,train,09630,unknown,unknown,visual continuity with adjacent downloaded frame(s); official sequence ID not published,2,1,1,0,7,no,final_eval_only,09630|09632
+dvn_train_10753_visual,unknown,train,10753,unknown,unknown,visual continuity with adjacent downloaded frame(s); official sequence ID not published,3,1,2,0,11,no,final_eval_only,10752|10753|10754
+dvn_train_12503_visual,unknown,train,12503,unknown,unknown,visual continuity with adjacent downloaded frame(s); official sequence ID not published,3,1,1,1,118,no,final_eval_only,12502|12503|12504
+dvn_train_13489_visual,unknown,train,13489,unknown,unknown,visual continuity with adjacent downloaded frame(s); official sequence ID not published,2,1,0,1,21,unknown,final_eval_only,13489|13490
+dvn_train_14798_visual,unknown,train,14798,unknown,unknown,visual continuity with adjacent downloaded frame(s); official sequence ID not published,2,1,1,0,10,no,final_eval_only,14797|14798
+dvn_train_15167_visual,unknown,train,15167,unknown,unknown,visual continuity with adjacent downloaded frame(s); official sequence ID not published,2,1,1,0,18,no,final_eval_only,15167|15168
+dvn_train_15521_visual,unknown,train,15521,unknown,unknown,single candidate only; sequence boundary unresolved,1,0,0,1,0,unknown,exclude,15521
+dvn_train_15970_visual,unknown,train,15970,unknown,unknown,visual continuity with adjacent downloaded frame(s); official sequence ID not published,3,1,2,0,92,no,final_eval_only,15967|15970|15972
+dvn_train_16069_visual,unknown,train,16069,unknown,unknown,visual continuity with adjacent downloaded frame(s); official sequence ID not published,3,1,2,0,24,no,final_eval_only,16068|16069|16070
+dvn_train_17554_visual,unknown,train,17554,unknown,unknown,visual continuity with adjacent downloaded frame(s); official sequence ID not published,2,1,1,0,27,no,final_eval_only,17554|17555
+dvn_train_17726_visual,unknown,train,17726,unknown,unknown,visual continuity with adjacent downloaded frame(s); official sequence ID not published,2,1,1,0,18,no,final_eval_only,17726|17727
+dvn_val_01320_visual,unknown,val,01320,unknown,unknown,visual continuity with adjacent downloaded frame(s); official sequence ID not published,3,1,2,0,79,no,final_eval_only,01319|01320|01321

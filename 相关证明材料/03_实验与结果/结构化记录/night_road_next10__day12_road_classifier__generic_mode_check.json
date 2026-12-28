@@ -1,0 +1,8 @@
+{
+  "samples": 23645,
+  "correct": 12863,
+  "accuracy": 0.5440050750687249,
+  "matches_formal_total": true,
+  "inference_rerun": false,
+  "source": "archived generic_per_sample.csv"
+}

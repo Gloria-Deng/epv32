@@ -1,0 +1,10 @@
+metric,formal_archived,candidate_day13,candidate_minus_formal
+slice_luts,14260,14752,492
+slice_registers,5626,5699,73
+lut_as_distributed_ram,88,260,172
+block_ram_tiles,13,13,0
+clock_period_ns,33.0,33.0,0.0
+clock_mhz,30.303,30.303,0.0
+wns_ns,1.8,0.967,-0.8330000000000001
+whs_ns,0.027,0.04,0.013000000000000001
+max_frequency_mhz,32.05128205128205,31.21780663690569,-0.8334754143763625

@@ -1,0 +1,36 @@
+baseline RESULTS 13123 19123 3847 3420861719 3367549388 9505 4097 0 36504 3473431 4291559398 4290379724 4291362744 2424865 weight_words=2304 weight_events=576 active_cycles=18967 stall_cycles=4743 commit_cycles=14224
+CATEGORIES 576,2880,3456 8,40,48 2304,1744,4048 9216,0,9216 512,0,512 1608,79,1687
+ISSUES weight=576 bias=4 multiplier=4 weight_words=2304 bias_words=16 multiplier_words=16 vmac4s=9216 input_lw=2304 stack_lw=148 output_sw=256 stack_sw=108 other_loads=0 other_stores=0 all_loads=2452 all_stores=364
+STACK 2147530240 2147532288 96
+D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\results\bench\night_road_next10\day12_conv2_weight_buffer\sim\weight_buffer_bench.v:193: $finish called at 514630000 (1ps)
+
+candidate RESULTS 13123 17395 3847 3420861719 3367549388 9505 4097 0 34776 3473431 4291559398 4290379724 4291362744 2424865 weight_words=576 weight_events=144 active_cycles=17239 stall_cycles=3015 commit_cycles=14224
+CATEGORIES 576,1152,1728 8,40,48 2304,1744,4048 9216,0,9216 512,0,512 1608,79,1687
+ISSUES weight=576 bias=4 multiplier=4 weight_words=576 bias_words=16 multiplier_words=16 vmac4s=9216 input_lw=2304 stack_lw=148 output_sw=256 stack_sw=108 other_loads=0 other_stores=0 all_loads=2452 all_stores=364
+STACK 2147530240 2147532288 96
+WBUF hits=432 misses=144 fills=144 group_changes=4 invalidations=14
+D:\Desktop\ȫ��RISC-V��ˮƽ���¼�Ӧ�ô���-��У����\01_��ĿԴ��_���ϰ�\results\bench\night_road_next10\day12_conv2_weight_buffer\sim\weight_buffer_bench.v:193: $finish called at 497360000 (1ps)
+
+{
+  "layer_comparison": {
+    "l1a": {
+      "words": 404,
+      "bytes": 1616,
+      "equal": true,
+      "mismatches": 0
+    },
+    "l2a": {
+      "words": 260,
+      "bytes": 1040,
+      "equal": true,
+      "mismatches": 0
+    }
+  },
+  "final_ten_scores_equal": true,
+  "first_pass_and_mirror_equal": true,
+  "conv2_cycle_delta": -1728,
+  "whole_image_cycle_delta": -1728,
+  "active_cycle_delta": -1728,
+  "stall_cycle_delta": -1728,
+  "weight_memory_word_delta": -1728
+}
